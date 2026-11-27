@@ -96,7 +96,8 @@
       && set.questions.length >= 2 && set.questions.length <= 5
       && set.questions.every(q => validChoices(q) && EXAM_P7_TYPES.includes(q.type) && filled(q.q) && filled(q.ko.q)
         && (q.ref == null || isObject(q.ref) && Number.isInteger(q.ref.passage) && Number.isInteger(q.ref.paragraph)
-          && typeof set.passages[q.ref.passage]?.body?.[q.ref.paragraph] === 'string'));
+          && (typeof set.passages[q.ref.passage]?.body?.[q.ref.paragraph] === 'string'
+            || typeof set.passages[q.ref.passage]?.lines?.[q.ref.paragraph]?.t === 'string')));
   }
 
   const examBankRequests = {};
@@ -348,7 +349,7 @@
   // One Part 7 document; ko renders its translation with the same layout. refs: synonym questions pointing into this document.
   function readingDoc(p, index, total, ko, refs = []) {
     const src = ko || p;
-    const body = (src.body || []).map((text, paragraph) => {
+    const renderParagraph = (text, paragraph) => {
       const ref = refs.find(r => r.q.ref.paragraph === paragraph);
       let html = escape(text);
       if (ref) {
@@ -356,10 +357,11 @@
         if (word) html = html.replace(new RegExp(`\\b${escape(word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`), match => `<mark class="reading-word">${match}</mark>`);
       }
       return `<p class="${ref ? 'reading-ref' : ''}">${ref ? `<span class="reading-ref-label">${ref.n}번 문항</span>` : ''}${markers(html)}</p>`;
-    }).join('');
+    };
+    const body = (src.body || []).map(renderParagraph).join('');
     return `<article class="reading-doc">${total > 1 ? `<p class="reading-doc-label">문서 ${index + 1}</p>` : ''}<h2 class="reading-doc-title" lang="${ko ? 'ko' : 'en'}">${escape(src.title)}</h2>
       ${src.heading?.length ? `<div class="reading-heading">${src.heading.map(line => `<p>${escape(line)}</p>`).join('')}</div>` : ''}
-      ${p.lines ? `<ol class="reading-chat">${p.lines.map((line, i) => `<li><p class="reading-chat-meta"><strong>${escape(line.name)}</strong> <time>${escape(line.time)}</time></p><p>${escape(ko ? ko.lines[i] : line.t)}</p></li>`).join('')}</ol>` : ''}
+      ${p.lines ? `<ol class="reading-chat">${p.lines.map((line, i) => `<li><p class="reading-chat-meta"><strong>${escape(line.name)}</strong> <time>${escape(line.time)}</time></p>${renderParagraph(ko ? ko.lines[i] : line.t, i)}</li>`).join('')}</ol>` : ''}
       ${src.table ? readingTable(src.table) : ''}${body ? `<div class="reading-body" lang="${ko ? 'ko' : 'en'}">${body}</div>` : ''}</article>`;
   }
 

@@ -1,29 +1,37 @@
 'use strict';
 
-// Mock test files (questions/mock/mock-N.json, docs/tasks/ui-17-mock.md): one real test per file.
-// Missing files are skipped; the dev fixture test/fixtures/mock-1.json is always checked so the app's test data stays valid.
+// Check each published mock and the development fixture.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const vm = require('node:vm');
+const Core = require('../core.js');
 const root = path.join(__dirname, '..');
 let passed = 0;
 const test = (name, fn) => { fn(); passed++; console.log('ok', name); };
 const COUNTS = {1:6, 2:25, 3:13, 4:10, 5:30, 6:4, 7:15};
 
-const files = Array.from({length:20}, (_, i) => i + 1).map(n => [n, `questions/mock/mock-${n}.json`]).filter(([, file]) => fs.existsSync(path.join(root, file)));
+const files = Array.from({length:Core.mockTestCount}, (_, i) => [i + 1, `questions/mock/mock-${i + 1}.json`]);
 files.push([1, 'test/fixtures/mock-1.json']);
 
+const publishedPhotos = new Set();
 for (const [n, file] of files) test(`${file}: test ${n}, part counts, 200 questions, answers, Part 1 images`, () => {
   const data = JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
   assert.equal(data.version, 1);
   assert.equal(data.test, n);
+  if (n > 20) assert.doesNotMatch(JSON.stringify(data), /[?]{3,}|\uFFFD/, 'damaged text');
   let total = 0;
+  const ids = new Set();
   for (const [part, count] of Object.entries(COUNTS)) {
     const list = data.parts[part];
     assert.ok(Array.isArray(list), `part ${part} list`);
     assert.equal(list.length, count, `part ${part} count`);
+    const displayedKeys = [];
     for (const item of list) {
       assert.match(item.id, new RegExp(`^m-p${part}-${n}-\\d+$`), `id ${item.id}`);
+      assert.ok(!ids.has(item.id), `duplicate id ${item.id}`);
+      ids.add(item.id);
+      if (item.test !== undefined) assert.equal(item.test, n, `test field ${item.id}`);
       const questions = item.questions || [item];
       if (part === '3' || part === '4') assert.equal(questions.length, 3, item.id);
       if (part === '6') assert.equal(questions.length, 4, item.id);
@@ -31,14 +39,71 @@ for (const [n, file] of files) test(`${file}: test ${n}, part counts, 200 questi
         const choices = part === '2' ? 3 : 4;
         assert.equal(q.choices.length, choices, `${item.id} choices`);
         assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < choices, `${item.id} answer`);
+        if (q.choiceOrder !== undefined) {
+          assert.deepEqual(q.choiceOrder.slice().sort(), q.choices.map((_, i) => i), `${item.id} choice permutation`);
+        }
+        displayedKeys.push(q.choiceOrder?.indexOf(q.answer) ?? q.answer);
       }
       total += questions.length;
-      if (part === '1') assert.ok(fs.existsSync(path.join(root, item.image)), `${item.id} image ${item.image}`);
+      if (part === '1') {
+        assert.ok(item.image, `${item.id} has an image path`);
+        const photo = fs.statSync(path.join(root, item.image), {throwIfNoEntry:false});
+        assert.ok(photo?.isFile() && photo.size > 0, `${item.id} image ${item.image}`);
+        if (n > 20) {
+          assert.match(item.image, new RegExp(`^images/mock/m1-${n}-[1-6](?:-v[2-9]\\d*)?\\.webp$`));
+          assert.ok(!publishedPhotos.has(item.image), `reused image path ${item.image}`);
+          publishedPhotos.add(item.image);
+        }
+      }
     }
+    if (file.startsWith('questions/mock/')) assert.doesNotMatch(displayedKeys.join(''), /([0-3])\1{3,}|([0-3]{2})\2{2,}|([0-3]{3})\3{2,}|([0-3]{4})\4{2,}/, `Part ${part} repeats its displayed answer key`);
   }
   assert.equal(total, 200, 'questions');
   const lc = ['1', '2', '3', '4'].reduce((sum, part) => sum + data.parts[part].reduce((s, item) => s + (item.questions || [item]).length, 0), 0);
   assert.equal(lc, 100, 'LC questions');
 });
 
-console.log(`${passed} passed${files.length === 1 ? ' (no questions/mock files yet; fixture only)' : ''}`);
+test('mock choice order preserves stored answers across questions, LC narration and results', () => {
+  const readJs = file => fs.readFileSync(path.join(root, 'js', file), 'utf8');
+  const data = JSON.parse(fs.readFileSync(path.join(root, 'questions/mock/mock-36.json'), 'utf8'));
+  const index = data.parts[2].findIndex(q => q.choiceOrder && q.choiceOrder.indexOf(q.answer) !== q.answer);
+  assert.ok(index >= 0);
+  const raw = data.parts[2][index];
+  const no = 7 + index;
+  let saved;
+  const context = {
+    Core, data, no,
+    isObject: value => !!value && typeof value === 'object' && !Array.isArray(value),
+    location:{hash:'#/exam'},
+    storage:{setItem:(_, text) => { saved = JSON.parse(text); }},
+    escape:String,
+    noteActivity:() => {}
+  };
+  const result = vm.runInNewContext(readJs('exam.js') + readJs('mock.js') + `
+    if (!validMockTest(data, 36)) throw Error('Expected a valid bank');
+    const {items} = mockUnits(data);
+    const item = items[no];
+    mockBanks[36].items = items;
+    mockRun = {test:36,route:'#/exam/mock/36'};
+    mockState.progress[36] = {section:'lc',answers:{[no]:data.parts[2][no-7].answer}};
+    const progress = mockState.progress[36];
+    const picked = pickedMockChoice(item, progress.answers);
+    const choices = mockChoices(item, progress, false);
+    const narration = examAudioQueue(2, item.unit.entry, [], no);
+    const before = Core.examBreakdown(items, progress.answers).parts.find(row => row.part === 2).right;
+    answerMock(no, item.q.answer);
+    const after = Core.examBreakdown(items, progress.answers).parts.find(row => row.part === 2).right;
+    ({picked, choices, narration, before, after, display:item.q});
+  `, context);
+  const key = raw.choiceOrder.indexOf(raw.answer);
+  assert.equal(result.picked, key);
+  assert.match(result.choices, new RegExp(`mock-choice-${no}-${key}" class="choice exam-choice is-picked`));
+  assert.equal(result.display.choices[key], raw.choices[raw.answer]);
+  assert.equal(result.display.ko.choices[key], raw.ko.choices[raw.answer]);
+  assert.ok(result.display.explain.includes(`(${String.fromCharCode(65 + key)})`));
+  assert.equal(result.narration[key + 1].text, `(${String.fromCharCode(65 + key)}) ${raw.choices[raw.answer]}`);
+  assert.deepEqual([result.before, result.after], [1, 1]);
+  assert.equal(saved.progress[36].answers[no], raw.answer);
+});
+
+console.log(`${passed} passed`);

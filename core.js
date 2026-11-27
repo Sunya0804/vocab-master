@@ -833,7 +833,7 @@
       var q = item.q || item, part = item.part;
       var type = q.type || item.unit?.entry?.photoType || q.photoType;
       if (!Number.isInteger(part) || !type) return;
-      var correct = answers[item.no] === q.answer;
+      var correct = answers[item.no] === (item.storedAnswer ?? q.answer);
       var add = function (map, key, fields) {
         if (!map.has(key)) map.set(key, Object.assign({total:0, right:0}, fields));
         var row = map.get(key); row.total++; if (correct) row.right++;
@@ -899,15 +899,17 @@
   }
 
   // {attempts:[{test, at, answers, lc, rc}], progress:{"1":{answers, section, unit, rcEndsAt}}}
+  var mockTestCount = 65;
+
   function validMockState(value) {
     return isRecord(value) && Array.isArray(value.attempts) && isRecord(value.progress)
       && value.attempts.every(function (attempt) {
-        return isRecord(attempt) && Number.isInteger(attempt.test) && attempt.test >= 1 && attempt.test <= 20 && Number.isFinite(attempt.at) && attempt.at >= 0
+        return isRecord(attempt) && Number.isInteger(attempt.test) && attempt.test >= 1 && attempt.test <= mockTestCount && Number.isFinite(attempt.at) && attempt.at >= 0
           && validMockAnswers(attempt.answers) && [attempt.lc, attempt.rc].every(function (n) { return Number.isInteger(n) && n >= 0 && n <= 100; });
       })
       && Object.keys(value.progress).every(function (test) {
         var p = value.progress[test];
-        return /^(?:[1-9]|1[0-9]|20)$/.test(test) && isRecord(p) && validMockAnswers(p.answers) && ['lc', 'rc-intro', 'rc'].includes(p.section)
+        return /^[1-9]\d*$/.test(test) && Number(test) <= mockTestCount && isRecord(p) && validMockAnswers(p.answers) && ['lc', 'rc-intro', 'rc'].includes(p.section)
           && Number.isInteger(p.unit) && p.unit >= 0 && (p.rcEndsAt === null || Number.isFinite(p.rcEndsAt));
       });
   }
@@ -922,6 +924,7 @@
     learningStats: learningStats,
     dictationAnswer: dictationAnswer,
     mockScore: mockScore,
+    mockTestCount: mockTestCount,
     validMockState: validMockState,
     spokenText: spokenText,
     stemMatches: stemMatches,

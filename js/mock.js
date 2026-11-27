@@ -2,8 +2,7 @@
    an answer sheet, approximate scores and resumable progress. Screens reuse the part renderers in exam.js. */
   'use strict';
   const MOCK_KEY = 'vocab-master-mock';
-  // Tests 1-20; a missing questions/mock/mock-N.json shows as "준비 중" on the home card.
-  const MOCK_TESTS = Array.from({length:20}, (_, i) => i + 1);
+  const MOCK_TESTS = Array.from({length:Core?.mockTestCount ?? 20}, (_, i) => i + 1);
   const MOCK_COUNTS = {1:6, 2:25, 3:13, 4:10, 5:30, 6:4, 7:15};
   const MOCK_RC_MS = 75 * 60 * 1000;
   // Silence after each Part 1/2 item and after each Part 3/4 question, as on the test.
@@ -31,7 +30,7 @@
     catch (_) { toast('모의고사 기록을 저장하지 못했어요. 저장 공간을 확인해 주세요.'); }
   }
 
-  // Home cards only need to know whether a test exists; HEAD avoids downloading five full tests.
+  // Home cards only need to know whether a test exists; HEAD avoids downloading the full tests.
   function checkMockBanks() {
     for (const n of MOCK_TESTS) {
       const bank = mockBanks[n];
@@ -45,21 +44,50 @@
     }
   }
 
+  const validMockChoiceOrder = q => q.choiceOrder === undefined || Array.isArray(q.choiceOrder)
+    && q.choiceOrder.length === q.choices.length && new Set(q.choiceOrder).size === q.choices.length
+    && q.choiceOrder.every(index => Number.isInteger(index) && index >= 0 && index < q.choices.length);
+
   function validMockTest(data, n) {
     return isObject(data) && data.version === 1 && data.test === n && isObject(data.parts)
       && Object.entries(MOCK_COUNTS).every(([key, count]) => {
         const part = Number(key), list = data.parts[key], id = new RegExp(`^m-p${part}-${n}-\\d+$`);
         return Array.isArray(list) && list.length === count
-          && list.every(item => EXAM_PARTS[part].sets ? validExamSet(item, part, id) : validExamQuestion(item, part, id));
+          && list.every(item => EXAM_PARTS[part].sets
+            ? validExamSet(item, part, id) && item.questions.every(validMockChoiceOrder)
+            : validExamQuestion(item, part, id) && validMockChoiceOrder(item));
       });
   }
+
+  // Stored answers use the original choice indices. Present the same reordered choices in the
+  // question, narration, answer sheet and review, including when resuming an older attempt.
+  function orderMockChoices(q) {
+    const {choiceOrder:order} = q;
+    if (!order) return q;
+    const letterFor = value => String.fromCharCode(65 + order.indexOf(value.charCodeAt(0) - 65));
+    const explain = q.explain.replace(/\(([A-D])\)|\b([A-D])(?=[은는이가]|번 보기)|((?:정답은|정답이|따라서)\s*)([A-D])(?=\s|[,.이다가]|$)/g,
+      (match, wrapped, bare, prefix, trailing) => {
+        const value = wrapped || bare || trailing;
+        if (value.charCodeAt(0) - 65 >= order.length) return match;
+        const label = letterFor(value);
+        return wrapped ? `(${label})` : (prefix || '') + label;
+      });
+    const ko = Array.isArray(q.ko?.choices) ? {...q.ko, choices:order.map(index => q.ko.choices[index])} : q.ko;
+    return {...q, choices:order.map(index => q.choices[index]), ko, explain, answer:order.indexOf(q.answer)};
+  }
+
+  const pickedMockChoice = (item, answers) => {
+    const index = answers[item.no];
+    return index === undefined || !item.q.choiceOrder ? index : item.q.choiceOrder.indexOf(index);
+  };
 
   // Units are what one screen shows: a Part 1/2/5 question or a Part 3/4/6/7 set. items[no] maps test numbers 1-200.
   function mockUnits(data) {
     const units = [], items = [null];
-    for (const part of [1, 2, 3, 4, 5, 6, 7]) for (const entry of data.parts[part]) {
+    for (const part of [1, 2, 3, 4, 5, 6, 7]) for (const source of data.parts[part]) {
+      const entry = source.questions ? {...source, questions:source.questions.map(orderMockChoices)} : orderMockChoices(source);
       const unit = {part, entry, first:items.length, section:part <= 4 ? 'lc' : 'rc'};
-      (entry.questions || [entry]).forEach((q, qi) => items.push({no:items.length, part, q, qi, unit}));
+      (entry.questions || [entry]).forEach((q, qi) => items.push({no:items.length, part, q, qi, unit, storedAnswer:q.choiceOrder?.[q.answer] ?? q.answer}));
       unit.last = items.length - 1;
       units.push(unit);
     }
@@ -195,7 +223,7 @@
   const mockLocked = (no, p) => no <= 100 ? p.section !== 'lc' : p.section !== 'rc';
 
   function mockChoices(item, p, withText) {
-    const picked = p.answers[item.no], locked = mockLocked(item.no, p);
+    const picked = pickedMockChoice(item, p.answers), locked = mockLocked(item.no, p);
     return `<div class="choices ${withText ? 'exam-set-choices' : `exam-letter-choices${item.part === 1 ? ' is-four' : ''}`}">${item.q.choices.map((text, index) =>
       `<button id="mock-choice-${item.no}-${index}" class="choice exam-choice ${picked === index ? 'is-picked' : ''}" data-action="mock-answer" data-no="${item.no}" data-index="${index}" aria-pressed="${picked === index}" aria-label="${item.no}번 (${letter(index)})${withText ? ` ${escape(text)}` : ''}" ${locked ? 'disabled' : ''}><span class="choice-number">${withText ? `(${letter(index)})` : letter(index)}</span>${withText ? `<span class="choice-text" lang="en">${escape(text)}</span>` : ''}</button>`).join('')}</div>`;
   }
@@ -220,7 +248,7 @@
       ${[1, 2, 3, 4, 5, 6, 7].map(part => {
         const items = bank.items.filter(item => item?.part === part);
         return `<h2>Part ${part} <small>${items[0].no}–${items.at(-1).no}</small></h2><div class="omr">${items.map(item => {
-          const picked = p.answers[item.no], locked = mockLocked(item.no, p);
+          const picked = pickedMockChoice(item, p.answers), locked = mockLocked(item.no, p);
           return `<div class="omr-row${picked === undefined ? ' is-open' : ''}">${canGo(item.unit.section) ? `<button class="omr-no" data-action="mock-goto" data-no="${item.no}" aria-label="${item.no}번으로 이동">${item.no}</button>` : `<span class="omr-no">${item.no}</span>`}${Array.from({length:choiceCount(part)}, (_, index) => `<button id="omr-${item.no}-${index}" class="omr-bubble" data-action="mock-answer" data-no="${item.no}" data-index="${index}" aria-pressed="${picked === index}" aria-label="${item.no}번 ${letter(index)}" ${locked ? 'disabled' : ''}>${letter(index)}</button>`).join('')}</div>`;
         }).join('')}</div>`;
       }).join('')}<button class="secondary full" data-action="mock-sheet">문제로 돌아가기</button></section>`;
@@ -237,7 +265,7 @@
   function answerMock(no, index) {
     const p = mockRun && progressOf(mockRun.test), item = p && mockBanks[mockRun.test].items[no];
     if (!item || !Number.isInteger(index) || index < 0 || index >= choiceCount(item.part) || mockLocked(no, p)) return;
-    p.answers[no] = index;
+    p.answers[no] = item.q.choiceOrder?.[index] ?? index;
     saveMockState();
     noteActivity('exam');
     refreshMock();
@@ -315,7 +343,7 @@
       if (!confirm(open ? `안 푼 문항이 ${open}개 있어요. 제출할까요?` : '답안을 제출할까요?')) return;
     }
     stopMock();
-    const right = from => bank.items.slice(from, from + 100).filter(item => p.answers[item.no] === item.q.answer).length;
+    const right = from => bank.items.slice(from, from + 100).filter(item => pickedMockChoice(item, p.answers) === item.q.answer).length;
     mockState.attempts.push({test:n, at:Date.now(), answers:p.answers, lc:right(1), rc:right(101)});
     delete mockState.progress[n];
     saveMockState();
@@ -400,7 +428,7 @@
     if (!attempt) return empty('아직 응시 기록이 없어요', '모의고사를 풀고 제출하면 결과가 여기에 나와요.', `#/exam/mock/${n}`, `${n}회 시작`);
     const score = scoreOf(attempt), answers = attempt.answers;
     const {parts, types} = Core.examBreakdown(bank.items, answers);
-    const wrongUnits = bank.units.filter(unit => unit.part <= 4 || bank.items.slice(unit.first, unit.last + 1).some(item => answers[item.no] !== item.q.answer));
+    const wrongUnits = bank.units.filter(unit => unit.part <= 4 || bank.items.slice(unit.first, unit.last + 1).some(item => pickedMockChoice(item, answers) !== item.q.answer));
     return `${back('#/exam', '문제 홈')}${intro('', `실전 모의고사 ${n}회 결과`, `${day(attempt.at)} 응시`)}
       <section class="result-hero mock-score"><p class="mock-score-label">예상 점수</p><div class="result-score">${score.lc + score.rc}<small>점</small></div>
         <p>LC ${attempt.lc}/100 → ${score.lc}점 · RC ${attempt.rc}/100 → ${score.rc}점</p>
@@ -411,7 +439,7 @@
         ${[1, 2, 3, 4, 5, 6, 7].map(part => {
           // One fold per part: with many misses, 200 unit rows made the page several screens long.
           const units = wrongUnits.filter(unit => unit.part === part);
-          const count = units.reduce((sum, unit) => sum + mockBanks[n].items.slice(unit.first, unit.last + 1).filter(item => answers[item.no] !== item.q.answer).length, 0);
+          const count = units.reduce((sum, unit) => sum + mockBanks[n].items.slice(unit.first, unit.last + 1).filter(item => pickedMockChoice(item, answers) !== item.q.answer).length, 0);
           return units.length ? `<details class="mock-review-part"><summary>Part ${part} ${escape(EXAM_PARTS[part].name)} · ${count}개</summary>${units.map(unit => renderMockReview(n, unit, answers)).join('')}</details>` : '';
         }).join('')}</section>
       ${attempts.length > 1 ? `<section class="exam-card"><h2>응시 기록</h2><dl class="exam-type-results">${attempts.slice().reverse().map(a => { const s = scoreOf(a); return `<div><dt>${day(a.at)}</dt><dd>${s.lc + s.rc}점 (LC ${a.lc} · RC ${a.rc})</dd></div>`; }).join('')}</dl></section>` : ''}
@@ -421,9 +449,10 @@
   // One screen unit with wrong answers: the unit's script, translation or passage once, then each wrong question.
   function renderMockReview(n, unit, answers) {
     const items = mockBanks[n].items.slice(unit.first, unit.last + 1), entry = unit.entry;
-    const wrong = items.filter(item => answers[item.no] !== item.q.answer);
+    const wrong = items.filter(item => pickedMockChoice(item, answers) !== item.q.answer);
     const verdict = item => {
-      const mine = answers[item.no];
+      const picked = pickedMockChoice(item, answers);
+      const mine = picked >= 0 ? picked : undefined;
       return `<div class="exam-set-feedback is-incorrect"><p class="exam-set-verdict">${item.no}번 · 내 답 ${mine === undefined ? '없음' : `(${letter(mine)})`} · 정답 (${letter(item.q.answer)}) · ${escape(EXAM_TYPES[item.q.type || entry.photoType] || '')}</p><p>${escape(item.q.explain)}</p></div>`;
     };
     // Set questions (Part 3, 4, 6, 7) list their choices with translations; Part 1/2/5 show them in the script above.

@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v44-type-stats';
+const CACHE_VERSION = 'vocab-master-shell-v47-mock-choices';
 const PACKAGE_CACHE = 'vocab-master-packages';
 const QUESTION_CACHE = 'vocab-master-questions';
 const QUESTION_FILES = [1, 2, 3, 4, 5, 6, 7].map(part => `questions/toeic-part${part}.json`);
@@ -63,7 +63,8 @@ self.addEventListener('fetch', event => {
   const relative = url.pathname.slice(new URL(SCOPE).pathname.length);
   const isPackage = relative.startsWith('packages/');
   // Part 1 photos, mock tests and their photos are cached once opened, like question files, so they open offline.
-  const isQuestion = QUESTION_FILES.includes(relative) || /^images\/(?:part1|mock)\/[\w.-]+\.webp$/.test(relative) || /^questions\/mock\/mock-(?:[1-9]|1[0-9]|20)\.json$/.test(relative);
+  const isMock = /^questions\/mock\/mock-[1-9]\d*\.json$/.test(relative);
+  const isQuestion = isMock || QUESTION_FILES.includes(relative) || /^images\/(?:part1|mock)\/[\w.-]+\.webp$/.test(relative);
   const isShell = APP_SHELL.some(asset => asset.slice(2) === relative);
   if (!isPackage && !isQuestion && !isShell && request.mode !== 'navigate') return;
   event.respondWith((async () => {
@@ -75,8 +76,8 @@ self.addEventListener('fetch', event => {
         if (response.ok) await cache.put(key, response.clone()).catch(() => {});
         return response;
       })();
-      // The package index decides which wordbooks exist and its format changed once, so prefer the network for it.
-      if (relative === 'packages/index.json') {
+      // Prefer current catalogs and mock questions so revised image paths take effect online.
+      if (isMock || relative === 'packages/index.json') {
         try { const response = await network; if (response.ok) return response; } catch (_) {}
         return await cache.match(key) || await network;
       }
