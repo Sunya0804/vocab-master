@@ -107,3 +107,10 @@ test('mock choice order preserves stored answers across questions, LC narration 
 });
 
 console.log(`${passed} passed`);
+
+// In the browser shared.js declares `let Core` (assigned only in init), shadowing core.js's global while mock.js loads.
+{
+  const listed = vm.runInNewContext('let Core;\n' + fs.readFileSync(path.join(root, 'js/mock.js'), 'utf8') + '\nMOCK_TESTS.length', {Core, console});
+  assert.equal(listed, Core.mockTestCount, 'the mock list covers every published test');
+  console.log('ok - mock list length follows Core.mockTestCount before init');
+}

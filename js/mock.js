@@ -1,8 +1,9 @@
-/* Mock tests: five full TOEIC tests (questions/mock/mock-N.json) with continuous LC audio, a 75-minute RC timer,
+/* Mock tests: full TOEIC tests (questions/mock/mock-N.json) with continuous LC audio, a 75-minute RC timer,
    an answer sheet, approximate scores and resumable progress. Screens reuse the part renderers in exam.js. */
   'use strict';
   const MOCK_KEY = 'vocab-master-mock';
-  const MOCK_TESTS = Array.from({length:Core?.mockTestCount ?? 20}, (_, i) => i + 1);
+  // shared.js's Core is only assigned in init(); read the global core.js already set so all tests list.
+  const MOCK_TESTS = Array.from({length:globalThis.Core?.mockTestCount ?? 20}, (_, i) => i + 1);
   const MOCK_COUNTS = {1:6, 2:25, 3:13, 4:10, 5:30, 6:4, 7:15};
   const MOCK_RC_MS = 75 * 60 * 1000;
   // Silence after each Part 1/2 item and after each Part 3/4 question, as on the test.
