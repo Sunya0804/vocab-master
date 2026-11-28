@@ -2,6 +2,7 @@
    an answer sheet, approximate scores and resumable progress. Screens reuse the part renderers in exam.js. */
   'use strict';
   const MOCK_KEY = 'vocab-master-mock';
+  let mockListOpen = false;
   // shared.js's Core is only assigned in init(); read the global core.js already set so all tests list.
   const MOCK_TESTS = Array.from({length:globalThis.Core?.mockTestCount ?? 20}, (_, i) => i + 1);
   const MOCK_COUNTS = {1:6, 2:25, 3:13, 4:10, 5:30, 6:4, 7:15};
@@ -123,15 +124,25 @@
     for (const n of new Set(mockState.attempts.map(a => a.test))) {
       if (['idle', 'checking', 'available'].includes(mockBanks[n].status)) void loadMockTest(n);
     }
+    // Tests in progress or already taken stay visible, topped up to five; the rest fold away.
+    const touched = n => mockState.progress[n] || attemptsFor(n).length;
+    const shown = MOCK_TESTS.filter(touched);
+    for (const n of MOCK_TESTS) if (shown.length < 5 && !shown.includes(n)) shown.push(n);
+    shown.sort((a, b) => a - b);
+    const rest = MOCK_TESTS.filter(n => !shown.includes(n));
     return `<section class="mock-home" aria-labelledby="mock-title"><h2 id="mock-title">실전 모의고사</h2><p class="exam-note">200문항 · LC 약 45분 음성이 이어서 나오고 RC는 75분이에요. 모두 새로 쓴 문제예요.</p>
-      <div class="mock-cards">${MOCK_TESTS.map(n => {
+      ${mockCards(shown)}${rest.length ? `<details class="mock-more" data-mock-more${mockListOpen ? ' open' : ''}><summary>나머지 ${rest.length}회 펼쳐 보기</summary>${mockCards(rest)}</details>` : ''}${renderMockWeakness()}</section>`;
+  }
+
+  function mockCards(tests) {
+    return `<div class="mock-cards">${tests.map(n => {
         const bank = mockBanks[n], latest = attemptsFor(n).at(-1), progress = mockState.progress[n];
         const empty = bank.status === 'empty', checking = bank.status === 'idle' || bank.status === 'checking';
         const status = empty ? '준비 중' : checking ? '확인 중' : progress ? `이어 풀기 · ${Object.keys(progress.answers).length}/200` : '응시하기';
         const score = latest && scoreOf(latest);
         return `<div class="mock-card${empty ? ' is-empty' : ''}" data-mock-test="${n}">${empty || checking ? `<span class="mock-card-title">${n}회</span>` : `<a class="mock-card-title" href="#/exam/mock/${n}">${n}회</a>`}
           <span class="mock-card-status">${status}</span>${score ? `<a class="mock-card-score" href="#/exam/mock/${n}/result">최근 ${score.lc + score.rc}점 · ${day(latest.at)}</a>` : ''}</div>`;
-      }).join('')}</div>${renderMockWeakness()}</section>`;
+      }).join('')}</div>`;
   }
 
   // The five weakest types stay visible; the rest fold away so a phone screen is not one long list.

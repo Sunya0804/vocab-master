@@ -204,3 +204,4 @@ html[data-page] main:has(.exam-reading){max-width:none;margin:0;padding-inline:3
 .dictation-card{display:grid;gap:16px;margin:24px 0;padding:24px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;text-align:center}.dictation-card h1{font-size:20px}#dictation-feedback>button{margin-top:16px}
 @media(min-width:760px){html:is([data-page=search],[data-page=stats]) main{max-width:1000px}.stats-books{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1024px){.brand-bar .header-search{position:fixed;left:24px;bottom:24px;z-index:12}}
+.mock-more{margin-top:12px}.mock-more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--secondary);font-size:15px}.mock-more .mock-cards{margin-top:4px}

@@ -101,6 +101,8 @@
     }
   }
 
+  // toggle does not bubble; capture it so the folded mock list stays open across re-renders.
+  main.addEventListener('toggle', event => { if (event.target.matches('[data-mock-more]')) mockListOpen = event.target.open; }, true);
   main.addEventListener('click', event => {
     const button = event.target.closest('button[data-action]');
     if (!button || button.disabled || !ready) return;

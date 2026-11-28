@@ -114,3 +114,18 @@ console.log(`${passed} passed`);
   assert.equal(listed, Core.mockTestCount, 'the mock list covers every published test');
   console.log('ok - mock list length follows Core.mockTestCount before init');
 }
+
+// 65 tests fold: touched tests plus the first untouched ones stay visible, the rest sit in a closed <details>.
+{
+  const src = fs.readFileSync(path.join(root, 'js/mock.js'), 'utf8');
+  const html = vm.runInNewContext(src + `
+    mockState.progress[40] = {section:'lc', answers:{1:0}};
+    for (const n of MOCK_TESTS) mockBanks[n].status = 'available';
+    const closed = renderMockHome(); mockListOpen = true;
+    [closed, renderMockHome()]`, {Core, console, escape:String, storage:{getItem:() => null}});
+  const visible = html[0].split('<details')[0];
+  assert.deepEqual([...visible.matchAll(/data-mock-test="(\d+)"/g)].map(m => +m[1]), [1, 2, 3, 4, 40]);
+  assert.match(html[0], new RegExp(`<details class="mock-more" data-mock-more><summary>나머지 ${Core.mockTestCount - 5}회 펼쳐 보기`));
+  assert.match(html[1], /data-mock-more open>/, 'an opened list stays open on re-render');
+  console.log('ok - mock home folds the long test list');
+}
