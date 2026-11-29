@@ -13313,7 +13313,7 @@
             "It plans to replace the old foundry completely with the new supplier.",
             "It intends to stop buying iron castings altogether.",
             "It expects its workers to move to another company in May.",
-            "It believes lost orders cost more than the added testing does."
+            "It expects a reduction in order cancellations to offset the additional expenses."
           ],
           "answer": 3,
           "ko": {
@@ -13322,10 +13322,10 @@
               "오래된 주물 공장을 새 공급업체로 완전히 대체할 계획이다.",
               "주철 주물을 더는 구매하지 않을 생각이다.",
               "5월에 직원들이 다른 회사로 옮겨 갈 것으로 기대한다.",
-              "주문 취소로 생기는 손실이 추가 시험 비용보다 크다고 믿는다."
+              "주문 취소가 줄어 추가 비용을 상쇄할 수 있다고 본다."
             ]
           },
-          "explain": "마지막 문단에서 취소 주문이 줄어 추가 지출을 2년 안에 회수할 것으로 본다고 했으므로, 주문 손실이 시험 비용보다 크다고 추론된다. 오답 A·B는 '두 번째 공급업체'와 '구매 지속'에 어긋나고, C는 직원들이 시설에 배치된다는 내용과 모순된다."
+          "explain": "기사 마지막 문단에서 하로드 씨는 취소 주문이 줄어 2년 안에 추가 지출을 회수할 것으로 내다본다. 새 공급업체는 당분간 주물의 약 30퍼센트를 맡으므로 기존 업체를 완전히 대체한다는 A는 근거가 없다."
         },
         {
           "type": "insertion",
@@ -13589,7 +13589,7 @@
             {
               "time": "9:20 A.M.",
               "name": "Lucia Ferrante",
-              "t": "Well, that's one way to put it."
+              "t": "Well, that's one way to put it. Can the test room compare the motor from the unit that cuts out with the motors from those other two units?"
             },
             {
               "time": "9:22 A.M.",
@@ -13616,7 +13616,7 @@
             "기술자를 보내려면 일주일쯤 걸려요. 대신 한 대를 테스트용으로 우편 반송해 달라고 요청할 수 있어요.",
             "그럼 반값에 교체해 주는 것으로 제안하죠. 왕복 배송비도 우리가 부담하고요.",
             "솔직히 말하면, 믹서 운이 좀 없을 뿐 좋은 고객이라고 생각해요.",
-            "글쎄, 그렇게 말할 수도 있겠네요.",
+            "글쎄, 그렇게 말할 수도 있겠네요. 시험실에서 작동이 멈추는 제품의 모터를 문제가 보고된 다른 두 대의 모터와 비교할 수 있을까요?",
             "알겠어요. 제안 조건은 오늘 오전에 작성해서 점심 전에 보내 드릴게요.",
             "교체품은 조건이 승인될 때까지 테스트실에 따로 빼 둘게요. 그래야 미리 나가는 일이 없겠죠."
           ]
@@ -13642,14 +13642,14 @@
               "고객에게 반품 배송비를 내게 하는 것"
             ]
           },
-          "explain": "대화 전체가 고객 불만에 어떻게 대응할지 정하는 흐름이므로 C가 정답이다. A는 4번째 줄의 '늘 거래하던 공급처', B는 6번째 줄의 우편 반송 대안, D는 7번째 줄의 '왕복 배송비 우리 부담'과 모순된다."
+          "explain": "대화 전체가 결함 있는 믹서에 대한 고객 불만에 어떻게 대응할지 정하는 흐름이다. 마지막에 반값 교체와 왕복 배송비 부담으로 대응을 결론짓는다."
         },
         {
           "type": "intention",
           "q": "At 9:20 A.M., what does Ms. Ferrante most likely mean when she writes, \"Well, that's one way to put it.\"?",
           "choices": [
             "She agrees that the client has simply been unlucky with the equipment",
-            "She thinks Owen's description of the client is too generous, given the repeated complaints",
+            "She doubts that chance alone accounts for the equipment problems",
             "She is asking Owen to confirm whether the warranty was extended for this client",
             "She is willing to accept a mailed test instead of a replacement"
           ],
@@ -13658,12 +13658,12 @@
             "q": "9시 20분에 Ferrante 씨가 \"Well, that's one way to put it.\"라고 말할 때, 그 말의 의도로 가장 가능성이 높은 것은 무엇인가?",
             "choices": [
               "고객이 장비 때문에 그저 운이 나빴을 뿐이라는 데 동의한다",
-              "Owen이 고객을 묘사한 말이 반복된 불만을 생각하면 지나치게 후하다고 본다",
+              "장비 문제가 단순히 운이 나빠서 생겼다는 설명을 의심한다",
               "이 고객에게 보증 기간이 연장되었는지 확인해 달라고 Owen에게 요청한다",
               "교체 대신 우편 테스트를 받아들일 의향이 있다"
             ]
           },
-          "explain": "9번째 줄의 'one way to put it'은 8번째 줄의 Owen 발언 '좋은 고객'을 두 번째 줄의 반복된 전화에 비추어 빈정거리는 말이므로 B가 정답이다. A는 이번 달 두 번째 전화라는 점, C는 보증 기간이 지났다는 점, D는 교체를 제안하기로 했다는 점과 모순된다."
+          "explain": "9시 8분에 같은 상자의 제품 두 대에서도 비슷한 고장이 보고되었고, 페란테 씨는 9시 20분에 그 제품들의 모터와 비교하자고 한다. 장비 문제가 우연일 뿐이라는 설명에 동의했다는 A보다 원인을 확인하려는 의도를 나타내는 B가 맞다."
         },
         {
           "type": "speaker",
@@ -13684,7 +13684,7 @@
               "반품 주문의 환불 금액을 계산하는 회계 담당자"
             ]
           },
-          "explain": "4번째 줄에서 배치 기록을 확인했다고 말하고 6번째 줄에서 기술자 방문을 언급하므로 C가 정답이다. A는 식당 측이 아니라 회사 내부 직원이라는 점, B는 6번째 줄의 우편 반송, D는 7번째 줄의 반값 교체 제안과 모순된다."
+          "explain": "배치 기록을 확인하고, 결함 보고 이력을 파악하며, 시험실의 교체품을 관리한다. 모두 기술 담당 직원의 업무다."
         },
         {
           "type": "detail",
