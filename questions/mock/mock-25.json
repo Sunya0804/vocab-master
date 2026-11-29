@@ -69,7 +69,7 @@
         "place": "home",
         "alt": "열린 전자레인지 앞에서 한 남자가 그릇을 들고 있다.",
         "choices": [
-          "He's taking a dish out of the microwave.",
+          "He's opening a drawer beneath the counter.",
           "He's drying a dish with a cloth.",
           "The microwave door is closed.",
           "He's holding a bowl by the open microwave."
@@ -77,7 +77,7 @@
         "answer": 3,
         "ko": {
           "choices": [
-            "남자가 전자레인지에서 그릇을 꺼내고 있다.",
+            "남자가 조리대 아래 서랍을 열고 있다.",
             "남자가 천으로 접시를 닦고 있다.",
             "전자레인지 문이 닫혀 있다.",
             "남자가 열린 전자레인지 옆에서 그릇을 들고 있다."
@@ -88,7 +88,7 @@
           "action",
           "being"
         ],
-        "explain": "전자레인지 문이 열려 있고 남자가 그 앞에서 그릇을 들고 있다.",
+        "explain": "남자가 열린 전자레인지 앞에서 그릇을 들고 있다. 천으로 그릇을 닦거나 서랍을 여는 모습은 보이지 않는다.",
         "id": "m-p1-25-03",
         "test": 25,
         "image": "images/mock/m1-25-3-v2.webp"
@@ -1311,7 +1311,7 @@
           },
           {
             "s": "M",
-            "t": "That's exactly what I was going to ask. Can the lab handle a rush order?"
+            "t": "That would give us a head start. Can the lab handle a rush order?"
           },
           {
             "s": "W",
@@ -1330,7 +1330,7 @@
           "변압기 오일 시험 결과가 나왔는데 수분 수치가 기준을 살짝 넘었어요.",
           "아직 놀랄 정도는 아니지만 한 달 뒤에 다시 시험해야겠어요. 산도도 확인했나요?",
           "했는데 그 수치는 정상이에요. 다음 주에 두 번째 시료를 채취해 수분을 확인하고 싶어요.",
-          "마침 제가 물어보려던 참이었어요. 실험실이 긴급 처리를 해 줄 수 있나요?",
+          "그러면 미리 대비할 수 있겠어요. 검사실에서 긴급 처리가 가능할까요?",
           "보통 일주일 걸리는데 추가 요금을 내면 사흘 만에 해 준대요.",
           "그 비용을 내요. 수분이 오르고 있다면 교체를 미리 계획해야 하니까요.",
           "월요일 아침에 시료를 보낼게요."
@@ -1360,24 +1360,24 @@
           },
           {
             "type": "intention",
-            "q": "What does the man mean by \"That's exactly what I was going to ask\"?",
+            "q": "What does the man imply when he says, \"That would give us a head start\"?",
             "choices": [
               "He disagrees with her plan.",
-              "He was about to request the same thing.",
+              "A quick result could help them prepare for a replacement.",
               "He has already sent the sample.",
               "He does not understand the result."
             ],
             "answer": 1,
             "ko": {
-              "q": "남자가 \"마침 제가 물어보려던 참이었어요\"라고 말한 의도는 무엇인가?",
+              "q": "남자는 “그러면 미리 대비할 수 있겠어요”라고 말하며 무엇을 암시하는가?",
               "choices": [
                 "그녀의 계획에 반대한다.",
-                "같은 것을 요청하려던 참이었다.",
+                "결과를 빨리 받으면 교체에 대비할 수 있다.",
                 "이미 시료를 보냈다.",
                 "결과를 이해하지 못한다."
               ]
             },
-            "explain": "여자가 두 번째 시료를 채취하자고 하자 자신도 같은 생각을 하고 있었다는 뜻이다. 반대나 이해 부족과는 반대된다."
+            "explain": "남자는 수분이 늘고 있을 경우 교체 계획을 앞당기고 싶어 한다. 일찍 재검사하면 그 결정을 더 빨리 내릴 수 있다."
           },
           {
             "type": "detail",
@@ -1636,7 +1636,7 @@
           },
           {
             "s": "M",
-            "t": "Let's not make it permanent. We may move the grinder to the north bay once the extension is finished."
+            "t": "Let's keep our options open. The north bay will have room once the extension is finished."
           },
           {
             "s": "W",
@@ -1661,7 +1661,7 @@
         ],
         "scriptKo": [
           "새 분쇄기는 예전 도장실에 놓을 수 있는데, 고정하려면 바닥에 콘크리트 패드를 만들어야 해요.",
-          "영구적으로 만들지는 말아요. 증축이 끝나면 분쇄기를 북쪽 베이로 옮길 수도 있어요.",
+          "선택지를 열어 둡시다. 증축이 끝나면 북쪽 작업 구역에 공간이 생길 거예요.",
           "그럼 강철 프레임 위에 올리는 건 어때요? 지금은 충분히 안정적이고 옮기기도 쉬워요.",
           "프레임이 진동을 견딜 수 있을까요?",
           "공급업체는 이 모델용으로 규격이 맞는다고 해요. 열두 개가 아니라 볼트 네 개로 고정하면 돼요.",
@@ -1672,24 +1672,24 @@
         "questions": [
           {
             "type": "intention",
-            "q": "What does the man mean when he says, \"Let's not make it permanent\"?",
+            "q": "What does the man imply when he says, \"Let's keep our options open\"?",
             "choices": [
               "He wants to repaint the room.",
               "He thinks the grinder is too loud.",
               "He plans to sell the grinder.",
-              "He does not want a permanent installation yet."
+              "The grinder may need to be moved to another bay later."
             ],
             "answer": 3,
             "ko": {
-              "q": "남자가 \"영구적으로 만들지는 말아요\"라고 말한 의도는 무엇인가?",
+              "q": "남자는 “선택지를 열어 둡시다”라고 말하며 무엇을 암시하는가?",
               "choices": [
                 "방을 다시 칠하고 싶다.",
                 "분쇄기가 너무 시끄럽다고 생각한다.",
                 "분쇄기를 팔 계획이다.",
-                "아직 영구 설치를 원하지 않는다."
+                "나중에 분쇄기를 다른 작업 구역으로 옮길 수 있다."
               ]
             },
-            "explain": "증축 후 다른 곳으로 옮길 수 있어 바닥에 콘크리트를 붓지 않으려는 뜻이다. 소음이나 판매 계획과는 무관하다."
+            "explain": "남자는 증축 뒤 북쪽 작업 구역에 공간이 생긴다고 말한다. 분쇄기를 현재 위치에 영구 고정하면 이전하기 어려워진다."
           },
           {
             "type": "detail",
@@ -4287,17 +4287,17 @@
               "requires",
               "required",
               "has required",
-              "will be requiring"
+              "had required"
             ],
             "ko": {
               "choices": [
                 "필요로 한다",
                 "필요로 했다",
                 "필요로 해 왔다",
-                "필요로 하고 있을 것이다"
+                "필요했었다"
               ]
             },
-            "explain": "현재 설계에 적용되는 작업 조건이므로 단순 현재 requires가 적절하다.",
+            "explain": "지금 검토하는 설계의 작업 조건을 설명한다. 단수 주어 the job에 맞는 현재형 requires가 필요하다.",
             "blank": 2,
             "answer": 0
           },
@@ -4628,29 +4628,29 @@
             "explain": "둘째 문단에서 우현 해수 흡입구 주변에 점식이 발견되었다고 했다. 점식은 얕아 철판 교체가 필요 없다."
           },
           {
-            "type": "synonym",
-            "q": "In the passage, the word \"wasted\" in paragraph 4 is closest in meaning to",
+            "type": "detail",
+            "q": "What work should be left until the next scheduled docking?",
             "ref": {
               "passage": 0,
               "paragraph": 3
             },
             "choices": [
-              "replaced",
-              "worn away",
-              "painted",
-              "measured"
+              "Repaint the area near the sea chest",
+              "Replace the port-side anodes",
+              "Replace the starboard-side anodes",
+              "Renew the steel on the flat bottom"
             ],
             "answer": 1,
             "ko": {
-              "q": "편지 4문단에서 “wasted”와 의미가 가장 가까운 것은 무엇인가?",
+              "q": "다음 입거 일정까지 미뤄야 하는 작업은 무엇인가?",
               "choices": [
-                "교체된",
-                "닳아 없어진",
-                "도장된",
-                "측정된"
+                "해수 흡입구 주변 재도장",
+                "좌현 양극 교체",
+                "우현 양극 교체",
+                "평평한 선저부 철판 교체"
               ]
             },
-            "explain": "“the port-side anodes are about sixty percent wasted”는 좌현 양극이 60퍼센트 정도 닳아 없어졌다는 뜻이므로 “worn away”가 가장 가깝다. 교체되었다는 뜻이 아니다."
+            "explain": "좌현 양극은 약 60%가 마모되어 다음 입거 때 교체한다. 해수 흡입구 주변은 이번 입거에서 재도장한다."
           }
         ]
       },
@@ -5161,7 +5161,13 @@
                 "마지막 수리 날짜"
               ]
             },
-            "explain": "첫 문단에서 점검 주기가 탱크의 연식이 아니라 저장 물질에 따라 정해진다고 명시했다. 용량은 서비스 범위를 정하는 기준이다."
+            "explain": "첫 문단에서 점검 주기가 탱크의 연식이 아니라 저장 물질에 따라 정해진다고 명시했다. 용량은 서비스 범위를 정하는 기준이다.",
+            "choiceOrder": [
+              3,
+              1,
+              2,
+              0
+            ]
           },
           {
             "type": "synonym",
@@ -5311,7 +5317,13 @@
                 "현장에서 비닐을 분류한다"
               ]
             },
-            "explain": "셋째 문단에서 요청하면 기사가 상차 전에 베일을 확인할 수 있고, 5분 정도 걸린다고 했다. 현장 분류나 수거 연기는 제안되지 않았다."
+            "explain": "셋째 문단에서 요청하면 기사가 상차 전에 베일을 확인할 수 있고, 5분 정도 걸린다고 했다. 현장 분류나 수거 연기는 제안되지 않았다.",
+            "choiceOrder": [
+              0,
+              2,
+              1,
+              3
+            ]
           }
         ]
       },
@@ -5819,7 +5831,7 @@
           },
           {
             "type": "inference",
-            "q": "On which days is the recycling collected from Fenner Upholstery?",
+            "q": "On which days is recycling collected from Quillen Upholstery?",
             "choices": [
               "Monday and Thursday",
               "Wednesday only",
@@ -5828,7 +5840,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "페너 가구의 재활용품은 무슨 요일에 수거되는가?",
+              "q": "퀼런 실내장식 회사의 재활용품은 무슨 요일에 수거되는가?",
               "choices": [
                 "월요일과 목요일",
                 "수요일만",

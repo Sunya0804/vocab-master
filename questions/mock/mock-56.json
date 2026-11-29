@@ -97,10 +97,10 @@
         "difficulty": 2,
         "photoType": "group",
         "place": "warehouse",
-        "alt": "창고 진열대 통로에서 여자 작업원이 높은 선반에서 종이 상자를 두 손으로 내리고, 아래에 선 남자 작업원이 팔을 벌려 그 상자를 받고 있다. 남자의 발밑에는 빈 손수레가 있고 왼쪽 바닥에는 비어 있는 팔레트가 놓여 있다. 오른쪽에는 사다리가 선반에 기대어 서 있지만 아무도 그 위에 있지 않으며, 바닥에는 테이프 조각이 하나 떨어져 있다.",
+        "alt": "선반 앞에 작업자 두 명이 서서 어깨보다 높은 위치에서 상자를 함께 받쳐 들고 있다.",
         "choices": [
           "They're stacking cartons on a pallet.",
-          "A worker is handing a box down from a shelf.",
+          "Two workers are holding a box above their shoulders.",
           "The worker on the ladder is folding a carton.",
           "A forklift is being driven down the aisle."
         ],
@@ -108,7 +108,7 @@
         "ko": {
           "choices": [
             "두 사람이 상자를 팔레트에 쌓고 있다.",
-            "작업원 한 명이 선반에서 상자를 아래로 건네고 있다.",
+            "두 작업자가 어깨보다 높은 위치에서 상자 하나를 들고 있다.",
             "사다리 위의 작업원이 상자를 접고 있다.",
             "지게차가 통로를 따라 운전되고 있다."
           ]
@@ -118,7 +118,7 @@
           "position",
           "absent"
         ],
-        "explain": "여자 작업원이 선반의 상자를 내리고 남자 작업원이 받고 있다. 팔레트는 비어 있고 사다리에는 아무도 타지 않았으며 통로에 지게차는 보이지 않는다.",
+        "explain": "선반 앞에서 두 작업자가 상자 하나를 어깨 위 높이로 함께 받쳐 들고 있다.",
         "id": "m-p1-56-04",
         "test": 56,
         "image": "images/mock/m1-56-4.webp"
@@ -365,7 +365,12 @@
         ],
         "explain": "확신하지 못하면서 가능한 상황을 말한 (A)가 정답이에요. (B)는 드라이브 용량, (C)는 화자가 한 출력이라 드라이브 상태와 달라요.",
         "test": 56,
-        "id": "m-p2-56-07"
+        "id": "m-p2-56-07",
+        "choiceOrder": [
+          2,
+          1,
+          0
+        ]
       },
       {
         "type": "wh",
@@ -422,26 +427,26 @@
       {
         "type": "wh",
         "difficulty": 1,
-        "q": "What's the extension for the print shop?",
+        "q": "Which printer should I use for the large posters?",
         "choices": [
-          "It's six one nine four.",
-          "The shop is on site one.",
-          "Yes, I have the number."
+          "The wide-format one by the window.",
+          "The posters were delivered yesterday.",
+          "We ordered a roll of paper."
         ],
         "answer": 0,
         "ko": {
-          "q": "인쇄소 내선 번호가 몇 번이에요?",
+          "q": "큰 포스터는 어느 프린터로 출력해야 하나요?",
           "choices": [
-            "6194번이에요.",
-            "인쇄소는 1구역에 있어요.",
-            "네, 번호는 알고 있어요."
+            "창가의 대형 출력기를 쓰세요.",
+            "포스터는 어제 도착했어요.",
+            "두루마리 용지 한 롤을 주문했어요."
           ]
         },
         "trap": [
           "wh-mismatch",
           "yes-no-to-wh"
         ],
-        "explain": "What 질문에 번호를 말한 (A)가 정답이에요. (B)는 장소, (C)는 예/아니오 응답이에요.",
+        "explain": "어느 프린터를 써야 하는지 물었고, 창가의 대형 출력기를 지정하는 응답이 맞다.",
         "test": 56,
         "id": "m-p2-56-10"
       },
@@ -812,17 +817,17 @@
       {
         "type": "wh",
         "difficulty": 1,
-        "q": "How much does the guest parking pass cost?",
+        "q": "When does the guest parking pass expire?",
         "choices": [
-          "Ten dollars a day.",
+          "At midnight on the day it is issued.",
           "Passes come in three colors.",
           "Yes, guests can park."
         ],
         "answer": 0,
         "ko": {
-          "q": "손님 주차증은 얼마인가요?",
+          "q": "방문자 주차권은 언제 만료되나요?",
           "choices": [
-            "하루 10달러예요.",
+            "발급 당일 자정에 만료돼요.",
             "주차증은 세 가지 색이 있어요.",
             "네, 손님도 주차할 수 있어요."
           ]
@@ -831,7 +836,7 @@
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "How much 질문에 가격을 말한 (A)가 정답이에요. (B)는 색상, (C)는 예/아니오 응답이에요.",
+        "explain": "주차권 만료 시점을 묻는 질문에 발급 당일 자정이라고 답했다. 색상이나 주차 가능 여부는 만료 시점을 알려 주지 않는다.",
         "test": 56,
         "id": "m-p2-56-25"
       }
@@ -1254,24 +1259,24 @@
           },
           {
             "type": "intention",
-            "q": "What does the woman mean when she says, \"That's not what I was told.\"?",
+            "q": "Why does the woman say, \"That's not what I was told\"?",
             "choices": [
               "She didn't hear him clearly.",
               "She thinks the deadline is unfair.",
-              "She had received different information.",
+              "To point out that her team had been working toward a later deadline.",
               "She refuses to involve the finance team."
             ],
             "answer": 2,
             "ko": {
-              "q": "여자가 \"제가 들은 내용과 달라요\"라고 한 말은 무슨 뜻인가?",
+              "q": "여자는 왜 “제가 들은 얘기와 다르네요”라고 말하는가?",
               "choices": [
                 "잘 못 들었다.",
                 "마감이 불공정하다고 본다.",
-                "다른 정보를 들었다.",
+                "팀이 더 늦은 기한에 맞춰 준비하고 있었다고 알리려고",
                 "재무팀 involvement를 거부한다."
               ]
             },
-            "explain": "자기는 다른 마감일을 전해 들었다는 뜻이므로 (C)이다. 불공정하다는 불만은 아니다."
+            "explain": "여자는 재무팀이 금요일에 보낼 예정이었다고 말한다. 남자가 목요일로 앞당겨진 마감과 화요일 자료 제출을 알리자 기존 일정과 다르다는 점을 짚는다."
           },
           {
             "type": "next",
@@ -2004,7 +2009,7 @@
           },
           {
             "s": "M",
-            "t": "Look at the crate options. The small ones hold fifteen binders and cost less."
+            "t": "The table lists what each size holds and how much it costs."
           },
           {
             "s": "W",
@@ -2012,15 +2017,15 @@
           },
           {
             "s": "M",
-            "t": "Then the large crates make sense. They hold thirty each and are still stackable."
+            "t": "We have enough shelf space for two filled crates side by side."
           },
           {
             "s": "W",
-            "t": "How many do we need? I want to leave a couple empty for the extra folders."
+            "t": "Can we get two of the same size and one spare for the extra folders?"
           },
           {
             "s": "M",
-            "t": "Two large crates will hold all sixty, and a third gives you space."
+            "t": "Yes. Choose a size from the table that will hold all the binders in the two filled crates."
           },
           {
             "s": "W",
@@ -2033,11 +2038,11 @@
         ],
         "scriptKo": [
           "견본 바인더 60개를 새 보관실로 옮겨야 해요. 어떤 상자를 주문할까요?",
-          "상자 종류를 보세요. 작은 건 15개가 들어가고 가격도 싸요.",
+          "표에 크기별 수용량과 가격이 나와 있어요.",
           "하지만 상자 수를 최소로 하고 싶어요. 선반이 좁아서 쌓고 싶지 않거든요.",
-          "그럼 큰 상자가 낫겠네요. 하나에 30개가 들어가고 쌓을 수도 있어요.",
-          "몇 개가 필요할까요? 여분 서류를 위해 두어 개 비워 두고 싶어요.",
-          "큰 상자 두 개면 60개가 다 들어가고, 세 번째에 여유 공간이 생겨요.",
+          "채운 상자 두 개를 나란히 놓을 공간은 있어요.",
+          "같은 크기로 두 개 사고 추가 파일용으로 빈 상자 하나를 더 살 수 있을까요?",
+          "그럼요. 표에서 두 개에 바인더를 모두 담을 수 있는 크기를 골라요.",
           "세 개 주문할게요. 배송이 이틀 걸리니 목요일에 포장하면 되겠네요.",
           "보관 예산을 확인한 뒤 주문서를 보낼게요."
         ],
@@ -2074,7 +2079,7 @@
         "questions": [
           {
             "type": "graphic",
-            "q": "Look at the graphic. Which crates hold the most binders each?",
+            "q": "Look at the graphic. Which size can hold all the binders in two crates?",
             "choices": [
               "Large",
               "Medium",
@@ -2083,7 +2088,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "시각 자료를 보라. 어떤 상자에 바인더가 가장 많이 들어가는가?",
+              "q": "표를 보시오. 어느 크기의 상자를 쓰면 두 개에 모든 바인더를 담을 수 있는가?",
               "choices": [
                 "큰 상자",
                 "중간 상자",
@@ -2091,7 +2096,7 @@
                 "모두 같다"
               ]
             },
-            "explain": "표에서 큰 상자가 30개로 가장 많이 들어간다. Medium은 20개, Small은 15개다."
+            "explain": "두 상자에 60개를 담으려면 한 상자에 30개씩 들어가야 한다. 표에서 대형만 30개를 넣을 수 있다."
           },
           {
             "type": "reason",
@@ -2149,7 +2154,7 @@
           },
           {
             "s": "M",
-            "t": "I'll check the transfer options. The sedan takes four people but only two bags."
+            "t": "The transfer table lists the passenger and luggage limits for each vehicle."
           },
           {
             "s": "W2",
@@ -2157,19 +2162,19 @@
           },
           {
             "s": "M",
-            "t": "That would cost more than the van. The van takes seven passengers and six bags."
+            "t": "Two vehicles would mean two drivers. I would rather keep everyone together."
           },
           {
             "s": "W",
-            "t": "What about the minibus? It has room for everyone if the sessions run late."
+            "t": "Can we take the smallest vehicle with room for all those bags?"
           },
           {
             "s": "W2",
-            "t": "The minibus is for twelve people. We don't need that much space."
+            "t": "Let's check the passenger and luggage columns together."
           },
           {
             "s": "M",
-            "t": "I'll book the van. The price includes a driver and waiting time."
+            "t": "I'll book one that fits. The price includes a driver and waiting time."
           },
           {
             "s": "W",
@@ -2178,12 +2183,12 @@
         ],
         "scriptKo": [
           "워렌데일 컨퍼런스에 네 명이 가는데 짐이 캐리어 여섯 개예요.",
-          "이동 수단 옵션을 확인할게요. 세단은 네 명이 타지만 짐은 두 개밖에 안 돼요.",
+          "이동 옵션 표에 각 차량의 탑승 인원과 짐 제한이 나와 있어요.",
           "세단 두 대로 하면 어떨까요? 7시까지 공항에 도착해야 해요.",
-          "그건 밴보다 비용이 더 들어요. 밴은 승객 일곱 명에 짐 여섯 개가 돼요.",
-          "미니버스는 어떠세요? 행사가 늦게 끝나도 모두 앉을 수 있어요.",
-          "미니버스는 12인승이에요. 그렇게 큰 공간은 필요 없죠.",
-          "밴으로 예약할게요. 가격에 기사와 대기 시간이 포함돼요.",
+          "차가 두 대면 기사도 두 명이 필요해요. 모두 한 차에 타면 좋겠어요.",
+          "그 짐을 모두 실을 수 있는 가장 작은 차를 이용할 수 있을까요?",
+          "탑승 인원과 짐 수량 열을 같이 봐요.",
+          "조건에 맞는 한 대를 예약할게요. 요금에는 기사와 대기 시간이 포함됩니다.",
           "좋아요. 이메일에 픽업 시간을 꼭 확인해 주세요."
         ],
         "graphic": {
@@ -2324,9 +2329,9 @@
         "scriptKo": [
           "브랜웰 계약서가 12쪽인데 내일까지 영문본이 필요해요.",
           "표준 번역은 3일 걸려요. 추가 비용을 내면 급행도 가능해요.",
-          "고객 법무팀에 제출해야 해서 공증이 필요해요. 그건 해 주시나요?",
-          "네, 공증은 번역료에 더해 페이지당 4달러예요.",
-          "급행으로 하면 공증도 내일 준비될까요?",
+          "고객 법무팀에 제출해야 해서 번역 인증이 필요해요. 그건 해 주시나요?",
+          "네, 번역 인증은 번역료에 더해 페이지당 4달러예요.",
+          "급행으로 하면 번역 인증도 내일 준비될까요?",
           "네. 급행 요금에는 법무 편집자의 당일 검토가 포함돼요.",
           "오늘 오후에 파일을 보낼게요. 그러면 저녁에 시작할 수 있겠네요.",
           "작업이 확정되면 청구서를 작성해서 이메일로 보낼게요."
@@ -2419,7 +2424,7 @@
                 "228달러"
               ]
             },
-            "explain": "12쪽에 급행 14달러와 공증 4달러를 더해 216달러다. 168달러는 공증을 빼면 나오는 금액이다."
+            "explain": "12쪽에 급행 번역료 14달러와 번역 인증료 4달러를 각각 적용하면 총 216달러다. 168달러는 번역 인증을 제외한 금액이다."
           }
         ]
       }
@@ -3368,7 +3373,13 @@
                 "강의를 녹화하는 것"
               ]
             },
-            "explain": "네 가지 요금제를 놓고 조건에 맞는 상품을 고르는 회의이므로 (B)이다. 녹화는 선택 조건에 불과하다."
+            "explain": "네 가지 요금제를 놓고 조건에 맞는 상품을 고르는 회의이므로 (B)이다. 녹화는 선택 조건에 불과하다.",
+            "choiceOrder": [
+              0,
+              2,
+              1,
+              3
+            ]
           },
           {
             "type": "graphic",
@@ -3426,7 +3437,7 @@
           },
           {
             "s": "W",
-            "t": "The new system applies only to that lot; the north lot keeps its current arrangement, and no permit is needed there."
+            "t": "The new system applies only to the Elm Street lot. The north lot still uses its own permits."
           },
           {
             "s": "W",
@@ -3442,16 +3453,16 @@
           },
           {
             "s": "W",
-            "t": "Any hangtag left in a car after Monday will be removed by the parking contractor."
+            "t": "Any old Elm Street hangtag left in a car after Monday will be removed by the parking contractor."
           }
         ],
         "scriptKo": [
           "엘름가 주차장을 이용하는 직원 여러분께 안내드립니다. 월요일부터 종이 행택이 번호가 있는 앞유리 주차증으로 바뀝니다.",
-          "새 제도는 이 주차장에만 적용되며, 북쪽 주차장은 기존 방식을 그대로 유지합니다.",
+          "새 제도는 엘름가 주차장에만 적용됩니다. 북쪽 주차장은 기존 전용 주차증을 계속 사용합니다.",
           "일부 팀은 7시 이후에 퇴근하므로 저녁 시간이 포함된 주차증을 신청해야 합니다.",
           "방문객 주차 구역은 손님 전용이며 일반 직원은 사용할 수 없습니다.",
           "주차증은 수요일부터 경비 데스크에서 발급하며 직원 번호가 필요합니다.",
-          "월요일 이후 차량에 남아 있는 행택은 주차 관리 업체가 제거합니다."
+          "월요일 이후 차량에 남아 있는 구형 엘름가 주차 표찰은 주차 관리 업체가 제거합니다."
         ],
         "graphic": {
           "title": "Elm Street Lot Permits",
@@ -3932,10 +3943,10 @@
         "difficulty": 3,
         "q": "The board will review the expansion plan ------- the environmental impact study is completed.",
         "choices": [
-          "although",
+          "despite",
           "once",
           "as though",
-          "now that"
+          "whether"
         ],
         "answer": 1,
         "ko": "이사회는 환경영향 평가가 완료되면 확장 계획을 검토할 것이다.",
@@ -4253,7 +4264,13 @@
               ]
             },
             "explain": "점심실 자체가 닫히므로 그 전에 용기를 가져가라는 안내가 자연스럽다. 냉장고 보관·캐비닛 이동은 폐쇄 기간과 모순되고 청소 일정은 용기와 무관하다.",
-            "answer": 1
+            "answer": 1,
+            "choiceOrder": [
+              0,
+              3,
+              2,
+              1
+            ]
           }
         ]
       },
@@ -4359,7 +4376,13 @@
               ]
             },
             "explain": "남은 원액을 다른 건물로 보낸다는 문맥이므로 '옮겨진'이 맞다. 이식·전송·변형은 물품 이동에 어울리지 않는다.",
-            "answer": 3
+            "answer": 3,
+            "choiceOrder": [
+              0,
+              3,
+              2,
+              1
+            ]
           }
         ]
       },

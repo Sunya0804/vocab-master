@@ -4203,7 +4203,13 @@
               ]
             },
             "explain": "지난해 판에 대한 불만이 이미 있었고 두 권으로 나온 완결된 상태이므로 단순 과거 수동태가 맞다. 진행형은 완결되지 않은 상태를 뜻하고 현재·미래는 지난해 일과 맞지 않는다.",
-            "answer": 0
+            "answer": 0,
+            "choiceOrder": [
+              2,
+              1,
+              0,
+              3
+            ]
           },
           {
             "blank": 4,
@@ -4343,44 +4349,44 @@
         "id": "m-p6-54-04",
         "test": 54,
         "difficulty": 3,
-        "passageType": "webpage",
+        "passageType": "notice",
         "heading": [
-          "Volton Tools — Registering Your Warranty"
+          "Volton Tools — Warranty registration notice"
         ],
         "headingKo": [
-          "볼튼 툴스 — 보증 등록 안내"
+          "볼튼 공구 — 보증 등록 안내"
         ],
         "paragraphs": [
           "Thank you for buying a Volton tool. Warranty coverage begins on the date of purchase and lasts for two years. {1} To register, you will need the serial number and a copy of the receipt.",
           "The serial number is printed on a silver label under the handle. {2} the label is missing, contact the store where you bought the tool rather than filling in the form online.",
           "Online registration takes about five minutes. You will receive a confirmation number, which you should keep with your receipt. Paper forms are also {3}, but they take longer to process.",
-          "{4} A copy of the warranty terms is available on this page for download."
+          "{4} Ask the store for a printed copy of the warranty terms."
         ],
         "paragraphsKo": [
           "볼튼 공구를 구매해 주셔서 감사합니다. 보증 기간은 구매일부터 2년입니다. {1} 등록하려면 일련번호와 영수증 사본이 필요합니다.",
           "일련번호는 손잡이 아래의 은색 라벨에 인쇄되어 있습니다. 라벨이 없는 경우 {2} 온라인 양식을 작성하지 말고 구매한 매장에 문의하십시오.",
           "온라인 등록에는 약 5분이 걸립니다. 확인 번호를 받으면 영수증과 함께 보관하십시오. 서면 양식도 {3}지만 처리에는 시간이 더 걸립니다.",
-          "{4} 보증 약관 사본은 이 페이지에서 내려받을 수 있습니다."
+          "{4} 보증 약관 인쇄본은 구매점에 요청하십시오."
         ],
         "questions": [
           {
             "blank": 1,
             "type": "connector",
             "choices": [
-              "However",
-              "In addition",
-              "Therefore",
-              "For example"
+              "Instead,",
+              "In addition,",
+              "Earlier,",
+              "Otherwise,"
             ],
             "ko": {
               "choices": [
-                "그러나",
-                "추가로",
-                "따라서",
-                "예를 들어"
+                "대신",
+                "또한",
+                "그보다 앞서",
+                "그렇지 않으면"
               ]
             },
-            "explain": "보증 기간 설명에 이어 등록 방법과 필요 서류를 덧붙이므로 In addition이 맞다. 나머지는 대비·결과·예시의 관계를 나타낸다.",
+            "explain": "보증 기간을 알린 뒤 등록 절차에 필요한 서류를 덧붙인다. In addition이 맞다.",
             "answer": 1
           },
           {
@@ -4389,18 +4395,18 @@
             "choices": [
               "If",
               "Unless",
-              "Because",
-              "Although"
+              "During",
+              "Despite"
             ],
             "ko": {
               "choices": [
                 "만약 ~라면",
                 "~하지 않는다면",
-                "~때문에",
-                "~임에도 불구하고"
+                "~하는 동안",
+                "~에도 불구하고"
               ]
             },
-            "explain": "라벨이 없다는 조건에서 매장 문의를 안내하므로 If가 알맞다. Unless를 쓰면 라벨이 있을 때 문의하라는 뜻이 되어 안내가 뒤집힌다.",
+            "explain": "라벨이 없는 경우에만 매장에 연락하라는 조건이므로 If가 맞다.",
             "answer": 0
           },
           {
@@ -4440,7 +4446,7 @@
                 "일련번호는 영수증에 인쇄되어 있습니다."
               ]
             },
-            "explain": "앞에서 등록 절차를 설명했고 뒤에서 약관 사본을 내려받을 수 있다고 했으므로, 등록 기한을 제시하는 문장이 절차와 약관 사이를 자연스럽게 잇는다. 다른 보기들은 연장·양식 배포·번호 위치로 앞의 설명과 겹치거나 어긋난다.",
+            "explain": "등록 방법 뒤에 구매일로부터 30일 이내라는 등록 기한을 알려 준 다음 보증 약관을 받는 방법을 안내한다.",
             "answer": 1
           }
         ]

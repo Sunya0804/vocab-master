@@ -495,7 +495,12 @@
         ],
         "explain": "전제를 바로잡고 실제 위치를 말한 (B)가 정답이에요. (A)는 양식의 유용성, (C)는 드라이브 구조예요.",
         "test": 55,
-        "id": "m-p2-55-12"
+        "id": "m-p2-55-12",
+        "choiceOrder": [
+          0,
+          2,
+          1
+        ]
       },
       {
         "type": "wh",
@@ -1261,7 +1266,13 @@
                 "공급업체에 전화하겠다."
               ]
             },
-            "explain": "롤러에 맞던 옛 필름이 남아 있으므로 그걸 가져와 시험해 보자는 뜻이다. 새 필름 주문을 말하는 게 아니다."
+            "explain": "롤러에 맞던 옛 필름이 남아 있으므로 그걸 가져와 시험해 보자는 뜻이다. 새 필름 주문을 말하는 게 아니다.",
+            "choiceOrder": [
+              2,
+              1,
+              0,
+              3
+            ]
           },
           {
             "type": "next",
@@ -3380,7 +3391,7 @@
         "script": [
           {
             "s": "M",
-            "t": "We need to schedule the weekly delivery for the three new shops."
+            "t": "We need to schedule the weekly delivery run for five shops."
           },
           {
             "s": "M",
@@ -3396,7 +3407,7 @@
           },
           {
             "s": "M",
-            "t": "The cheapest window is too early for us, and the one with the most stops costs too much."
+            "t": "The morning window is too early, and the one with the most stops costs too much."
           },
           {
             "s": "M",
@@ -3408,11 +3419,11 @@
           }
         ],
         "scriptKo": [
-          "새로 문을 연 세 매장의 주간 배송 일정을 정해야 합니다.",
+          "매장 다섯 곳에 갈 주간 배송 일정을 정해야 합니다.",
           "매장이 오전에 문을 닫기 때문에 기사는 정오 전에 올 수 없습니다.",
           "재무팀은 비용을 60달러 미만으로 유지하길 원하지만 한 번에 다섯 곳 이상 들러야 합니다.",
           "화면에 각 시간대의 요금과 허용되는 방문 횟수가 나와 있습니다.",
-          "가장 싼 시간대는 너무 이르고, 방문 횟수가 가장 많은 시간대는 비용이 너무 많이 듭니다.",
+          "오전 시간대는 너무 이르고 방문 가능 지점이 가장 많은 시간대는 요금이 너무 비쌉니다.",
           "오늘 오후에 선택한 시간대를 운송 회사에 확정하겠습니다.",
           "점심 전까지 공유 문서에 도로명 주소를 적어 주세요."
         ],
@@ -3467,7 +3478,7 @@
                 "저녁"
               ]
             },
-            "explain": "정오 이후에 다섯 곳 이상, 60달러 미만이어야 하므로 오후(8곳, 55달러)가 맞다. 오전은 너무 이르고 저녁은 예산 초과다."
+            "explain": "오후는 정오 이후에 방문할 수 있고 최대 8곳, 55달러다. 오전은 너무 이르고 정오 시간대는 4곳까지만 방문할 수 있으며 저녁은 60달러 예산을 넘는다."
           },
           {
             "type": "reason",
@@ -4127,13 +4138,13 @@
           "제목: 어제의 개점 지연"
         ],
         "paragraphs": [
-          "{1} Our branch opened twenty minutes late on July 6 because the first train was cancelled. We apologize to customers who waited outside the door. Several of them had appointments with our advisers.",
+          "{1} Our branch opened twenty minutes late on July 6. We apologize to customers who waited outside the door. Several of them had appointments with our advisers.",
           "The alarm system had been set incorrectly the night before, so the shutters did not rise on time. They are normally raised at 8:45 A.M. {2} the manager arrived, a technician was already on the phone.",
           "The technician worked from 8:30 to 8:50. He {3} the alarm settings and then called the manager. Customers were admitted as soon as the shutters were raised.",
           "A note about the incident has been {4} to the regional office."
         ],
         "paragraphsKo": [
-          "{1} 우리 지점은 7월 6일 첫 열차가 취소되어 20분 늦게 문을 열었습니다. 문 밖에서 기다린 고객들에게 사과드립니다. 그중 여러 명은 상담 예약이 있었습니다.",
+          "{1} 우리 지점은 7월 6일에 20분 늦게 문을 열었습니다. 밖에서 기다리신 고객들에게 사과드립니다. 그중 여러 분은 상담을 예약하셨습니다.",
           "전날 밤 경보 시스템이 잘못 설정되어 셔터가 제때 올라가지 않았습니다. 평소에는 오전 8시 45분에 셔터가 올라갑니다. 지점장이 도착했을 때 {2} 기술자는 이미 전화 통화 중이었습니다.",
           "기술자는 8시 30분부터 8시 50분까지 일했습니다. 그는 경보 설정을 {3} 다음 지점장에게 전화했습니다. 셔터가 올라가자 고객들이 입장했습니다.",
           "이 일에 관한 보고가 지역 본부에 {4}."
@@ -4156,7 +4167,7 @@
                 "이 메시지는 어제 개점이 늦어진 이유를 설명합니다."
               ]
             },
-            "explain": "뒷문장이 열차 취소로 개점이 늦었다고 설명하므로 지연 이유를 알리는 문장이 먼저 나와야 한다. 조기 폐점·대기 시스템·출근 시간은 이 설명과 맞지 않는다.",
+            "explain": "첫 문단은 개점이 지연됐다고 알리고, 다음 문단은 잘못 설정된 경보 때문에 셔터가 제때 올라가지 않았다고 설명한다. 지연 이유를 소개하는 문장이 알맞다.",
             "answer": 3
           },
           {
@@ -4331,46 +4342,46 @@
         "id": "m-p6-55-04",
         "test": 55,
         "difficulty": 3,
-        "passageType": "letter",
+        "passageType": "memo",
         "heading": [
-          "To: Customer Service, Orvane Glassworks",
-          "From: Heda Vello, Purchasing, Silco Restaurant Group",
+          "To: Purchasing and receiving staff, Silco Restaurant Group",
+          "From: Heda Vello, Purchasing",
           "Date: September 17",
-          "Subject: Damaged shipment of 12 September"
+          "Subject: Glassware damaged in transit"
         ],
         "headingKo": [
-          "수신: 고객 서비스, 오르밴 글라스웍스",
-          "발신: 헤다 벨로, 구매팀, 실코 레스토랑 그룹",
+          "수신: 실코 레스토랑 그룹 구매팀·입고팀",
+          "발신: 구매팀 헤다 벨로",
           "날짜: 9월 17일",
-          "제목: 9월 12일 손상된 배송분"
+          "제목: 운송 중 파손된 유리잔"
         ],
         "paragraphs": [
-          "We received the shipment of drinking glasses on September 12. Two cartons had crushed corners, and six glasses were broken. {1} The remaining glasses were packed well and arrived intact. Most of them were ordered for our new dining room.",
-          "The damage claim form is attached. {2} we have included the photographs and a repair estimate for your review.",
-          "We would like a replacement for the broken items or a credit on our next order. The delivery note {3} the carton count, so we can identify exactly which boxes were affected.",
-          "{4} We look forward to your reply before the next order is placed."
+          "We received a shipment of drinking glasses from Orvane Glassworks on September 12. Two cartons had crushed corners, and six glasses were broken. {1} The remaining glasses were packed well and arrived intact. Most were ordered for the new dining room.",
+          "The damage claim form is attached. {2} we have included photographs of the cartons and a replacement estimate for your review.",
+          "We plan to ask the supplier to replace the broken glasses or apply a credit to our next order. The delivery note still {3} the carton count, so keep it with the claim.",
+          "{4} Please forward the supplier’s reply to Purchasing before the next order is placed."
         ],
         "paragraphsKo": [
-          "9월 12일에 주문한 유리잔을 받았습니다. 상자 두 개의 모서리가 찌그러졌고 유리잔 여섯 개가 깨졌습니다. {1} 나머지 유리잔은 포장이 잘 되어 온전히 도착했습니다. 대부분은 새 식당을 위해 주문한 것이었습니다.",
-          "손상 청구서를 첨부합니다. {2} 검토하실 수 있도록 사진과 수리 견적도 함께 보냅니다.",
-          "깨진 제품의 교체 또는 다음 주문 시 크레딧을 요청드립니다. 배송 명세서에 {3} 상자 수가 적혀 있어 어떤 상자가 문제인지 정확히 알 수 있습니다.",
-          "{4} 다음 주문 전에 회신해 주시기 바랍니다."
+          "9월 12일 오르베인 글라스웍스에서 보낸 유리잔을 받았습니다. 상자 두 개의 모서리가 찌그러졌고 잔 여섯 개가 깨졌습니다. {1} 나머지 잔은 포장이 잘 되어 온전히 도착했습니다. 대부분 새 식당에 쓸 예정이었습니다.",
+          "파손 청구서를 첨부했습니다. {2} 검토할 수 있도록 상자 사진과 교체 견적서도 넣었습니다.",
+          "공급업체에 파손된 잔을 교체해 달라고 하거나 다음 주문 금액에서 차감해 달라고 할 예정입니다. 배송 명세서에 상자 수가 여전히 {3} 있으니 청구서와 함께 보관하십시오.",
+          "{4} 다음 주문을 하기 전에 공급업체의 답변을 구매팀에 전달하십시오."
         ],
         "questions": [
           {
             "blank": 1,
             "type": "connector",
             "choices": [
-              "However",
-              "Therefore",
-              "In addition",
-              "For example"
+              "However,",
+              "Therefore,",
+              "In addition,",
+              "For example,"
             ],
             "ko": {
               "choices": [
-                "그러나",
+                "하지만",
                 "따라서",
-                "추가로",
+                "또한",
                 "예를 들어"
               ]
             },
@@ -4381,60 +4392,60 @@
             "blank": 2,
             "type": "connector",
             "choices": [
-              "However",
+              "Previously,",
               "In contrast,",
               "In addition,",
               "Meanwhile"
             ],
             "ko": {
               "choices": [
-                "그러나",
+                "이전에",
                 "대조적으로",
                 "추가로",
                 "한편"
               ]
             },
-            "explain": "앞에서 언급한 사진 외에 수리 견적도 함께 첨부했으므로 정보를 추가하는 In addition이 적절하다.",
+            "explain": "파손 청구서에 더해 상자 사진과 교체 견적서를 첨부했다는 정보가 이어진다.",
             "answer": 2
           },
           {
             "blank": 3,
             "type": "tense",
             "choices": [
-              "listed",
+              "listing",
               "lists",
-              "has listed",
+              "to list",
               "will list"
             ],
             "ko": {
               "choices": [
-                "적었다",
+                "기재하는 중인",
                 "적혀 있다",
-                "적어 두었다",
+                "기재하기 위해",
                 "적을 것이다"
               ]
             },
-            "explain": "지금도 보관 중인 배송 명세서에 상자 수가 적혀 있어 현재 확인이 가능하다는 뜻이므로 현재형이 맞다. 과거형은 그 내용이 지금도 유효하다는 뒤 문장과 연결되지 않는다.",
+            "explain": "배송 명세서에 상자 수가 지금도 적혀 있다. 단수 주어 the delivery note 뒤에 현재형 동사 lists를 쓴다.",
             "answer": 1
           },
           {
             "blank": 4,
             "type": "sentence",
             "choices": [
-              "Please send a price list for the coming year.",
-              "Please arrange a visit to our restaurant.",
-              "Please replace the entire shipment with a different product.",
-              "Please confirm whether the replacement will ship with our October delivery."
+              "Ask the design team to revise the dining room layout.",
+              "Ask the supplier to send an updated product catalogue.",
+              "Arrange to send back all of the undamaged glasses.",
+              "Ask the supplier whether it can include the replacement glasses with the October delivery."
             ],
             "ko": {
               "choices": [
-                "내년도 가격표를 보내 주십시오.",
-                "저희 레스토랑 방문 일정을 잡아 주십시오.",
-                "전체 배송분을 다른 제품으로 교체해 주십시오.",
-                "교체품이 10월 배송분과 함께 발송되는지 확인해 주십시오."
+                "디자인팀에 식당 배치를 수정해 달라고 하십시오.",
+                "공급업체에 최신 제품 목록을 요청하십시오.",
+                "파손되지 않은 잔도 모두 반송하도록 하십시오.",
+                "공급업체에 10월 배송에 교체용 잔을 함께 보낼 수 있는지 물어보십시오."
               ]
             },
-            "explain": "앞에서 깨진 제품의 교체나 크레딧을 요청했으므로 교체품의 발송 시점을 묻는 문장이 자연스럽게 이어진다. 가격표·방문·전체 교체는 요청 범위와 어긋난다.",
+            "explain": "파손된 잔의 교체 또는 차감을 요청할 계획이다. 직원들이 업체에 교체품 배송 시기를 확인하고 답을 구매팀에 전달하는 흐름이다.",
             "answer": 3
           }
         ]

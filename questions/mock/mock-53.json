@@ -181,7 +181,13 @@
         "explain": "시험관 네 개가 금속 랙에 고정되어 있다. 피펫은 내려져 있고 모든 시험관이 바로 서 있으며, 마개는 아래 쟁반에 놓여 있어 꽂힌 상태가 아니다.",
         "id": "m-p1-53-06",
         "test": 53,
-        "image": "images/mock/m1-53-6.webp"
+        "image": "images/mock/m1-53-6.webp",
+        "choiceOrder": [
+          0,
+          3,
+          2,
+          1
+        ]
       }
     ],
     "2": [
@@ -599,7 +605,12 @@
         ],
         "explain": "가능한 시간을 말하며 사실상 수락한 (A)가 정답이에요. (B)는 지명 상식, (C)는 분량 이야기예요.",
         "test": 53,
-        "id": "m-p2-53-16"
+        "id": "m-p2-53-16",
+        "choiceOrder": [
+          2,
+          1,
+          0
+        ]
       },
       {
         "type": "wh",
@@ -807,7 +818,12 @@
         ],
         "explain": "할인 여부와 조건을 확인한 (C)가 정답이에요. (A)는 도착 시간, (B)는 수용 인원이에요.",
         "test": 53,
-        "id": "m-p2-53-24"
+        "id": "m-p2-53-24",
+        "choiceOrder": [
+          0,
+          2,
+          1
+        ]
       },
       {
         "type": "wh",
@@ -2384,7 +2400,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Three of us want to attend the Kestrel training day. We can only be there on one day."
+            "t": "Three of us want to attend the Kestrel training program. We can only be there on two days."
           },
           {
             "s": "M",
@@ -2412,7 +2428,7 @@
           }
         ],
         "scriptKo": [
-          "세 명이 케스트럴 교육일에 참석하고 싶어요. 하루만 갈 수 있어요.",
+          "저희 셋이 케스트럴 교육에 참석하려고 해요. 이틀만 갈 수 있어요.",
           "강좌는 네 개 모듈로 구성되고 일부는 같은 날 열리므로 미리 정해야 해요.",
           "업무에 필요한 데이터 모듈과 안전 모듈이에요.",
           "그 두 개는 다른 날이고 이틀째에 선택 점심 강연도 있죠.",
@@ -3424,7 +3440,7 @@
           },
           {
             "s": "W",
-            "t": "Another accepts small orders but needs five weeks, which would miss the fair."
+            "t": "Another accepts small orders but needs five weeks, which would miss our delivery deadline."
           },
           {
             "s": "W",
@@ -3440,7 +3456,7 @@
           "주문 수량은 약 60개이고, 지금부터 3주보다 늦게 오는 물품은 너무 늦습니다.",
           "배송 기간과 받는 최소 주문 수량을 기준으로 네 곳을 비교해 봤어요.",
           "가장 빠른 곳은 있지만 우리 주문의 두 배를 요구합니다.",
-          "작은 주문을 받는 곳은 5주가 걸려 박람회를 놓칩니다.",
+          "소량 주문을 받는 다른 업체는 5주가 걸려 납품 기한을 넘깁니다.",
           "결정이 나면 선정된 업체에 서면 견적을 요청하겠습니다.",
           "화면의 수치를 확인하고 의견을 알려 주세요."
         ],
@@ -4611,22 +4627,40 @@
         "setType": "single",
         "passages": [
           {
-            "type": "notice",
+            "type": "text",
             "title": "Cold-store deliveries move to the north dock",
-            "heading": [],
-            "body": [
-              "From October 7, pallets arriving for the cold store at Febmar Foods will be unloaded at the north dock instead of the east dock. The east dock's refrigerated bay is being enlarged, and delivery vehicles can no longer reverse into it while work is under way.",
-              "Drivers should report to the north dock office and ask for the receiving clerk on duty; the old intercom at the east dock will be disconnected on October 3. The north dock has room for two vehicles at a time, so carriers with more than two trailers should book staggered arrival slots. The change affects incoming goods only; outgoing shipments still leave from the south dock."
+            "lines": [
+              {
+                "time": "8:02 A.M.",
+                "name": "Mara Ellis",
+                "t": "From October 7, take incoming cold-store pallets to the north dock at Febmar Foods. The refrigerated bay on the east dock is being enlarged."
+              },
+              {
+                "time": "8:04 A.M.",
+                "name": "Ivo Hahn",
+                "t": "Do drivers still use the east intercom to check in?"
+              },
+              {
+                "time": "8:05 A.M.",
+                "name": "Mara Ellis",
+                "t": "Have them check in with the clerk at the north dock office. The old intercom will be disconnected on October 3."
+              },
+              {
+                "time": "8:07 A.M.",
+                "name": "Ivo Hahn",
+                "t": "I will stagger the trailer arrivals so there are no more than two vehicles at a time. I will leave outbound shipments on the south dock schedule."
+              }
             ]
           }
         ],
         "passagesKo": [
           {
-            "title": "냉장창고 배송 하역장 변경",
-            "heading": [],
-            "body": [
-              "10월 7일부터 페브마 푸드의 냉장창고로 오는 팔레트는 동쪽 하역장이 아닌 북쪽 하역장에서 내립니다. 동쪽 하역장의 냉장 베이를 확장 공사 중이므로 작업이 진행되는 동안 배송 차량이 그곳으로 후진할 수 없습니다.",
-              "운전기사는 북쪽 하역장 사무실에 들러 당직 입고 담당자를 찾아야 합니다. 동쪽 하역장의 기존 인터폰은 10월 3일에 철거됩니다. 북쪽 하역장은 동시에 두 대까지만 검수할 수 있으므로 트레일러가 세 대 이상인 운송업체는 도착 시간을 나눠 예약해야 합니다. 이번 변경은 입고 물품에만 적용되며 출고는 여전히 남쪽 하역장에서 이루어집니다."
+            "title": "냉장창고 입고 장소 변경",
+            "lines": [
+              "10월 7일부터 페브마 푸즈 냉장창고로 들어오는 팔레트는 북쪽 하역장으로 가져오세요. 동쪽 하역장의 냉장 베이를 확장합니다.",
+              "기사들이 도착하면 동쪽 인터폰을 계속 쓰나요?",
+              "북쪽 하역장 사무실에서 담당자에게 도착을 알리도록 하세요. 기존 인터폰은 10월 3일에 연결을 끊습니다.",
+              "차량이 한 번에 두 대를 넘지 않도록 트레일러 도착 시간을 나누겠습니다. 출고는 기존대로 남쪽 하역장 일정에 두겠습니다."
             ]
           }
         ],
@@ -4650,7 +4684,7 @@
                 "운송업체가 더 긴 도착 시간을 요청했기 때문이다."
               ]
             },
-            "explain": "첫 문단에서 동쪽 하역장의 냉장 베이를 확장하므로 공사 기간에 차량이 들어갈 수 없다고 한다. 확장 대상은 동쪽이다."
+            "explain": "마라가 동쪽 하역장의 기존 냉장 베이를 확장하므로 입고를 북쪽 하역장으로 옮긴다고 했다."
           },
           {
             "type": "detail",
@@ -4671,7 +4705,7 @@
                 "아무에게도 말하지 않고 하역한다."
               ]
             },
-            "explain": "둘째 문단에서 북쪽 하역장 사무실에 가서 당직 담당자를 찾으라고 한다. 기존 인터폰은 곧 철거된다."
+            "explain": "마라는 북쪽 하역장 사무실의 담당자에게 도착을 알리라고 했다. 기존 인터폰은 10월 3일에 연결을 끊는다."
           }
         ]
       },
@@ -5035,64 +5069,32 @@
         "setType": "single",
         "passages": [
           {
-            "type": "text",
-            "title": "The new assembly fixture",
-            "lines": [
-              {
-                "time": "1:05 P.M.",
-                "name": "Hana Osei",
-                "t": "The new fixture for the bracket line arrived. It fits station three, but that station is running the Alder order until four."
-              },
-              {
-                "time": "1:07 P.M.",
-                "name": "Teodor Kline",
-                "t": "Station one is free. Can the fixture be moved there for the demonstration?"
-              },
-              {
-                "time": "1:08 P.M.",
-                "name": "Hana Osei",
-                "t": "It's bolted to the bench, and the power socket is on the station-three side. Moving it would take most of the afternoon."
-              },
-              {
-                "time": "1:10 P.M.",
-                "name": "Teodor Kline",
-                "t": "Then let's show the visitors station three after four. They don't need to see it running right now."
-              },
-              {
-                "time": "1:11 P.M.",
-                "name": "Hana Osei",
-                "t": "Good. I'll tell the guide to take them to the packing area first and leave a few minutes for questions."
-              },
-              {
-                "time": "1:12 P.M.",
-                "name": "Teodor Kline",
-                "t": "And I'll ask the operator to keep the Alder parts out of the photograph."
-              },
-              {
-                "time": "1:13 P.M.",
-                "name": "Hana Osei",
-                "t": "The guide is bringing them through at 3:45, so we have fifteen minutes to clear the bench."
-              },
-              {
-                "time": "1:15 P.M.",
-                "name": "Teodor Kline",
-                "t": "I'll put a cover over the fixture until then. The Alder parts can stay in their trays; they won't show in a wide shot."
-              }
+            "type": "email",
+            "title": "Fixture demonstration for visitors",
+            "heading": [
+              "To: Teodor Kline",
+              "From: Hana Osei",
+              "Subject: Station-three demonstration"
+            ],
+            "body": [
+              "The new bracket fixture arrived this morning. It is bolted to the bench at station three and draws power from the socket on that side. Moving it to station one would take most of the afternoon. Station three is running the Alder order until 4 P.M.",
+              "I told the guide to start in the packing area. When I explained why station three was busy, she replied, \"They can see it after the current run.\" I will tell her to lead the group to station three after four and leave time for questions.",
+              "Please ask the operator to move the Alder parts out of the photograph before the group arrives."
             ]
           }
         ],
         "passagesKo": [
           {
-            "title": "새 조립 지그",
-            "lines": [
-              "오후 1시 5분, 하나 오세이: 브래킷 라인용 새 지그가 도착했습니다. 3번 작업대에 맞는데, 그 작업대는 4시까지 알더 주문을 돌리고 있습니다.",
-              "오후 1시 7분, 테오도르 클라인: 1번 작업대는 비어 있습니다. 시연을 위해 지그를 옮길 수 있나요?",
-              "오후 1시 8분, 하나 오세이: 작업대에 볼트로 고정되어 있고 전원 소켓도 3번 쪽에 있습니다. 옮기려면 오후 대부분이 걸립니다.",
-              "오후 1시 10분, 테오도르 클라인: 그럼 4시 이후에 3번 작업대를 보여 주죠. 지금 당장 작동을 볼 필요는 없습니다.",
-              "오후 1시 11분, 하나 오세이: 좋습니다. 안내원에게 먼저 포장 구역을 둘러보게 하고 질문할 시간도 조금 남기겠습니다.",
-              "오후 1시 12분, 테오도르 클라인: 그리고 작업자에게 알더 부품이 사진에 찍히지 않도록 부탁하겠습니다.",
-              "오후 1시 13분, 하나 오세이: 안내원이 3시 45분에 데려옵니다. 작업대를 정리할 시간이 15분 있습니다.",
-              "오후 1시 15분, 테오도르 클라인: 그때까지 지그에 덮개를 씌우겠습니다. 알더 부품은 트레이에 그대로 두어도 넓게 찍으면 보이지 않습니다."
+            "title": "방문객용 고정구 시연",
+            "heading": [
+              "수신: 테오도르 클라인",
+              "발신: 하나 오세이",
+              "제목: 3번 작업대 시연"
+            ],
+            "body": [
+              "새 브래킷 고정구가 오늘 아침에 도착했습니다. 3번 작업대에 볼트로 고정되어 있고 그쪽 콘센트에서 전원을 받습니다. 1번 작업대로 옮기면 오후 대부분이 걸립니다. 3번 작업대는 오후 4시까지 알더 주문을 처리합니다.",
+              "안내 담당자에게 포장 구역부터 안내해 달라고 했습니다. 3번 작업대를 바로 쓸 수 없는 이유를 설명하니 “현재 작업이 끝나면 보여 드리면 되죠”라고 답했습니다. 4시 이후에 방문객을 3번 작업대로 안내하고 질문 시간도 남겨 달라고 하겠습니다.",
+              "일행이 도착하기 전에 알더 부품이 사진에 찍히지 않도록 작업자에게 옮겨 달라고 해 주세요."
             ]
           }
         ],
@@ -5116,7 +5118,7 @@
                 "1번 작업대에 작업대가 없기 때문이다."
               ]
             },
-            "explain": "1시 8분에 볼트로 고정되어 있고 전원 소켓이 3번 쪽에 있다고 한다. 따라서 이동에는 시간이 많이 걸린다."
+            "explain": "첫 문단에 고정구가 3번 작업대에 볼트로 고정되어 있고 바로 옆 콘센트에서 전원을 쓴다고 나온다."
           },
           {
             "type": "detail",
@@ -5141,7 +5143,7 @@
           },
           {
             "type": "intention",
-            "q": "At 1:10 P.M., what does Mr. Kline most likely mean by \"They don't need to see it running right now.\"?",
+            "q": "What does the guide imply by writing, \"They can see it after the current run\"?",
             "choices": [
               "A short delay is acceptable.",
               "The machine should be switched off.",
@@ -5150,7 +5152,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "오후 1시 10분에 클라인 씨가 “지금 당장 작동을 볼 필요는 없습니다”라고 한 말은 무엇을 뜻하는가?",
+              "q": "안내 담당자는 “현재 작업이 끝나면 보여 드리면 되죠”라는 말로 무엇을 암시하는가?",
               "choices": [
                 "조금 늦추어도 괜찮다는 뜻이다.",
                 "기계를 꺼야 한다는 뜻이다.",
@@ -5158,7 +5160,7 @@
                 "작업자가 일을 멈춰야 한다는 뜻이다."
               ]
             },
-            "explain": "바로 앞에서 4시 이후로 미루자고 제안한 말과 이어진다. 시연을 취소하라는 것이 아니라 잠시 미루자는 뜻이다."
+            "explain": "현재 작업이 끝나는 4시까지 기다렸다가 고정구를 보아도 된다는 뜻이다. 안내 담당자는 방문 자체를 취소하자는 말을 하지 않았다."
           }
         ]
       },
@@ -5873,24 +5875,24 @@
           },
           {
             "type": "inference",
-            "q": "When can a staff member open the locker for the tenant?",
+            "q": "Which time works for both the tenant and a staff member using the master key?",
             "choices": [
-              "Wednesday evening",
-              "Before 8 A.M.",
-              "At 8:30 A.M.",
-              "After 6 P.M."
+              "Thursday at 9:30 A.M.",
+              "Thursday at 1 P.M.",
+              "Thursday at 8:30 A.M.",
+              "Wednesday at 7 P.M."
             ],
             "answer": 2,
             "ko": {
-              "q": "직원이 입주 기업을 대신해 사물함을 열 수 있는 때는 언제인가?",
+              "q": "입주자와 마스터키를 쓰는 직원 모두에게 가능한 시각은 언제인가?",
               "choices": [
-                "수요일 저녁",
-                "오전 8시 전",
-                "오전 8시 30분",
-                "오후 6시 이후"
+                "목요일 오전 9시 30분",
+                "목요일 오후 1시",
+                "목요일 오전 8시 30분",
+                "수요일 오후 7시"
               ]
             },
-            "explain": "마스터 키 개방은 근무 시간 중 오전 10시 전에만 가능하므로 8시 30분이 해당한다.",
+            "explain": "직원은 평일 오전 8시부터 10시 전까지 마스터키를 쓸 수 있다. 입주자가 제시한 목요일 오전 8시 30분과 오후 1시 중 앞의 시각만 가능하다.",
             "crossRef": true
           },
           {

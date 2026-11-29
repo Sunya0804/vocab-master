@@ -2008,7 +2008,7 @@
           },
           {
             "s": "W",
-            "t": "The gate is two point seven meters wide, and the cover over the weighbridge is three point six meters high."
+            "t": "The gate is two point seven meters wide, and the cover over the weighbridge is three point seven meters high."
           },
           {
             "s": "M",
@@ -2028,18 +2028,18 @@
           },
           {
             "s": "M",
-            "t": "Good. I'll ask the quarry to load it Friday morning and weigh it before it leaves."
+            "t": "Good. I'll ask the quarry to load it Thursday morning and weigh it before it leaves."
           }
         ],
         "scriptKo": [
           "채석장에서 금요일 전까지 노르베일 야적장으로 자갈 17톤을 옮겨야 해요.",
           "우리 작은 트럭 두 대는 일정이 꽉 찼어요. 야적장 입구 제한은 어떻게 되죠?",
-          "대문 폭이 2.7미터이고, 계근대 위 지붕 높이가 3.6미터예요.",
+          "출입문 폭은 2.7미터이고 계근대 지붕 높이는 3.7미터예요.",
           "그보다 넓거나 높으면 지나갈 수 없겠네요. 아직 쓸 수 있는 트럭은 어느 거죠?",
           "지금 두 대가 주차장에 있는데, 큰 쪽은 폭이 거의 3미터예요.",
           "그럼 대문을 지나기엔 너무 넓겠네요. 다른 차의 폭과 높이는 어떤가요?",
           "표를 보면 두 제한을 모두 통과하고 17톤보다 많이 실을 수 있어요.",
-          "좋아요. 금요일 아침에 채석장에 상차를 요청하고 출발 전에 계근하게 할게요."
+          "좋아요. 목요일 아침에 채석장에서 자갈을 싣고 출발 전에 무게를 재도록 요청할게요."
         ],
         "graphic": {
           "title": "Dump Truck Fleet",
@@ -2048,7 +2048,7 @@
             [
               "Model",
               "Capacity (tons)",
-              "Bed width (m)",
+              "Overall width (m)",
               "Height (m)",
               "In lot"
             ],
@@ -2123,7 +2123,7 @@
                 "사유 도로에 있다."
               ]
             },
-            "explain": "계근대 위 지붕 높이가 3.6미터라고 말하며 높이 제한을 알려 준다. 폐쇄나 사유 도로에 대한 내용은 없다."
+            "explain": "계근대 지붕이 3.7미터라 높이 제한이 있다."
           },
           {
             "type": "graphic",
@@ -2144,7 +2144,7 @@
                 "T-90"
               ]
             },
-            "explain": "17톤을 실으면서 폭 2.7미터, 높이 3.6미터 제한을 넘지 않고 주차장에 있는 차는 T-70뿐이다. T-90은 넓고 높아 통과할 수 없고, T-55는 적재량이 부족하다."
+            "explain": "T-70은 18톤을 실을 수 있고 전체 폭 2.6미터와 높이 3.6미터가 출입 한도 안이다. T-90은 통과할 수 없고 T-55는 적재 한도가 부족하다."
           }
         ]
       },
@@ -3201,7 +3201,7 @@
           },
           {
             "s": "M",
-            "t": "I have to change the plan: \"The van blocks the meter room.\" It is parked right in front of the door."
+            "t": "I would rather keep Thursday. Your van is parked right in front of the meter-room door."
           },
           {
             "s": "M",
@@ -3222,7 +3222,7 @@
         ],
         "scriptKo": [
           "안녕하세요, 코베인 씨. 신드랄 파워의 페리스이에요. 목요일에 작업장에 설치할 스마트 계량기 건으로 전화드렸어요.",
-          "계획을 바꿔야 해요. \"밴이 계량기실을 막고 있어요.\" 문 바로 앞에 주차되어 있거든요.",
+          "가능하면 목요일 일정을 유지하고 싶습니다. 밴이 계량기실 문 바로 앞에 주차돼 있습니다.",
           "계량기실 문은 하역장 쪽으로 열리는데, 밴이 그 자리에 있으면 아무것도 손댈 수가 없어요.",
           "목요일 오전 8시부터 10시까지 그 자리를 비워 달라고 기사분께 말씀해 주시겠어요?",
           "설치에는 40분쯤 걸리고, 그중 10분 정도는 전원이 꺼져요.",
@@ -3232,24 +3232,24 @@
         "questions": [
           {
             "type": "intention",
-            "q": "What does the speaker mean when he says, \"The van blocks the meter room\"?",
+            "q": "Why does the speaker say, \"I would rather keep Thursday\"?",
             "choices": [
               "The meter room is too small",
               "The technician will arrive late",
-              "A parked vehicle prevents access",
+              "To encourage the listener to clear access before rescheduling.",
               "The workshop is closed on Thursday"
             ],
             "answer": 2,
             "ko": {
-              "q": "화자가 \"밴이 계량기실을 막고 있어요\"라고 말할 때 무슨 뜻인가?",
+              "q": "화자는 왜 “가능하면 목요일 일정을 유지하고 싶습니다”라고 말하는가?",
               "choices": [
                 "계량기실이 너무 좁다는 뜻이다",
                 "기사가 늦게 도착한다는 뜻이다",
-                "주차된 차량 때문에 접근할 수 없다는 뜻이다",
+                "일정을 바꾸기 전에 출입 공간을 비워 달라고 요청하려고",
                 "목요일에 작업장이 문을 닫는다는 뜻이다"
               ]
             },
-            "explain": "문이 밖으로 열리는데 밴이 바로 앞에 서 있어 손댈 수 없다는 뒷문장이 근거이므로 (C)이다."
+            "explain": "차량을 옮기면 목요일에 작업할 수 있다. 화자는 토요일로 미루기 전에 출입 공간을 비우는 방법을 제안한다."
           },
           {
             "type": "suggest",
@@ -3323,7 +3323,7 @@
           },
           {
             "s": "W",
-            "t": "I would rather pay more for a supplier who can deliver and commission inside our window."
+            "t": "I would rather pay more for a supplier who can deliver within our window. Our own crew will commission the pump."
           },
           {
             "s": "W",
@@ -3336,7 +3336,7 @@
           "가격에는 노르베일까지의 운송비가 포함되지만 콘크리트 기초 비용은 별도예요.",
           "교체 작업은 4월 6일에 시작되고, 펌프는 그보다 2주 전에 현장에 도착해야 해요.",
           "오늘이 2월 20일이니, 가장 싼 제품은 이미 후보에서 빠져요.",
-          "저는 납기와 시운전을 우리 일정 안에 맞출 수 있다면 돈을 더 내는 편이 나아요.",
+          "기한 내에 납품할 수 있는 업체에 비용을 더 내는 편이 좋겠습니다. 펌프 시운전은 내부 팀이 맡습니다.",
           "투표 전에 보증 조건도 확인해 주세요."
         ],
         "graphic": {
@@ -3437,7 +3437,7 @@
                 "던할 메커니컬"
               ]
             },
-            "explain": "3월 23일까지 도착해야 하는데 3주 납기는 3월 13일 도착이므로 유일하게 일정을 맞추는 (C)이다. 6주 납기는 4월 3일이라 늦다."
+            "explain": "정비 중단일인 4월 6일보다 2주 앞선 3월 23일까지 도착해야 한다. 표에서 3주 납기인 반토라만 이 납품 기한을 맞춘다."
           }
         ]
       },
@@ -3689,7 +3689,13 @@
         ],
         "answer": 1,
         "ko": "새 크레인은 그것이 대체한 모델보다 짐을 더 안전하게 들어 올린다.",
-        "explain": "동사 lifts를 꾸미면서 than과 함께 쓰여야 하므로 부사 safely의 비교급 more safely가 맞다. safe와 safest는 형용사이고, as safe는 than과 호응하지 않는다."
+        "explain": "동사 lifts를 꾸미면서 than과 함께 쓰여야 하므로 부사 safely의 비교급 more safely가 맞다. safe와 safest는 형용사이고, as safe는 than과 호응하지 않는다.",
+        "choiceOrder": [
+          0,
+          2,
+          1,
+          3
+        ]
       },
       {
         "id": "m-p5-21-08",
