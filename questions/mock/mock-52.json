@@ -2027,7 +2027,13 @@
                 "프런트가 카드를 취소했다."
               ]
             },
-            "explain": "측면 출입구는 건물 운영 시간에만 설정돼 있다고 했으므로 (C)이다."
+            "explain": "측면 출입구는 건물 운영 시간에만 설정돼 있다고 했으므로 (C)이다.",
+            "choiceOrder": [
+              0,
+              2,
+              1,
+              3
+            ]
           },
           {
             "type": "intention",
@@ -2381,7 +2387,7 @@
                 "Plus"
               ]
             },
-            "explain": "18명 참여와 녹음이 필요하므로 25명까지 가능하고 녹음이 있는 Plus다. Basic은 인원도 녹음도 부족하다.",
+            "explain": "분기 통화의 18명과 본사 손님 2명을 합하면 20명이다. Plus는 25명까지 참여할 수 있고 통화 녹음도 제공한다.",
             "choiceOrder": [
               0,
               3,
@@ -2419,7 +2425,7 @@
           },
           {
             "s": "W",
-            "t": "Only the larger rooms have both. I'll mark the options that meet both requirements."
+            "t": "Some rooms have both. I'll mark the options that meet both requirements."
           },
           {
             "s": "M",
@@ -2432,7 +2438,7 @@
           "그룹 실습에 테이블이 필요하니까 극장형은 안 돼요.",
           "그럼 교실형 좌석 수가 적힌 방을 봐야 하네요.",
           "발표용 스크린과 화이트보드도 필요한데 모든 방에 있나요?",
-          "큰 방에만 둘 다 있어요. 조건을 모두 만족하는 곳에 표시해 드릴게요.",
+          "두 장비를 모두 갖춘 방도 있어요. 조건에 맞는 방을 표시할게요.",
           "호텔에 회신하기 전에 그 목록을 보내 주세요."
         ],
         "graphic": {
@@ -2485,7 +2491,7 @@
                 "해당하는 곳 없음"
               ]
             },
-            "explain": "교실형 30석에 스크린과 보드까지 있는 곳은 블룸뿐이다. 애스터는 좌석은 되지만 장비가 없다."
+            "explain": "블룸은 교실형 30석과 스크린·화이트보드를 모두 갖췄다. 애스터는 교실형 24석이며 발표 장비도 없다."
           },
           {
             "type": "detail",
@@ -3685,7 +3691,7 @@
                 "던햄"
               ]
             },
-            "explain": "110명 이상 수용에 도보 10분 이내여야 하므로 애스터만 조건에 맞는다. 던햄은 100명으로 부족하고 크레스트는 12분이다."
+            "explain": "애스터는 120명 수용과 역에서 도보 5분이라는 조건을 충족한다. 브라이트미어와 던햄은 좌석이 부족하고 크레스트의 12분 거리는 이전에 거절됐다."
           }
         ]
       }
@@ -3699,7 +3705,7 @@
         "q": "The security office will ------- a temporary badge to each visitor at the front desk.",
         "choices": [
           "screen",
-          "award",
+          "scan",
           "issue",
           "render"
         ],
@@ -3924,12 +3930,12 @@
         "choices": [
           "review",
           "retain",
-          "revise",
+          "recall",
           "revert"
         ],
         "answer": 0,
         "ko": "감독관은 레이저 절단기를 사용하기 전에 각 작업자와 안전 점검표를 검토할 것이다.",
-        "explain": "작업자와 점검표의 항목을 함께 확인하는 동작은 review가 적절하다. 직원마다 점검표를 수정하라는 문맥이 아니다."
+        "explain": "레이저 절단기 사용 전에 작업자와 안전 점검표를 함께 살펴보는 상황이므로 review가 맞다."
       },
       {
         "id": "m-p5-52-16",
@@ -4227,17 +4233,17 @@
             "blank": 2,
             "type": "connector",
             "choices": [
-              "Before",
+              "After",
               "Since",
               "Unless",
-              "While"
+              "Until"
             ],
             "ko": {
               "choices": [
-                "~하기 전에",
+                "~한 뒤에",
                 "~때문에",
                 "~하지 않는다면",
-                "~하는 동안"
+                "~할 때까지"
               ]
             },
             "explain": "직원이 방문 시간에 자리를 비울 수 있으므로 캐비닛을 열어 두라는 안내다. 그 이유를 도입하는 Since가 적절하다.",
@@ -4304,15 +4310,15 @@
         ],
         "paragraphs": [
           "Thank you for the list of people joining us in August. The orientation session on August 12 will include a short introduction round, so we need each person's {1} first name. Please also note anyone who uses a different name at work.",
-          "The invitations were prepared last week, but printing of the name cards has not started. {2} the names can still be corrected until August 9. Please send any changes before that date.",
+          "The invitations were prepared last week, but printing of the name cards has not started. {2} the names can still be corrected through August 9. Please send any changes by that date.",
           "During the introduction round, each newcomer will say where they worked before and one thing they hope to learn. This format {3} well in every session so far.",
-          "{4} The name cards will be placed on the table before the session begins."
+          "{4} Once you approve that proof, we will print the cards and place them on the table before the session."
         ],
         "paragraphsKo": [
           "8월에 합류하는 사람들의 명단을 보내 주셔서 감사합니다. 8월 12일 오리엔테이션에는 짧은 자기소개 시간이 포함되므로, 각 사람의 {1} 이름이 필요합니다. 직장에서 다른 이름을 쓰는 사람이 있다면 함께 적어 주십시오.",
-          "초대장은 지난주 준비했지만 명찰 인쇄는 아직 시작되지 않았습니다. {2} 8월 9일까지 이름을 수정할 수 있습니다. 그전에 변경 사항을 보내 주십시오.",
+          "초대장은 지난주 준비했지만 명찰 인쇄는 아직 시작되지 않았습니다. {2} 8월 9일까지 이름을 수정할 수 있습니다. 변경 사항은 그날까지 보내 주십시오.",
           "자기소개 시간에는 신입 직원이 이전 직장과 배우고 싶은 것 한 가지를 말합니다. 이 방식은 지금까지 열린 모든 시간에 {3}.",
-          "{4} 이름 카드는 행사가 시작되기 전에 테이블에 놓일 예정입니다."
+          "{4} 시안을 승인해 주시면 명찰을 인쇄해 오리엔테이션 시작 전에 탁자에 놓아두겠습니다."
         ],
         "questions": [
           {
@@ -4341,8 +4347,8 @@
             "choices": [
               "Consequently,",
               "Instead,",
-              "Likewise",
-              "In return"
+              "Likewise,",
+              "In return,"
             ],
             "ko": {
               "choices": [
@@ -4380,20 +4386,26 @@
             "type": "sentence",
             "choices": [
               "Please book a larger room for the August meeting.",
-              "Please let me know by August 9 if a name should be changed.",
+              "I will send you a name-card proof for approval.",
               "Please ask the newcomers to arrive ten minutes early.",
               "Please send the invitations to the branch managers."
             ],
             "ko": {
               "choices": [
                 "8월 모임을 위해 더 큰 회의실을 예약해 주십시오.",
-                "이름을 바꿔야 한다면 8월 9일까지 알려 주십시오.",
+                "검토 후 승인하실 수 있도록 명찰 시안을 보내 드리겠습니다.",
                 "신입사원들에게 10분 일찍 오도록 안내해 주십시오.",
                 "초대장을 지점장들에게 보내 주십시오."
               ]
             },
-            "explain": "앞에서 8월 9일까지 변경 사항을 달라고 했고 뒤에서 이름 카드를 테이블에 둔다고 했으므로, 그 전에 이름 변경을 알려 달라는 문장이 알맞다. 다른 보기들은 회의실·도착 시간·초대장 발송으로 흐름이 어긋난다.",
-            "answer": 1
+            "explain": "뒤 문장의 that proof는 확인을 요청하겠다는 명찰 시안을 가리킨다. 시안 승인 뒤 명찰을 인쇄해 오리엔테이션에 비치한다.",
+            "answer": 1,
+            "choiceOrder": [
+              0,
+              2,
+              1,
+              3
+            ]
           }
         ]
       },
@@ -4445,17 +4457,17 @@
             "blank": 2,
             "type": "connector",
             "choices": [
-              "For instance",
+              "Earlier,",
               "In addition,",
-              "Otherwise,",
-              "As a result"
+              "Instead,",
+              "In contrast,"
             ],
             "ko": {
               "choices": [
-                "예를 들어",
+                "그보다 앞서",
                 "추가로",
-                "그렇지 않으면",
-                "결과적으로"
+                "대신",
+                "이와 대조적으로"
               ]
             },
             "explain": "독립형 카메라의 반입과 촬영 금지에 더해 휴대전화 설정에 관한 규정을 추가하므로 In addition이 적절하다.",

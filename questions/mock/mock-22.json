@@ -1984,7 +1984,7 @@
           },
           {
             "s": "W",
-            "t": "So we need a hydraulic crew at the Kestria site before then. Blade specialists won't help with this."
+            "t": "So we need a hydraulic crew at the Kestria site no later than Friday morning. Blade specialists cannot help with this."
           },
           {
             "s": "M",
@@ -2013,7 +2013,7 @@
         ],
         "scriptKo": [
           "12번 터빈의 피치 유압 계통이 압력을 잃고 있는데, 점검 기간이 금요일에 끝나요.",
-          "그럼 금요일 전에 케스트리아 현장에 유압 작업반이 필요하겠네요. 블레이드 전문반은 도움이 안 돼요.",
+          "그러면 늦어도 금요일 아침까지 케스트리아 현장에 유압 전문 작업반이 필요하네요. 날개 전문 작업반은 도울 수 없어요.",
           "작업반 가용 명단이 여기 있어요. 세 가지 조건을 모두 맞는 팀을 찾아볼게요.",
           "다른 현장에서 일하는 팀은 이곳으로 와서 하루 만에 끝낼 수 없다는 점을 기억하세요.",
           "맞아요. 이 명단에서 세 조건을 모두 맞는 팀은 하나뿐이에요.",
@@ -2060,7 +2060,7 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What does the woman say about the inspection window?",
+            "q": "What does the man say about the inspection window?",
             "choices": [
               "It opens next month.",
               "It closes on Friday.",
@@ -2069,7 +2069,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "여자는 점검 기간에 대해 무엇이라고 말하는가?",
+              "q": "남자는 점검 기간에 대해 무엇이라고 말하는가?",
               "choices": [
                 "다음 달에 시작된다.",
                 "금요일에 끝난다.",
@@ -2077,7 +2077,7 @@
                 "취소되었다."
               ]
             },
-            "explain": "점검 기간이 금요일에 끝난다고 말한다. 다음 달 시작이나 취소에 대한 내용은 없다."
+            "explain": "남자는 점검 기간이 금요일에 끝난다고 말했다."
           },
           {
             "type": "graphic",
@@ -2098,7 +2098,7 @@
                 "D 작업반"
               ]
             },
-            "explain": "유압 인증이 있고 금요일 전에 케스트리아에서 시작할 수 있는 팀은 D뿐이다. C는 유압 인증이 있지만 수요일까지만 가능하고 다른 현장에 있다."
+            "explain": "D 작업반은 유압 인증이 있으며 케스트리아에서 금요일 아침에 시작할 수 있다. C는 수요일까지만 가능하고 다른 현장에 있다."
           },
           {
             "type": "next",
@@ -2178,7 +2178,7 @@
           "rows": [
             [
               "Size",
-              "Inner diameter (mm)",
+              "Outer diameter (mm)",
               "Max flow (L/min)"
             ],
             [
@@ -2265,7 +2265,7 @@
                 "P-100"
               ]
             },
-            "explain": "분당 300리터 이상이면서 85밀리미터 슬리브를 통과해야 하므로 P-80이 맞다. P-100은 너무 넓고, P-65는 유량이 부족하다."
+            "explain": "P-80의 외경은 80밀리미터여서 85밀리미터 슬리브를 통과하고, 최대 유량은 분당 310리터로 최소 기준 300리터를 넘는다."
           }
         ]
       },
@@ -3283,11 +3283,11 @@
         "script": [
           {
             "s": "W",
-            "t": "We have three contractors interested in maintaining the substations at the Draycott depot, and we need a decision this week."
+            "t": "We have four contractors interested in maintaining the substations at the Draycott depot, and we need a decision this week."
           },
           {
             "s": "W",
-            "t": "All of them are certified for high-voltage work, so that row does not help us choose between them."
+            "t": "All four are certified for high-voltage work, so certification does not distinguish them."
           },
           {
             "s": "W",
@@ -3307,8 +3307,8 @@
           }
         ],
         "scriptKo": [
-          "드레이콧 차고지의 변전소 유지보수를 맡겠다는 업체가 세 곳 있는데, 이번 주에 결정해야 해요.",
-          "세 곳 모두 고전압 작업 인증을 갖고 있어서, 그 항목으로는 선택에 도움이 되지 않아요.",
+          "드레이콧 기지의 변전소 유지보수에 관심을 보인 업체는 네 곳입니다. 이번 주 안에 결정해야 합니다.",
+          "네 업체 모두 고전압 작업 인증을 받았으므로 인증 여부로는 업체를 가를 수 없습니다.",
           "가장 중요한 건 고장 난 설비에 얼마나 빨리 도착하느냐예요. 전력이 끊긴 한 시간마다 고객 손실이 생기니까요.",
           "두 업체가 4시간을 약속하지만, 그중 한 곳은 차고지가 아니라 시내 중심만 담당해요.",
           "나머지 업체들은 지역 전체를 담당하지만 도착까지 6시간이나 8시간이 걸려요.",
@@ -3370,7 +3370,7 @@
                 "전력 공급사"
               ]
             },
-            "explain": "변전소 유지보수를 맡을 업체 세 곳 중에서 고르는 회의이므로 (B)이다."
+            "explain": "변전소 유지보수를 맡을 업체 네 곳 중 한 곳을 고르고 있다."
           },
           {
             "type": "detail",
@@ -3391,7 +3391,7 @@
                 "4시간 응답 시간"
               ]
             },
-            "explain": "세 업체 모두 고전압 작업 인증이 있다고 했으므로 (B)이다. 요금과 응답 시간은 서로 다르다."
+            "explain": "네 업체 모두 고전압 작업 인증이 있다. 요금과 응답 시간은 업체별로 다르다."
           },
           {
             "type": "graphic",
@@ -3739,7 +3739,13 @@
         ],
         "answer": 1,
         "ko": "주민들은 정비로 단수가 시작되기 전에 깨끗한 용기에 물을 저장하라는 안내를 받았다.",
-        "explain": "물을 용기에 담아 두다라는 뜻의 store가 맞다. spend는 시간이나 돈을 쓰다, spill은 쏟다, spread는 펼치다라는 뜻이라 문맥에 맞지 않는다."
+        "explain": "물을 용기에 담아 두다라는 뜻의 store가 맞다. spend는 시간이나 돈을 쓰다, spill은 쏟다, spread는 펼치다라는 뜻이라 문맥에 맞지 않는다.",
+        "choiceOrder": [
+          1,
+          0,
+          2,
+          3
+        ]
       },
       {
         "id": "m-p5-22-13",
@@ -3883,7 +3889,13 @@
         ],
         "answer": 0,
         "ko": "그 지역의 빠른 성장은 전력 수요를 증가시켰다.",
-        "explain": "명사 growth를 꾸미는 형용사 자리이므로 rapid가 맞다. rapidly는 부사이고, rapidity와 rapidness는 명사라 growth를 수식할 수 없다."
+        "explain": "명사 growth를 꾸미는 형용사 자리이므로 rapid가 맞다. rapidly는 부사이고, rapidity와 rapidness는 명사라 growth를 수식할 수 없다.",
+        "choiceOrder": [
+          2,
+          1,
+          0,
+          3
+        ]
       },
       {
         "id": "m-p5-22-22",
@@ -5850,7 +5862,7 @@
           },
           {
             "type": "synonym",
-            "q": "In the letter, the word \"operated\" in paragraph 3 is closest in meaning to",
+            "q": "In the letter, the word \"operated\" in the description of the low-level cut-out is closest in meaning to",
             "choices": [
               "failed",
               "stopped",
@@ -5859,7 +5871,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "편지 셋째 문단에 있는 “operated”와 뜻이 가장 가까운 것은 무엇인가?",
+              "q": "편지에서 저수위 차단기를 설명한 부분의 “operated”와 뜻이 가장 가까운 것은 무엇인가?",
               "choices": [
                 "실패했다",
                 "멈췄다",

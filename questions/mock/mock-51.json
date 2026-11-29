@@ -37,10 +37,10 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "home",
-        "alt": "주방 조리대 앞에 여자 한 명이 서서 오른손에 든 유리 병에서 물을 왼쪽의 얇은 유리잔으로 붓고 있다. 조리대 오른쪽에는 비어 있는 유리잔이 하나 더 놓여 있고, 뒤쪽 가스레인지 위에는 뚜껑이 닫힌 주전자가 있다. 앞치마는 의자 등받이에 걸려 있고, 싱크대는 비어 있다.",
+        "alt": "여자가 조리대 앞에서 손에 든 용기를 기울이고 있다. 조리대 위에는 작은 잔 두 개가 있다.",
         "choices": [
           "She's filling the kettle on the stove.",
-          "She's pouring water into a glass.",
+          "She's tilting a container over the counter.",
           "She's washing the empty glasses.",
           "She's putting on her apron."
         ],
@@ -48,7 +48,7 @@
         "ko": {
           "choices": [
             "여자가 가스레인지 위 주전자에 물을 채우고 있다.",
-            "여자가 유리잔에 물을 붓고 있다.",
+            "여자가 조리대 위에서 용기를 기울이고 있다.",
             "여자가 빈 유리잔을 씻고 있다.",
             "여자가 앞치마를 입는 중이다."
           ]
@@ -58,7 +58,7 @@
           "action",
           "wearing"
         ],
-        "explain": "여자는 병의 물을 유리잔에 붓고 있다. 주전자는 뚜껑이 닫힌 채이고, 싱크대는 비어 있으며 앞치마는 의자에 걸려 있다.",
+        "explain": "여자는 손에 든 용기를 조리대 쪽으로 기울이고 있다. 잔을 씻거나 앞치마를 입는 동작은 보이지 않는다.",
         "id": "m-p1-51-02",
         "test": 51,
         "image": "images/mock/m1-51-2.webp"
@@ -1096,7 +1096,7 @@
           },
           {
             "s": "M",
-            "t": "That's fine. I only need it quiet until nine. After that I'm out all day."
+            "t": "That should be workable. I only need the room quiet through my morning call."
           },
           {
             "s": "W",
@@ -1110,7 +1110,7 @@
           "연결이 더 안정적이길 원하시면 비즈니스 센터에 부스를 예약하실 수 있어요.",
           "감사하지만 객실에서 할게요. 잘 작동하는 휴대용 스피커폰이 있어요.",
           "알겠어요. 한 가지, 8층 객실은 길가 쪽이라 차 소리가 들릴 수도 있어요.",
-          "괜찮아요. 9시까지만 조용하면 돼요. 그 뒤로는 하루 종일 외출이에요.",
+          "그 정도면 괜찮겠어요. 아침 통화가 끝날 때까지만 방이 조용하면 돼요.",
           "예약 메모에 적어 둘게요. 이게 객실 키입니다."
         ],
         "graphic": null,
@@ -1138,24 +1138,24 @@
           },
           {
             "type": "intention",
-            "q": "What does the man mean when he says, \"I only need it quiet until nine\"?",
+            "q": "Why does the man say, \"That should be workable\"?",
             "choices": [
-              "He plans to change rooms at nine.",
-              "He wants housekeeping after nine.",
-              "His call has been moved to nine.",
-              "He will be out of the room for the rest of the day."
+              "To reserve a booth in the business center",
+              "To ask for a different room away from the street",
+              "To explain why he needs to reschedule his call",
+              "To accept the room despite the warning about traffic"
             ],
             "answer": 3,
             "ko": {
-              "q": "남자가 \"I only need it quiet until nine\"라고 말할 때 무슨 뜻인가?",
+              "q": "남자는 왜 “그 정도면 괜찮겠어요”라고 말하는가?",
               "choices": [
-                "9시에 방을 옮길 계획이다.",
-                "9시 이후에 청소를 원한다.",
-                "통화가 9시로 옮겨졌다.",
-                "그 뒤로는 하루 종일 방에 없다."
+                "비즈니스 센터의 부스를 예약하려고",
+                "도로에서 떨어진 다른 객실을 요청하려고",
+                "통화 일정을 바꿔야 하는 이유를 설명하려고",
+                "차 소리가 날 수 있다는 안내를 듣고도 그 객실을 받으려고"
               ]
             },
-            "explain": "9시 이후 하루 종일 외출한다고 덧붙였으므로 그 뒤에는 조용할 필요가 없다는 뜻이다. 통화는 내일 아침 8시로 그대로다."
+            "explain": "남자는 길 쪽 객실에 차 소리가 들릴 수 있다는 안내를 받았다. 아침 고객 통화가 주된 관심사라 그 객실을 받겠다는 뜻이다."
           },
           {
             "type": "detail",
@@ -1163,7 +1163,7 @@
             "choices": [
               "It has no speakerphone.",
               "It is next to the business center.",
-              "It faces a busy street.",
+              "It faces the street, so some traffic may be audible.",
               "It is being cleaned that morning."
             ],
             "answer": 2,
@@ -1172,7 +1172,7 @@
               "choices": [
                 "스피커폰이 없다.",
                 "비즈니스 센터 옆이다.",
-                "번화가 쪽을 향한다.",
+                "길 쪽이라 차 소리가 들릴 수 있다.",
                 "그 아침에 청소 중이다."
               ]
             },
@@ -1735,7 +1735,13 @@
                 "더 일찍 도착한다."
               ]
             },
-            "explain": "비용은 더 들지만 개수를 세기 편하다고 했으므로 (C)이다."
+            "explain": "비용은 더 들지만 개수를 세기 편하다고 했으므로 (C)이다.",
+            "choiceOrder": [
+              0,
+              2,
+              1,
+              3
+            ]
           },
           {
             "type": "next",
@@ -2138,19 +2144,19 @@
           },
           {
             "s": "W",
-            "t": "Next-day morning delivery gets there by nine. It includes a signature."
+            "t": "The other services have different arrival times. Do we need the recipient to sign for it?"
           },
           {
             "s": "M",
-            "t": "That works. How much is it? Budget is tight this month."
+            "t": "Yes. We need the signature for our records and still have to meet the ten o’clock deadline."
           },
           {
             "s": "W",
-            "t": "I have the price list here. There's also an economy option, but it arrives after noon."
+            "t": "The options, arrival times, and signature details are on this list."
           },
           {
             "s": "M",
-            "t": "Then we'll take the morning service. Please book it before the three o'clock pickup."
+            "t": "Please book the service that works before the three o’clock pickup."
           },
           {
             "s": "W",
@@ -2161,10 +2167,10 @@
           "할든 거래의 서명된 계약서가 내일 아침 10시까지 그쪽 사무실에 닿아야 해요.",
           "택배 옵션이 세 가지 있어요. 당일 배송은 오늘 저녁에 도착하지만 5시 이후에는 할든 사무실에 아무도 없대요.",
           "맞아요. 수령인이 5시에 퇴근하니까 저녁 배송은 소용없죠.",
-          "익일 오전 배송은 9시까지 도착하고 서명도 받아요.",
-          "그걸로 되네요. 비용은 얼마나 돼요? 이번 달 예산이 빠듯해서요.",
-          "가격표가 여기 있어요. 이코노미도 있지만 오후가 지나서 도착해요.",
-          "그럼 오전 서비스로 하죠. 3시 수거 전에 예약해 주세요.",
+          "다른 서비스는 도착 시간이 서로 달라요. 받는 분의 서명도 필요할까요?",
+          "네. 기록용으로 서명이 필요하고 10시까지 도착해야 해요.",
+          "이 목록에 서비스, 도착 시간, 서명 여부가 나와 있어요.",
+          "조건에 맞는 서비스를 3시 수거 전에 예약해 주세요.",
           "지금 예약하고 운송장 번호를 보낼게요."
         ],
         "graphic": {
@@ -2238,7 +2244,7 @@
                 "개인 택배"
               ]
             },
-            "explain": "오전 10시 전 도착에 서명이 필요하므로 9시 도착인 익일 오전 배송이다. 이코노미는 오후 도착이라 탈락한다."
+            "explain": "서명을 받고 다음 날 10시까지 도착해야 한다. 표에서 익일 오전 배송은 9시까지 도착하며 수령인 서명을 받는다."
           },
           {
             "type": "next",
@@ -2283,11 +2289,11 @@
           },
           {
             "s": "M",
-            "t": "Menu A is the only one we can serve to the whole group without substitutions."
+            "t": "The menu sheet lists the main course for each option. We can serve the same menu to everyone only if the main course suits all the guests."
           },
           {
             "s": "W",
-            "t": "But the client's director asked for a meat option. Could we order Menu C for him separately?"
+            "t": "The client's director did ask for meat. Could we order a roast-beef plate just for him?"
           },
           {
             "s": "M",
@@ -2299,18 +2305,18 @@
           },
           {
             "s": "M",
-            "t": "It's on this sheet. I'll circle the two menus you've chosen."
+            "t": "The prices are on this sheet too. I'll mark the main meal and the separate plate."
           }
         ],
         "scriptKo": [
           "영업팀 시상식 만찬을 예약하려고요. 손님은 30명이고 네 명은 고기를 안 먹어요.",
           "정식 메뉴가 세 가지 있어요. B 메뉴에는 생선 요리가 들어가는데 대부분의 그룹이 좋아해요.",
           "생선 알레르기가 있는 손님 두 명은 그걸 못 먹어요.",
-          "A 메뉴가 따로 바꾸지 않고 전체에게 낼 수 있는 유일한 메뉴예요.",
-          "그런데 고객사 이사님이 고기 메뉴를 요청하셨대요. C 메뉴를 따로 주문할 수 있을까요?",
+          "메뉴표에 각 코스의 메인 요리가 나와 있어요. 메인 요리를 모두 드실 수 있어야 똑같은 코스를 내드릴 수 있습니다.",
+          "고객사 이사가 고기 요리를 요청했는데 그분에게만 로스트비프 한 접시를 따로 주문할 수 있을까요?",
           "네, 이틀 전까지 알려 주시면 대체 접시 하나는 가능해요.",
           "좋아요. 최종 인원은 월요일에 알려 드릴게요. 1인당 가격도 알려 주실 수 있나요?",
-          "이 표에 나와 있어요. 선택하신 두 메뉴에 동그라미를 쳐 드릴게요."
+          "이 표에 가격도 있습니다. 기본 식사와 별도 접시를 표시해 둘게요."
         ],
         "graphic": {
           "title": "Banquet Menu Options",
@@ -2400,7 +2406,7 @@
                 "정식 메뉴 모두 불가"
               ]
             },
-            "explain": "A 메뉴만 교체 없이 전원에게 낼 수 있다고 했고 표에도 'All guests'로 되어 있다."
+            "explain": "일부 참석자는 육류를 먹지 않고 두 명은 생선 알레르기가 있다. 표에서 생선과 고기 요리를 피할 수 있는 채소 라자냐는 A 메뉴다."
           }
         ]
       }
@@ -3647,7 +3653,13 @@
         ],
         "answer": 1,
         "ko": "호텔 지배인은 예약 초과 불만을 능숙하게 처리한 프런트 직원들에게 감사했다.",
-        "explain": "민감한 고객 불만을 재치 있게 잘 처리했다는 뜻의 tactful이 맞다. tangible은 '만질 수 있는', tedious는 '지루한'이라 어울리지 않는다."
+        "explain": "민감한 고객 불만을 재치 있게 잘 처리했다는 뜻의 tactful이 맞다. tangible은 '만질 수 있는', tedious는 '지루한'이라 어울리지 않는다.",
+        "choiceOrder": [
+          0,
+          3,
+          2,
+          1
+        ]
       },
       {
         "id": "m-p5-51-07",
@@ -3823,7 +3835,13 @@
         ],
         "answer": 0,
         "ko": "새 휴대전화 앱을 사용하면 고객은 매장에 전화하지 않고도 주문 현황을 조회할 수 있다.",
-        "explain": "배송 상태를 확인한다는 뜻의 track이 맞다. transfer는 '옮기다', translate는 '번역하다'로 문맥이 다르다."
+        "explain": "배송 상태를 확인한다는 뜻의 track이 맞다. transfer는 '옮기다', translate는 '번역하다'로 문맥이 다르다.",
+        "choiceOrder": [
+          3,
+          1,
+          2,
+          0
+        ]
       },
       {
         "id": "m-p5-51-18",
@@ -4022,16 +4040,16 @@
         "test": 51,
         "type": "vocab",
         "difficulty": 3,
-        "q": "The consultant’s report was ------- by the board, which said its analysis was unreliable and refused to adopt any of its recommendations.",
+        "q": "The board ------- the consultant's report as unreliable and refused to adopt any of its recommendations.",
         "choices": [
-          "welcomed",
+          "distributed",
           "dismissed",
           "compiled",
-          "summarized"
+          "commissioned"
         ],
         "answer": 1,
-        "ko": "이사회는 분석을 신뢰하기 어렵다며 자문위원의 보고서를 일축했고, 권고 사항을 하나도 채택하지 않았다.",
-        "explain": "이사회는 보고서의 분석을 받아들이지 않았다고 밝혔다. 그 판단을 표현하는 dismissed가 맞다."
+        "ko": "이사회는 자문위원의 보고서를 신뢰할 수 없다고 일축했고, 권고를 하나도 채택하지 않았다.",
+        "explain": "이사회가 보고서를 신뢰할 수 없다고 판단해 받아들이지 않았으므로 dismissed가 적절하다."
       }
     ],
     "6": [

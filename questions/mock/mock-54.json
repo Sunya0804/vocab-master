@@ -4135,13 +4135,13 @@
         "paragraphs": [
           "Thank you for sending the final figures for the annual report. The design file is ready, and we plan to send it to the printer on Friday. {1}, please confirm that the cover page uses the new company address.",
           "The printer needs three working days once the file is approved. {2} the report must reach shareholders by April 2 and a standard order would be too late, we must ask for a rush job.",
-          "Last year's edition drew complaints from readers. The report {3} in two volumes. This year we will keep it to one volume with a shorter appendix.",
+          "After last year's edition was mailed to shareholders, readers complained about having to consult more than one volume. The report {3} in two volumes. This year we will keep it to one volume with a shorter appendix.",
           "{4} A digital copy will be posted on the company website the same day."
         ],
         "paragraphsKo": [
           "연간 보고서의 최종 수치를 보내 주셔서 감사합니다. 디자인 파일은 준비되었고, 금요일에 인쇄소로 보낼 예정입니다. {1}, 표지에 새로운 회사 주소가 들어갔는지 확인해 주십시오.",
           "파일 승인 후 인쇄에는 영업일로 사흘이 필요합니다. 보고서가 4월 2일까지 주주에게 도착해야 하는데 일반 접수로는 늦기 {2} 긴급 인쇄를 요청해야 합니다.",
-          "지난해 판은 독자들의 불만을 낳았습니다. 보고서는 {3} 두 권으로 나왔습니다. 올해는 부록을 줄여 한 권으로 만들 예정입니다.",
+          "지난해 판을 주주들에게 발송한 뒤 여러 권을 함께 봐야 해서 불편하다는 의견이 들어왔습니다. 보고서는 두 권으로 {3}. 올해는 부록을 줄여 한 권으로 만들 예정입니다.",
           "{4} 같은 날 전자 사본이 회사 웹사이트에 게시될 예정입니다."
         ],
         "questions": [
@@ -4190,20 +4190,26 @@
             "type": "tense",
             "choices": [
               "was published",
-              "was being published",
+              "had yet to be published",
               "is published",
               "will be published"
             ],
             "ko": {
               "choices": [
-                "출판되었다",
-                "출판되고 있는 중이었다",
-                "출판된다",
-                "출판될 것이다"
+                "출간되었습니다",
+                "아직 출간되지 않은 상태였습니다",
+                "출간됩니다",
+                "출간될 예정입니다"
               ]
             },
-            "explain": "지난해 판에 대한 불만이 이미 있었고 두 권으로 나온 완결된 상태이므로 단순 과거 수동태가 맞다. 진행형은 완결되지 않은 상태를 뜻하고 현재·미래는 지난해 일과 맞지 않는다.",
-            "answer": 0
+            "explain": "이미 출간된 지난해 판에 독자들의 불만이 있었다. 그 판의 발행을 서술하므로 단순 과거 수동태 was published가 맞다. had yet to be published는 그때 아직 출간되지 않았다는 뜻이다.",
+            "answer": 0,
+            "choiceOrder": [
+              2,
+              1,
+              0,
+              3
+            ]
           },
           {
             "blank": 4,
@@ -4343,44 +4349,44 @@
         "id": "m-p6-54-04",
         "test": 54,
         "difficulty": 3,
-        "passageType": "webpage",
+        "passageType": "notice",
         "heading": [
-          "Volton Tools — Registering Your Warranty"
+          "Volton Tools — Warranty registration notice"
         ],
         "headingKo": [
-          "볼튼 툴스 — 보증 등록 안내"
+          "볼튼 공구 — 보증 등록 안내"
         ],
         "paragraphs": [
-          "Thank you for buying a Volton tool. Warranty coverage begins on the date of purchase and lasts for two years. {1} To register, you will need the serial number and a copy of the receipt.",
+          "Thank you for buying a Volton tool. Warranty coverage begins on the date of purchase and lasts for two years. {1} you can register your tool online. To register, you will need the serial number and a copy of the receipt.",
           "The serial number is printed on a silver label under the handle. {2} the label is missing, contact the store where you bought the tool rather than filling in the form online.",
           "Online registration takes about five minutes. You will receive a confirmation number, which you should keep with your receipt. Paper forms are also {3}, but they take longer to process.",
-          "{4} A copy of the warranty terms is available on this page for download."
+          "{4} Keep that deadline in mind if you register by mail. Ask the store for a printed copy of the warranty terms."
         ],
         "paragraphsKo": [
-          "볼튼 공구를 구매해 주셔서 감사합니다. 보증 기간은 구매일부터 2년입니다. {1} 등록하려면 일련번호와 영수증 사본이 필요합니다.",
+          "볼튼 공구를 구매해 주셔서 감사합니다. 보증 기간은 구매일부터 2년입니다. {1} 온라인으로 공구를 등록할 수 있습니다. 등록하려면 일련번호와 영수증 사본이 필요합니다.",
           "일련번호는 손잡이 아래의 은색 라벨에 인쇄되어 있습니다. 라벨이 없는 경우 {2} 온라인 양식을 작성하지 말고 구매한 매장에 문의하십시오.",
           "온라인 등록에는 약 5분이 걸립니다. 확인 번호를 받으면 영수증과 함께 보관하십시오. 서면 양식도 {3}지만 처리에는 시간이 더 걸립니다.",
-          "{4} 보증 약관 사본은 이 페이지에서 내려받을 수 있습니다."
+          "{4} 우편으로 등록하는 경우에도 그 기한을 기억해 주십시오. 보증 약관 인쇄본은 구매점에 요청하십시오."
         ],
         "questions": [
           {
             "blank": 1,
             "type": "connector",
             "choices": [
-              "However",
-              "In addition",
-              "Therefore",
-              "For example"
+              "Instead,",
+              "In addition,",
+              "Earlier,",
+              "Otherwise,"
             ],
             "ko": {
               "choices": [
-                "그러나",
-                "추가로",
-                "따라서",
-                "예를 들어"
+                "대신",
+                "또한",
+                "그보다 앞서",
+                "그렇지 않으면"
               ]
             },
-            "explain": "보증 기간 설명에 이어 등록 방법과 필요 서류를 덧붙이므로 In addition이 맞다. 나머지는 대비·결과·예시의 관계를 나타낸다.",
+            "explain": "보증 기간을 안내한 뒤 온라인으로 등록할 수 있다는 정보를 덧붙인다. 추가를 나타내는 In addition이 맞다.",
             "answer": 1
           },
           {
@@ -4389,18 +4395,18 @@
             "choices": [
               "If",
               "Unless",
-              "Because",
-              "Although"
+              "During",
+              "Despite"
             ],
             "ko": {
               "choices": [
                 "만약 ~라면",
                 "~하지 않는다면",
-                "~때문에",
-                "~임에도 불구하고"
+                "~하는 동안",
+                "~에도 불구하고"
               ]
             },
-            "explain": "라벨이 없다는 조건에서 매장 문의를 안내하므로 If가 알맞다. Unless를 쓰면 라벨이 있을 때 문의하라는 뜻이 되어 안내가 뒤집힌다.",
+            "explain": "라벨이 없는 경우에만 매장에 연락하라는 조건이므로 If가 맞다.",
             "answer": 0
           },
           {
@@ -4440,7 +4446,7 @@
                 "일련번호는 영수증에 인쇄되어 있습니다."
               ]
             },
-            "explain": "앞에서 등록 절차를 설명했고 뒤에서 약관 사본을 내려받을 수 있다고 했으므로, 등록 기한을 제시하는 문장이 절차와 약관 사이를 자연스럽게 잇는다. 다른 보기들은 연장·양식 배포·번호 위치로 앞의 설명과 겹치거나 어긋난다.",
+            "explain": "뒤 문장의 that deadline이 가리킬 기한을 먼저 제시해야 한다. 구매 후 30일 이내에 등록해야 한다는 보기만 기한을 알려 준다.",
             "answer": 1
           }
         ]
