@@ -97,10 +97,10 @@
         "difficulty": 2,
         "photoType": "group",
         "place": "warehouse",
-        "alt": "선반 앞에 작업자 두 명이 서서 어깨보다 높은 위치에서 상자를 함께 받쳐 들고 있다.",
+        "alt": "두 사람이 선반 양옆에 서 있고 그 사이에 있는 선반 위에 상자 하나가 놓여 있다.",
         "choices": [
           "They're stacking cartons on a pallet.",
-          "Two workers are holding a box above their shoulders.",
+          "A box is resting on a shelf between two people.",
           "The worker on the ladder is folding a carton.",
           "A forklift is being driven down the aisle."
         ],
@@ -108,7 +108,7 @@
         "ko": {
           "choices": [
             "두 사람이 상자를 팔레트에 쌓고 있다.",
-            "두 작업자가 어깨보다 높은 위치에서 상자 하나를 들고 있다.",
+            "두 사람 사이의 선반에 상자 하나가 놓여 있다.",
             "사다리 위의 작업원이 상자를 접고 있다.",
             "지게차가 통로를 따라 운전되고 있다."
           ]
@@ -118,7 +118,7 @@
           "position",
           "absent"
         ],
-        "explain": "선반 앞에서 두 작업자가 상자 하나를 어깨 위 높이로 함께 받쳐 들고 있다.",
+        "explain": "두 사람이 선반 양옆에 서 있다. 그 사이의 선반 위에 상자 하나가 놓여 있다.",
         "id": "m-p1-56-04",
         "test": 56,
         "image": "images/mock/m1-56-4.webp"
@@ -348,7 +348,7 @@
         "choices": [
           "I'm not sure; Nora may have saved it.",
           "Shared drives have limited space.",
-          "I printed it out this morning."
+          "The printing costs went up this month."
         ],
         "answer": 0,
         "ko": {
@@ -356,14 +356,14 @@
           "choices": [
             "잘 모르겠어요, 노라 씨가 저장했을 수도 있어요.",
             "공용 드라이브는 공간이 제한돼 있어요.",
-            "저는 오늘 아침에 출력했어요."
+            "이번 달에 인쇄 비용이 올랐어요."
           ]
         },
         "trap": [
           "related-word",
           "wrong-subject"
         ],
-        "explain": "확신하지 못하면서 가능한 상황을 말한 (A)가 정답이에요. (B)는 드라이브 용량, (C)는 화자가 한 출력이라 드라이브 상태와 달라요.",
+        "explain": "노라 씨가 목록을 저장했을 가능성을 언급한 응답이 적절하다. 인쇄 비용과 드라이브 용량은 수정된 목록이 어디에 있는지 알려 주지 않는다.",
         "test": 56,
         "id": "m-p2-56-07",
         "choiceOrder": [
@@ -1261,19 +1261,19 @@
             "type": "intention",
             "q": "Why does the woman say, \"That's not what I was told\"?",
             "choices": [
-              "She didn't hear him clearly.",
-              "She thinks the deadline is unfair.",
-              "To point out that her team had been working toward a later deadline.",
-              "She refuses to involve the finance team."
+              "To ask the man to repeat the deadline",
+              "To request an extension until Friday",
+              "To point out that her team had been working toward a later deadline",
+              "To refuse to consult the finance team"
             ],
             "answer": 2,
             "ko": {
               "q": "여자는 왜 “제가 들은 얘기와 다르네요”라고 말하는가?",
               "choices": [
-                "잘 못 들었다.",
-                "마감이 불공정하다고 본다.",
-                "팀이 더 늦은 기한에 맞춰 준비하고 있었다고 알리려고",
-                "재무팀 involvement를 거부한다."
+                "남자에게 마감일을 다시 말해 달라고 하려고",
+                "마감일을 금요일까지 연장해 달라고 하려고",
+                "팀이 더 늦은 기한에 맞춰 준비해 왔다고 알리려고",
+                "재무팀에 문의하기를 거부하려고"
               ]
             },
             "explain": "여자는 재무팀이 금요일에 보낼 예정이었다고 말한다. 남자가 목요일로 앞당겨진 마감과 화요일 자료 제출을 알리자 기존 일정과 다르다는 점을 짚는다."
@@ -2368,7 +2368,7 @@
             "q": "Why do they need express service?",
             "choices": [
               "The file is very long",
-              "The client needs it the next day",
+              "They need an English version by the next day",
               "The editor is on holiday",
               "The standard rate is higher"
             ],
@@ -2377,12 +2377,12 @@
               "q": "급행 서비스가 필요한 이유는 무엇인가?",
               "choices": [
                 "파일이 아주 길기 때문이다.",
-                "고객이 다음 날 필요로 하기 때문이다.",
+                "다음 날까지 영문본이 필요하기 때문이다.",
                 "편집자가 휴가 중이기 때문이다.",
                 "표준 요금이 더 비싸기 때문이다."
               ]
             },
-            "explain": "내일까지 영문본이 필요하다고 했으므로 the next day로 바꿔 말한 (B)이다."
+            "explain": "의뢰자는 다음 날까지 영문본이 필요하다고 한다. 표준 번역에는 사흘이 걸리므로 급행이 필요하다."
           },
           {
             "type": "detail",
@@ -4177,13 +4177,13 @@
           "From March 10, the second-floor lunch room will have one shared cooler for all three teams. Each team may keep six labeled containers in it at a time. {1} containers will be moved to the side counter.",
           "The old reserved shelves have been removed. Staff had been mixing up their meals for months. Managers hope the change will end the {2} that grew up around the old shelves.",
           "Please put your name on every container. {3} a container has no name, it will be placed on the side counter until its owner collects it.",
-          "The lunch room will be closed during the week of March 24 for floor work. {4}"
+          "The lunch room will be closed during the week of March 24 for floor work. The contractors need the room completely empty, including the cooler and cabinets, before work starts. {4}"
         ],
         "paragraphsKo": [
           "3월 10일부터 2층 점심실에는 세 팀이 함께 쓰는 냉장고 한 대가 놓입니다. 각 팀은 이름을 적은 용기 여섯 개까지 넣을 수 있습니다. 이름이 없는 {1} 용기는 옆 카운터로 옮겨집니다.",
           "예전에 팀별로 정해 두었던 선반은 없어졌습니다. 직원들이 몇 달 동안 서로의 음식을 헷갈려 왔습니다. 이번 변경으로 그동안 쌓인 {2}이 사라지기를 관리자들은 바랍니다.",
           "모든 용기에 이름을 적어 주십시오. 이름이 없는 {3} 용기는 주인이 찾아갈 때까지 옆 카운터에 놓입니다.",
-          "바닥 공사로 3월 24일이 포함된 주에는 점심실이 닫힙니다. {4}"
+          "바닥 공사로 3월 24일이 포함된 주에는 점심실을 닫습니다. 시공팀은 작업에 앞서 냉장고와 캐비닛을 포함해 점심실 안을 모두 비워 달라고 했습니다. {4}"
         ],
         "questions": [
           {
@@ -4253,17 +4253,17 @@
               "Please leave your containers in the cooler during the closure.",
               "Please collect your containers before that week.",
               "Please add your name to the cleaning schedule.",
-              "Please move your containers to the unlocked cabinet."
+              "Please move your containers to the cabinet in the lunch room."
             ],
             "ko": {
               "choices": [
                 "닫히는 기간 동안 용기를 냉장고에 두십시오.",
                 "그 주가 시작되기 전에 용기를 가져가십시오.",
                 "청소 일정에 이름을 올려 주십시오.",
-                "잠기지 않는 캐비닛으로 용기를 옮기십시오."
+                "용기를 점심실 캐비닛으로 옮겨 주십시오."
               ]
             },
-            "explain": "점심실 자체가 닫히므로 그 전에 용기를 가져가라는 안내가 자연스럽다. 냉장고 보관·캐비닛 이동은 폐쇄 기간과 모순되고 청소 일정은 용기와 무관하다.",
+            "explain": "공사 전에 점심실 냉장고와 캐비닛을 모두 비워야 한다. 용기를 그 안에 남겨 두거나 옮겨 놓을 수 없으므로 공사 주간이 시작되기 전에 가져가야 한다.",
             "answer": 1,
             "choiceOrder": [
               0,

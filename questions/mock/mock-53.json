@@ -157,12 +157,12 @@
         "difficulty": 2,
         "photoType": "object",
         "place": "lab",
-        "alt": "실험실 작업대의 금속 랙에 시험관 네 개가 서로 다른 각도로 고정되어 있다. 오른쪽에는 용액이 든 시험관 하나가 별도의 홀더에 세워져 있고, 랙 아래 쟁반에 여분의 마개 여섯 개가 놓여 있다. 피펫은 작업대 왼쪽 끝에 내려져 있고 사람은 없다.",
+        "alt": "작업대의 랙에 시험관 네 개가 똑바로 세워져 있다. 랙 오른쪽에는 종이 한 장이 놓여 있다.",
         "choices": [
           "The tubes are being filled with a pipette.",
           "One tube is lying on the bench.",
           "The caps have been placed on the tubes.",
-          "Four test tubes are held in a metal rack."
+          "Four test tubes are standing upright in a rack."
         ],
         "answer": 3,
         "ko": {
@@ -170,7 +170,7 @@
             "피펫으로 시험관에 액체를 채우고 있는 중이다.",
             "시험관 하나가 작업대에 누워 있다.",
             "시험관에 마개가 꽂혀 있다.",
-            "시험관 네 개가 금속 랙에 고정되어 있다."
+            "시험관 네 개가 랙에 똑바로 세워져 있다."
           ]
         },
         "trap": [
@@ -178,7 +178,7 @@
           "position",
           "being"
         ],
-        "explain": "시험관 네 개가 금속 랙에 고정되어 있다. 피펫은 내려져 있고 모든 시험관이 바로 서 있으며, 마개는 아래 쟁반에 놓여 있어 꽂힌 상태가 아니다.",
+        "explain": "랙에 시험관 네 개가 똑바로 세워져 있고 시험관 입구는 모두 열려 있다.",
         "id": "m-p1-53-06",
         "test": 53,
         "image": "images/mock/m1-53-6.webp",
@@ -3494,7 +3494,7 @@
         "questions": [
           {
             "type": "topic",
-            "q": "What are the speakers choosing?",
+            "q": "What are the meeting participants choosing?",
             "choices": [
               "A trade fair venue",
               "A new product design",
@@ -5078,7 +5078,7 @@
             ],
             "body": [
               "The new bracket fixture arrived this morning. It is bolted to the bench at station three and draws power from the socket on that side. Moving it to station one would take most of the afternoon. Station three is running the Alder order until 4 P.M.",
-              "I told the guide to start in the packing area. When I explained why station three was busy, she replied, \"They can see it after the current run.\" I will tell her to lead the group to station three after four and leave time for questions.",
+              "I told the guide to start in the packing area. When I explained why station three was busy, she said, \"The line can keep running.\" I will tell her to lead the group to station three after four and leave time for questions.",
               "Please ask the operator to move the Alder parts out of the photograph before the group arrives."
             ]
           }
@@ -5093,7 +5093,7 @@
             ],
             "body": [
               "새 브래킷 고정구가 오늘 아침에 도착했습니다. 3번 작업대에 볼트로 고정되어 있고 그쪽 콘센트에서 전원을 받습니다. 1번 작업대로 옮기면 오후 대부분이 걸립니다. 3번 작업대는 오후 4시까지 알더 주문을 처리합니다.",
-              "안내 담당자에게 포장 구역부터 안내해 달라고 했습니다. 3번 작업대를 바로 쓸 수 없는 이유를 설명하니 “현재 작업이 끝나면 보여 드리면 되죠”라고 답했습니다. 4시 이후에 방문객을 3번 작업대로 안내하고 질문 시간도 남겨 달라고 하겠습니다.",
+              "안내 담당자에게 포장 구역부터 안내해 달라고 했습니다. 3번 작업 구역을 바로 쓸 수 없는 이유를 설명하니 “라인은 계속 가동해도 돼요”라고 말했습니다. 4시 이후에 방문객을 3번 작업 구역으로 안내하고 질문 시간도 남겨 달라고 하겠습니다.",
               "일행이 도착하기 전에 알더 부품이 사진에 찍히지 않도록 작업자에게 옮겨 달라고 해 주세요."
             ]
           }
@@ -5115,7 +5115,7 @@
                 "방문객이 이미 도착했기 때문이다.",
                 "작업대에 고정되어 있고 근처 소켓을 쓰기 때문이다.",
                 "알더 주문이 취소되었기 때문이다.",
-                "1번 작업대에 작업대가 없기 때문이다."
+                "1번 작업 구역에 작업대가 없기 때문이다."
               ]
             },
             "explain": "첫 문단에 고정구가 3번 작업대에 볼트로 고정되어 있고 바로 옆 콘센트에서 전원을 쓴다고 나온다."
@@ -5143,24 +5143,24 @@
           },
           {
             "type": "intention",
-            "q": "What does the guide imply by writing, \"They can see it after the current run\"?",
+            "q": "What does the guide imply by saying, \"The line can keep running\"?",
             "choices": [
-              "A short delay is acceptable.",
+              "The group can see the fixture later without interrupting production.",
               "The machine should be switched off.",
               "The visitors have already seen it.",
               "The operator should stop work."
             ],
             "answer": 0,
             "ko": {
-              "q": "안내 담당자는 “현재 작업이 끝나면 보여 드리면 되죠”라는 말로 무엇을 암시하는가?",
+              "q": "안내 담당자는 “라인은 계속 가동해도 돼요”라는 말로 무엇을 암시하는가?",
               "choices": [
-                "조금 늦추어도 괜찮다는 뜻이다.",
+                "방문객은 생산을 중단시키지 않고 나중에 고정구를 볼 수 있다.",
                 "기계를 꺼야 한다는 뜻이다.",
                 "방문객이 이미 봤다는 뜻이다.",
                 "작업자가 일을 멈춰야 한다는 뜻이다."
               ]
             },
-            "explain": "현재 작업이 끝나는 4시까지 기다렸다가 고정구를 보아도 된다는 뜻이다. 안내 담당자는 방문 자체를 취소하자는 말을 하지 않았다."
+            "explain": "3번 작업 구역에서 오후 4시까지 알더 주문을 처리한다. 안내 담당자는 포장 구역을 먼저 둘러본 뒤 4시 이후에 고정구를 보면 생산을 중단할 필요가 없다고 본다."
           }
         ]
       },
@@ -5802,7 +5802,7 @@
             "body": [
               "안녕하세요.",
               "택배 기사가 수요일 저녁에 소화물을 사물함에 넣었는데 개방 코드가 담긴 이메일이 오지 않았습니다. 터치 화면에는 사물함 번호만 나왔고 어느 칸인지는 적히지 않았습니다. 기사는 상자가 들기 불편해서 가장 큰 칸을 사용했다고 합니다. 목요일 오전 8시 30분 또는 오후 1시에 내려갈 수 있지만 오전 8시 전에는 로비에 갈 수 없습니다. 상자에는 금요일 고객 미팅용 견본 파일이 들어 있습니다.",
-              "직원이 대신 열어 주실 수 있는지, 아니면 새 코드를 보내 주실 수 있는지 알려 주시겠습니까? 쓰레기 메일함은 이미 확인했고, 소화물이 관리 사무실로 옮겨지면 쓸모가 없어집니다.",
+              "직원이 대신 열어 주실 수 있는지, 아니면 새 코드를 보내 주실 수 있는지 알려 주시겠습니까? 스팸 메일함은 이미 확인했고, 소화물이 관리 사무실로 옮겨지면 쓸모가 없어집니다.",
               "감사합니다.",
               "콜린 해로우"
             ]
@@ -5909,12 +5909,12 @@
               "q": "해로우는 이미 무엇을 했는가?",
               "choices": [
                 "소화물을 사무실로 옮겼다.",
-                "쓰레기 메일함을 확인했다.",
+                "스팸 메일함을 확인했다.",
                 "택배사에 전화했다.",
                 "사물함 문을 억지로 열었다."
               ]
             },
-            "explain": "이메일에서 쓰레기 메일함을 이미 확인했다고 한다."
+            "explain": "해로우는 개방 코드가 들어 있는 이메일을 찾으려고 스팸 메일함을 이미 확인했다고 말한다."
           }
         ],
         "crossRefValidation": [
