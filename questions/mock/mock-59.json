@@ -1419,7 +1419,7 @@
           },
           {
             "s": "W",
-            "t": "The tenth is better for families. School is still in session then."
+            "t": "The tenth is better for families. School is out that day, so children can come too."
           },
           {
             "s": "M2",
@@ -1448,7 +1448,7 @@
         ],
         "scriptKo": [
           "회사 피크닉 날짜를 정해야 해요. 공원에 예약할 수 있는 날짜가 이틀 있어요.",
-          "10일이 가족들에게 더 나아요. 그때는 아직 학교가 안 끝나거든요.",
+          "가족이 함께 오기에는 10일이 더 좋아요. 그날은 학교가 쉬어서 아이들도 올 수 있어요.",
           "하지만 15일은 월급 날에 가까워서 더 많이 올 것 같아요.",
           "날씨는 어때요? 10일은 비가 온다고 하던데요.",
           "저도 같은 예보를 봤어요. 15일은 맑을 것 같아요.",
@@ -4543,20 +4543,20 @@
             "blank": 4,
             "type": "sentence",
             "choices": [
-              "Technicians will replace any keyboard that stops working.",
+              "Please move all equipment to reception before the technicians arrive.",
               "We can also clean phones and card readers at the same visit.",
               "The office must be closed during the cleaning.",
               "Each employee should bring a keyboard from home."
             ],
             "ko": {
               "choices": [
-                "고장 난 키보드는 기사가 교체해 드립니다.",
+                "기술자가 도착하기 전에 모든 장비를 안내 데스크로 옮겨 주세요.",
                 "같은 방문에서 전화기와 카드 리더기도 청소할 수 있습니다.",
                 "청소하는 동안 사무실은 비워야 합니다.",
                 "직원 각자가 집에서 키보드를 가져와야 합니다."
               ]
             },
-            "explain": "키보드 청소 방문에 전화기와 카드 단말기도 함께 청소할 수 있다는 (B)가 서비스 안내를 확장한다. (A)는 키가 반응하는지 확인한다고 했지 교체를 보장하지 않는다. (C)는 근무 중에 청소한다는 안내와 반대다. (D)는 사무실 장비가 대상이라는 설명과 다르다.",
+            "explain": "키보드 청소 방문에 전화기와 카드 단말기도 함께 청소할 수 있다는 (B)가 서비스 안내를 확장한다. (A)는 장비를 옮기지 않고 책상 옆에서 작업한다는 안내와 어긋난다. (C)는 근무 중에 청소한다는 안내와 반대다. (D)는 사무실 장비가 대상이라는 설명과 다르다.",
             "answer": 1
           }
         ]
@@ -5637,7 +5637,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"One exception to this list of fixed equipment is the microscope, which can be shared among benches.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"One item not on this list is the movable microscope, which can be shared among benches.\"",
             "choices": [
               "[1]",
               "[2]",
