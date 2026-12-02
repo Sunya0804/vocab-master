@@ -16,15 +16,15 @@
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
-| `m-p2-12-02` | medium | 번호를 붙인 이유를 묻는데 B만 `To ...`로 목적을 답한다. A는 날씨, C는 수량이라 번호와 대여 기록을 구분할 필요가 없다. | A를 `To show which size each umbrella is.`(우산별 크기를 표시하려고요), C를 `To indicate where each umbrella should be returned.`(우산별 반납 장소를 표시하려고요)로 바꾼다. 해설에는 번호가 대여 내역과 대응한다고 쓴다. |
-| `m-p2-12-20` | medium | 품목 코드가 필요한 이유를 묻는데 A만 목적형이고 C는 배송 방법이다. | B를 `To look up the carrier's delivery schedule.`(운송사의 배송 일정을 조회하려고요), C를 `To identify the service level the sender selected.`(발송인이 선택한 배송 서비스 등급을 확인하려고요)로 바꾸고, 해설은 코드가 운송편이 아닌 물품 분류를 나타낸다는 내용으로 맞춘다. |
-| `m-p3-12-01` 2번 | high | 해설의 ‘다른 하객’은 결혼식이라는 설정을 단정한다. 대본은 동료의 선물 목록과 `another guest`만 언급한다. | 해설을 ‘다른 손님이 같은 선물을 사지 않도록 목록에 구매 사실을 표시하려 하므로 (B)이다.’로 고친다. |
-| `m-p3-12-02` 3번 | medium | A는 휴대폰 번호에 요금을 매긴다는 보기다. 연락처만 받아 자리를 배정하는 상황에서 대본을 듣기 전에 지우기 쉽다. | A를 `The restaurant will send a second text.`로 바꾸고 ‘식당에서 두 번째 문자 메시지를 보낸다.’로 옮긴다. |
-| `m-p3-12-05` 1번 | high | 대본의 `tags`를 ‘표’라고 옮겨 번호가 붙은 물리적 꼬리표와 도표를 혼동하게 한다. 영어는 묶음에 붙은 식별표가 번호 부분에서 찢어졌다는 상황이다. | 번역을 ‘납품된 묶음에 붙은 꼬리표의 번호를 증명서 번호와 대조하세요.’와 ‘세 번째 꼬리표는 번호 부분이 찢어졌어요.’로 바꾸고 해설에도 ‘꼬리표’를 쓴다. |
-| `m-p5-12-02` | high | `trading symbol`은 거래소에서 종목을 식별하는 기호인데 ‘거래 기호’는 무엇이 바뀌었는지 전달하지 못한다. | ‘홍보팀은 회사가 주식 종목 코드를 바꾼 이유를 설명하는 짧은 성명서를 준비했다.’로 고친다. |
-| `m-p5-12-16` | high | `the consultant’s unsolicited advice`를 ‘자문가가 요청하지 않은 … 조언’으로 옮겨 요청 여부의 주체가 자문가로 바뀐다. | ‘계약 업무가 제품 가격 책정으로 한정되어 있었기 때문에, 고객은 자문가에게 요청하지도 않은 인력 배치 조언을 받고 이의를 제기했다.’로 고친다. |
-| `m-p7-12-08` 2번 | medium | `our office test has left something outside the picture`와 번역 ‘시험에서 그림 밖에 남겨 둔 것이 있네요’는 중요한 요소를 놓쳤다는 뜻을 어색하게 전달한다. | 채팅과 질문 인용을 `Our office test didn't capture the whole picture.`로 통일한다. 채팅 번역은 ‘사무실에서 한 시험만으로는 실제 상황을 다 파악하지 못했네요.’로 고친다. |
-| `m-p7-12-14` 1번 | high | `when the marks first appeared`를 ‘자국이 처음 생긴 시점’으로 옮겨 처음 관찰된 단계와 실제 발생 단계를 구분하는 지문의 취지가 사라진다. | A를 ‘자국이 처음 관찰된 단계를 확인한다’로 옮긴다. |
+| `m-p2-12-02` | medium | 번호를 붙인 이유를 묻는데 B만 `To ...`로 목적을 답한다. A는 날씨, C는 수량이라 번호와 대여 기록을 구분할 필요가 없다. | A를 `To show which size each umbrella is.`(우산별 크기를 표시하려고요), C를 `To indicate where each umbrella should be returned.`(우산별 반납 장소를 표시하려고요)로 바꾼다. 해설에는 번호가 대여 내역과 대응한다고 쓴다.<br>**다르게 반영: 번호로 우산 크기나 반납 장소도 구분할 수 있어, 목적형을 유지하면서 번호를 붙이는 이유가 될 수 없는 보기로 바꿨다.** |
+| `m-p2-12-20` | medium | 품목 코드가 필요한 이유를 묻는데 A만 목적형이고 C는 배송 방법이다. | B를 `To look up the carrier's delivery schedule.`(운송사의 배송 일정을 조회하려고요), C를 `To identify the service level the sender selected.`(발송인이 선택한 배송 서비스 등급을 확인하려고요)로 바꾸고, 해설은 코드가 운송편이 아닌 물품 분류를 나타낸다는 내용으로 맞춘다.<br>**반영** |
+| `m-p3-12-01` 2번 | high | 해설의 ‘다른 하객’은 결혼식이라는 설정을 단정한다. 대본은 동료의 선물 목록과 `another guest`만 언급한다. | 해설을 ‘다른 손님이 같은 선물을 사지 않도록 목록에 구매 사실을 표시하려 하므로 (B)이다.’로 고친다.<br>**반영** |
+| `m-p3-12-02` 3번 | medium | A는 휴대폰 번호에 요금을 매긴다는 보기다. 연락처만 받아 자리를 배정하는 상황에서 대본을 듣기 전에 지우기 쉽다. | A를 `The restaurant will send a second text.`로 바꾸고 ‘식당에서 두 번째 문자 메시지를 보낸다.’로 옮긴다.<br>**반영** |
+| `m-p3-12-05` 1번 | high | 대본의 `tags`를 ‘표’라고 옮겨 번호가 붙은 물리적 꼬리표와 도표를 혼동하게 한다. 영어는 묶음에 붙은 식별표가 번호 부분에서 찢어졌다는 상황이다. | 번역을 ‘납품된 묶음에 붙은 꼬리표의 번호를 증명서 번호와 대조하세요.’와 ‘세 번째 꼬리표는 번호 부분이 찢어졌어요.’로 바꾸고 해설에도 ‘꼬리표’를 쓴다.<br>**반영** |
+| `m-p5-12-02` | high | `trading symbol`은 거래소에서 종목을 식별하는 기호인데 ‘거래 기호’는 무엇이 바뀌었는지 전달하지 못한다. | ‘홍보팀은 회사가 주식 종목 코드를 바꾼 이유를 설명하는 짧은 성명서를 준비했다.’로 고친다.<br>**반영** |
+| `m-p5-12-16` | high | `the consultant’s unsolicited advice`를 ‘자문가가 요청하지 않은 … 조언’으로 옮겨 요청 여부의 주체가 자문가로 바뀐다. | ‘계약 업무가 제품 가격 책정으로 한정되어 있었기 때문에, 고객은 자문가에게 요청하지도 않은 인력 배치 조언을 받고 이의를 제기했다.’로 고친다.<br>**반영** |
+| `m-p7-12-08` 2번 | medium | `our office test has left something outside the picture`와 번역 ‘시험에서 그림 밖에 남겨 둔 것이 있네요’는 중요한 요소를 놓쳤다는 뜻을 어색하게 전달한다. | 채팅과 질문 인용을 `Our office test didn't capture the whole picture.`로 통일한다. 채팅 번역은 ‘사무실에서 한 시험만으로는 실제 상황을 다 파악하지 못했네요.’로 고친다.<br>**반영** |
+| `m-p7-12-14` 1번 | high | `when the marks first appeared`를 ‘자국이 처음 생긴 시점’으로 옮겨 처음 관찰된 단계와 실제 발생 단계를 구분하는 지문의 취지가 사라진다. | A를 ‘자국이 처음 관찰된 단계를 확인한다’로 옮긴다.<br>**반영** |
 | `m-p2-13-06` | medium | 바닥을 덮은 이유를 묻는데 A만 `To ...`로 시작한다. 정원과 목재 원산지는 보호 목적과 경쟁하지 못한다. | B를 `To level the surface before installing new flooring.`(새 바닥재를 깔기 전에 바닥을 평평하게 하려고요), C를 `To keep water off the floor while the ceiling is repaired.`(천장을 수리하는 동안 바닥에 물이 닿지 않게 하려고요)로 바꾼다. 해설은 중장비 이동으로 인한 바닥 손상 방지가 이유라고 설명한다. |
 | `m-p2-13-15` | medium | B와 C는 각각 탄소 중립 보고서와 디자인 개수를 말한다. A만 먹지에서 어떤 면을 위로 두는지를 답하는 형태다. | B를 `The coated side goes against the original.`(코팅된 면이 원본 쪽이에요), C를 `Either side can face the original.`(어느 쪽이 원본을 향해도 돼요)로 바꾼다. 해설에 복사용 종이를 향해야 하는 쪽이 잉크가 묻어 나오는 코팅면이라고 덧붙인다. |
 | `m-p2-13-19` | medium | 층마다 촬영하는 목적을 묻는데 B만 `To ...`로 시작한다. 밖에서 찍은 단체 사진은 복원 상황과 관계가 없어 바로 지울 수 있다. | A를 `To estimate how long the new coat will take to dry.`(새 도막이 마르는 시간을 추정하려고요), C를 `To match each image to the room on the floor plan.`(사진마다 평면도의 해당 방을 기록하려고요)로 바꾼다. |
