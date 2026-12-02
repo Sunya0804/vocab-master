@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "transport",
+    "alt": "수하물 컨베이어 벨트 위에 손잡이를 당겨 올린 여행 가방 하나가 서 있다. 벨트 뒤에 남자가 서 있다.",
+    "choices": [
+      "A suitcase is standing upright on the conveyor belt.",
+      "He's setting his backpack on the belt.",
+      "He's collecting a bag from the carousel.",
+      "He's holding his passport at the counter."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "여행 가방이 컨베이어 벨트 위에 똑바로 서 있다.",
+        "그는 배낭을 벨트 위에 내려놓고 있다.",
+        "그는 수하물 컨베이어에서 가방을 찾고 있다.",
+        "그는 카운터에서 여권을 들고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "association",
+      "action"
+    ],
+    "explain": "(A) ‘standing upright’는 똑바로 세워져 있다는 뜻이다. 여행 가방은 두 바퀴를 밑으로 한 채 벨트에 놓여 있다. (B)의 배낭이나 (D)의 여권은 남자의 손에 없고, (C)와 달리 남자가 가방을 집어 드는 모습도 없다.",
+    "id": "m-p1-62-01",
+    "test": 62,
+    "image": "images/mock/m1-62-1-v2.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "object",
+    "place": "transport",
+    "alt": "수하물 컨베이어 위에 여행 가방 세 개가 손잡이를 위로 향한 채 서 있다.",
+    "choices": [
+      "A traveler is lifting a bag off the belt.",
+      "The carousel is empty.",
+      "The bags are being loaded onto a plane.",
+      "Three suitcases are resting on the carousel."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "여행자가 벨트에서 가방을 들어 내리고 있다.",
+        "수하물 컨베이어가 비어 있다.",
+        "가방들이 비행기에 실리고 있다.",
+        "여행 가방 세 개가 컨베이어 위에 놓여 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "position",
+      "being"
+    ],
+    "explain": "(D) ‘resting on the carousel’은 수하물 컨베이어 위에 놓여 있다는 뜻이다. 벨트 위에는 가방이 세 개 있으므로 비었다는 (B)는 틀리다. (A)처럼 벨트에서 가방을 들어 올리는 승객이 없고 (C)의 비행기 적재 장면도 없다.",
+    "id": "m-p1-62-02",
+    "test": 62,
+    "image": "images/mock/m1-62-2-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "transport",
+    "alt": "바퀴가 달린 수하물 카트 위에 가방 두 개가 놓여 있다. 카트 왼쪽에 남자 한 명이 서 있다.",
+    "choices": [
+      "The travelers are putting on their coats.",
+      "Two suitcases are on a luggage cart.",
+      "The suitcases are being loaded onto the train.",
+      "Both travelers are sitting on a bench."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "여행자들이 외투를 입는 중이다.",
+        "수하물 카트 위에 여행 가방 두 개가 놓여 있다.",
+        "여행 가방들이 기차에 실리고 있다.",
+        "두 여행자가 모두 벤치에 앉아 있다."
+      ]
+    },
+    "trap": [
+      "wearing",
+      "being",
+      "position"
+    ],
+    "explain": "(B) ‘luggage cart’는 수하물 카트다. 손잡이와 바퀴가 달린 카트의 발판 위에 여행 가방 두 개가 서 있으며, (C)처럼 열차에 실리는 중이 아니다. (A)처럼 외투를 입거나 (D)처럼 벤치에 앉은 여행자도 없다.",
+    "id": "m-p1-62-03",
+    "test": 62,
+    "image": "images/mock/m1-62-3-v2.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "single",
+    "place": "transport",
+    "alt": "남자가 진열 선반 옆에서 선반 윗부분으로 한 손을 뻗고 있다. 가운데 선반에는 상자가 놓여 있다.",
+    "choices": [
+      "He's handing a set of keys to a customer.",
+      "He's typing on the computer.",
+      "The map is being unfolded on the counter.",
+      "A man is reaching toward the top of a rack."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "그는 손님에게 열쇠를 건네고 있다.",
+        "그는 컴퓨터로 타이핑하고 있다.",
+        "지도가 카운터 위에서 펼쳐지고 있다.",
+        "남자가 선반의 윗부분으로 손을 뻗고 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "action",
+      "being"
+    ],
+    "explain": "(D) ‘reaching toward’는 무엇을 향해 손을 뻗는다는 뜻이다. 남자의 손은 선반 윗부분을 향한다. (A)의 열쇠를 받는 손님이나 (B)의 컴퓨터, (C)의 펼친 지도는 사진에 보이지 않는다.",
+    "id": "m-p1-62-04",
+    "test": 62,
+    "image": "images/mock/m1-62-4-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "transport",
+    "alt": "여자가 짐칸 문이 열린 버스 옆에 서서 바닥에 세워진 여행 가방의 손잡이에 한 손을 얹고 있다.",
+    "choices": [
+      "She's boarding the bus with a ticket.",
+      "She's putting on a name badge.",
+      "A woman is standing beside the bus with one hand on a suitcase.",
+      "The bus's cargo door is closed."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "그녀는 표를 들고 버스에 타고 있다.",
+        "그녀는 이름표를 다는 중이다.",
+        "여자가 버스 옆에서 여행 가방에 한 손을 얹고 서 있다.",
+        "버스의 짐칸 문이 닫혀 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "wearing",
+      "position"
+    ],
+    "explain": "(C) ‘with one hand on a suitcase’는 한 손을 여행 가방에 얹은 자세다. 여자는 버스 바깥에서 짐칸 옆에 서 있어 (A)의 탑승이나 (B)의 이름표 착용과 다르다. 짐칸 문이 위로 열려 있으므로 닫혔다는 (D)도 틀리다.",
+    "id": "m-p1-62-05",
+    "test": 62,
+    "image": "images/mock/m1-62-5-v2.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "transport",
+    "alt": "둥근 받침이 있는 기둥 다섯 개가 한 줄로 서 있고 오른쪽에 빈 좌석이 있다. 기둥 사이에 벨트는 없다.",
+    "choices": [
+      "All five posts are linked by belts.",
+      "A worker is connecting the posts with a belt.",
+      "Five metal posts are standing in the waiting area.",
+      "Passengers are standing behind the barriers."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "기둥 다섯 개가 모두 벨트로 연결되어 있다.",
+        "작업자가 벨트로 기둥들을 연결하고 있다.",
+        "금속 기둥 다섯 개가 대기 구역에 서 있다.",
+        "승객들이 차단막 뒤에 서 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "being",
+      "absent"
+    ],
+    "explain": "(C) ‘five metal posts’는 금속 기둥 다섯 개다. 둥근 받침이 달린 기둥들이 한 줄로 서 있고 서로 이어진 벨트가 없으므로 (A)는 틀리다. (B)처럼 벨트를 연결하는 직원이나 (D)처럼 뒤에 서 있는 승객도 없다.",
+    "id": "m-p1-62-06",
+    "test": 62,
+    "image": "images/mock/m1-62-6-v2.webp"
+  }
+]
