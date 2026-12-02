@@ -127,10 +127,10 @@
         "difficulty": 2,
         "photoType": "object",
         "place": "outdoor-work",
-        "alt": "흰색 차선 사이를 가로질러 금속 드럼통 세 개가 나란히 세워져 있다.",
+        "alt": "바닥에 그려진 두 흰 선 사이에 금속 드럼통 세 개가 나란히 서 있다.",
         "choices": [
           "The barrels are lying on their sides.",
-          "A lane has been blocked off with drums.",
+          "Three drums are standing side by side between painted lines.",
           "A worker is moving the barriers.",
           "The road is being repaved."
         ],
@@ -138,7 +138,7 @@
         "ko": {
           "choices": [
             "드럼들이 옆으로 누워 있다.",
-            "한 차선이 드럼으로 막혀 있다.",
+            "칠한 선 사이에 드럼통 세 개가 나란히 서 있다.",
             "작업자가 차단 시설을 옮기고 있다.",
             "도로가 다시 포장되고 있다."
           ]
@@ -148,7 +148,7 @@
           "absent",
           "association"
         ],
-        "explain": "(B) 'blocked off with drums'는 ‘드럼통으로 막혀 있다’라는 뜻으로, 드럼통 세 개가 차선 사이를 가로질러 놓여 있어 정답이다. (A)는 통은 똑바로 서 있고, (C)는 장애물을 옮기는 사람이 없으며, (D)는 도로를 다시 포장하는 장비도 없다.",
+        "explain": "사진에서 흰 선 사이에 드럼통 세 개가 똑바로 서서 한 줄을 이루므로 (B)가 맞다. (A) 드럼통 옆면이 바닥에 닿아 있지 않고, (C) 통을 옮기는 작업자도 없다. (D) 포장 공사를 하는 사람이나 장비는 보이지 않는다.",
         "id": "m-p1-22-05",
         "test": 22,
         "image": "images/mock/m1-22-5-v3.webp"
@@ -270,7 +270,7 @@
         "choices": [
           "It's clipped to the visor.",
           "About thirty thousand miles.",
-          "The van is in the shop."
+          "We bought the van in June."
         ],
         "answer": 0,
         "ko": {
@@ -278,14 +278,14 @@
           "choices": [
             "차양에 집게로 걸려 있어요.",
             "3만 마일 정도예요.",
-            "밴은 정비소에 있어요."
+            "그 밴은 6월에 샀어요."
           ]
         },
         "trap": [
           "wh-mismatch",
           "related-word"
         ],
-        "explain": "“It's clipped to the visor”는 주행 거리 기록부가 선바이저에 끼워져 있다는 (A)의 답이다. (B)는 차량의 주행 거리로 볼 수 있는 숫자일 뿐 기록부 위치가 아니다. (C)는 승합차가 정비소에 있다고 말한다.",
+        "explain": "“It's clipped to the visor”는 주행 기록부가 선바이저에 집게로 고정되어 있다는 (A)의 답이다. (B)의 마일 수치는 기록부에 적힐 수 있는 거리이고, (C)는 회사 차량을 구입한 달이다. 두 응답에는 기록부를 찾을 장소가 없다.",
         "test": 22,
         "id": "m-p2-22-04"
       },
@@ -1559,7 +1559,7 @@
           "기사 말로는 트래픽에 한 시간 갇혀 있어서 공장에서 물을 넣었다고 해요.",
           "벽에는 부을 수 없어요. 하중을 받지 않는 곳에 쓸 수 있을까요?",
           "현장 뒤 임시 통로에 기층이 아직 필요한데, 벽 기준까지 맞출 필요는 없어요.",
-          "좋아요. 다만 배송 일지에 반려로 기록하고, 그 차량은 비용을 지불하지 않겠다고 공장에 전해요.",
+          "좋아요. 다만 배송 일지에 반려로 기록하고, 그 차에 실린 콘크리트 대금은 지불하지 않겠다고 공장에 전해요.",
           "그렇게 하고 2시까지 대체 차량을 보내 달라고 할게요."
         ],
         "graphic": null,
@@ -2018,7 +2018,7 @@
           "다른 현장에서 일하는 팀은 이곳으로 와서 하루 만에 끝낼 수 없다는 점을 기억하세요.",
           "맞아요. 이 명단에서 세 조건을 모두 맞는 팀은 하나뿐이에요.",
           "그럼 그 팀 조정자에게 전화해서 금요일 아침에 시작할 수 있는지 확인해요.",
-          "지금 할게요. 작업반이 올 때까지 12번 터빈을 세워 둘까요?",
+          "지금 할게요. 작업반이 올 때까지 12번 터빈을 정지 상태로 둘까요?",
           "네, 그리고 현장 지도에 표시해서 운영자가 다시 켜지 않게 해요."
         ],
         "graphic": {
@@ -2512,24 +2512,24 @@
           },
           {
             "type": "detail",
-            "q": "Which of these is not affected by the new rule?",
+            "q": "Which parcels does the speaker say can still be delivered as before?",
             "choices": [
               "Business parcels",
-              "Personal letters",
-              "Online shopping orders",
-              "Parcel pickup hours"
+              "Staff members' personal parcels",
+              "Online orders placed by staff",
+              "Parcels with no staff number on the label"
             ],
             "answer": 0,
             "ko": {
-              "q": "새 규칙의 영향을 받지 않는 것은 무엇인가?",
+              "q": "화자는 어떤 소포를 기존과 같은 방식으로 계속 배달할 수 있다고 말하는가?",
               "choices": [
                 "업무용 소포",
-                "개인 편지",
-                "온라인 쇼핑 주문",
-                "소포 수령 시간"
+                "직원 개인 소포",
+                "직원이 온라인으로 주문한 소포",
+                "라벨에 사번이 없는 소포"
               ]
             },
-            "explain": "“The change does not affect business parcels”라고 명시해 (A)의 업무용 택배는 계속 하역장으로 들어온다. (B) 개인 편지를 예외로 둔다는 말은 없다. (C)의 온라인 주문은 새 창구를 이용하고, (D) 창구 접수 시간도 11시부터 2시로 지정됐다."
+            "explain": "“The change does not affect business parcels”에 따라 (A) 업무용 소포는 계속 하역장으로 배달된다. (B) 개인 소포와 (C) 직원이 온라인으로 주문한 소포는 방문객 출입구 옆 창구를 쓴다. (D) 사번 정보가 빠진 소포는 금요일까지 정문에 보관한다."
           }
         ]
       },
@@ -2928,7 +2928,7 @@
               "choices": [
                 "현장에 묻힌다",
                 "분리해 판매한다",
-                "두 번 더 태운다",
+                "다시 한 번 태운다",
                 "노르베일로 보낸다"
               ]
             },
@@ -3440,7 +3440,7 @@
           },
           {
             "s": "M",
-            "t": "Anyone who usually joins at the station should take the earlier bus, which still serves that stop."
+            "t": "Anyone who usually joins at the station should take the ten-fifteen bus, which still serves that stop."
           },
           {
             "s": "M",
@@ -3452,7 +3452,7 @@
           "북쪽 출입구 포장 공사 때문에 세 셔틀 모두 이제 서쪽 주차장에서 출발합니다.",
           "첫차는 10시 15분, 둘째는 10시 45분, 막차는 11시 20분에 출발합니다.",
           "막차는 더 이상 브램웰 기차역에 서지 않고 공장으로 바로 갑니다.",
-          "평소 역에서 타시던 분은 그 정류장에 여전히 서는 앞차를 이용해 주십시오.",
+          "평소 기차역에서 타시던 분은 그 역에 계속 정차하는 10시 15분 차를 이용해 주십시오.",
           "북쪽 출입구는 금요일에 다시 열릴 예정이며, 그때 다시 안내해 드리겠습니다."
         ],
         "graphic": {
@@ -3543,7 +3543,7 @@
                 "A 노선"
               ]
             },
-            "explain": "“the earlier bus, which still serves that stop”에 따라 표에서 철도역 정차가 있는 것은 10시 15분에 떠나는 (D) A 노선이다. (A)는 시장 광장에 정차하고, (B)는 공장으로 직행한다. (C)는 A 노선의 정차 기록과 어긋난다."
+            "explain": "“the ten-fifteen bus, which still serves that stop”에 따라 표에서 철도역 정차가 있는 것은 10시 15분에 떠나는 (D) A 노선이다. (A)는 시장 광장에 정차하고, (B)는 공장으로 직행한다. (C)는 A 노선의 정차 기록과 어긋난다."
           }
         ]
       }
@@ -3557,13 +3557,13 @@
         "q": "------- the favorable weather forecast, the crew postponed the rooftop installation.",
         "choices": [
           "Although",
-          "Because of",
-          "During",
+          "Because",
+          "Whereas",
           "Despite"
         ],
         "answer": 3,
         "ko": "날씨가 좋다는 예보에도 불구하고 작업팀은 옥상 설치 작업을 연기했다.",
-        "explain": "일기예보가 좋았는데도 옥상 설치를 연기했다는 뜻이므로 (D) Despite가 맞다. (A) Although는 주어와 동사를 갖춘 절을 요구한다. (B)는 좋은 예보를 연기의 원인으로 만들고, (C)는 예보를 작업이 일어난 기간으로 해석하게 한다."
+        "explain": "일기예보가 좋았는데도 옥상 설치를 연기했다는 뜻이므로 명사구 앞에서 양보를 나타내는 (D) Despite가 맞다. (A) Although와 (B) Because는 각각 양보와 이유를 나타내는 절을 이끈다. (C) Whereas도 대조할 절이 필요하므로 명사구 the favorable weather forecast 앞에 바로 쓸 수 없다."
       },
       {
         "id": "m-p5-22-02",
@@ -3622,12 +3622,12 @@
         "choices": [
           "I",
           "me",
-          "myself",
+          "my",
           "mine"
         ],
         "answer": 0,
         "ko": "오데트 패로 씨와 내가 함께 변전소를 점검했다.",
-        "explain": "Ms. Odette Farrow와 함께 변전소를 점검한 주어 자리에 (A) I가 맞다. (B) me는 목적격, (C) myself는 재귀나 강조에 쓰인다. (D) mine은 소유 대명사여서 점검을 한 사람을 나타내는 주격을 대신할 수 없다."
+        "explain": "Ms. Odette Farrow와 함께 변전소를 점검한 주어 자리에 (A) I가 맞다. (B) me는 목적격, (C) my는 뒤에 소유 대상을 나타내는 명사가 있어야 한다. (D) mine은 소유 대명사여서 점검을 한 사람을 나타내는 주격을 대신할 수 없다."
       },
       {
         "id": "m-p5-22-06",
@@ -4032,14 +4032,14 @@
         "difficulty": 2,
         "q": "The grid operator keeps a ------- of transformers in case of storm damage.",
         "choices": [
-          "stack",
+          "stall",
           "stock",
           "staff",
           "stake"
         ],
         "answer": 1,
         "ko": "전력망 운영사는 폭풍 피해에 대비해 변압기 재고를 보유하고 있다.",
-        "explain": "폭풍 피해가 생기면 꺼내 쓸 변압기를 비축한다는 뜻으로 (B) a stock of가 맞다. (A) stack은 물건을 포개 쌓은 더미다. (C) staff는 인력, (D) stake는 지분이나 이해관계여서 여분의 설비를 가리키지 않는다."
+        "explain": "폭풍 피해가 생기면 꺼내 쓸 변압기를 비축한다는 뜻으로 (B) a stock of가 맞다. (A) stall은 매대나 칸막이로 나뉜 구획이다. (C) staff는 인력, (D) stake는 지분이나 이해관계여서 여분의 설비를 가리키지 않는다."
       }
     ],
     "6": [
@@ -4845,13 +4845,11 @@
         "passagesKo": [
           {
             "title": "노르베일 산업 단지 소화전 세척",
-            "heading": [
-              "브린들무어 워터 — 배수 운영팀"
-            ],
+            "heading": "브린들무어 워터 — 급수 운영팀",
             "body": [
               "노르베일 산업 단지의 소화전 세척이 8월 3일 오전 6시부터 오후 2시까지 실시됩니다. 작업팀은 파운드리 레인의 단지 입구에서 시작해 간선을 따라 북쪽으로 이동합니다. 세척은 보수 후 수도관에 쌓인 침전물을 제거하지만, 인근 급수관으로 변색된 물이 섞여 들어갈 수 있습니다.",
-              "케스트리아 로드와 파운드리 레인 건물에서는 세척이 끝난 뒤 최대 2시간까지 갈색 물이 나올 수 있습니다. 세탁기나 공정 탱크를 사용하기 전에 냉수를 5분간 틀어 주십시오. 침전물이 보일러에 가라앉아 나중에 필터를 막을 수 있으므로 냉수가 맑아지기 전에는 온수를 쓰지 마십시오.",
-              "오후 4시가 넘어도 변색이 계속되면 배수 운영팀에 연락하십시오. 작업팀이 무상으로 급수 연결부를 세척해 드립니다. 직접 소화전을 열지 마십시오. 압력 변화가 같은 수도관을 쓰는 다른 호실에 영향을 줄 수 있습니다."
+              "케스트리아 로드와 파운드리 레인 건물에서는 세척이 끝난 뒤 최대 2시간까지 갈색 물이 나올 수 있습니다. 세탁기를 쓰거나 공정 탱크에 물을 채우기 전에 냉수를 5분간 틀어 주십시오. 침전물이 보일러에 가라앉아 나중에 필터를 막을 수 있으므로 냉수가 맑아지기 전에는 온수를 쓰지 마십시오.",
+              "오후 4시가 넘어도 변색이 계속되면 급수 문의 전화로 연락하십시오. 작업팀이 무상으로 급수 연결부를 세척해 드립니다. 직접 소화전을 열지 마십시오. 압력 변화가 같은 수도관을 쓰는 다른 호실에 영향을 줄 수 있습니다."
             ]
           }
         ],
@@ -4890,7 +4888,7 @@
             "ko": {
               "q": "세탁기를 사용하기 전에 업체는 무엇을 해야 하는가?",
               "choices": [
-                "배수 운영팀에 전화한다",
+                "급수 문의 전화로 연락한다",
                 "오후 4시까지 기다린다",
                 "냉수를 5분간 튼다",
                 "보일러를 배수한다"
@@ -5047,7 +5045,7 @@
             ],
             "body": [
               "How is concrete charged? Each load is charged by the cubic metre ordered, not by the amount used. A part load returned to the plant is charged in full unless it is refused at the gate because of a fault in our mix.",
-              "What does slump mean? Slump describes how wet the mix is. A higher slump flows more easily but gains strength more slowly. Our standard mix leaves the plant at a slump of 100 millimetres. A site that needs a wetter mix must request it when the order is placed, because water may not be added on site.",
+              "What does slump mean? Slump indicates the consistency of fresh concrete. A higher slump indicates a wetter consistency. Our standard mix leaves the plant at a slump of 100 millimetres. A site that needs a wetter mix must request it when the order is placed, because water may not be added on site.",
               "Is there a minimum order? The smallest load we deliver is one cubic metre. Deliveries travel in 6- or 8-cubic-metre trucks, so a small order may share a vehicle with another customer's load and arrive within a two-hour window rather than at a fixed time.",
               "How much notice is needed? Orders of up to ten cubic metres placed before 2 P.M. can usually be delivered the next working day. Larger orders need two working days."
             ]
@@ -5061,7 +5059,7 @@
             ],
             "body": [
               "콘크리트 요금은 어떻게 부과됩니까? 사용한 양이 아니라 주문한 세제곱미터 기준으로 부과합니다. 공장으로 반송된 부분 하차분은 저희 배합의 결함으로 입구에서 거부된 경우가 아니면 전액 청구됩니다.",
-              "슬럼프란 무엇입니까? 슬럼프는 배합의 물기를 나타냅니다. 슬럼프가 높으면 더 잘 흐르지만 강도가 천천히 올라갑니다. 표준 배합은 공장 출하 시 슬럼프 100밀리미터입니다. 더 묽은 배합이 필요한 현장은 주문할 때 요청해야 하며, 현장에서 물을 추가할 수는 없습니다.",
+              "슬럼프란 무엇입니까? 슬럼프는 굳기 전 콘크리트 반죽의 묽기를 나타내는 지표입니다. 슬럼프가 높으면 반죽이 더 묽다는 뜻입니다. 표준 배합은 공장 출하 시 슬럼프 100밀리미터입니다. 더 묽은 배합이 필요한 현장은 주문할 때 요청해야 하며, 현장에서 물을 추가할 수는 없습니다.",
               "최소 주문량이 있습니까? 최소 배송량은 1세제곱미터입니다. 배송은 6 또는 8세제곱미터 트럭으로 이루어지므로, 소량 주문은 다른 고객의 화물과 같은 차량에 실려 정해진 시간이 아니라 2시간 이내의 시간대에 도착할 수 있습니다.",
               "얼마나 미리 주문해야 합니까? 오후 2시 전에 접수된 10세제곱미터 이하 주문은 보통 다음 근무일에 배송됩니다. 그보다 큰 주문은 근무일 기준 이틀이 필요합니다."
             ]
@@ -5108,7 +5106,7 @@
                 "물량이 더 많다"
               ]
             },
-            "explain": "“Slump describes how wet the mix is”에 이어 수치가 높을수록 잘 흐른다고 하므로 (A) 묽은 배합을 뜻한다. (B) 강도가 더 빨리 생기지 않고 오히려 느리다. (C) 배송 속도나 (D) 주문 부피를 나타내는 지표는 아니다."
+            "explain": "“A higher slump indicates a wetter consistency”에 따라 슬럼프가 높을수록 반죽이 묽다는 (A)가 맞다. (B) 콘크리트 강도는 슬럼프만으로 판단할 수 없다. (C) 배송 속도와 (D) 주문 물량은 굳기 전 반죽의 묽기와 별개의 정보다."
           },
           {
             "type": "detail",
@@ -5352,7 +5350,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That delay proved cheaper than the repainting it prevented.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That ninety-second delay proved cheaper than the repainting it prevented.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5361,7 +5359,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “그 지연은 그것이 막아 준 재도장보다 비용이 적게 들었다.”",
+              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “그 90초의 지연은 덕분에 피할 수 있었던 재도장보다 비용이 적게 들었다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5369,7 +5367,7 @@
                 "[4]"
               ]
             },
-            "explain": "“the extra time was recovered by reducing the number of bodies sent back for repainting”에서 추가 시간의 보상이 확인된 뒤인 (D) [4]가 맞다. (A)와 (B)는 결함과 원인을 설명해 지연 조치가 아직 없다. (C)도 지연 비용과 재도장 감소의 결과가 나오기 전이다."
+            "explain": "삽입문의 “That ninety-second delay”는 차체당 90초가 더 걸린다는 문장에 이어 나온 재도장 감소 결과까지 정리하므로 (D) [4]에 들어간다. (A) [1]과 (B) [2]에서는 아직 감속 조치가 나오기 전이다. (C) [3]까지는 감속 비율만 나오고 그로 인한 90초 지연은 [3] 뒤에서 처음 언급된다."
           }
         ]
       },
@@ -6220,7 +6218,7 @@
               "Industrial Energy Review — February"
             ],
             "body": [
-              "The roof of Kestria Cold Chain's warehouse now carries 900 solar panels, installed by Ombrex Energy last spring. The array was expected to produce 380 megawatt-hours in its first year, about a fifth of the site's demand.",
+              "The roof of Kestria Cold Chain's warehouse now carries 900 solar panels, installed by Ombrex Energy last spring. Ombrex's design report projected first-year output of 380 megawatt-hours, about a fifth of the site's demand.",
               "Because the panels sit flat on a large roof, snow does not slide off them. Output in the coldest weeks is therefore lower than a tilted array would give, and the site relies on the grid for most of its power in January and February.",
               "Ombrex has told the company that the roof structure can take another 120 panels, but no decision has been made. The warehouse's refrigeration load grows every year, and the roof is also used for maintenance access."
             ]
@@ -6265,7 +6263,7 @@
               "산업 에너지 리뷰 — 2월"
             ],
             "body": [
-              "케스트리아 콜드 체인의 창고 지붕에는 지난봄 옴브렉스 에너지가 설치한 태양광 패널 900장이 있습니다. 이 발전 설비는 첫해에 380메가와트시를 생산할 것으로 예상되었고, 이는 이 사업장 수요의 약 5분의 1입니다.",
+              "케스트리아 콜드 체인의 창고 지붕에는 지난봄 옴브렉스 에너지가 설치한 태양광 패널 900장이 있습니다. 옴브렉스의 설계 보고서는 첫해 발전량을 이 사업장 수요의 약 5분의 1인 380메가와트시로 예상했습니다.",
               "패널이 넓은 지붕에 평평하게 놓여 있어 쌓인 눈이 패널에서 미끄러져 떨어지지 않습니다. 그래서 가장 추운 주에는 경사 설치보다 발전량이 적고, 1월과 2월에는 사업장 전력 대부분을 전력망에서 끌어다 씁니다.",
               "옴브렉스는 지붕 구조가 패널 120장을 더 감당할 수 있다고 회사에 알렸지만 아직 결정하지 않았습니다. 창고의 냉장 부하는 해마다 늘고 있고 지붕은 정비 통로로도 쓰입니다."
             ]
