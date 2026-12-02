@@ -26,10 +26,11 @@
         },
         "answer": 2,
         "trap": [
+          "association",
           "action",
           "wearing"
         ],
-        "explain": "오른손은 작업대에 있는 기계의 손잡이에 닿아 있다. 천은 작업대 위에 놓였고 앞치마는 입은 상태다.",
+        "explain": "(C) 오른손은 작업대에 있는 기계의 손잡이에 닿아 있다. 천은 작업대 위에 놓였고 앞치마는 입은 상태다.",
         "image": "images/mock/m1-98-1.webp"
       },
       {
@@ -56,9 +57,10 @@
         "answer": 2,
         "trap": [
           "action",
-          "position"
+          "position",
+          "action"
         ],
-        "explain": "남자의 손이 좌판에 끼운 줄을 잡고 있다. 의자는 남자 아래가 아니라 작업대 위에 있다.",
+        "explain": "(C) 남자의 손이 좌판에 끼운 줄을 잡고 있다. 의자는 남자 아래가 아니라 작업대 위에 있다.",
         "image": "images/mock/m1-98-2.webp"
       },
       {
@@ -84,10 +86,11 @@
         },
         "answer": 0,
         "trap": [
-          "action",
+          "position",
+          "position",
           "position"
         ],
-        "explain": "여자의 손은 유리문 손잡이에 있고 남자는 카트에 두 손을 얹고 있다. 의자는 카트 위에 접혀 있다.",
+        "explain": "(A) 여자의 손은 유리문 손잡이에 있고 남자는 카트에 두 손을 얹고 있다. 의자는 카트 위에 접혀 있다.",
         "image": "images/mock/m1-98-3.webp"
       },
       {
@@ -113,11 +116,11 @@
         },
         "answer": 3,
         "trap": [
-          "absent",
           "position",
-          "action"
+          "action",
+          "position"
         ],
-        "explain": "남자가 머리 위로 들어 올린 드릴이 레일 끝에 닿아 있다. 레일은 허리 높이가 아닌 천장 가까이에 있다.",
+        "explain": "(D) 남자가 머리 위로 들어 올린 드릴이 레일 끝에 닿아 있다. 레일은 허리 높이가 아닌 천장 가까이에 있다.",
         "image": "images/mock/m1-98-4.webp"
       },
       {
@@ -143,9 +146,11 @@
         },
         "answer": 1,
         "trap": [
+          "position",
+          "position",
           "position"
         ],
-        "explain": "벤치 한쪽에만 방석 세 개가 있고 바닥의 한 개는 벤치 바로 옆에 있다.",
+        "explain": "(B) 벤치 한쪽에만 방석 세 개가 있고 바닥의 한 개는 벤치 바로 옆에 있다.",
         "image": "images/mock/m1-98-5.webp"
       },
       {
@@ -171,10 +176,11 @@
         },
         "answer": 1,
         "trap": [
+          "being",
           "position",
-          "being"
+          "position"
         ],
-        "explain": "잔이 왼쪽 통 꼭지 아래에 있고 액체는 흐르지 않는다. 통 두 개가 받침 위에 옆으로 누워 있다.",
+        "explain": "(B) 잔이 왼쪽 통 꼭지 아래에 있고 액체는 흐르지 않는다. 통 두 개가 받침 위에 옆으로 누워 있다.",
         "image": "images/mock/m1-98-6.webp"
       }
     ],
@@ -4997,7 +5003,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “This keeps the two components together for the next person to collect.”",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This keeps the two components together for the next person to collect.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5277,7 +5283,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “That number is printed on its side so it can be read while the pallet is stacked.”",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That number is printed on its side so it can be read while the pallet is stacked.\"",
             "choices": [
               "[1]",
               "[2]",

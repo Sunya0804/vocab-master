@@ -30,7 +30,7 @@
           "association",
           "absent"
         ],
-        "explain": "여성이 한 손에 꽃줄기를 잡고 다른 손의 가위 날을 그 줄기에 대고 있다. 꽃병은 작업대에 놓여 있고 리본이나 바구니를 손에 들고 있지 않다.",
+        "explain": "(A) 여성이 한 손에 꽃줄기를 잡고 다른 손의 가위 날을 그 줄기에 대고 있다. 꽃병은 작업대에 놓여 있고 리본이나 바구니를 손에 들고 있지 않다.",
         "image": "images/mock/m1-96-1.webp"
       },
       {
@@ -56,11 +56,11 @@
         },
         "answer": 3,
         "trap": [
-          "action",
           "association",
-          "position"
+          "position",
+          "action"
         ],
-        "explain": "남자의 손이 카트에 감긴 사슬과 자물쇠에 닿아 있다. 남자는 서 있으며 보조 기구는 여전히 선반과 카트 위에 있다.",
+        "explain": "(D) 남자의 손이 카트에 감긴 사슬과 자물쇠에 닿아 있다. 남자는 서 있으며 보조 기구는 여전히 선반과 카트 위에 있다.",
         "image": "images/mock/m1-96-2.webp"
       },
       {
@@ -90,7 +90,7 @@
           "action",
           "position"
         ],
-        "explain": "작은 기포가 보이는 수평기가 액자 윗변에 닿아 있다. 공구 상자는 닫혀 있고 여성은 의자 옆 바닥에 서 있다.",
+        "explain": "(B) 작은 기포가 보이는 수평기가 액자 윗변에 닿아 있다. 공구 상자는 닫혀 있고 여성은 의자 옆 바닥에 서 있다.",
         "image": "images/mock/m1-96-3.webp"
       },
       {
@@ -116,11 +116,11 @@
         },
         "answer": 2,
         "trap": [
-          "association",
-          "action",
-          "position"
+          "position",
+          "absent",
+          "action"
         ],
-        "explain": "두 사람의 손이 작업대 위에 펼쳐진 종이의 양쪽에 놓여 있다. 한 사람은 서 있고 종이는 접혀 있지 않다.",
+        "explain": "(C) 두 사람의 손이 작업대 위에 펼쳐진 종이의 양쪽에 놓여 있다. 한 사람은 서 있고 종이는 접혀 있지 않다.",
         "image": "images/mock/m1-96-4.webp"
       },
       {
@@ -146,11 +146,11 @@
         },
         "answer": 2,
         "trap": [
-          "wearing",
+          "action",
           "position",
-          "action"
+          "wearing"
         ],
-        "explain": "그릇은 앉은 여성의 두 손 사이에 있다. 서 있는 남자는 천을 가슴에 안고 있고 두 사람의 고개는 서로 반대 방향을 향한다.",
+        "explain": "(C) 그릇은 앉은 여성의 두 손 사이에 있다. 서 있는 남자는 천을 가슴에 안고 있고 두 사람의 고개는 서로 반대 방향을 향한다.",
         "image": "images/mock/m1-96-5.webp"
       },
       {
@@ -177,10 +177,10 @@
         "answer": 0,
         "trap": [
           "position",
-          "position",
+          "absent",
           "position"
         ],
-        "explain": "렌치는 크기가 제각각이며 작업대 뒤 타공판의 고리에 걸려 있다. 쟁반은 선반이 아닌 작업대 위에 놓여 있다.",
+        "explain": "(A) 렌치는 크기가 제각각이며 작업대 뒤 타공판의 고리에 걸려 있다. 쟁반은 선반이 아닌 작업대 위에 놓여 있다.",
         "image": "images/mock/m1-96-6.webp"
       }
     ],
@@ -5033,7 +5033,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “Much of the weekly output was too small to meet that requirement.”",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Much of the weekly output was too small to meet that requirement.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5323,7 +5323,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “Open the existing draft from there before entering the corrected details.”",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Open the existing draft from there before entering the corrected details.\"",
             "choices": [
               "[1]",
               "[2]",

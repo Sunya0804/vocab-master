@@ -27,9 +27,10 @@
         "answer": 0,
         "trap": [
           "action",
-          "absent"
+          "action",
+          "position"
         ],
-        "explain": "테이프가 상자 위 이음새로 이어지고 손바닥으로 테이프를 누른다. (D) 상자는 작업대에 있고 (C) 뚜껑은 닫혀 있다. (B) 글쓰기 도구나 주소 라벨을 들고 있지 않다. carton은 종이 포장 상자다.",
+        "explain": "(A) 테이프가 상자 위 이음새로 이어지고 손바닥으로 테이프를 누른다. (D) 상자는 작업대에 있고 (C) 뚜껑은 닫혀 있다. (B) 글쓰기 도구나 주소 라벨을 들고 있지 않다. carton은 종이 포장 상자다.",
         "image": "images/mock/m1-102-1.webp"
       },
       {
@@ -56,9 +57,10 @@
         "answer": 3,
         "trap": [
           "action",
-          "association"
+          "association",
+          "position"
         ],
-        "explain": "남자는 천을 트롬본 관에 대고 있다. (C)의 공구와 (B)의 조명에는 손을 대지 않고, (A)와 달리 악기를 입에 대지 않았다. wipe는 천으로 문질러 닦는다는 뜻이다.",
+        "explain": "(D) 남자는 천을 트롬본 관에 대고 있다. (C)의 공구와 (B)의 조명에는 손을 대지 않고, (A)와 달리 악기를 입에 대지 않았다. wipe는 천으로 문질러 닦는다는 뜻이다.",
         "image": "images/mock/m1-102-2.webp"
       },
       {
@@ -84,11 +86,11 @@
         },
         "answer": 1,
         "trap": [
-          "position",
           "action",
-          "association"
+          "position",
+          "absent"
         ],
-        "explain": "마주 선 두 사람은 같은 칸막이의 서로 반대쪽 끝을 잡았다. (C)와 달리 둘 다 서 있고 (D) 화분은 바닥에 놓였다. (A) 천을 접거나 덮는 모습도 없다. screen은 공간을 가리는 칸막이다.",
+        "explain": "(B) 마주 선 두 사람은 같은 칸막이의 서로 반대쪽 끝을 잡았다. (C)와 달리 둘 다 서 있고 (D) 화분은 바닥에 놓였다. (A) 천을 접거나 덮는 모습도 없다. screen은 공간을 가리는 칸막이다.",
         "image": "images/mock/m1-102-3.webp"
       },
       {
@@ -114,10 +116,11 @@
         },
         "answer": 2,
         "trap": [
+          "position",
           "action",
-          "position"
+          "action"
         ],
-        "explain": "남자의 손전등이 선반 하단을 비춘다. (D) 공구를 선반에 올리지 않고 (A) 선반대는 그 자리에 서 있다. (B) 줄자는 여자 한 명만 잡고 있다. flashlight는 손전등이다.",
+        "explain": "(C) 남자의 손전등이 선반 하단을 비춘다. (D) 공구를 선반에 올리지 않고 (A) 선반대는 그 자리에 서 있다. (B) 줄자는 여자 한 명만 잡고 있다. flashlight는 손전등이다.",
         "image": "images/mock/m1-102-4.webp"
       },
       {
@@ -143,11 +146,11 @@
         },
         "answer": 3,
         "trap": [
-          "position",
           "being",
-          "absent"
+          "position",
+          "position"
         ],
-        "explain": "컵 손잡이가 선반 아래 고리에 각각 걸려 있다. (C)의 작업대는 비어 있고 (A) 컵을 놓는 사람은 없다. (B) 손잡이 뒤에는 쟁반이 보이지 않는다. hang by는 어떤 부분을 걸어 매달다라는 뜻이다.",
+        "explain": "(D) 컵 손잡이가 선반 아래 고리에 각각 걸려 있다. (C)의 작업대는 비어 있고 (A) 컵을 놓는 사람은 없다. (B) 손잡이 뒤에는 쟁반이 보이지 않는다. hang by는 어떤 부분을 걸어 매달다라는 뜻이다.",
         "image": "images/mock/m1-102-5.webp"
       },
       {
@@ -173,11 +176,11 @@
         },
         "answer": 2,
         "trap": [
-          "position",
           "being",
-          "absent"
+          "position",
+          "position"
         ],
-        "explain": "두 문이 앞으로 열려 빈 선반이 보인다. (D) 가운데 칸은 닫혀 있고 양쪽의 열린 칸에 선반이 있다. (A) 옮기는 사람은 없고 (B) 사물함 다리는 바닥에 닿아 있다. locker는 물건을 보관하는 사물함이다.",
+        "explain": "(C) 두 문이 앞으로 열려 빈 선반이 보인다. (D) 가운데 칸은 닫혀 있고 양쪽의 열린 칸에 선반이 있다. (A) 옮기는 사람은 없고 (B) 사물함 다리는 바닥에 닿아 있다. locker는 물건을 보관하는 사물함이다.",
         "image": "images/mock/m1-102-6.webp"
       }
     ],
@@ -201,7 +204,7 @@
           "q": "포장지 두루마리는 어디에 뒀나요?"
         },
         "answer": 0,
-        "explain": "Where가 묻는 것은 보관 위치다. (B)는 주문 수량, (C)는 물건의 길이에 대한 응답이다. cutting table은 종이나 천을 올려 재단하는 작업대다.",
+        "explain": "(A) Where가 묻는 것은 보관 위치다. (B)는 주문 수량, (C)는 물건의 길이에 대한 응답이다. cutting table은 종이나 천을 올려 재단하는 작업대다.",
         "difficulty": 1,
         "trap": [
           "wh-mismatch",
@@ -227,7 +230,7 @@
           "q": "이사회가 새 예산을 승인했나요?"
         },
         "answer": 1,
-        "explain": "Yes와 전날 표결했다는 말로 예산 승인 여부를 확인한다. (A)는 board를 판재로 해석하고 (C)는 예산 항목을 알려 준다. vote on은 결정을 내리기 위해 어떤 안을 표결에 부치다다.",
+        "explain": "(B) Yes와 전날 표결했다는 말로 예산 승인 여부를 확인한다. (A)는 board를 판재로 해석하고 (C)는 예산 항목을 알려 준다. vote on은 결정을 내리기 위해 어떤 안을 표결에 부치다다.",
         "difficulty": 1,
         "trap": [
           "similar-sound",
@@ -253,7 +256,7 @@
           "q": "누가 지점에 안뜰 사용을 허락했나요?"
         },
         "answer": 1,
-        "explain": "Who에는 허락한 사람을 답하므로 building manager가 맞다. (C)는 시점이며 (A)는 사용할 수 있는 공간의 범위다. give permission은 허가를 내주다다.",
+        "explain": "(B) Who에는 허락한 사람을 답하므로 building manager가 맞다. (C)는 시점이며 (A)는 사용할 수 있는 공간의 범위다. give permission은 허가를 내주다다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -279,7 +282,7 @@
           "q": "고객이 아직 주문품을 어디서 받을지 정하지 않았어요."
         },
         "answer": 0,
-        "explain": "수령지가 정해질 때까지 출고 사무소에 상품을 두자는 대응이다. (B) 결제 수단과 (C) 주문 수량은 지연된 수령지 결정을 처리하지 못한다. for now는 다른 결정이 있기 전 당분간이라는 뜻이다.",
+        "explain": "(A) 수령지가 정해질 때까지 출고 사무소에 상품을 두자는 대응이다. (B) 결제 수단과 (C) 주문 수량은 지연된 수령지 결정을 처리하지 못한다. for now는 다른 결정이 있기 전 당분간이라는 뜻이다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -305,7 +308,7 @@
           "q": "다음 달까지는 빈 수표 용지를 주문하지 않아도 되죠?"
         },
         "answer": 2,
-        "explain": "금요일까지 남은 한 권을 다 쓴다는 말은 다음 달까지 기다리기 어렵다는 뜻이다. (B)는 check를 확인하다로 썼고 (A)는 프린터의 일반 종이다. blank check는 금액 등을 아직 적지 않은 수표다.",
+        "explain": "(C) 금요일까지 남은 한 권을 다 쓴다는 말은 다음 달까지 기다리기 어렵다는 뜻이다. (B)는 check를 확인하다로 썼고 (A)는 프린터의 일반 종이다. blank check는 금액 등을 아직 적지 않은 수표다.",
         "difficulty": 3,
         "trap": [
           "similar-sound",
@@ -331,7 +334,7 @@
           "q": "화요일에 건물의 수도 공급은 언제 끊기나요?"
         },
         "answer": 1,
-        "explain": "When은 공급을 중단하는 시각을 묻는다. (A)는 장소, (C)는 지난주에 벌어진 별개의 조치다. water supply는 건물에 공급하는 물을 뜻한다.",
+        "explain": "(B) When은 공급을 중단하는 시각을 묻는다. (A)는 장소, (C)는 지난주에 벌어진 별개의 조치다. water supply는 건물에 공급하는 물을 뜻한다.",
         "difficulty": 1,
         "trap": [
           "wh-mismatch",
@@ -357,7 +360,7 @@
           "q": "현금 요약부터 볼까요, 아니면 세부 보고서를 열까요?"
         },
         "answer": 0,
-        "explain": "두 자료 가운데 요약부터 보자고 한다. (C)는 문서를 열면 어떻게 보이는지 말하고 (B)는 창구 운영 시각을 말한다. start with는 무엇으로 시작하다라는 뜻이다.",
+        "explain": "(A) 두 자료 가운데 요약부터 보자고 한다. (C)는 문서를 열면 어떻게 보이는지 말하고 (B)는 창구 운영 시각을 말한다. start with는 무엇으로 시작하다라는 뜻이다.",
         "difficulty": 2,
         "trap": [
           "repeat-word",
@@ -383,7 +386,7 @@
           "q": "설치 기사가 왜 안내판을 달지 않고 돌아왔나요?"
         },
         "answer": 1,
-        "explain": "안내판 지지부를 맞추기에는 구멍 간격이 너무 좁았다. (A)는 sign을 수어라는 표현으로 썼고 (C)는 설치 예정 위치다. mounting hole은 나사 등을 끼워 물건을 고정하는 구멍이다.",
+        "explain": "(B) 안내판 지지부를 맞추기에는 구멍 간격이 너무 좁았다. (A)는 sign을 수어라는 표현으로 썼고 (C)는 설치 예정 위치다. mounting hole은 나사 등을 끼워 물건을 고정하는 구멍이다.",
         "difficulty": 2,
         "trap": [
           "similar-sound",
@@ -409,7 +412,7 @@
           "q": "이 견본 타일의 반납일을 미뤄 주실 수 있나요?"
         },
         "answer": 2,
-        "explain": "다른 고객의 예약으로 사용 가능 기간이 제한된다는 응답이다. (A)는 견본 책자 위치이고 (B)는 반품 기록 방식이라 반납일 변경에 답하지 않는다. extend a date는 날짜를 뒤로 미루어 기한을 연장하다다.",
+        "explain": "(C) 다른 고객의 예약으로 사용 가능 기간이 제한된다는 응답이다. (A)는 견본 책자 위치이고 (B)는 반품 기록 방식이라 반납일 변경에 답하지 않는다. extend a date는 날짜를 뒤로 미루어 기한을 연장하다다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -435,7 +438,7 @@
           "q": "어느 서류함에 작성한 이체 양식이 있나요?"
         },
         "answer": 0,
-        "explain": "Which tray는 물리적으로 어느 서류함인지 묻는다. (C)는 이체한 사실이고 (B)는 마감 시각이다. completed form은 필요한 항목을 모두 작성한 양식이다.",
+        "explain": "(A) Which tray는 물리적으로 어느 서류함인지 묻는다. (C)는 이체한 사실이고 (B)는 마감 시각이다. completed form은 필요한 항목을 모두 작성한 양식이다.",
         "difficulty": 1,
         "trap": [
           "related-word",
@@ -461,7 +464,7 @@
           "q": "안내 데스크를 세 번째로 하나 더 놓을 공간이 충분할까요?"
         },
         "answer": 2,
-        "explain": "전시물을 치워야 추가 데스크를 놓을 수 있다는 조건이다. (B)는 reception을 환영 행사 뜻으로 썼고 (A)는 데스크 열쇠를 말한다. take down은 세워 두거나 걸어 둔 것을 철거하다다.",
+        "explain": "(C) 전시물을 치워야 추가 데스크를 놓을 수 있다는 조건이다. (B)는 reception을 환영 행사 뜻으로 썼고 (A)는 데스크 열쇠를 말한다. take down은 세워 두거나 걸어 둔 것을 철거하다다.",
         "difficulty": 2,
         "trap": [
           "similar-sound",
@@ -487,7 +490,7 @@
           "q": "스튜디오 청구서에 제가 고용한 적 없는 보조 직원이 나와요."
         },
         "answer": 0,
-        "explain": "청구서와 원래 예약을 비교하면 인력 비용이 잘못 청구됐는지 확인할 수 있다. (B) 일정이나 (C) 다른 스튜디오 대여는 문제를 확인할 조치가 아니다. compare with는 어떤 기준 자료와 대조한다는 뜻이다.",
+        "explain": "(A) 청구서와 원래 예약을 비교하면 인력 비용이 잘못 청구됐는지 확인할 수 있다. (B) 일정이나 (C) 다른 스튜디오 대여는 문제를 확인할 조치가 아니다. compare with는 어떤 기준 자료와 대조한다는 뜻이다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -513,7 +516,7 @@
           "q": "유리 패널을 어떻게 계단 위로 날랐나요?"
         },
         "answer": 2,
-        "explain": "운반할 때 어디를 어떻게 들었는지 설명한다. (B)는 계단 목적지, (A)는 패널 규격이다. at each end는 양쪽 끝에라는 뜻이다.",
+        "explain": "(C)의 ‘one person at each end’가 운반할 때 양 끝에 한 명씩 배치했다는 답이다. (B)의 계단 목적지와 (A)의 패널 너비는 패널을 계단 위로 옮긴 방식을 설명하지 않는다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -539,7 +542,7 @@
           "q": "배송료를 환불하려면 누구의 승인이 필요한가요?"
         },
         "answer": 1,
-        "explain": "Whose는 승인권자를 묻고 accountant's가 그 사람의 승인을 뜻한다. (A)는 소포 발송 정보이며 (C)는 양식상의 위치다. refund a fee는 수수료를 돌려주다다.",
+        "explain": "(B) Whose는 승인권자를 묻고 accountant's가 그 사람의 승인을 뜻한다. (A)는 소포 발송 정보이며 (C)는 양식상의 위치다. refund a fee는 수수료를 돌려주다다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -565,7 +568,7 @@
           "q": "공예 시연을 여전히 토요일에 진행하나요?"
         },
         "answer": 2,
-        "explain": "강사의 확답을 근거로 토요일 시연이 그대로 열린다고 한다. (A)는 위치이고 (B)는 다른 행사의 종료 시점이다. go ahead는 계획대로 진행되다다.",
+        "explain": "(C) 강사의 확답을 근거로 토요일 시연이 그대로 열린다고 한다. (A)는 위치이고 (B)는 다른 행사의 종료 시점이다. go ahead는 계획대로 진행되다다.",
         "difficulty": 1,
         "trap": [
           "similar-sound",
@@ -591,7 +594,7 @@
           "q": "오늘 오후에는 서쪽 출입구에서 현장 점검을 시작해 주세요."
         },
         "answer": 2,
-        "explain": "출입구가 막혀 그곳에서 시작해 달라는 요청을 따를 수 없다는 이유다. (A)는 예전 공사, (B)는 과거에 걸은 경험이라 현재의 출입구 사용 조건이 아니다. walk-through는 현장을 돌아보며 확인하는 일이다.",
+        "explain": "(C) 출입구가 막혀 그곳에서 시작해 달라는 요청을 따를 수 없다는 이유다. (A)는 예전 공사, (B)는 과거에 걸은 경험이라 현재의 출입구 사용 조건이 아니다. walk-through는 현장을 돌아보며 확인하는 일이다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -617,7 +620,7 @@
           "q": "상담실은 오전 내내 쓸 수 있죠?"
         },
         "answer": 0,
-        "explain": "오전 중 한 시간이 이미 예약돼 있어 오전 내내 이용할 수는 없다. (B)는 직원 도착 시간, (C)는 다른 방이나 방의 위치에 대한 말이다. all morning은 오전 내내를 뜻한다.",
+        "explain": "(A) 오전 중 한 시간이 이미 예약돼 있어 오전 내내 이용할 수는 없다. (B)는 직원 도착 시간, (C)는 다른 방이나 방의 위치에 대한 말이다. all morning은 오전 내내를 뜻한다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -643,7 +646,7 @@
           "q": "새 상담 직원 중 몇 명이 오늘 설명회에 참석하나요?"
         },
         "answer": 2,
-        "explain": "참석하는 인원을 두 명을 제외한 전원으로 표시한다. (B)는 시작 시각이고 (A)는 상담 서비스가 있는 장소다. all except는 특정 대상을 제외한 전부라는 뜻이다.",
+        "explain": "(C) 참석하는 인원을 두 명을 제외한 전원으로 표시한다. (B)는 시작 시각이고 (A)는 상담 서비스가 있는 장소다. all except는 특정 대상을 제외한 전부라는 뜻이다.",
         "difficulty": 3,
         "trap": [
           "wh-mismatch",
@@ -669,7 +672,7 @@
           "q": "종이 보험 증권과 전자 사본 중 무엇을 원하시나요?"
         },
         "answer": 1,
-        "explain": "보관하기 편하다는 이유로 전자 사본을 선택한다. (C)의 policy는 방침이고 (A)는 종이 판매 단위다. electronic copy는 전자 형태의 문서 사본이다.",
+        "explain": "(B) 보관하기 편하다는 이유로 전자 사본을 선택한다. (C)의 policy는 방침이고 (A)는 종이 판매 단위다. electronic copy는 전자 형태의 문서 사본이다.",
         "difficulty": 2,
         "trap": [
           "similar-sound",
@@ -695,7 +698,7 @@
           "q": "더 이상 쓰지 않는 주차 출입증은 어떻게 하나요?"
         },
         "answer": 0,
-        "explain": "낡은 출입증을 재활용 상자에 넣으라고 답한다. (C)는 새것의 가격, (B)는 pass를 지나가다로 사용한 이동 경로다. obsolete는 현재 더 이상 사용하지 않는이라는 뜻이다.",
+        "explain": "(A) 낡은 출입증을 재활용 상자에 넣으라고 답한다. (C)는 새것의 가격, (B)는 pass를 지나가다로 사용한 이동 경로다. obsolete는 현재 더 이상 사용하지 않는이라는 뜻이다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -721,7 +724,7 @@
           "q": "보험사가 최신 재고 목록을 받지 못했어요."
         },
         "answer": 2,
-        "explain": "이메일이 임시 보관 상태로 남았다면 발송되지 않았을 수 있어 이를 확인한다. (A)는 운반 장비이고 (B)는 보험 범위라 목록이 도착하지 않은 문제를 확인하지 못한다. Drafts는 미발송 문서를 보관하는 임시 저장함이다.",
+        "explain": "(C) 이메일이 임시 보관 상태로 남았다면 발송되지 않았을 수 있어 이를 확인한다. (A)는 운반 장비이고 (B)는 보험 범위라 목록이 도착하지 않은 문제를 확인하지 못한다. Drafts는 미발송 문서를 보관하는 임시 저장함이다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -747,7 +750,7 @@
           "q": "방문객 이름으로 자리를 예약할 수 있나요?"
         },
         "answer": 0,
-        "explain": "직원 번호만 받으므로 방문객 이름으로는 예약할 수 없다는 간접 답이다. (C)는 방문객 도착 시각이고 (B)는 책상 높이다. under a name은 어떤 사람의 이름으로라는 뜻이다.",
+        "explain": "(A) 직원 번호만 받으므로 방문객 이름으로는 예약할 수 없다는 간접 답이다. (C)는 방문객 도착 시각이고 (B)는 책상 높이다. under a name은 어떤 사람의 이름으로라는 뜻이다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -773,7 +776,7 @@
           "q": "접이식 진열대 보증금은 얼마인가요?"
         },
         "answer": 1,
-        "explain": "How much는 보증금 금액을 묻는다. (A)는 장소이며 (C)의 deposited는 은행에 돈을 입금했다는 동작이다. refundable은 비용을 나중에 돌려받을 수 있다는 뜻이다.",
+        "explain": "(B) How much는 보증금 금액을 묻는다. (A)는 장소이며 (C)의 deposited는 은행에 돈을 입금했다는 동작이다. refundable은 비용을 나중에 돌려받을 수 있다는 뜻이다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -799,7 +802,7 @@
           "q": "가기 전에 장비 서랍을 잠가 주세요."
         },
         "answer": 0,
-        "explain": "서랍이 잠겼는지 확인하겠다고 요청을 받아들인다. (C)는 과거에 물건을 두고 간 때, (B)는 자물쇠를 설치한 때다. make sure는 빠뜨리지 않도록 확인하다는 뜻이다.",
+        "explain": "(A) 서랍이 잠겼는지 확인하겠다고 요청을 받아들인다. (C)는 과거에 물건을 두고 간 때, (B)는 자물쇠를 설치한 때다. make sure는 빠뜨리지 않도록 확인하다는 뜻이다.",
         "difficulty": 1,
         "trap": [
           "related-word",
@@ -825,7 +828,7 @@
           "q": "6월 분할 납입액이 왜 다른 달보다 낮았나요?"
         },
         "answer": 1,
-        "explain": "5월의 공제 금액이 적용되어 6월 납부액이 줄었다는 원인이다. (C)는 통지 발송 방법이고 (A)는 lower를 위치에 사용했다. installment는 나누어 지불하는 금액 한 회분이다.",
+        "explain": "(B) 5월의 공제 금액이 적용되어 6월 납부액이 줄었다는 원인이다. (C)는 통지 발송 방법이고 (A)는 lower를 위치에 사용했다. installment는 나누어 지불하는 금액 한 회분이다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -894,7 +897,7 @@
               "q": "작은 방에서 무엇을 고쳤는가?"
             },
             "answer": 3,
-            "explain": "“We replaced the blind yesterday”라고 한다. (B)의 조명 거치대는 다른 방에 있고 (C)의 자물쇠와 (A)의 데스크 조명은 수리한 물건이 아니다. blind는 빛을 막는 창문 가리개다."
+            "explain": "(D) “We replaced the blind yesterday”라고 한다. (B)의 조명 거치대는 다른 방에 있고 (C)의 자물쇠와 (A)의 데스크 조명은 수리한 물건이 아니다. blind는 빛을 막는 창문 가리개다."
           },
           {
             "type": "suggest",
@@ -915,7 +918,7 @@
               "q": "여자는 도착하면 무엇을 요청해야 하는가?"
             },
             "answer": 1,
-            "explain": "여자가 다른 방의 “light stand”를 빌릴 수 있는지 묻고 남자는 도착 시 데스크에 말씀하라고 한다. (D) 방을 바꾸지 않고 (A)의 안내와 (C)의 카메라 수리를 요청하지 않는다. stand는 물건을 떠받치는 받침대다."
+            "explain": "(B) 여자가 다른 방의 “light stand”를 빌릴 수 있는지 묻고 남자는 도착 시 데스크에 말씀하라고 한다. (D) 방을 바꾸지 않고 (A)의 안내와 (C)의 카메라 수리를 요청하지 않는다. stand는 물건을 떠받치는 받침대다."
           },
           {
             "type": "detail",
@@ -936,7 +939,7 @@
               "q": "여자는 가장 일찍 몇 시에 그 방에 들어갈 수 있는가?"
             },
             "answer": 2,
-            "explain": "“at a quarter to ten”은 열 시 15분 전인 9시 45분이다. (D)는 예약 시각이고 (B)와 (A)는 입실 가능 시각 이후다. a quarter는 한 시간의 4분의 1인 15분이다."
+            "explain": "(C) “at a quarter to ten”은 열 시 15분 전인 9시 45분이다. (D)는 예약 시각이고 (B)와 (A)는 입실 가능 시각 이후다. a quarter는 한 시간의 4분의 1인 15분이다."
           }
         ]
       },
@@ -1000,7 +1003,7 @@
               "q": "남자는 무엇을 작성 중인가?"
             },
             "answer": 3,
-            "explain": "“the online renewal form”을 보고 질문한다. (C) 아파트 증서를 작성하거나 (A) 개점 계획을 세우지 않고 (B) 공사 일정도 묻지 않는다. renewal은 계약 등을 연장하거나 갱신하는 일이다."
+            "explain": "(D) “the online renewal form”을 보고 질문한다. (C) 아파트 증서를 작성하거나 (A) 개점 계획을 세우지 않고 (B) 공사 일정도 묻지 않는다. renewal은 계약 등을 연장하거나 갱신하는 일이다."
           },
           {
             "type": "detail",
@@ -1021,7 +1024,7 @@
               "q": "남자 가게 위층에는 무엇이 있는가?"
             },
             "answer": 1,
-            "explain": "“There are apartments above it”이라 하며 입주자도 있다고 한다. (A) 보험사 사무실, (C) 정비소, (D) 빈 창고는 위층 용도가 아니다. ground floor는 길에서 바로 들어가는 층이다."
+            "explain": "(B) “There are apartments above it”이라 하며 입주자도 있다고 한다. (A) 보험사 사무실, (C) 정비소, (D) 빈 창고는 위층 용도가 아니다. ground floor는 길에서 바로 들어가는 층이다."
           },
           {
             "type": "next",
@@ -1042,7 +1045,7 @@
               "q": "여자는 이메일로 무엇을 보낼 것인가?"
             },
             "answer": 2,
-            "explain": "“put the link at the top of a new e-mail”이라고 답한다. (D) 도면이나 (A) 빈 주택의 목록이 아니고 (B) 현장 방문을 잡지 않는다. premises는 영업 등에 사용하는 공간이다."
+            "explain": "(C) “put the link at the top of a new e-mail”이라고 답한다. (D) 도면이나 (A) 빈 주택의 목록이 아니고 (B) 현장 방문을 잡지 않는다. premises는 영업 등에 사용하는 공간이다."
           }
         ]
       },
@@ -1106,7 +1109,7 @@
               "q": "여자는 왜 덮개를 원하는가?"
             },
             "answer": 1,
-            "explain": "안내판이 “doesn't fit behind the seats”라 좌석 위로 옮겨야 한다. (C)의 비, (A)의 차량 도장, (D)의 흙은 덮개를 청한 이유가 아니다. wrap은 덮개로 물건을 싸다다."
+            "explain": "(B) 안내판이 “doesn't fit behind the seats”라 좌석 위로 옮겨야 한다. (C)의 비, (A)의 차량 도장, (D)의 흙은 덮개를 청한 이유가 아니다. wrap은 덮개로 물건을 싸다다."
           },
           {
             "type": "detail",
@@ -1127,7 +1130,7 @@
               "q": "나중에 누가 덮개를 사용하는가?"
             },
             "answer": 0,
-            "explain": "남자는 “The painters will need it”이라고 설명한다. (D)의 고객, (B)의 다른 운전기사, (C)의 청소 직원이 쓰는 것과 다르다. at the end of the day는 하루 일과가 끝날 무렵이다."
+            "explain": "(A) 남자는 “The painters will need it”이라고 설명한다. (D)의 고객, (B)의 다른 운전기사, (C)의 청소 직원이 쓰는 것과 다르다. at the end of the day는 하루 일과가 끝날 무렵이다."
           },
           {
             "type": "suggest",
@@ -1148,7 +1151,7 @@
               "q": "남자는 덮개를 돌려주기 전에 무엇을 하라고 하는가?"
             },
             "answer": 0,
-            "explain": "“Fold it before you put it back”이라고 지시했다. (B)의 세탁이나 (C)의 설치, (D)의 차량 이동은 반납 전에 필요한 일로 언급하지 않았다. put back은 물건을 있던 곳에 되돌려 놓다다."
+            "explain": "(A) “Fold it before you put it back”이라고 지시했다. (B)의 세탁이나 (C)의 설치, (D)의 차량 이동은 반납 전에 필요한 일로 언급하지 않았다. put back은 물건을 있던 곳에 되돌려 놓다다."
           }
         ]
       },
@@ -1212,7 +1215,7 @@
               "q": "어떤 새 요건을 논의하고 있는가?"
             },
             "answer": 2,
-            "explain": "“start charging a deposit”는 음향 장비를 빌릴 때 보증금을 받겠다는 뜻이다. (B) 가입이나 (D) 공연 승인은 대상이 아니고 (A)의 전시 장비는 예치 계좌를 설명할 때 나온다. borrowing은 빌려 쓰는 것이다."
+            "explain": "(C) “start charging a deposit”는 음향 장비를 빌릴 때 보증금을 받겠다는 뜻이다. (B) 가입이나 (D) 공연 승인은 대상이 아니고 (A)의 전시 장비는 예치 계좌를 설명할 때 나온다. borrowing은 빌려 쓰는 것이다."
           },
           {
             "type": "detail",
@@ -1233,7 +1236,7 @@
               "q": "어느 날짜로 요청에 새 방침을 적용할지 정하는가?"
             },
             "answer": 3,
-            "explain": "“by the day we approve them”이라고 적용 기준을 말한다. (A)의 행사는 제외하고 (C)의 반납이나 (B)의 입금 시점을 쓰지 않는다. take effect는 방침이 효력을 발휘하기 시작하다다."
+            "explain": "(D) “by the day we approve them”이라고 적용 기준을 말한다. (A)의 행사는 제외하고 (C)의 반납이나 (B)의 입금 시점을 쓰지 않는다. take effect는 방침이 효력을 발휘하기 시작하다다."
           },
           {
             "type": "suggest",
@@ -1254,7 +1257,7 @@
               "q": "보증금은 어디로 보내야 하는가?"
             },
             "answer": 3,
-            "explain": "“the same holding account”로 기존 전시 장비 예치 계좌를 지정한다. (A) 동호회와 (C) 개인의 계좌는 다르며 (B)의 새 계좌는 필요 없다. holding account는 돈을 임시로 보관하는 계좌다."
+            "explain": "(D) “the same holding account”로 기존 전시 장비 예치 계좌를 지정한다. (A) 동호회와 (C) 개인의 계좌는 다르며 (B)의 새 계좌는 필요 없다. holding account는 돈을 임시로 보관하는 계좌다."
           }
         ]
       },
@@ -1318,7 +1321,7 @@
               "q": "현재 시공 견적에는 무엇이 포함되는가?"
             },
             "answer": 0,
-            "explain": "“both the damaged wall and the undamaged one”으로 견적 범위를 밝혔다. (C)는 다른 건물이고 (B)는 출입문에 대한 작업, (D)는 기존 수리 목록이다. estimate는 앞으로 들 비용을 산정한 견적이다."
+            "explain": "(A) “both the damaged wall and the undamaged one”으로 견적 범위를 밝혔다. (C)는 다른 건물이고 (B)는 출입문에 대한 작업, (D)는 기존 수리 목록이다. estimate는 앞으로 들 비용을 산정한 견적이다."
           },
           {
             "type": "suggest",
@@ -1339,7 +1342,7 @@
               "q": "시공업체는 무엇을 따로 표시해야 하는가?"
             },
             "answer": 0,
-            "explain": "여자는 “separate the extra labor”라고 한다. (D)의 페인트는 뒤쪽 벽까지 칠할 양이 이미 있고 (C) 보험료와 (B) 건물 가격은 작업비 구분 대상이 아니다. labor는 시공 등에 투입되는 인력이나 인건비다."
+            "explain": "(A) 여자는 “separate the extra labor”라고 한다. (D)의 페인트는 뒤쪽 벽까지 칠할 양이 이미 있고 (C) 보험료와 (B) 건물 가격은 작업비 구분 대상이 아니다. labor는 시공 등에 투입되는 인력이나 인건비다."
           },
           {
             "type": "suggest",
@@ -1360,7 +1363,7 @@
               "q": "견적서 사본에는 무엇이 나와야 하는가?"
             },
             "answer": 2,
-            "explain": "“with the building's full street address at the top”이라고 지정한다. (B)의 영수증, (D)의 계약 번호, (A)의 방문 시각을 사본에 넣으라고 하지 않았다. street address는 도로명과 번지 등으로 표시한 주소다."
+            "explain": "(C) “with the building's full street address at the top”이라고 지정한다. (B)의 영수증, (D)의 계약 번호, (A)의 방문 시각을 사본에 넣으라고 하지 않았다. street address는 도로명과 번지 등으로 표시한 주소다."
           }
         ]
       },
@@ -1424,7 +1427,7 @@
               "q": "왜 당분간 표지에 큰 용지 규격을 넣지 않는가?"
             },
             "answer": 1,
-            "explain": "“wait until the larger paper tray arrives”라고 한다. (C)는 용지함을 기계 아래에 끼우므로 불필요하고 (A)의 단종이나 (D)의 고객 반대 때문도 아니다. paper tray는 복사기나 프린터에 용지를 넣는 함이다."
+            "explain": "(B) “wait until the larger paper tray arrives”라고 한다. (C)는 용지함을 기계 아래에 끼우므로 불필요하고 (A)의 단종이나 (D)의 고객 반대 때문도 아니다. paper tray는 복사기나 프린터에 용지를 넣는 함이다."
           },
           {
             "type": "detail",
@@ -1445,7 +1448,7 @@
               "q": "무엇 때문에 여분 공간이 필요한가?"
             },
             "answer": 3,
-            "explain": "“The extra space is for paper storage”가 근거다. (B) 표지와 (C) 기계 전시, (A) 기기 추가는 공간 확대가 필요한 이유가 아니다. storage는 물건을 보관하는 일이나 장소다."
+            "explain": "(D) “The extra space is for paper storage”가 근거다. (B) 표지와 (C) 기계 전시, (A) 기기 추가는 공간 확대가 필요한 이유가 아니다. storage는 물건을 보관하는 일이나 장소다."
           },
           {
             "type": "next",
@@ -1466,7 +1469,7 @@
               "q": "여자는 언제 표지를 바꿀 것인가?"
             },
             "answer": 0,
-            "explain": "“after we test the tray”라고 시점을 말한다. (C)의 판매와 (D)의 새 탁자는 먼저 해야 할 일이 아니고 (B) 영업 종료 시각은 변경 조건이 아니다. update는 현재 정보에 맞게 바꾸다다."
+            "explain": "(A) “after we test the tray”라고 시점을 말한다. (C)의 판매와 (D)의 새 탁자는 먼저 해야 할 일이 아니고 (B) 영업 종료 시각은 변경 조건이 아니다. update는 현재 정보에 맞게 바꾸다다."
           }
         ]
       },
@@ -1530,7 +1533,7 @@
               "q": "여자는 보고서의 날짜 순서를 정할 때 어떤 자료를 사용했는가?"
             },
             "answer": 2,
-            "explain": "여자는 토요일의 판매가 많아 앞에 두었고 “the total for every day”를 썼다. (D) 임대료와 (B) 위원회 추정치는 순서에 쓰지 않았다. (A)의 시간은 새 표에 반영한다. total은 합계다."
+            "explain": "(C) 여자는 토요일의 판매가 많아 앞에 두었고 “the total for every day”를 썼다. (D) 임대료와 (B) 위원회 추정치는 순서에 쓰지 않았다. (A)의 시간은 새 표에 반영한다. total은 합계다."
           },
           {
             "type": "intention",
@@ -1551,7 +1554,7 @@
               "q": "남자는 왜 “같은 조건으로 비교합시다”라고 하는가?"
             },
             "answer": 1,
-            "explain": "시장 운영 길이가 달라 “sales per hour”로 같은 단위에서 비교하자는 뜻이다. (C)는 영업 시간 변경, (D)는 좌판 이동, (A)는 행사의 통합이라 판매량을 비교하는 기준과 관계없다. like with like는 조건이 같은 것끼리라는 표현이다."
+            "explain": "(B) 시장 운영 길이가 달라 “sales per hour”로 같은 단위에서 비교하자는 뜻이다. (C)는 영업 시간 변경, (D)는 좌판 이동, (A)는 행사의 통합이라 판매량을 비교하는 기준과 관계없다. like with like는 조건이 같은 것끼리라는 표현이다."
           },
           {
             "type": "suggest",
@@ -1572,7 +1575,7 @@
               "q": "남자는 여자에게 무엇을 그대로 두라고 하는가?"
             },
             "answer": 0,
-            "explain": "“Keep the daily totals in the original table”이 요청이다. (D)의 가격, (C)의 개장 시각, (B)의 장소 예약은 기존 표에서 유지하라고 한 숫자가 아니다. daily total은 하루 전체 합계다."
+            "explain": "(A) “Keep the daily totals in the original table”이 요청이다. (D)의 가격, (C)의 개장 시각, (B)의 장소 예약은 기존 표에서 유지하라고 한 숫자가 아니다. daily total은 하루 전체 합계다."
           }
         ]
       },
@@ -1636,7 +1639,7 @@
               "q": "공급업체의 제안에 따르면 무엇이 그대로인가?"
             },
             "answer": 3,
-            "explain": "“the same price on the condition”이라고 한다. (B)는 가능한 기술자에게 맡기고 (C)는 웹사이트를 쓰도록 바뀐다. (A)의 조명 설계는 이번 조건과 관련 없다. on the condition that은 어떤 전제가 있을 때라는 말이다."
+            "explain": "(D) “the same price on the condition”이라고 한다. (B)는 가능한 기술자에게 맡기고 (C)는 웹사이트를 쓰도록 바뀐다. (A)의 조명 설계는 이번 조건과 관련 없다. on the condition that은 어떤 전제가 있을 때라는 말이다."
           },
           {
             "type": "detail",
@@ -1657,7 +1660,7 @@
               "q": "공급업체는 서비스 요청을 어떻게 받으려 하는가?"
             },
             "answer": 3,
-            "explain": "“a request through their website”라고 명시했다. (C)는 지난해 방식이라 바뀌며, (A)의 종이 서류나 (B)의 주간 메일로 받는다고 하지 않았다. assign a job은 일을 배정하다다."
+            "explain": "(D) “a request through their website”라고 명시했다. (C)는 지난해 방식이라 바뀌며, (A)의 종이 서류나 (B)의 주간 메일로 받는다고 하지 않았다. assign a job은 일을 배정하다다."
           },
           {
             "type": "suggest",
@@ -1678,7 +1681,7 @@
               "q": "여자는 남자에게 무엇을 알아보라고 하는가?"
             },
             "answer": 2,
-            "explain": "“a separate phone number for an urgent repair”가 있는지 확인하라고 한다. (A) 여권 사진은 긴급 수리가 중요할 이유이고 (B) 조명 반품이나 (D) 추가 할인은 질문하지 않는다. urgent는 빨리 처리해야 한다는 뜻이다."
+            "explain": "(C) “a separate phone number for an urgent repair”가 있는지 확인하라고 한다. (A) 여권 사진은 긴급 수리가 중요할 이유이고 (B) 조명 반품이나 (D) 추가 할인은 질문하지 않는다. urgent는 빨리 처리해야 한다는 뜻이다."
           }
         ]
       },
@@ -1742,7 +1745,7 @@
               "q": "전시장 관리자는 화면에 무엇을 표시하려 하는가?"
             },
             "answer": 1,
-            "explain": "“to show each day's bookings”라고 사용 목적을 밝혔다. (C)의 가격은 작년의 예이고 (A) 안뜰 영상이나 (D) 운영 시간은 표시하는 정보가 아니다. booking은 일정이나 장소 사용을 예약한 건이다."
+            "explain": "(B) “to show each day's bookings”라고 사용 목적을 밝혔다. (C)의 가격은 작년의 예이고 (A) 안뜰 영상이나 (D) 운영 시간은 표시하는 정보가 아니다. booking은 일정이나 장소 사용을 예약한 건이다."
           },
           {
             "type": "detail",
@@ -1763,7 +1766,7 @@
               "q": "새 화면에는 어떤 기능이 필요하다고 하는가?"
             },
             "answer": 3,
-            "explain": "“keeps the schedule on screen when the power is off”가 요구 사항이다. (B) 외부 조명과 (C) 예약 이전 및 (A) 소리 재생은 관리자가 고른 기능이 아니다. power is off는 전원이 꺼진 상태다."
+            "explain": "(D) “keeps the schedule on screen when the power is off”가 요구 사항이다. (B) 외부 조명과 (C) 예약 이전 및 (A) 소리 재생은 관리자가 고른 기능이 아니다. power is off는 전원이 꺼진 상태다."
           },
           {
             "type": "suggest",
@@ -1784,7 +1787,7 @@
               "q": "전시장 관리자는 설치 전에 무엇을 선택해야 하는가?"
             },
             "answer": 0,
-            "explain": "남자가 “choose the spot before we mount it”이라고 요청한다. (D) 공급업체는 고르지 않으며 (B)는 이전 용도, (C)는 기존 기종의 조명과 관련된다. mount는 장치나 물건을 자리에 고정해 달다라는 뜻이다."
+            "explain": "(A) 남자가 “choose the spot before we mount it”이라고 요청한다. (D) 공급업체는 고르지 않으며 (B)는 이전 용도, (C)는 기존 기종의 조명과 관련된다. mount는 장치나 물건을 자리에 고정해 달다라는 뜻이다."
           }
         ]
       },
@@ -1853,7 +1856,7 @@
               "q": "초대장에는 규칙을 언제 발표한다고 적혀 있는가?"
             },
             "answer": 3,
-            "explain": "초대장에는 “after the break”이라고 나와 있다. (A) 도착 전과 (B) 다음 날은 일정에 없다. (C)의 첫 세션은 이후에 제안한 변경이다. go out은 초대장이나 공지가 발송되다라는 뜻이다."
+            "explain": "(D) 초대장에는 “after the break”이라고 나와 있다. (A) 도착 전과 (B) 다음 날은 일정에 없다. (C)의 첫 세션은 이후에 제안한 변경이다. go out은 초대장이나 공지가 발송되다라는 뜻이다."
           },
           {
             "type": "intention",
@@ -1874,7 +1877,7 @@
               "q": "첫 번째 여자는 왜 “규칙이 먼저 마이크를 잡아야 해요”라고 하는가?"
             },
             "answer": 2,
-            "explain": "“while the interpreter is available”이라는 요청을 지키도록 규칙 논의를 일찍 하자는 뜻이다. (D) 장비 규칙, (A) 음향 점검, (B) 환영 행사 시간이 아니다. available은 도움을 주거나 시간을 낼 수 있는 상태다."
+            "explain": "(C) “while the interpreter is available”이라는 요청을 지키도록 규칙 논의를 일찍 하자는 뜻이다. (D) 장비 규칙, (A) 음향 점검, (B) 환영 행사 시간이 아니다. available은 도움을 주거나 시간을 낼 수 있는 상태다."
           },
           {
             "type": "next",
@@ -1895,7 +1898,7 @@
               "q": "두 번째 여자는 무엇을 고칠 것인가?"
             },
             "answer": 1,
-            "explain": "“update the small schedule we hand out at the entrance”라고 한다. (D)의 회칙 개정안 자체나 (C)의 기발송 초대장, (A)의 개인 명단은 그녀의 수정 대상이 아니다. hand out은 나누어 주다다."
+            "explain": "(B) “update the small schedule we hand out at the entrance”라고 한다. (D)의 회칙 개정안 자체나 (C)의 기발송 초대장, (A)의 개인 명단은 그녀의 수정 대상이 아니다. hand out은 나누어 주다다."
           }
         ]
       },
@@ -1989,7 +1992,7 @@
               "q": "도표를 보라. 여자는 어떤 배터리 팩을 받아야 하는가?"
             },
             "answer": 2,
-            "explain": "1시부터 4시 반까지 세 시간 반 동안 작동하고 좁은 플러그가 필요하다. 표에서 JX는 좁은 플러그와 네 시간을 제공한다. (D)와 (A)는 플러그가 넓고 (B)는 세 시간뿐이다. recessed는 표면보다 안으로 들어간 상태다."
+            "explain": "(C) 1시부터 4시 반까지 세 시간 반 동안 작동하고 좁은 플러그가 필요하다. 표에서 JX는 좁은 플러그와 네 시간을 제공한다. (D)와 (A)는 플러그가 넓고 (B)는 세 시간뿐이다. recessed는 표면보다 안으로 들어간 상태다."
           },
           {
             "type": "detail",
@@ -2010,7 +2013,7 @@
               "q": "병원은 배터리 팩과 함께 무엇을 돌려받고 싶은가?"
             },
             "answer": 2,
-            "explain": "여자가 “return the pack with its cable”라고 했다. (A) 스피커와 (D) 안내판, (B) 일정표는 빌린 팩의 부속품으로 돌려달라고 한 물건이 아니다. cable은 장치 사이로 전원 등을 보내는 선이다."
+            "explain": "(C) 여자가 “return the pack with its cable”라고 했다. (A) 스피커와 (D) 안내판, (B) 일정표는 빌린 팩의 부속품으로 돌려달라고 한 물건이 아니다. cable은 장치 사이로 전원 등을 보내는 선이다."
           },
           {
             "type": "suggest",
@@ -2031,7 +2034,7 @@
               "q": "남자는 여자에게 무엇을 확인해 달라고 하는가?"
             },
             "answer": 0,
-            "explain": "“Check the case before you leave the clinic”이라고 케이블이 맞는지 확인한다. (C) 방문 규정, (B) 무대 크기, (D) 일정 확인은 이 요청과 다르다. in case는 가능성이 있는 일에 대비한다는 뜻이다."
+            "explain": "(A) “Check the case before you leave the clinic”이라고 케이블이 맞는지 확인한다. (C) 방문 규정, (B) 무대 크기, (D) 일정 확인은 이 요청과 다르다. in case는 가능성이 있는 일에 대비한다는 뜻이다."
           }
         ]
       },
@@ -2125,7 +2128,7 @@
               "q": "고객은 무엇을 가져오고 싶다고 요청했는가?"
             },
             "answer": 1,
-            "explain": "여자는 “bring a second lamp”라는 요청을 전달했다. (D)의 의자는 뒤 예약자가 가져오고 (A) 작업대나 (C) 예약표를 하나 더 가져오는 요청이 아니다. sign-up schedule은 신청자와 예약 시각을 담은 일정표다."
+            "explain": "(B) 여자는 “bring a second lamp”라는 요청을 전달했다. (D)의 의자는 뒤 예약자가 가져오고 (A) 작업대나 (C) 예약표를 하나 더 가져오는 요청이 아니다. sign-up schedule은 신청자와 예약 시각을 담은 일정표다."
           },
           {
             "type": "suggest",
@@ -2146,7 +2149,7 @@
               "q": "남자는 바로 다음 예약에 관해 무엇이라고 하는가?"
             },
             "answer": 0,
-            "explain": "“keep their booking where it is”라고 의자 고객 일정을 유지한다. (B) 취소와 (D) 시간 변경, (C) 다른 사람에게 넘기는 일은 하지 않는다. booking은 특정 시간을 잡은 예약을 뜻한다."
+            "explain": "(A) “keep their booking where it is”라고 의자 고객 일정을 유지한다. (B) 취소와 (D) 시간 변경, (C) 다른 사람에게 넘기는 일은 하지 않는다. booking은 특정 시간을 잡은 예약을 뜻한다."
           },
           {
             "type": "graphic",
@@ -2167,7 +2170,7 @@
               "q": "도표를 보라. 여자는 추가 조명에 어느 시각을 제안해야 하는가?"
             },
             "answer": 0,
-            "explain": "일이 끝나는 세 시 이후 빈 회차 중 전기 작업대가 필요하다. 4시 30분만 비어 있고 전기 작업대가 있다. (C)는 세 시 전, (B)는 일반 탁자, (D)는 이미 예약됐다. slot은 일정표에 정해진 시간대다."
+            "explain": "(A) 일이 끝나는 세 시 이후 빈 회차 중 전기 작업대가 필요하다. 4시 30분만 비어 있고 전기 작업대가 있다. (C)는 세 시 전, (B)는 일반 탁자, (D)는 이미 예약됐다. slot은 일정표에 정해진 시간대다."
           }
         ]
       },
@@ -2261,7 +2264,7 @@
               "q": "화자들은 왜 다른 설문 기기를 검토하는가?"
             },
             "answer": 1,
-            "explain": "“including visitors without a membership”를 포함해 전체 방문객의 응답을 받으려 한다. (C) 판독기와 (D) 제목 표시, (A) 고장이 원인이 아니라 회원 번호 입력 방식이 걸림돌이다. nonmember는 회원이 아닌 사람이다."
+            "explain": "(B) “including visitors without a membership”를 포함해 전체 방문객의 응답을 받으려 한다. (C) 판독기와 (D) 제목 표시, (A) 고장이 원인이 아니라 회원 번호 입력 방식이 걸림돌이다. nonmember는 회원이 아닌 사람이다."
           },
           {
             "type": "graphic",
@@ -2282,7 +2285,7 @@
               "q": "도표를 보라. 여자는 어느 단말기를 선택해야 하는가?"
             },
             "answer": 3,
-            "explain": "비회원 이용과 감사 전표 출력이 모두 필요하다. 표에서 LX가 두 조건을 만족한다. (B)는 회원 전용, (A)는 출력 불가, (C)는 회원 전용이고 출력도 불가능하다. terminal은 이용자가 직접 조작하는 전자 장치다."
+            "explain": "(D) 비회원 이용과 감사 전표 출력이 모두 필요하다. 표에서 LX가 두 조건을 만족한다. (B)는 회원 전용, (A)는 출력 불가, (C)는 회원 전용이고 출력도 불가능하다. terminal은 이용자가 직접 조작하는 전자 장치다."
           },
           {
             "type": "suggest",
@@ -2303,7 +2306,7 @@
               "q": "전표의 로고 밑에는 무엇이 나와야 하는가?"
             },
             "answer": 1,
-            "explain": "“write the exhibition title below it”의 it은 센터 로고다. (D) 기종, (C) 회원 번호, (A) 데스크 위치는 설문을 식별하도록 넣으라고 한 정보가 아니다. layout은 문서 요소의 배치다."
+            "explain": "(B) “write the exhibition title below it”의 it은 센터 로고다. (D) 기종, (C) 회원 번호, (A) 데스크 위치는 설문을 식별하도록 넣으라고 한 정보가 아니다. layout은 문서 요소의 배치다."
           }
         ]
       }
@@ -2364,7 +2367,7 @@
               "q": "화자는 왜 전화하는가?"
             },
             "answer": 0,
-            "explain": "“returning your call about the appointment”라고 상담의 시간과 방식을 안내한다. (B)의 입금과 (C)의 신청서 분실은 없고 (D) 지점도 방문할 수 있다. return a call은 전화에 응답해 다시 걸다다."
+            "explain": "(A) “returning your call about the appointment”라고 상담의 시간과 방식을 안내한다. (B)의 입금과 (C)의 신청서 분실은 없고 (D) 지점도 방문할 수 있다. return a call은 전화에 응답해 다시 걸다다."
           },
           {
             "type": "detail",
@@ -2385,7 +2388,7 @@
               "q": "화자는 상담 방법으로 무엇을 언급하는가?"
             },
             "answer": 0,
-            "explain": "“over a video call”이라고 방문하지 않고 상담할 방법을 제시한다. (B)는 지점 대신 고객 사무실을 방문하는 방식이고 (D) 단체 세미나나 (C) 설문은 계좌 상담 방법이 아니다. in person은 직접 만나서라는 뜻이다."
+            "explain": "(A) “over a video call”이라고 방문하지 않고 상담할 방법을 제시한다. (B)는 지점 대신 고객 사무실을 방문하는 방식이고 (D) 단체 세미나나 (C) 설문은 계좌 상담 방법이 아니다. in person은 직접 만나서라는 뜻이다."
           },
           {
             "type": "suggest",
@@ -2406,7 +2409,7 @@
               "q": "청자는 답장에 무엇을 해야 하는가?"
             },
             "answer": 3,
-            "explain": "“reply with the method you prefer”라고 하므로 영상 또는 지점 방문을 고른다. (B)의 잔액, (C)의 예약 부탁, (A)의 지점 목록을 회신하라는 요청이 아니다. method는 어떤 일을 진행하는 방법이다."
+            "explain": "(D) “reply with the method you prefer”라고 하므로 영상 또는 지점 방문을 고른다. (B)의 잔액, (C)의 예약 부탁, (A)의 지점 목록을 회신하라는 요청이 아니다. method는 어떤 일을 진행하는 방법이다."
           }
         ]
       },
@@ -2465,7 +2468,7 @@
               "q": "청자는 어디에 서 있어야 하는가?"
             },
             "answer": 2,
-            "explain": "“the paved area in front of the shed”가 관람 위치다. (D) 잔디는 물을 줬고 (A)의 문 근처는 체험용 식물 자리다. (B)의 진열대는 공구를 보관한다. paving은 콘크리트나 돌 등으로 포장된 부분이다."
+            "explain": "(C) “the paved area in front of the shed”가 관람 위치다. (D) 잔디는 물을 줬고 (A)의 문 근처는 체험용 식물 자리다. (B)의 진열대는 공구를 보관한다. paving은 콘크리트나 돌 등으로 포장된 부분이다."
           },
           {
             "type": "detail",
@@ -2486,7 +2489,7 @@
               "q": "무엇을 먼저 시연하는가?"
             },
             "answer": 1,
-            "explain": "“begin with the small hand tools”라고 시연 순서를 밝혔다. (A)는 큰 장비에 해당하더라도 점심 후이며 (C) 탁자와 (D) 정문은 시연 품목이 아니다. pruning shears는 가지치기용 가위다."
+            "explain": "(B) “begin with the small hand tools”라고 시연 순서를 밝혔다. (A)는 큰 장비에 해당하더라도 점심 후이며 (C) 탁자와 (D) 정문은 시연 품목이 아니다. pruning shears는 가지치기용 가위다."
           },
           {
             "type": "suggest",
@@ -2507,7 +2510,7 @@
               "q": "청자는 진열대에서 공구를 꺼내기 전에 무엇을 해야 하는가?"
             },
             "answer": 0,
-            "explain": "“ask the instructor before taking a tool off the display rack”이라고 한다. (D) 물은 이미 줬고 (B) 시연용 식물을 제공하며 (C) 자리 구매는 공구 사용 허가와 다르다. take off는 올려 두거나 걸린 것을 떼어 내다다."
+            "explain": "(A) “ask the instructor before taking a tool off the display rack”이라고 한다. (D) 물은 이미 줬고 (B) 시연용 식물을 제공하며 (C) 자리 구매는 공구 사용 허가와 다르다. take off는 올려 두거나 걸린 것을 떼어 내다다."
           }
         ]
       },
@@ -2566,7 +2569,7 @@
               "q": "수조에서는 무엇을 시험하는가?"
             },
             "answer": 2,
-            "explain": "“tests models of rescue boats”라고 첫 줄에서 목적을 밝힌다. (A) 카메라는 시험을 기록하고 (D) 펌프는 물을 보내며 (B) 실물 방벽을 시험하지 않는다. rescue boat는 사람을 구조하는 배다."
+            "explain": "(C) “tests models of rescue boats”라고 첫 줄에서 목적을 밝힌다. (A) 카메라는 시험을 기록하고 (D) 펌프는 물을 보내며 (B) 실물 방벽을 시험하지 않는다. rescue boat는 사람을 구조하는 배다."
           },
           {
             "type": "detail",
@@ -2587,7 +2590,7 @@
               "q": "센터는 왜 물의 흐름을 이용하는가?"
             },
             "answer": 1,
-            "explain": "“imitate the conditions near the harbor mouth”라고 물 흐름을 사용한다. (D) 유리 청소와 (A) 카메라 이동, (C) 보관 방법을 위해 물을 쓰지 않는다. imitate는 상태나 행동을 본떠 재현하다다."
+            "explain": "(B) “imitate the conditions near the harbor mouth”라고 물 흐름을 사용한다. (D) 유리 청소와 (A) 카메라 이동, (C) 보관 방법을 위해 물을 쓰지 않는다. imitate는 상태나 행동을 본떠 재현하다다."
           },
           {
             "type": "suggest",
@@ -2608,7 +2611,7 @@
               "q": "방문객은 왜 왼쪽 창으로 보아야 하는가?"
             },
             "answer": 3,
-            "explain": "“keep the path to the pump open”이 이유다. (C) 의자와 (A) 바닥 공사는 창을 정한 이유가 아니고 (B)의 출입증은 출구에서 반납한다. keep a path open은 통로를 쓸 수 있게 비워 두다다."
+            "explain": "(D) “keep the path to the pump open”이 이유다. (C) 의자와 (A) 바닥 공사는 창을 정한 이유가 아니고 (B)의 출입증은 출구에서 반납한다. keep a path open은 통로를 쓸 수 있게 비워 두다다."
           }
         ]
       },
@@ -2667,7 +2670,7 @@
               "q": "경제 보도의 주제는 무엇인가?"
             },
             "answer": 2,
-            "explain": "“compare the cost of holding basic accounts”라는 계획을 알린다. (D) 폐쇄나 (A) 영업 변경이 아니며 (B)의 도서관은 비교표 인쇄물을 받는 장소다. hold an account는 금융 계좌를 보유하다는 말이다."
+            "explain": "(C) “compare the cost of holding basic accounts”라는 계획을 알린다. (D) 폐쇄나 (A) 영업 변경이 아니며 (B)의 도서관은 비교표 인쇄물을 받는 장소다. hold an account는 금융 계좌를 보유하다는 말이다."
           },
           {
             "type": "detail",
@@ -2688,7 +2691,7 @@
               "q": "기본 표 아래에는 무엇이 나오는가?"
             },
             "answer": 3,
-            "explain": "“temporary fee reductions will be listed below”라고 한다. (C)의 개인 이름, (B)의 주소, (A)의 인터뷰 일정은 표 아래에 따로 적을 항목이 아니다. temporary는 일정 기간만 이어지는 한시적이라는 뜻이다."
+            "explain": "(D) “temporary fee reductions will be listed below”라고 한다. (C)의 개인 이름, (B)의 주소, (A)의 인터뷰 일정은 표 아래에 따로 적을 항목이 아니다. temporary는 일정 기간만 이어지는 한시적이라는 뜻이다."
           },
           {
             "type": "detail",
@@ -2709,7 +2712,7 @@
               "q": "사람들은 어디에서 인쇄본을 받을 수 있는가?"
             },
             "answer": 3,
-            "explain": "“Printed copies will be available at the public library”라고 안내한다. (B) 방송국과 (C) 위원회는 보도와 자료 작성에 관련되고 (A) 다섯 기관이 자료 수치를 제공했다. 다만 인쇄본 수령 장소는 도서관이다. printed copy는 종이에 인쇄한 사본이다."
+            "explain": "(D) “Printed copies will be available at the public library”라고 안내한다. (B) 방송국과 (C) 위원회는 보도와 자료 작성에 관련되고 (A) 다섯 기관이 자료 수치를 제공했다. 다만 인쇄본 수령 장소는 도서관이다. printed copy는 종이에 인쇄한 사본이다."
           }
         ]
       },
@@ -2768,7 +2771,7 @@
               "q": "어떤 것이 원래 자리에 남아 있는가?"
             },
             "answer": 1,
-            "explain": "“old benches are still in their original positions”라고 한다. (C) 사진은 전시를 위해 기증받았고 (A) 매표 창구나 (D) 책상의 기존 배치를 유지했다고 하지 않았다. original position은 처음 놓였던 위치다."
+            "explain": "(B) “old benches are still in their original positions”라고 한다. (C) 사진은 전시를 위해 기증받았고 (A) 매표 창구나 (D) 책상의 기존 배치를 유지했다고 하지 않았다. original position은 처음 놓였던 위치다."
           },
           {
             "type": "detail",
@@ -2789,7 +2792,7 @@
               "q": "누가 사진을 기증했는가?"
             },
             "answer": 2,
-            "explain": "사진은 “donated by local families”라고 했다. (D)는 다음 달 설명을 녹음하고 (B)는 사진과 연도를 연결하며 (A)의 공사 직원은 사진 기증자가 아니다. donate는 대가 없이 물품을 기부하다다."
+            "explain": "(C) 사진은 “donated by local families”라고 했다. (D)는 다음 달 설명을 녹음하고 (B)는 사진과 연도를 연결하며 (A)의 공사 직원은 사진 기증자가 아니다. donate는 대가 없이 물품을 기부하다다."
           },
           {
             "type": "suggest",
@@ -2810,7 +2813,7 @@
               "q": "설명을 제공하고 싶다면 청자는 누구에게 연락해야 하는가?"
             },
             "answer": 2,
-            "explain": "“speak to the curator tonight”이라고 설명 기증의 담당자를 지정한다. (D) 기관사와 (B) 교장은 자료를 받는 사람으로 나오지 않으며 (A)는 시설을 수리하는 역할이다. contribute는 자료나 도움을 보태다다."
+            "explain": "(C) “speak to the curator tonight”이라고 설명 기증의 담당자를 지정한다. (D) 기관사와 (B) 교장은 자료를 받는 사람으로 나오지 않으며 (A)는 시설을 수리하는 역할이다. contribute는 자료나 도움을 보태다다."
           }
         ]
       },
@@ -2869,7 +2872,7 @@
               "q": "청자는 무엇을 준비 중인가?"
             },
             "answer": 1,
-            "explain": "“guide … how to repair a broken product under our service plan”이 작업 중인 안내서다. (D) 판매 목록, (C) 채용 계약서, (A) 영수증 수거표는 수리 절차를 설명하는 자료가 아니다. service plan은 일정 조건에서 서비스를 제공하는 계약이다."
+            "explain": "(B) “guide … how to repair a broken product under our service plan”이 작업 중인 안내서다. (D) 판매 목록, (C) 채용 계약서, (A) 영수증 수거표는 수리 절차를 설명하는 자료가 아니다. service plan은 일정 조건에서 서비스를 제공하는 계약이다."
           },
           {
             "type": "intention",
@@ -2890,7 +2893,7 @@
               "q": "화자는 왜 “첫 단계를 수월하게 합시다”라고 하는가?"
             },
             "answer": 1,
-            "explain": "고객은 영수증이 집에 있어도 “the model number”를 제시할 수 있으므로 처음에는 그 번호를 묻자고 한다. (A)의 운반, (D)의 가격 인하, (C)의 종이 두께가 아니다. initial은 처음의라는 뜻이다."
+            "explain": "(B) 고객은 영수증이 집에 있어도 “the model number”를 제시할 수 있으므로 처음에는 그 번호를 묻자고 한다. (A)의 운반, (D)의 가격 인하, (C)의 종이 두께가 아니다. initial은 처음의라는 뜻이다."
           },
           {
             "type": "suggest",
@@ -2911,7 +2914,7 @@
               "q": "인쇄가 시작되기 전에 상담 직원 한 명은 무엇을 해야 하는가?"
             },
             "answer": 2,
-            "explain": "“ask her to read it aloud before we print it”이 요청이다. (A) 가격 확인, (D) 번호 추가, (B) 영수증 주문은 인쇄 전 점검 과제가 아니다. aloud는 주변에서 들을 수 있게 소리 내는 것이다."
+            "explain": "(C) “ask her to read it aloud before we print it”이 요청이다. (A) 가격 확인, (D) 번호 추가, (B) 영수증 주문은 인쇄 전 점검 과제가 아니다. aloud는 주변에서 들을 수 있게 소리 내는 것이다."
           }
         ]
       },
@@ -2970,7 +2973,7 @@
               "q": "어떤 제품을 광고하는가?"
             },
             "answer": 1,
-            "explain": "“a folding desk for a narrow room”을 판매한다. (C) 문은 재야 할 공간을 설명할 때 나온다. (D) 주방 수납장과 (A) 전시실 탁자 판매는 광고 내용이 아니다. fold up은 접어 부피를 줄이다다."
+            "explain": "(B) “a folding desk for a narrow room”을 판매한다. (C) 문은 재야 할 공간을 설명할 때 나온다. (D) 주방 수납장과 (A) 전시실 탁자 판매는 광고 내용이 아니다. fold up은 접어 부피를 줄이다다."
           },
           {
             "type": "intention",
@@ -2991,7 +2994,7 @@
               "q": "화자는 왜 “바닥에 차지하는 크기부터 보세요”라고 하는가?"
             },
             "answer": 0,
-            "explain": "책상을 펼치면 문을 막을 수 있어 공간을 먼저 확인하라는 말이다. (D) 매장 출입구, (B) 매트 구입, (C) 차량 치수와 관계없다. footprint는 여기서 바닥에 차지하는 면적이다."
+            "explain": "(A) 책상을 펼치면 문을 막을 수 있어 공간을 먼저 확인하라는 말이다. (D) 매장 출입구, (B) 매트 구입, (C) 차량 치수와 관계없다. footprint는 여기서 바닥에 차지하는 면적이다."
           },
           {
             "type": "detail",
@@ -3012,7 +3015,7 @@
               "q": "이번 주말 가격에는 무엇이 포함되는가?"
             },
             "answer": 1,
-            "explain": "“include delivery within town”이라고 한다. (A) 설치, (C) 기존 가구 수거, (D) 마을 밖 운송을 가격에 포함한다고 설명하지 않았다. delivery는 주문품을 고객에게 가져다주는 배송이다."
+            "explain": "(B) “include delivery within town”이라고 한다. (A) 설치, (C) 기존 가구 수거, (D) 마을 밖 운송을 가격에 포함한다고 설명하지 않았다. delivery는 주문품을 고객에게 가져다주는 배송이다."
           }
         ]
       },
@@ -3071,7 +3074,7 @@
               "q": "회원은 행사에서 무엇을 할 것인가?"
             },
             "answer": 3,
-            "explain": "“choose the market's new logo”라고 투표의 목적을 밝혔다. (B) 명단에 이름을 올리거나 (C) 매장 개설을 논의하는 행사가 아니고 (A)의 점심값도 투표 대상이 아니다. ballot card는 투표할 때 표시하는 카드다."
+            "explain": "(D) “choose the market's new logo”라고 투표의 목적을 밝혔다. (B) 명단에 이름을 올리거나 (C) 매장 개설을 논의하는 행사가 아니고 (A)의 점심값도 투표 대상이 아니다. ballot card는 투표할 때 표시하는 카드다."
           },
           {
             "type": "detail",
@@ -3092,7 +3095,7 @@
               "q": "일부 회원은 왜 카드를 두 장 이상 받았는가?"
             },
             "answer": 3,
-            "explain": "카드는 목록의 “one for each shop name”으로 발송했다. (A)는 집계를 돕는 역할, (B)는 로고 공모에 관한 말이며, (C) 점심에는 투표가 아니라 집계를 한다. partnership은 공동으로 하는 사업이다."
+            "explain": "(D) 카드는 목록의 “one for each shop name”으로 발송했다. (A)는 집계를 돕는 역할, (B)는 로고 공모에 관한 말이며, (C) 점심에는 투표가 아니라 집계를 한다. partnership은 공동으로 하는 사업이다."
           },
           {
             "type": "intention",
@@ -3113,7 +3116,7 @@
               "q": "화자는 왜 “한 사람당 봉투 하나입니다”라고 하는가?"
             },
             "answer": 0,
-            "explain": "카드를 두 개 받아도 “mark just one of them”이라 회원은 한 표만 행사한다. (C) 여분 카드는 반납하고 (B) 데스크 방문 인원 수와 관계없다. (D) 매장이 아니라 회원 한 명 기준이다. cast a vote는 표를 행사하다다."
+            "explain": "(A) 카드를 두 개 받아도 “mark just one of them”이라 회원은 한 표만 행사한다. (C) 여분 카드는 반납하고 (B) 데스크 방문 인원 수와 관계없다. (D) 매장이 아니라 회원 한 명 기준이다. cast a vote는 표를 행사하다다."
           }
         ]
       },
@@ -3207,7 +3210,7 @@
               "q": "누가 안내판에 들어갈 이미지를 골랐는가?"
             },
             "answer": 1,
-            "explain": "“The new staff members have already chosen the picture”라고 한다. (A)는 사진을 볼 사람이고 (C)의 홍보팀에서 표지판을 빌린다. (D) 인쇄 담당자가 그림을 골랐다고 하지 않았다. tabletop은 책상이나 탁자 위에 놓고 쓰는이라는 뜻이다."
+            "explain": "(B) “The new staff members have already chosen the picture”라고 한다. (A)는 사진을 볼 사람이고 (C)의 홍보팀에서 표지판을 빌린다. (D) 인쇄 담당자가 그림을 골랐다고 하지 않았다. tabletop은 책상이나 탁자 위에 놓고 쓰는이라는 뜻이다."
           },
           {
             "type": "graphic",
@@ -3228,7 +3231,7 @@
               "q": "도표를 보라. 대출 부서는 어느 삽입물을 사용해야 하는가?"
             },
             "answer": 0,
-            "explain": "가로가 세로보다 길고 재사용 가능한 제품이 필요하다. KN은 가로 36, 세로 24센티미터이며 재사용 표기가 있다. (C)는 가로가 더 짧고 (B)는 정사각형, (D)는 일회용이다. reusable은 다시 사용할 수 있다는 뜻이다."
+            "explain": "(A) 가로가 세로보다 길고 재사용 가능한 제품이 필요하다. KN은 가로 36, 세로 24센티미터이며 재사용 표기가 있다. (C)는 가로가 더 짧고 (B)는 정사각형, (D)는 일회용이다. reusable은 다시 사용할 수 있다는 뜻이다."
           },
           {
             "type": "suggest",
@@ -3249,7 +3252,7 @@
               "q": "청자는 안내판을 언제 돌려주어야 하는가?"
             },
             "answer": 0,
-            "explain": "“as soon as the fair ends”라고 반납 시점을 밝혔다. (D) 새 인쇄물을 기다리지 않고 (C) 사진은 이미 골랐다. (B)의 개장 전에는 안내판을 아직 써야 한다. as soon as는 일이 끝나는 대로 바로라는 표현이다."
+            "explain": "(A) “as soon as the fair ends”라고 반납 시점을 밝혔다. (D) 새 인쇄물을 기다리지 않고 (C) 사진은 이미 골랐다. (B)의 개장 전에는 안내판을 아직 써야 한다. as soon as는 일이 끝나는 대로 바로라는 표현이다."
           }
         ]
       },
@@ -3343,7 +3346,7 @@
               "q": "화자는 왜 전화하는가?"
             },
             "answer": 3,
-            "explain": "“about delivery of the appraisal”로 감정서를 전달할 때의 조건을 확인한다. (A) 견적 요청이나 (C) 회의 취소, (B) 보험금 심사 결과는 이 전화의 목적이 아니다. appraisal은 가치에 관한 평가나 감정서다."
+            "explain": "(D) “about delivery of the appraisal”로 감정서를 전달할 때의 조건을 확인한다. (A) 견적 요청이나 (C) 회의 취소, (B) 보험금 심사 결과는 이 전화의 목적이 아니다. appraisal은 가치에 관한 평가나 감정서다."
           },
           {
             "type": "detail",
@@ -3364,7 +3367,7 @@
               "q": "기사는 왜 남쪽 사업장을 이용해야 하는가?"
             },
             "answer": 0,
-            "explain": "“the north entrance is closed to delivery vehicles”라 남쪽으로 오라고 한다. (C)는 데스크 자체의 운영 시간이고 (D) 감정인의 근무지, (B) 대상 건물의 위치는 출입 조건이 아니다. delivery vehicle은 배송에 쓰는 차량이다."
+            "explain": "(A) “the north entrance is closed to delivery vehicles”라 남쪽으로 오라고 한다. (C)는 데스크 자체의 운영 시간이고 (D) 감정인의 근무지, (B) 대상 건물의 위치는 출입 조건이 아니다. delivery vehicle은 배송에 쓰는 차량이다."
           },
           {
             "type": "graphic",
@@ -3385,7 +3388,7 @@
               "q": "도표를 보라. 배송 기사는 어느 데스크를 찾아야 하는가?"
             },
             "answer": 2,
-            "explain": "수요일 오전 열 시에 남쪽 사업장에서 감정서 수령 서명을 할 수 있어야 한다. L 데스크는 그 시각에 열고 감정서에 서명할 수 있다. (A)는 북쪽, (B)는 감정서를 받지 않고 (D)는 열한 시에 문을 연다. sign for는 물품을 받았음을 서명으로 확인하다다."
+            "explain": "(C) 수요일 오전 열 시에 남쪽 사업장에서 감정서 수령 서명을 할 수 있어야 한다. L 데스크는 그 시각에 열고 감정서에 서명할 수 있다. (A)는 북쪽, (B)는 감정서를 받지 않고 (D)는 열한 시에 문을 연다. sign for는 물품을 받았음을 서명으로 확인하다다."
           }
         ]
       }
@@ -3405,7 +3408,7 @@
         ],
         "answer": 2,
         "ko": "운송업체가 파손된 상자 두 개를 수거하겠다고 하면 재고실 감독자가 그 상자를 따로 둘 것이다.",
-        "explain": "운송업체의 동의가 있으면 이어질 미래 동작이므로 will set aside가 맞다. (D)는 서술 동사 역할을 하지 못하고 (B)와 (A)는 이미 따로 두었다는 뜻이다. set aside는 다른 물건과 분리해 따로 두다다."
+        "explain": "(C) 운송업체의 동의가 있으면 이어질 미래 동작이므로 will set aside가 맞다. (D)는 서술 동사 역할을 하지 못하고 (B)와 (A)는 이미 따로 두었다는 뜻이다. set aside는 다른 물건과 분리해 따로 두다다."
       },
       {
         "id": "m-p5-102-02",
@@ -3421,7 +3424,7 @@
         ],
         "answer": 0,
         "ko": "두 숫자가 잘못된 행에 인쇄된 뒤 은행은 수수료 전단의 수정본을 발행했다.",
-        "explain": "a와 version 사이에서 판본의 상태를 설명하는 과거분사 corrected가 맞다. (B)는 부사, (C)는 수정이라는 명사, (D)는 동사의 단수형이다. issue는 문서나 자료를 공식적으로 내놓다라는 뜻이다."
+        "explain": "(A) a와 version 사이에서 판본의 상태를 설명하는 과거분사 corrected가 맞다. (B)는 부사, (C)는 수정이라는 명사, (D)는 동사의 단수형이다. issue는 문서나 자료를 공식적으로 내놓다라는 뜻이다."
       },
       {
         "id": "m-p5-102-03",
@@ -3437,7 +3440,7 @@
         ],
         "answer": 1,
         "ko": "참가자가 같은 날 도구 한 세트를 주문하면 박물관은 워크숍 참가비를 구매 대금에서 공제할 것이다.",
-        "explain": "미리 낸 참가비를 당일 구매 대금에 적용해 낼 금액을 줄이는 상황이다. (A)는 비용을 부담하다, (D)는 항목별로 적다, (C)는 돈을 거두다이다. credit A against B는 A의 금액을 B에서 공제해 주다라는 뜻이다."
+        "explain": "(B) 미리 낸 참가비를 당일 구매 대금에 적용해 낼 금액을 줄이는 상황이다. (A)는 비용을 부담하다, (D)는 항목별로 적다, (C)는 돈을 거두다이다. credit A against B는 A의 금액을 B에서 공제해 주다라는 뜻이다."
       },
       {
         "id": "m-p5-102-04",
@@ -3453,7 +3456,7 @@
         ],
         "answer": 3,
         "ko": "개정 방침에는 고객이 임대 계약에 서명하기 전에 장비를 시험할 수 있는 방이 나와 있다.",
-        "explain": "전치사 in의 목적어가 장소인 rooms를 받으므로 which가 맞다. (A)는 이미 장소를 나타내는 관계부사이고 (B)는 사람 목적격, (C)는 소유 관계를 나타낸다. sign a lease는 임대 계약에 서명하다다."
+        "explain": "(D) 전치사 in의 목적어가 장소인 rooms를 받으므로 which가 맞다. (A)는 이미 장소를 나타내는 관계부사이고 (B)는 사람 목적격, (C)는 소유 관계를 나타낸다. sign a lease는 임대 계약에 서명하다다."
       },
       {
         "id": "m-p5-102-05",
@@ -3469,7 +3472,7 @@
         ],
         "answer": 1,
         "ko": "회계 데스크가 검토 중에 원본을 요청할 경우에 대비해 영수증을 양식과 함께 보관하세요.",
-        "explain": "원본을 묻는 상황은 아직 확정되지 않은 가능성이므로 in case를 쓴다. (C)는 마치 그런 것처럼이고 (A)와 (D)는 뒤에 명사구를 받는 전치사구다. ask for the original은 원본을 요청하다다."
+        "explain": "(B) 원본을 묻는 상황은 아직 확정되지 않은 가능성이므로 in case를 쓴다. (C)는 마치 그런 것처럼이고 (A)와 (D)는 뒤에 명사구를 받는 전치사구다. ask for the original은 원본을 요청하다다."
       },
       {
         "id": "m-p5-102-06",
@@ -3485,7 +3488,7 @@
         ],
         "answer": 1,
         "ko": "이른 배송팀이 기다리지 않고 들어오도록 일곱 시에 앞쪽 문을 열어 주세요.",
-        "explain": "배송팀이 들어갈 수 있도록 잠금장치를 풀어야 한다. (A) 점검, (C) 장식, (D) 문 폭 축소는 입장할 수 있게 만드는 동작이 아니다. unlock은 잠금장치를 풀다다."
+        "explain": "(B) 배송팀이 들어갈 수 있도록 잠금장치를 풀어야 한다. (A) 점검, (C) 장식, (D) 문 폭 축소는 입장할 수 있게 만드는 동작이 아니다. unlock은 잠금장치를 풀다다."
       },
       {
         "id": "m-p5-102-07",
@@ -3501,7 +3504,7 @@
         ],
         "answer": 2,
         "ko": "어제 은행 홈페이지를 이용할 수 없게 되었을 때 회계팀은 월별 명세서를 검토 중이었다.",
-        "explain": "사이트가 중단되는 과거 시점에 진행 중인 검토라 was reviewing이 맞다. (D)는 미래의 진행, (B)는 팀이 검토 대상이 되는 수동, (A)는 반복이나 일반 사실을 나타낸다. become unavailable은 쓸 수 없게 되다다."
+        "explain": "(C) 사이트가 중단되는 과거 시점에 진행 중인 검토라 was reviewing이 맞다. (D)는 미래의 진행, (B)는 팀이 검토 대상이 되는 수동, (A)는 반복이나 일반 사실을 나타낸다. become unavailable은 쓸 수 없게 되다다."
       },
       {
         "id": "m-p5-102-08",
@@ -3517,7 +3520,7 @@
         ],
         "answer": 3,
         "ko": "선풍기 바람에 움직이지 않도록 봉인된 양식을 유리 덮개 아래에 놓으세요.",
-        "explain": "유리 덮개가 눌러 주도록 아래에 놓으라는 지시다. (A), (C), (B)는 뒤에 절을 이끄는 접속사이며 덮개와 양식의 위치를 나타내지 않는다. beneath는 아래에라는 뜻이다."
+        "explain": "(D) 유리 덮개가 눌러 주도록 아래에 놓으라는 지시다. (A), (C), (B)는 뒤에 절을 이끄는 접속사이며 덮개와 양식의 위치를 나타내지 않는다. beneath는 아래에라는 뜻이다."
       },
       {
         "id": "m-p5-102-09",
@@ -3533,7 +3536,7 @@
         ],
         "answer": 2,
         "ko": "관리자가 주기적으로 방의 배정을 바꿀 것으로 예상하므로 나중에 쉽게 바꿀 수 있도록 문에 붙이는 이름을 떼어 낼 수 있는 띠에 적었다.",
-        "explain": "떼었다 바꿀 수 있는 띠로 변경을 쉽게 만든다. (B)는 기각하거나 해고하다, (D)는 시간차를 두다, (A)는 회복하다로 교체를 용이하게 하지 않는다. facilitate는 어떤 절차나 조치를 더 쉽게 하다다."
+        "explain": "(C) 떼었다 바꿀 수 있는 띠로 변경을 쉽게 만든다. (B)는 기각하거나 해고하다, (D)는 시간차를 두다, (A)는 회복하다로 교체를 용이하게 하지 않는다. facilitate는 어떤 절차나 조치를 더 쉽게 하다다."
       },
       {
         "id": "m-p5-102-10",
@@ -3549,7 +3552,7 @@
         ],
         "answer": 0,
         "ko": "직원이 결제 전표 사본 두 장을 확인한 뒤 예치금을 전자 방식으로 기록했다.",
-        "explain": "was recorded라는 동작의 방식을 수식하는 부사가 맞다. (C)는 형용사, (B)는 전자 장비나 전자 공학이라는 명사, (D)는 전기를 공급하다라는 동사다. payment slip은 결제 정보를 담은 전표다."
+        "explain": "(A) was recorded라는 동작의 방식을 수식하는 부사가 맞다. (C)는 형용사, (B)는 전자 장비나 전자 공학이라는 명사, (D)는 전기를 공급하다라는 동사다. payment slip은 결제 정보를 담은 전표다."
       },
       {
         "id": "m-p5-102-11",
@@ -3565,7 +3568,7 @@
         ],
         "answer": 2,
         "ko": "지점에서 쓰지 않는 가구를 커뮤니티 센터에 기증할 계획이다. 센터는 이를 기증품으로 받기로 했다.",
-        "explain": "대가 없이 선물로 물품을 제공하는 상황이므로 donate가 맞다. (D)는 빌려주다, (A)는 팔다, (B)는 돌려주다로 무상 기증과 다르다. accept as a gift는 선물이나 기증품으로 받다다."
+        "explain": "(C) 대가 없이 선물로 물품을 제공하는 상황이므로 donate가 맞다. (D)는 빌려주다, (A)는 팔다, (B)는 돌려주다로 무상 기증과 다르다. accept as a gift는 선물이나 기증품으로 받다다."
       },
       {
         "id": "m-p5-102-12",
@@ -3581,7 +3584,7 @@
         ],
         "answer": 3,
         "ko": "금요일에 사진가들이 도착할 때까지 쇼윈도 전시품은 새 거치대에 배치되어 있을 것이다.",
-        "explain": "미래 기준 “By the time … arrive on Friday”까지 배치가 끝날 것이고 전시품은 배치되는 대상이므로 미래완료 수동태다. (C)는 과거 능동이고 (B)는 미래완료 능동이며 (A)는 과거 진행이다. display stand는 물건을 보기 좋게 올려 두는 거치대다."
+        "explain": "(D) 미래 기준 “By the time … arrive on Friday”까지 배치가 끝날 것이고 전시품은 배치되는 대상이므로 미래완료 수동태다. (C)는 과거 능동이고 (B)는 미래완료 능동이며 (A)는 과거 진행이다. display stand는 물건을 보기 좋게 올려 두는 거치대다."
       },
       {
         "id": "m-p5-102-13",
@@ -3597,7 +3600,7 @@
         ],
         "answer": 2,
         "ko": "기술자가 프린터 옆에 나사 한 세트를 두고 갔다. 그가 돌아오면 나사를 건네주세요.",
-        "explain": "hand의 직접목적어로 앞의 복수명사 screws를 받는 them이 맞다. (A)는 소유격, (B)는 소유대명사, (D)는 주격이다. hand something to someone은 무엇을 누군가에게 건네다다."
+        "explain": "(C) hand의 직접목적어로 앞의 복수명사 screws를 받는 them이 맞다. (A)는 소유격, (B)는 소유대명사, (D)는 주격이다. hand something to someone은 무엇을 누군가에게 건네다다."
       },
       {
         "id": "m-p5-102-14",
@@ -3613,7 +3616,7 @@
         ],
         "answer": 1,
         "ko": "견본을 판매용 물품으로 오해하지 않도록 사진가가 올 때까지 카운터 뒤에 두세요. 라벨을 빼면 판매품과 똑같이 보인다.",
-        "explain": "견본을 다른 판매 물품과 혼동하는 것을 막으려 한다. (A)는 번역하다, (D)는 교환하다, (C)는 평가하다이며 견본을 판매품으로 잘못 판단한다는 뜻에 맞지 않는다. mistake A for B는 A를 B로 잘못 알다다."
+        "explain": "(B) 견본을 다른 판매 물품과 혼동하는 것을 막으려 한다. (A)는 번역하다, (D)는 교환하다, (C)는 평가하다이며 견본을 판매품으로 잘못 판단한다는 뜻에 맞지 않는다. mistake A for B는 A를 B로 잘못 알다다."
       },
       {
         "id": "m-p5-102-15",
@@ -3629,7 +3632,7 @@
         ],
         "answer": 1,
         "ko": "두 번째 현금 서랍에는 첫 번째의 두 배에 해당하는 동전 롤이 들어가므로 가장 바쁜 교대 시간에 사용한다.",
-        "explain": "뒤에 as many … as라는 원급 비교 틀이 있으므로 앞에 배수를 나타내는 twice를 붙인다. (D)는 than 비교, (A)는 셀 수 없는 양에 쓰는 표현, (C)는 순서를 나타낸다. coin roll은 종이에 감은 동전 묶음이다."
+        "explain": "(B) 뒤에 as many … as라는 원급 비교 틀이 있으므로 앞에 배수를 나타내는 twice를 붙인다. (D)는 than 비교, (A)는 셀 수 없는 양에 쓰는 표현, (C)는 순서를 나타낸다. coin roll은 종이에 감은 동전 묶음이다."
       },
       {
         "id": "m-p5-102-16",
@@ -3645,7 +3648,7 @@
         ],
         "answer": 3,
         "ko": "기술자가 장비 준비가 끝난 시점을 알려 줄 수 있도록 현재 사용하는 전화번호를 남겨 주세요.",
-        "explain": "a와 telephone number 사이에는 현재의 번호를 나타내는 형용사 current가 맞다. (B)는 부사, (C)는 통화라는 명사, (A)는 전류나 흐름의 복수형이다. leave a number는 연락할 번호를 남기다다."
+        "explain": "(D) a와 telephone number 사이에는 현재의 번호를 나타내는 형용사 current가 맞다. (B)는 부사, (C)는 통화라는 명사, (A)는 전류나 흐름의 복수형이다. leave a number는 연락할 번호를 남기다다."
       },
       {
         "id": "m-p5-102-17",
@@ -3661,7 +3664,7 @@
         ],
         "answer": 0,
         "ko": "교체 견적이 이전 증권의 금액을 넘어서 중개인은 상점 주인에게 유리 파손 보장 한도를 올리라고 권했다.",
-        "explain": "교체할 때 더 큰 비용이 든다는 단서가 있으므로 한도를 높인다는 raise가 맞다. (B)는 동봉하다, (D)는 뒤로 미루다, (C)는 배분하다이다. coverage limit는 보험사가 부담하는 보장 한도다."
+        "explain": "(A) 교체할 때 더 큰 비용이 든다는 단서가 있으므로 한도를 높인다는 raise가 맞다. (B)는 동봉하다, (D)는 뒤로 미루다, (C)는 배분하다이다. coverage limit는 보험사가 부담하는 보장 한도다."
       },
       {
         "id": "m-p5-102-18",
@@ -3677,7 +3680,7 @@
         ],
         "answer": 1,
         "ko": "큰 스튜디오가 수리로 닫혀서 강좌는 작은 스튜디오에서 열릴 것이다.",
-        "explain": "작은 방을 사용하는 이유를 완전한 절로 설명하므로 because를 쓴다. (A), (C), (D)는 명사구를 받는 전치사로 the large one is closed를 이끌지 못한다. take place는 행사가 열리다다."
+        "explain": "(B) 작은 방을 사용하는 이유를 완전한 절로 설명하므로 because를 쓴다. (A), (C), (D)는 명사구를 받는 전치사로 the large one is closed를 이끌지 못한다. take place는 행사가 열리다다."
       },
       {
         "id": "m-p5-102-19",
@@ -3693,7 +3696,7 @@
         ],
         "answer": 0,
         "ko": "이 합의에 따른 교통 수당은 7월 전에 가입한 회원만 받을 수 있다.",
-        "explain": "주어는 복수인 members이고 who절은 그 회원을 꾸민다. 서술 동사는 복수 현재형인 are다. (B)는 단수형이고 (C)와 (D)는 독립절을 완성할 서술 동사가 아니다. eligible for는 무엇을 받을 자격이 있다는 뜻이다."
+        "explain": "(A) 주어는 복수인 members이고 who절은 그 회원을 꾸민다. 서술 동사는 복수 현재형인 are다. (B)는 단수형이고 (C)와 (D)는 독립절을 완성할 서술 동사가 아니다. eligible for는 무엇을 받을 자격이 있다는 뜻이다."
       },
       {
         "id": "m-p5-102-20",
@@ -3709,7 +3712,7 @@
         ],
         "answer": 3,
         "ko": "첫 배송에는 여분의 고정 부품이 없었으니 철물 공급업체에 규격이 맞는 나사 한 봉을 주문에 추가해 달라고 하세요.",
-        "explain": "빠진 예비 물품을 보완하도록 나사를 더하는 경우다. (C)는 뺄셈하다, (A)는 마무리하다, (B)는 분배하다로 추가 제공과 다르다. supplement A with B는 B를 더해 A를 보완하다다."
+        "explain": "(D) 빠진 예비 물품을 보완하도록 나사를 더하는 경우다. (C)는 뺄셈하다, (A)는 마무리하다, (B)는 분배하다로 추가 제공과 다르다. supplement A with B는 B를 더해 A를 보완하다다."
       },
       {
         "id": "m-p5-102-21",
@@ -3725,7 +3728,7 @@
         ],
         "answer": 1,
         "ko": "보험사는 소규모 사업체에 장비 감정액을 해마다 확인하라고 꾸준히 요청해 왔다.",
-        "explain": "has been 뒤 형용사 보어 consistent는 행동의 일관성을 뜻한다. (A)는 명사, (C)는 부사, (D)는 이루어지다라는 동사라 주어의 상태를 설명하지 못한다. valuation은 물건의 평가 금액이다."
+        "explain": "(B) has been 뒤 형용사 보어 consistent는 행동의 일관성을 뜻한다. (A)는 명사, (C)는 부사, (D)는 이루어지다라는 동사라 주어의 상태를 설명하지 못한다. valuation은 물건의 평가 금액이다."
       },
       {
         "id": "m-p5-102-22",
@@ -3741,7 +3744,7 @@
         ],
         "answer": 3,
         "ko": "작성한 질문지를 늦어도 금요일 다섯 시까지 교육 부서로 보내 주세요.",
-        "explain": "“at the latest”가 마감 시각을 나타내어 그때까지 완료하라는 by를 쓴다. (C)는 기간, (A)는 가로질러, (B)는 시작점부터 계속이라는 뜻이라 기한을 나타내지 않는다. at the latest는 늦어도라는 뜻이다."
+        "explain": "(D) “at the latest”가 마감 시각을 나타내어 그때까지 완료하라는 by를 쓴다. (C)는 기간, (A)는 가로질러, (B)는 시작점부터 계속이라는 뜻이라 기한을 나타내지 않는다. at the latest는 늦어도라는 뜻이다."
       },
       {
         "id": "m-p5-102-23",
@@ -3757,7 +3760,7 @@
         ],
         "answer": 2,
         "ko": "건물 뒤에서 배송을 평소처럼 계속할 수 있도록 바닥 수리 일정을 잡을 것이다.",
-        "explain": "continue를 수식해 계속하는 방식을 나타내는 부사 normally가 필요하다. (B) 형용사, (A) 동사, (D) 명사는 이 자리에서 동작 방식을 나타내지 않는다. at the back of는 무엇의 뒤쪽에라는 뜻이다."
+        "explain": "(C) continue를 수식해 계속하는 방식을 나타내는 부사 normally가 필요하다. (B) 형용사, (A) 동사, (D) 명사는 이 자리에서 동작 방식을 나타내지 않는다. at the back of는 무엇의 뒤쪽에라는 뜻이다."
       },
       {
         "id": "m-p5-102-24",
@@ -3773,7 +3776,7 @@
         ],
         "answer": 1,
         "ko": "감독자는 2018년에 도입된 작은 인쇄 글씨를 찾아 새 라벨과 원본 라벨을 구별할 것이다.",
-        "explain": "인쇄 방식의 차이로 두 그룹을 식별한다. (C)는 시행하다, (A)는 보완하다, (D)는 이전하다라 자료의 제작 시기를 구분하지 않는다. distinguish A from B는 A와 B를 구별하다다."
+        "explain": "(B) 인쇄 방식의 차이로 두 그룹을 식별한다. (C)는 시행하다, (A)는 보완하다, (D)는 이전하다라 자료의 제작 시기를 구분하지 않는다. distinguish A from B는 A와 B를 구별하다다."
       },
       {
         "id": "m-p5-102-25",
@@ -3789,7 +3792,7 @@
         ],
         "answer": 0,
         "ko": "상자에 파일이 여덟 개 있지만 어느 것에도 양측이 서명한 사본은 들어 있지 않다.",
-        "explain": "여덟 개 가운데 해당하는 파일이 하나도 없다는 none이 맞다. (B)는 둘 중 어느 쪽도 아닌 경우다. (D) 다른 것들과 (C) 전부도 문맥 및 단수 contains에 맞지 않는다. both parties는 계약의 양 당사자다."
+        "explain": "(A) 여덟 개 가운데 해당하는 파일이 하나도 없다는 none이 맞다. (B)는 둘 중 어느 쪽도 아닌 경우다. (D) 다른 것들과 (C) 전부도 문맥 및 단수 contains에 맞지 않는다. both parties는 계약의 양 당사자다."
       },
       {
         "id": "m-p5-102-26",
@@ -3805,7 +3808,7 @@
         ],
         "answer": 0,
         "ko": "공정에서 어려운 부분은 원래 배관에 맞는 나사산을 가진 교체 밸브를 찾는 것이다.",
-        "explain": "a와 thread 사이에서 성질을 설명하는 형용사 compatible을 쓴다. (B)는 호환성이라는 명사, (C)는 부사, (D)는 공존하다라는 동사다. thread는 여기서 두 부품의 접합을 위해 파인 나사산이다."
+        "explain": "(A) a와 thread 사이에서 성질을 설명하는 형용사 compatible을 쓴다. (B)는 호환성이라는 명사, (C)는 부사, (D)는 공존하다라는 동사다. thread는 여기서 두 부품의 접합을 위해 파인 나사산이다."
       },
       {
         "id": "m-p5-102-27",
@@ -3821,7 +3824,7 @@
         ],
         "answer": 2,
         "ko": "예약이 만료되기 하루 전에 자동 알림을 받습니다.",
-        "explain": "an과 reminder 사이에서 알림 종류를 설명하는 형용사 automatic이 맞다. (B)는 부사, (D)는 자동화라는 명사, (A)는 자동화하다라는 동사다. expire는 기한이나 계약이 만료되다다."
+        "explain": "(C) an과 reminder 사이에서 알림 종류를 설명하는 형용사 automatic이 맞다. (B)는 부사, (D)는 자동화라는 명사, (A)는 자동화하다라는 동사다. expire는 기한이나 계약이 만료되다다."
       },
       {
         "id": "m-p5-102-28",
@@ -3837,7 +3840,7 @@
         ],
         "answer": 3,
         "ko": "모든 지점 직원이 새 강좌에 참석할 수 있도록 재무 책임자가 교육 예산에 추가 자금을 배정할 것이다.",
-        "explain": "교육에 쓸 몫으로 예산을 더 두는 allocate가 맞다. (C)는 동봉하다, (B)는 몰수당하다, (A)는 검증하다라 자금 몫을 정하지 않는다. branch employee는 지점 소속 직원이다."
+        "explain": "(D) 교육에 쓸 몫으로 예산을 더 두는 allocate가 맞다. (C)는 동봉하다, (B)는 몰수당하다, (A)는 검증하다라 자금 몫을 정하지 않는다. branch employee는 지점 소속 직원이다."
       },
       {
         "id": "m-p5-102-29",
@@ -3853,7 +3856,7 @@
         ],
         "answer": 2,
         "ko": "서명받을 계약서를 발송하기 전에 공급업체별 이름의 철자를 확인하세요. 법무팀은 첫 사본부터 정확한 이름으로 받아야 한다.",
-        "explain": "서명용으로 보내는 첫 사본부터 회사명이 정확해야 하므로 발송 전에 점검한다. (A)는 양보, (B)는 어떤 조치 대신 다른 행위를 선택한다는 뜻이고 (D)는 발송할 경우에 대비한다는 의미로 시간 순서를 지정하지 않는다. send out은 발송하다다."
+        "explain": "(C) 서명용으로 보내는 첫 사본부터 회사명이 정확해야 하므로 발송 전에 점검한다. (A)는 양보, (B)는 어떤 조치 대신 다른 행위를 선택한다는 뜻이고 (D)는 발송할 경우에 대비한다는 의미로 시간 순서를 지정하지 않는다. send out은 발송하다다."
       },
       {
         "id": "m-p5-102-30",
@@ -3869,7 +3872,7 @@
         ],
         "answer": 0,
         "ko": "기술자는 모든 시험 장비를 안에 들일 때까지 설비 출입구를 열린 채로 두어 달라고 요청했다.",
-        "explain": "요청의 requested that 다음에서는 원형 remain을 쓸 수 있다. (C) 단수 현재와 (B) 단순 과거는 이 요청을 전달하는 형식과 맞지 않고 (D)는 서술어가 될 수 없는 분사형이다. remain open은 열린 상태를 계속 유지하다다."
+        "explain": "(A) 요청의 requested that 다음에서는 원형 remain을 쓸 수 있다. (C) 단수 현재와 (B) 단순 과거는 이 요청을 전달하는 형식과 맞지 않고 (D)는 서술어가 될 수 없는 분사형이다. remain open은 열린 상태를 계속 유지하다다."
       }
     ],
     "6": [
@@ -3917,7 +3920,7 @@
               ]
             },
             "answer": 2,
-            "explain": "나무 틀을 보관해 뒀다가 전시가 끝날 때 그 안에 모형을 다시 포장한다. (B) 재건과 (A) 도색, (D) 설치는 전시 끝날 때 기존 포장 틀을 쓰는 이유가 아니다. repack은 다시 포장하다는 뜻이다."
+            "explain": "(C) 나무 틀을 보관해 뒀다가 전시가 끝날 때 그 안에 모형을 다시 포장한다. (B) 재건과 (A) 도색, (D) 설치는 전시 끝날 때 기존 포장 틀을 쓰는 이유가 아니다. repack은 다시 포장하다는 뜻이다."
           },
           {
             "blank": 2,
@@ -3937,7 +3940,7 @@
               ]
             },
             "answer": 2,
-            "explain": "이어지는 “that wording”이 받을 제작처 표기 문구를 먼저 제시한다. (B)의 모형 크기, (D)의 교실 담당자, (A)의 워크숍 시간은 사진 아래 인쇄할 문구가 아니다. credit line은 제작자나 출처를 밝히는 짧은 문구다."
+            "explain": "(C) 이어지는 “that wording”이 받을 제작처 표기 문구를 먼저 제시한다. (B)의 모형 크기, (D)의 교실 담당자, (A)의 워크숍 시간은 사진 아래 인쇄할 문구가 아니다. credit line은 제작자나 출처를 밝히는 짧은 문구다."
           },
           {
             "blank": 3,
@@ -3957,7 +3960,7 @@
               ]
             },
             "answer": 0,
-            "explain": "spelled가 나타내는 철자 표기의 방식을 설명하는 부사 correctly가 필요하다. (B)는 형용사 또는 원형 동사이고 (C)는 명사, (D)는 과거형이나 과거분사다. spell은 글자의 순서를 맞춰 단어를 표기하다라는 뜻이다."
+            "explain": "(A) spelled가 나타내는 철자 표기의 방식을 설명하는 부사 correctly가 필요하다. (B)는 형용사 또는 원형 동사이고 (C)는 명사, (D)는 과거형이나 과거분사다. spell은 글자의 순서를 맞춰 단어를 표기하다라는 뜻이다."
           },
           {
             "blank": 4,
@@ -3977,7 +3980,7 @@
               ]
             },
             "answer": 0,
-            "explain": "금요일 인쇄실로 보내기 전에 수정 내용을 받아야 한다. (B)의 양보나 (D)의 부정 조건은 기한을 정하지 않고 (C)는 인쇄 단계로 넘긴 다음이라는 뜻이라 수정 시간보다 늦다. go to the print room은 인쇄실로 넘어가다라는 뜻이다."
+            "explain": "(A) 금요일 인쇄실로 보내기 전에 수정 내용을 받아야 한다. (B)의 양보나 (D)의 부정 조건은 기한을 정하지 않고 (C)는 인쇄 단계로 넘긴 다음이라는 뜻이라 수정 시간보다 늦다. go to the print room은 인쇄실로 넘어가다라는 뜻이다."
           }
         ]
       },
@@ -4023,7 +4026,7 @@
               ]
             },
             "answer": 3,
-            "explain": "다음 주 수요일 오전 열 시까지 설치가 완료될 예정이므로 미래완료가 맞다. (B)는 그때 시작하므로 직원이 바로 설명을 붙일 수 없고 (C)는 과거 기준, (A)는 현재까지 이어지는 과정이다. fit은 여기서 설치하다다."
+            "explain": "(D) 다음 주 수요일 오전 열 시까지 설치가 완료될 예정이므로 미래완료가 맞다. (B)는 그때 시작하므로 직원이 바로 설명을 붙일 수 없고 (C)는 과거 기준, (A)는 현재까지 이어지는 과정이다. fit은 여기서 설치하다다."
           },
           {
             "blank": 2,
@@ -4043,7 +4046,7 @@
               ]
             },
             "answer": 3,
-            "explain": "도자기 전면의 돌출 정도가 나온 뒤 “projecting corners”와 통로에서 물리는 이유로 이어진다. (C)의 나사, (A)의 가격, (B)의 주차는 모서리가 통로로 튀어나오는 문제를 설명하지 않는다. project는 표면 밖으로 튀어나오다다."
+            "explain": "(D) 도자기 전면의 돌출 정도가 나온 뒤 “projecting corners”와 통로에서 물리는 이유로 이어진다. (C)의 나사, (A)의 가격, (B)의 주차는 모서리가 통로로 튀어나오는 문제를 설명하지 않는다. project는 표면 밖으로 튀어나오다다."
           },
           {
             "blank": 3,
@@ -4063,7 +4066,7 @@
               ]
             },
             "answer": 1,
-            "explain": "설명이 끝날 때까지 기다리라고 했으므로 설명 중만 빼고 사진 촬영이 가능하다. (C) 설명이 시작할 때, (D) 설명 중에도, (A) 설명 중에만 촬영한다는 뜻이라 다음 지시와 맞지 않는다. except when은 특정 시점을 제외한다는 뜻이다."
+            "explain": "(B) 설명이 끝날 때까지 기다리라고 했으므로 설명 중만 빼고 사진 촬영이 가능하다. (C) 설명이 시작할 때, (D) 설명 중에도, (A) 설명 중에만 촬영한다는 뜻이라 다음 지시와 맞지 않는다. except when은 특정 시점을 제외한다는 뜻이다."
           },
           {
             "blank": 4,
@@ -4083,7 +4086,7 @@
               ]
             },
             "answer": 0,
-            "explain": "치수를 재려는 방문객이 쓸 공간을 따로 준비했다. (C) 차단, (D) 보고, (B) 분리는 사용하도록 공간을 확보한다는 뜻이 아니다. take measurements는 치수를 재다다."
+            "explain": "(A) 치수를 재려는 방문객이 쓸 공간을 따로 준비했다. (C) 차단, (D) 보고, (B) 분리는 사용하도록 공간을 확보한다는 뜻이 아니다. take measurements는 치수를 재다다."
           }
         ]
       },
@@ -4131,7 +4134,7 @@
               ]
             },
             "answer": 2,
-            "explain": "번호판으로 이용 차량에 청구된 통행료를 대조한다. (A) 허가증, (D) 지도, (B) 할인은 요금을 지급하라고 보내는 문서가 아니다. toll operator는 도로 통행료를 부과하는 운영사다."
+            "explain": "(C) 번호판으로 이용 차량에 청구된 통행료를 대조한다. (A) 허가증, (D) 지도, (B) 할인은 요금을 지급하라고 보내는 문서가 아니다. toll operator는 도로 통행료를 부과하는 운영사다."
           },
           {
             "blank": 2,
@@ -4151,7 +4154,7 @@
               ]
             },
             "answer": 1,
-            "explain": "“those records”가 가리키는 두 자료를 소개한 뒤 지급 요청 때 회계팀에 보낸다. (D) 승차 인원, (A) 운행 경로, (C) 점검 주기는 제출할 서류가 아니다. booking confirmation은 예약을 확인해 주는 문서다."
+            "explain": "(B) “those records”가 가리키는 두 자료를 소개한 뒤 지급 요청 때 회계팀에 보낸다. (D) 승차 인원, (A) 운행 경로, (C) 점검 주기는 제출할 서류가 아니다. booking confirmation은 예약을 확인해 주는 문서다."
           },
           {
             "blank": 3,
@@ -4171,7 +4174,7 @@
               ]
             },
             "answer": 3,
-            "explain": "두 가지 비용을 어떻게 표시하는지 show를 꾸미는 부사 separately가 맞다. (C)는 형용사나 원형 동사이고 (B)는 단수 동사, (A)는 분리라는 명사다. extra charge는 기본 금액 외 추가 비용이다."
+            "explain": "(D) 두 가지 비용을 어떻게 표시하는지 show를 꾸미는 부사 separately가 맞다. (C)는 형용사나 원형 동사이고 (B)는 단수 동사, (A)는 분리라는 명사다. extra charge는 기본 금액 외 추가 비용이다."
           },
           {
             "blank": 4,
@@ -4191,7 +4194,7 @@
               ]
             },
             "answer": 2,
-            "explain": "배정과 취소 사이의 두 시간을 나타내므로 two hours after가 맞다. (D) 대조, (A) 목적, (B) 양보는 두 사건의 시간 순서를 표현하지 않는다. no travel은 실제로 차를 운행하지 않았음을 표시한다."
+            "explain": "(C) 배정과 취소 사이의 두 시간을 나타내므로 two hours after가 맞다. (D) 대조, (A) 목적, (B) 양보는 두 사건의 시간 순서를 표현하지 않는다. no travel은 실제로 차를 운행하지 않았음을 표시한다."
           }
         ]
       },
@@ -4239,7 +4242,7 @@
               ]
             },
             "answer": 1,
-            "explain": "목요일 정오에 수정 견적이 기존 것을 대체했고 금요일에 관리자가 기존 것을 수락했다. 기준 과거보다 먼저 끝난 동작이므로 had replaced다. (C)는 대체 전이고 (A)는 미래 기준, (D)는 이후에 일어난 일이다. revised estimate는 수정 견적이다."
+            "explain": "(B) 목요일 정오에 수정 견적이 기존 것을 대체했고 금요일에 관리자가 기존 것을 수락했다. 기준 과거보다 먼저 끝난 동작이므로 had replaced다. (C)는 대체 전이고 (A)는 미래 기준, (D)는 이후에 일어난 일이다. revised estimate는 수정 견적이다."
           },
           {
             "blank": 2,
@@ -4259,7 +4262,7 @@
               ]
             },
             "answer": 1,
-            "explain": "다음의 “That figure”는 금요일 주문의 수량에 맞는 칸막이 소계를 말한다. (D) 개장, (C) 페이지 수, (A) 보관 장소는 그 금액을 제시하지 않는다. subtotal은 항목 중 일부만 더한 소계다."
+            "explain": "(B) 다음의 “That figure”는 금요일 주문의 수량에 맞는 칸막이 소계를 말한다. (D) 개장, (C) 페이지 수, (A) 보관 장소는 그 금액을 제시하지 않는다. subtotal은 항목 중 일부만 더한 소계다."
           },
           {
             "blank": 3,
@@ -4279,7 +4282,7 @@
               ]
             },
             "answer": 3,
-            "explain": "칸막이와 별도로 집게만 주문할 때의 가격을 미리 알아야 한다. (B) 환불과 (A) 잔액, (C) 결제 영수증은 주문 전에 공급업체가 알려 줄 견적과 다르다. quote는 예상 가격이나 견적을 뜻한다."
+            "explain": "(D) 칸막이와 별도로 집게만 주문할 때의 가격을 미리 알아야 한다. (B) 환불과 (A) 잔액, (C) 결제 영수증은 주문 전에 공급업체가 알려 줄 견적과 다르다. quote는 예상 가격이나 견적을 뜻한다."
           },
           {
             "blank": 4,
@@ -4299,7 +4302,7 @@
               ]
             },
             "answer": 0,
-            "explain": "서면 답을 받는 시점까지 주문을 보류하도록 not … until을 쓴다. (B) 대조와 (C) 이유, (D) 때를 제외하는 말은 답변이 오기까지 기다린다는 것을 표현하지 않는다. confirm an order는 주문을 확정하다다."
+            "explain": "(A) 서면 답을 받는 시점까지 주문을 보류하도록 not … until을 쓴다. (B) 대조와 (C) 이유, (D) 때를 제외하는 말은 답변이 오기까지 기다린다는 것을 표현하지 않는다. confirm an order는 주문을 확정하다다."
           }
         ]
       }
@@ -4349,7 +4352,7 @@
               "q": "고객은 제본된 페이지를 어디에 놓아야 하는가?"
             },
             "answer": 2,
-            "explain": "묶인 문서는 “use the glass surface under the lid”라고 한다. (A)의 급지 장치는 낱장용이다. (B)의 데스크와 (D)의 쟁반은 스캔 면이 아니다. bound는 여러 장을 붙이거나 꿰매 묶은 상태다."
+            "explain": "(C) 묶인 문서는 “use the glass surface under the lid”라고 한다. (A)의 급지 장치는 낱장용이다. (B)의 데스크와 (D)의 쟁반은 스캔 면이 아니다. bound는 여러 장을 붙이거나 꿰매 묶은 상태다."
           },
           {
             "type": "detail",
@@ -4370,7 +4373,7 @@
               "q": "한 번의 작업에서 몇 페이지까지 스캔할 수 있는가?"
             },
             "answer": 0,
-            "explain": "“scan up to six pages”라고 기기 한도를 정한다. (C)의 두 분은 이미지 표시 시간이고 (B)와 (D)는 한 번에 스캔할 수 있는 한도로 안내되지 않았다. up to는 최대라는 뜻이다."
+            "explain": "(A) “scan up to six pages”라고 기기 한도를 정한다. (C)의 두 분은 이미지 표시 시간이고 (B)와 (D)는 한 번에 스캔할 수 있는 한도로 안내되지 않았다. up to는 최대라는 뜻이다."
           }
         ]
       },
@@ -4450,7 +4453,7 @@
               "q": "16시 07분에 Jenson이 “줄자가 설명하게 하세요”라고 한 의도는 무엇인가?"
             },
             "answer": 1,
-            "explain": "“dimensions visible along the frame”인 사진으로 두 그림 중 큰 작품임을 보여 줄 수 있다. (D)의 선반이나 (A)의 방은 확인 대상이 아니며 (C) 줄자 구입비를 청구하지 않는다. tape measure는 길이를 재는 줄자다."
+            "explain": "(B) “dimensions visible along the frame”인 사진으로 두 그림 중 큰 작품임을 보여 줄 수 있다. (D)의 선반이나 (A)의 방은 확인 대상이 아니며 (C) 줄자 구입비를 청구하지 않는다. tape measure는 길이를 재는 줄자다."
           },
           {
             "type": "detail",
@@ -4471,7 +4474,7 @@
               "q": "Kyra는 파일명에 무엇을 추가해야 하는가?"
             },
             "answer": 1,
-            "explain": "마지막 메시지에서 “put the artist's surname in the filename”이라고 한다. (D) 보험사와 (C) 수리 날짜를 더하는 요청은 없고 (A) 방 이름으로는 이미 두 작품을 구별하기 어려웠다. surname은 성을 뜻한다."
+            "explain": "(B) 마지막 메시지에서 “put the artist's surname in the filename”이라고 한다. (D) 보험사와 (C) 수리 날짜를 더하는 요청은 없고 (A) 방 이름으로는 이미 두 작품을 구별하기 어려웠다. surname은 성을 뜻한다."
           }
         ]
       },
@@ -4519,7 +4522,7 @@
               "q": "쟁반의 어느 부분을 떼어 낼 수 있는가?"
             },
             "answer": 1,
-            "explain": "“a detachable handle”이므로 떼는 부분은 손잡이다. (C) 바닥과 (D) 구멍은 병을 세우는 본체이고 (A)는 쟁반의 고정된 테두리다. detachable은 필요할 때 분리할 수 있다는 뜻이다."
+            "explain": "(B) “a detachable handle”이므로 떼는 부분은 손잡이다. (C) 바닥과 (D) 구멍은 병을 세우는 본체이고 (A)는 쟁반의 고정된 테두리다. detachable은 필요할 때 분리할 수 있다는 뜻이다."
           },
           {
             "type": "detail",
@@ -4540,7 +4543,7 @@
               "q": "판매 첫 주에는 무엇을 무료로 제공하는가?"
             },
             "answer": 0,
-            "explain": "“a spare handle at no extra charge”가 첫 주 혜택이다. (D) 병은 받침 구멍에 놓고 (B) 식기세척기 선반은 세척할 때 사용한다. (C) 쟁반 본체를 무료로 준다고 하지 않았다. spare는 여분을 뜻한다."
+            "explain": "(A) “a spare handle at no extra charge”가 첫 주 혜택이다. (D) 병은 받침 구멍에 놓고 (B) 식기세척기 선반은 세척할 때 사용한다. (C) 쟁반 본체를 무료로 준다고 하지 않았다. spare는 여분을 뜻한다."
           }
         ]
       },
@@ -4596,7 +4599,7 @@
               "q": "설명회는 어디에서 열리는가?"
             },
             "answer": 0,
-            "explain": "변경 후 장소는 “Oak Room at the library”다. (B)는 이전 계획이고 (C)는 차량을 세우는 곳의 입구다. (D) 관리인 사무실로 오라는 말은 없다. branch lobby는 지점의 로비다."
+            "explain": "(A) 변경 후 장소는 “Oak Room at the library”다. (B)는 이전 계획이고 (C)는 차량을 세우는 곳의 입구다. (D) 관리인 사무실로 오라는 말은 없다. branch lobby는 지점의 로비다."
           },
           {
             "type": "inference",
@@ -4617,7 +4620,7 @@
               "q": "Jent 씨는 참가자가 무엇을 가져올 필요가 없다고 하는가?"
             },
             "answer": 2,
-            "explain": "“There is no need to bring your own documents”라고 한다. (D)의 질문은 가져오라고 했다. (B) 확인 번호와 (A) 열쇠는 설명회에서 예외로 거론한 물품이 아니다. fictional agreement는 설명을 위해 만든 가상 계약서다."
+            "explain": "(C) “There is no need to bring your own documents”라고 한다. (D)의 질문은 가져오라고 했다. (B) 확인 번호와 (A) 열쇠는 설명회에서 예외로 거론한 물품이 아니다. fictional agreement는 설명을 위해 만든 가상 계약서다."
           }
         ]
       },
@@ -4667,7 +4670,7 @@
               "q": "지점의 대기 순번에서 어떤 점을 바꿨는가?"
             },
             "answer": 3,
-            "explain": "“choose one of two ticket types”이고 각각 길이가 다른 업무에 해당한다. (A)는 온라인 절차, (B)는 입장 기준이 아니며 (C)는 창구 수 운영 방식이 아니다. queue는 사람들이 기다리며 서는 줄이다."
+            "explain": "(D) “choose one of two ticket types”이고 각각 길이가 다른 업무에 해당한다. (A)는 온라인 절차, (B)는 입장 기준이 아니며 (C)는 창구 수 운영 방식이 아니다. queue는 사람들이 기다리며 서는 줄이다."
           },
           {
             "type": "inference",
@@ -4688,7 +4691,7 @@
               "q": "지점은 왜 화면에 방문 이유를 표시하지 않기로 했는가?"
             },
             "answer": 3,
-            "explain": "방문 이유를 넣으면 고객이 “prefer to keep private”한 정보가 공개될 수 있다. (A)의 순번 발행량, (C)의 지점 위치, (B)의 상담 길이로 인해 제외한 것이 아니다. reveal은 드러내거나 공개하다라는 뜻이다."
+            "explain": "(D) 방문 이유를 넣으면 고객이 “prefer to keep private”한 정보가 공개될 수 있다. (A)의 순번 발행량, (C)의 지점 위치, (B)의 상담 길이로 인해 제외한 것이 아니다. reveal은 드러내거나 공개하다라는 뜻이다."
           },
           {
             "type": "detail",
@@ -4709,7 +4712,7 @@
               "q": "다른 지점 변경 여부에 무엇이 영향을 미치는가?"
             },
             "answer": 1,
-            "explain": "다른 지점은 “depend on what those visitors report”에 따라 결정한다. (C)의 신청 건수나 (D)의 경쟁사 비용을 비교하는 내용이 아니며 (A) 프린터 도입 여부가 기준도 아니다. depend on은 무엇에 따라 결정되다다."
+            "explain": "(B) 다른 지점은 “depend on what those visitors report”에 따라 결정한다. (C)의 신청 건수나 (D)의 경쟁사 비용을 비교하는 내용이 아니며 (A) 프린터 도입 여부가 기준도 아니다. depend on은 무엇에 따라 결정되다다."
           }
         ]
       },
@@ -4759,7 +4762,7 @@
               "q": "직원들은 가장 큰 견본으로 무엇을 확인해야 하는가?"
             },
             "answer": 0,
-            "explain": "첫 단락에 “test whether the flap stays closed”라고 한다. (B)의 번호는 견본을 찾기 위한 것이고 (D) 선반 하중과 (C) 창문용 천의 적합성을 시험하는 게 아니다. flap은 봉투를 덮어 닫는 부분이다."
+            "explain": "(A) 첫 단락에 “test whether the flap stays closed”라고 한다. (B)의 번호는 견본을 찾기 위한 것이고 (D) 선반 하중과 (C) 창문용 천의 적합성을 시험하는 게 아니다. flap은 봉투를 덮어 닫는 부분이다."
           },
           {
             "type": "detail",
@@ -4780,7 +4783,7 @@
               ]
             },
             "answer": 0,
-            "explain": "“because the old envelopes bent at the corners”가 종이를 바꾼 근거다. (C)의 색과 (B)의 번호 읽기는 종이 선택의 이유가 아니고 (D) 당기는 띠도 적용을 요청했다. stiff는 쉽게 휘지 않는다는 뜻이다."
+            "explain": "(A) “because the old envelopes bent at the corners”가 종이를 바꾼 근거다. (C)의 색과 (B)의 번호 읽기는 종이 선택의 이유가 아니고 (D) 당기는 띠도 적용을 요청했다. stiff는 쉽게 휘지 않는다는 뜻이다."
           },
           {
             "type": "synonym",
@@ -4801,7 +4804,7 @@
               "q": "세 번째 단락의 “prototype”과 가장 가까운 뜻은?"
             },
             "answer": 3,
-            "explain": "대량 주문 승인 전 공급업체가 보낸 봉투 한 장의 평가를 요청한다. (A) 주문 전량은 나중에 보내고 (C) 공간과 (B) 조직은 견본을 뜻하지 않는다. prototype은 검토나 시험을 앞둔 시제품이다.",
+            "explain": "(D) 대량 주문 승인 전 공급업체가 보낸 봉투 한 장의 평가를 요청한다. (A) 주문 전량은 나중에 보내고 (C) 공간과 (B) 조직은 견본을 뜻하지 않는다. prototype은 검토나 시험을 앞둔 시제품이다.",
             "ref": {
               "passage": 0,
               "paragraph": 2
@@ -4863,7 +4866,7 @@
               "q": "편지의 목적은 무엇인가?"
             },
             "answer": 2,
-            "explain": "“Your monthly payment date will be the tenth”라고 바뀐 날짜를 확인한다. (A)의 지급액은 같다. (D)의 리프트는 대출 용도이고 (B) 저축 계좌를 열라는 안내가 아니다. payment schedule은 지급 일정이다."
+            "explain": "(C) “Your monthly payment date will be the tenth”라고 바뀐 날짜를 확인한다. (A)의 지급액은 같다. (D)의 리프트는 대출 용도이고 (B) 저축 계좌를 열라는 안내가 아니다. payment schedule은 지급 일정이다."
           },
           {
             "type": "detail",
@@ -4884,7 +4887,7 @@
               "q": "Kesten 씨는 자동 지급에 대해 무엇이라고 하는가?"
             },
             "answer": 0,
-            "explain": "“already linked to the new date”가 자동이체 상태다. (C) 마지막 달은 그대로이고 (B) 은행 설정을 바꿀 필요 없다. (D)의 종이 사본은 이력 요청에 한한다. linked to는 무엇과 연결돼 있다는 뜻이다."
+            "explain": "(A) “already linked to the new date”가 자동이체 상태다. (C) 마지막 달은 그대로이고 (B) 은행 설정을 바꿀 필요 없다. (D)의 종이 사본은 이력 요청에 한한다. linked to는 무엇과 연결돼 있다는 뜻이다."
           },
           {
             "type": "detail",
@@ -4905,7 +4908,7 @@
               "q": "Lane 씨가 종이 대출 이력을 받으려면 무엇을 해야 하는가?"
             },
             "answer": 3,
-            "explain": "“Call the lending desk”가 대출 이력 인쇄본을 요청하는 방법이다. (C) 세입자와 (B) 개인 일정은 변경 날짜에만 관련 있고 (A) 새 지급을 설정하지 않는다. loan history는 이전 대출 거래나 납입 기록이다."
+            "explain": "(D) “Call the lending desk”가 대출 이력 인쇄본을 요청하는 방법이다. (C) 세입자와 (B) 개인 일정은 변경 날짜에만 관련 있고 (A) 새 지급을 설정하지 않는다. loan history는 이전 대출 거래나 납입 기록이다."
           }
         ]
       },
@@ -5003,7 +5006,7 @@
               "q": "Jonah는 원래 주문에 어떤 문제가 있다고 했는가?"
             },
             "answer": 1,
-            "explain": "“two assistants also need a frame for demonstrations”라고 추가분을 지적한다. (C)의 사물함은 이미 있으며 (A) 날짜와 (D) 부서 이름은 처음 수량 문제의 원인이 아니다. allow for는 필요한 것을 미리 고려하다다."
+            "explain": "(B) “two assistants also need a frame for demonstrations”라고 추가분을 지적한다. (C)의 사물함은 이미 있으며 (A) 날짜와 (D) 부서 이름은 처음 수량 문제의 원인이 아니다. allow for는 필요한 것을 미리 고려하다다."
           },
           {
             "type": "intention",
@@ -5024,7 +5027,7 @@
               "q": "10시 07분에 Kari가 “두 묶음을 나눠 두세요”라고 한 의도는 무엇인가?"
             },
             "answer": 1,
-            "explain": "“don't send the shop one order that combines the quantities”로 다른 예산 항목의 주문을 구분한다. (A) 배송은 함께 할 수 있고 (D) 교실이나 (C) 크기에 따라 틀을 나누라는 말은 아니다. assign은 비용을 항목에 분류한다는 뜻으로 쓴다."
+            "explain": "(B) “don't send the shop one order that combines the quantities”로 다른 예산 항목의 주문을 구분한다. (A) 배송은 함께 할 수 있고 (D) 교실이나 (C) 크기에 따라 틀을 나누라는 말은 아니다. assign은 비용을 항목에 분류한다는 뜻으로 쓴다."
           },
           {
             "type": "detail",
@@ -5045,7 +5048,7 @@
               "q": "조교용 물품의 구매는 누가 승인해야 하는가?"
             },
             "answer": 3,
-            "explain": "Kari가 “Ask the training department to approve those”라고 한다. (B)는 물품 수령 장소, (C)는 판매처, (A)는 학생용 물품을 쓰는 사람이며 조교용 예산 승인자가 아니다. purchase request는 구매를 승인받기 위해 제출하는 요청이다."
+            "explain": "(D) Kari가 “Ask the training department to approve those”라고 한다. (B)는 물품 수령 장소, (C)는 판매처, (A)는 학생용 물품을 쓰는 사람이며 조교용 예산 승인자가 아니다. purchase request는 구매를 승인받기 위해 제출하는 요청이다."
           },
           {
             "type": "detail",
@@ -5066,7 +5069,7 @@
               "q": "Jonah는 배송 물품과 함께 매장에서 무엇을 제공하도록 요청하는가?"
             },
             "answer": 3,
-            "explain": "마지막에 “Ask for separate labels”라고 한다. (A)의 학생용 추가분이나 (B)의 열쇠, (C)의 배치도를 주문에 넣어 달라는 말은 아니다. tell which box는 상자를 구분한다는 뜻이다."
+            "explain": "(D) 마지막에 “Ask for separate labels”라고 한다. (A)의 학생용 추가분이나 (B)의 열쇠, (C)의 배치도를 주문에 넣어 달라는 말은 아니다. tell which box는 상자를 구분한다는 뜻이다."
           }
         ]
       },
@@ -5116,7 +5119,7 @@
               "q": "고객이 영수증을 잃어버렸다면 결제 참조 번호를 어디에서 찾을 수 있는가?"
             },
             "answer": 2,
-            "explain": "“find the first number on their next account statement”가 대체 확인 방법이다. (D) 수리 기록과 (A) 명판은 기기 정보이고 (B) 봉투에 개별 결제 참조 번호가 있다는 안내는 없다. reference number는 관련 기록을 찾아볼 번호다."
+            "explain": "(C) “find the first number on their next account statement”가 대체 확인 방법이다. (D) 수리 기록과 (A) 명판은 기기 정보이고 (B) 봉투에 개별 결제 참조 번호가 있다는 안내는 없다. reference number는 관련 기록을 찾아볼 번호다."
           },
           {
             "type": "detail",
@@ -5137,7 +5140,7 @@
               "q": "고객은 어떤 문제를 장비 담당 데스크에 알려야 하는가?"
             },
             "answer": 1,
-            "explain": "“a problem with the screen”은 장비 담당 데스크에 알린다. (A) 결제액은 결제 참조 번호로 고객 지원 데스크가 조회하고 (C)의 주소나 (D)의 지점 이름은 기기 수리 문제와 다르다. delay in printing은 인쇄가 늦어지는 일이다."
+            "explain": "(B) “a problem with the screen”은 장비 담당 데스크에 알린다. (A) 결제액은 결제 참조 번호로 고객 지원 데스크가 조회하고 (C)의 주소나 (D)의 지점 이름은 기기 수리 문제와 다르다. delay in printing은 인쇄가 늦어지는 일이다."
           },
           {
             "type": "detail",
@@ -5158,11 +5161,11 @@
               "q": "우편 명세서에 어떤 정보가 계속 표시되는가?"
             },
             "answer": 3,
-            "explain": "“show the name of the branch that processed each payment”라고 안내했다. (B) 창구 번호는 영수증에서만 볼 수 있고 (A) 직원 이름과 (C) 고장 시각은 우편 명세서에 나오지 않는다. process a payment는 결제를 처리하다다."
+            "explain": "(D) “show the name of the branch that processed each payment”라고 안내했다. (B) 창구 번호는 영수증에서만 볼 수 있고 (A) 직원 이름과 (C) 고장 시각은 우편 명세서에 나오지 않는다. process a payment는 결제를 처리하다다."
           },
           {
             "type": "insertion",
-            "q": "Where does this sentence best belong? “For an equipment fault, however, the more useful reference is the desk number.”",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"For an equipment fault, however, the more useful reference is the desk number.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5229,7 +5232,7 @@
               "q": "고객이 이전에 겪은 문제는 무엇인가?"
             },
             "answer": 2,
-            "explain": "“larger covers would catch on the handrail”라 계단으로 가져가기 어려웠다. (D) 집게 위치, (A) 부두 운영일, (B) 창 누수는 그때의 운반 문제와 다르다. catch on은 무엇에 걸리다는 말이다."
+            "explain": "(C) “larger covers would catch on the handrail”라 계단으로 가져가기 어려웠다. (D) 집게 위치, (A) 부두 운영일, (B) 창 누수는 그때의 운반 문제와 다르다. catch on은 무엇에 걸리다는 말이다."
           },
           {
             "type": "synonym",
@@ -5250,7 +5253,7 @@
               "q": "두 번째 단락의 “level”과 가장 가까운 뜻은?"
             },
             "answer": 0,
-            "explain": "다리를 고정해 불균일한 포장면에서도 상판이 수평을 유지한다. (D) 다리는 고정하고 (B)의 표면 광택이나 (C)의 장기 안정성을 말하는 문장이 아니다. level은 표면이 기울어지지 않은 상태다.",
+            "explain": "(A) 다리를 고정해 불균일한 포장면에서도 상판이 수평을 유지한다. (D) 다리는 고정하고 (B)의 표면 광택이나 (C)의 장기 안정성을 말하는 문장이 아니다. level은 표면이 기울어지지 않은 상태다.",
             "ref": {
               "passage": 0,
               "paragraph": 1
@@ -5275,11 +5278,11 @@
               "q": "부두 예약은 처음에 언제 이용할 수 있는가?"
             },
             "answer": 3,
-            "explain": "“on Wednesday afternoons this month”가 첫 일정이다. (A) 평일 매일, (C) 작업실 마감 후, (B) 주말 이틀로 운영한다고 하지 않았다. appointment는 미리 약속한 시간이다."
+            "explain": "(D) “on Wednesday afternoons this month”가 첫 일정이다. (A) 평일 매일, (C) 작업실 마감 후, (B) 주말 이틀로 운영한다고 하지 않았다. appointment는 미리 약속한 시간이다."
           },
           {
             "type": "insertion",
-            "q": "Where does this sentence best belong? “For example, say whether a damaged seam has to be sewn with a machine.”",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"For example, say whether a damaged seam has to be sewn with a machine.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5367,7 +5370,7 @@
               "q": "공지에는 대여 전에 발견한 자국에 관해 무엇이라고 나오는가?"
             },
             "answer": 1,
-            "explain": "“record its location on the loan form”이라고 한다. (C)의 제거와 (D)의 테이프 표시, (A)의 수리비 선결제가 필요한 것은 아니다. loan form은 물건을 빌릴 때 쓰는 대여 서류다."
+            "explain": "(B) “record its location on the loan form”이라고 한다. (C)의 제거와 (D)의 테이프 표시, (A)의 수리비 선결제가 필요한 것은 아니다. loan form은 물건을 빌릴 때 쓰는 대여 서류다."
           },
           {
             "type": "detail",
@@ -5388,7 +5391,7 @@
               "q": "판매자는 토요일 오후에 용기를 어디에 반납할 수 있는가?"
             },
             "answer": 1,
-            "explain": "“The desk is open for returns every afternoon except Sunday”이므로 토요일에도 시장 데스크에서 받는다. (A) 호텔, (D) 공급업체, (C) 길가 좌판은 시장 대여 용기의 반납처가 아니다. stallholder는 시장 판매대를 운영하는 사람이다."
+            "explain": "(B) “The desk is open for returns every afternoon except Sunday”이므로 토요일에도 시장 데스크에서 받는다. (A) 호텔, (D) 공급업체, (C) 길가 좌판은 시장 대여 용기의 반납처가 아니다. stallholder는 시장 판매대를 운영하는 사람이다."
           },
           {
             "type": "inference",
@@ -5409,7 +5412,7 @@
               "q": "Lenn 씨는 어느 용기를 요청해야 하는가?"
             },
             "answer": 2,
-            "explain": "이메일에 12센티미터 이하이고 세워야 한다고 했다. 공지에 따르면 이런 물품은 얕은 상자다. (A)는 세울 필요가 없는 물건, (B)는 15센티미터 이상, (D)는 서로 분리할 물품용이다. upright는 똑바로 세운 상태다.",
+            "explain": "(C) 이메일에 12센티미터 이하이고 세워야 한다고 했다. 공지에 따르면 이런 물품은 얕은 상자다. (A)는 세울 필요가 없는 물건, (B)는 15센티미터 이상, (D)는 서로 분리할 물품용이다. upright는 똑바로 세운 상태다.",
             "crossRef": true
           },
           {
@@ -5431,7 +5434,7 @@
               "q": "기사는 하역을 위해 무엇을 가져가야 하는가?"
             },
             "answer": 1,
-            "explain": "호텔 출입구의 단차 때문에 “bring the portable ramp”라고 지시했다. (C) 열쇠나 (A) 계약서, (D) 흙의 측정기는 하역 통로의 단차를 넘는 데 쓰이지 않는다. portable ramp는 옮길 수 있는 경사로다."
+            "explain": "(B) 호텔 출입구의 단차 때문에 “bring the portable ramp”라고 지시했다. (C) 열쇠나 (A) 계약서, (D) 흙의 측정기는 하역 통로의 단차를 넘는 데 쓰이지 않는다. portable ramp는 옮길 수 있는 경사로다."
           },
           {
             "type": "detail",
@@ -5452,7 +5455,7 @@
               "q": "Lenton 씨는 토요일에 용기를 어떻게 쓸 계획인가?"
             },
             "answer": 3,
-            "explain": "“collecting the plants from the supplier on Saturday morning”에 재사용할 계획이다. (A) 호텔 배달은 금요일이고 (C) 수업이나 (B) 호텔의 영구 보관을 말하지 않았다. unload는 차량 등의 짐을 내리다다."
+            "explain": "(D) “collecting the plants from the supplier on Saturday morning”에 재사용할 계획이다. (A) 호텔 배달은 금요일이고 (C) 수업이나 (B) 호텔의 영구 보관을 말하지 않았다. unload는 차량 등의 짐을 내리다다."
           }
         ]
       },
@@ -5523,7 +5526,7 @@
               "q": "코디네이터는 언제 방문 안내를 보내는가?"
             },
             "answer": 0,
-            "explain": "메모가 “sends a reminder two days before each visit”이라고 안내한다. (D)는 방문 당일로 늦고 (C)의 장비 배달과 (B)의 개점은 방문 일정과 별개다. reminder는 예정된 일을 상기시키는 알림이다."
+            "explain": "(A) 메모가 “sends a reminder two days before each visit”이라고 안내한다. (D)는 방문 당일로 늦고 (C)의 장비 배달과 (B)의 개점은 방문 일정과 별개다. reminder는 예정된 일을 상기시키는 알림이다."
           },
           {
             "type": "inference",
@@ -5544,7 +5547,7 @@
               "q": "Jant 씨의 방문은 어느 코드로 등록해야 하는가?"
             },
             "answer": 2,
-            "explain": "이메일에서는 프린터에 직접 종이를 넣어 보려 한다. 메모에서 교육자와 함께 장비를 직접 쓰면 JK다. (A)는 예산 논의, (B)는 동료 및 건물 소개, (D)는 창구 참관이다. load paper는 기계에 종이를 넣다다.",
+            "explain": "(C) 이메일에서는 프린터에 직접 종이를 넣어 보려 한다. 메모에서 교육자와 함께 장비를 직접 쓰면 JK다. (A)는 예산 논의, (B)는 동료 및 건물 소개, (D)는 창구 참관이다. load paper는 기계에 종이를 넣다다.",
             "crossRef": true
           },
           {
@@ -5566,7 +5569,7 @@
               "q": "Jant 씨는 왜 다음 달 전에 프린터를 보려 하는가?"
             },
             "answer": 3,
-            "explain": "“I don't want … to learn its controls on the day it arrives”라 미리 조작을 연습하려 한다. (C) 기종 변경, (B) 비용 문의를 하지 않고 (A) 창구 참관도 원하지 않는다. controls는 장치를 조작하는 버튼이나 조절부다."
+            "explain": "(D) “I don't want … to learn its controls on the day it arrives”라 미리 조작을 연습하려 한다. (C) 기종 변경, (B) 비용 문의를 하지 않고 (A) 창구 참관도 원하지 않는다. controls는 장치를 조작하는 버튼이나 조절부다."
           },
           {
             "type": "detail",
@@ -5587,7 +5590,7 @@
               "q": "Jant 씨는 방문에 무엇을 가져갈 것인가?"
             },
             "answer": 2,
-            "explain": "“bring the reference sheet that came with our order”라고 한다. (B)의 명함과 (D)의 고객 대장 대신 기기 자료를 가져가고 (A)의 장비는 다음 달 도착한다. reference sheet는 작업에 참고하는 설명 자료다."
+            "explain": "(C) “bring the reference sheet that came with our order”라고 한다. (B)의 명함과 (D)의 고객 대장 대신 기기 자료를 가져가고 (A)의 장비는 다음 달 도착한다. reference sheet는 작업에 참고하는 설명 자료다."
           },
           {
             "type": "detail",
@@ -5608,7 +5611,7 @@
               "q": "Jant 씨는 언제 돌아올 것으로 예상하는가?"
             },
             "answer": 3,
-            "explain": "이메일 마지막에 “before the evening shift begins”라고 한다. (C) 정오는 출발 시각이며 (A) 점심 휴식이나 (B) 지점 개장이 귀환 시점이 아니다. shift는 교대로 일하는 시간대다."
+            "explain": "(D) 이메일 마지막에 “before the evening shift begins”라고 한다. (C) 정오는 출발 시각이며 (A) 점심 휴식이나 (B) 지점 개장이 귀환 시점이 아니다. shift는 교대로 일하는 시간대다."
           }
         ]
       },
@@ -5746,7 +5749,7 @@
               "q": "장비를 옮긴 뒤 청구서는 어디에 보관해야 하는가?"
             },
             "answer": 1,
-            "explain": "메모에서 “Invoices should stay in the accounts folder”라고 한다. (A)의 공급업체와 (C)의 가방, (D)의 재고실은 장비 배송 또는 보관에 관련될 수 있지만 회계 자료를 둘 위치가 아니다. invoice는 청구서다."
+            "explain": "(B) 메모에서 “Invoices should stay in the accounts folder”라고 한다. (A)의 공급업체와 (C)의 가방, (D)의 재고실은 장비 배송 또는 보관에 관련될 수 있지만 회계 자료를 둘 위치가 아니다. invoice는 청구서다."
           },
           {
             "type": "detail",
@@ -5767,7 +5770,7 @@
               "q": "배송에서 어느 물품이 누락되었는가?"
             },
             "answer": 0,
-            "explain": "표 아래 “The cable … was not included”라고 명시한다. (C)와 (D)는 한 상자에 들어 왔고 (B)는 접혀서 도착했다. shipment는 운송된 물품 또는 배송 건이다."
+            "explain": "(A) 표 아래 “The cable … was not included”라고 명시한다. (C)와 (D)는 한 상자에 들어 왔고 (B)는 접혀서 도착했다. shipment는 운송된 물품 또는 배송 건이다."
           },
           {
             "type": "inference",
@@ -5788,7 +5791,7 @@
               "q": "프린터는 어느 방에 등록해야 하는가?"
             },
             "answer": 2,
-            "explain": "여러 방에서 계속 사용하는 장비는 메모에서 야간 보관 장소에 등록하라고 했다. 이메일에 따르면 사진실에서 밤새 보관한다. (B)는 시험, (D)는 오전, (A)는 오후 사용 장소다. overnight는 밤사이 내내라는 뜻이다.",
+            "explain": "(C) 여러 방에서 계속 사용하는 장비는 메모에서 야간 보관 장소에 등록하라고 했다. 이메일에 따르면 사진실에서 밤새 보관한다. (B)는 시험, (D)는 오전, (A)는 오후 사용 장소다. overnight는 밤사이 내내라는 뜻이다.",
             "crossRef": true
           },
           {
@@ -5810,7 +5813,7 @@
               "q": "재고실은 휴대 가방을 어떻게 할 것인가?"
             },
             "answer": 1,
-            "explain": "“keep it for another project”라는 이메일의 마지막 지시가 근거다. (C) 반납과 (A) 환불을 할 계획은 없고 (D)는 프린터의 야간 보관 위치와 가방 처리를 혼동한다. keep for는 나중에 쓸 용도로 남겨 두다다."
+            "explain": "(B) “keep it for another project”라는 이메일의 마지막 지시가 근거다. (C) 반납과 (A) 환불을 할 계획은 없고 (D)는 프린터의 야간 보관 위치와 가방 처리를 혼동한다. keep for는 나중에 쓸 용도로 남겨 두다다."
           },
           {
             "type": "inference",
@@ -5831,7 +5834,7 @@
               "q": "프린터와 별개로 자산 명단에 한 행을 만들어야 하는 물품은 무엇인가?"
             },
             "answer": 0,
-            "explain": "표에서 키패드는 어댑터 없이 다른 장비에서 쓸 수 있어 메모의 별도 행 기준을 충족한다. (D) 가이드는 전용이라 함께 기입하고 (B) 빈 가방과 (C) 아직 오지 않은 케이블은 따로 등록하지 않는다. inventory는 물품이나 자산 목록이다.",
+            "explain": "(A) 표에서 키패드는 어댑터 없이 다른 장비에서 쓸 수 있어 메모의 별도 행 기준을 충족한다. (D) 가이드는 전용이라 함께 기입하고 (B) 빈 가방과 (C) 아직 오지 않은 케이블은 따로 등록하지 않는다. inventory는 물품이나 자산 목록이다.",
             "crossRef": true
           }
         ]
@@ -5990,7 +5993,7 @@
               "q": "정문을 이용하는 단체는 어디에 모여야 하는가?"
             },
             "answer": 2,
-            "explain": "공지는 “assemble by the ticket desk”라고 한다. (A)는 단차 없는 경로의 입구이며 (B) 식재실은 도착 장소 중 하나다. (D) 버스 정류장을 집결지로 지정하지 않았다. assemble은 여러 사람이 모이다다."
+            "explain": "(C) 공지는 “assemble by the ticket desk”라고 한다. (A)는 단차 없는 경로의 입구이며 (B) 식재실은 도착 장소 중 하나다. (D) 버스 정류장을 집결지로 지정하지 않았다. assemble은 여러 사람이 모이다다."
           },
           {
             "type": "detail",
@@ -6011,7 +6014,7 @@
               "q": "모든 방문 일정에는 질문 시간이 얼마나 포함되는가?"
             },
             "answer": 1,
-            "explain": "표 아래 “fifteen minutes for questions”가 나온다. (A)와 (D)는 공통 질문 시간이 아니고 (C) 40분은 이 학교가 잡은 별도 식재실 시간이다. session은 일정한 시간 동안 진행하는 모임이다."
+            "explain": "(B) 표 아래 “fifteen minutes for questions”가 나온다. (A)와 (D)는 공통 질문 시간이 아니고 (C) 40분은 이 학교가 잡은 별도 식재실 시간이다. session은 일정한 시간 동안 진행하는 모임이다."
           },
           {
             "type": "inference",
@@ -6032,7 +6035,7 @@
               "q": "Lenton 씨는 학교에 어느 경로를 예약해야 하는가?"
             },
             "answer": 3,
-            "explain": "이메일상 계단을 쓰지 않고 식재실에서 끝나야 한다. 표에서 킹피셔만 두 조건이 맞는다. (C)는 계단을 쓰고 (A)는 물 실험실에서 끝나며 (B)는 두 조건에 모두 맞지 않는다. step-free는 계단이나 단차가 없는이라는 뜻이다.",
+            "explain": "(D) 이메일상 계단을 쓰지 않고 식재실에서 끝나야 한다. 표에서 킹피셔만 두 조건이 맞는다. (C)는 계단을 쓰고 (A)는 물 실험실에서 끝나며 (B)는 두 조건에 모두 맞지 않는다. step-free는 계단이나 단차가 없는이라는 뜻이다.",
             "crossRef": true
           },
           {
@@ -6054,7 +6057,7 @@
               "q": "학교에서 직접 참여하는 활동의 전체 재료비는 얼마인가?"
             },
             "answer": 0,
-            "explain": "학교에 맞는 킹피셔의 요금은 표에서 2달러다. 이메일상 참가자는 학생 열 명이고 인솔인 두 명은 관찰만 해 20달러다. (D)는 인솔인 포함, (C)와 (B)는 다른 경로의 요금이다. hands-on은 직접 체험하는이라는 뜻이다.",
+            "explain": "(A) 학교에 맞는 킹피셔의 요금은 표에서 2달러다. 이메일상 참가자는 학생 열 명이고 인솔인 두 명은 관찰만 해 20달러다. (D)는 인솔인 포함, (C)와 (B)는 다른 경로의 요금이다. hands-on은 직접 체험하는이라는 뜻이다.",
             "crossRef": true
           },
           {
@@ -6076,7 +6079,7 @@
               "q": "Kell 씨는 무엇을 가져갈 계획인가?"
             },
             "answer": 0,
-            "explain": "이메일의 “a large drawing of bean plants”가 가져갈 자료다. (B)의 용기와 (C)의 장갑은 특정 활동용이고 (D)의 버스 시간표를 가져간다고 하지 않았다. bean plant는 콩이 열리는 식물이다."
+            "explain": "(A) 이메일의 “a large drawing of bean plants”가 가져갈 자료다. (B)의 용기와 (C)의 장갑은 특정 활동용이고 (D)의 버스 시간표를 가져간다고 하지 않았다. bean plant는 콩이 열리는 식물이다."
           }
         ]
       },
@@ -6224,7 +6227,7 @@
               "q": "메모에는 무료 관람권을 어떻게 처리하라고 하는가?"
             },
             "answer": 3,
-            "explain": "무료 관람권은 “returned along with the paid ones”라고 한다. (B)의 대리점 방문, (C)의 가격 추가, (A)의 다른 단체에 전달은 반납 지침이 아니다. complimentary ticket은 비용을 받지 않는 무료 관람권이다."
+            "explain": "(D) 무료 관람권은 “returned along with the paid ones”라고 한다. (B)의 대리점 방문, (C)의 가격 추가, (A)의 다른 단체에 전달은 반납 지침이 아니다. complimentary ticket은 비용을 받지 않는 무료 관람권이다."
           },
           {
             "type": "detail",
@@ -6245,7 +6248,7 @@
               "q": "공제금은 발행 후 얼마 동안 유효한가?"
             },
             "answer": 0,
-            "explain": "표 아래에 “for three months after it is issued”라고 한다. (C)의 5일은 반납 시 적용 요율의 기준이며 (D) 한 달로 제한하지 않는다. (B) 원래 공연일 뒤에도 쓸 수 있다. valid는 규정상 사용할 수 있다는 뜻이다."
+            "explain": "(A) 표 아래에 “for three months after it is issued”라고 한다. (C)의 5일은 반납 시 적용 요율의 기준이며 (D) 한 달로 제한하지 않는다. (B) 원래 공연일 뒤에도 쓸 수 있다. valid는 규정상 사용할 수 있다는 뜻이다."
           },
           {
             "type": "inference",
@@ -6266,7 +6269,7 @@
               "q": "극장은 반납한 관람권에 얼마의 공제금을 발행해야 하는가?"
             },
             "answer": 2,
-            "explain": "음악 공연 6월 19일의 4일 전인 15일 반납이므로 표의 단가는 10달러다. 유료 네 장에만 적용해 40달러다. (B)는 무료 두 장, (D)는 처리 비용을 포함하고 (A)는 5일 전 요율을 썼다. sales record는 판매 내역이다.",
+            "explain": "(C) 음악 공연 6월 19일의 4일 전인 15일 반납이므로 표의 단가는 10달러다. 유료 네 장에만 적용해 40달러다. (B)는 무료 두 장, (D)는 처리 비용을 포함하고 (A)는 5일 전 요율을 썼다. sales record는 판매 내역이다.",
             "crossRef": true
           },
           {
@@ -6288,7 +6291,7 @@
               "q": "이 예약의 공제 통지는 누가 받아야 하는가?"
             },
             "answer": 2,
-            "explain": "메모에서 결제자와 별도로 예약 담당자에게 공지한다. 이메일 발신자인 Jaye가 자신이 그 담당자라고 밝혔으므로 답이다. (A)는 결제자, (D)는 무료 관람권 소지자, (B)는 공연 담당자다. booking contact는 예약 사안을 연락할 담당자다.",
+            "explain": "(C) 메모에서 결제자와 별도로 예약 담당자에게 공지한다. 이메일 발신자인 Jaye가 자신이 그 담당자라고 밝혔으므로 답이다. (A)는 결제자, (D)는 무료 관람권 소지자, (B)는 공연 담당자다. booking contact는 예약 사안을 연락할 담당자다.",
             "crossRef": true
           },
           {
@@ -6310,7 +6313,7 @@
               "q": "첨부 파일을 열 수 없다면 Jaye Kelm은 무엇을 하겠다고 하는가?"
             },
             "answer": 2,
-            "explain": "“I can send individual files”라고 첨부를 다시 보낼 방법을 제시한다. (B) 직접 지참이나 (D) 추가 결제, (A) 행사 담당자에게 따로 쓰겠다는 말은 아니다. combined file은 자료 여러 개를 하나로 묶은 파일이다."
+            "explain": "(C) “I can send individual files”라고 첨부를 다시 보낼 방법을 제시한다. (B) 직접 지참이나 (D) 추가 결제, (A) 행사 담당자에게 따로 쓰겠다는 말은 아니다. combined file은 자료 여러 개를 하나로 묶은 파일이다."
           }
         ]
       }

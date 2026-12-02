@@ -27,10 +27,10 @@
         "answer": 1,
         "trap": [
           "action",
-          "position",
-          "absent"
+          "absent",
+          "action"
         ],
-        "explain": "동전은 매트 위에 있으며 여자는 한 손으로 돋보기를 들고 있다. 상자는 열린 채 책상 뒤쪽에 있다.",
+        "explain": "(B) 동전은 매트 위에 있으며 여자는 한 손으로 돋보기를 들고 있다. 상자는 열린 채 책상 뒤쪽에 있다.",
         "image": "images/mock/m1-97-1.webp"
       },
       {
@@ -56,11 +56,11 @@
         },
         "answer": 0,
         "trap": [
-          "action",
           "position",
+          "action",
           "wearing"
         ],
-        "explain": "남자의 손에 있는 긴 도구가 구두 뒤축으로 이어진다. 손은 신발 끈이나 선반에 닿지 않는다.",
+        "explain": "(A) 남자의 손에 있는 긴 도구가 구두 뒤축으로 이어진다. 손은 신발 끈이나 선반에 닿지 않는다.",
         "image": "images/mock/m1-97-2.webp"
       },
       {
@@ -90,7 +90,7 @@
           "position",
           "wearing"
         ],
-        "explain": "여자는 원형 틀을 반죽 위에 누른다. 모자를 쓴 남자만 빈 쟁반을 들고 있다.",
+        "explain": "(C) 여자는 원형 틀을 반죽 위에 누른다. 모자를 쓴 남자만 빈 쟁반을 들고 있다.",
         "image": "images/mock/m1-97-3.webp"
       },
       {
@@ -117,9 +117,10 @@
         "answer": 0,
         "trap": [
           "action",
+          "action",
           "position"
         ],
-        "explain": "한 명은 카펫 끝에서 쪼그려 앉아 있고 다른 한 명은 서 있다. 카펫은 펼쳐진 상태가 아니라 각목 위에 말려 있다.",
+        "explain": "(A) 한 명은 카펫 끝에서 쪼그려 앉아 있고 다른 한 명은 서 있다. 카펫은 펼쳐진 상태가 아니라 각목 위에 말려 있다.",
         "image": "images/mock/m1-97-4.webp"
       },
       {
@@ -145,9 +146,11 @@
         },
         "answer": 3,
         "trap": [
+          "absent",
+          "position",
           "position"
         ],
-        "explain": "바인더 한 개는 옆에 펼쳐져 있고 나머지 셋은 눕혀 쌓여 있다. 의자 등받이는 책상 뒤쪽으로 보인다.",
+        "explain": "(D) 바인더 한 개는 옆에 펼쳐져 있고 나머지 셋은 눕혀 쌓여 있다. 의자 등받이는 책상 뒤쪽으로 보인다.",
         "image": "images/mock/m1-97-5.webp"
       },
       {
@@ -173,11 +176,11 @@
         },
         "answer": 1,
         "trap": [
-          "absent",
           "being",
+          "absent",
           "position"
         ],
-        "explain": "세 거치대가 포장면에 곧게 서 있고 자전거나 철거 작업을 하는 사람은 없다.",
+        "explain": "(B) 세 거치대가 포장면에 곧게 서 있고 자전거나 철거 작업을 하는 사람은 없다.",
         "image": "images/mock/m1-97-6.webp"
       }
     ],
@@ -5006,7 +5009,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “To avoid those unnecessary trips, the business lets some pieces stay within the district.”",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"To avoid those unnecessary trips, the business lets some pieces stay within the district.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5286,7 +5289,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “Once it passes, that higher spending limit will be removed automatically.”",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Once it passes, that higher spending limit will be removed automatically.\"",
             "choices": [
               "[1]",
               "[2]",
