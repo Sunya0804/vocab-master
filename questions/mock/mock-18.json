@@ -399,7 +399,7 @@
         "q": "What did the board decide about the new branch?",
         "choices": [
           "A wooden board.",
-          "It's on Main Street.",
+          "The bus stop is on Main Street.",
           "The vote was postponed until June."
         ],
         "answer": 2,
@@ -407,7 +407,7 @@
           "q": "이사회가 새 지점에 관해 무엇을 결정했나요?",
           "choices": [
             "나무판이요.",
-            "메인 가에 있어요.",
+            "버스 정류장은 메인 스트리트에 있어요.",
             "투표가 6월로 미뤄졌어요."
           ]
         },
@@ -415,7 +415,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“The vote was postponed until June”은 투표를 6월까지 미뤘다는 뜻이다. 새 지점에 대한 결정을 내리지 않았다는 (C)다. (A)의 board는 나무 판이다. (B)는 거리 주소일 뿐 이사회가 정한 내용이라고 확인하지 않는다.",
+        "explain": "“The vote was postponed until June”은 투표를 6월까지 미뤘다는 뜻이다. 새 지점에 대한 결정을 내리지 않았다는 (C)다. (A)의 board는 나무 판이다. (B)는 버스 정류장 위치라 새 지점에 관한 이사회 결정을 답하지 않는다.",
         "test": 18,
         "id": "m-p2-18-09"
       },
@@ -3256,7 +3256,7 @@
           "배송 점수가 4점 이상이라는 조건에서 합계 점수가 가장 높은 업체로 정할 거예요.",
           "그 최소 기준이 중요한 건, 작년에 상자가 늦게 와서 충전 라인이 두 번 멈췄고 그때마다 한 교대분 작업을 날렸기 때문이에요.",
           "1순위 업체에 2년 가격 보장을 요청했고, 원칙적으로 동의했어요.",
-          "다음 주 목요일에 계약하기 전에 그 업체 공장에 가서 품질 검사를 직접 볼 거예요.",
+          "다음 주 목요일에는 그 업체의 공장을 방문해 품질 검사 과정을 직접 볼 거예요. 계약서에 서명하기 전에 하는 방문이에요.",
           "같이 가실 분은 월요일까지 알려 주세요."
         ],
         "graphic": {
@@ -3704,14 +3704,14 @@
         "difficulty": 3,
         "q": "Rarely ------- the company received so many applications for a single position.",
         "choices": [
-          "have",
+          "had been",
           "has",
           "did",
           "does"
         ],
         "answer": 1,
         "ko": "그 회사가 한 자리에 이렇게 많은 지원서를 받은 일은 드물다.",
-        "explain": "“Rarely”는 좀처럼 하지 않는다는 제한 부사다. 문두에서 조동사가 도치되고 단수 회사가 주어이므로 (B) has다. (A) have는 복수형, (C) did와 (D) does는 received가 아니라 원형 receive를 필요로 한다."
+        "explain": "“Rarely”는 좀처럼 일어나지 않는다는 제한 부사다. 문두에 오면 조동사가 주어 앞으로 나가고, 지원서를 받은 경험을 나타내는 현재완료 (B) has가 received와 이어진다. (A) had been 뒤에 received를 놓으면 회사가 접수된다는 수동형이 되어 applications를 목적어로 둘 수 없다. (C) did와 (D) does 뒤에는 원형 receive가 필요하다."
       },
       {
         "id": "m-p5-18-15",
@@ -3995,8 +3995,8 @@
         ],
         "paragraphsKo": [
           "저희가 귀사 카페 여섯 곳을 위해 로스팅하는 하우스 블렌드에 관해 메시지를 보내 주셔서 감사합니다. 2월 3일에 배송된 물량에는 수입업체가 이번 겨울에 공급할 수 없는 에티오피아 원두 대신 대체 원두가 쓰였습니다. 그 배송 전에 이 변경을 알려 드렸어야 했습니다.",
-          "귀사 바리스타들은 하루 만에 차이를 {1} 알아챘으며, 2월 3일에 저희에게 보낸 메시지에서 달라진 맛을 자세히 설명했습니다. 단골손님 두 명도 그에 대해 언급했습니다. 앞으로는 원두를 대체할 경우 로스팅 전에 귀사 관리자들이 {2} 승인해 주셨으면 합니다.",
-          "저희 수석 로스터가 {3} 눈에 띄게 다른 블렌드 두 가지의 견본을 준비했으며, 다음 주 화요일에 킹스버리 카페로 가져갈 예정입니다. {4} 그때까지 주문품에는 현재의 대체 원두가 계속 쓰입니다."
+          "귀사 바리스타들은 하루 만에 차이를 {1}. 2월 3일에 저희에게 보낸 메시지에서 달라진 맛을 자세히 설명했습니다. 단골손님 두 명도 그에 대해 언급했습니다. 앞으로는 원두를 대체할 경우 로스팅 전에 귀사 관리자들이 {2} 주셨으면 합니다.",
+          "저희 수석 로스터가 {3} 다른 블렌드 두 가지의 견본을 준비했으며, 다음 주 화요일에 킹스버리 카페로 가져갈 예정입니다. {4} 그때까지 주문품에는 현재의 대체 원두가 계속 쓰입니다."
         ],
         "questions": [
           {
@@ -4029,10 +4029,10 @@
             ],
             "ko": {
               "choices": [
-                "예측하다",
-                "승인하다",
-                "배달하다",
-                "초과하다"
+                "예측해",
+                "승인해",
+                "배달해",
+                "초과해"
               ]
             },
             "explain": "“We should have told you about the change”는 바꾸기 전에 알렸어야 했다는 뜻이다. 다음부터 볶기 전 대체 원두를 승인하게 하는 (B)다. (A) 예측할 필요 없고, (C) 원료 배송은 고객 역할이 아니다. (D) 양을 초과하라는 뜻도 아니다.",
@@ -4104,9 +4104,9 @@
           "He would like to {3} the repair for Thursday morning, when your staff are likely to use the printer less. The work should take about forty minutes, and he will also clean the paper trays while he is there. {4} Thank you for your patience."
         ],
         "paragraphsKo": [
-          "2층 컬러 프린터의 용지 걸림을 알려 주셔서 감사합니다. 이런 걸림은 대개 용지를 공급하는 롤러 하나가 닳았다는 뜻입니다. 프린터가 아직 보증 기간 중이므로 수리는 {1} 무료로 진행됩니다.",
-          "어제 통화 중에 고객님과 린달 씨가 요청 내용을 하나하나 살펴보았습니다. 저희 기술자 린달 씨가 귀하의 요청을 {2} 검토했습니다. 그는 프린터에 필요한 교체용 롤러를 이미 주문했으며, 부품은 수요일에 저희 작업장에 도착할 예정입니다.",
-          "그는 직원들이 프린터를 덜 쓸 가능성이 큰 목요일 오전으로 수리 {3} 일정을 잡고 싶어 합니다. 작업은 40분 정도 걸리며, 방문하는 김에 용지함도 청소해 드릴 것입니다. {4} 기다려 주셔서 감사합니다."
+          "2층 컬러 프린터의 용지 걸림을 알려 주셔서 감사합니다. 이런 걸림은 대개 용지를 공급하는 롤러 하나가 닳았다는 뜻입니다. 프린터가 아직 보증 기간 중이므로 수리는 {1} 없이 진행됩니다.",
+          "어제 통화 중에 고객님과 린달 씨가 요청 내용을 하나하나 살펴보았습니다. 저희 기술자 린달 씨가 귀하의 요청을 {2}. 그는 프린터에 필요한 교체용 롤러를 이미 주문했으며, 부품은 수요일에 저희 작업장에 도착할 예정입니다.",
+          "그는 수리 일정을 직원들이 프린터를 덜 쓸 가능성이 큰 목요일 오전으로 {3}고 합니다. 작업은 40분 정도 걸리며, 방문하는 김에 용지함도 청소해 드릴 것입니다. {4} 기다려 주셔서 감사합니다."
         ],
         "questions": [
           {
@@ -4159,10 +4159,10 @@
             ],
             "ko": {
               "choices": [
-                "일정을 잡다",
-                "취소하다",
-                "점검하다",
-                "초과하다"
+                "잡으려",
+                "취소하려",
+                "점검하려",
+                "초과하려"
               ]
             },
             "explain": "“for Thursday morning”은 수리 시점이 목요일 오전이라는 뜻이다. 그때로 일정을 잡는 (A) schedule이 맞다. (B) 취소하거나 (C) 수리 행위를 점검하는 게 아니고, (D) 기준을 초과하는 상황도 아니다.",
@@ -4208,9 +4208,9 @@
           "Expense reimbursements are included in the same run, so please submit any expense reports by August 21. {3}, they will be paid with September salaries. We apologize for any {4} this change may cause."
         ],
         "paragraphsKo": [
-          "급여는 보통 매월 마지막 근무일에 지급됩니다. 이번 달 급여 처리는 8월 30일 금요일로 {1} 예정되어 있었으나, 지난주 저희 지급을 처리하는 은행이 그날 지역 공휴일로 휴무한다고 발표했습니다. 이에 따라 처리일이 8월 29일 목요일로 앞당겨졌습니다.",
+          "급여는 보통 매월 마지막 근무일에 지급됩니다. 이번 달 급여 처리는 8월 30일 금요일로 {1}. 그러나 지난주 저희 지급을 처리하는 은행이 그날 지역 공휴일로 휴무한다고 발표했습니다. 이에 따라 처리일이 8월 29일 목요일로 앞당겨졌습니다.",
           "{2} 다른 은행에 계좌가 있는 직원은 해당 은행의 처리 시간에 따라 하루 늦게 입금을 확인할 수도 있습니다.",
-          "경비 환급도 같은 처리에 포함되므로 경비 보고서는 8월 21일까지 제출해 주십시오. {3} 그렇지 않으면 9월 급여와 함께 지급됩니다. 이번 변경으로 {4} 불편을 드려 죄송합니다."
+          "경비 환급도 같은 처리에 포함되므로 경비 보고서는 8월 21일까지 제출해 주십시오. {3}, 9월 급여와 함께 지급됩니다. 이번 변경으로 생길 수 있는 {4}에 대해 사과드립니다."
         ],
         "questions": [
           {
@@ -4312,9 +4312,9 @@
           "The fourteen new operators {3} their training. Their course began two weeks ago, and the final lessons are still in progress. Most of them can already run a press without supervision, and the rest are expected to be ready before the shift starts. Production manager Ines Carvalho also expects fewer errors, since operators will no longer be working while {4} tired."
         ],
         "paragraphsKo": [
-          "{1} 통신 판매업체의 카탈로그를 제작하는 델몬트 프린트가 새 저녁 근무조를 위해 기계 운영자 14명을 채용했다. 고객사 주문은 소매업체들이 연말 카탈로그를 준비하는 9월과 10월에 보통 {2} 최고조에 이른다.",
+          "{1} 통신 판매업체의 카탈로그를 제작하는 델몬트 프린트가 새 저녁 근무조를 위해 기계 운영자 14명을 채용했다. 고객사 주문은 소매업체들이 연말 카탈로그를 준비하는 9월과 10월에 보통 {2}.",
           "지난해까지 델몬트는 성수기에 주간 직원에게 초과 근무를 요청하는 방식으로 대응했다. 많은 운영자가 긴 근무 시간에 지쳤고, 해마다 가을이면 인쇄 오류가 늘었다. 8월 26일에 시작하는 저녁 근무조는 초과 근무의 필요를 없애기 위한 것이다.",
-          "새 운영자 14명은 교육을 {3} 마무리하고 있다. 교육은 2주 전에 시작되었으며 마지막 수업들이 아직 진행 중이다. 대부분은 이미 감독 없이 인쇄기를 다룰 수 있고, 나머지도 근무조가 시작되기 전에 준비를 마칠 것으로 보인다. 생산 관리자 이네스 카르발류는 운영자들이 더 이상 {4} 극도로 지친 상태로 일하지 않게 되므로 오류도 줄 것으로 기대한다."
+          "새 운영자 14명은 교육을 {3}. 교육은 2주 전에 시작되었으며 마지막 수업들이 아직 진행 중이다. 대부분은 이미 감독 없이 인쇄기를 다룰 수 있고, 나머지도 근무조가 시작되기 전에 준비를 마칠 것으로 보인다. 생산 관리자 이네스 카르발류는 운영자들이 더 이상 {4} 지친 상태로 일하지 않게 되므로 오류도 줄 것으로 기대한다."
         ],
         "questions": [
           {
@@ -4347,10 +4347,10 @@
             ],
             "ko": {
               "choices": [
-                "최고조에 이르다",
-                "은퇴하다",
-                "줄어들다",
-                "만료되다"
+                "최고조에 이른다",
+                "은퇴한다",
+                "줄어든다",
+                "만료된다"
               ]
             },
             "explain": "“when retailers prepare their holiday catalogues”는 소매사가 명절 책자를 준비할 때라는 뜻이다. 9~10월에 주문이 정점에 이르는 (A)가 맞다. (B)는 은퇴, (C)는 수축이나 감소, (D)는 기한 만료다.",
@@ -5903,7 +5903,7 @@
                 "기술자가 기존 덮개를 점검한다."
               ]
             },
-            "explain": "“Our upholsterer will then fit it at your office”는 가구 천 작업자가 사무실에서 새 커버를 씌운다는 뜻이라 (A)다. (B) 손님이 찾으러 가지 않고, (C) 소파를 가져갈 필요도 없다. (D) 7일 내 신고는 선검사를 하지 않는다."
+            "explain": "“Our upholsterer will then fit it at your office”는 가구 천 작업자가 사무실에서 새 커버를 씌운다는 뜻이라 (A)다. (B) 손님이 찾으러 가지 않고, (C) 소파를 가져갈 필요도 없다. (D) 새 덮개가 도착한 뒤 안내된 단계는 기존 덮개 점검이 아니라 방문 설치다."
           }
         ],
         "crossRefValidation": [
@@ -6322,7 +6322,7 @@
             ],
             "body": [
               "Hi Lars,",
-              "I've now invited eight people from our team to the awards dinner, including both regional directors and the three account managers who were nominated in the customer service category. Everyone has accepted. Several of them have attended the dinner in previous years.",
+              "I've now invited eight people from our team to the awards dinner, including both regional directors and the three account managers who were nominated in the customer service category. Everyone has accepted, and those are the only eight places we've allocated so far. Several of them have attended the dinner in previous years.",
               "I'd like to use any remaining places for customers. You mentioned that the operations manager at Delvan Imports has been asking about our cold-chain service; would you like to invite her and anyone else from Delvan who might be interested? Please let me know by the end of the month so I can send the names to the organizers.",
               "The five extra parking passes we ordered should be enough for the directors and the account managers who are driving. Everyone else plans to take the hotel's free shuttle bus from the station. I'll send everyone a reminder about the dress code a week before the dinner.",
               "Our logo file went to Priya Malhotra yesterday, and she confirmed it meets their requirements. Thanks,",
@@ -6381,7 +6381,7 @@
             ],
             "body": [
               "라스 씨,",
-              "이제 우리 팀에서 여덟 명을 시상식 만찬에 초대했어요. 지역 이사 두 분과 고객 서비스 부문 후보에 오른 계정 관리자 세 명도 포함돼요. 모두 참석하겠다고 했어요. 그중 몇 명은 예전에도 만찬에 참석한 적이 있어요.",
+              "이제 우리 팀에서 여덟 명을 시상식 만찬에 초대했어요. 지역 이사 두 분과 고객 서비스 부문 후보에 오른 계정 관리자 세 명도 포함돼요. 모두 참석하겠다고 했고, 지금까지 배정한 자리는 그 여덟 자리뿐이에요. 그중 몇 명은 예전에도 만찬에 참석한 적이 있어요.",
               "남은 자리는 고객에게 쓰고 싶어요. 델반 수입의 운영 관리자가 우리 냉장 유통 서비스에 관해 계속 묻는다고 했죠? 그분과 관심 있을 만한 델반 사람들을 초대할래요? 주최 측에 명단을 보낼 수 있게 월말까지 알려 주세요.",
               "추가로 주문한 주차권 다섯 장이면 차를 가져오는 이사들과 계정 관리자들에게 충분할 거예요. 나머지는 역에서 호텔 무료 셔틀버스를 탈 계획이에요. 만찬 일주일 전에 모두에게 복장 규정 알림을 보낼게요.",
               "로고 파일은 어제 프리야 말호트라에게 보냈고, 요건에 맞는다고 확인받았어요. 고마워요.",
