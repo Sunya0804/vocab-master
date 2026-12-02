@@ -206,51 +206,51 @@
 | m-p7-37-15 2번 | high | “submit your case”를 “사건을 제출”로 번역해 대출 신청 서류를 낸다는 뜻이 달라졌다. | 대본·C·해설에 “대출 기관에 신청서를 제출할 때 신청 수수료를 납부합니다.”를 쓴다. <br>**반영** |
 | m-p7-37-15 3번 | medium | 60퍼센트와 75퍼센트가 두 금리 구간에 중복된다. 현재 사례의 61퍼센트에는 영향이 없지만 경계가 정의되지 않는다. | “60% or below — 4.1%; above 60% through 75% — 4.4%; above 75% through 85% — 4.9%; above 85% — 5.6%.”로 고치고 한국어에도 초과·이하를 구별한다. <br>**반영** |
 | m-p7-37-15 5번 | high | 해설은 위층 임대 계획이 이메일에도 나온다고 하지만 그 계획은 신청인 요약에만 있다. | “신청인 요약의 비고에서 위층을 사무실로 임대하고 1층에서 점포를 운영할 예정이라고 밝혔다.”로 고친다. <br>**반영** |
-| 38회 Part 1 | medium | 1~6번의 회색 3D 모형은 포장지와 도면, 진열 상품, 조명이 켜진 상태를 알아보기 어렵다. | 실제 사진으로 교체하고 포장지의 접힌 부분, 도면의 선, 신발 형태, 책 위 조명과 그림자가 드러나게 촬영한다. |
-| m-p1-38-01 | high | 상자를 다루는 모습은 보이지만 alt와 해설의 리본, 빈 상자 두 개, 가위와 테이프 디스펜서는 확인되지 않는다. | “여자가 탁자 위 상자 양쪽에 손을 대고 위쪽에 놓인 포장지를 정리하고 있다. 오른쪽에 가느다란 도구 하나가 놓여 있다.”로 고친다. |
-| m-p1-38-02 | critical | 정답 B는 식탁에서 고지서를 검토한다고 한다. 사진에서 여자가 종이를 들고 서 있을 뿐 식탁, 계산기, 고지서의 성격은 확인되지 않는다. | B를 “A woman is holding a sheet of paper over a table.”로, 한국어를 “여자가 탁자 위에서 종이 한 장을 들고 있다.”로 고친다. alt에서 앉은 자세·계산기·안경·커피잔을 삭제한다. |
-| m-p1-38-03 | high | alt와 해설이 바닥에 말린 도면 두 개가 세워져 있다고 설명하지만 사진에는 보이지 않는다. | “두 사람이 탁자 뒤에 서서 펼쳐진 큰 도면의 양쪽에 손을 대고 있다.”로 고치고 D는 도면이 탁자 위에 있으므로 거짓이라고 설명한다. |
-| m-p1-38-04 | critical | C는 직원들이 신발을 정리하는 동작인데, 인물은 진열대 양옆에 서 있고 어느 쪽도 신발을 들어 올리거나 진열 상품에 손을 대지 않는다. | C를 “Two people are standing on either side of a display shelf.”와 “두 사람이 진열대 양옆에 서 있다.”로 고친다. alt와 해설도 손과 제품의 접촉을 주장하지 않는다. |
-| m-p1-38-05 | critical | B의 스탠드가 책을 실제로 비추는 상태를 확인할 수 없고 A의 소등도 배제되지 않는다. 해설의 컵은 보이지 않는다. | B를 “An open book is lying next to a lamp.”와 “펼친 책 한 권이 조명 옆에 놓여 있다.”로 고친다. A는 “The lamp has been placed on a shelf.”로 바꿔 조명 상태와 무관하게 한다. |
-| m-p1-38-06 | high | 쉼터와 빈 벤치는 보이지만 alt의 쓰레기통과 낙엽은 없고, 안내판에는 가로 표시가 있다. | “지붕을 받치는 네 기둥 사이에 빈 벤치가 있고 오른쪽에는 가로 표시가 있는 작은 표지판이 서 있다.”로 고친다. |
-| m-p2-38-02 | critical | A의 “Yes, at their main office.”는 승인 여부에 긍정으로 대답한 뒤 장소를 알려 주므로 C의 간접 거절과 함께 성립한다. | A를 “Their main office has moved downtown.”와 “그쪽 본사가 시내로 옮겼어요.”로 고친다. |
-| m-p2-38-11 | high | “conference call”을 화상 회의로 번역했으나 원문은 영상 사용을 명시하지 않는다. | 질문 번역을 “전화 회의는 아직 정오로 잡혀 있나요?”로 고친다. |
-| m-p2-38-17 | critical | 토너가 떨어졌다는 진술에는 A의 해결책 외에 같은 프린터 문제를 덧붙이는 B도 자연스럽다. | B를 “The copy room was repainted last spring.”과 “복사실은 지난봄에 새로 칠했어요.”로 교체한다. |
-| m-p3-38-01 3번 | high | 남자는 가는 길에 안내문을 인쇄하겠다고 하지만 대본 번역과 해설은 직접 붙이겠다고까지 덧붙인다. | “가는 길에 안내문을 인쇄할게요.”와 “남자는 가는 길에 안내문을 인쇄하겠다고 했다.”로 고친다. |
-| m-p3-38-05 2번 | high | 호텔이 요구한 것은 보험 보장을 갖추는 것이다. 질문의 C는 별도의 증명 서류를 요구했다고 답한다. | C를 “Insurance coverage for the event.”, 한국어를 “행사에 대한 보험 보장”으로 바꾼다. |
-| m-p3-38-08 3번 | high | 해설이 “판사에게 전화하는 일은 상대가 거절할 때의 일”이라고 하지만 대화에 판사나 상대방의 거절이 나오지 않는다. | “여자는 종이 원본 접수와 전자 접수를 모두 준비하자고 제안했다. 판사에게 전화하자는 말은 없다.”로 쓴다. |
-| m-p3-38-09 3번 | high | 뒤 대사는 유로를 두 번에 나누어 사자는 뜻이다. 정답의 “Splitting the payment”는 공급업체에 두 번 송금한다고 읽힌다. | 대본을 “Perhaps we should split the currency purchase.”, A를 “Buying the euros in two installments.”로 고치고 한국어를 “유로를 두 차례에 나누어 산다.”로 맞춘다. |
-| m-p3-38-11 1번 | high | 표의 수수료 합계는 9,150달러인데 대본은 9천 달러 미만이라고 한다. 해설에 나온 장당 180달러는 표에 없다. | 대사를 “The estimate totals just over nine thousand dollars.”로 바꾸고 해설을 “Title search는 Fixed이고 금액은 450달러다. Recording 7,200달러는 장수에 따라 산정된 총액이다.”로 고친다. |
-| m-p3-38-12 1번 | high | 대본은 대부분이 수요일까지 다른 프로젝트라고 하지만 표는 네 명 중 두 명이 월요일, 한 명이 화요일부터 가능하다. | “Several team members are already assigned to other projects early next week.”와 “다음 주 초에는 팀원 몇 명이 다른 프로젝트에 배정돼 있어요.”로 고치고 D를 “Some team members are assigned to other projects.”로 맞춘다. |
-| m-p3-38-13 2번 | high | “every option”에서 수해 자기부담금이 더 높다고 하지만 B는 일반·수해가 모두 10,000달러다. | B의 Standard deductible을 “$7,500”으로 고쳐 수해 자기부담금 10,000달러와 구별한다. |
-| m-p4-38-03 1번 | high | 계약서는 이미 서명됐고 주차 조항 옆 이니셜만 빠졌다. B는 빠진 서명을 요청한다고 한다. | B를 “To request initials beside the parking clause.”와 “주차 조항 옆에 이니셜을 적어 달라고 하려고”로 고친다. |
-| m-p4-38-03 2번 | high | 방문 차량 허가를 한 장에서 두 장으로 늘려 한 장이 추가되지만 대본 번역은 “두 장 더”라고 한다. | “허가가 한 장 늘어나는 것이 문제라면 지금 알려 주세요.”로 고친다. |
-| m-p4-38-07 3번 | high | A의 “cannot afford hourly legal fees”는 소기업이 시간제 요금을 전혀 감당하지 못한다고 한다. 대본은 모든 계약을 개별 검토받을 비용을 정당화하기 어렵다고 한다. | A를 “An hourly legal review of every contract would be hard to justify.”와 “모든 계약을 시간당 요금으로 검토받기는 비용 부담이 크다.”로 고친다. |
-| m-p4-38-09 3번 | high | 대본의 가능한 첫 날짜는 6월 20일인데 D와 번역은 6월 하순 전까지 불가능하다고만 해 탈락 이유인 첫 2주 조건이 흐려진다. | D를 “She is not available during the first two weeks of June.”와 “6월 첫 두 주에 시간이 안 된다.”로 고친다. |
-| m-p5-38-05 | critical | 경쟁사가 낸 제안서가 하나인지 여러 개인지 정해지지 않아 A “the one”과 D “those” 모두 성립한다. | 경쟁사가 제안서 하나를 냈다는 단서를 “The two firms each submitted a single proposal.”로 추가한다. |
-| m-p5-38-11 | critical | “recommends that the branch reviews”도 영국 영어의 직설법 권고 구문으로 성립한다. | B “reviews”를 “reviewing”으로 교체하고 “이 문장은 권고를 나타내는 that절의 원형 review를 쓴다.”로 설명한다. |
-| m-p5-38-14 | critical | 자기부담금이 사고마다 적용되는 이유가 약관이므로 A “Because of the terms of the policy”도 성립한다. D “According to”만을 정답으로 고를 수 없다. | A를 “In advance of”로 교체해 약관을 근거로 제시하는 D와 의미가 겹치지 않게 한다. |
-| m-p5-38-19 | critical | A “So that” 외에 B “Even though”도 거래를 마칠 수 있는 상태에서도 점검 기간을 연장했다는 양보로 성립한다. | B “Even though”를 “During”으로 교체하고 해설에서 During은 바로 절을 취하지 못한다고 설명한다. |
-| m-p5-38-22 | critical | D “is reviewed”도 서명식에 앞서 계약서를 검토하는 통상 절차를 나타낸다. 해설도 “is”로 수동태를 만들 수 없다고 잘못 설명한다. | D를 “will have”로 바꾸고, 해설을 “검토 대상인 임대차 계약에 적용되는 의무는 must be reviewed로 표현한다.”로 고친다. |
-| m-p5-38-24 | critical | B “as long as”는 납부를 조건으로, C “as soon as”는 기일 전 납부 즉시 갱신 가능하다는 뜻으로 각각 성립한다. | C “as soon as”를 “in spite of”로 교체하고 그 뒤에는 완전한 절을 바로 붙이지 않는다고 설명한다. |
-| m-p5-38-27 | critical | A 외에 “To complete the final report, the consultant emailed a summary ...”도 의견을 구해 보고서를 마무리하려는 목적이라면 성립한다. | 지문을 “------- the final report the previous day, the consultant emailed a summary to each board member.”로 고친다. |
-| m-p5-38-30 | critical | C “issue”, D “post”, B “print” 모두 은행이 5영업일 안에 새 카드에 할 수 있는 일이며 “you a new card” 어순도 가능하다. | B를 “renew”, D를 “activate”로 교체해 발급 의미를 묻는 C를 단일 정답으로 만든다. |
-| m-p6-38-01 2번 | medium | 마감에서 며칠 밀리는 것만으로 11월까지 넘어갈 수 있다는 설명이 갑작스럽고, 날짜가 넘어가는 필수 조건인 금리 보장 만료가 빠져 있다. | C를 “If the documents arrive late, underwriting may finish after your rate lock expires.”로 바꾸고 한국어를 “서류가 늦으면 금리 보장이 만료된 뒤에 심사가 끝날 수 있습니다.”로 고친다. |
-| m-p6-38-01 3번 | critical | “When we spoke in August, you had chosen ...”은 통화 전에 이미 선택해 둔 상태, “you chose ...”는 통화 때 선택한 해석으로 둘 다 가능하다. | “During our August call, you {3} a fixed rate for five years.”로 바꾸고 C “had chosen”을 “will have chosen”으로 교체한다. |
-| m-p6-38-03 4번 | high | 글 앞부분은 예전 청구가 모든 업무를 올림했다고 하지만 끝부분은 변호사들이 내림을 멈춰 단위 수가 올랐다고 한다. | 끝부분을 “The change has not reduced total income because the firm now records more billable tasks than before.”와 “이제 과거보다 더 많은 청구 대상 업무를 기록하므로 총수입은 줄지 않았습니다.”로 고친다. |
-| m-p7-38-02 1번 | high | 4월 말 기준 “over the next year”는 앞으로 1년 동안인데 번역은 다음 달력 연도 “내년”으로 바꿨다. | “앞으로 1년 동안 예정된 인출이 있다면 그 내역을 적어 오십시오.”로 고친다. |
-| m-p7-38-03 2번 | high | 방문을 오전에서 같은 날 오후로 옮기는데 “one more afternoon”을 “오후가 하루 더 늦어진다”로 옮겼다. | 채팅과 질문 인용구를 “오늘 오후까지 조금 더 미뤄도 큰 차이는 없을 겁니다.”로 고친다. |
-| m-p7-38-06 2번 | critical | C의 은행 계좌 정보와 B의 킹스포트·모번 사무소 위치 모두 합병 후 유지된다. 해설도 B가 참임을 인정한다. | 질문을 “What payment information will remain the same on invoices after 1 July?”로 좁히고 B를 “The payment deadline.”으로 교체한다. |
-| m-p7-38-07 1번 | high | 영문의 “Repair before exchange”는 계약 교환 전인데 한국어 표와 해설은 거래 완료 전으로 바꿔 수리 기한을 늦췄다. | 지붕 조치를 “계약 교환 전에 수리”로, 해설도 “표에서 느슨한 기와 두 장은 계약 교환 전에 수리하라고 했다.”로 맞춘다. |
-| m-p7-38-11 3번 | critical | 의뢰인이 8월 말 전 입주를 원하지만 선택안 3은 9월 1일부터 사용 가능하다. 해설이 모든 조건을 만족한다고 잘못 판단했다. | 선택안 3의 사용 가능일을 “28 August” 및 “8월 28일”로 고친다. |
-| m-p7-38-12 1번 | medium | “What information ...?”에 정보의 내용 대신 모든 보기가 “To ...”라는 작성 목적을 답한다. | “What is the purpose of the webpage?” 및 “이 웹페이지의 목적은 무엇인가?”로 고친다. |
-| m-p7-38-12 3번 | high | 안내는 수취 은행으로 전달되는 날짜를 명시할 뿐 공급업체 계좌 입금일은 보장하지 않는다. | “On which date should the funds reach the receiving bank?”와 “대금은 어느 날 수취 은행에 도달할 예정인가?”로 고친다. |
-| m-p7-38-13 3번 | critical | 지문이 7월 14일을 월요일이라고 하므로 표시 정답 7월 11일은 금요일이다. 건물은 층간 이전을 토요일에만 허용하고, 두 8월 날짜는 임대 종료 후다. | 견적서와 A·해설의 “11 July”를 “12 July”로 고치고 한국어도 “7월 12일 토요일”로 맞춘다. |
-| m-p7-38-13 4번 | high | 해설이 건물 보험에서 장비를 보상하지 않는다고 단정하지만 그 보험의 조건은 지문에 없다. | “이사업체의 기본 한도는 2만 달러다. 3만 4천 달러의 장비 전액을 보장하려면 이사업체에 추가 보장을 요청해야 한다.”로 고치고 질문에 전액 보장 조건을 넣는다. |
-| m-p7-38-14 5번 | high | 이메일의 “appears to have come from”은 원인 추정인데 질문·해설이 참조 번호 누락이 확인됐다는 뜻으로 다룬다. | “What does Ms. Langford believe caused the delay?”와 “랭퍼드 씨는 지연의 원인이 무엇이라고 보는가?”로 묻는다. |
-| m-p7-38-15 1번 | medium | “What does the webpage explain ...?”에 보기들은 설명 내용 대신 모두 “To ...”로 목적을 답한다. | “What is the main purpose of the webpage?” 및 “이 웹페이지의 주된 목적은 무엇인가?”로 고친다. |
-| m-p7-38-15 4번 | high | 소매업체의 8주 개선 프로젝트가 9월에 시작해 9월 30일에 끝난다는 직원 채팅은 서비스 기간과 충돌한다. | “The retailer's project starts in early August and finishes on 30 September. The bank and a manufacturer take the two September start slots.”로 채팅을 고친다. |
-| m-p7-38-15 5번 | high | 웹페이지는 범위 확인 통화 후 제안서를 보낸다고 하지만 채팅 마지막과 A는 통화를 예약하면서 제안서를 먼저 보낸다고 한다. | 마지막 채팅을 “I'll book the scoping call for Thursday and send the proposal after the call.”로 고치고 A를 “Book the scoping call.”과 “범위 확인 통화를 예약한다.”로 바꾼다. |
+| 38회 Part 1 | medium | 1~6번의 회색 3D 모형은 포장지와 도면, 진열 상품, 조명이 켜진 상태를 알아보기 어렵다. | 실제 사진으로 교체하고 포장지의 접힌 부분, 도면의 선, 신발 형태, 책 위 조명과 그림자가 드러나게 촬영한다. <br>**사진 워커 담당** |
+| m-p1-38-01 | high | 상자를 다루는 모습은 보이지만 alt와 해설의 리본, 빈 상자 두 개, 가위와 테이프 디스펜서는 확인되지 않는다. | “여자가 탁자 위 상자 양쪽에 손을 대고 위쪽에 놓인 포장지를 정리하고 있다. 오른쪽에 가느다란 도구 하나가 놓여 있다.”로 고친다. <br>**사진 워커 담당** |
+| m-p1-38-02 | critical | 정답 B는 식탁에서 고지서를 검토한다고 한다. 사진에서 여자가 종이를 들고 서 있을 뿐 식탁, 계산기, 고지서의 성격은 확인되지 않는다. | B를 “A woman is holding a sheet of paper over a table.”로, 한국어를 “여자가 탁자 위에서 종이 한 장을 들고 있다.”로 고친다. alt에서 앉은 자세·계산기·안경·커피잔을 삭제한다. <br>**사진 워커 담당** |
+| m-p1-38-03 | high | alt와 해설이 바닥에 말린 도면 두 개가 세워져 있다고 설명하지만 사진에는 보이지 않는다. | “두 사람이 탁자 뒤에 서서 펼쳐진 큰 도면의 양쪽에 손을 대고 있다.”로 고치고 D는 도면이 탁자 위에 있으므로 거짓이라고 설명한다. <br>**사진 워커 담당** |
+| m-p1-38-04 | critical | C는 직원들이 신발을 정리하는 동작인데, 인물은 진열대 양옆에 서 있고 어느 쪽도 신발을 들어 올리거나 진열 상품에 손을 대지 않는다. | C를 “Two people are standing on either side of a display shelf.”와 “두 사람이 진열대 양옆에 서 있다.”로 고친다. alt와 해설도 손과 제품의 접촉을 주장하지 않는다. <br>**사진 워커 담당** |
+| m-p1-38-05 | critical | B의 스탠드가 책을 실제로 비추는 상태를 확인할 수 없고 A의 소등도 배제되지 않는다. 해설의 컵은 보이지 않는다. | B를 “An open book is lying next to a lamp.”와 “펼친 책 한 권이 조명 옆에 놓여 있다.”로 고친다. A는 “The lamp has been placed on a shelf.”로 바꿔 조명 상태와 무관하게 한다. <br>**사진 워커 담당** |
+| m-p1-38-06 | high | 쉼터와 빈 벤치는 보이지만 alt의 쓰레기통과 낙엽은 없고, 안내판에는 가로 표시가 있다. | “지붕을 받치는 네 기둥 사이에 빈 벤치가 있고 오른쪽에는 가로 표시가 있는 작은 표지판이 서 있다.”로 고친다. <br>**사진 워커 담당** |
+| m-p2-38-02 | critical | A의 “Yes, at their main office.”는 승인 여부에 긍정으로 대답한 뒤 장소를 알려 주므로 C의 간접 거절과 함께 성립한다. | A를 “Their main office has moved downtown.”와 “그쪽 본사가 시내로 옮겼어요.”로 고친다. <br>**반영** |
+| m-p2-38-11 | high | “conference call”을 화상 회의로 번역했으나 원문은 영상 사용을 명시하지 않는다. | 질문 번역을 “전화 회의는 아직 정오로 잡혀 있나요?”로 고친다. <br>**다르게 반영: 전화 회의 번역을 고치고 Yes로 정오를 확인할 수 있던 오답도 교체함** |
+| m-p2-38-17 | critical | 토너가 떨어졌다는 진술에는 A의 해결책 외에 같은 프린터 문제를 덧붙이는 B도 자연스럽다. | B를 “The copy room was repainted last spring.”과 “복사실은 지난봄에 새로 칠했어요.”로 교체한다. <br>**반영** |
+| m-p3-38-01 3번 | high | 남자는 가는 길에 안내문을 인쇄하겠다고 하지만 대본 번역과 해설은 직접 붙이겠다고까지 덧붙인다. | “가는 길에 안내문을 인쇄할게요.”와 “남자는 가는 길에 안내문을 인쇄하겠다고 했다.”로 고친다. <br>**반영** |
+| m-p3-38-05 2번 | high | 호텔이 요구한 것은 보험 보장을 갖추는 것이다. 질문의 C는 별도의 증명 서류를 요구했다고 답한다. | C를 “Insurance coverage for the event.”, 한국어를 “행사에 대한 보험 보장”으로 바꾼다. <br>**반영** |
+| m-p3-38-08 3번 | high | 해설이 “판사에게 전화하는 일은 상대가 거절할 때의 일”이라고 하지만 대화에 판사나 상대방의 거절이 나오지 않는다. | “여자는 종이 원본 접수와 전자 접수를 모두 준비하자고 제안했다. 판사에게 전화하자는 말은 없다.”로 쓴다. <br>**반영** |
+| m-p3-38-09 3번 | high | 뒤 대사는 유로를 두 번에 나누어 사자는 뜻이다. 정답의 “Splitting the payment”는 공급업체에 두 번 송금한다고 읽힌다. | 대본을 “Perhaps we should split the currency purchase.”, A를 “Buying the euros in two installments.”로 고치고 한국어를 “유로를 두 차례에 나누어 산다.”로 맞춘다. <br>**반영** |
+| m-p3-38-11 1번 | high | 표의 수수료 합계는 9,150달러인데 대본은 9천 달러 미만이라고 한다. 해설에 나온 장당 180달러는 표에 없다. | 대사를 “The estimate totals just over nine thousand dollars.”로 바꾸고 해설을 “Title search는 Fixed이고 금액은 450달러다. Recording 7,200달러는 장수에 따라 산정된 총액이다.”로 고친다. <br>**반영** |
+| m-p3-38-12 1번 | high | 대본은 대부분이 수요일까지 다른 프로젝트라고 하지만 표는 네 명 중 두 명이 월요일, 한 명이 화요일부터 가능하다. | “Several team members are already assigned to other projects early next week.”와 “다음 주 초에는 팀원 몇 명이 다른 프로젝트에 배정돼 있어요.”로 고치고 D를 “Some team members are assigned to other projects.”로 맞춘다. <br>**반영** |
+| m-p3-38-13 2번 | high | “every option”에서 수해 자기부담금이 더 높다고 하지만 B는 일반·수해가 모두 10,000달러다. | B의 Standard deductible을 “$7,500”으로 고쳐 수해 자기부담금 10,000달러와 구별한다. <br>**반영** |
+| m-p4-38-03 1번 | high | 계약서는 이미 서명됐고 주차 조항 옆 이니셜만 빠졌다. B는 빠진 서명을 요청한다고 한다. | B를 “To request initials beside the parking clause.”와 “주차 조항 옆에 이니셜을 적어 달라고 하려고”로 고친다. <br>**반영** |
+| m-p4-38-03 2번 | high | 방문 차량 허가를 한 장에서 두 장으로 늘려 한 장이 추가되지만 대본 번역은 “두 장 더”라고 한다. | “허가가 한 장 늘어나는 것이 문제라면 지금 알려 주세요.”로 고친다. <br>**반영** |
+| m-p4-38-07 3번 | high | A의 “cannot afford hourly legal fees”는 소기업이 시간제 요금을 전혀 감당하지 못한다고 한다. 대본은 모든 계약을 개별 검토받을 비용을 정당화하기 어렵다고 한다. | A를 “An hourly legal review of every contract would be hard to justify.”와 “모든 계약을 시간당 요금으로 검토받기는 비용 부담이 크다.”로 고친다. <br>**반영** |
+| m-p4-38-09 3번 | high | 대본의 가능한 첫 날짜는 6월 20일인데 D와 번역은 6월 하순 전까지 불가능하다고만 해 탈락 이유인 첫 2주 조건이 흐려진다. | D를 “She is not available during the first two weeks of June.”와 “6월 첫 두 주에 시간이 안 된다.”로 고친다. <br>**반영** |
+| m-p5-38-05 | critical | 경쟁사가 낸 제안서가 하나인지 여러 개인지 정해지지 않아 A “the one”과 D “those” 모두 성립한다. | 경쟁사가 제안서 하나를 냈다는 단서를 “The two firms each submitted a single proposal.”로 추가한다. <br>**반영** |
+| m-p5-38-11 | critical | “recommends that the branch reviews”도 영국 영어의 직설법 권고 구문으로 성립한다. | B “reviews”를 “reviewing”으로 교체하고 “이 문장은 권고를 나타내는 that절의 원형 review를 쓴다.”로 설명한다. <br>**다르게 반영: 권고 that절에서 가능한 직설법 해석을 피하도록 두 시제 오답을 교체함** |
+| m-p5-38-14 | critical | 자기부담금이 사고마다 적용되는 이유가 약관이므로 A “Because of the terms of the policy”도 성립한다. D “According to”만을 정답으로 고를 수 없다. | A를 “In advance of”로 교체해 약관을 근거로 제시하는 D와 의미가 겹치지 않게 한다. <br>**반영** |
+| m-p5-38-19 | critical | A “So that” 외에 B “Even though”도 거래를 마칠 수 있는 상태에서도 점검 기간을 연장했다는 양보로 성립한다. | B “Even though”를 “During”으로 교체하고 해설에서 During은 바로 절을 취하지 못한다고 설명한다. <br>**반영** |
+| m-p5-38-22 | critical | D “is reviewed”도 서명식에 앞서 계약서를 검토하는 통상 절차를 나타낸다. 해설도 “is”로 수동태를 만들 수 없다고 잘못 설명한다. | D를 “will have”로 바꾸고, 해설을 “검토 대상인 임대차 계약에 적용되는 의무는 must be reviewed로 표현한다.”로 고친다. <br>**반영** |
+| m-p5-38-24 | critical | B “as long as”는 납부를 조건으로, C “as soon as”는 기일 전 납부 즉시 갱신 가능하다는 뜻으로 각각 성립한다. | C “as soon as”를 “in spite of”로 교체하고 그 뒤에는 완전한 절을 바로 붙이지 않는다고 설명한다. <br>**반영** |
+| m-p5-38-27 | critical | A 외에 “To complete the final report, the consultant emailed a summary ...”도 의견을 구해 보고서를 마무리하려는 목적이라면 성립한다. | 지문을 “------- the final report the previous day, the consultant emailed a summary to each board member.”로 고친다. <br>**반영** |
+| m-p5-38-30 | critical | C “issue”, D “post”, B “print” 모두 은행이 5영업일 안에 새 카드에 할 수 있는 일이며 “you a new card” 어순도 가능하다. | B를 “renew”, D를 “activate”로 교체해 발급 의미를 묻는 C를 단일 정답으로 만든다. <br>**반영** |
+| m-p6-38-01 2번 | medium | 마감에서 며칠 밀리는 것만으로 11월까지 넘어갈 수 있다는 설명이 갑작스럽고, 날짜가 넘어가는 필수 조건인 금리 보장 만료가 빠져 있다. | C를 “If the documents arrive late, underwriting may finish after your rate lock expires.”로 바꾸고 한국어를 “서류가 늦으면 금리 보장이 만료된 뒤에 심사가 끝날 수 있습니다.”로 고친다. <br>**반영** |
+| m-p6-38-01 3번 | critical | “When we spoke in August, you had chosen ...”은 통화 전에 이미 선택해 둔 상태, “you chose ...”는 통화 때 선택한 해석으로 둘 다 가능하다. | “During our August call, you {3} a fixed rate for five years.”로 바꾸고 C “had chosen”을 “will have chosen”으로 교체한다. <br>**반영** |
+| m-p6-38-03 4번 | high | 글 앞부분은 예전 청구가 모든 업무를 올림했다고 하지만 끝부분은 변호사들이 내림을 멈춰 단위 수가 올랐다고 한다. | 끝부분을 “The change has not reduced total income because the firm now records more billable tasks than before.”와 “이제 과거보다 더 많은 청구 대상 업무를 기록하므로 총수입은 줄지 않았습니다.”로 고친다. <br>**반영** |
+| m-p7-38-02 1번 | high | 4월 말 기준 “over the next year”는 앞으로 1년 동안인데 번역은 다음 달력 연도 “내년”으로 바꿨다. | “앞으로 1년 동안 예정된 인출이 있다면 그 내역을 적어 오십시오.”로 고친다. <br>**반영** |
+| m-p7-38-03 2번 | high | 방문을 오전에서 같은 날 오후로 옮기는데 “one more afternoon”을 “오후가 하루 더 늦어진다”로 옮겼다. | 채팅과 질문 인용구를 “오늘 오후까지 조금 더 미뤄도 큰 차이는 없을 겁니다.”로 고친다. <br>**반영** |
+| m-p7-38-06 2번 | critical | C의 은행 계좌 정보와 B의 킹스포트·모번 사무소 위치 모두 합병 후 유지된다. 해설도 B가 참임을 인정한다. | 질문을 “What payment information will remain the same on invoices after 1 July?”로 좁히고 B를 “The payment deadline.”으로 교체한다. <br>**다르게 반영: 일반 청구 조건과 겹치지 않도록 청구서 통화로 오답을 바꾸고 명시된 정보로 범위를 한정함** |
+| m-p7-38-07 1번 | high | 영문의 “Repair before exchange”는 계약 교환 전인데 한국어 표와 해설은 거래 완료 전으로 바꿔 수리 기한을 늦췄다. | 지붕 조치를 “계약 교환 전에 수리”로, 해설도 “표에서 느슨한 기와 두 장은 계약 교환 전에 수리하라고 했다.”로 맞춘다. <br>**반영** |
+| m-p7-38-11 3번 | critical | 의뢰인이 8월 말 전 입주를 원하지만 선택안 3은 9월 1일부터 사용 가능하다. 해설이 모든 조건을 만족한다고 잘못 판단했다. | 선택안 3의 사용 가능일을 “28 August” 및 “8월 28일”로 고친다. <br>**반영** |
+| m-p7-38-12 1번 | medium | “What information ...?”에 정보의 내용 대신 모든 보기가 “To ...”라는 작성 목적을 답한다. | “What is the purpose of the webpage?” 및 “이 웹페이지의 목적은 무엇인가?”로 고친다. <br>**반영** |
+| m-p7-38-12 3번 | high | 안내는 수취 은행으로 전달되는 날짜를 명시할 뿐 공급업체 계좌 입금일은 보장하지 않는다. | “On which date should the funds reach the receiving bank?”와 “대금은 어느 날 수취 은행에 도달할 예정인가?”로 고친다. <br>**다르게 반영: 수취 은행 도달일을 묻고 확인 전화로 처리일이 달라질 수 있어 금요일 처리 조건을 명시함** |
+| m-p7-38-13 3번 | critical | 지문이 7월 14일을 월요일이라고 하므로 표시 정답 7월 11일은 금요일이다. 건물은 층간 이전을 토요일에만 허용하고, 두 8월 날짜는 임대 종료 후다. | 견적서와 A·해설의 “11 July”를 “12 July”로 고치고 한국어도 “7월 12일 토요일”로 맞춘다. <br>**다르게 반영: 7월 12일을 토요일로 확정하되 날짜 보기는 형식을 맞춤** |
+| m-p7-38-13 4번 | high | 해설이 건물 보험에서 장비를 보상하지 않는다고 단정하지만 그 보험의 조건은 지문에 없다. | “이사업체의 기본 한도는 2만 달러다. 3만 4천 달러의 장비 전액을 보장하려면 이사업체에 추가 보장을 요청해야 한다.”로 고치고 질문에 전액 보장 조건을 넣는다. <br>**반영** |
+| m-p7-38-14 5번 | high | 이메일의 “appears to have come from”은 원인 추정인데 질문·해설이 참조 번호 누락이 확인됐다는 뜻으로 다룬다. | “What does Ms. Langford believe caused the delay?”와 “랭퍼드 씨는 지연의 원인이 무엇이라고 보는가?”로 묻는다. <br>**반영** |
+| m-p7-38-15 1번 | medium | “What does the webpage explain ...?”에 보기들은 설명 내용 대신 모두 “To ...”로 목적을 답한다. | “What is the main purpose of the webpage?” 및 “이 웹페이지의 주된 목적은 무엇인가?”로 고친다. <br>**반영** |
+| m-p7-38-15 4번 | high | 소매업체의 8주 개선 프로젝트가 9월에 시작해 9월 30일에 끝난다는 직원 채팅은 서비스 기간과 충돌한다. | “The retailer's project starts in early August and finishes on 30 September. The bank and a manufacturer take the two September start slots.”로 채팅을 고친다. <br>**다르게 반영: 8월 시작과 9월 시작 두 건을 구분하고 10월에 배정할 분석가를 명시함** |
+| m-p7-38-15 5번 | high | 웹페이지는 범위 확인 통화 후 제안서를 보낸다고 하지만 채팅 마지막과 A는 통화를 예약하면서 제안서를 먼저 보낸다고 한다. | 마지막 채팅을 “I'll book the scoping call for Thursday and send the proposal after the call.”로 고치고 A를 “Book the scoping call.”과 “범위 확인 통화를 예약한다.”로 바꾼다. <br>**반영** |
 | 39회 Part 1 | medium | 1~6번의 회색 3D 모형에서 붓, 포장하는 옷, 게시판에 붙이는 쪽지의 형태와 동작을 판별하기 어렵다. | 실사로 교체하고 2번은 붓이 판재와 닿는 곳, 3번은 가방에 넣는 셔츠, 4번은 손의 쪽지가 판에 닿는 부분을 가리지 않게 촬영한다. |
 | m-p1-39-01 | high | alt의 닫힌 문 두 개와 화분이 보이지 않는다. | alt와 해설에 “남자가 실내에 서서 가슴 앞에 납작한 서류 묶음을 두 팔로 들고 있다. 뒤에 문과 벽에 붙은 안내표가 보인다.”를 쓴다. |
 | m-p1-39-02 | critical | A는 나무 울타리에 페인트를 칠한다고 하지만 도구가 판재에 닿는 장면과 나무 판재가 보이지 않는다. 페인트 통은 왼손이 아닌 바닥에 있다. | A를 “A woman is standing beside a bucket in front of a panel.” 및 “여자가 판 앞에서 양동이 옆에 서 있다.”로 고치고, alt와 해설에서 붓질·신문지·채색 상태를 삭제한다. |
