@@ -585,7 +585,7 @@
         "choices": [
           "The training is online.",
           "Most of them have, but two are out sick.",
-          "Yes, the lab is on the second floor."
+          "The lab is on the second floor."
         ],
         "answer": 1,
         "ko": {
@@ -593,14 +593,14 @@
           "choices": [
             "교육은 온라인으로 해요.",
             "대부분 마쳤는데 두 명은 병가 중이에요.",
-            "네, 실험실은 2층에 있어요."
+            "실험실은 2층에 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “Most of them have, but two are out sick”에서 대다수는 수료했지만 두 사람의 교육은 남았습니다. (A)는 온라인 진행 방식, (C)는 검사실 층수입니다. be out sick은 ‘아파서 결근하다’입니다.",
+        "explain": "(B) “Most of them have, but two are out sick”에서 대다수는 수료했지만 두 사람의 교육은 남았습니다. (A)는 교육 방식, (C)는 실험실 위치를 알려 주며 두 답 모두 교육을 마쳤는지는 말하지 않습니다. be out sick은 ‘아파서 결근하다’입니다.",
         "test": 29,
         "id": "m-p2-29-14"
       },
@@ -724,7 +724,7 @@
         "q": "Do you want the vaccination records filed by date or by patient name?",
         "choices": [
           "The records are confidential.",
-          "We filed them yesterday.",
+          "The reception desk closes at five.",
           "By patient name, please."
         ],
         "answer": 2,
@@ -732,7 +732,7 @@
           "q": "예방접종 기록은 날짜순으로 정리할까요, 환자 이름순으로 할까요?",
           "choices": [
             "기록은 기밀 자료예요.",
-            "우리는 어제 정리했어요.",
+            "접수대는 다섯 시에 닫아요.",
             "환자 이름순으로 부탁해요."
           ]
         },
@@ -740,7 +740,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "(C) “By patient name, please”는 날짜 대신 환자 이름을 기준으로 기록을 정리해 달라는 답입니다. (A)는 기밀성, (B)는 정리한 시점입니다. file by는 ‘~을 기준으로 정리하다’입니다.",
+        "explain": "(C) “By patient name, please”는 날짜 대신 환자 이름을 기준으로 기록을 정리해 달라는 답입니다. (A)는 기록의 기밀성을 말하고 (B)는 접수대 운영 시간을 말하므로, 두 답 모두 정리할 순서를 제시하지 않습니다. file by는 ‘~을 기준으로 정리하다’입니다.",
         "test": 29,
         "id": "m-p2-29-19",
         "choiceOrder": [
@@ -754,7 +754,7 @@
         "difficulty": 1,
         "q": "Could you bring the extra chairs to room 12?",
         "choices": [
-          "The room is small.",
+          "The printer is next to the reception desk.",
           "Sure, how many do you need?",
           "The chairs are gray."
         ],
@@ -762,7 +762,7 @@
         "ko": {
           "q": "여분 의자를 12호로 가져다주시겠어요?",
           "choices": [
-            "그 방은 작아요.",
+            "프린터는 접수대 옆에 있어요.",
             "네, 몇 개나 필요하세요?",
             "의자는 회색이에요."
           ]
@@ -771,7 +771,7 @@
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "(B) “Sure, how many do you need?”에서 12번 방에 의자를 가져다주는 부탁을 받아들이고 수량을 묻습니다. (A)는 방 크기, (C)는 의자 색으로 부탁에 대한 답이 아닙니다. extra chair는 ‘여분 의자’입니다.",
+        "explain": "(B) “Sure, how many do you need?”에서 12번 방에 의자를 가져다주는 부탁을 받아들이고 수량을 묻습니다. (A)의 프린터 위치와 (C)의 의자 색은 의자를 지정된 방으로 가져다줄 수 있는지와 무관합니다. extra chair는 ‘여분 의자’입니다.",
         "test": 29,
         "id": "m-p2-29-20",
         "choiceOrder": [
@@ -880,7 +880,7 @@
         "choices": [
           "The letters are long.",
           "I'll double-check the mailing list.",
-          "Yes, Friday is busy."
+          "The admissions office moved upstairs."
         ],
         "answer": 1,
         "ko": {
@@ -888,14 +888,14 @@
           "choices": [
             "그 서신은 길어요.",
             "제가 발송 명단을 다시 확인할게요.",
-            "네, 금요일은 바빠요."
+            "입학처는 위층으로 옮겼어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “I'll double-check the mailing list”는 금요일 발송 전 합격 통지서의 주소 목록을 다시 확인하겠다는 말입니다. (A)는 편지 분량, (C)는 금요일의 업무량으로 발송 준비가 아닙니다. mailing list는 ‘발송 명단’입니다.",
+        "explain": "(B) “I'll double-check the mailing list”는 금요일 발송 전 합격 통지서의 주소 목록을 다시 확인하겠다는 말입니다. (A)는 편지 분량, (C)는 입학처의 위치 변경입니다. 금요일 발송에 대응하는 준비는 (B)의 명단 재확인입니다. mailing list는 ‘발송 명단’입니다.",
         "test": 29,
         "id": "m-p2-29-24",
         "choiceOrder": [
@@ -2139,7 +2139,7 @@
         "scriptKo": [
           "십사 일 야간 근무를 대신할 사람이 필요해요. 그 주에 간호사 두 명이 휴가를 냈거든요.",
           "저는 야간 근무가 가능한데 사흘 연속은 안 됩니다. 그 주에 딸 시험이 있어요.",
-          "그럼 나눠서 하죠. 근무는 열한 시부터 일곱 시까지이고, 정규 간호사 한 명과 조무사 한 명이 필요해요.",
+          "그럼 나눠서 하죠. 근무는 열한 시부터 일곱 시까지이고, 면허를 가진 간호사 한 명과 조무사 한 명이 필요해요.",
           "그날 명단에 이미 누가 올라가 있나요?",
           "확인해 볼게요. 조무사 한 명은 있는데 간호사 자리가 비어 있어요.",
           "십오 일 제 저녁 근무를 누가 대신해 준다면 제가 간호사 자리를 맡을 수 있어요.",
@@ -2579,7 +2579,7 @@
           "고객은 주간 고정 묶음과 실제 사용량만 지불하는 방식을 선택할 수 있습니다.",
           "처음 3개월은 계약이 없으니, 가장 바쁜 시기에 저희를 시험해 보십시오.",
           "기사들이 7시 전에 도착해서 아침 근무조가 물품이 모자라지 않게 합니다.",
-          "금요일 전에 전화하시면 첫 배송은 설치비 없이 무료입니다."
+          "금요일 전에 전화하시면 첫 배송은 별도 가입비 없이 무료입니다."
         ],
         "graphic": null,
         "questions": [
@@ -2729,7 +2729,7 @@
                 "청소해야 한다"
               ]
             },
-            "explain": "(B) “the instrument cannot be used while it is being calibrated”라 교정 두 시간 동안에는 장비를 못 씁니다. (A) 다른 장소로 옮기거나 (C) 프로그램을 설치하거나 (D) 세척해야 한다고 하지 않습니다. calibrate는 ‘측정 장비를 교정하다’입니다."
+            "explain": "(B) “the instrument cannot be used while it is being calibrated”라고 했으므로 장비는 교정 중에 사용할 수 없습니다. 약 두 시간은 전체 방문에 걸리는 시간입니다. (A) 다른 장소로 옮기거나 (C) 프로그램을 설치하거나 (D) 세척해야 한다고 하지 않습니다. calibrate는 ‘측정 장비를 교정하다’입니다."
           },
           {
             "type": "suggest",
@@ -3365,7 +3365,7 @@
                 "작가가 색을 싫어한다"
               ]
             },
-            "explain": "(A) “it gives away a scene from the final chapter”라 사진이 마지막 장면을 미리 드러냅니다. (B) 예전 책과 닮은 것은 파란 표지, (C) 가격이나 (D) 색에 대한 불만은 사진 후보의 문제로 나오지 않습니다. give away는 ‘내용을 미리 누설하다’입니다."
+            "explain": "(A) “it gives away a scene from the final chapter”라 사진이 마지막 장의 한 장면을 미리 드러냅니다. (B) 예전 책과 닮은 것은 파란 표지, (C) 가격이나 (D) 색에 대한 불만은 사진 후보의 문제로 나오지 않습니다. give away는 ‘내용을 미리 누설하다’입니다."
           },
           {
             "type": "inference",
@@ -3386,7 +3386,7 @@
                 "완전히 새로운 디자인"
               ]
             },
-            "explain": "(B) “the illustrated option … which nobody has objected to”라 일러스트 표지가 남습니다. (A)는 옛 책과 닮고, (C)는 결말을 드러내며, (D) 새로 그리기보다 남은 표지의 글씨와 색을 손봅니다. object to는 ‘~에 이의를 제기하다’입니다."
+            "explain": "(B) “the illustrated option … which nobody has objected to”라 일러스트 표지가 남습니다. (A)는 옛 책과 닮고, (C)는 마지막 장의 한 장면을 드러내며, (D) 새로 그리기보다 남은 표지의 글씨와 색을 손봅니다. object to는 ‘~에 이의를 제기하다’입니다."
           }
         ]
       },
@@ -3768,14 +3768,14 @@
         "difficulty": 1,
         "q": "The research findings were ------- in a leading medical journal last month.",
         "choices": [
-          "rejected",
+          "recruited",
           "delayed",
           "published",
           "calibrated"
         ],
         "answer": 2,
         "ko": "그 연구 결과는 지난달 주요 의학 학술지에 게재되었다.",
-        "explain": "(C) 연구 결과가 지난달 주요 의학 학술지에 실렸으므로 published가 맞습니다. (A) 거절은 학술지를 가리킬 때 보통 by와 쓰이고, (B) 연기되는 것은 결과 자체가 아니라 게재 일정입니다. (D) 보정하는 것은 측정 도구나 측정값입니다. findings는 ‘연구 결과’입니다."
+        "explain": "(C) 연구 결과가 지난달 주요 의학 학술지에 실렸으므로 published가 맞습니다. (A) recruited는 연구 대상자를 모집할 때 쓸 수 있지만 연구 결과를 모집할 수는 없습니다. (B) 연기되는 것은 결과 자체가 아니라 게재 일정입니다. (D) 보정하는 것은 측정 도구나 측정값입니다. findings는 ‘연구 결과’입니다."
       },
       {
         "id": "m-p5-29-09",
@@ -4216,20 +4216,20 @@
           {
             "type": "sentence",
             "choices": [
-              "Most modules include a short video interview.",
+              "A local radio station will interview the hospital director on Thursday.",
               "A free trial module is available so you can check the format before subscribing.",
               "The platform was developed with a grant from the state.",
               "Nurses in Corran earn an average of $41 an hour."
             ],
             "ko": {
               "choices": [
-                "대부분의 모듈에는 짧은 화상 인터뷰가 포함됩니다.",
+                "지역 라디오 방송국은 목요일에 병원장과 인터뷰합니다.",
                 "구독 전에 형식을 확인할 수 있도록 무료 체험 모듈을 제공합니다.",
                 "이 플랫폼은 주정부 지원금으로 개발되었습니다.",
                 "코런의 간호사는 시간당 평균 41달러를 법니다."
               ]
             },
-            "explain": "(B) 구독 조건 다음에 “A free trial module is available”이라 등록 전에 구성부터 체험해 보라고 권합니다. (A)는 영상 자료, (C)는 개발 자금, (D)는 특정 지역의 급여 이야기입니다. free trial은 ‘무료 체험’입니다.",
+            "explain": "(B) 구독 조건 다음에 “A free trial module is available”이라 등록 전에 구성부터 체험해 보라고 권합니다. (A)의 방송 인터뷰, (C)의 개발 자금, (D)의 지역 임금은 가입 안내를 마무리하는 내용으로 이어지지 않습니다. free trial은 ‘무료 체험’입니다.",
             "blank": 4,
             "answer": 1
           }
@@ -6229,7 +6229,7 @@
               "그리말디 님께,",
               "의료 폐기물에 관해 문의해 주셔서 감사합니다. 귀 사업장에는 240리터 바퀴식 용기를 금요일마다 주 1회 수거하는 방식으로 제공할 수 있습니다. 요금은 용기당 월 95달러이며 주 1회 수거가 포함됩니다.",
               "귀 사업장 노선에는 더 큰 용기를 제공할 수 없습니다. 차량이 야드 안에서 회전할 수 없고, 240리터 용기가 기사가 손으로 옮길 수 있는 최대 크기입니다. 다른 요일에 추가 수거를 하면 방문당 60달러입니다.",
-              "날카로운 물질 전용 용기는 개당 12달러로 따로 수거합니다. 용기는 수거일 오전 6시까지 수거 지점에 있어야 하며, 봉투에 담지 않고 낱개 폐기물이 든 용기는 반송됩니다.",
+              "날카로운 물질 전용 용기는 개당 12달러로 따로 수거합니다. 용기는 수거일 오전 6시까지 수거 지점에 있어야 하며, 봉투에 넣지 않은 폐기물이 들어 있는 용기는 수거하지 않습니다.",
               "계약 기간은 12개월이며 3개월 전에 통보하면 해지할 수 있습니다."
             ]
           },
