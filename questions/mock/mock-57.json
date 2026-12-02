@@ -555,7 +555,7 @@
         "q": "Should we book the small room or the auditorium?",
         "choices": [
           "I'd wait for the final head count.",
-          "The auditorium has two hundred seats.",
+          "The auditorium was repainted last summer.",
           "Yes, book a room."
         ],
         "answer": 0,
@@ -563,7 +563,7 @@
           "q": "작은 회의실을 예약할까요, 강당을 예약할까요?",
           "choices": [
             "최종 인원이 나올 때까지 기다리는 게 좋겠어요.",
-            "강당에는 200석이 있어요.",
+            "강당은 지난여름에 다시 칠했어요.",
             "네, 방을 예약하세요."
           ]
         },
@@ -571,7 +571,7 @@
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "“I’d wait for the final head count”(최종 인원이 나올 때까지 기다리겠다)라는 (A)는 규모에 맞게 방을 결정하자는 답이다. (B)는 강당 정원을 알려 주지만 예약 결정을 하지 않는다. (C)는 어느 방인지 말하지 않는다. head count는 인원수다.",
+        "explain": "“I’d wait for the final head count”(최종 인원이 나올 때까지 기다리겠다)라는 (A)는 규모에 맞게 방을 결정하자는 답이다. (B)는 강당을 도색한 시점을 말한다. (C)는 어느 방인지 말하지 않는다. head count는 인원수다.",
         "test": 57,
         "id": "m-p2-57-15"
       },
@@ -1229,7 +1229,7 @@
           "몇 대나 되나요? 재택 근무자에게 준 것도 있잖아요.",
           "총 42대인데 그중 8대가 자택 주소에 있어요.",
           "자산 등록부에서 목록을 뽑을게요. 시리얼 번호도 원하나요?",
-          "네, 구매 날짜도 필요해요. 양식은 회사 홈페이지에 있어요.",
+          "네, 구매 날짜도 필요해요. 양식은 보험사 홈페이지에 있어요.",
           "시간이 좀 걸리겠네요. 목록을 나눠서 보내도 될까요?",
           "그래도 되죠. 자택에 있는 제품은 확실히 표시해 주세요.",
           "그렇게 하고 오늘 오후에 첫 번째 목록을 보낼게요."
@@ -1342,7 +1342,7 @@
         ],
         "scriptKo": [
           "봄 카탈로그 촬영 장소가 필요해요. 스튜디오가 너무 작아요.",
-          "테너 가에 천장이 높은 로프트가 있어요. 채광이 아주 좋아요.",
+          "테너 가에 위아래로 긴 창이 있는 로프트가 있어요. 채광이 아주 좋아요.",
           "하루 대여료가 얼마인가요?",
           "200달러인데 소품과 스타일리스트가 포함돼요.",
           "16일에 쓸 수 있을까요? 그 금요일에 모델들이 비어 있어요.",
@@ -2146,7 +2146,7 @@
         "script": [
           {
             "s": "M",
-            "t": "We need to register for the Halwick industry forum. Early registration closes Friday."
+            "t": "We need to register for the Halwick industry forum. Early registration closes as soon as Friday begins."
           },
           {
             "s": "W",
@@ -2162,7 +2162,7 @@
           },
           {
             "s": "M",
-            "t": "The standard fee applies to each person unless we register before Friday."
+            "t": "There is a group rate for three or more at any time, but it is lower before Friday."
           },
           {
             "s": "M2",
@@ -2178,11 +2178,11 @@
           }
         ],
         "scriptKo": [
-          "할윅 산업 포럼 등록을 해야 해요. 조기 등록은 금요일에 마감돼요.",
+          "할윅 산업 포럼 등록을 해야 해요. 금요일이 시작되면 조기 등록이 마감돼요.",
           "저는 이틀째만 참석할 수 있는데 비용이 더 싸나요?",
-          "이틀 요금은 같고 학생 할인만 있어요.",
+          "이틀 요금은 같고 학생 할인은 있어요.",
           "저는 학생이 아니에요. 세 명이 같이 하면 단체 요금은 없나요?",
-          "금요일 전에 등록하지 않으면 인당 표준 요금이 적용돼요.",
+          "세 명 이상이면 언제든 단체 요금을 적용받지만 금요일 전에 등록하면 더 저렴해요.",
           "그럼 오늘 결정해야겠네요. 모두 동의하면 바로 양식을 보낼게요.",
           "오늘 오후에 참석 여부를 알려 줄게요. 티켓은 환불되나요?",
           "네, 행사 10일 전까지요. 확인 이메일에 그 내용을 적어 둘게요."
@@ -2194,7 +2194,7 @@
             [
               "Category",
               "Before Friday",
-              "After Friday"
+              "Friday or later"
             ],
             [
               "Standard",
@@ -2218,7 +2218,7 @@
             "type": "detail",
             "q": "When does early registration end?",
             "choices": [
-              "Friday",
+              "At the start of Friday",
               "Today",
               "Ten days before the event",
               "After the forum"
@@ -2227,13 +2227,13 @@
             "ko": {
               "q": "조기 등록은 언제 마감되는가?",
               "choices": [
-                "금요일",
+                "금요일이 시작될 때",
                 "오늘",
                 "행사 10일 전",
                 "포럼 이후"
               ]
             },
-            "explain": "“Early registration closes Friday”(조기 등록은 금요일에 끝난다)에서 (A)가 맞다. (B)는 일행이 오늘 결정하자는 시점이고, (C)의 행사 열흘 전은 환불 기한이다. (D)는 등록 마감보다 뒤다. close는 여기서 접수가 마감되다이다."
+            "explain": "“Early registration closes as soon as Friday begins”(금요일이 시작되면 조기 등록이 마감된다)에서 (A)가 맞다. (B)는 일행이 오늘 결정하자는 시점이고, (C)의 행사 열흘 전은 환불 기한이다. (D)는 등록 마감보다 뒤다. close는 여기서 접수가 마감되다이다."
           },
           {
             "type": "detail",
@@ -2565,7 +2565,7 @@
           "'상영은 계속됩니다, 다만 돔 아래는 아닙니다'라고 안내할 때 옆 극장의 표지판을 따라와 주세요.",
           "예매하신 분은 데스크에서 추가 비용 없이 좌석을 교체할 수 있습니다.",
           "기념품 가게와 체험 전시는 평소대로 8시까지 열어 둡니다.",
-          "복도 입구에 직원이 서서 질문에 답해 드릴 예정입니다."
+          "복도 입구와 로비에 직원이 서서 질문에 답해 드릴 예정입니다."
         ],
         "graphic": null,
         "questions": [
@@ -3196,7 +3196,7 @@
           }
         ],
         "scriptKo": [
-          "안녕하세요, 브레너 씨, 할로우 수리 서비스의 엘리아스 그랜트입니다. 창고 선반 건으로 걸어오신 전화를 받았습니다.",
+          "안녕하세요, 브레너 씨, 할로우 수리 서비스의 엘리아스 그랜트입니다. 창고 선반 건으로 전화 주셔서 다시 연락드립니다.",
           "보내주신 사진을 봤는데 벽이 석고보드라 처음 제안한 브래킷으로는 하중을 견디지 못합니다.",
           "벽의 기둥까지 닿는 더 긴 앵커를 쓸 수 있지만, 그럼 구멍을 네 개 더 뚫어야 합니다.",
           "작업은 두 시간 정도 걸리고, 물건이 도착하기 전인 토요일 오전에 갈 수 있습니다.",
@@ -3440,8 +3440,8 @@
         "scriptKo": [
           "벨헤이븐 수족관 방문객 여러분께 안내드립니다. 토요일 터치탱크 체험은 평소보다 한 시간 늦게 시작합니다.",
           "수조에 필터 점검을 한 번 더 해야 해서 예약한 학교 단체는 오후로 옮겨집니다.",
-          "회원은 이른 입장 시간이 그대로지만, 다른 분들은 변경된 입장 시간을 확인해 주세요.",
-          "카페와 기념품 가게는 평소 시간에 엽니다.",
+          "회원은 이른 입장 시간이 그대로지만, 다른 분들은 오늘 아침 두 출입구에 게시한 변경 입장 시간을 확인해 주세요.",
+          "카페와 기념품 가게는 평소 시간에 열며, 매표소에도 계속 직원이 있습니다.",
           "오전 강연에 대해서는 안내 데스크 직원이 질문에 답해 드립니다.",
           "변경에 사과드리며 양해해 주셔서 감사합니다."
         ],
@@ -3685,7 +3685,7 @@
           "authorizing"
         ],
         "answer": 0,
-        "ko": "두 입찰가가 너무 비슷해 심사위원단은 한쪽을 다른 쪽보다 선호하기 어려웠다.",
+        "ko": "두 입찰 제안이 너무 비슷해 심사위원단은 한쪽을 다른 쪽보다 선호하기 어려웠다.",
         "explain": "두 입찰이 비슷해 한쪽을 더 선호하기 어려웠다는 (A)다. (B)는 문제를 해결하다, (C)는 특정 역할이나 이름을 지정하다, (D)는 공식 권한을 부여하다이다. favor one over the other는 둘 중 하나를 더 선호하다이다."
       },
       {
@@ -3759,14 +3759,14 @@
         "difficulty": 3,
         "q": "------- the two proposals have merits, the board chose the one with lower long-term costs.",
         "choices": [
-          "Because",
+          "Despite",
           "As long as",
           "While",
-          "Given that"
+          "As if"
         ],
         "answer": 2,
         "ko": "두 제안 모두 장점이 있음에도 이사회는 장기 비용이 더 낮은 쪽을 선택했다.",
-        "explain": "두 제안 모두 장점이 있는데도 그중 비용이 낮은 것을 골랐다는 양보의 (C)다. (A)와 (D)는 두 안이 장점이 있다는 사실을 선택의 원인으로 바꾼다. (B)는 사실을 인정하기보다 조건을 내건다. have merits는 장점이 있다이다."
+        "explain": "두 제안 모두 장점이 있는데도 그중 비용이 낮은 것을 골랐다는 양보의 (C)다. (A) Despite 뒤에는 완전한 절을 바로 둘 수 없다. (B) As long as는 조건을 내걸고, (D) As if는 ‘마치 그런 것처럼’이라는 뜻이다. have merits는 장점이 있다이다."
       },
       {
         "id": "m-p5-57-15",
@@ -3901,7 +3901,7 @@
         "test": 57,
         "type": "verb",
         "difficulty": 2,
-        "q": "The depot closed at six, so by the time the truck arrived, the loading dock -------.",
+        "q": "The depot locked the loading dock at six. By the time the truck arrived half an hour later, the loading dock ------- for the night.",
         "choices": [
           "had closed",
           "closes",
@@ -3909,8 +3909,8 @@
           "was closing"
         ],
         "answer": 0,
-        "ko": "물류거점은 6시에 문을 닫기 때문에 트럭이 도착했을 때 하역장은 이미 닫혀 있었다.",
-        "explain": "창고가 6시에 닫히고 트럭이 뒤늦게 왔으므로 이미 끝난 폐쇄를 나타내는 (A)가 맞다. (B)는 평소 습관, (C)는 현재까지의 완료, (D)는 트럭이 왔을 때 닫는 중이라는 의미다. loading dock은 화물을 싣고 내리는 구역이다."
+        "ko": "물류거점은 6시에 하역장을 잠갔다. 트럭이 30분 후에 도착했을 때 하역장은 이미 그날 영업을 마치고 닫혀 있었다.",
+        "explain": "하역장에 6시에 잠금 조치가 끝났고 트럭은 30분 뒤에 왔으므로 이미 끝난 폐쇄를 나타내는 (A)가 맞다. (B)는 평소 습관, (C)는 현재까지의 완료, (D)는 트럭이 왔을 때 닫는 중이라는 의미다. loading dock은 화물을 싣고 내리는 구역이다."
       },
       {
         "id": "m-p5-57-24",
@@ -4002,11 +4002,11 @@
           "viable",
           "viability",
           "viably",
-          "viableness"
+          "vibration"
         ],
         "answer": 1,
         "ko": "장기 절감액 계산이 전혀 없어 그 제안의 실행 가능성이 의심받았다.",
-        "explain": "장기 절감액을 계산하지 않아 제안의 실현 가능성이 의심됐으므로 소유격 뒤의 명사 (B)가 맞다. (A)는 형용사, (C)는 부사다. (D)는 동의어에 가까운 드문 형태로, 제안의 타당성을 논할 때는 viability가 일반적이다. viability는 실제로 실행할 수 있는 가능성이다."
+        "explain": "장기 절감액을 계산하지 않아 제안의 실현 가능성이 의심됐으므로 소유격 뒤의 명사 (B)가 맞다. (A)는 형용사, (C)는 부사다. (D) vibration은 진동을 뜻해 제안을 실행할 수 있는지와 관련이 없다. viability는 실제로 실행할 수 있는 가능성이다."
       },
       {
         "id": "m-p5-57-30",
@@ -4122,18 +4122,18 @@
             "choices": [
               "escalation",
               "estimate",
-              "exception",
+              "registration",
               "exhibition"
             ],
             "ko": {
               "choices": [
                 "상위 이관",
                 "추정",
-                "예외",
+                "등록",
                 "전시"
               ]
             },
-            "explain": "답하기 어려운 문의를 상급자에게 돌리는 절차를 설명하므로 (A)가 맞다. (B)는 추정이나 견적, (C)는 규칙의 예외, (D)는 전시를 뜻하며 어느 것도 상위 담당자에게 넘기는 행위를 가리키지 않는다. escalation procedure는 상위 담당자에게 넘기는 절차다.",
+            "explain": "답하기 어려운 문의를 상급자에게 돌리는 절차를 설명하므로 (A)가 맞다. (B)는 추정이나 견적, (C)는 등록, (D)는 전시를 뜻하며 어느 것도 상위 담당자에게 넘기는 행위를 가리키지 않는다. escalation procedure는 상위 담당자에게 넘기는 절차다.",
             "answer": 0
           }
         ]
@@ -4232,20 +4232,20 @@
             "blank": 4,
             "type": "pos",
             "choices": [
-              "later",
+              "lastly",
               "latest",
               "lately",
               "lateness"
             ],
             "ko": {
               "choices": [
-                "나중의",
+                "마지막으로",
                 "최신",
                 "최근에",
                 "늦음"
               ]
             },
-            "explain": "금요일에 배포할 최신판을 말해 명사 version을 꾸미는 (B)가 맞다. (A)는 나중이라는 비교 표현으로 기준을 제시하지 않고, (C)는 최근에라는 부사, (D)는 지각이나 늦음을 뜻하는 명사다. latest version은 최신판이다.",
+            "explain": "금요일에 배포할 최신판을 말해 명사 version을 꾸미는 (B)가 맞다. (A) lastly는 마지막 항목을 소개하는 부사라 version을 꾸미지 못하고, (C)는 최근에라는 부사, (D)는 지각이나 늦음을 뜻하는 명사다. latest version은 최신판이다.",
             "answer": 1
           }
         ]
@@ -4376,14 +4376,14 @@
         "paragraphs": [
           "I am writing about the product demonstration scheduled for Wednesday at your office. Our presenter's train was cancelled on Tuesday evening, and the next one arrives after the meeting begins. We {1} the session to Thursday morning.",
           "The room you reserved for Wednesday can still be used on Thursday. {2} you prefer a different time, please tell me before noon tomorrow. The room has a projector and a screen, so no extra equipment is needed.",
-          "The demonstration itself will be unchanged. We will still cover the reporting tools and the {3} process that your staff asked about.",
-          "Please confirm the new time with your team. {4}"
+          "The demonstration itself will be unchanged. We will still cover the reporting tools and the {3} process that your staff asked about. They wanted to know who signs off on a report before it is shared.",
+          "Please confirm the new time with your team. {4} It will include the updated start time and a link to the demonstration materials."
         ],
         "paragraphsKo": [
           "수요일 귀사 사무실에서 예정된 제품 시연에 대해 말씀드립니다. 발표자의 기차가 화요일 저녁에 취소되었고 다음 기차는 행사가 시작된 뒤에 도착합니다. 우리는 시연을 목요일 오전으로 {1}.",
           "수요일에 예약해 주신 회의실은 목요일에도 사용할 수 있습니다. 다른 시간을 원하{2} 내일 정오 전에 알려 주십시오. 그 방에는 프로젝터와 화면이 있으므로 별도 장비는 필요하지 않습니다.",
-          "시연 내용 자체는 바뀌지 않습니다. 보고 도구와 귀사 직원이 요청한 {3} 절차는 그대로 다룰 예정입니다.",
-          "새 시간을 팀에 확인해 주십시오. {4}"
+          "시연 내용 자체는 바뀌지 않습니다. 보고 도구와 귀사 직원이 요청한 {3} 절차는 그대로 다룰 예정입니다. 직원분들은 보고서를 공유하기 전에 누가 승인하는지 알고 싶어 하셨습니다.",
+          "새 시간을 팀에 확인해 주십시오. {4} 초대장에는 바뀐 시작 시각과 시연 자료 링크를 넣겠습니다."
         ],
         "questions": [
           {
@@ -4443,7 +4443,7 @@
                 "도착"
               ]
             },
-            "explain": "“Still cover the reporting tools and the … process”이므로 다룰 업무 절차인 승인 과정 (A)가 맞다. (B)의 접근 방식은 process와 뜻이 겹치고, (C)는 면담 예약, (D)는 도착을 뜻해 보고 도구와 함께 설명할 승인 절차에 맞지 않는다. approval process는 승인 절차다.",
+            "explain": "“who signs off on a report before it is shared”에서 보고서를 공유하기 전에 누가 승인하는지 묻고 있으므로 승인 과정 (A)가 맞다. (B)의 접근 방식은 process와 뜻이 겹치고, (C)는 면담 예약, (D)는 도착을 뜻해 보고 도구와 함께 설명할 승인 절차에 맞지 않는다. approval process는 승인 절차다.",
             "answer": 0
           },
           {
@@ -4463,7 +4463,7 @@
                 "회신하시는 대로 일정 초대장을 보내드리겠습니다."
               ]
             },
-            "explain": "팀과 새 시각을 확인해 달라고 했으므로 회신 후 달력 초대장을 보내겠다는 (D)가 따른다. (A)는 수요일 방을 내부에서 쓰겠다는 말이고, (B)는 이미 정한 목요일 변경을 다시 뒤집는다. (C)의 보고 도구보다 회신에 따른 후속 일정 안내가 알맞다. calendar invitation은 달력 일정 초대다.",
+            "explain": "팀과 새 시각을 확인해 달라고 했으므로 다음 문장에서 변경 시각과 자료 링크가 들어갈 초대장을 가리키므로, 회신 후 일정 초대장을 보내겠다는 (D)가 따른다. (A)는 수요일 방을 내부에서 쓰겠다는 말이고, (B)는 이미 정한 목요일 변경을 다시 뒤집는다. (C)의 보고 도구보다 회신에 따른 후속 일정 안내가 알맞다. calendar invitation은 달력 일정 초대다.",
             "answer": 3
           }
         ]
@@ -5108,7 +5108,7 @@
             ],
             "body": [
               "A form received before 4:00 P.M. is processed the same day; later requests are handled the next morning. The number of lines requested is the number of people who will speak, not the number of people listening. If a training call needs a dial-in, it must be requested in the notes field and the charge is added separately. A client call with more than twelve speakers is split into two bookings at the same time. Cancellation after the start time is billed as a full day.",
-              "The coordinator checks the department on the form against the account list; a missing department delays the booking. A confirmation is sent to the address entered in the contact field, so a shared mailbox is preferred over a personal one when the organizer is away. The form above was submitted for a training call on March 3, with a dial-in written in the notes field."
+              "The coordinator checks the department on the form against the account list; a missing department delays the booking. A confirmation is sent to the address entered in the contact field, so a shared mailbox is preferred over a personal one when the organizer is away. The form above books a training call for March 3 and requests a dial-in in the notes field."
             ]
           }
         ],
@@ -5148,7 +5148,7 @@
             ],
             "body": [
               "오후 4시 전에 접수된 양식은 당일 처리되고, 그 이후 요청은 다음 날 오전에 처리됩니다. 요청하는 회선 수는 듣는 사람 수가 아니라 말할 사람 수입니다. 교육 회의에 다이얼인이 필요하면 비고 항목에 적어야 하며 요금은 별도로 추가됩니다. 발표자가 12명을 넘는 고객 회의는 같은 시각의 예약 두 건으로 나뉩니다. 시작 시각이 지난 뒤 취소하면 하루 요금 전체가 청구됩니다.",
-              "담당자는 양식의 부서를 계정 목록과 대조하며, 부서가 비어 있으면 예약이 지연됩니다. 확인 메시지는 연락처 항목에 적은 주소로 보내지므로, 주최자가 자리를 비울 때는 개인 메일보다 공용 메일함이 좋습니다. 위 양식은 비고에 다이얼인을 적어 3월 3일에 제출된 교육 회의 예약입니다."
+              "담당자는 양식의 부서를 계정 목록과 대조하며, 부서가 비어 있으면 예약이 지연됩니다. 확인 메시지는 연락처 항목에 적은 주소로 보내지므로, 주최자가 자리를 비울 때는 개인 메일보다 공용 메일함이 좋습니다. 위 양식은 3월 3일 교육 통화 예약이며, 비고에 전화번호 접속을 요청했습니다."
             ]
           }
         ],
@@ -5197,7 +5197,7 @@
           },
           {
             "type": "inference",
-            "q": "What is implied about the booking submitted on March 3?",
+            "q": "What is implied about the training call scheduled for March 3?",
             "choices": [
               "Its dial-in is included in the daily charge",
               "It will be split into two bookings",
@@ -5206,7 +5206,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "3월 3일에 제출된 예약에 대해 추론할 수 있는 것은 무엇인가?",
+              "q": "3월 3일에 예정된 교육 통화에 관해 추론할 수 있는 것은 무엇인가?",
               "choices": [
                 "다이얼인이 일일 요금에 포함된다.",
                 "예약이 두 건으로 나뉜다.",
@@ -5214,7 +5214,7 @@
                 "오후 마감 이후에 제출되었다."
               ]
             },
-            "explain": "3월 3일 신청은 교육 통화에 “a dial-in written in the notes field”다. 교육 통화는 표상 전화 접속이 포함되지 않아 (C)다. (A)는 팀·고객 통화에 해당하고, (B)는 12명 초과 고객 통화의 경우다. (D)의 접수 시각은 적혀 있지 않다. dial-in은 전화번호로 접속하는 방식이다."
+            "explain": "3월 3일 교육 통화 신청서의 메모에 “requests a dial-in”이라고 되어 있다. 교육 통화는 표상 전화 접속이 포함되지 않아 (C)다. (A)는 팀·고객 통화에 해당하고, (B)는 12명 초과 고객 통화의 경우다. (D)의 접수 시각은 적혀 있지 않다. dial-in은 전화번호로 접속하는 방식이다."
           }
         ]
       },
@@ -5343,7 +5343,7 @@
                 "[4]"
               ]
             },
-            "explain": "“That explanation”은 다른 이유로 유연한 표가 필요하면 신청서에 이유를 쓰라는 문장을 가리켜 (C)다. (A)는 중앙 구매 소개 뒤, (B)는 최저 운임 기준 뒤라 대상을 아직 말하지 않았다. (D)는 수령 방법을 설명하는 부분이다. flexible ticket은 시간을 바꿀 수 있는 표다."
+            "explain": "“should explain it in the request”는 다른 이유로 유연한 표가 필요하면 신청서에 적으라는 지침이다. 삽입문의 That explanation이 여기서 받는 사유가 있으므로 (C)다. (A)는 중앙 구매 소개 뒤, (B)는 최저 운임 기준 뒤라 대상을 아직 말하지 않았다. (D)는 수령 방법을 설명하는 부분이다. flexible ticket은 시간을 바꿀 수 있는 표다."
           }
         ]
       },
@@ -5521,7 +5521,7 @@
               "It has been approved most recently",
               "It is kept for seven years only",
               "It may be read but not copied",
-              "It can be used in signed agreements"
+              "It can be copied into new agreements for existing customers"
             ],
             "answer": 2,
             "ko": {
@@ -5530,7 +5530,7 @@
                 "가장 최근에 승인되었다.",
                 "7년간만 보관된다.",
                 "읽을 수는 있지만 복사할 수 없다.",
-                "서명된 계약에 사용할 수 있다."
+                "기존 고객의 새 계약에 복사해 사용할 수 있다."
               ]
             },
             "explain": "“A grey clause can still be read but must not be copied”에서 (C)가 맞다. (A)는 회색이 오래된 표시라는 점을 뒤집었다. (B)의 7년은 지난 버전 보관 기간이고, (D)는 회색 조항을 복사해 새 계약에 사용할 수 있다는 뜻이라 규정과 다르다. out of date는 더 이상 최신이 아닌이다."
@@ -5558,7 +5558,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The copies in those earlier agreements are not checked when the wording in the library changes.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This copying rule helps prevent customer-specific wording from being used in another deal.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5567,7 +5567,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "다음 문장이 들어갈 가장 적절한 위치는 어디인가? “자료실 문구가 바뀔 때 이전 계약서에 복사해 둔 조항은 확인하지 않는다.”",
+              "q": "다음 문장이 들어갈 가장 적절한 위치는 어디인가? “이 복사 규칙은 특정 고객을 위한 문구가 다른 계약에 들어가는 일을 막아 준다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5575,7 +5575,7 @@
                 "[4]"
               ]
             },
-            "explain": "“Those earlier agreements”가 가리키는 이전 계약서가 나오자마자 (B)에 넣으면, 고객별 문구가 새 계약에 옮겨질 위험을 설명하는 다음 문장으로 이어진다. (A)는 버전 표기, (C)는 개정 효력, (D)는 자료실의 지난 버전에 관한 부분이다. carry over는 이전 내용이 새 문서에 옮겨지다이다."
+            "explain": "“Staff should copy a clause from the library rather than from a previous agreement”에서 조항을 자료실에서 복사하라는 규칙을 밝힌다. 바로 뒤 (B)에서 그 규칙이 고객별 문구의 재사용을 막는다고 설명한 후 구체적 위험을 제시한다. (A)는 버전 표기, (C)는 개정 효력, (D)는 자료실의 지난 버전에 관한 부분이다. carry over는 이전 내용이 새 문서에 옮겨지다이다."
           }
         ]
       },
@@ -6233,7 +6233,7 @@
                 "N20"
               ]
             },
-            "explain": "이메일 발신처가 릴븐 키친이고 표의 해당 행 참조 번호는 (B) N17이다. (A)의 N18은 몰런 이벤트, (C)의 N19는 템브리 다이닝, (D)의 N20은 네이윅 케이터링 발송 건이다. package reference는 포장 상자를 식별하는 참조 번호다.",
+            "explain": "이메일 발신처가 릴븐 키친이고 발송표의 “N17 … Bark … Rilven Kitchen” 행을 보면 참조 번호는 (B) N17이다. (A)의 N18은 몰런 이벤트, (C)의 N19는 템브리 다이닝, (D)의 N20은 네이윅 케이터링 발송 건이다. package reference는 포장 상자를 식별하는 참조 번호다.",
             "crossRef": true
           },
           {
