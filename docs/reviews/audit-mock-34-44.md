@@ -58,58 +58,58 @@
 | m-p7-34-13 5번 | critical | 이메일의 발신인은 견적서에서 Mr. Fontaine인데 질문은 Ms. Fontaine을 묻고, 두 번째 스크린을 취소하면 발전기도 필요 없으므로 A와 C가 모두 성립한다. | “Which item does Mr. Fontaine explicitly remove from the quotation in his e-mail?”로 고치고 C를 “The sound system”, 한국어를 “음향 장비”로 교체한다. <br>**반영** |
 | m-p7-34-15 1번 | medium | “What is the announcement intended to explain?”에 보기들은 “To ...”로 목적을 답해 의문문의 목적어 자리와 맞지 않는다. | “What is the main purpose of the announcement?” 및 “이 공지의 주된 목적은 무엇인가?”로 고친다. <br>**반영** |
 | m-p7-34-15 2번 | high | 조식 이용권 정책은 공지의 네 번째 문단에 있으나 해설은 마지막 문단이라고 한다. | 해설의 “공지 마지막 문단”을 “공지 넷째 문단”으로 고친다. <br>**반영** |
-| 35회 Part 1 | medium | 1~6번의 회색 3D 모형에서 손에 든 도구, 이동 방향, 장비 종류를 분간하기 어렵다. | 실제 거리·식당·포장 작업대·렌터카 반납 구역·의류 매장·주방에서 촬영하고, 정답 동작을 수행하는 손과 소품을 프레임에 함께 담는다. |
-| m-p1-35-01 | high | C의 “holding an open map”을 지도를 펼치는 동작으로 번역했다. alt에만 지도 지시 동작과 발 옆 배낭이 있다. | C를 “남자가 거리에서 펼친 지도를 들고 있다.”로 옮기고 alt를 “한 사람이 난간 앞에 서서 두 손으로 펼친 지도를 들고 있다.”로 고친다. |
-| m-p1-35-02 | critical | 빵이 든 용기는 이미 조리대에 닿아 있어 A의 내려놓는 동작이 보이지 않는다. alt의 물잔과 냅킨도 확인되지 않는다. | A를 “A basket of bread is on the counter.”, 한국어를 “조리대 위에 빵이 담긴 바구니가 놓여 있다.”로 고친다. alt에는 여성, 바구니와 그 왼쪽의 포갠 접시를 적는다. |
-| m-p1-35-03 | high | alt는 바닥에 무릎을 꿇고 책장에서 꺼낸 책을 바닥의 상자에 넣는다고 하지만, 이미지에서 사람은 서 있고 상자와 책은 탁자 위에 있다. | alt와 해설을 “사람이 탁자 뒤에 서서 열린 종이 상자 위에서 책을 다루고 있다. 상자 옆에는 책 몇 권이 쌓여 있다.”로 맞춘다. |
-| m-p1-35-04 | high | alt와 해설에서 범퍼를 비추는 손전등을 근거로 드는데, 이미지에는 손전등과 구부린 자세가 없고 차 옆면에 손을 대는 인물이 보인다. | “두 사람이 차 옆에 서 있고, 왼쪽 사람이 차 옆면의 흠집 쪽으로 팔을 뻗고 있다.”로 고친다. |
-| m-p1-35-05 | critical | C는 옷걸이대를 매장 안에서 옮기는 장면인데, 이미지에서는 바퀴가 달린 옷걸이대 양끝에 서 있는 두 사람만 확인된다. 한쪽 끝을 들어 올렸다는 alt도 바퀴 위치와 맞지 않는다. | C를 “Two people are standing at opposite ends of a clothing rack.”, 한국어를 “두 사람이 옷걸이대의 양쪽 끝에 서 있다.”로 고치고 alt와 해설도 위치를 근거로 쓴다. |
-| m-p1-35-06 | high | alt의 뚜껑 달린 큰 냄비와 서로 다른 크기로 매달린 조리기구 배치는 이미지와 다르다. | alt를 “벽의 가로 막대에 손잡이가 달린 팬 네 개가 걸려 있다. 아래 조리대에는 둥근 화구 두 개와 손잡이 달린 용기 하나가 보인다.”로 고친다. |
-| m-p2-35-09 | high | “Backstage, near the curtain”은 무대 뒤쪽의 커튼 근처를 뜻하지만 C는 “무대 옆 커튼 뒤”로 위치가 달라졌다. | “무대 뒤쪽, 커튼 근처에서요.”로 고친다. |
-| m-p2-35-16 | critical | 티켓 없는 손님을 어떻게 처리하느냐는 질문에 B 외에도 A “At the ticket window.”가 처리 장소를 지시하는 간접 답으로 성립한다. | A를 “The ticket window opened at noon.”, 한국어를 “매표소는 정오에 문을 열었어요.”로 바꾼다. |
-| m-p2-35-17 | critical | 접시 절반이 깨졌다는 진술에는 교체하겠다는 C뿐 아니라 비용을 걱정하는 A “The plates were expensive.”도 자연스러운 반응이다. | A를 “The dessert menu went to the printer yesterday.”와 “디저트 메뉴는 어제 인쇄소에 보냈어요.”로 바꾼다. |
-| m-p2-35-23 | high | A의 AV team에서 영상이 누락됐다. | A를 “음향·영상팀에 알려 두면 괜찮아요.”로 고친다. |
-| m-p3-35-02 3번 | high | 대본에서 포함됐다고 말하는 것은 service이고 tip에 대해서는 불필요하다고 한다. C는 팁이 이미 포함됐다고 답한다. | 질문을 “What does the woman say about the service charge?”와 “여자는 봉사료에 대해 무엇이라고 말하는가?”로 고치고 B·D도 봉사료를 지칭하게 맞춘다. |
-| m-p3-35-03 2번 | high | 남자는 이전 파일을 썼다고 추측하고 인쇄소에 확인하지 않았다. 질문과 A는 원인이 확인된 사실처럼 제시한다. | 질문을 “What does the first man think caused the badge error?”와 “첫 번째 남자는 배지 인쇄 오류의 원인을 무엇이라고 추측하는가?”로 고친다. |
-| m-p3-35-04 2번 | medium | 12개월 동안 구매가 없으면 만료되고 3월 구매가 기한을 갱신된다고 하지만, 바로 다음에 3월 이전 포인트는 만료된다고 한다. 어떤 기한이 갱신되는지 불분명하다. | 직원 대사를 “Points expire twelve months after they are earned. Your March purchase earned new points, but it did not extend the life of your older points.”로 고치고 한국어도 개별 포인트 적립일 기준으로 맞춘다. |
-| m-p3-35-08 3번 | high | 해설은 남자가 라운지 준비를 맡는다고 하지만 남자는 이용 가능하다고 답하고 영상을 추가하겠다고만 한다. | “여자는 유람이 취소될 경우 제안할 대안을 열어 두고, 오늘 밤 손님에게 보낼 안내문 초안을 쓰겠다고 했다.”로 고친다. |
-| m-p3-35-09 3번 | high | 해설에서 여행 준비로 남자가 오후 4시에 매장에 있을 수 없다고 단정한다. 대본의 출발은 다음 날 오전이다. | “남자는 호텔에 지금 전화해 주문품을 받아 줄 수 있는지 확인하겠다고 했다.”로 고친다. |
-| m-p3-35-10 1번 | medium | 댄스 플로어 패널은 바닥 위에 놓인다고 한 직후 바닥과 닿지 않는다고 한다. 완충재나 받침대가 언급되지 않았다. | “The dance floor panels would sit on a protective mat, so they wouldn't touch the floor directly.”와 “보호 매트 위에 패널을 깔면 바닥과 직접 닿지는 않을 거예요.”로 고친다. |
-| m-p3-35-11 2번 | high | 해설이 T3을 비 올 때 쓸 대안으로 두고 T2에 휠체어 공간이 있다고 단정한다. 비가 아닌 8시 전 식사 종료 가능성이 대본의 조건이고 휠체어 공간은 표에 없다. | T2의 표 상태를 “Free; wheelchair clearance”로 고치고 해설을 “T2는 여섯 명이 앉을 수 있는 야외 테이블이며 휠체어 통행 공간이 있다. T3은 오후 8시부터 다른 예약이 있다.”로 쓴다. |
-| m-p3-35-12 3번 | medium | 오후에 새 직원 두 명이 합류한다고 하지만 표에 오후 2시부터 새로 배치할 수 있는 등록 직원은 Jasper 한 명만 나타난다. | “Jasper, a new member of staff, starts that afternoon.” 및 “새 직원인 재스퍼가 그날 오후에 합류해요.”로 고치거나, 표에 두 번째 신규 직원의 역할과 시간을 명시한다. |
-| m-p3-35-13 1번 | medium | 네 지점 중 한 지점만 해당 조건을 충족하는데 “What about the other two?”라고 한다. 이어지는 대사는 나머지 세 지점을 설명한다. | “What about the other three?”와 “나머지 세 곳은 어떤가요?”로 고친다. |
-| m-p4-35-02 1번 | medium | 여성 한 명이 말하는 회의 대본에 질문이 “the speakers”라고 한다. | “What decision is the speaker discussing?”와 “화자는 어떤 결정을 논의하고 있는가?”로 고친다. |
-| m-p4-35-03 3번 | high | 2번 검색대 전체에서 두 줄이 닫혔는데 한국어는 검색대 두 곳이 닫혔다고 옮겼다. | “2번 보안 검색대의 통과 라인 두 곳이 보수로 닫혀 대기 줄이 평소보다 깁니다.”로 고친다. |
-| m-p4-35-04 3번 | medium | 바지는 준비가 끝났다고 했지만 나중에 길이를 맞추려고 신발을 가져오라고 한다. | 첫 부분을 “The trousers are nearly ready, but we need to check the length. The jacket sleeves also need another fitting before we sew them.”으로 바꾸고 한국어에도 바짓단 길이 확인이 남았음을 밝힌다. |
-| m-p4-35-07 1번 | high | 해설은 리뷰 기능이 나오지 않는다고 하지만 대본은 앱으로 예약한 손님이 리뷰를 작성한다고 한다. | “앱의 주 기능은 식당 예약이며, 리뷰는 앱을 통해 예약한 손님이 남기는 부가 기능이다.”로 고친다. |
-| m-p4-35-08 2번 | high | 마이크가 있는 front desk를 “진행석”으로 옮겨 질문의 정답 위치가 바뀌었다. | 대본과 A에서 “접수 데스크에 있는 핸드헬드 마이크”로 고친다. |
-| m-p4-35-09 1번 | medium | 한 명의 여성만 들리는 회의 대본인데 질문이 복수 “the speakers”로 되어 있다. | “What is the speaker trying to arrange?” 및 “화자는 무엇을 마련하려 하는가?”로 고친다. |
-| m-p4-35-09 2번 | high | 필수 조건은 하루 두 차례 수거, 다음 날 오전 6시까지 반납, 배송비 포함인데 표의 “Next morning”과 단가만으로는 이 조건들을 확인할 수 없다. | 표에 “Collections per day” 열을 신설해 Crystalline Clean을 “2”로 표시하고, 요금을 “Price per item (delivery included)”, 반납을 “By 6:00 A.M. next day”로 명시한다. |
-| m-p5-35-04 | critical | 쇼윈도 진열은 자체적으로 바뀐다는 A “changes”와 직원이 교체한다는 C “is changed”가 모두 성립한다. | A를 “changed by”로 교체해 빈칸 뒤 부사구와 연결되지 않게 하고, 해설을 “2주마다 바뀌는 반복적인 진열 교체를 나타내는 현재 수동태다.”로 고친다. |
-| m-p5-35-05 | medium | 계산대에 종이가 없다는 이유로 계산대 두 대 자체를 교체한다. | “Both cash registers had run out of receipt paper, so the manager refilled ------- before the store opened.”와 “두 계산대의 영수증 용지가 떨어져 관리자가 개점 전에 둘 다 용지를 채웠다.”로 고친다. |
-| m-p5-35-06 | high | “more than fifty dollars”를 50달러 이상으로 옮겨 정확히 50달러인 경우를 잘못 포함했다. | “50달러를 초과해 구매한 손님은 사은품을 받는다.”로 고친다. |
-| m-p5-35-11 | critical | 과거부터 지금까지의 변화인 B 외에도 설치 이후 특정 과거 시점에 불만이 감소했다는 A “fell”이 가능하다. | “Since the new checkout system was installed, customer complaints ------- steadily and are now nearly half what they were.”로 바꾸고 A를 “had fallen”으로 교체한다. |
-| m-p5-35-24 | critical | 지역 역사를 반영하는 기념품에 A “authentic”과 B “authorized” 모두 문법적으로 들어가며, 라이선스가 있는 기념품의 해석을 배제할 단서가 없다. | B “authorized”를 “automated”로 교체하고 해설의 해당 뜻을 “자동화된”으로 맞춘다. |
-| m-p6-35-01 2번 | high | 영어의 “up to two weeks in advance”가 한국어에서 빠졌다. | “좌석은 이용일 2주 전부터 온라인 또는 전화로 예약할 수 있습니다.”로 고친다. |
-| m-p6-35-02 3번 | medium | 통근객에게 빵이 팔린다는 사실과 기념 케이크 주문을 받기 시작한 결정 사이의 인과관계가 제시되지 않았다. | A를 “In addition”과 “또한”으로 고치고 해설을 “빵 판매 외에 새로 시작한 업무를 덧붙인다.”로 쓴다. |
-| m-p6-35-03 1번 | high | 해설이 “inspect는 작업을 목적어로 받지 못한다”고 한다. “inspect the work”는 문법적으로 가능하다. | “inspect the work는 작업 상태를 점검한다는 뜻이다. 여기서는 개점 전에 끝내기 위해 작업을 시작하는 시각을 알린다.”로 고친다. |
-| m-p6-35-03 3번 | medium | 현장에서 새 플랫폼을 만든다는 문장 바로 뒤에 시설팀이 플랫폼을 치워 둔다는 내용이 나오는데 같은 플랫폼인지 구분되지 않는다. | “By the time we arrive on November 17, the facilities team {3} the area for the new platform and removed the autumn display.”로 고치고 번역과 해설에도 “새 플랫폼을 놓을 공간”을 반영한다. |
-| m-p6-35-03 4번 | high | “above ground level”은 지면보다 높은 곳인데 C는 “지상에서 작업할 때”로 번역했다. | C를 “저희 설치 기사는 지면보다 높은 곳에서 작업할 때 안전대를 착용합니다.”로 고친다. |
-| m-p6-35-04 2번 | critical | “has planned”, “planned”, “plans” 모두 관람에 보존실을 포함한다는 문맥에 들어간다. 지난달은 보존실 개관을 수식한다. | “He {2} and confirmed an updated itinerary that includes the new conservation room.”으로 고치고 A·C·D 중 C “planned”를 “planning”으로 바꾼다. 한국어는 “그는 새 보존실을 포함한 변경 일정을 짜서 확정했습니다.”로 쓴다. |
-| m-p6-35-04 4번 | medium | 박물관 자체가 오전 10시에 열리는데 강당을 10시 전에 쓸 수 없어서 첫 조 입장 이후로 영화를 미룬다는 설명은 시간 관계가 성립하지 않는다. | “{4}, the lecture theatre is not available until 10:15 A.M., so the second group will have to wait fifteen minutes for the film.”을 쓰고 번역도 15분 대기를 반영한다. |
-| m-p7-35-01 2번 | critical | A 커피는 메뉴에 포함되고 B 뒷방도 추가 요금 없이 예약할 수 있다. 해설도 B가 무료라고 인정한다. | “What drink is included in the set-menu price?”와 “정식 메뉴 가격에 포함되는 음료는 무엇인가?”로 고치고 네 보기를 Coffee, Tea, Sparkling water, Juice로 바꾼다. |
-| m-p7-35-03 1번 | high | 한국어 지문에 영어에 없는 주문처 “타메를레인 그릴”이 추가됐다. | “가을 와인 리스트에 올릴 2021년산 하버 레드를 주문해 주셔서 감사합니다.”로 고친다. |
-| m-p7-35-04 1번 | high | “a photo identification”에서 보통 불가산인 identification에 부정관사를 붙였다. | “Bring the order number and a form of photo ID.”로 고친다. |
-| m-p7-35-06 2번 | high | 같은 세트의 3번은 인사말을 첫 문단으로 세지만 2번 해설은 같은 기준의 5번째 문단을 3번째라고 한다. | 해설에서 문단 번호 대신 “예약 객실 스무 개마다 무료 객실 한 개를 준다고 명시한다.”로 고친다. |
-| m-p7-35-07 2번 | critical | 지문은 운영 시간이 한 시간 짧다고만 한다. 시작과 종료 중 무엇이 바뀌었는지 주어지지 않아 C와 표시 정답 D를 가릴 수 없다. | 지문에 “The main café normally opens at 9 A.M. and closes at 6 P.M.”와 “본 카페는 평소 오전 9시에 열어 오후 6시에 닫습니다.”를 추가한다. |
-| m-p7-35-07 3번 | critical | 지문은 고객에게 가든 룸을 제안했다고만 한다. B처럼 예약이 실제로 옮겨졌는지는 언급되지 않아 D 외에 B도 답이 된다. | B를 “Customers with meeting bookings were offered the Garden Room.” 및 “회의 예약 고객에게 가든 룸을 대체 장소로 제안했다.”로 고친다. |
-| m-p7-35-09 2번 | medium | 대체 버스는 90분 이내 도착한다고 했는데 예약하면 나머지 인원이 10분 안에 탈 수 있다고 한다. | “The others can board within ten minutes of the replacement coach arriving.”와 “나머지 인원은 대체 버스가 도착한 뒤 10분 안에 탈 수 있습니다.”로 고친다. |
-| m-p7-35-09 4번 | critical | 관광객 30명과 기사·가이드를 구분해 놓고, 28인승에서 빠질 두 명을 기사와 가이드로 정하면 관광객 30명이 탈 자리가 부족하다. | 첫 메시지를 “The coach has stopped just outside Hollowbrook with thirty people in all, including the driver and the tour leader.”로 바꾸고 서른 명의 구성에 맞춰 번역한다. |
-| m-p7-35-10 2번 | high | 지원 단체는 불편을 설명했고 아이디어는 그 대화에서 나왔다. 누구의 제안이 처음이었는지는 명시되지 않는다. | “Whose feedback led to the idea?” 및 “어느 단체의 의견에서 이 아이디어가 나왔는가?”로 바꾼다. |
-| m-p7-35-12 1번 | high | Glenmara Business Association을 법적·조직적 의미가 다른 “글렌마라 상공회의소”로 번역했다. | 표의 고객명을 “글렌마라 기업협회”로 고친다. |
-| m-p7-35-13 3번 | medium | 7월 행사는 평소보다 방이 어둡다는 메모와 7월 9일 행사 때는 평소 상태라는 이메일이 설명 없이 충돌한다. | 이메일을 “Work will start on 15 July, so both lights will still be in service on your date.”로 수정해 공사 전 예약임을 밝히고 한국어도 맞춘다. |
-| m-p7-35-14 4번 | high | 해설이 워크숍 정원이 기사에 없다며 바로 다음에 최대 30명이라고 한다. 둘째 문단에 정원이 명시돼 있다. | “기사 둘째 문단에서 워크숍은 학생 30명까지라고 한다. 예약된 학생이 28명이므로 2명이 더 참가할 수 있다.”로 고친다. |
-| m-p7-35-15 3번 | high | 문의표에 서로 다른 부부 두 쌍이 같은 예약의 신청인으로 나온다. 이메일의 수신인은 데이브넌트 부부다. | 문의표에서 “Couple / Mr. and Mrs. Ashby” 행과 한국어 대응 행을 제거하고 데이브넌트 부부 한 쌍을 남긴다. |
+| 35회 Part 1 | medium | 1~6번의 회색 3D 모형에서 손에 든 도구, 이동 방향, 장비 종류를 분간하기 어렵다. | 실제 거리·식당·포장 작업대·렌터카 반납 구역·의류 매장·주방에서 촬영하고, 정답 동작을 수행하는 손과 소품을 프레임에 함께 담는다. <br>**사진 워커 담당** |
+| m-p1-35-01 | high | C의 “holding an open map”을 지도를 펼치는 동작으로 번역했다. alt에만 지도 지시 동작과 발 옆 배낭이 있다. | C를 “남자가 거리에서 펼친 지도를 들고 있다.”로 옮기고 alt를 “한 사람이 난간 앞에 서서 두 손으로 펼친 지도를 들고 있다.”로 고친다. <br>**사진 워커 담당** |
+| m-p1-35-02 | critical | 빵이 든 용기는 이미 조리대에 닿아 있어 A의 내려놓는 동작이 보이지 않는다. alt의 물잔과 냅킨도 확인되지 않는다. | A를 “A basket of bread is on the counter.”, 한국어를 “조리대 위에 빵이 담긴 바구니가 놓여 있다.”로 고친다. alt에는 여성, 바구니와 그 왼쪽의 포갠 접시를 적는다. <br>**사진 워커 담당** |
+| m-p1-35-03 | high | alt는 바닥에 무릎을 꿇고 책장에서 꺼낸 책을 바닥의 상자에 넣는다고 하지만, 이미지에서 사람은 서 있고 상자와 책은 탁자 위에 있다. | alt와 해설을 “사람이 탁자 뒤에 서서 열린 종이 상자 위에서 책을 다루고 있다. 상자 옆에는 책 몇 권이 쌓여 있다.”로 맞춘다. <br>**사진 워커 담당** |
+| m-p1-35-04 | high | alt와 해설에서 범퍼를 비추는 손전등을 근거로 드는데, 이미지에는 손전등과 구부린 자세가 없고 차 옆면에 손을 대는 인물이 보인다. | “두 사람이 차 옆에 서 있고, 왼쪽 사람이 차 옆면의 흠집 쪽으로 팔을 뻗고 있다.”로 고친다. <br>**사진 워커 담당** |
+| m-p1-35-05 | critical | C는 옷걸이대를 매장 안에서 옮기는 장면인데, 이미지에서는 바퀴가 달린 옷걸이대 양끝에 서 있는 두 사람만 확인된다. 한쪽 끝을 들어 올렸다는 alt도 바퀴 위치와 맞지 않는다. | C를 “Two people are standing at opposite ends of a clothing rack.”, 한국어를 “두 사람이 옷걸이대의 양쪽 끝에 서 있다.”로 고치고 alt와 해설도 위치를 근거로 쓴다. <br>**사진 워커 담당** |
+| m-p1-35-06 | high | alt의 뚜껑 달린 큰 냄비와 서로 다른 크기로 매달린 조리기구 배치는 이미지와 다르다. | alt를 “벽의 가로 막대에 손잡이가 달린 팬 네 개가 걸려 있다. 아래 조리대에는 둥근 화구 두 개와 손잡이 달린 용기 하나가 보인다.”로 고친다. <br>**사진 워커 담당** |
+| m-p2-35-09 | high | “Backstage, near the curtain”은 무대 뒤쪽의 커튼 근처를 뜻하지만 C는 “무대 옆 커튼 뒤”로 위치가 달라졌다. | “무대 뒤쪽, 커튼 근처에서요.”로 고친다. <br>**반영** |
+| m-p2-35-16 | critical | 티켓 없는 손님을 어떻게 처리하느냐는 질문에 B 외에도 A “At the ticket window.”가 처리 장소를 지시하는 간접 답으로 성립한다. | A를 “The ticket window opened at noon.”, 한국어를 “매표소는 정오에 문을 열었어요.”로 바꾼다. <br>**반영** |
+| m-p2-35-17 | critical | 접시 절반이 깨졌다는 진술에는 교체하겠다는 C뿐 아니라 비용을 걱정하는 A “The plates were expensive.”도 자연스러운 반응이다. | A를 “The dessert menu went to the printer yesterday.”와 “디저트 메뉴는 어제 인쇄소에 보냈어요.”로 바꾼다. <br>**반영** |
+| m-p2-35-23 | high | A의 AV team에서 영상이 누락됐다. | A를 “음향·영상팀에 알려 두면 괜찮아요.”로 고친다. <br>**반영** |
+| m-p3-35-02 3번 | high | 대본에서 포함됐다고 말하는 것은 service이고 tip에 대해서는 불필요하다고 한다. C는 팁이 이미 포함됐다고 답한다. | 질문을 “What does the woman say about the service charge?”와 “여자는 봉사료에 대해 무엇이라고 말하는가?”로 고치고 B·D도 봉사료를 지칭하게 맞춘다. <br>**반영** |
+| m-p3-35-03 2번 | high | 남자는 이전 파일을 썼다고 추측하고 인쇄소에 확인하지 않았다. 질문과 A는 원인이 확인된 사실처럼 제시한다. | 질문을 “What does the first man think caused the badge error?”와 “첫 번째 남자는 배지 인쇄 오류의 원인을 무엇이라고 추측하는가?”로 고친다. <br>**반영** |
+| m-p3-35-04 2번 | medium | 12개월 동안 구매가 없으면 만료되고 3월 구매가 기한을 갱신된다고 하지만, 바로 다음에 3월 이전 포인트는 만료된다고 한다. 어떤 기한이 갱신되는지 불분명하다. | 직원 대사를 “Points expire twelve months after they are earned. Your March purchase earned new points, but it did not extend the life of your older points.”로 고치고 한국어도 개별 포인트 적립일 기준으로 맞춘다. <br>**반영** |
+| m-p3-35-08 3번 | high | 해설은 남자가 라운지 준비를 맡는다고 하지만 남자는 이용 가능하다고 답하고 영상을 추가하겠다고만 한다. | “여자는 유람이 취소될 경우 제안할 대안을 열어 두고, 오늘 밤 손님에게 보낼 안내문 초안을 쓰겠다고 했다.”로 고친다. <br>**반영** |
+| m-p3-35-09 3번 | high | 해설에서 여행 준비로 남자가 오후 4시에 매장에 있을 수 없다고 단정한다. 대본의 출발은 다음 날 오전이다. | “남자는 호텔에 지금 전화해 주문품을 받아 줄 수 있는지 확인하겠다고 했다.”로 고친다. <br>**반영** |
+| m-p3-35-10 1번 | medium | 댄스 플로어 패널은 바닥 위에 놓인다고 한 직후 바닥과 닿지 않는다고 한다. 완충재나 받침대가 언급되지 않았다. | “The dance floor panels would sit on a protective mat, so they wouldn't touch the floor directly.”와 “보호 매트 위에 패널을 깔면 바닥과 직접 닿지는 않을 거예요.”로 고친다. <br>**반영** |
+| m-p3-35-11 2번 | high | 해설이 T3을 비 올 때 쓸 대안으로 두고 T2에 휠체어 공간이 있다고 단정한다. 비가 아닌 8시 전 식사 종료 가능성이 대본의 조건이고 휠체어 공간은 표에 없다. | T2의 표 상태를 “Free; wheelchair clearance”로 고치고 해설을 “T2는 여섯 명이 앉을 수 있는 야외 테이블이며 휠체어 통행 공간이 있다. T3은 오후 8시부터 다른 예약이 있다.”로 쓴다. <br>**반영** |
+| m-p3-35-12 3번 | medium | 오후에 새 직원 두 명이 합류한다고 하지만 표에 오후 2시부터 새로 배치할 수 있는 등록 직원은 Jasper 한 명만 나타난다. | “Jasper, a new member of staff, starts that afternoon.” 및 “새 직원인 재스퍼가 그날 오후에 합류해요.”로 고치거나, 표에 두 번째 신규 직원의 역할과 시간을 명시한다. <br>**반영** |
+| m-p3-35-13 1번 | medium | 네 지점 중 한 지점만 해당 조건을 충족하는데 “What about the other two?”라고 한다. 이어지는 대사는 나머지 세 지점을 설명한다. | “What about the other three?”와 “나머지 세 곳은 어떤가요?”로 고친다. <br>**반영** |
+| m-p4-35-02 1번 | medium | 여성 한 명이 말하는 회의 대본에 질문이 “the speakers”라고 한다. | “What decision is the speaker discussing?”와 “화자는 어떤 결정을 논의하고 있는가?”로 고친다. <br>**반영** |
+| m-p4-35-03 3번 | high | 2번 검색대 전체에서 두 줄이 닫혔는데 한국어는 검색대 두 곳이 닫혔다고 옮겼다. | “2번 보안 검색대의 통과 라인 두 곳이 보수로 닫혀 대기 줄이 평소보다 깁니다.”로 고친다. <br>**반영** |
+| m-p4-35-04 3번 | medium | 바지는 준비가 끝났다고 했지만 나중에 길이를 맞추려고 신발을 가져오라고 한다. | 첫 부분을 “The trousers are nearly ready, but we need to check the length. The jacket sleeves also need another fitting before we sew them.”으로 바꾸고 한국어에도 바짓단 길이 확인이 남았음을 밝힌다. <br>**반영** |
+| m-p4-35-07 1번 | high | 해설은 리뷰 기능이 나오지 않는다고 하지만 대본은 앱으로 예약한 손님이 리뷰를 작성한다고 한다. | “앱의 주 기능은 식당 예약이며, 리뷰는 앱을 통해 예약한 손님이 남기는 부가 기능이다.”로 고친다. <br>**반영** |
+| m-p4-35-08 2번 | high | 마이크가 있는 front desk를 “진행석”으로 옮겨 질문의 정답 위치가 바뀌었다. | 대본과 A에서 “접수 데스크에 있는 핸드헬드 마이크”로 고친다. <br>**반영** |
+| m-p4-35-09 1번 | medium | 한 명의 여성만 들리는 회의 대본인데 질문이 복수 “the speakers”로 되어 있다. | “What is the speaker trying to arrange?” 및 “화자는 무엇을 마련하려 하는가?”로 고친다. <br>**반영** |
+| m-p4-35-09 2번 | high | 필수 조건은 하루 두 차례 수거, 다음 날 오전 6시까지 반납, 배송비 포함인데 표의 “Next morning”과 단가만으로는 이 조건들을 확인할 수 없다. | 표에 “Collections per day” 열을 신설해 Crystalline Clean을 “2”로 표시하고, 요금을 “Price per item (delivery included)”, 반납을 “By 6:00 A.M. next day”로 명시한다. <br>**반영** |
+| m-p5-35-04 | critical | 쇼윈도 진열은 자체적으로 바뀐다는 A “changes”와 직원이 교체한다는 C “is changed”가 모두 성립한다. | A를 “changed by”로 교체해 빈칸 뒤 부사구와 연결되지 않게 하고, 해설을 “2주마다 바뀌는 반복적인 진열 교체를 나타내는 현재 수동태다.”로 고친다. <br>**다르게 반영: by staff를 빈칸 뒤에 넣어 수동태가 필요한 근거를 제시함** |
+| m-p5-35-05 | medium | 계산대에 종이가 없다는 이유로 계산대 두 대 자체를 교체한다. | “Both cash registers had run out of receipt paper, so the manager refilled ------- before the store opened.”와 “두 계산대의 영수증 용지가 떨어져 관리자가 개점 전에 둘 다 용지를 채웠다.”로 고친다. <br>**반영** |
+| m-p5-35-06 | high | “more than fifty dollars”를 50달러 이상으로 옮겨 정확히 50달러인 경우를 잘못 포함했다. | “50달러를 초과해 구매한 손님은 사은품을 받는다.”로 고친다. <br>**반영** |
+| m-p5-35-11 | critical | 과거부터 지금까지의 변화인 B 외에도 설치 이후 특정 과거 시점에 불만이 감소했다는 A “fell”이 가능하다. | “Since the new checkout system was installed, customer complaints ------- steadily and are now nearly half what they were.”로 바꾸고 A를 “had fallen”으로 교체한다. <br>**반영** |
+| m-p5-35-24 | critical | 지역 역사를 반영하는 기념품에 A “authentic”과 B “authorized” 모두 문법적으로 들어가며, 라이선스가 있는 기념품의 해석을 배제할 단서가 없다. | B “authorized”를 “automated”로 교체하고 해설의 해당 뜻을 “자동화된”으로 맞춘다. <br>**반영** |
+| m-p6-35-01 2번 | high | 영어의 “up to two weeks in advance”가 한국어에서 빠졌다. | “좌석은 이용일 2주 전부터 온라인 또는 전화로 예약할 수 있습니다.”로 고친다. <br>**반영** |
+| m-p6-35-02 3번 | medium | 통근객에게 빵이 팔린다는 사실과 기념 케이크 주문을 받기 시작한 결정 사이의 인과관계가 제시되지 않았다. | A를 “In addition”과 “또한”으로 고치고 해설을 “빵 판매 외에 새로 시작한 업무를 덧붙인다.”로 쓴다. <br>**반영** |
+| m-p6-35-03 1번 | high | 해설이 “inspect는 작업을 목적어로 받지 못한다”고 한다. “inspect the work”는 문법적으로 가능하다. | “inspect the work는 작업 상태를 점검한다는 뜻이다. 여기서는 개점 전에 끝내기 위해 작업을 시작하는 시각을 알린다.”로 고친다. <br>**반영** |
+| m-p6-35-03 3번 | medium | 현장에서 새 플랫폼을 만든다는 문장 바로 뒤에 시설팀이 플랫폼을 치워 둔다는 내용이 나오는데 같은 플랫폼인지 구분되지 않는다. | “By the time we arrive on November 17, the facilities team {3} the area for the new platform and removed the autumn display.”로 고치고 번역과 해설에도 “새 플랫폼을 놓을 공간”을 반영한다. <br>**반영** |
+| m-p6-35-03 4번 | high | “above ground level”은 지면보다 높은 곳인데 C는 “지상에서 작업할 때”로 번역했다. | C를 “저희 설치 기사는 지면보다 높은 곳에서 작업할 때 안전대를 착용합니다.”로 고친다. <br>**다르게 반영: 안전대 번역과 함께 사다리 작업을 명시해 앞 문장과 연결함** |
+| m-p6-35-04 2번 | critical | “has planned”, “planned”, “plans” 모두 관람에 보존실을 포함한다는 문맥에 들어간다. 지난달은 보존실 개관을 수식한다. | “He {2} and confirmed an updated itinerary that includes the new conservation room.”으로 고치고 A·C·D 중 C “planned”를 “planning”으로 바꾼다. 한국어는 “그는 새 보존실을 포함한 변경 일정을 짜서 확정했습니다.”로 쓴다. <br>**반영** |
+| m-p6-35-04 4번 | medium | 박물관 자체가 오전 10시에 열리는데 강당을 10시 전에 쓸 수 없어서 첫 조 입장 이후로 영화를 미룬다는 설명은 시간 관계가 성립하지 않는다. | “{4}, the lecture theatre is not available until 10:15 A.M., so the second group will have to wait fifteen minutes for the film.”을 쓰고 번역도 15분 대기를 반영한다. <br>**반영** |
+| m-p7-35-01 2번 | critical | A 커피는 메뉴에 포함되고 B 뒷방도 추가 요금 없이 예약할 수 있다. 해설도 B가 무료라고 인정한다. | “What drink is included in the set-menu price?”와 “정식 메뉴 가격에 포함되는 음료는 무엇인가?”로 고치고 네 보기를 Coffee, Tea, Sparkling water, Juice로 바꾼다. <br>**반영** |
+| m-p7-35-03 1번 | high | 한국어 지문에 영어에 없는 주문처 “타메를레인 그릴”이 추가됐다. | “가을 와인 리스트에 올릴 2021년산 하버 레드를 주문해 주셔서 감사합니다.”로 고친다. <br>**반영** |
+| m-p7-35-04 1번 | high | “a photo identification”에서 보통 불가산인 identification에 부정관사를 붙였다. | “Bring the order number and a form of photo ID.”로 고친다. <br>**반영** |
+| m-p7-35-06 2번 | high | 같은 세트의 3번은 인사말을 첫 문단으로 세지만 2번 해설은 같은 기준의 5번째 문단을 3번째라고 한다. | 해설에서 문단 번호 대신 “예약 객실 스무 개마다 무료 객실 한 개를 준다고 명시한다.”로 고친다. <br>**반영** |
+| m-p7-35-07 2번 | critical | 지문은 운영 시간이 한 시간 짧다고만 한다. 시작과 종료 중 무엇이 바뀌었는지 주어지지 않아 C와 표시 정답 D를 가릴 수 없다. | 지문에 “The main café normally opens at 9 A.M. and closes at 6 P.M.”와 “본 카페는 평소 오전 9시에 열어 오후 6시에 닫습니다.”를 추가한다. <br>**반영** |
+| m-p7-35-07 3번 | critical | 지문은 고객에게 가든 룸을 제안했다고만 한다. B처럼 예약이 실제로 옮겨졌는지는 언급되지 않아 D 외에 B도 답이 된다. | B를 “Customers with meeting bookings were offered the Garden Room.” 및 “회의 예약 고객에게 가든 룸을 대체 장소로 제안했다.”로 고친다. <br>**반영** |
+| m-p7-35-09 2번 | medium | 대체 버스는 90분 이내 도착한다고 했는데 예약하면 나머지 인원이 10분 안에 탈 수 있다고 한다. | “The others can board within ten minutes of the replacement coach arriving.”와 “나머지 인원은 대체 버스가 도착한 뒤 10분 안에 탈 수 있습니다.”로 고친다. <br>**반영** |
+| m-p7-35-09 4번 | critical | 관광객 30명과 기사·가이드를 구분해 놓고, 28인승에서 빠질 두 명을 기사와 가이드로 정하면 관광객 30명이 탈 자리가 부족하다. | 첫 메시지를 “The coach has stopped just outside Hollowbrook with thirty people in all, including the driver and the tour leader.”로 바꾸고 서른 명의 구성에 맞춰 번역한다. <br>**다르게 반영: 총인원뿐 아니라 두 사람이 승용차에 탄다는 지시도 명확히 함** |
+| m-p7-35-10 2번 | high | 지원 단체는 불편을 설명했고 아이디어는 그 대화에서 나왔다. 누구의 제안이 처음이었는지는 명시되지 않는다. | “Whose feedback led to the idea?” 및 “어느 단체의 의견에서 이 아이디어가 나왔는가?”로 바꾼다. <br>**반영** |
+| m-p7-35-12 1번 | high | Glenmara Business Association을 법적·조직적 의미가 다른 “글렌마라 상공회의소”로 번역했다. | 표의 고객명을 “글렌마라 기업협회”로 고친다. <br>**반영** |
+| m-p7-35-13 3번 | medium | 7월 행사는 평소보다 방이 어둡다는 메모와 7월 9일 행사 때는 평소 상태라는 이메일이 설명 없이 충돌한다. | 이메일을 “Work will start on 15 July, so both lights will still be in service on your date.”로 수정해 공사 전 예약임을 밝히고 한국어도 맞춘다. <br>**다르게 반영: 메모의 조명 제한을 실제 공사 기간에만 적용하고 회신에 공사 시작일을 명시함** |
+| m-p7-35-14 4번 | high | 해설이 워크숍 정원이 기사에 없다며 바로 다음에 최대 30명이라고 한다. 둘째 문단에 정원이 명시돼 있다. | “기사 둘째 문단에서 워크숍은 학생 30명까지라고 한다. 예약된 학생이 28명이므로 2명이 더 참가할 수 있다.”로 고친다. <br>**반영** |
+| m-p7-35-15 3번 | high | 문의표에 서로 다른 부부 두 쌍이 같은 예약의 신청인으로 나온다. 이메일의 수신인은 데이브넌트 부부다. | 문의표에서 “Couple / Mr. and Mrs. Ashby” 행과 한국어 대응 행을 제거하고 데이브넌트 부부 한 쌍을 남긴다. <br>**반영** |
 | 36회 Part 1 | medium | 1~6번 모두 회색 3D 모형이고, 손동작과 장비 형상이 단순해 지폐 세기·나사 조이기·서류를 가리키는 동작을 읽기 어렵다. | 실사로 교체하고, 지폐 가장자리와 손가락, 조립 도구와 나사, 페이지를 짚는 손가락, 계수기와 확대 렌즈를 알아볼 수 있는 각도에서 촬영한다. |
 | m-p1-36-01 | high | alt의 부채꼴 지폐, 고무줄로 묶인 지폐 더미 두 개, 계산기와 금고는 사진에 확인되지 않는다. 해설도 부채처럼 펼쳤다고 한다. | “카운터에 종이 묶음 하나가 쌓여 있고, 뒤에 서 있는 여자가 한 손으로 별도의 종이 묶음을 들고 있다.”로 고친다. |
 | m-p1-36-02 | critical | A가 말하는 가구 조립 동작을 확인할 수 없다. 남자는 바닥에 무릎을 꿇은 것이 아니라 탁자 뒤에 서 있고 드라이버를 쥔 손이 보이지 않는다. | A를 “A man is standing behind a panel on a table.”과 “남자가 탁자 위에 놓인 판 뒤에 서 있다.”로 고치고 alt와 해설에 오른쪽 바닥의 상자를 포함한다. |
