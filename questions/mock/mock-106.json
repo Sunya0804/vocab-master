@@ -320,7 +320,7 @@
         "test": 106,
         "difficulty": 2,
         "type": "request",
-        "q": "Could you slide the glazed panel away from the doorway?",
+        "q": "Could you slide the glazed panel to one side to clear the doorway?",
         "choices": [
           "The glass is eight millimeters thick.",
           "I'll get someone to help me move it.",
@@ -328,11 +328,11 @@
         ],
         "answer": 1,
         "ko": {
-          "q": "유리 패널을 출입구에서 멀리 밀어 주시겠어요?",
+          "q": "출입구를 막고 있는 유리 패널을 옆으로 밀어 주시겠어요?",
           "choices": [
             "유리는 두께가 8밀리미터예요.",
             "같이 옮길 사람을 불러올게요.",
-            "문은 왼쪽으로 미끄러져 열려요."
+            "문은 왼쪽으로 미끄러져요."
           ]
         },
         "explain": "(B) “I'll get someone to help me move it”는 도움을 구해 패널을 옮기겠다는 뜻이므로 출입구에서 치워 달라는 요청을 받아들인다. (A) 유리의 두께를 말한다, (C) 문 자체의 이동 방향을 말한다. glazed panel은 ‘유리를 끼운 패널’이다.",
@@ -557,7 +557,7 @@
         "q": "The bank transfer has an extra zero at the end.",
         "choices": [
           "Then don't authorize it from your phone.",
-          "The transfer counter is closed.",
+          "The transfer desk at the train station is closed.",
           "I put the phone charger in my bag."
         ],
         "answer": 0,
@@ -565,11 +565,11 @@
           "q": "계좌 이체 금액 끝에 0이 하나 더 붙어 있어요.",
           "choices": [
             "그럼 휴대전화에서 승인하지 마세요.",
-            "환승 안내 창구는 문을 닫았어요.",
+            "기차역의 환승 안내 창구는 문을 닫았어요.",
             "휴대전화 충전기를 제 가방에 넣었어요."
           ]
         },
-        "explain": "(A) “Then don't authorize it from your phone”는 금액에 0이 하나 더 들어갔으니 송금을 승인하지 말라는 대응이다. (B) 다른 뜻의 transfer가 들어간 창구 안내다, (C) 충전기의 위치다. authorize는 ‘승인하다’라는 뜻이다.",
+        "explain": "(A) “Then don't authorize it from your phone”는 금액에 0이 하나 더 들어갔으니 송금을 승인하지 말라는 대응이다. (B) 기차역의 환승 안내 창구가 닫혔다는 말이어서 송금 오류를 다루지 않는다, (C) 충전기의 위치다. authorize는 ‘승인하다’라는 뜻이다.",
         "trap": [
           "repeat-word",
           "related-word"
@@ -606,7 +606,7 @@
         "test": 106,
         "difficulty": 2,
         "type": "negative-tag",
-        "q": "You put the returned microphones in testing, didn't you?",
+        "q": "You took the returned microphones over for testing, didn't you?",
         "choices": [
           "Yes, they're on the test bench.",
           "We tested two speakers last week.",
@@ -614,7 +614,7 @@
         ],
         "answer": 0,
         "ko": {
-          "q": "반품된 마이크를 검사 구역에 두셨죠?",
+          "q": "반품된 마이크를 검사하라고 가져다 뒀죠?",
           "choices": [
             "네, 검사대 위에 있어요.",
             "지난주에 스피커 두 대를 검사했어요.",
@@ -640,7 +640,7 @@
         ],
         "answer": 1,
         "ko": {
-          "q": "누가 안내 데스크에서 특송 서류 가방을 가져갔나요?",
+          "q": "안내 데스크에서 특송 서류 가방을 가져간 사람이 있나요?",
           "choices": [
             "환영 행사에 뷔페가 나왔어요.",
             "1분 전에는 아직 카운터에 있었어요.",
@@ -1546,7 +1546,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "남자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "남자가 “우리가 먼저 접는다는 보장이 없어요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "중개 담당자들이 더 넓은 서류 꽂이를 달아야 한다.",
                 "직원들이 커버를 확인하기 전에 발송했다.",
@@ -1725,7 +1725,7 @@
           "시간을 정하기 전에 낭독자가 언제까지 녹음실을 쓰는지 알아야 해요. 마지막 예약은 보충 녹음으로 표시돼 있어요.",
           "제가 예약했어요. 짧은 부분만 다시 읽으면 되지만 앞 장의 녹음과 같은 소리가 나야 해요.",
           "팀이 복도에 가까운 쪽만 먼저 떼어낼 수도 있어요. 그러면 철거 중에도 마치실 수 있나요?",
-          "틈이 하나만 있어도 반향이 생겨요. 그 커튼의 모서리 하나만 걷어도 녹음실에 희미한 울림이 들어가더라고요.",
+          "틈 하나면 충분해요. 그 커튼의 모서리 하나만 걷어도 녹음실에 희미한 울림이 들어가더라고요.",
           "그럼 녹음실이 빌 때까지 그대로 두죠.",
           "철거팀에 편집실부터 작업해 달라고 할게요. 커튼은 그 뒤에 떼어내면 되겠네요."
         ],
@@ -1763,7 +1763,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "두 번째 남자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "두 번째 남자가 “틈 하나면 충분해요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "녹음이 끝나기 전에 일부라도 철거하는 데 반대한다.",
                 "철거팀에서 한 명이 커튼 작업을 도와줘야 한다.",
@@ -2029,7 +2029,7 @@
               "q": "남자는 언제 전화를 받고 싶어 하는가?",
               "choices": [
                 "청구서를 보내자마자",
-                "옥상 배수구 점검을 마친 뒤에",
+                "옥상 배수구를 정비한 뒤에",
                 "운전기사가 도착하기 조금 전에",
                 "그날 출입문을 잠근 뒤에"
               ]
@@ -2203,7 +2203,7 @@
           },
           {
             "s": "W",
-            "t": "Then we'll collect them before it leaves. Please make the reservation under my name so I can bring identification when we pick them up."
+            "t": "Then we'll collect them on Wednesday, before it leaves. Please make the reservation under my name so I can bring identification when we pick them up."
           },
           {
             "s": "M",
@@ -2215,7 +2215,7 @@
           "얼마나 긴 걸 원하나요? 대여 목록에서 가장 짧은 건 지금 쓰고 있는 것과 같은 크기예요.",
           "그것보다 1미터 길게 쓰자고 했어요. 그보다 더 길면 울타리 쪽 모서리를 통과할 공간이 부족해요.",
           "우리 평판 트럭으로 가져올 수 있지만 목요일 아침에 다른 현장으로 가고 이번 주에는 돌아오지 않아요.",
-          "그럼 트럭이 떠나기 전에 가져오죠. 수령할 때 제가 신분증을 가져가게 제 이름으로 예약해 주세요.",
+          "그럼 트럭이 떠나기 전인 수요일에 가져오죠. 수령할 때 제가 신분증을 가져가게 제 이름으로 예약해 주세요.",
           "지금 보관소에 전화할게요. 대여 기간에 인양 작업일 하루 전체가 포함되는지도 확인하겠습니다."
         ],
         "graphic": {
@@ -2311,7 +2311,7 @@
                 "넬쇼어"
               ]
             },
-            "explain": "(A) “go up one meter from that size” 및 “leaves for another site on Thursday morning”에서 표의 최소 3미터보다 1미터 길고 수요일에 수령 가능한 올스턴을 고른다. (B) 오브리지는 5미터이고 목요일에 가능하다, (C) 모베인은 수요일에 가능하지만 3미터다, (D) 넬쇼어는 4미터지만 목요일에 가능하다. pickup은 ‘물품 수령’이다."
+            "explain": "(A) “go up one meter from that size” 및 “we'll collect them on Wednesday”에서 표의 최소 3미터보다 1미터 길고 수요일에 수령 가능한 올스턴을 고른다. (B) 오브리지는 5미터이고 목요일에 가능하다, (C) 모베인은 수요일에 가능하지만 3미터다, (D) 넬쇼어는 4미터지만 목요일에 가능하다. pickup은 ‘물품 수령’이다."
           }
         ]
       }
@@ -2714,7 +2714,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “시험은 계속하겠습니다”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "배송 기사들이 시험 통로를 이용하게 할 것이다.",
                 "야간 근무팀이 공급업체를 고르게 할 것이다.",
@@ -2895,7 +2895,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “이야기에 여백을 조금 남겨 주세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "교육생에게 고객의 개인정보를 보호해 달라고 한다.",
                 "교육생에게 환불까지 시간을 두라고 한다.",
@@ -2996,7 +2996,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "안내자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "안내자가 “여기서는 눈으로만 가까이 보세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "관람객은 원본을 거리를 두고 봐야 한다.",
                 "관람객은 직물 견본을 아래층으로 가져갈 수 있다.",
@@ -3468,11 +3468,11 @@
           "spacers",
           "sealants",
           "fasteners",
-          "shims"
+          "grout floats"
         ],
         "answer": 0,
-        "ko": "타일 시공자는 맞닿은 타일 사이 간격을 일정하게 유지하려고 작은 십자형 간격재를 사용했다.",
-        "explain": "(A) 인접 타일의 간격을 일정하게 벌려 두는 십자 부품은 spacers다. (B) sealants는 틈을 밀봉하는 재료다, (C) fasteners는 물체를 고정한다, (D) shims는 보통 높이나 맞물림을 조절한다. adjacent tiles는 ‘서로 이웃한 타일’이다."
+        "ko": "타일 시공자는 이웃한 타일 사이 간격을 일정하게 유지하려고 작은 십자형 간격재를 사용했다.",
+        "explain": "(A) 인접 타일의 간격을 일정하게 벌려 두는 십자 부품은 spacers다. (B) sealants는 틈을 밀봉하는 재료다, (C) fasteners는 물체를 고정한다, (D) grout floats는 이미 깐 타일 틈에 줄눈재를 밀어 넣는 도구다. adjacent tiles는 ‘서로 이웃한 타일’이다."
       },
       {
         "id": "m-p5-106-06",
@@ -3751,7 +3751,7 @@
         "test": 106,
         "type": "verb",
         "difficulty": 2,
-        "q": "After inspecting the wall in person, the surveyor estimated how much the final repairs -------, but did not submit a formal quote.",
+        "q": "After inspecting the wall in person, the surveyor estimated how much the repairs ------- if all the damaged bricks had to be replaced, but did not submit a formal quote.",
         "choices": [
           "costs",
           "would cost",
@@ -3759,8 +3759,8 @@
           "will have cost"
         ],
         "answer": 1,
-        "ko": "측량 담당자는 벽을 직접 확인하고 최종 수리비를 추산했으나 정식 견적서를 내지는 않았다.",
-        "explain": "(B) 과거의 현장 점검 직후 장차 수리에 들 비용을 추산하므로 과거 기준의 미래 would cost가 맞는다. (A) costs는 현재이며 복수 주어와 맞지 않는다, (C) have cost는 현재완료다, (D) will have cost는 미래완료다. estimate는 ‘비용이나 수량을 추산하다’다."
+        "ko": "측량 담당자는 벽을 직접 확인한 뒤 손상된 벽돌을 모두 교체해야 할 경우의 수리비를 추산했으나 정식 견적서를 내지는 않았다.",
+        "explain": "손상된 벽돌을 전부 바꿔야 한다고 가정하고 그 경우에 들 비용을 추산한 문장이므로 (B) would cost가 들어간다. (A) costs는 단수 현재형이라 repairs와 일치하지 않는다. (C) have cost는 이미 든 비용을 나타낸다. (D) will have cost는 미래의 어떤 시점까지 누적된 비용을 말한다. estimate는 ‘추산하다’다."
       },
       {
         "id": "m-p5-106-24",
@@ -3954,7 +3954,7 @@
             "answer": 2,
             "ko": {
               "choices": [
-                "재현하세요",
+                "다시 조립하세요",
                 "연장하세요",
                 "중단하세요",
                 "예약하세요"
@@ -4110,7 +4110,7 @@
         ],
         "paragraphsKo": [
           "전기 기술자가 뒤쪽을 작업하는 동안 장식용 패널 두 장을 떼어 내야 합니다. {1} 각 패널 뒤에 식별 번호가 하나씩 적혀 있습니다. 위쪽에서 볼 수 있다면 패널을 뒤집기 전에 앞면의 떼어 낼 수 있는 라벨에 그 번호를 옮겨 적으세요.",
-          "전기 기술자는 쿠션을 댄 거치대에 패널 두 장을 함께 보관합니다. 마감이 똑같은 {2}, 고정 위치가 달라 두 패널을 서로 바꿔 달 수 없습니다. 작업을 다시 시작할 때 라벨을 보면 패널의 {3} 위치를 확인할 수 있습니다.",
+          "전기 기술자는 쿠션을 댄 거치대에 패널 두 장을 함께 보관합니다. 같은 마감{2}, 고정 위치가 달라 두 패널을 서로 바꿔 달 수 없습니다. 작업을 다시 시작할 때 라벨을 보면 패널의 {3} 위치를 확인할 수 있습니다.",
           "어느 쪽 패널이든 라벨을 붙이기 전에 남는 무늬목 조각에 시험해서 접착제가 {4} 떨어지는지 확인하세요."
         ],
         "questions": [
@@ -4138,7 +4138,7 @@
             "blank": 2,
             "type": "connector",
             "choices": [
-              "In addition to",
+              "For the sake of",
               "Despite",
               "According to",
               "Because of"
@@ -4146,13 +4146,13 @@
             "answer": 1,
             "ko": {
               "choices": [
-                "것에 더해",
-                "데도 불구하고",
-                "것을 근거로 하면",
-                "탓에"
+                "을 위해",
+                "에도 불구하고",
+                "을 근거로 하면",
+                " 때문에"
               ]
             },
-            "explain": "(B) “the panels have different fixing points and won't be interchangeable”이므로 겉마감이 같아도 고정점이 다르다는 대조의 Despite가 맞는다. (A) 차이를 단순히 추가하지 않는다, (C) 마감이 정보 출처는 아니다, (D) 마감이 같아서 고정점이 다르다는 인과가 아니다. interchangeable은 ‘서로 바꿔 쓸 수 있는’이다."
+            "explain": "“the panels have different fixing points”와 같이 마감이 같아도 고정점은 서로 다르므로 (B) Despite가 맞다. (A) For the sake of는 같은 마감을 고정점 차이의 목적으로 제시한다. (C) According to는 마감을 정보의 출처처럼 제시한다. (D) Because of는 마감이 같아 고정점이 서로 다르다는 원인을 제시한다. fixing point는 ‘고정 위치’다."
           },
           {
             "blank": 3,
@@ -4172,7 +4172,7 @@
                 "서로 인접한"
               ]
             },
-            "explain": "(C) “different fixing points” 및 “when work resumes”에서 작업 재개 시 고정점이 맞는 원래 자리를 찾으므로 original이 맞는다. (A) temporary는 패널을 잠시 놓는 거치대다, (B) proposed는 새로 제안한 위치다, (D) adjacent는 바로 옆이라는 뜻이다. fixing point는 ‘고정부 위치’다."
+            "explain": "(C) “different fixing points” 및 “when work resumes”에서 작업 재개 시 고정점이 맞는 원래 자리를 찾으므로 original이 맞는다. (A) temporary는 작업 중 잠시 올려 두는 거치대 쪽 위치를 뜻한다, (B) proposed는 새로 제안한 위치다, (D) adjacent는 바로 옆이라는 뜻이다. fixing point는 ‘고정부 위치’다."
           },
           {
             "blank": 4,
@@ -4219,7 +4219,7 @@
         "paragraphsKo": [
           "이번 주 내내 두 시범 현장에서 직원들이 아침마다 표면 수분을 측정하고 있습니다. 소형 측정기는 새 통로 가장자리의 틈에 들어가지만 위에서는 화면을 읽을 수 없습니다. 그래서 각 {1}을 받아 적을 직원 한 명이 추가로 동행합니다.",
           "오늘이 두 명씩 방문하는 마지막 날입니다. 내일부터 분리형 화면이 달린 새 측정기를 사용합니다. 대신 오전 측정을 검사원 혼자 {2}. 나머지 직원은 사무실에 남습니다. {3} 검사원이 구역을 벗어나기 전에 그것을 거치대에 끼워 두어야 합니다.",
-          "측정값은 계속 같은 작업표에 입력합니다. 장비가 바뀌는 {4}, 측정 위치와 간격은 그대로 유지합니다."
+          "측정값은 계속 같은 작업표에 입력합니다. 장비 변경{4}, 측정 위치와 간격은 그대로 유지합니다."
         ],
         "questions": [
           {
@@ -4235,7 +4235,7 @@
             "ko": {
               "choices": [
                 "측정값",
-                "첨부 문서",
+                "부착물",
                 "보증 내용",
                 "배송 건"
               ]
@@ -4260,7 +4260,7 @@
                 "이미 마쳤습니다"
               ]
             },
-            "explain": "(C) “the last day of the paired visits”라고 한 뒤 새 측정기가 내일부터 가동된다고 한다. 한 사람이 앞으로 측정하므로 will perform이 맞고, (A)는 측정을 건너뛴다는 뜻이며, (B)와 (D)는 이미 마친 일을 나타낸다. paired visit은 ‘두 사람이 짝을 이뤄 하는 현장 방문’이다."
+            "explain": "(C) “the last day of the paired visits”라고 한 뒤 새 측정기가 내일부터 가동된다고 한다. 한 사람이 앞으로 측정하므로 will perform이 맞고, (A)는 측정을 건너뛴다는 뜻이며, (B)는 이전에 한 일을 나타내고, (D)는 이미 끝난 측정을 뜻한다. paired visit은 ‘두 사람이 짝을 이뤄 하는 현장 방문’이다."
           },
           {
             "blank": 3,
@@ -4289,18 +4289,18 @@
               "Despite",
               "In preparation for",
               "Because of",
-              "Apart from"
+              "In place of"
             ],
             "answer": 0,
             "ko": {
               "choices": [
-                "데도 불구하고",
-                "것을 준비함에 따라",
-                "탓에",
-                "것에 더해"
+                "에도 불구하고",
+                "에 대비해",
+                " 때문에",
+                " 대신"
               ]
             },
-            "explain": "(A) “the locations and measurement intervals will stay as they are”는 장비를 바꿔도 측정 위치와 간격은 유지한다는 뜻이므로 Despite가 알맞다. (B) 장비 변경을 미리 준비한다는 뜻이 아니다, (C) 장비가 바뀌기 때문에 위치를 유지한다는 인과가 아니다, (D) 측정 조건에서 장비만 빼는 목록이 아니다. interval은 ‘두 번의 측정 사이 간격’이다."
+            "explain": "“the locations and measurement intervals will stay as they are”는 장비를 바꾸되 측정 위치와 간격은 유지한다는 뜻이라 (A) Despite가 맞다. (B) In preparation for는 장비 교체 전의 준비를 뜻한다. (C) Because of는 장비를 바꾼 것이 일정 유지의 원인이라는 뜻이다. (D) In place of는 장비 교체 대신 위치와 간격을 유지한다는 뜻이어서 새 장비가 투입된다는 내용과 어긋난다. measurement interval은 ‘측정 간격’이다."
           }
         ]
       }
@@ -4466,7 +4466,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 9시 7분에 메로윅 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오전 9시 7분에 메로윅 씨가 “그 자리는 비워 둬요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "카페에서 진열대를 주방으로 옮겨야 한다.",
                 "라벨이 없는 상품은 지금 진열하지 말아야 한다.",
@@ -4528,7 +4528,7 @@
           },
           {
             "type": "detail",
-            "q": "Where should people go if they do not plan to mail anything?",
+            "q": "Where should people go if they only want to weigh a parcel?",
             "choices": [
               "To the parcel counter in the lobby",
               "To the storeroom behind the counter",
@@ -4537,7 +4537,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "아무것도 발송할 계획이 없는 사람은 어디로 가야 하는가?",
+              "q": "소포는 보내지 않고 무게만 재려는 사람은 어디로 가야 하는가?",
               "choices": [
                 "로비의 소포 창구로",
                 "창구 뒤 창고로",
@@ -4911,7 +4911,7 @@
             ],
             "body": [
               "리허설 녹음에 대해 통화한 뒤 스튜디오에 마이크 재고를 확인해 달라고 했습니다. 기존 예약을 변경하지 않아도 피아노에 필요한 마이크 한 쌍을 제공할 수 있습니다. 그 마이크 배치 방법을 아는 엔지니어는 토요일에 근무할 수 있지만 일요일에는 다른 장소에서 강의합니다.",
-              "그런 이유로 토요일에는 피아노 파트를 먼저 녹음할 예정입니다. 처음에는 첫 시간대를 가수에게 제안했습니다. 점심 이후 시간대로 바꿀 수 있는지 가수에게 물어봐 주세요. 엔지니어는 녹음실에 남지만 가수가 반주자를 가림 없이 볼 수 있도록 그가 들어오기 전에 큰 스탠드 두 개를 치워야 합니다.",
+              "그런 이유로 토요일에는 피아노 파트를 먼저 녹음할 예정입니다. 처음에는 첫 시간대를 가수에게 제안했습니다. 점심 이후 시간대로 바꿀 수 있는지 가수에게 물어봐 주세요. 엔지니어는 녹음실에 남지만 가수가 반주자를 가림 없이 볼 수 있도록 가수가 녹음실에 들어오기 전에 큰 스탠드 두 개를 치워야 합니다.",
               "가수가 변경에 동의하면 공유 일정을 수정하기 전에 제게 알려 주세요. 조율사가 피아노 연주자보다 먼저 도착할 수 있는지 확인해야 합니다. 내일 수리점이 다시 문을 열면 조율사와 연락이 닿을 것으로 예상합니다."
             ]
           }
@@ -5104,7 +5104,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "오후 1시 15분에 올버린 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오후 1시 15분에 올버린 씨가 “그러면 자료를 최대한 조심해서 다뤄요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "팀원들이 스캐너의 밝기를 낮춰야 한다.",
                 "팀원들이 운반할 때 더 가벼운 쟁반을 골라야 한다.",
@@ -5150,7 +5150,7 @@
             "body": [
               "A property owner has redesigned the planting beds outside Merevane Center. When the center opened, shrubs at the edge of the terrace hid the corners of three outdoor seating areas. The cafes that use the terrace liked having greenery next to their tables, but they had trouble keeping the narrow routes between the tables clear when customers moved their chairs. [1]",
               "[2] Instead of reducing the number of tables permanently, the owner invited the cafes to run a trial with rectangular planting boxes on wheels. Each cafe began the trial with the same number of boxes and one empty spot near the building. As a box was moved into the empty spot, staff noted which passage widened and how many tables were still in shade.",
-              "After two weeks, the owner collected the records and ordered a second trial. This time the boxes remained in place throughout the lunch hour. Staff were asked to compare traffic at noon with traffic later in the afternoon, when the lunch crowd had left. [3] To help the owner interpret those counts, a staff member from each shop was assigned to record them at both times.",
+              "After two weeks, the owner collected the records and ordered a second trial. This time the boxes remained in place throughout the day. Staff were asked to compare traffic at noon with traffic later in the afternoon, when the lunch crowd had left. [3] To help the owner interpret those counts, a staff member from each shop was assigned to record them at both times.",
               "[4] The second set of results is due later this month. The owner will meet the cafe managers the following week to discuss whether to make the trial layout permanent."
             ]
           }
@@ -5162,7 +5162,7 @@
             "body": [
               "건물주가 메러베인 센터 외부의 화단을 새로 설계했다. 센터가 문을 열었을 때 테라스 가장자리의 관목이 야외 좌석 구역 세 곳의 모서리를 가렸다. 테라스를 쓰는 카페들은 테이블 옆에 녹지가 있는 것을 좋아했지만 손님들이 의자를 움직일 때 테이블 사이의 좁은 통로를 비워 두기 어려웠다. [1]",
               "[2] 건물주는 테이블 수를 영구적으로 줄이는 대신 카페들이 바퀴 달린 직사각형 화분 상자로 시험 운영을 하게 했다. 각 카페는 같은 수의 상자와 건물 근처 빈자리 한 곳을 확보한 상태로 시험을 시작했다. 상자 하나를 빈 곳으로 옮길 때마다 직원들은 어느 통로가 넓어지고 그늘 아래 남은 테이블이 몇 개인지 기록했다.",
-              "2주 후 건물주는 기록을 모아 두 번째 시험을 지시했다. 이번에는 점심시간 내내 화분 상자를 같은 자리에 두었다. 직원들은 정오의 통행량을 점심 손님들이 떠난 이후의 통행량과 비교하라는 요청을 받았다. [3] 건물주가 그 통행량을 해석할 수 있도록 점포마다 직원 한 명에게 두 시간대 모두 기록을 맡겼다.",
+              "2주 후 건물주는 기록을 모아 두 번째 시험을 지시했다. 이번에는 하루 종일 화분 상자를 같은 자리에 두었다. 직원들은 정오의 통행량을 점심 손님들이 떠난 이후의 통행량과 비교하라는 요청을 받았다. [3] 건물주가 그 통행량을 해석할 수 있도록 점포마다 직원 한 명에게 두 시간대 모두 기록을 맡겼다.",
               "[4] 두 번째 시험 결과는 이달 말에 제출된다. 건물주는 그다음 주에 카페 관리자들을 만나 시험 배치를 상시 적용할지 논의할 예정이다."
             ]
           }
@@ -5406,7 +5406,7 @@
               "Subject: Appointment for next week"
             ],
             "body": [
-              "Our maintenance contractor removed the first two meters from the north annex this morning. When the annex was built, the plumbing shop turned both of the connectors to order so that the meters could be installed in a space with almost no room at the sides. The technician dropped the two units together at our office and will remove only the one in the main building next month.",
+              "Our maintenance contractor removed the first two meters from the north annex this morning. When the annex was built, the plumbing shop made custom fittings for both meters so that they could be installed in a space with almost no room at the sides. The technician dropped the two units together at our office and will remove only the one in the main building next month.",
               "We have the needed caps and can deliver both annex units in one trip. Please reserve next Wednesday if that day is available. The contractor needs an emailed copy of the report as usual, but I also want a paper copy to leave in the annex's meter cabinet."
             ]
           }
@@ -5431,7 +5431,7 @@
               "제목: 다음 주 예약"
             ],
             "body": [
-              "시설 관리 시공업체가 오늘 아침 북쪽 별관에서 첫 계량기 두 대를 분리했습니다. 별관 건축 당시 옆 여유 공간이 거의 없는 곳에 계량기를 설치할 수 있도록 배관 업체에서 연결부 두 개를 모두 주문에 맞춰 가공했습니다. 기술자는 계량기 두 대를 저희 사무실에 함께 두고 갔으며 본관에 있는 것은 한 대만 다음 달에 분리할 예정입니다.",
+              "시설 관리 시공업체가 오늘 아침 북쪽 별관에서 첫 계량기 두 대를 분리했습니다. 별관 건축 당시 옆 여유 공간이 거의 없는 곳에 계량기를 설치할 수 있도록 배관 업체에서 계량기 두 대에 각각 맞춤 연결부를 제작했습니다. 기술자는 계량기 두 대를 저희 사무실에 함께 두고 갔으며 본관에 있는 것은 한 대만 다음 달에 분리할 예정입니다.",
               "필요한 마개는 있고 별관 계량기 두 대를 한 번에 가져갈 수 있습니다. 가능하다면 다음 수요일로 예약해 주세요. 시공업체는 평소처럼 이메일로 결과를 받아야 하지만 별관의 계량기장에 둘 인쇄본도 받고 싶습니다."
             ]
           }
@@ -5498,7 +5498,7 @@
                 "특수 창구"
               ]
             },
-            "explain": "(C) “both of the connectors to order” 및 “Companies submitting several custom units must use the contract desk”에서 주문 제작 연결부가 달린 두 대를 함께 내므로 계약 창구가 맞다. (A) 표준형 한 대용이다, (B) 여러 대를 받지만 표준형 전용이다, (D) 맞춤형 한 대만 받는다. fitting은 ‘연결용 부속’이다.",
+            "explain": "(C) “made custom fittings for both meters” 및 “Companies submitting several custom units must use the contract desk”에서 주문 제작 연결부가 달린 두 대를 함께 내므로 계약 창구가 맞다. (A) 표준형 한 대용이다, (B) 여러 대를 받지만 표준형 전용이다, (D) 맞춤형 한 대만 받는다. fitting은 ‘연결용 부속’이다.",
             "crossRef": true
           },
           {
@@ -6331,7 +6331,7 @@
               "제목: 임차인 시공 내역 기록"
             ],
             "body": [
-              "임차인이 자비로 설치한 물건이 파손됐다고 신고하면 구매 영수증 원본과 건물 기술자의 소견을 받아 주세요. 건물에 붙박이로 설치한 개선물과 건물을 변경하지 않고 가져갈 수 있는 장비를 따로 처리합니다. 교체품을 주문하기 전에 심사팀에서 어느 유형을 검토해야 할지 알아야 합니다.",
+              "임차인이 자비로 설치한 물건이 파손됐다고 신고하면 구매 청구서 원본과 건물 기술자의 소견을 받아 주세요. 건물에 붙박이로 설치한 개선물과 건물을 변경하지 않고 가져갈 수 있는 장비를 따로 처리합니다. 교체품을 주문하기 전에 심사팀에서 어느 유형을 검토해야 할지 알아야 합니다.",
               "실내에 시공한 붙박이 개선물은 실내 시공에 등록합니다. 발코니나 외벽의 붙박이 물건은 외부 시공으로 분류합니다. 물건을 분리해 가져갈 수 있으면 고객이 사용한 경우 매장 장비, 직원만 이용한 경우 직원 장비로 등록합니다. 시공업체에서 물건을 주문했더라도 청구서에 기재한 임차인에게 해당 기록을 배정합니다.",
               "등록만으로 구매가 승인되는 것은 아닙니다. 시공업체나 임차인에게 지급을 약속하기 전에 심사팀의 연락을 기다리세요. 건물 기술자가 아직 물품을 살펴보지 않았다면 임차인의 신고 내용을 기록하고 수리 지시서는 발급하지 않은 채 방문을 잡으세요. 심사팀에서 응답할 때까지 파손품을 보관해 달라고 임차인에게 요청하세요."
             ]
@@ -6438,7 +6438,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "기록 담당자는 파손된 물건의 청구서 중 어느 것을 찾아야 하는가?",
+              "q": "기록 담당자가 찾아야 할 파손품의 청구서는 어느 것인가?",
               "choices": [
                 "N14",
                 "M08",
