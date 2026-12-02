@@ -10,10 +10,10 @@
         "photoType": "single",
         "place": "office",
         "image": "images/mock/m1-36-1-v2.webp",
-        "alt": "한 묶음의 종이가 카운터 위에 쌓여 있고, 카운터 뒤 여자가 다른 종이 묶음을 한 손에 들고 있다.",
+        "alt": "카운터 위에 종이가 놓여 있고, 그 뒤에 여자가 서 있다.",
         "choices": [
           "She's slipping on a pair of gloves.",
-          "A woman is holding a bundle of papers behind a counter.",
+          "A woman is standing behind a counter with papers on it.",
           "She's printing a receipt for a customer.",
           "She's locking a safe behind her."
         ],
@@ -21,7 +21,7 @@
         "ko": {
           "choices": [
             "여자가 장갑을 끼는 중이다.",
-            "여자가 카운터 뒤에서 종이 묶음을 들고 있다.",
+            "종이가 놓인 카운터 뒤에 여자가 서 있다.",
             "여자가 고객을 위해 영수증을 출력하고 있다.",
             "여자가 뒤쪽 금고를 잠그고 있다."
           ]
@@ -31,7 +31,7 @@
           "association",
           "action"
         ],
-        "explain": "(B) 'a bundle of papers'는 모아 놓은 종이 묶음이다. 여자의 손에는 묶음 하나가 있고 다른 묶음은 상판 위에 놓였다. (A)는 여자가 장갑을 끼고 있지 않다, (C)는 영수증을 받는 손님이 없다, (D)는 여자 뒤에 잠그는 금고가 없다."
+        "explain": "(B) 종이가 놓인 카운터 뒤에 여자가 서 있다. with papers on it은 앞서 나온 카운터 위에 종이가 놓여 있다는 뜻이다. (A) 여자가 장갑을 끼는 동작은 없고, (C) 영수증을 출력하거나 이를 받는 사람이 보이지 않으며, (D) 여자 뒤에 잠그는 금고가 없다."
       },
       {
         "id": "m-p1-36-02",
@@ -45,7 +45,7 @@
           "A man is standing behind a panel on a table.",
           "He's painting a wooden shelf.",
           "He's carrying a box out of the room.",
-          "He's wearing work gloves."
+          "He's sitting on a chair behind the table."
         ],
         "answer": 0,
         "ko": {
@@ -53,7 +53,7 @@
             "남자가 탁자 위에 놓인 판 뒤에 서 있다.",
             "남자가 나무 선반에 페인트를 칠하고 있다.",
             "남자가 상자를 들고 방 밖으로 나가고 있다.",
-            "남자가 작업 장갑을 끼고 있다."
+            "남자가 탁자 뒤 의자에 앉아 있다."
           ]
         },
         "trap": [
@@ -61,7 +61,7 @@
           "action",
           "wearing"
         ],
-        "explain": "(A) 'behind a panel on a table'는 탁자 위에 세운 판 뒤라는 뜻이다. 판이 남자의 몸 앞을 가리고 있다. (B)는 남자가 붓으로 선반을 칠하고 있지 않다, (C)는 오른쪽 상자는 바닥에 놓여 있다, (D)는 남자가 장갑을 쓰고 있지 않다."
+        "explain": "(A) 남자는 탁자 위에 세운 판 뒤에 서 있다. behind a panel은 판의 뒤쪽에 있다는 뜻이다. (B) 남자가 붓으로 선반을 칠하고 있지 않고, (C) 상자는 오른쪽 바닥에 놓여 있으며, (D) 남자는 앉지 않고 서 있다."
       },
       {
         "id": "m-p1-36-03",
@@ -73,7 +73,7 @@
         "alt": "격자형 안내표가 실내 벽에 걸려 있고 아래 왼쪽에는 빈 벤치, 오른쪽에는 서랍장이 놓여 있다.",
         "choices": [
           "The woman is writing on a whiteboard.",
-          "All of the attendees are standing.",
+          "Several people are standing beside the bench.",
           "A chart has been hung on the wall.",
           "A laptop is being opened on the table."
         ],
@@ -81,7 +81,7 @@
         "ko": {
           "choices": [
             "여자가 화이트보드에 글을 쓰고 있다.",
-            "참석자들이 모두 서 있다.",
+            "여러 사람이 벤치 옆에 서 있다.",
             "벽에 도표가 걸려 있다.",
             "탁자 위에서 노트북이 열리고 있다."
           ]
@@ -91,7 +91,7 @@
           "position",
           "being"
         ],
-        "explain": "(C) 'a chart has been hung on the wall'는 표가 벽에 걸려 있다는 뜻이다. 벤치와 서랍장 위에 칸이 그려진 표가 벽에 붙어 있다. (A)는 표에 글을 쓰는 여자가 없다, (B)는 서 있는 참석자가 없다, (D)는 탁자에서 펼치는 노트북이 없다."
+        "explain": "(C) 벤치와 서랍장 위쪽 벽에 격자형 도표가 걸려 있다. has been hung는 물건을 걸어 두어 지금도 그 자리에 있다는 뜻이다. (A) 칠판에 글을 쓰는 여자가 없고, (B) 벤치 옆에 서 있는 사람이 없으며, (D) 탁자에서 펼치는 노트북도 보이지 않는다."
       },
       {
         "id": "m-p1-36-04",
@@ -100,12 +100,12 @@
         "photoType": "group",
         "place": "restaurant",
         "image": "images/mock/m1-36-4-v2.webp",
-        "alt": "두 사람이 탁자 뒤에 나란히 서 있고 왼쪽 남자가 상판의 서류철 쪽에 손을 내밀고 있다.",
+        "alt": "두 사람이 탁자 뒤에 나란히 서 있고 왼쪽 남자가 탁자 위의 납작한 물건 쪽으로 손을 뻗고 있다.",
         "choices": [
           "They're ordering food from a waiter.",
           "The man is paying the bill.",
           "Both of them are wearing aprons.",
-          "The man is reaching toward a folder on the table."
+          "The man is reaching toward an object on the table."
         ],
         "answer": 3,
         "ko": {
@@ -113,7 +113,7 @@
             "두 사람이 종업원에게 음식을 주문하고 있다.",
             "남자가 계산서를 지불하고 있다.",
             "두 사람 모두 앞치마를 두르고 있다.",
-            "남자가 탁자 위 서류철 쪽으로 손을 뻗고 있다."
+            "남자가 탁자 위 물건 쪽으로 손을 뻗고 있다."
           ]
         },
         "trap": [
@@ -121,7 +121,7 @@
           "action",
           "wearing"
         ],
-        "explain": "(D) 'reaching toward a folder'는 서류철 쪽으로 손을 뻗고 있다는 뜻이다. 남자가 내민 손의 앞쪽 탁자에 서류철이 놓여 있다. (A)는 주문을 받는 종업원이 없다, (B)는 남자의 손에 지폐나 카드가 없다, (C)는 두 사람 모두 앞치마를 입고 있지 않다."
+        "explain": "(D) 남자가 내민 손 앞에 탁자 위의 납작한 물건이 있다. reach toward는 어떤 대상 쪽으로 손을 뻗는다는 뜻이다. (A) 주문을 받는 종업원이 없고, (B) 남자는 돈이나 카드로 결제하는 동작을 하지 않으며, (C) 두 사람은 앞치마를 두르고 있지 않다."
       },
       {
         "id": "m-p1-36-05",
@@ -130,10 +130,10 @@
         "photoType": "object",
         "place": "office",
         "image": "images/mock/m1-36-5-v2.webp",
-        "alt": "탁자 위 오른쪽에 작은 지폐 계수기가 있다. 왼쪽의 얕은 받침에 띠로 묶은 지폐 두 묶음이 놓여 있다.",
+        "alt": "탁자 오른쪽에 어두운 직사각형 물체가 있고, 왼쪽의 얕은 받침에 작은 묶음 두 개가 놓여 있다.",
         "choices": [
           "A counting machine is being repaired.",
-          "Some bills are stacked beside a machine.",
+          "A dark rectangular object is on the table beside a shallow tray.",
           "The chair has been pushed under the desk.",
           "A basket is filled with coins."
         ],
@@ -141,7 +141,7 @@
         "ko": {
           "choices": [
             "계수기가 수리되고 있다.",
-            "지폐가 기계 옆에 쌓여 있다.",
+            "탁자 위 얕은 받침 옆에 어두운 직사각형 물체가 있다.",
             "의자가 책상 밑으로 밀어 넣어져 있다.",
             "바구니가 동전으로 가득 차 있다."
           ]
@@ -151,7 +151,7 @@
           "position",
           "absent"
         ],
-        "explain": "(B) 'stacked beside a machine'는 기계 옆에 포개어 놓였다는 뜻이다. 탁자 위 기기 왼쪽에 얇은 지폐 묶음 두 개가 있다. (A)는 기기를 고치는 사람이나 공구가 없다, (C)는 탁자 아래 의자가 없다, (D)는 얕은 받침에 동전이 가득하지 않다."
+        "explain": "(B) 얕은 받침과 어두운 직사각형 물체가 탁자 위에서 나란히 보인다. beside a shallow tray는 깊이가 얕은 받침 옆이라는 뜻이다. (A) 물체를 수리하는 사람이나 공구가 없고, (C) 탁자 밑에 의자가 없으며, (D) 얕은 받침에는 묶음이 놓여 있고 바구니에 동전이 쌓인 모습은 없다."
       },
       {
         "id": "m-p1-36-06",
@@ -160,9 +160,9 @@
         "photoType": "object",
         "place": "lab",
         "image": "images/mock/m1-36-6-v2.webp",
-        "alt": "스탠드에 달린 원형 확대경 아래에 서류 한 장이 있고, 다른 서류는 그 오른쪽에 있다. 오른쪽 끝에 스탠드 조명이 서 있다.",
+        "alt": "책상 왼쪽 원형 스탠드 아래에 서류 한 장이 놓여 있고 오른쪽에 다른 한 장과 조명 스탠드가 있다.",
         "choices": [
-          "A magnifier is positioned above a document.",
+          "Two documents lie side by side on the desk.",
           "Some documents are being signed.",
           "The desk lamp is lying on its side.",
           "Some test tubes have been left in a rack."
@@ -170,7 +170,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "확대경이 서류 한 장 위에 있다.",
+            "책상 위에 서류 두 장이 나란히 놓여 있다.",
             "서류 몇 장에 서명이 되고 있다.",
             "책상 조명이 옆으로 쓰러져 있다.",
             "시험관 몇 개가 거치대에 꽂혀 있다."
@@ -181,7 +181,7 @@
           "position",
           "position"
         ],
-        "explain": "(A) 'a magnifier is positioned above'는 확대경이 무엇보다 높은 위치에 놓였다는 뜻이다. 왼쪽 서류 바로 위에 스탠드의 원형 렌즈가 있다. (B)는 펜으로 서명하는 사람이 없다, (C)는 책상 조명은 쓰러지지 않고 서 있다, (D)는 시험관 거치대가 없다."
+        "explain": "(A) 책상 위 왼쪽과 오른쪽에 서류가 한 장씩 놓여 있다. side by side는 서로 옆에 나란히라는 뜻이다. (B) 서명하는 사람이 없고, (C) 오른쪽 조명은 옆으로 쓰러지지 않고 서 있으며, (D) 시험관이나 거치대가 보이지 않는다."
       }
     ],
     "2": [
@@ -393,7 +393,7 @@
         "q": "When does the new insurance policy take effect?",
         "choices": [
           "For the entire building.",
-          "At midnight on the first of next month.",
+          "At midnight at the start of next month.",
           "It covers accidental damage as well."
         ],
         "answer": 1,
@@ -401,7 +401,7 @@
           "q": "새 보험은 언제부터 효력이 생기나요?",
           "choices": [
             "건물 전체에 적용돼요.",
-            "다음 달 1일 자정부터요.",
+            "다음 달이 시작되는 자정부터요.",
             "우발적 손해도 보장해요."
           ]
         },
@@ -409,7 +409,7 @@
           "wh-mismatch",
           "yes-no-to-wh"
         ],
-        "explain": "“At midnight on the first of next month”가 효력 개시 시각을 제시하므로 (B)다. (A) 전체 건물은 보장 범위이고, (C) 우발 손해도 보장한다는 말은 보장 항목이다. take effect는 약정이나 규정이 효력을 내기 시작한다는 뜻이다.",
+        "explain": "“At midnight at the start of next month”는 다음 달이 시작되는 자정을 가리켜 (B)가 맞다. (A) 건물 전체는 보장 범위이고, (C) 우발 손해는 보장 항목이다. take effect는 약정이나 규정의 효력이 시작된다는 뜻이다.",
         "test": 36,
         "id": "m-p2-36-08",
         "choiceOrder": [
@@ -963,7 +963,7 @@
         "scriptKo": [
           "안녕하세요, 오크헤이븐 베이커리의 델핀이라고 해요. 지난 주말 폭풍 피해 보험 청구 건으로 전화드렸어요.",
           "연락 주셔서 고마워요. 서류는 여기 있어요. 손해 사정 보고서에 창고 천장으로 물이 샜다고 나와 있네요.",
-          "맞아요. 지붕 패널이 느슨해졌고 밀가루 포대가 열 개 정도 망가졌어요.",
+          "맞아요. 지붕 패널이 느슨해졌고 밀가루 포대가 열두 개쯤 망가졌어요.",
           "그렇군요. 밀가루는 보상해 드릴 수 있는데, 보고서에는 작동이 멈춘 반죽기가 언급되지 않았어요.",
           "반죽기는 폭풍 전까지 멀쩡했어요. 물이 제어판에 떨어진 뒤에야 멈춘 거예요.",
           "그럼 손해 사정사에게 다시 확인해 달라고 할게요. 목요일까지 수리 견적서를 보내 주실 수 있나요?",
@@ -980,7 +980,7 @@
               "An insurance adjuster",
               "A delivery driver",
               "A repair technician",
-              "A bakery owner"
+              "A representative of the bakery"
             ],
             "answer": 3,
             "ko": {
@@ -989,10 +989,10 @@
                 "손해 사정사",
                 "배달 기사",
                 "수리 기술자",
-                "빵집 운영자"
+                "빵집 측 담당자"
               ]
             },
-            "explain": "“This is Delphine from Oakhaven Bakery”에 이어 폭풍 피해를 청구하고 월요일에 다시 연다고 하므로 (D)다. (A) 손해 사정사는 남자가 다시 보낼 사람이고, (B) 배달이 아닌 매장 피해를 알리며, (C) 수리 견적을 다른 곳에서 받아 온다. reopen은 잠시 닫았던 가게를 다시 여는 것이다."
+            "explain": "“This is Delphine from Oakhaven Bakery”라고 소개하고 가게 상황과 보험금을 상의하므로 (D) 빵집 측 담당자가 맞다. (A) 손해 사정사는 남자가 반죽기 피해를 다시 확인해 달라고 할 사람이다. (B) 여자는 배달 시간을 조율하지 않고, (C) 반죽기 수리 견적은 수리점에서 받아 보낼 예정이다. reopen은 한동안 닫았던 가게가 영업을 재개한다는 뜻이다."
           },
           {
             "type": "detail",
@@ -2244,7 +2244,7 @@
           },
           {
             "s": "M",
-            "t": "We have three viewings that morning. The one on Alder Lane is the only one with a garden."
+            "t": "We have viewings at three properties on Saturday. The one on Alder Lane is the only one with a garden."
           },
           {
             "s": "W",
@@ -2273,7 +2273,7 @@
         ],
         "scriptKo": [
           "남편과 저는 이번 토요일에 정원이 있는 침실 두 개짜리 집을 보고 싶어요.",
-          "그날 오전에 세 건의 방문 일정이 있어요. 앨더 레인의 집만 정원이 있어요.",
+          "토요일에는 매물 세 곳의 방문 일정이 있어요. 그중 앨더 레인의 집에만 정원이 있어요.",
           "그 집을 보고 싶은데, 11시 30분 전에는 도착할 수 없어요.",
           "일정을 확인해 볼게요. 앨더 레인 방문은 11시이고, 다음 일정은 2시예요.",
           "중개인이 11시 30분으로 옮길 수 있을까요? 노스클리프에서 오거든요.",
@@ -2557,7 +2557,7 @@
           },
           {
             "s": "W",
-            "t": "If the rate moves before you confirm, I will call you before we process anything."
+            "t": "If the rate moves after your quote expires and you still want to go ahead, I will call you before we process anything."
           }
         ],
         "scriptKo": [
@@ -2567,7 +2567,7 @@
           "50유로 지폐로 드릴 수도 있고, 더 작은 권종을 원하시면 20유로와 50유로를 섞어 드릴 수 있어요.",
           "지점에 보관하는 현금이 한정되어 있어 금요일보다 목요일에 수령해 주시면 좋겠습니다.",
           "사진이 붙은 신분증과 신청서의 참조 번호가 필요합니다.",
-          "확인 전에 환율이 움직이면 처리를 진행하기 전에 먼저 전화드리겠습니다."
+          "안내한 환율의 유효 기간이 지나 환율이 바뀌고도 진행을 원하시면, 처리하기 전에 전화드리겠습니다."
         ],
         "graphic": null,
         "questions": [
@@ -2611,7 +2611,7 @@
                 "예치금을 환불한다"
               ]
             },
-            "explain": "“I will call you before we process anything”은 확인 전 환율이 변하면 처리에 앞서 연락한다는 뜻이라 (C)다. (A) 현금은 지점에서 수령하고, (B) 변동이 자동 취소를 뜻하지 않으며, (D) 돌려줄 예약금을 논의하지 않는다. the rate moves는 환율이 변동하는 것이다."
+            "explain": "“If the rate moves after your quote expires”라는 조건에 이어 “I will call you before we process anything”이라고 약속하므로 (C)다. (A) 현금은 지점에서 수령하고, (B) 유효 기간이 지난 뒤에도 진행 의사를 밝힐 수 있으며, (D) 예치금 환불 약속은 없다. the rate moves는 환율이 변동한다는 뜻이다."
           },
           {
             "type": "next",
@@ -4000,7 +4000,7 @@
         "test": 36,
         "type": "vocab",
         "difficulty": 3,
-        "q": "The consultant's report ------- three possible locations for the new data center.",
+        "q": "The consultant's report ------- three shortlisted locations for the new data center by weighing the advantages and drawbacks of each.",
         "choices": [
           "estimates",
           "establishes",
@@ -4008,8 +4008,8 @@
           "evaluates"
         ],
         "answer": 3,
-        "ko": "컨설턴트의 보고서는 새 데이터 센터를 위한 세 가지 가능한 입지를 평가한다.",
-        "explain": "(D) 보고서는 새 데이터 센터 후보지 세 곳의 적합성을 평가하므로 evaluates가 알맞다. (A) estimates는 수량이나 비용을 추정할 때 쓰며 여기서는 후보지를 검토한다 / (B) establishes는 무엇을 설립하거나 확정하는 뜻이다 / (C) inherits는 권리나 재산을 상속받는 뜻이다. 핵심 표현은 ‘evaluate 평가하다’."
+        "ko": "컨설턴트의 보고서는 장단점을 따져 새 데이터 센터의 최종 후보지 세 곳을 평가한다.",
+        "explain": "“By weighing the advantages and drawbacks of each”는 세 후보지의 장단점을 따져 평가한다는 뜻이므로 (D) evaluates가 맞다. (A) estimates는 수량이나 값을 어림하고, (B) establishes는 무엇을 새로 마련하거나 확정한다는 뜻으로 이미 추린 후보의 장단점을 따지는 과정과 다르다. (C) inherits는 권리나 재산을 물려받는다는 뜻이다. shortlist는 더 검토할 후보를 추린다는 뜻이다."
       },
       {
         "id": "m-p5-36-21",
@@ -4237,7 +4237,7 @@
                 "검토한다"
               ]
             },
-            "explain": "월요일에 보험 인수 담당자가 견적을 검토하던 중 시공자가 전화했다. (A) was reviewing이 맞고, (B) will have reviewed는 미래 완료, (C) has reviewed는 현재 완료, (D) reviews는 일반적인 현재 행동이다. while은 여기서 과거에 진행 중인 두 사건을 잇는다.",
+            "explain": "“while our underwriter … on Monday”는 시공자가 전화를 걸던 때 담당자가 진행하던 일을 나타내므로 과거진행형 (A) was reviewing이 맞다. (B) will have reviewed는 미래에 검토를 마칠 일을, (C) has reviewed는 현재와 연결되는 검토 완료를, (D) reviews는 현재의 반복 행동을 나타낸다. withdraw a price는 먼저 제시한 가격을 철회한다는 뜻이다.",
             "blank": 2,
             "answer": 0
           },
@@ -4509,12 +4509,12 @@
         "paragraphs": [
           "A bakery that needs a new oven cannot wait six weeks to learn whether its bank will approve a loan. Oakhaven Trust heard that complaint repeatedly from customers in Kingsport. Last year the bank began testing a shorter review process for requests under $50,000, and the results have been {1}.",
           "Under the old system, a loan officer gathered tax returns, inventory records, and three years of statements before sending the file to a central committee. The committee met twice a month, and a simple request could wait weeks before anyone read it. Applicants often {2} the process and went to another bank.",
-          "The new process puts a single analyst in charge of each file. That analyst {3} the decision within ten working days, and the committee now reviews only the largest requests. Since the change, the bank has approved 40 percent more small loans while keeping its default rate steady. {4}"
+          "The new process puts a single analyst in charge of each file. As a rule, that analyst {3} the decision within ten working days, and the committee now reviews only the largest requests. Since the change, the bank has approved 40 percent more small loans while keeping its default rate steady. {4}"
         ],
         "paragraphsKo": [
           "새 오븐이 필요한 빵집은 은행이 대출을 승인할지 알아보는 데 6주를 기다릴 수 없습니다. 오크헤이븐 트러스트는 킹스포트 고객들에게서 그런 불만을 거듭 들었습니다. 작년에 이 은행은 5만 달러 미만 신청을 위한 더 짧은 심사 절차를 시험하기 시작했고, 결과는 {1}.",
           "예전 제도에서는 대출 담당자가 세금 신고서, 재고 기록, 3년치 명세서를 모아 중앙 위원회로 보냈습니다. 위원회는 한 달에 두 번 열렸고, 단순한 신청도 누군가 읽기까지 몇 주를 기다릴 수 있었습니다. 신청자들은 자주 그 절차를 {2} 다른 은행으로 갔습니다.",
-          "새 제도에서는 파일마다 분석가 한 명이 담당합니다. 그 분석가는 10영업일 안에 결정을 {3}, 위원회는 이제 가장 큰 신청만 검토합니다. 제도가 바뀐 뒤 은행은 부도율을 그대로 유지하면서 소액 대출 승인을 40퍼센트 더 많이 했습니다. {4}"
+          "새 제도에서는 파일마다 분석가 한 명이 담당합니다. 원칙적으로 그 분석가는 10영업일 안에 결정을 {3}, 위원회는 이제 가장 큰 신청만 검토합니다. 제도가 바뀐 뒤 은행은 부도율을 그대로 유지하면서 소액 대출 승인을 40퍼센트 더 많이 했습니다. {4}"
         ],
         "questions": [
           {
@@ -4573,7 +4573,7 @@
                 "내리는"
               ]
             },
-            "explain": "새 절차에서 담당 분석가가 열 영업일 안에 결정하는 일반 규칙이라 (B) makes가 맞다. (A) made는 끝난 과거이고, (C) has made는 특정 결정이 이미 끝났다는 뜻이며, (D) making은 주어 뒤의 정형동사가 되지 못한다. make the decision은 해당 건을 결정한다는 뜻이다.",
+            "explain": "“As a rule”은 새 제도에서 담당 분석가가 각 신청을 처리하는 규칙을 소개한다. 반복해서 적용되는 절차이므로 현재형 (B) makes가 맞다. (A) made와 (C) has made는 각각 과거에 내린 결정이나 지금까지 완료한 결정을 나타내 이 규칙과 맞지 않는다. (D) making은 문장의 정형동사 자리를 채울 수 없다. make the decision은 해당 건에 대해 결정을 내린다는 뜻이다.",
             "blank": 3,
             "answer": 1
           },
