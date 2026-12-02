@@ -198,7 +198,7 @@
         "ko": {
           "q": "예약 날짜는 어떻게 변경하나요?",
           "choices": [
-            "예약 사이트가 점검 중이라 프런트에 전화하시면 돼요.",
+            "예약 사이트가 작동하지 않으니 프런트에 전화하세요.",
             "예약은 2박으로 되어 있어요.",
             "네, 날짜는 변경할 수 있어요."
           ]
@@ -320,7 +320,7 @@
         "difficulty": 2,
         "q": "Could you send two more bath towels to room 704?",
         "choices": [
-          "Towels are in the closet.",
+          "Bath towels are replaced every morning.",
           "Housekeeping is short-staffed, so give us twenty minutes.",
           "Room 704 has a great view."
         ],
@@ -328,7 +328,7 @@
         "ko": {
           "q": "704호로 목욕 타월 두 장만 더 보내 주실래요?",
           "choices": [
-            "타월은 옷장에 있어요.",
+            "목욕 타월은 매일 아침 교체해요.",
             "하우스키핑 인력이 부족해서 20분쯤 걸려요.",
             "704호는 전망이 좋아요."
           ]
@@ -337,7 +337,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“Give us twenty minutes”(20분 정도 기다려 달라)라는 (B)는 수건을 보내 달라는 요청에 소요 시간을 답한다. (A)는 수건이 보관된 곳, (C)는 객실 전망이다. short-staffed는 업무에 필요한 인력이 부족한이다.",
+        "explain": "“Give us twenty minutes”(20분 정도 기다려 달라)라는 (B)는 수건을 보내 달라는 요청에 소요 시간을 답한다. (A)는 평소 수건 교체 주기, (C)는 객실 전망이다. short-staffed는 업무에 필요한 인력이 부족한이다.",
         "test": 61,
         "id": "m-p2-61-06"
       },
@@ -616,7 +616,7 @@
           "choices": [
             "와이파이는 모든 투숙객에게 무료예요.",
             "808호는 8층에 있어요.",
-            "엔지니어링 팀을 올려 보낼게요."
+            "시설 기술팀 직원 한 명을 올려보낼게요."
           ]
         },
         "trap": [
@@ -1015,7 +1015,7 @@
             "type": "topic",
             "q": "What are the speakers making arrangements for?",
             "choices": [
-              "A charity dinner menu",
+              "A foundation's gala menu",
               "A cooking demonstration",
               "A staff training session",
               "A hotel renovation"
@@ -1024,7 +1024,7 @@
             "ko": {
               "q": "화자들은 무엇을 준비하고 있는가?",
               "choices": [
-                "자선 만찬 메뉴",
+                "재단의 공식 만찬 메뉴",
                 "요리 시연",
                 "직원 교육",
                 "호텔 보수 공사"
@@ -1513,7 +1513,7 @@
             "choices": [
               "The room is too small.",
               "The view is poor.",
-              "She needs rest before an early call.",
+              "Noise has kept her from sleeping.",
               "The rate is too high."
             ],
             "answer": 2,
@@ -1522,7 +1522,7 @@
               "choices": [
                 "방이 너무 작다.",
                 "전망이 좋지 않다.",
-                "이른 통화 전에 쉬어야 한다.",
+                "소음 때문에 잠을 제대로 자지 못했다.",
                 "요금이 너무 비싸다."
               ]
             },
@@ -1855,7 +1855,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Mr. Larkin, I'm afraid both of your couples massages were booked into the same treatment room at three."
+            "t": "Mr. Larkin, I'm afraid both of your massage appointments were booked into the same treatment room at three."
           },
           {
             "s": "M",
@@ -1891,7 +1891,7 @@
           }
         ],
         "scriptKo": [
-          "라킨 님, 두 분 커플 마사지가 3시에 같은 치료실로 잡혀 있어요.",
+          "라킨 님, 두 분의 마사지 예약이 모두 3시에 같은 치료실로 잡혀 있어요.",
           "몇 주 전에 결혼기념일로 예약했는데요. 다른 방은 비어 있지 않나요?",
           "3시에는 없어요. 다른 방은 3시 15분까지 사용 중이에요.",
           "3시 15분에 작은 방에서 한 분을 받고, 동시에 동료가 다른 한 분을 시작할 수 있어요.",
@@ -1922,7 +1922,7 @@
                 "스파가 일찍 문을 닫았다."
               ]
             },
-            "explain": "“both of your couples massages were booked into the same treatment room at three”(두 마사지 예약이 3시 같은 시술실에 잡혔다)라 (B)다. (A) 지각과 무관하게 예약이 겹쳤으며, (C) 두 직원이 시술할 수 있고, (D) 영업이 끝난 상황도 아니다. treatment room은 시술실이다.",
+            "explain": "“both of your massage appointments were booked into the same treatment room at three”(두 마사지 예약이 3시 같은 시술실에 잡혔다)라 (B)다. (A) 지각과 무관하게 예약이 겹쳤으며, (C) 두 직원이 시술할 수 있고, (D) 영업이 끝난 상황도 아니다. treatment room은 시술실이다.",
             "choiceOrder": [
               0,
               2,
@@ -2034,7 +2034,7 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What did the guest actually consume?",
+            "q": "Which item does the guest say he took from the minibar for himself?",
             "choices": [
               "Two sodas",
               "A bottle of juice",
@@ -2043,7 +2043,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "투숙객이 실제로 마신 것은 무엇인가?",
+              "q": "투숙객은 본인이 이용하려고 미니바에서 무엇을 꺼냈다고 말하는가?",
               "choices": [
                 "탄산음료 두 병",
                 "주스 한 병",
@@ -2140,7 +2140,7 @@
         ],
         "scriptKo": [
           "할보르센 부부가 예식 전에 사진을 찍으려고 4시에 도착해요. 스위트룸은 준비됐나요?",
-          "침구는 됐는데, 꽃집이 꽃과 테이블 장식 때문에 아직도 차에 막혀 있어요.",
+          "침구는 준비됐는데, 꽃과 테이블 장식을 가져오는 꽃 장식 담당자가 아직 교통 체증에 갇혀 있어요.",
           "두 분은 들어오자마자 창가에서 사진을 찍고 싶어 할 거예요. 로비 장식을 써도 될까요?",
           "그럴 수는 있는데 로비 것은 흰색이고 두 분은 복숭아색을 고르셨어요. 샴페인은 이미 차게 해 뒀어요.",
           "그럼 흰 장식을 임시로 올려 두고, 꽃집이 오면 바꾸죠.",
@@ -2225,12 +2225,12 @@
               "q": "꽃이 왜 늦어지고 있는가?",
               "choices": [
                 "주문이 취소됐다.",
-                "꽃집이 차에 막혀 있다.",
+                "꽃 장식 담당자가 교통 체증에 갇혔다.",
                 "부부가 색을 바꿨다.",
                 "로비 장식이 망가졌다."
               ]
             },
-            "explain": "“the florist is still stuck in traffic”(꽃 장식 업체가 아직 교통 체증에 갇혀 있다)라 (B)다. (A) 주문은 기다리는 중이고, (C) 복숭아색은 기존 선택이며, (D) 로비 꽃은 대신 쓸 수 있는 상태다. florist는 꽃을 판매하거나 장식을 맡는 사람이다.",
+            "explain": "“the florist is still stuck in traffic”(꽃 장식 담당자가 아직 교통 체증에 갇혀 있다)라 (B)다. (A) 주문은 기다리는 중이고, (C) 복숭아색은 기존 선택이며, (D) 로비 꽃은 대신 쓸 수 있는 상태다. florist는 꽃을 판매하거나 장식을 맡는 사람이다.",
             "choiceOrder": [
               1,
               0,
@@ -2401,7 +2401,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "조교는 직접 무엇을 할 것인가?",
+              "q": "보조 담당자는 직접 무엇을 할 것인가?",
               "choices": [
                 "2층 체크아웃 객실을 청소한다",
                 "5층을 점검한다",
@@ -2427,7 +2427,7 @@
         "script": [
           {
             "s": "M",
-            "t": "Four reviews came in over the weekend. I'd like us to agree which unanswered one to answer first."
+            "t": "Four reviews have come in over the past few days. I'd like us to agree which unanswered one to answer first."
           },
           {
             "s": "W",
@@ -2455,7 +2455,7 @@
           }
         ],
         "scriptKo": [
-          "주말에 후기 네 개가 올라왔어요. 어느 미답변 후기부터 답할지 같이 정했으면 해요.",
+          "지난 며칠 동안 후기 네 개가 올라왔어요. 어느 미답변 후기부터 답할지 같이 정했으면 해요.",
           "규정상 48시간 안에 답해야 하니까 가장 오래된 미답변 후기부터 해야 해요.",
           "토요일 소음 불만이 가장 오래됐는데, 손님이 그날 아침에 고친 엘리베이터 고장을 언급했어요.",
           "그 부분은 정중하게 바로잡고 수리 사실을 설명할 수 있어요. 주차 후기는 더 최근이지만 아직 답이 없어요.",
@@ -2832,7 +2832,7 @@
           }
         ],
         "scriptKo": [
-          "투숙객과 직원 여러분께 안내드립니다. 곧 들리실 경보는 예정된 점검이며 실제 화재가 아닙니다.",
+          "투숙객과 직원 여러분께 안내드립니다. 곧 들리실 경보는 예정된 점검이며 실제 비상 상황은 아닙니다.",
           "앞으로 10분 동안 3층부터 8층까지의 복도 문이 한 층씩 자동으로 닫힙니다.",
           "해당 층에 계신 분은 객실에 머물러 주세요. 하우스키핑 직원이 들어가기 전에 노크하므로 점검이 도착한 것을 아실 수 있습니다.",
           "로비에 계신 분은 유리 엘리베이터 대신 분수 옆 중앙 계단을 이용해 주세요.",
@@ -3566,7 +3566,7 @@
           },
           {
             "type": "detail",
-            "q": "What is mentioned about the 7:40 shuttle?",
+            "q": "What does the speaker say about the 7:40 shuttle?",
             "choices": [
               "It is the least expensive",
               "It makes a stop before the airport",
@@ -3575,7 +3575,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "7시 40분 셔틀에 대해 언급된 것은 무엇인가?",
+              "q": "화자는 7시 40분 셔틀에 대해 무엇이라고 말하는가?",
               "choices": [
                 "가장 저렴하다",
                 "공항 전에 한 곳에 들른다",
@@ -4139,12 +4139,12 @@
         "choices": [
           "organizational",
           "organize",
-          "organization",
+          "organizer",
           "organized"
         ],
         "answer": 0,
         "ko": "스파 매니저는 개점부터 폐점까지 모든 예약을 일정대로 진행하는 조직력으로 유명하다.",
-        "explain": "시술 예약을 시간대로 운영하는 능력을 뜻하는 “organizational skills”가 자연스러워 (A)다. (B) organize는 동사이고, (C) organization은 조직이나 운영을 뜻하는 명사이며, (D) organized는 정돈된 상태를 말해 기술의 종류를 나타내기 어렵다. on schedule은 예정대로라는 뜻이다."
+        "explain": "예약이 밀리지 않도록 업무를 체계적으로 조정하는 능력은 (A) organizational skills다. (B) organize는 동사, (C) organizer는 일을 조직하는 사람이나 정리 도구를 뜻한다. (D) organized는 사람이나 일이 체계적으로 정리된 상태를 나타낸다. on schedule은 예정대로라는 뜻이다."
       },
       {
         "id": "m-p5-61-25",
@@ -4175,7 +4175,7 @@
           "presenting"
         ],
         "answer": 1,
-        "ko": "호텔은 투숙객이 체크인할 때 유효한 신분증을 제시하도록 요구한다.",
+        "ko": "호텔은 투숙객이 체크인할 때 사진이 있는 유효한 신분증을 제시하도록 요구한다.",
         "explain": "“requires that guests ___”는 요구절이라 동사원형 (B) present가 온다. (A) presents는 단수 현재형이고, (C) be presented는 손님이 제시되는 수동태이며, (D) presenting만으로는 that절의 동사를 이룰 수 없다. valid photo ID는 유효한 사진 신분증이다."
       },
       {
@@ -4375,15 +4375,15 @@
         ],
         "paragraphs": [
           "The annual tourism rating takes place on March 18. Until then, two inspectors will check twelve rooms each morning. {1}",
-          "Those rooms are the oldest and most likely to show wear. Use the printed checklist for every room. Pay special attention to the {2} around the bathtub and the grout between the tiles.",
+          "Those rooms are the oldest and most likely to show wear. Use the printed checklist for every room. Look for gaps where water might seep through, especially in the {2} around the bathtub and in the grout between the tiles.",
           "The inspectors first noticed the loose towel bars in rooms 412 and 415 on February 24. By the time they returned last week, the maintenance team {3} them. Both rooms are ready for inspection now.",
           "{4} a room fails the checklist, photograph the problem and email the front desk before noon."
         ],
         "paragraphsKo": [
           "연례 관광 평가가 3월 18일에 열립니다. 그때까지 두 명의 점검 담당자가 매일 아침 객실 열두 개를 점검합니다. {1}",
-          "그 객실들은 가장 오래되어 마모가 드러날 가능성이 큽니다. 모든 객실에 인쇄된 점검표를 사용하십시오. 욕조 주변의 {2}와 타일 사이 줄눈을 특히 주의하십시오.",
+          "그 객실들은 가장 오래되어 마모가 드러날 가능성이 큽니다. 모든 객실에 인쇄된 점검표를 사용하십시오. 물이 스며들 수 있는 틈을 찾아보고 특히 욕조 주변의 {2}와 타일 사이 줄눈을 살펴보십시오.",
           "점검 담당자들은 2월 24일에 412호와 415호의 느슨한 수건 걸이를 처음 발견했습니다. 지난주 다시 방문했을 때, 정비팀은 이미 그것들을 {3}. 두 객실 모두 지금 점검할 준비가 되어 있습니다.",
-          "{4} 점검표에서 탈락한 객실이 있으면, 문제를 사진으로 찍어 정오 전에 프런트로 이메일을 보내십시오."
+          "{4} 점검 기준을 충족하지 못한 객실이 있으면, 문제를 사진으로 찍어 정오 전에 프런트로 보내십시오."
         ],
         "questions": [
           {
@@ -4423,7 +4423,7 @@
                 "침구"
               ]
             },
-            "explain": "욕조 둘레와 타일 사이 줄눈을 살피라고 하므로 빈칸은 욕조 가장자리를 막는 (B) sealant다. (A) shelving은 선반, (C) lighting은 조명, (D) bedding은 침구로 물이 스며들지 않는지 볼 욕조 이음부의 재료가 아니다. grout는 타일 사이를 채운 줄눈 재료다.",
+            "explain": "“gaps where water might seep through”를 찾으라는 지시다. 욕조 둘레에서 틈을 막는 재료는 (B) sealant다. (A) shelving은 선반, (C) lighting은 조명, (D) bedding은 침구로 물이 스며들지 않는지 볼 욕조 이음부의 재료가 아니다. grout는 타일 사이를 채운 줄눈 재료다.",
             "answer": 1
           },
           {
@@ -4431,19 +4431,19 @@
             "type": "tense",
             "choices": [
               "had replaced",
-              "replaced",
+              "will replace",
               "has replaced",
               "would replace"
             ],
             "ko": {
               "choices": [
                 "그전에 교체해 두었다",
-                "교체했다",
+                "교체할 것이다",
                 "교체했다(현재까지)",
                 "교체할 것이었다"
               ]
             },
-            "explain": "“By the time they returned last week” 전에 수건걸이 교체가 끝났으므로 (A) had replaced다. (B) replaced는 그 선행 관계를 뚜렷하게 표시하지 않고, (C) has replaced는 현재 기준, (D) would replace는 당시의 예정이나 예상이다. towel bar는 수건걸이다.",
+            "explain": "“By the time they returned last week” 전에 수건걸이 교체가 끝났으므로 (A) had replaced다. (B) will replace는 글을 쓰는 현재를 기준으로 아직 남은 일을 말하고, (C) has replaced는 현재 기준, (D) would replace는 당시의 예정이나 예상이다. towel bar는 수건걸이다.",
             "answer": 0
           },
           {
@@ -5435,7 +5435,7 @@
               {
                 "time": "9:09 A.M.",
                 "name": "Yenna Roth",
-                "t": "I'd rather move it. The conference is now 8-10 October, but I don't know the exact dates yet."
+                "t": "I'd rather move it. The conference is now 8-10 October, but I haven't decided which nights to book yet."
               },
               {
                 "time": "9:11 A.M.",
@@ -5481,7 +5481,7 @@
             "lines": [
               "오전 9시 5분, 예나 로스: 9월 3-5일 예약을 취소해야 합니다. 콘퍼런스가 10월로 옮겨졌습니다. 위약금이 얼마인지 알려 주시겠어요?",
               "오전 9시 7분, 데빈 콰를스: 예약을 확인했습니다. 유연 요금제 객실이라 지금 취소하면 비용이 없습니다. 취소할까요, 날짜를 옮길까요?",
-              "오전 9시 9분, 예나 로스: 옮기는 편이 좋겠습니다. 콘퍼런스가 10월 8-10일로 바뀌었는데 아직 정확한 날짜는 모릅니다.",
+              "오전 9시 9분, 예나 로스: 옮기는 편이 좋겠습니다. 콘퍼런스가 10월 8-10일로 바뀌었는데 아직 어느 날에 묵을지는 정하지 못했습니다.",
               "오전 9시 11분, 데빈 콰를스: 8월 20일까지 날짜를 정하시면 10월 숙박에 같은 요금을 유지해 드릴 수 있습니다. 그 이후에는 요금이 바뀔 수 있습니다.",
               "오전 9시 13분, 이오나 베크: 늦게 들어와 죄송합니다. 새 날짜가 연휴 주말에 걸리면 호텔은 1박이 아니라 2박을 요구합니다. 날짜가 정해지면 확인해 드리겠습니다.",
               "오전 9시 15분, 예나 로스: 콘퍼런스가 10일에 끝나므로 어차피 2박을 하게 됩니다.",
@@ -5679,7 +5679,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"For guests, the difference is that they no longer need to stop at reception before going up.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"With that signal, guests no longer need to reach for their phones at the door.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5688,7 +5688,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "다음 문장이 들어갈 가장 적절한 위치는 어디인가? “투숙객 입장에서 달라진 점은 올라가기 전에 더 이상 접수처에 들를 필요가 없다는 것이다.”",
+              "q": "다음 문장이 들어갈 가장 적절한 위치는 어디인가? “이 신호 덕분에 투숙객은 객실 문 앞에서 휴대전화를 꺼낼 필요가 없다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5696,7 +5696,7 @@
                 "[4]"
               ]
             },
-            "explain": "[1] 앞의 “a phone left in a pocket can open the door”(주머니 속 휴대전화로 문이 열린다)에서 안내 데스크에 들르지 않는 손님의 변화로 이어져 (A)다. (B)는 직원 업무량, (C)는 카드·배터리 문제가 이어지는 곳, (D)는 시설 확대 전망 뒤다. stop at reception은 프런트에 들르다라는 뜻이다."
+            "explain": "“a short-range wireless signal”과 주머니에 둔 휴대전화로 문이 열린다는 설명 직후인 (A)에 넣는다. With that signal은 바로 앞 무선 신호를 받는다. (B)는 직원의 카드 발급 업무, (C)는 카드가 필요한 손님, (D)는 적용 구역을 늘리는 계획 뒤여서 바로 앞에 신호를 설명하는 말이 없다. reach for는 손을 뻗어 꺼내려 하다라는 뜻이다."
           }
         ]
       },
@@ -5725,7 +5725,7 @@
             "body": [
               "앨더 핀치에는 옛 돛 제작 작업장 위로 객실 아홉 개가 있습니다. [1] 각 객실은 하구에서 볼 수 있는 새의 이름을 따서 지어졌고 텔레비전은 없습니다. 대신 투숙객은 레코드 플레이어와 지역 지도가 꽂힌 선반을 이용할 수 있습니다. 건물에는 엘리베이터가 없고 계단이 가파르므로 호텔은 계단 없이 이동해야 하는 투숙객은 받지 않습니다. [2]",
               "조식은 오전 8시 30분에 긴 테이블 하나에서 제공됩니다. 혼자 먹고 싶은 투숙객은 안뜰로 쟁반을 가져갈 수 있습니다. [3] 주방은 두 집 건너 빵집의 빵과 북쪽 도로의 농장에서 온 달걀을 사용합니다. 저녁 식사는 제공하지 않지만 호텔은 인근 식당 여섯 곳의 목록을 보관하고 있으며 전화로 예약을 도와줍니다.",
-              "앨더 핀치는 온라인 광고를 하지 않습니다. [4] 객실은 단골 투숙객에게 먼저 배정되고 남은 객실은 월간 편지에 소개됩니다. 명단에 들려면 연락처 페이지의 주소로 편지를 보내십시오. 호텔은 전화로 예약을 받지 않습니다.",
+              "앨더 핀치는 온라인 광고를 하지 않습니다. [4] 단골 투숙객에게 객실을 먼저 예약할 기회를 주고 남은 객실은 월간 편지에 소개됩니다. 명단에 들려면 연락처 페이지의 주소로 편지를 보내십시오. 호텔은 전화로 예약을 받지 않습니다.",
               "주차는 50미터 떨어진 공영 주차장을 이용할 수 있으며 호텔은 원가로 일일권을 판매합니다. 자전거는 안뜰에 둘 수 있지만 객실 안으로 가져가면 안 됩니다."
             ]
           }
@@ -5800,7 +5800,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That choice is deliberate: the owners prefer a full house of guests who know what to expect.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The owners prefer to fill the rooms through personal recommendations before turning to any wider promotion.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5809,7 +5809,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "다음 문장이 들어갈 가장 적절한 위치는 어디인가? “그 선택은 의도된 것이다. 주인들은 무엇을 기대해야 할지 아는 손님으로 가득 찬 집을 선호한다.”",
+              "q": "다음 문장이 들어갈 가장 적절한 위치는 어디인가? “주인들은 좀 더 널리 홍보하기 전에 지인의 추천으로 객실을 채우기를 선호한다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5817,7 +5817,7 @@
                 "[4]"
               ]
             },
-            "explain": "[4] 앞의 “does not advertise online”(온라인으로 광고하지 않는다)을 That choice가 받고, 뒤의 단골 우선 배정이 그 선택을 구체화해 (D)다. (A)는 건물 소개, (B)는 계단 이용 제한, (C)는 조식 자리 이야기다. full house는 객실이 다 찬 상태다."
+            "explain": "(D) 바로 앞의 “does not advertise online”은 광고를 하지 않는다는 방침이다. 삽입문은 입소문을 우선하는 이유를 설명하고 뒤의 “Rooms are released to returning guests first”는 단골에게 먼저 예약 기회를 주는 방식을 소개한다. (A)는 건물, (B)는 이동 조건, (C)는 조식 자리 설명 뒤여서 홍보 방침이 없다. personal recommendation은 지인의 추천이다."
           }
         ]
       },
@@ -5950,7 +5950,7 @@
                 "호텔 투숙객은 철도 요금을 할인받는다."
               ]
             },
-            "explain": "광고에는 (D)의 철도 요금 할인이 없다. (A)는 1층 도서실, (B)는 매시간 도는 공항 셔틀, (C)는 모든 객실 요금에 포함된 조식에 해당한다. every rate includes breakfast는 모든 요금에 조식이 포함된다는 뜻이다."
+            "explain": "철도 요금 할인인 (D)는 광고에 없다. 시설에는 “a library on the ground floor”가 있어 (A), “The airport shuttle runs every hour”가 있어 (B), “Every rate includes breakfast and Wi-Fi”가 있어 (C)는 확인된다. every rate는 모든 객실 요금이라는 뜻이다."
           },
           {
             "type": "inference",
@@ -6457,7 +6457,7 @@
             "title": "브래스웰 센터 — 객실과 예약 조건",
             "heading": [],
             "body": [
-              "브래스웰 센터는 중앙역에서 2분 거리의 복원된 인쇄 공장 건물에 있습니다. 회의, 교육, 전시를 위한 다섯 개의 공간이 있으며 모든 예약에는 전담 행사 코디네이터가 배정됩니다. 역 입구에서 모든 층까지 턱 없이 이동할 수 있고 엘리베이터는 1층과 2층을 연결합니다.",
+              "브래스웰 센터는 중앙역에서 2분 거리의 복원된 인쇄 공장 건물에 있습니다. 회의, 교육, 전시를 위한 다섯 개의 공간이 있으며 모든 예약에는 전담 행사 코디네이터가 배정됩니다. 역 입구에서 모든 층까지 턱 없이 이동할 수 있고 엘리베이터로 2층과 3층에 갈 수 있습니다.",
               "종일 예약에는 대표 공간 하나와 최대 두 개의 분과 공간이 포함됩니다. 공간 배정은 예약이 확정된 뒤 이루어지며 배치는 행사 48시간 전까지 바꿀 수 있습니다. 극장식, 회의식, 카바레식 배치가 가능하며 코디네이터가 각 세션에 가장 알맞은 배치를 조언합니다.",
               "대부분의 공간에 프로젝터와 스크린이 설치되어 있으며 어느 공간에 있는지는 평면도에 나와 있습니다. 기술자는 오전 8시부터 오후 5시까지 상주하며 그 외 시간의 지원은 시간당 45달러입니다. 손님은 자신의 노트북을 연결할 수 있지만 센터는 어댑터를 제공하지 않습니다.",
               "케이터링은 자체 음식만 제공할 수 있습니다. 단체가 120명 이하이면 점심은 오전 세션에 사용한 공간에서 제공됩니다. 더 큰 단체는 160명까지 둥근 테이블로 앉을 수 있는 아트리움에서 식사합니다. 점심 인원과 식이 요구 사항은 행사 10영업일 전까지 주방에 전달해야 합니다.",
@@ -6491,7 +6491,7 @@
               ],
               [
                 "메릭",
-                "2층",
+                "3층",
                 "90",
                 "30",
                 "있음",
@@ -6499,7 +6499,7 @@
               ],
               [
                 "탐신",
-                "2층",
+                "3층",
                 "40",
                 "18",
                 "있음",
@@ -6507,7 +6507,7 @@
               ],
               [
                 "그로브",
-                "1층",
+                "2층",
                 "70",
                 "26",
                 "없음",
@@ -6578,7 +6578,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "2층에서 자연 채광은 있지만 프로젝터가 없는 공간은 어디인가?",
+              "q": "3층에서 자연 채광은 있지만 프로젝터가 없는 공간은 어디인가?",
               "choices": [
                 "할든 홀",
                 "메릭",
@@ -6586,7 +6586,7 @@
                 "탐신"
               ]
             },
-            "explain": "층별 표의 Tamsin이 “Second”, “Daylight Yes”, “Projector No”를 모두 만족해 (D)다. (A) Halden Hall은 지상층, (B) Merrick은 2층에 자연광과 프로젝터가 모두 있고, (C) Grove는 1층에 프로젝터가 있다. daylight는 자연광이다."
+            "explain": "평면도에서 (D) Tamsin은 Floor가 “Second”인 탐신이다. Daylight 열에 “Yes”, Projector 열에 “No”가 적혀 있어 자연광이 들어오지만 프로젝터는 없다. (A) 할든 홀은 지상층이고, (B) 메릭은 탐신과 같은 층이지만 프로젝터가 있다. (C) 그로브는 한 층 아래이며 프로젝터가 있다. daylight는 자연광이다."
           },
           {
             "type": "inference",
@@ -6964,7 +6964,7 @@
           },
           {
             "type": "inference",
-            "q": "Which charge will be removed from the invoice?",
+            "q": "Which charge should be removed entirely from the invoice?",
             "choices": [
               "The room charge",
               "The late checkout",
@@ -6974,7 +6974,7 @@
             "answer": 3,
             "crossRef": true,
             "ko": {
-              "q": "청구서에서 삭제될 항목은 무엇인가?",
+              "q": "청구서에서 전액 삭제해야 할 비용은 무엇인가?",
               "choices": [
                 "객실 요금",
                 "늦은 체크아웃",
@@ -7188,7 +7188,7 @@
               "타너저 님께,",
               "시간을 내어 글을 남겨 주셔서 감사합니다. 객실이 깨끗하고 직원들이 친절했다고 하니 기쁘고, 특별한 날이 기대에 미치지 못해 죄송합니다.",
               "발코니 객실은 손님이 도착할 때 배정되며 미리 예약할 수 없습니다. 이는 예약 조건에 명시되어 있지만 웹사이트에 더 분명히 안내해야 한다는 점은 인정합니다. 객실 설명보다 배정 방침이 먼저 보이도록 예약 페이지도 다시 만들었습니다.",
-              "주차는 '다이렉트 앤 플렉서블' 요금에서만 무료입니다. 여행사를 통해 한 예약에는 1일 18달러의 주차비가 포함됩니다. 따라서 청구서의 주차 요금은 예약하신 요금의 조건을 따른 것입니다.",
+              "주차는 '다이렉트 앤 플렉서블' 요금에서만 무료입니다. 여행사를 통해 예약하면 주차비는 하루 18달러입니다. 따라서 청구서의 주차 요금은 예약하신 요금의 조건을 따른 것입니다.",
               "스팀룸은 예정된 정비로 11월 4일부터 7일까지 문을 닫았습니다. 그 기간에는 스파 입구에 안내문을 붙여 두었습니다. 페이스트리에 대한 의견은 주방에 전달했고 일요일 주문 수량을 검토하고 있습니다.",
               "감사의 뜻으로 다음 숙박 때 2인 조식을 무료로 제공해 드리고 싶습니다. 저에게 직접 연락해 주시면 준비하겠습니다.",
               "감사합니다.",
@@ -7290,7 +7290,7 @@
           },
           {
             "type": "inference",
-            "q": "Why was the guest charged for parking?",
+            "q": "Why was the guest's reservation ineligible for complimentary parking?",
             "choices": [
               "The guests kept a car for three nights.",
               "The reservation was made through a travel agency.",
@@ -7300,7 +7300,7 @@
             "answer": 1,
             "crossRef": true,
             "ko": {
-              "q": "손님에게 왜 주차비가 청구되었는가?",
+              "q": "이 손님의 예약에 무료 주차 혜택이 적용되지 않은 이유는 무엇인가?",
               "choices": [
                 "손님이 3박 동안 차를 두었다.",
                 "예약이 여행사를 통해 이루어졌다.",
