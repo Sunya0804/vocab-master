@@ -1,0 +1,182 @@
+[
+  {
+    "id": "m-p1-37-01",
+    "test": 37,
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "store",
+    "image": "images/mock/m1-37-1-v2.webp",
+    "alt": "여자가 앞면에 둥근 다이얼이 달린 금고 옆에 서 있다. 아래쪽 바닥에 종이 묶음이 놓여 있다.",
+    "choices": [
+      "She's hanging keys on a hook.",
+      "She's counting coins on the floor.",
+      "A woman is standing beside a safe.",
+      "She's standing in front of a mirror."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "여자가 열쇠를 고리에 거는 중이다.",
+        "여자가 바닥에서 동전을 세고 있다.",
+        "여자가 금고 옆에 서 있다.",
+        "여자가 거울 앞에 서 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "absent",
+      "absent"
+    ],
+    "explain": "(C) 'standing beside a safe'는 금고 옆에 서 있다는 뜻이다. 여자의 옆에는 두꺼운 문과 원형 다이얼이 있는 금고가 있다. (A)는 고리에 열쇠를 거는 사람이 없다, (B)는 바닥 물건은 종이 묶음이다, (D)는 옆 사각 물체는 거울이 아니라 다이얼이 달린 금고다."
+  },
+  {
+    "id": "m-p1-37-02",
+    "test": 37,
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "street",
+    "image": "images/mock/m1-37-2-v2.webp",
+    "alt": "남자가 유리문 옆에 서서 세로 손잡이에 손을 대고 있다.",
+    "choices": [
+      "He's riding a motorcycle down the street.",
+      "He's mailing a letter at a postbox.",
+      "He's sitting on a bench outside.",
+      "He's holding the handle of a glass door."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "남자가 길에서 오토바이를 타고 가고 있다.",
+        "남자가 우체통에 편지를 넣고 있다.",
+        "남자가 밖의 벤치에 앉아 있다.",
+        "남자가 유리문 손잡이를 잡고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "association",
+      "position"
+    ],
+    "explain": "(D) 'holding the handle of a glass door'는 유리문의 손잡이를 잡고 있다는 뜻이다. 남자가 문 앞에서 세로 손잡이에 손을 댔다. (A)는 길에서 오토바이를 타고 있지 않다, (B)는 벽에 달린 우편함에 편지를 넣지 않는다, (C)는 남자는 벤치에 앉지 않고 문 앞에 서 있다."
+  },
+  {
+    "id": "m-p1-37-03",
+    "test": 37,
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "transport",
+    "image": "images/mock/m1-37-3-v2.webp",
+    "alt": "남자가 탁자 뒤에 서서 종이 묶음을 두 손으로 펼쳐 들고 내려다본다. 탁자에는 스탠드와 종이가 놓여 있다.",
+    "choices": [
+      "He's reading through some documents.",
+      "He's staring out the window.",
+      "He's putting a bag on the overhead rack.",
+      "The seat across from him is occupied."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "남자가 서류를 넘겨 읽고 있다.",
+        "남자가 창밖을 내다보고 있다.",
+        "남자가 머리 위 선반에 가방을 올리고 있다.",
+        "남자 맞은편 좌석에 사람이 앉아 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "position"
+    ],
+    "explain": "(A) 'reading through some documents'는 서류를 들고 살펴본다는 뜻이다. 남자가 두 손으로 펼친 종이 쪽으로 시선을 내리고 있다. (B)는 창밖을 향하고 있지 않다, (C)는 높은 선반에 가방을 올리지 않는다, (D)는 맞은편에 앉은 사람이 없다."
+  },
+  {
+    "id": "m-p1-37-04",
+    "test": 37,
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "office",
+    "image": "images/mock/m1-37-4-v2.webp",
+    "alt": "남자와 여자가 탁자 뒤에 나란히 서 있다. 남자가 펼친 한 장의 서류를 여자 쪽으로 내밀고 있다.",
+    "choices": [
+      "They're shaking hands across the desk.",
+      "The man is holding out a document to the woman.",
+      "Both of them are standing by the window.",
+      "The woman is typing on a computer."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "두 사람이 책상을 사이에 두고 악수하고 있다.",
+        "남자가 여자 쪽으로 서류를 내밀고 있다.",
+        "두 사람 모두 창가에 서 있다.",
+        "여자가 컴퓨터로 타자를 치고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "position",
+      "absent"
+    ],
+    "explain": "(B) 'holding out a document'는 서류를 상대 쪽으로 내밀고 있다는 뜻이다. 남자의 손 아래 문서가 여자 쪽에 향해 있다. (A)는 두 사람의 손이 서로 맞닿지 않는다, (C)는 두 사람 앞에는 창문이 아니라 탁자가 있다, (D)는 여자는 컴퓨터에 손을 올리지 않는다."
+  },
+  {
+    "id": "m-p1-37-05",
+    "test": 37,
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "outdoor-work",
+    "image": "images/mock/m1-37-5-v2.webp",
+    "alt": "남자와 여자가 낮은 금속 난간 옆에 서 있다.",
+    "choices": [
+      "They're painting the side of a building.",
+      "A ladder is leaning against the building.",
+      "Two people are standing beside a low railing.",
+      "They're carrying a toolbox together."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "두 사람이 건물 옆면에 페인트를 칠하고 있다.",
+        "건물에 사다리가 기대어 있다.",
+        "두 사람이 낮은 난간 옆에 서 있다.",
+        "두 사람이 함께 공구함을 들고 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "absent",
+      "action"
+    ],
+    "explain": "(C) 'beside a low railing'는 낮은 난간 옆이라는 뜻이다. 사람 두 명의 뒤로 허리 높이 금속 난간이 가로로 지나간다. (A)는 건물 벽에 페인트를 바르지 않는다, (B)는 건물에 기댄 사다리가 없으며 난간이 보인다, (D)는 둘이 함께 나르는 공구함이 없다."
+  },
+  {
+    "id": "m-p1-37-06",
+    "test": 37,
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "warehouse",
+    "image": "images/mock/m1-37-6-v2.webp",
+    "alt": "빈 선반 두 개 사이에 짐을 싣지 않은 손수레 한 대가 서 있다. 오른쪽 선반 뒤로 서랍장이 보인다.",
+    "choices": [
+      "The shelves are filled with cartons of produce.",
+      "A hand truck is standing empty in the aisle.",
+      "Some boxes are being carried down the aisle.",
+      "Every shelf is completely full."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "선반이 농산물 상자로 가득 차 있다.",
+        "통로에 빈 손수레가 서 있다.",
+        "상자 몇 개가 통로로 운반되고 있다.",
+        "모든 선반이 완전히 가득 차 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "being",
+      "position"
+    ],
+    "explain": "(B) 'a hand truck is standing empty'는 짐이 실리지 않은 손수레가 서 있다는 뜻이다. 바퀴 달린 손수레의 받침판에 물건이 없다. (A)는 선반에 농산물 상자가 보이지 않는다, (C)는 상자를 들고 지나가는 사람이 없다, (D)는 선반의 여러 칸이 비어 있다."
+  }
+]
