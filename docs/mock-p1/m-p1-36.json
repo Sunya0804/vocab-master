@@ -1,0 +1,182 @@
+[
+  {
+    "id": "m-p1-36-01",
+    "test": 36,
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "office",
+    "image": "images/mock/m1-36-1-v2.webp",
+    "alt": "한 묶음의 종이가 카운터 위에 쌓여 있고, 카운터 뒤 여자가 다른 종이 묶음을 한 손에 들고 있다.",
+    "choices": [
+      "She's slipping on a pair of gloves.",
+      "A woman is holding a bundle of papers behind a counter.",
+      "She's printing a receipt for a customer.",
+      "She's locking a safe behind her."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "여자가 장갑을 끼는 중이다.",
+        "여자가 카운터 뒤에서 종이 묶음을 들고 있다.",
+        "여자가 고객을 위해 영수증을 출력하고 있다.",
+        "여자가 뒤쪽 금고를 잠그고 있다."
+      ]
+    },
+    "trap": [
+      "wearing",
+      "association",
+      "action"
+    ],
+    "explain": "(B) 'a bundle of papers'는 모아 놓은 종이 묶음이다. 여자의 손에는 묶음 하나가 있고 다른 묶음은 상판 위에 놓였다. (A)는 여자가 장갑을 끼고 있지 않다, (C)는 영수증을 받는 손님이 없다, (D)는 여자 뒤에 잠그는 금고가 없다."
+  },
+  {
+    "id": "m-p1-36-02",
+    "test": 36,
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "home",
+    "image": "images/mock/m1-36-2-v2.webp",
+    "alt": "남자가 탁자 위에 세워진 나무 판 뒤에 서 있다. 탁자 오른쪽 바닥에 상자가 보인다.",
+    "choices": [
+      "A man is standing behind a panel on a table.",
+      "He's painting a wooden shelf.",
+      "He's carrying a box out of the room.",
+      "He's wearing work gloves."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "남자가 탁자 위에 놓인 판 뒤에 서 있다.",
+        "남자가 나무 선반에 페인트를 칠하고 있다.",
+        "남자가 상자를 들고 방 밖으로 나가고 있다.",
+        "남자가 작업 장갑을 끼고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "wearing"
+    ],
+    "explain": "(A) 'behind a panel on a table'는 탁자 위에 세운 판 뒤라는 뜻이다. 판이 남자의 몸 앞을 가리고 있다. (B)는 남자가 붓으로 선반을 칠하고 있지 않다, (C)는 오른쪽 상자는 바닥에 놓여 있다, (D)는 남자가 장갑을 쓰고 있지 않다."
+  },
+  {
+    "id": "m-p1-36-03",
+    "test": 36,
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "office",
+    "image": "images/mock/m1-36-3-v2.webp",
+    "alt": "격자형 안내표가 실내 벽에 걸려 있고 아래 왼쪽에는 빈 벤치, 오른쪽에는 서랍장이 놓여 있다.",
+    "choices": [
+      "The woman is writing on a whiteboard.",
+      "All of the attendees are standing.",
+      "A chart has been hung on the wall.",
+      "A laptop is being opened on the table."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "여자가 화이트보드에 글을 쓰고 있다.",
+        "참석자들이 모두 서 있다.",
+        "벽에 도표가 걸려 있다.",
+        "탁자 위에서 노트북이 열리고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "position",
+      "being"
+    ],
+    "explain": "(C) 'a chart has been hung on the wall'는 표가 벽에 걸려 있다는 뜻이다. 벤치와 서랍장 위에 칸이 그려진 표가 벽에 붙어 있다. (A)는 표에 글을 쓰는 여자가 없다, (B)는 서 있는 참석자가 없다, (D)는 탁자에서 펼치는 노트북이 없다."
+  },
+  {
+    "id": "m-p1-36-04",
+    "test": 36,
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "restaurant",
+    "image": "images/mock/m1-36-4-v2.webp",
+    "alt": "두 사람이 탁자 뒤에 나란히 서 있고 왼쪽 남자가 상판의 서류철 쪽에 손을 내밀고 있다.",
+    "choices": [
+      "They're ordering food from a waiter.",
+      "The man is paying the bill.",
+      "Both of them are wearing aprons.",
+      "The man is reaching toward a folder on the table."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "두 사람이 종업원에게 음식을 주문하고 있다.",
+        "남자가 계산서를 지불하고 있다.",
+        "두 사람 모두 앞치마를 두르고 있다.",
+        "남자가 탁자 위 서류철 쪽으로 손을 뻗고 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "action",
+      "wearing"
+    ],
+    "explain": "(D) 'reaching toward a folder'는 서류철 쪽으로 손을 뻗고 있다는 뜻이다. 남자가 내민 손의 앞쪽 탁자에 서류철이 놓여 있다. (A)는 주문을 받는 종업원이 없다, (B)는 남자의 손에 지폐나 카드가 없다, (C)는 두 사람 모두 앞치마를 입고 있지 않다."
+  },
+  {
+    "id": "m-p1-36-05",
+    "test": 36,
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "office",
+    "image": "images/mock/m1-36-5-v2.webp",
+    "alt": "탁자 위 오른쪽에 작은 지폐 계수기가 있다. 왼쪽의 얕은 받침에 띠로 묶은 지폐 두 묶음이 놓여 있다.",
+    "choices": [
+      "A counting machine is being repaired.",
+      "Some bills are stacked beside a machine.",
+      "The chair has been pushed under the desk.",
+      "A basket is filled with coins."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "계수기가 수리되고 있다.",
+        "지폐가 기계 옆에 쌓여 있다.",
+        "의자가 책상 밑으로 밀어 넣어져 있다.",
+        "바구니가 동전으로 가득 차 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "absent"
+    ],
+    "explain": "(B) 'stacked beside a machine'는 기계 옆에 포개어 놓였다는 뜻이다. 탁자 위 기기 왼쪽에 얇은 지폐 묶음 두 개가 있다. (A)는 기기를 고치는 사람이나 공구가 없다, (C)는 탁자 아래 의자가 없다, (D)는 얕은 받침에 동전이 가득하지 않다."
+  },
+  {
+    "id": "m-p1-36-06",
+    "test": 36,
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "lab",
+    "image": "images/mock/m1-36-6-v2.webp",
+    "alt": "스탠드에 달린 원형 확대경 아래에 서류 한 장이 있고, 다른 서류는 그 오른쪽에 있다. 오른쪽 끝에 스탠드 조명이 서 있다.",
+    "choices": [
+      "A magnifier is positioned above a document.",
+      "Some documents are being signed.",
+      "The desk lamp is lying on its side.",
+      "Some test tubes have been left in a rack."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "확대경이 서류 한 장 위에 있다.",
+        "서류 몇 장에 서명이 되고 있다.",
+        "책상 조명이 옆으로 쓰러져 있다.",
+        "시험관 몇 개가 거치대에 꽂혀 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "position"
+    ],
+    "explain": "(A) 'a magnifier is positioned above'는 확대경이 무엇보다 높은 위치에 놓였다는 뜻이다. 왼쪽 서류 바로 위에 스탠드의 원형 렌즈가 있다. (B)는 펜으로 서명하는 사람이 없다, (C)는 책상 조명은 쓰러지지 않고 서 있다, (D)는 시험관 거치대가 없다."
+  }
+]
