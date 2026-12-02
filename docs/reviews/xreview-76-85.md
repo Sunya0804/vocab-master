@@ -10,7 +10,8 @@
 | 81 | 2 | 198 | 0 | 200 |
 | 82 | 2 | 197 | 1 | 200 |
 | 83 | 2 | 198 | 0 | 200 |
-| **합계** | 17 | 1578 | 5 | 1600 |
+| 84 | 2 | 196 | 2 | 200 |
+| **합계** | 19 | 1774 | 7 | 1800 |
 
 중첩 문항은 화면에서 세트 안에 표시되는 순번을 ID 뒤에 붙였다.
 
@@ -1616,3 +1617,203 @@
 | m-p7-83-15 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `equipment chest`을 확인했다. |
 | m-p7-83-15 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `leave the existing mileage alone`을 확인했다. |
 | m-p7-83-15 문항 5 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `put slips into a binder`을 확인했다. |
+| m-p1-84-01 | high | 정답 기호와 핵심 표현 항목이 빠졌다. | (B)와 핵심 표현 `knob of a drawer`을 확인했다. |
+| m-p1-84-02 | high | 정답 기호와 핵심 표현 항목이 빠졌다. | (D)와 핵심 표현 `pour liquid into a basin`을 확인했다. |
+| m-p1-84-03 | high | 정답 기호와 핵심 표현 항목이 빠졌다. | (A)와 핵심 표현 `hold fabric against a board`을 확인했다. |
+| m-p1-84-04 | high | 정답 기호와 핵심 표현 항목이 빠졌다. | (A)와 핵심 표현 `reach under a planter`을 확인했다. |
+| m-p1-84-05 | high | 정답 기호와 핵심 표현 항목이 빠졌다. | (B)와 핵심 표현 `on the floor below a seat`을 확인했다. |
+| m-p1-84-06 | high | 정답 기호와 핵심 표현 항목이 빠졌다. | (C)와 핵심 표현 `lie on a chest`을 확인했다. |
+| m-p2-84-01 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `by the rear stairs`을 확인했다. |
+| m-p2-84-02 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `initials on the inspection sheet`을 확인했다. |
+| m-p2-84-03 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `on the night shift`을 확인했다. |
+| m-p2-84-04 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `carry the lectern out`을 확인했다. |
+| m-p2-84-05 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `a few minutes before eleven`을 확인했다. |
+| m-p2-84-06 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `ink cartridge`을 확인했다. |
+| m-p2-84-07 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `close early`을 확인했다. |
+| m-p2-84-08 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `a little more than half a meter`을 확인했다. |
+| m-p2-84-09 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `keep coming loose`을 확인했다. |
+| m-p2-84-10 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `pave the lane`을 확인했다. |
+| m-p2-84-11 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `finish with the rack`을 확인했다. |
+| m-p2-84-12 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `signed meal order`을 확인했다. |
+| m-p2-84-13 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `deliver the equipment`을 확인했다. |
+| m-p2-84-14 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `all along the back wall`을 확인했다. |
+| m-p2-84-15 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `tall vases`을 확인했다. |
+| m-p2-84-16 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `narrower pad`을 확인했다. |
+| m-p2-84-17 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `still have both rooms reserved`을 확인했다. |
+| m-p2-84-18 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `save as a table`을 확인했다. |
+| m-p2-84-19 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `tie the boxes to a cart`을 확인했다. |
+| m-p2-84-20 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `as soon as it gets here`을 확인했다. |
+| m-p2-84-21 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `drawer by the sink`을 확인했다. |
+| m-p2-84-22 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `service charge`을 확인했다. |
+| m-p2-84-23 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `lend boards for painting`을 확인했다. |
+| m-p2-84-24 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `a wider surface`을 확인했다. |
+| m-p2-84-25 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `the pocket inside the room folder`을 확인했다. |
+| m-p3-84-01 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `catch on the door hinges`을 확인했다. |
+| m-p3-84-01 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `hang off the end`을 확인했다. |
+| m-p3-84-01 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `an empty carton`을 확인했다. |
+| m-p3-84-02 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `a clicking sound`을 확인했다. |
+| m-p3-84-02 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `take it out of the charger`을 확인했다. |
+| m-p3-84-02 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `handset from the training room`을 확인했다. |
+| m-p3-84-03 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `for bus passengers`을 확인했다. |
+| m-p3-84-03 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `a firm surface`을 확인했다. |
+| m-p3-84-03 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `the top drawer`을 확인했다. |
+| m-p3-84-04 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `catch under the roller`을 확인했다. |
+| m-p3-84-04 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `inside the lid of the storage box`을 확인했다. |
+| m-p3-84-04 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `leave the setting as it is`을 확인했다. |
+| m-p3-84-05 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `hold cups for the orchard group`을 확인했다. |
+| m-p3-84-05 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `leave the handles bare`을 확인했다. |
+| m-p3-84-05 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `the small tin by the kitchen door`을 확인했다. |
+| m-p3-84-06 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `now that the windows have been repaired`을 확인했다. |
+| m-p3-84-06 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `wheelchair demonstration`을 확인했다. |
+| m-p3-84-06 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `leave it on the bench`을 확인했다. |
+| m-p3-84-07 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `leave a shadow across the table`을 확인했다. |
+| m-p3-84-07 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `rotate in both directions`을 확인했다. |
+| m-p3-84-07 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `long lead`을 확인했다. |
+| m-p3-84-08 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `the same training provider`을 확인했다. |
+| m-p3-84-08 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `put the exercise title on the card`을 확인했다. |
+| m-p3-84-08 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `before you print the whole set`을 확인했다. |
+| m-p3-84-09 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `much sharper`을 확인했다. |
+| m-p3-84-09 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `handwritten dates near the corners`을 확인했다. |
+| m-p3-84-09 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `measure the shelf`을 확인했다. |
+| m-p3-84-10 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `rainproof tray`을 확인했다. |
+| m-p3-84-10 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `a pale ring`을 확인했다. |
+| m-p3-84-10 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `photograph the tray against the dark wall`을 확인했다. |
+| m-p3-84-11 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `load at the lookout`을 확인했다. |
+| m-p3-84-11 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `bring a wide step`을 확인했다. |
+| m-p3-84-11 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `a note for the guide`을 확인했다. |
+| m-p3-84-12 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `stand without screws`을 확인했다. |
+| m-p3-84-12 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `the wall has just been repainted`을 확인했다. |
+| m-p3-84-12 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `put the samples into a separate bag`을 확인했다. |
+| m-p3-84-13 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `free through six thirty`을 확인했다. |
+| m-p3-84-13 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `by the round lamp`을 확인했다. |
+| m-p3-84-13 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `the narrow ledge beneath it`을 확인했다. |
+| m-p4-84-01 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `under the narrow shelter beside the dock`을 확인했다. |
+| m-p4-84-01 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `leave a long box on the low platform`을 확인했다. |
+| m-p4-84-01 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `cover your return ride`을 확인했다. |
+| m-p4-84-02 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `the handle repair has been completed`을 확인했다. |
+| m-p4-84-02 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `the original tag`을 확인했다. |
+| m-p4-84-02 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `if it has fallen off`을 확인했다. |
+| m-p4-84-03 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `rolls of tickets`을 확인했다. |
+| m-p4-84-03 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `stand behind the rope`을 확인했다. |
+| m-p4-84-03 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `pick up a printed plan`을 확인했다. |
+| m-p4-84-04 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `take down the safety fence`을 확인했다. |
+| m-p4-84-04 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `wait behind the clock tower`을 확인했다. |
+| m-p4-84-04 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `buy your ticket from the driver`을 확인했다. |
+| m-p4-84-05 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `try a small press`을 확인했다. |
+| m-p4-84-05 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `supply practice paper`을 확인했다. |
+| m-p4-84-05 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `no later than nine`을 확인했다. |
+| m-p4-84-06 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `still working`을 확인했다. |
+| m-p4-84-06 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `pause the explanation`을 확인했다. |
+| m-p4-84-06 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `original repair notes`을 확인했다. |
+| m-p4-84-07 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `be mixed in with the blank forms`을 확인했다. |
+| m-p4-84-07 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `a box of its own`을 확인했다. |
+| m-p4-84-07 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `bring the extra passes directly to me`을 확인했다. |
+| m-p4-84-08 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `secure the folded legs`을 확인했다. |
+| m-p4-84-08 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `outer pocket`을 확인했다. |
+| m-p4-84-08 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `wait by the entrance`을 확인했다. |
+| m-p4-84-09 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `one unopened packet`을 확인했다. |
+| m-p4-84-09 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `sign the issue sheet`을 확인했다. |
+| m-p4-84-09 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `once the first team arrives`을 확인했다. |
+| m-p4-84-10 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `get back before eleven`을 확인했다. |
+| m-p4-84-10 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `the taxi is due`을 확인했다. |
+| m-p4-84-10 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `the guide's yellow vest`을 확인했다. |
+| m-p5-84-01 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `extend its opening hours`을 확인했다. |
+| m-p5-84-02 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `between the fire door and the window`을 확인했다. |
+| m-p5-84-03 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `be visible under the lamp`을 확인했다. |
+| m-p5-84-04 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `be stored in a drawer`을 확인했다. |
+| m-p5-84-05 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `mend the torn edge`을 확인했다. |
+| m-p5-84-06 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `meals that need new labels`을 확인했다. |
+| m-p5-84-07 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `the guide's recommendation`을 확인했다. |
+| m-p5-84-08 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `describe their own experiences`을 확인했다. |
+| m-p5-84-09 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `prevent carts from rolling`을 확인했다. |
+| m-p5-84-10 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `once the visitors have left`을 확인했다. |
+| m-p5-84-11 | high | 중복 예약을 막으라는 지시에서 어떤 예약의 코드인지 분명하지 않다. | 이미 같은 예약이 있는 경우 나중 예약을 취소하도록 지문과 번역을 다듬었다. (A)와 핵심 표현 `cancel the newer booking`을 확인했다. |
+| m-p5-84-12 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `send instructions electronically`을 확인했다. |
+| m-p5-84-13 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `had removed the faulty sign`을 확인했다. |
+| m-p5-84-14 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `twice as much as`을 확인했다. |
+| m-p5-84-15 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `protect the engraving from scratches`을 확인했다. |
+| m-p5-84-16 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `unless the weather changes`을 확인했다. |
+| m-p5-84-17 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `additional space for notes`을 확인했다. |
+| m-p5-84-18 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `the supply runs out`을 확인했다. |
+| m-p5-84-19 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `reserve enough dry trays`을 확인했다. |
+| m-p5-84-20 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `the designer to whom the plan was sent`을 확인했다. |
+| m-p5-84-21 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `improve the safety of the steps`을 확인했다. |
+| m-p5-84-22 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `which one will fit best`을 확인했다. |
+| m-p5-84-23 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `while the digital copy is being checked`을 확인했다. |
+| m-p5-84-24 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `combine two orders into one package`을 확인했다. |
+| m-p5-84-25 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `flexible cloth`을 확인했다. |
+| m-p5-84-26 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `discard the bent screws`을 확인했다. |
+| m-p5-84-27 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `since the screen failed`을 확인했다. |
+| m-p5-84-28 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `clear the passage`을 확인했다. |
+| m-p5-84-29 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `written authorization`을 확인했다. |
+| m-p5-84-30 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `would have printed the correct passes`을 확인했다. |
+| m-p6-84-01 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `keep each board steady`을 확인했다. |
+| m-p6-84-01 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `low drying shelf`을 확인했다. |
+| m-p6-84-01 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `until then`을 확인했다. |
+| m-p6-84-01 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `attach the clips to the boards`을 확인했다. |
+| m-p6-84-02 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `place one clip beside each drink order`을 확인했다. |
+| m-p6-84-02 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `the customer's first name`을 확인했다. |
+| m-p6-84-02 문항 3 | critical | (D) against로도 여분 집게를 카운터에 기대어 둘 수 있다. | 카운터 아래 붙박이 서랍에 보관하도록 위치를 구체화했다. (C)와 핵심 표현 `the built-in drawer under the counter`을 확인했다. |
+| m-p6-84-02 문항 4 | medium | 명사 note를 수식하는 형용사 보기들이 한국어에서 부사로 바뀌었다. | 지문과 보기에서 메모를 꾸미는 관형형을 살렸다. (D)와 핵심 표현 `a brief note about the fault`을 확인했다. |
+| m-p6-84-03 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `the bus engine remained on`을 확인했다. |
+| m-p6-84-03 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `the sheltered lane behind the inn`을 확인했다. |
+| m-p6-84-03 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `clearly visible`을 확인했다. |
+| m-p6-84-03 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `collect comments`을 확인했다. |
+| m-p6-84-04 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `an opaque box`을 확인했다. |
+| m-p6-84-04 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `the shallow tray for clips`을 확인했다. |
+| m-p6-84-04 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `mix the items with unopened packs`을 확인했다. |
+| m-p6-84-04 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `before the first class arrives`을 확인했다. |
+| m-p7-84-01 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `ask for the long cloths`을 확인했다. |
+| m-p7-84-01 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `the small café tables`을 확인했다. |
+| m-p7-84-02 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `a sign with a picture of a cart`을 확인했다. |
+| m-p7-84-02 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `log the cart number`을 확인했다. |
+| m-p7-84-03 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `choose the colors`을 확인했다. |
+| m-p7-84-03 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `at least a day ahead`을 확인했다. |
+| m-p7-84-04 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `leave the last row for guests with wide bags`을 확인했다. |
+| m-p7-84-04 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `check boarding slips`을 확인했다. |
+| m-p7-84-05 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `take in fresh vegetables`을 확인했다. |
+| m-p7-84-05 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `a separate table for demonstrations`을 확인했다. |
+| m-p7-84-05 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `offer the space to local groups`을 확인했다. |
+| m-p7-84-06 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `when the glass needs to be replaced`을 확인했다. |
+| m-p7-84-06 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `the tall drawer near the loading gate`을 확인했다. |
+| m-p7-84-06 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `outlying shelters`을 확인했다. |
+| m-p7-84-07 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `for up to eight people`을 확인했다. |
+| m-p7-84-07 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `lock the legs open`을 확인했다. |
+| m-p7-84-07 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `copy a sketch onto paper`을 확인했다. |
+| m-p7-84-08 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `service roads`을 확인했다. |
+| m-p7-84-08 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `remain clear`을 확인했다. |
+| m-p7-84-08 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `get a board from the welcome desk`을 확인했다. |
+| m-p7-84-08 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `when the hangar can be opened`을 확인했다. |
+| m-p7-84-09 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `come back wet`을 확인했다. |
+| m-p7-84-09 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `transfer the questions to a notebook`을 확인했다. |
+| m-p7-84-09 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `a space for notes`을 확인했다. |
+| m-p7-84-09 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `the notebook in the reception office`을 확인했다. |
+| m-p7-84-10 문항 1 | high | 해설이 대체 덮개가 젖은 원인을 지문에 없는 비로 단정한다. | 경로가 늦어진 이유와 뒷문이 열려 덮개가 젖은 일을 구분했다. (D)와 핵심 표현 `demonstrate how the wooden handle moves`을 확인했다. |
+| m-p7-84-10 문항 2 | medium | 시간을 기록한다는 뜻으로 keep the time spent는 어색하다. | 본문에서 track the time spent로 고쳤다. (B)와 핵심 표현 `track the time spent`을 확인했다. |
+| m-p7-84-10 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `the clean cover from the side office`을 확인했다. |
+| m-p7-84-10 문항 4 | critical | 기존 Until it arrives는 금요일 문장이 뒤의 [4]에 있어도 통한다. | Until then으로 바꿔 바로 앞에 금요일이라는 시점이 필요하도록 했다. (C)와 핵심 표현 `until then`을 확인했다. |
+| m-p7-84-11 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `the event printed first on the group itinerary`을 확인했다. |
+| m-p7-84-11 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `write the reduction underneath`을 확인했다. |
+| m-p7-84-11 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `one extra bath towel`을 확인했다. |
+| m-p7-84-11 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `purchase tickets at the college desk`을 확인했다. |
+| m-p7-84-11 문항 5 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `next to the room folder`을 확인했다. |
+| m-p7-84-12 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `visible damage`을 확인했다. |
+| m-p7-84-12 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `a note confirming receipt of a damaged item`을 확인했다. |
+| m-p7-84-12 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `beside the guest register`을 확인했다. |
+| m-p7-84-12 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `five minutes after four`을 확인했다. |
+| m-p7-84-12 문항 5 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `a wide white stripe`을 확인했다. |
+| m-p7-84-13 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `station handling fee`을 확인했다. |
+| m-p7-84-13 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `damaged clasp`을 확인했다. |
+| m-p7-84-13 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `still in my sister's bag`을 확인했다. |
+| m-p7-84-13 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `loan reference`을 확인했다. |
+| m-p7-84-13 문항 5 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `the clerk at the side window`을 확인했다. |
+| m-p7-84-14 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `uneven paving`을 확인했다. |
+| m-p7-84-14 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `a dark line across the outer edge`을 확인했다. |
+| m-p7-84-14 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `a paved shortcut`을 확인했다. |
+| m-p7-84-14 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `be shaded by the side panel`을 확인했다. |
+| m-p7-84-14 문항 5 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (C)와 핵심 표현 `have the serial number entered`을 확인했다. |
+| m-p7-84-15 문항 1 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `the wide canopy with the fixed stem`을 확인했다. |
+| m-p7-84-15 문항 2 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (A)와 핵심 표현 `a yellow transfer note`을 확인했다. |
+| m-p7-84-15 문항 3 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `use a mat before moving the holders`을 확인했다. |
+| m-p7-84-15 문항 4 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (B)와 핵심 표현 `beneath the gray bench`을 확인했다. |
+| m-p7-84-15 문항 5 | high | 핵심 표현을 별도 항목으로 확인하기 어렵다. | (D)와 핵심 표현 `after its order was canceled`을 확인했다. |
