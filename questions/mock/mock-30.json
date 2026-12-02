@@ -3727,16 +3727,16 @@
         "test": 30,
         "type": "verb",
         "difficulty": 3,
-        "q": "The technicians ------- the equipment for two hours when the power suddenly failed.",
+        "q": "The technicians ------- the equipment for two hours when a sudden power failure cut the test short.",
         "choices": [
-          "tested",
+          "testing",
           "have tested",
           "were tested",
           "had been testing"
         ],
         "answer": 3,
-        "ko": "전원이 갑자기 나갔을 때, 기사들은 두 시간째 장비를 시험하고 있던 중이었다.",
-        "explain": "(D) 정전이 되기 전부터 장비 시험이 두 시간 동안 이어졌으므로 had been testing을 씁니다. (A) tested는 과거 시험을 완료된 사건으로 진술하고, (B) have tested는 현재를 기준으로 시험을 말합니다. (C) were tested를 넣으면 기사들이 시험을 받는 수동형이 되어 목적어 the equipment와 연결되지 않습니다. power failed는 ‘정전이 났다’입니다."
+        "ko": "갑작스러운 정전으로 시험이 중단됐을 때, 기사들은 두 시간째 장비를 시험하고 있었다.",
+        "explain": "“a sudden power failure cut the test short”는 정전 당시 시험이 이미 진행 중이었음을 뜻한다. 그 시점까지 두 시간 동안 계속된 작업이므로 (D) had been testing이 맞다. (A) testing은 분사라 단독으로 주어의 유한 서술어가 되지 않는다. (B) have tested는 현재까지를 기준으로 삼으므로 정전이 난 과거보다 앞선 진행을 설명하지 못한다. (C) were tested는 기사들이 시험을 받는 수동형이라 장비를 목적어로 받을 수 없다."
       },
       {
         "id": "m-p5-30-05",
@@ -4303,20 +4303,20 @@
           {
             "type": "tense",
             "choices": [
-              "called",
+              "calling",
               "call",
               "will call",
               "have called"
             ],
             "ko": {
               "choices": [
-                "전화했다",
+                "전화하는 중",
                 "전화한다",
                 "전화할 것이다",
                 "전화해 왔다"
               ]
             },
-            "explain": "(D) 9월 22일 공지 뒤 지금까지 300명 넘게 전화했으므로 have called가 맞습니다. (A)는 한때 끝난 과거, (B)는 일반 현재, (C)는 앞으로의 전화입니다. eligibility는 ‘이용 자격’입니다.",
+            "explain": "“Since the campaign was announced on September 22”부터 현재까지 300명 넘게 전화했다는 누적 수치이므로 (D) have called가 맞다. (A) calling은 분사라 조동사 없이 주민들의 행동을 서술할 수 없다. (B) call은 주로 일반적 행동이나 반복을 표현한다. (C) will call은 미래의 전화여서 이미 확인한 집계에 맞지 않는다.",
             "blank": 2,
             "answer": 3
           },
@@ -4375,7 +4375,7 @@
         ],
         "paragraphs": [
           "Esterlyn Technical School has offered a daytime welding course for twenty years. Working adults in Esterlyn could rarely attend it, so the school now {1} a second section in the evening. The evening group meets twice a week from 6 to 9 P.M., and most students are employees of local manufacturers.",
-          "Since the evening section began, it {2} the workshop with the daytime class, so equipment must be cleaned between sessions. That arrangement has caused a few delays, but neither group has lost a full lesson.",
+          "Ever since the evening section began, it {2} the workshop with the daytime class, so equipment must be cleaned between sessions. That arrangement has caused a few delays, but neither group has lost a full lesson.",
           "The first term ended with a strong completion rate. {3} The second term, which began in January, has 22 students on a waiting list. {4}, the school has begun looking for a second instructor."
         ],
         "paragraphsKo": [
@@ -4409,18 +4409,18 @@
             "choices": [
               "will share",
               "has shared",
-              "shared",
+              "sharing",
               "share"
             ],
             "ko": {
               "choices": [
                 "함께 쓸 것이다",
                 "함께 써 왔다",
-                "함께 썼다",
+                "함께 쓰는 중",
                 "함께 쓴다"
               ]
             },
-            "explain": "(B) 저녁반은 개설 시점부터 지금까지 주간반과 작업장을 함께 써 왔으므로 has shared가 맞습니다. (A) will share는 미래 일을 뜻하고, (C) shared는 완료된 과거 일을 말합니다. (D) share를 현재형으로 쓰려면 복수 주어가 필요하므로 단수 it에는 맞지 않습니다. between sessions는 ‘수업 사이에’입니다.",
+            "explain": "“Ever since the evening section began” 이후 지금도 두 반이 실습실을 나눠 쓰고 수업 사이에 장비를 청소한다. 따라서 시작과 현재를 잇는 (B) has shared가 맞다. (A) will share는 미래의 공유다. (C) sharing만으로는 it의 시제가 있는 서술어가 되지 않는다. (D) share는 단수 주어 it에 맞는 일반 현재형이 아니다.",
             "blank": 2,
             "answer": 1
           },
@@ -4485,7 +4485,7 @@
         ],
         "paragraphs": [
           "Beginning March 3, prescriptions for the north district will leave the Corran store at 1 P.M. instead of 3 P.M. The earlier departure lets drivers reach the retirement homes before their afternoon medication round. Drivers should {1} the printed route sheet waiting at the counter before leaving, because the order of stops has changed.",
-          "The new timing has one consequence for the dispensary. Since the change was agreed in January, the packing team {2} north district orders before any other district each morning, and the store's opening checks now begin thirty minutes earlier.",
+          "The new timing has one consequence for the dispensary. Ever since the change was agreed in January, the packing team {2} north district orders before any other district each morning, and the store's opening checks now begin thirty minutes earlier.",
           "The two retirement homes must be served first to meet their 2 P.M. deadline. No other stop has a set delivery time. {3}, the remaining stops can be completed in any order. {4}"
         ],
         "paragraphsKo": [
@@ -4519,18 +4519,18 @@
             "choices": [
               "will pack",
               "has packed",
-              "packed",
+              "packing",
               "is packed"
             ],
             "ko": {
               "choices": [
                 "포장할 것이다",
                 "포장해 왔다",
-                "포장했다",
+                "포장하는 중",
                 "포장된다"
               ]
             },
-            "explain": "(B) 1월에 변경을 정한 뒤 지금까지 포장팀이 북부 지역 주문을 먼저 처리해 왔으므로 has packed가 맞습니다. (A) will pack은 앞으로의 일이고, (C) packed는 현재까지 이어지는 맥락을 드러내지 않습니다. (D) is packed는 포장팀이 포장되는 수동형이어서 뒤에 주문을 목적어로 받을 수 없습니다. opening checks는 ‘영업 전 점검’입니다.",
+            "explain": "“Ever since the change was agreed in January”부터 포장팀이 매일 아침 북부 지역 주문을 우선 처리해 왔으므로 (B) has packed가 맞다. (A) will pack은 앞으로 시작할 작업을 말한다. (C) packing은 조동사 없이는 주어의 유한 서술어가 되지 않는다. (D) is packed는 포장팀을 포장되는 대상으로 만들고 north district orders를 목적어로 받지도 못한다.",
             "blank": 2,
             "answer": 1
           },
