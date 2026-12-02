@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "street",
+    "alt": "보도 위 금속 자전거 거치대 앞에 남자 한 명이 쪼그려 앉아 자물쇠로 자전거 앞바퀴를 거치대에 묶고 있다. 남자는 헬멧을 머리에 쓴 채이고 배낭을 메고 있다. 뒤로 상점 유리창과 가로수 한 그루, 아무도 앉지 않은 벤치가 보인다. 자전거에 타고 있는 사람은 없다.",
+    "choices": [
+      "He's riding a bicycle down the street.",
+      "He's locking a bicycle to a rack.",
+      "He's taking off his helmet.",
+      "He's sitting on a bench."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "남자가 길을 따라 자전거를 타고 가고 있다.",
+        "남자가 자전거를 거치대에 자물쇠로 묶고 있다.",
+        "남자가 헬멧을 벗는 중이다.",
+        "남자가 벤치에 앉아 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "wearing",
+      "position"
+    ],
+    "explain": "남자는 거치대 앞에 쪼그려 앉아 자물쇠로 앞바퀴를 묶고 있다. 헬멧은 쓴 상태 그대로이고 벤치는 비어 있다.",
+    "id": "m-p1-16-01",
+    "test": 16,
+    "image": "images/mock/m1-16-1.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "transport",
+    "alt": "시내버스 안 통로에 여자 한 명이 서서 오른손으로 머리 위 손잡이 고리를 잡고, 왼손에 든 휴대전화를 보고 있다. 가방은 어깨에 멘 채이다. 옆 좌석 두 줄은 모두 비어 있고 좌석 위에 물건이 없다. 창밖으로 건물이 보이고 버스 문은 닫혀 있다. 다른 승객은 없다.",
+    "choices": [
+      "She's taking a seat by the window.",
+      "She's placing her bag on a seat.",
+      "Some passengers are standing in the aisle.",
+      "She's holding on to an overhead strap."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "여자가 창가 자리에 앉는 중이다.",
+        "여자가 좌석에 가방을 내려놓고 있다.",
+        "승객 여러 명이 통로에 서 있다.",
+        "여자가 머리 위 손잡이를 잡고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "position"
+    ],
+    "explain": "여자는 통로에 서서 머리 위 손잡이를 잡고 있다. 가방은 어깨에 멘 채이고 통로에 선 사람은 여자 한 명뿐이다.",
+    "id": "m-p1-16-02",
+    "test": 16,
+    "image": "images/mock/m1-16-2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "office",
+    "alt": "회의실 타원형 탁자에 세 사람이 있다. 서 있는 여자 한 명이 종이 묶음에서 한 장을 앉아 있는 남자에게 건네고, 다른 여자는 앉아서 노트북 화면을 보고 있다. 뒤쪽 창문들에는 블라인드가 끝까지 내려져 있고 창문은 닫혀 있다. 벽에 걸린 대형 화면은 꺼져 있다. 탁자 위에 물병 두 개와 펜이 있다.",
+    "choices": [
+      "Blinds have been lowered over the windows.",
+      "They're watching a presentation on a screen.",
+      "The man is opening a window.",
+      "All of them are seated at the table."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "창문들에 블라인드가 내려져 있다.",
+        "사람들이 화면으로 발표를 보고 있다.",
+        "남자가 창문을 열고 있다.",
+        "모두 탁자에 앉아 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "action",
+      "position"
+    ],
+    "explain": "배경의 창문들에 블라인드가 내려져 있다. 벽 화면은 꺼져 있고 남자는 앉아 있으며 여자 한 명은 서 있으므로 나머지는 틀리다.",
+    "id": "m-p1-16-03",
+    "test": 16,
+    "image": "images/mock/m1-16-3.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "outdoor-work",
+    "alt": "2층 건물 외벽 앞에 작업복을 입고 안전모를 쓴 남자 두 명이 있다. 한 남자는 펼쳐 세운 알루미늄 사다리 중간쯤에 올라가 지붕 끝 빗물받이를 손으로 만지고 있고, 다른 남자는 땅에 서서 두 손으로 사다리 양쪽 다리를 붙잡고 있다. 사다리 옆 땅에 공구 상자가 뚜껑이 닫힌 채 놓여 있고, 뒤쪽에 픽업트럭 한 대가 주차되어 있다.",
+    "choices": [
+      "A ladder is being folded up beside a truck.",
+      "The workers are putting on hard hats.",
+      "One man is bracing a ladder for his coworker.",
+      "A toolbox has been left open on the ground."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "트럭 옆에서 사다리가 접히고 있다.",
+        "작업자들이 안전모를 쓰는 중이다.",
+        "한 남자가 동료를 위해 사다리를 붙잡아 받치고 있다.",
+        "공구 상자가 땅 위에 열린 채 놓여 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "wearing",
+      "position"
+    ],
+    "explain": "땅에 선 남자가 두 손으로 사다리 다리를 잡아 위의 동료를 받치고 있다(bracing). 사다리는 펼쳐져 쓰이는 중이고, 안전모는 이미 쓴 상태이며 공구 상자는 닫혀 있다.",
+    "id": "m-p1-16-04",
+    "test": 16,
+    "image": "images/mock/m1-16-4.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "object",
+    "place": "home",
+    "alt": "벽 오른쪽의 수건걸이에 수건 세 장이 나란히 걸려 있다. 왼쪽의 둥근 거울 아래 세면대 위에는 비누 받침과 컵이 있다.",
+    "choices": [
+      "A mirror is lying on the counter.",
+      "Some towels are piled on the floor.",
+      "Some towels have been hung on a rack.",
+      "A bathtub is being filled with water."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "거울이 세면대 위에 놓여 있다.",
+        "수건 몇 장이 바닥에 쌓여 있다.",
+        "수건 몇 장이 걸이에 걸려 있다.",
+        "욕조에 물이 채워지고 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "position",
+      "absent"
+    ],
+    "explain": "(C) ‘hung on a rack’은 걸이에 걸려 있다는 뜻으로, 벽 오른쪽 수건걸이에 세 장이 나란히 걸려 있다. (A)의 거울은 벽에 붙어 있고 (B)처럼 바닥에 쌓인 수건은 없으며, (D)의 욕조도 보이지 않는다.",
+    "id": "m-p1-16-05",
+    "test": 16,
+    "image": "images/mock/m1-16-5.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "warehouse",
+    "alt": "창고 안 높은 금속 선반 두 줄 사이 통로에 사람이 타지 않은 지게차 한 대가 서 있다. 지게차의 포크는 바닥까지 내려와 있고 위에 아무것도 없다. 왼쪽 선반에는 포장된 상자들이 3단으로 놓여 있고, 오른쪽 선반 맨 아래 칸은 비어 있다. 천장에 조명이 매달려 있다. 사람은 없다.",
+    "choices": [
+      "A vehicle has been left between two rows of shelving.",
+      "Some boxes are being lifted onto a shelf.",
+      "The forks of a machine are raised above the floor.",
+      "All of the shelves have been filled with cartons."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "선반 두 줄 사이에 차량 한 대가 세워져 있다.",
+        "상자 몇 개가 선반 위로 들어 올려지고 있다.",
+        "기계의 포크가 바닥 위로 올라가 있다.",
+        "모든 선반이 상자로 채워져 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "position"
+    ],
+    "explain": "지게차를 상위어 vehicle로 바꿔 선반 사이에 세워져 있다고 했다. 사람이 없어 들어 올리는 동작은 없고, 포크는 바닥에 내려와 있으며 오른쪽 맨 아래 칸은 비어 있다.",
+    "id": "m-p1-16-06",
+    "test": 16,
+    "image": "images/mock/m1-16-6.webp"
+  }
+]
