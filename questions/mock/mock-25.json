@@ -138,7 +138,7 @@
         "ko": {
           "choices": [
             "두 사람이 차량과 바퀴 옆에 서 있다.",
-            "정비사들이 버스 옆면을 씻고 있다.",
+            "두 사람이 버스 옆면을 씻고 있다.",
             "버스가 정비소 밖으로 나가고 있다.",
             "여자가 운전석에 앉아 있다."
           ]
@@ -274,7 +274,7 @@
         ],
         "answer": 2,
         "ko": {
-          "q": "부품이 내구 시험에서 불합격하면 어떻게 되나요?",
+          "q": "부품이 응력 시험에서 불합격하면 어떻게 되나요?",
           "choices": [
             "그는 시험에서 떨어졌어요.",
             "시험은 한 시간 걸려요.",
@@ -659,7 +659,7 @@
         "q": "Should the samples go by express or standard shipping?",
         "choices": [
           "I sampled the product yesterday.",
-          "The client's event is on the fifteenth.",
+          "Standard shipping won't get them there by the fifteenth.",
           "Express trains are fast."
         ],
         "answer": 1,
@@ -667,7 +667,7 @@
           "q": "견본은 특급으로 보낼까요, 일반 배송으로 보낼까요?",
           "choices": [
             "어제 제품을 견본으로 써 봤어요.",
-            "고객 행사가 15일이에요.",
+            "일반 배송으로는 15일까지 도착하지 못해요.",
             "특급 열차는 빨라요."
           ]
         },
@@ -675,7 +675,7 @@
           "similar-sound",
           "related-word"
         ],
-        "explain": "(B) “The client's event is on the fifteenth”는 표준 배송이 15일 행사 전 도착하는지 확인해서 운송 방식을 정하라는 단서입니다. (A)는 제품을 시험해 본 일, (C)의 express는 급행열차입니다. standard shipping은 ‘일반 배송’입니다.",
+        "explain": "(B) “Standard shipping won't get them there by the fifteenth”에 따르면 일반 배송은 도착 기한을 넘기므로 특급을 선택해야 합니다. (A)의 sampled는 제품을 시험해 봤다는 말입니다. (C)의 express는 급행열차를 뜻해 견본을 보낼 방식을 정하는 데 도움이 되지 않습니다. standard shipping은 ‘일반 배송’입니다.",
         "test": 25,
         "id": "m-p2-25-19"
       },
@@ -1039,7 +1039,7 @@
                 "계속 모터를 멈춘다."
               ]
             },
-            "explain": "(D) “keeps cutting the motor”는 센서가 모터를 계속 멈추게 한다는 뜻입니다. (A)의 색이나 (C)의 두께가 아니라 작동 문제이며, (B)의 늦은 배송은 이 센서가 아니라 옛 장비의 호스와 관련됩니다. cut the motor는 ‘모터를 정지시키다’입니다."
+            "explain": "(D) “keeps cutting the motor”는 센서가 모터를 계속 멈추게 한다는 뜻입니다. (A)의 색이나 (C)의 두께가 아니라 작동 문제이며, (B) 센서 배송이 늦었다는 말은 없으며, 내일 도착한다고 한 부품은 예전 장비의 유압 호스입니다. cut the motor는 ‘모터를 정지시키다’입니다."
           },
           {
             "type": "inference",
@@ -1837,12 +1837,12 @@
               "q": "왜 경사를 바꿔야 하는가?",
               "choices": [
                 "트럭이 더 빨리 주차하도록",
-                "도크에서 물이 빠지도록",
                 "포장 비용을 줄이도록",
-                "입구를 넓히도록"
+                "입구를 넓히도록",
+                "도크에서 물이 빠지도록"
               ]
             },
-            "explain": "(D) “no longer slopes toward the drain”이라 물이 배수구로 흐르지 않아 하역장에 고입니다. (A) 주차 시간을 줄이거나 (B) 포장비를 절감하는 목적이 아니며 (C) 출입구 폭은 그대로입니다. fall은 여기서 ‘배수를 위한 경사’입니다."
+            "explain": "(D) “no longer slopes toward the drain”은 노면이 가라앉아 배수구 쪽으로 기울지 않는다는 뜻입니다. 다시 경사를 내면 도크 쪽에 고이던 물을 배수구로 보낼 수 있습니다. (A) 트럭 주차 시간을 줄이는 작업은 아닙니다. (B) 비용 절감이 목적이라고 하지 않으며, (C) 입구의 폭을 변경할 필요도 제시되지 않습니다. fall은 여기서 ‘배수를 위한 경사’입니다."
           }
         ]
       },
@@ -3181,7 +3181,7 @@
           "시험은 20분이면 끝나고, 고객의 충전 베이에서 바로 할 수 있어요.",
           "배터리를 교체해야 하면 같은 날 대여 배터리를 공급해 지게차가 계속 움직이게 해 드려요.",
           "플러드식 셀을 세척하고 보충액을 채워 주는 작업도 하며, 이렇게 하면 잃었던 가동 시간이 자주 되살아나요.",
-          "이번 달에 시험을 예약하시면 첫 트럭의 출장비를 면제해 드려요."
+          "이번 달에 시험을 예약하시면 첫 지게차 한 대의 출장비를 면제해 드려요."
         ],
         "graphic": null,
         "questions": [
@@ -3543,7 +3543,7 @@
         ],
         "answer": 2,
         "ko": "작업팀은 피해 지역에 전력을 복구하기 위해 밤새 일했다.",
-        "explain": "(C) 밤새 작업해 정전 지역에 전기를 다시 공급했으므로 restore power가 맞습니다. (A) reserve는 미리 확보, (B) retain은 계속 유지, (D) recall은 회수나 기억을 뜻합니다. affected neighborhood는 ‘피해를 입은 지역’입니다."
+        "explain": "(C) 정전 지역에 전력을 다시 공급하려고 밤새 일했다는 문장이므로 restore power가 맞습니다. (A) reserve는 미리 확보, (B) retain은 계속 유지, (D) recall은 회수나 기억을 뜻합니다. affected neighborhood는 ‘피해를 입은 지역’입니다."
       },
       {
         "id": "m-p5-25-02",
@@ -3581,7 +3581,7 @@
         ],
         "answer": 3,
         "ko": "작업팀은 누수를 수리하기 전에 메인 밸브를 잠갔다.",
-        "explain": "(D) 누출을 고치기 전에 본관 밸브를 잠갔으므로 before repairing입니다. (A) because는 이유절, (B) whereas는 대조절, (C) unless는 예외의 조건절을 이끌어 repairing만으로는 이어질 수 없습니다. shut off는 ‘차단하다’입니다.",
+        "explain": "(B) before repairing은 누수를 수리하기 전에 밸브를 잠갔다는 작업 순서입니다. (A) because로 이유를 나타내려면 이 문장에서는 because they were repairing처럼 절이 필요합니다. (C) unless는 누수를 수리하는 경우 차단 조치가 예외라는 조건을 만들어 의도한 순서와 어긋납니다. (D) whereas는 대비하는 절을 이어야 합니다. shut off는 ‘차단하다’입니다.",
         "choiceOrder": [
           0,
           3,
@@ -3824,16 +3824,16 @@
         "test": 25,
         "type": "verb",
         "difficulty": 2,
-        "q": "The new meters ------- readings automatically since March.",
+        "q": "The new meters ------- readings automatically since March, and the system already has thousands of records.",
         "choices": [
-          "transmitted",
+          "transmitting",
           "have transmitted",
           "transmit",
           "are transmitting"
         ],
         "answer": 1,
-        "ko": "새 계량기는 3월부터 수치를 자동으로 전송해 왔다.",
-        "explain": "(B) Since March는 3월부터 지금까지를 뜻해 have transmitted를 씁니다. (A)는 끝난 과거, (C)는 현재 습관, (D)는 지금 진행 중인 한 장면입니다. transmit readings는 ‘계량값을 전송하다’입니다.",
+        "ko": "새 계량기는 3월부터 수치를 자동으로 전송해 왔으며, 시스템에는 이미 기록이 수천 건 있다.",
+        "explain": "“since March”에 이어 지금 수천 건의 기록이 있다고 하므로 전송이 누적돼 온 (B) have transmitted가 맞다. (A) transmitting은 조동사 없이 주어 The new meters의 유한 서술어가 되지 않는다. (C) transmit은 계량기의 일반 기능을 설명하는 현재형이다. (D) are transmitting은 지금 진행 중인 전송을 나타내고 지금까지 쌓인 기록을 설명하지 못한다.",
         "choiceOrder": [
           1,
           0,
@@ -3978,14 +3978,14 @@
         "difficulty": 3,
         "q": "The damaged transformer was ------- from service for inspection.",
         "choices": [
-          "withheld",
+          "offered",
           "withdrawn",
           "replaced",
           "reduced"
         ],
         "answer": 1,
         "ko": "손상된 변압기는 점검을 위해 운용에서 제외되었다.",
-        "explain": "(B) 점검하려고 변압기를 가동 상태에서 뺐으므로 withdrawn from service가 맞습니다. (A) withheld는 일부러 보류, (C) replaced는 다른 것으로 교체, (D) reduced는 크기나 양 감소를 뜻합니다. withdraw from service는 ‘가동에서 제외하다’입니다."
+        "explain": "(B) “from service for inspection”에서 점검을 위해 변압기 가동을 중단한다는 뜻이므로 withdrawn을 씁니다. (A) offered는 제공한다는 동사로 가동을 중단하는 조치를 뜻하지 않습니다. (C) replaced는 다른 장비로 바꾸는 동작이며 이 문장은 기존 장비의 상태를 점검하기 위한 조치입니다. (D) reduced는 크기나 수량을 줄이는 뜻입니다. withdraw from service는 ‘가동에서 제외하다’입니다."
       },
       {
         "id": "m-p5-25-24",
@@ -4145,12 +4145,12 @@
         "paragraphs": [
           "A monthly transit pass costs less per ride than twelve single tickets. Employees receive a personalized card that is {1} for twelve months from the date of issue. The card also works on regional trains, though not on express services.",
           "Employers pay the discounted rate through a single monthly invoice. {2} Passes are mailed to the workplace address on the enrollment form. Invoices are sent on the first working day of each month.",
-          "As an incentive for early enrollment, companies that join before December 1 {3} the setup fee, which is normally forty dollars. A representative will visit each site to photograph employees for their cards. The program has run in Kestria for three years and now covers 140 workplaces. {4}, we are extending it to Norvale and Elmbury this winter. Enrollment forms for the new districts are available on our website."
+          "As an incentive for early enrollment, companies that join before December 1 {3} the setup fee, which is normally forty dollars. A representative will visit each site to photograph employees for their cards. The program has run in Kestria for three years and now covers 140 workplaces, far exceeding our enrollment target. {4}, we are extending it to Norvale and Elmbury this winter. Enrollment forms for the new districts are available on our website."
         ],
         "paragraphsKo": [
-          "정기권은 1회권 12장보다 한 번에 드는 비용이 적습니다. 직원은 발급일로부터 12개월 동안 {1} 개인 카드를 받습니다. 이 카드는 급행을 제외한 광역 열차에서도 쓸 수 있습니다.",
+          "12번 이용할 때 월 정기권은 1회권을 12장 사는 것보다 1회당 비용이 낮습니다. 직원은 발급일로부터 12개월 동안 {1} 개인 카드를 받습니다. 이 카드는 급행을 제외한 광역 열차에서도 쓸 수 있습니다.",
           "고용주는 매월 한 장의 청구서로 할인 요금을 결제합니다. {2} 정기권은 등록 양식에 적힌 직장 주소로 우편 발송됩니다. 청구서는 매달 첫 영업일에 발송됩니다.",
-          "조기 등록 혜택으로 12월 1일 전에 가입하는 기업은 보통 40달러인 등록 수수료를 {3}. 담당 직원이 각 사업장을 방문해 카드용 직원 사진을 촬영합니다. 이 프로그램은 케스트리아에서 3년간 운영되어 현재 140개 사업장이 이용하고 있습니다. {4} 올겨울에는 노베일과 엘름버리로 확대합니다. 새 지역의 등록 양식은 당사 누리집에서 받을 수 있습니다."
+          "조기 등록 혜택으로 12월 1일 전에 가입하는 기업은 보통 40달러인 등록 수수료를 {3}. 담당 직원이 각 사업장을 방문해 카드용 직원 사진을 촬영합니다. 이 프로그램은 케스트리아에서 3년간 운영되어 현재 140개 사업장이 이용해 가입 목표를 크게 넘어섰습니다. {4} 올겨울에는 노베일과 엘름버리로 확대합니다. 새 지역의 등록 양식은 당사 누리집에서 받을 수 있습니다."
         ],
         "questions": [
           {
@@ -4219,17 +4219,17 @@
               "For example",
               "As a result",
               "In contrast",
-              "Meanwhile"
+              "At first"
             ],
             "ko": {
               "choices": [
                 "예를 들어",
                 "그 결과",
                 "대조적으로",
-                "한편"
+                "처음에는"
               ]
             },
-            "explain": "(B) 케스트리아 140개 사업장에서 도입한 성과에 따라 적용 지역을 넓히므로 As a result가 맞습니다. (A) 별도 사례, (C) 대조, (D) 같은 시간에 병행하는 일이라 성과에 따른 확대를 설명하지 못합니다. extend to는 ‘~까지 확대하다’입니다.",
+            "explain": "(B) 케스트리아에서 가입 목표를 크게 웃돌았다는 “far exceeding our enrollment target”이 다른 지역까지 확대하는 근거입니다. As a result로 그 결과를 이어 줍니다. (A) For example은 확대가 케스트리아 가입 실적의 예처럼 연결됩니다. (C) In contrast는 반대되는 내용을 이을 때 쓰는데 두 지역의 성과를 비교하는 문장이 아닙니다. (D) At first는 초기 상황을 소개하지만 확대는 기존 사업을 3년 운영한 뒤의 계획입니다. extend to는 ‘~까지 확대하다’입니다.",
             "blank": 4,
             "answer": 1
           }
@@ -4383,10 +4383,10 @@
             ],
             "ko": {
               "choices": [
-                "초대되었다",
-                "배정되었다",
-                "비교되었다",
-                "줄어들었다"
+                "초대됩니다",
+                "배정됩니다",
+                "비교됩니다",
+                "줄어듭니다"
               ]
             },
             "explain": "(B) 흘수가 깊은 배는 만조 때만 7번 선석에 배정하므로 assigned to를 씁니다. (A) invited는 초대, (C) compared는 비교, (D) reduced는 감소입니다. deep-draft vessel은 ‘흘수가 깊은 선박’입니다.",
@@ -4873,7 +4873,7 @@
               "신드랄 컴프레서 — 누설 진단"
             ],
             "body": [
-              "조용히 쉭쉭 소리를 내는 압축 공기 시스템은 가동에 쓰는 에너지의 5분의 1 이상을 낭비할 수 있습니다. 신드랄 컴프레서는 압축기 세 대 이하를 운영하는 공장을 대상으로 하루짜리 누설 진단을 제공합니다. 기술자가 플랜트를 정상 가동한 상태에서 초음파 탐지기로 배관을 점검하므로 생산 시간이 낭비되지 않습니다.",
+              "조용히 쉭쉭 소리를 내는 압축 공기 시스템은 가동에 쓰는 에너지의 5분의 1 넘게 낭비할 수 있습니다. 신드랄 컴프레서는 압축기 세 대 이하를 운영하는 공장을 대상으로 하루짜리 누설 진단을 제공합니다. 기술자가 플랜트를 정상 가동한 상태에서 초음파 탐지기로 배관을 점검하므로 생산 시간이 낭비되지 않습니다.",
               "진단 보고서에는 누설 지점마다 위치와 연간 예상 비용이 정리됩니다. 수리는 별도로 견적하며, 고객은 자사 정비팀을 자유롭게 이용할 수 있습니다. 이번 달 말 전에 예약한 진단에는 마모된 호스 커플링 최대 10개 무료 교체가 포함됩니다."
             ]
           }
@@ -5038,7 +5038,7 @@
               ]
             ],
             "body": [
-              "방문은 계약된 시간당 요금으로 청구되며 최소 2시간이 적용됩니다. 부품은 정가로 별도 청구됩니다. 합의된 시간 24시간 이내에 취소한 방문은 전체 견적이 아니라 최소 요금으로 청구됩니다.",
+              "방문은 계약된 시간당 요금으로 청구되며 최소 2시간이 적용됩니다. 부품은 정가로 별도 청구됩니다. 예약 시각까지 24시간이 채 남지 않았을 때 취소한 방문은 전체 견적이 아니라 최소 요금으로 청구됩니다.",
               "6월 21일 예비 발전기 시험에는 현장 전기기사가 입회해야 합니다. 시험 중 펌프장에 예비 전원이 없는 상태가 되어서는 안 되므로, 주전원을 차단하기 전에 발전기를 시동해 부하를 걸어 둡니다. 전기기사가 없으면 방문은 일정이 변경되고 펌프장은 정상 전원을 유지합니다."
             ]
           }
@@ -5097,7 +5097,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "방문 하루 전 이내에 취소하면 어떻게 되는가?",
+              "q": "방문까지 하루가 채 남지 않았을 때 취소하면 어떻게 되는가?",
               "choices": [
                 "요금이 부과되지 않는다.",
                 "시간당 요금의 절반이 부과된다.",
@@ -5427,7 +5427,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That was the first sign that the test itself, not the hose, was the weak point.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That was the first sign that a short test could miss a weakness in the hose.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5436,7 +5436,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “그것이 문제가 호스가 아니라 시험 자체에 있다는 첫 신호였다.”",
+              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “그 사례는 짧은 시험에서 호스의 결함을 놓칠 수 있음을 처음으로 보여 주었다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5550,7 +5550,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Three vans is a small sample, but the pattern was consistent across all of them.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Those checks let us catch an overstatement before it affects a driver's fuel bonus.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5559,7 +5559,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “밴 세 대는 작은 표본이지만, 세 대 모두 같은 경향을 보였다.”",
+              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “이렇게 대조하면 연료량이 실제보다 높게 표시된 경우를 운전자의 연료 절감 수당에 영향을 주기 전에 알아낼 수 있다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5567,7 +5567,7 @@
                 "[4]"
               ]
             },
-            "explain": "(B) “on three vans it reads two to three percent high”가 삽입 문장의 밴 세 대와 같습니다. (A)는 설치 과정을 말하고, (C)는 고장 경보 설명 뒤, (D)는 고객 지원과 내구성 평가 뒤입니다. consistent는 ‘같은 양상을 보이는’입니다."
+            "explain": "“We now compare the dashboard figure with the pump receipt at each fill.” 바로 뒤인 [2]에 넣으면 those checks가 계기판 수치와 주유 영수증의 대조를 가리킨다. 따라서 (B)다. (A)의 [1]에서는 설치 순서를 설명한다. (C)의 [3]은 고장 경보로 정비한 사례 뒤다. (D)의 [4]는 지원과 내구성을 평가한 뒤다. Overstatement는 실제보다 크게 표시된 수치다."
           }
         ]
       },
@@ -6632,7 +6632,7 @@
               "Calyx Labels — customer notice, 8 April"
             ],
             "body": [
-              "The adhesive used on our standard carton labels has been discontinued by the manufacturer. All orders placed from 15 April will be supplied on the new adhesive, which is suitable for recycled board and for storage in damp conditions.",
+              "The adhesive used on our standard carton labels has been discontinued by the manufacturer. From 15 April, orders of at least 20,000 labels will use the new adhesive, which is suitable for recycled board and for storage in damp conditions.",
               "The new material is produced in runs of 20,000 labels, and orders are made to order rather than from stock. Orders of at least 20,000 labels are confirmed on the day they are placed and delivered by 8:00 A.M. exactly three weeks later. Orders for fewer than 20,000 labels are supplied from the remaining stock of the old material, while it lasts.",
               "Prices are unchanged for the rest of this year. Customers who need labels for a fixed date should order early, as we cannot hold production for individual orders."
             ]
@@ -6650,7 +6650,7 @@
               "Hello Ulma,",
               "We still have about 9,000 labels in the store, printed in February with the material code and the recycling symbol but without a printed batch number. The packing team has been writing the batch number on by hand, which has worked well so far.",
               "If we cannot use these after 1 June, we will need new labels before the first June production run, which starts at 10:00 A.M. on 2 June. I would like to place the order this week.",
-              "Please confirm the quantity we should order for a normal month. We use about 7,000 cartons a month, and the supplier's minimum order is larger than that, so we will be holding stock for some time."
+              "Please confirm the quantity we should order for a normal month. We use about 7,000 cartons a month, and the supplier's minimum order for the new labels is larger than that, so we will be holding stock for some time."
             ]
           }
         ],
@@ -6675,7 +6675,7 @@
               "칼릭스 라벨 — 고객 안내, 4월 8일"
             ],
             "body": [
-              "당사 표준 상자 라벨에 쓰던 접착제가 제조사에서 단종되었습니다. 4월 15일 이후 접수되는 모든 주문은 재생 판지와 습한 환경 보관에 적합한 새 접착제로 공급됩니다.",
+              "당사 표준 상자 라벨에 쓰던 접착제가 제조사에서 단종되었습니다. 4월 15일부터 2만 장 이상 주문한 라벨은 재생 판지와 습한 환경 보관에 적합한 새 접착제로 공급됩니다.",
               "새 원단은 2만 장 단위로 생산되며 재고가 아니라 주문 생산입니다. 2만 장 이상은 주문 당일 확정하고 정확히 3주 뒤 오전 8시까지 배송합니다. 2만 장 미만 주문은 기존 원단 재고가 남아 있는 동안 그 재고로 공급됩니다.",
               "가격은 올해 남은 기간 동안 변동이 없습니다. 특정 날짜에 라벨이 필요한 고객은 미리 주문하시기 바랍니다. 개별 주문을 위해 생산을 보류할 수는 없습니다."
             ]
@@ -6692,7 +6692,7 @@
               "소렌센 씨,",
               "창고에 2월에 인쇄한 라벨이 약 9,000장 남아 있습니다. 재질 코드와 재활용 표시는 있지만 배치 번호 인쇄가 없습니다. 지금까지는 포장팀이 배치 번호를 손으로 써 왔고 잘 작동했습니다.",
               "6월 1일 이후 이 라벨을 쓸 수 없다면 6월 2일 오전 10시에 시작하는 첫 생산 전에 새 라벨이 필요합니다. 이번 주에 주문하고 싶습니다.",
-              "평달 기준으로 얼마나 주문해야 하는지 확인해 주십시오. 한 달에 상자 약 7,000개를 쓰는데 공급업체 최소 주문량이 그보다 많아 상당 기간 재고를 보관하게 됩니다."
+              "평달 기준으로 얼마나 주문해야 하는지 확인해 주십시오. 한 달에 상자 약 7,000개를 쓰는데 새 라벨의 최소 주문량이 그보다 많아 상당 기간 재고를 보관하게 됩니다."
             ]
           }
         ],
@@ -6763,7 +6763,7 @@
                 "6월 2일"
               ]
             },
-            "explain": "(A) “delivered by 8:00 A.M. exactly three weeks later”이므로 6월 2일 오전 생산에 맞추려면 21일 전인 5월 12일까지 주문합니다. (B) 15일과 (C) 20일은 생산 뒤에 도착하고 (D)는 생산 당일입니다. place an order는 ‘주문하다’입니다.",
+            "explain": "(A) “delivered by 8:00 A.M. exactly three weeks later”이므로 6월 2일 오전 생산에 맞추려면 21일 전인 5월 12일까지 주문합니다. (B) 15일과 (C) 20일은 생산 뒤에 도착하고 (D)는 생산 당일에 주문하는 경우라 수령은 그보다 3주 뒤입니다. place an order는 ‘주문하다’입니다.",
             "crossRef": true
           },
           {

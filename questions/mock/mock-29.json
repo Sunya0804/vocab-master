@@ -611,7 +611,7 @@
         "choices": [
           "Only through a partner agency.",
           "The university was founded in 1902.",
-          "Yes, the scholars arrive in fall."
+          "The visiting scholars arrive in the fall."
         ],
         "answer": 0,
         "ko": {
@@ -619,7 +619,7 @@
           "choices": [
             "협력 기관을 통해서만 제공해요.",
             "대학은 1902년에 세워졌어요.",
-            "네, 학자들은 가을에 와요."
+            "방문 학자들은 가을에 와요."
           ]
         },
         "trap": [
@@ -1076,7 +1076,7 @@
           },
           {
             "s": "M",
-            "t": "They are, but the labels are on the lid. If a nurse turns the tray, the text ends up underneath."
+            "t": "They are, but the labels are on the lid. When the trays are loaded onto the cart shelves, the lids are hard to see."
           },
           {
             "s": "W",
@@ -1093,7 +1093,7 @@
           "나가기 전에 확인해 줄 수 있나요? 일반식에는 그 환자분들이 드시면 안 되는 그레이비와 짠 수프가 있어요.",
           "열두 장을 뽑아서 품목을 바꿀게요. 냉장고에 저염 수프가 충분히 있습니다.",
           "좋아요. 그리고 그중 세 분은 점도 증진 액체를 드셔야 해요. 컵에 표시가 확실히 되어야 합니다.",
-          "되어 있긴 한데 라벨이 뚜껑에 붙어 있어요. 간호사가 트레이를 돌리면 글자가 아래로 가요.",
+          "되어 있긴 한데 라벨이 뚜껑에 붙어 있어요. 쟁반을 카트 선반에 넣으면 뚜껑이 잘 보이지 않아요.",
           "그러면 컵 옆면에도 라벨을 하나 더 붙이세요. 병동 구분용 색 점도 함께요.",
           "앞으로 점도 증진 음료에는 모두 그렇게 하라고 배식 직원들에게 알릴게요."
         ],
@@ -1124,7 +1124,7 @@
             "type": "detail",
             "q": "What does the woman say about three of the patients?",
             "choices": [
-              "They need low-sodium soup.",
+              "They are on a regular diet.",
               "They have been discharged.",
               "They refuse hospital meals.",
               "They need thickened liquids."
@@ -1133,13 +1133,13 @@
             "ko": {
               "q": "여자는 환자 세 명에 대해 무엇이라고 말하는가?",
               "choices": [
-                "저염 수프가 필요하다.",
+                "일반식을 먹는다.",
                 "퇴원했다.",
                 "병원 식사를 거부한다.",
                 "점도 증진 액체가 필요하다."
               ]
             },
-            "explain": "(D) “three of those patients are on thickened liquids”라 세 환자에게는 점도를 높인 음료가 필요합니다. (A) 저염식 대상은 열두 명 모두이고, (B) 퇴원하거나 (C) 병원식을 거부한 세 명이라는 뜻이 아닙니다. thickened는 ‘걸쭉하게 만든’입니다."
+            "explain": "(D) “three of those patients are on thickened liquids”라 세 환자에게는 점도를 높인 음료가 필요합니다. (A) 이 세 명은 일반식에서 저염식으로 전환한 열두 명에 속하며, (B) 퇴원하거나 (C) 병원식을 거부한 세 명이라는 뜻이 아닙니다. thickened는 ‘걸쭉하게 만든’입니다."
           },
           {
             "type": "suggest",
@@ -1160,7 +1160,7 @@
                 "카트 출발을 앞당긴다"
               ]
             },
-            "explain": "(B) “put a second label on the side of the cup”이라 컵을 돌려도 보이게 옆면에 라벨을 하나 더 붙입니다. (A) 트레이 전량 교체, (C) 병동 전화, (D) 더 빠른 이동이 요청된 것은 아닙니다. side는 ‘옆면’입니다."
+            "explain": "(B) “put a second label on the side of the cup”이라 쟁반이 카트에 있을 때도 표시가 보이게 옆면에 라벨을 하나 더 붙입니다. (A) 트레이 전량 교체, (C) 병동 전화, (D) 더 빠른 이동이 요청된 것은 아닙니다. side는 ‘옆면’입니다."
           }
         ]
       },
@@ -1184,11 +1184,11 @@
           },
           {
             "s": "M",
-            "t": "It would, but I have patients in person until noon. Could we move the rest of my video calls to the afternoon?"
+            "t": "It would, but apart from my follow-up at eleven, I'm seeing patients in person until noon. Could we move the rest of my video calls to the afternoon?"
           },
           {
             "s": "W",
-            "t": "I can shift two of them, but the third is a follow-up that she asked to keep at eleven."
+            "t": "I can shift the other two, but Mrs. Delacroix asked to keep her follow-up at eleven."
           },
           {
             "s": "M",
@@ -1207,8 +1207,8 @@
           "들라크루아 씨와의 화상 진료가 오늘 아침 세 번 끊겼어요. 화면은 보셨는데 선생님 목소리가 계속 끊겼습니다.",
           "아마 제 연결 문제일 거예요. 신호가 약한 뒤쪽 작은 사무실에서 보고 있거든요.",
           "의원에 화상 진료용 유선 방이 2층에 있어요. 그쪽이 도움이 될까요?",
-          "그럴 것 같아요. 그런데 정오까지 대면 진료가 있어서, 남은 화상 진료를 오후로 옮길 수 있을까요?",
-          "두 건은 옮길 수 있는데, 세 번째는 환자분이 열한 시에 그대로 하고 싶어 하시는 재진이에요.",
+          "그럴 것 같아요. 그런데 열한 시 재진 이외에는 정오까지 대면 진료가 있어서, 남은 화상 진료를 오후로 옮길 수 있을까요?",
+          "나머지 두 건은 옮길 수 있어요. 다만 들라크루아 씨가 재진은 열한 시에 그대로 하고 싶다고 하셨어요.",
           "그럼 그 건은 2층 방에서 하고 다시 내려오겠습니다.",
           "제가 방을 예약하고 통화 십 분 전에 환자분과 음향을 시험할게요.",
           "그렇게 해 주세요. 지난번에는 진료 시간의 절반을 같은 질문을 되풀이하는 데 썼어요."
@@ -1222,7 +1222,7 @@
               "He doubts the connection will improve.",
               "He wants to shorten the appointment.",
               "He wants to avoid wasting the appointment time.",
-              "He thinks the patient cannot hear well."
+              "He thinks the patient has a hearing problem."
             ],
             "answer": 2,
             "ko": {
@@ -1231,14 +1231,14 @@
                 "연결이 나아질지 의심한다.",
                 "진료 시간을 줄이고 싶어 한다.",
                 "진료 시간을 낭비하지 않으려는 것이다.",
-                "환자가 잘 듣지 못한다고 생각한다."
+                "환자에게 청력 문제가 있다고 생각한다."
               ]
             },
             "explain": "(C) “I'll reserve it and test the audio … ten minutes before the call”에 남자가 동의해 같은 질문을 반복하느라 시간을 쓰지 않으려 합니다. (A) 개선을 기대하지 않는 말, (B) 진료 단축, (D) 환자의 청력 진단이 아닙니다. cut out은 ‘음성이 끊기다’입니다."
           },
           {
             "type": "reason",
-            "q": "Why is the doctor's voice cutting out?",
+            "q": "What does the doctor think is causing his voice to cut out?",
             "choices": [
               "He is in a room with a weak signal.",
               "The patient's camera is broken.",
@@ -1247,7 +1247,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "의사의 목소리가 끊기는 이유는 무엇인가?",
+              "q": "의사는 자신의 음성이 끊기는 이유가 무엇이라고 보는가?",
               "choices": [
                 "신호가 약한 방에 있기 때문이다.",
                 "환자의 카메라가 고장 났기 때문이다.",
@@ -1487,7 +1487,7 @@
                 "주 보건위원회를 방문했다"
               ]
             },
-            "explain": "(B) “I gave four boxes to Dr. Ingram's office on Monday”라 월요일에 의사 사무실에 견본 네 상자를 전달했습니다. (A) 40개는 장부 수량이고, (C) 분실 신고 대신 기록하고, (D) 위원회를 방문하지 않았습니다. sample count는 ‘견본 재고 실사’입니다."
+            "explain": "(B) “I gave four boxes to Dr. Ingram's office on Monday”라 월요일에 의사 사무실에 견본 네 상자를 전달했습니다. (A) 40상자는 장부 수량이고, (C) 분실 신고 대신 기록하고, (D) 위원회를 방문하지 않았습니다. sample count는 ‘견본 재고 실사’입니다."
           },
           {
             "type": "suggest",
@@ -1641,11 +1641,11 @@
         "script": [
           {
             "s": "M",
-            "t": "I need to print a conference poster. The board is ninety centimeters wide, and the organizers allow up to one hundred twenty."
+            "t": "I need to print a conference poster. The board is ninety centimeters wide, and the organizers allow posters up to one hundred twenty centimeters tall."
           },
           {
             "s": "W",
-            "t": "Our large printer handles up to one hundred fifty, so that's fine. Do you have the file as a PDF?"
+            "t": "Our large-format printer can handle both dimensions. Do you have the file as a PDF?"
           },
           {
             "s": "M",
@@ -1653,7 +1653,7 @@
           },
           {
             "s": "W",
-            "t": "Only if you export them as images first. Spreadsheet charts often come out blurry at this size."
+            "t": "Please export them as high-resolution images first. Our large-format setup sometimes prints embedded spreadsheet charts poorly."
           },
           {
             "s": "M",
@@ -1673,10 +1673,10 @@
           }
         ],
         "scriptKo": [
-          "학회 포스터를 인쇄해야 해요. 판이 구십 센티미터이고 주최 측은 백이십 센티미터까지 허용합니다.",
-          "저희 대형 인쇄기는 백오십 센티미터까지 되니 괜찮아요. 파일이 PDF인가요?",
+          "학회 포스터를 인쇄해야 해요. 게시판 너비는 구십 센티미터이고 주최 측은 높이가 백이십 센티미터 이하인 포스터를 허용합니다.",
+          "저희 대형 인쇄기로는 말씀하신 너비와 높이 모두 출력할 수 있어요. 파일이 PDF인가요?",
           "네, 그런데 그래프는 스프레드시트로 만들었어요. 원래 해상도로 인쇄될까요?",
-          "먼저 이미지로 내보내야 해요. 스프레드시트 도표는 이 크기에서 흐릿하게 나오는 경우가 많거든요.",
+          "먼저 고해상도 이미지로 내보내 주세요. 저희 대형 인쇄 환경에서는 스프레드시트 도표를 그대로 넣으면 흐릿하게 출력되는 때가 있어요.",
           "오늘 밤에 다시 만들 수 있어요. 인쇄는 얼마나 걸리나요?",
           "이십 분쯤 걸리는데 목요일 오전까지 예약이 차 있어요. 목요일 오후는 괜찮으세요?",
           "발표가 금요일 아홉 시라 괜찮습니다. 세 시 이후에 찾아가도 될까요?",
@@ -1703,7 +1703,7 @@
                 "기차 승무원"
               ]
             },
-            "explain": "(C) “Our large printer handles up to one hundred fifty”라 대형 출력 가능 범위와 예약 상황을 안내하는 인쇄소 직원입니다. (A) 주최자는 규격을 정했고, (B) 연구 보조나 (D) 철도 업무가 아닙니다. full resolution은 ‘원래 해상도’입니다."
+            "explain": "(C) “Our large-format printer can handle both dimensions”라 요청한 규격의 출력 가능 여부와 예약 상황을 안내하는 인쇄소 직원입니다. (A) 주최자는 규격을 정했고, (B) 연구 보조나 (D) 철도 업무가 아닙니다. full resolution은 ‘원래 해상도’입니다."
           },
           {
             "type": "detail",
@@ -1721,10 +1721,10 @@
                 "너무 작아서 읽을 수 없다.",
                 "색상이 잘못되었다.",
                 "이미지로 내보내야 한다.",
-                "다른 프로그램으로 만들어졌다."
+                "잘못된 프로그램으로 만들었다."
               ]
             },
-            "explain": "(C) “Only if you export them as images first”라 해상도를 유지하려면 도표를 먼저 이미지로 내보냅니다. (A) 원래 크기나 (B) 색상 문제는 아니며, (D) 새 프로그램보다 출력 형식을 바꿉니다. export as an image는 ‘이미지로 내보내다’입니다."
+            "explain": "(C) “export them as high-resolution images first”라 이 인쇄소에 보낼 도표를 먼저 고해상도 이미지로 내보냅니다. (A) 원래 크기나 (B) 색상 문제는 아니며, (D) 새 프로그램보다 출력 형식을 바꿉니다. export as an image는 ‘이미지로 내보내다’입니다."
           },
           {
             "type": "next",
@@ -1793,7 +1793,7 @@
           "번호표를 나눠 드렸는데 아무도 번호를 부르지 않아서 모두 줄에 그대로 있었어요.",
           "그게 문제예요. 열 명씩 묶어 부르면 의자 있는 복도에서 기다릴 수 있어요.",
           "가까워지면 문자를 보내는 방법도 있어요. 여기 있는 대부분은 휴대폰이 있습니다.",
-          "그런데 나이 드신 환자분들은 없으시죠. 그분들은 접수대 근처 좌석이 필요해요.",
+          "그런데 나이 드신 환자분 중에는 휴대전화가 없는 분도 계세요. 그분들은 접수대 근처 좌석이 필요해요.",
           "그럼 앞쪽 의자 스무 개는 그분들을 위해 두고 나머지는 문자로 안내하죠.",
           "그 정도면 되겠네요. 자원봉사자들이 같은 절차를 따르도록 새 방식을 게시판에 적을게요.",
           "저는 경비실에 사람들을 정문이 아니라 안에서 기다리게 해 달라고 할게요."
@@ -2192,7 +2192,7 @@
                 "이미 근무를 대신했다."
               ]
             },
-            "explain": "(C) “I can work nights, but not three in a row”라 사흘 연속 야간 근무는 어렵다고 합니다. (A) 휴가를 낸 것은 일부 간호사, (B) 저녁 근무를 선호한다고 하지 않았고, (D) 아직 14일 야간은 비어 있습니다. in a row는 ‘연속으로’입니다."
+            "explain": "(C) “I can work nights, but not three in a row”라 사흘 연속 야간 근무는 어렵다고 합니다. (A) 휴가를 낸 것은 일부 간호사, (B) 저녁 근무를 선호한다고 하지 않았고, (D) 14일 야간에 근무한 적이 있는지 이야기하지 않고 대화 중에 그 근무를 맡기로 합니다. in a row는 ‘연속으로’입니다."
           },
           {
             "type": "next",
@@ -2217,7 +2217,7 @@
           },
           {
             "type": "graphic",
-            "q": "Look at the graphic. Which position is still unfilled?",
+            "q": "Look at the graphic. Which position is marked vacant on the roster?",
             "choices": [
               "The evening nurse",
               "The night nurse",
@@ -2226,7 +2226,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "그래픽을 보시오. 아직 채워지지 않은 자리는 무엇인가?",
+              "q": "그래픽을 보시오. 근무표에 공석으로 표시된 자리는 무엇인가?",
               "choices": [
                 "저녁 간호사",
                 "야간 간호사",
@@ -2234,7 +2234,7 @@
                 "오전 간호사"
               ]
             },
-            "explain": "(B) “One assistant is listed, but the nurse slot is empty”라 표의 23~07시 간호사 칸만 비어 있습니다. (A) 저녁은 프레스콧, (C) 야간 보조는 브래컨, (D) 오전은 누전트가 맡습니다. vacant는 ‘공석인’입니다."
+            "explain": "(B) 표의 23시~다음 날 07시 행에서 간호사 칸만 “Vacant”로 표시되어 있습니다. (A) 저녁은 프레스콧, (C) 야간 보조는 브래컨, (D) 오전은 누전트가 맡습니다. vacant는 ‘공석인’입니다."
           }
         ]
       },
@@ -2919,7 +2919,7 @@
           },
           {
             "type": "detail",
-            "q": "What is not affected by the closure?",
+            "q": "What does the speaker say will remain available during normal hours?",
             "choices": [
               "The library website",
               "The newspaper microfilm",
@@ -2928,7 +2928,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "폐쇄의 영향을 받지 않는 것은 무엇인가?",
+              "q": "화자는 어떤 자료를 정상 운영 시간에 계속 이용할 수 있다고 말하는가?",
               "choices": [
                 "도서관 웹사이트",
                 "신문 마이크로필름",
@@ -2936,7 +2936,7 @@
                 "중앙 열람실"
               ]
             },
-            "explain": "(B) “The newspaper microfilm … is not affected and remains available”이라 신문 마이크로필름은 그대로 이용합니다. (A) 웹사이트는 목록을 찾는 곳이고 (C) 세미나실은 대체 열람 공간이며, (D) 대상 열람실은 닫힙니다. remains available은 ‘계속 이용할 수 있다’입니다."
+            "explain": "(B) “The newspaper microfilm … is not affected and remains available during normal hours”라 바로 옆에 보관된 신문 마이크로필름은 정상 운영 시간에 이용할 수 있습니다. (A) 웹사이트는 디지털화 대상 목록을 확인하는 곳입니다. (C) 세미나실에서 희귀 자료를 보려면 예약이 필요하고, (D) 중앙 열람실의 운영 시간은 언급되지 않습니다. remains available은 ‘계속 이용할 수 있다’입니다."
           },
           {
             "type": "next",
@@ -3104,7 +3104,7 @@
           }
         ],
         "scriptKo": [
-          "교육 소식입니다. 지역 직업 전문 대학의 등록률이 올해 11퍼센트 올랐습니다. 대유행 이후 첫 증가입니다.",
+          "교육 소식입니다. 지역 직업 전문 대학의 등록 인원이 올해 11퍼센트 올랐습니다. 대유행 이후 첫 증가입니다.",
           "보건 계열이 가장 빠르게 늘어, 의료 보조 과정은 작년보다 3주 일찍 마감됐습니다.",
           "던무어 대학에서는 10년 만에 처음으로 지원자들이 대기 명단에 오르고 있습니다.",
           "셀마 에인즈워스 총장은 고용주들이 이제 졸업 전에 학생을 채용하려고 학교에 직접 연락한다고 말합니다.",
@@ -3126,7 +3126,7 @@
             "ko": {
               "q": "보도는 무엇에 관한 것인가?",
               "choices": [
-                "직업 전문 대학 등록률 상승",
+                "직업 전문 대학 등록 인원 증가",
                 "새 의과 대학",
                 "병원 확장",
                 "교사 급여 인상"
@@ -3549,15 +3549,15 @@
           }
         ],
         "scriptKo": [
-          "영양팀 직원 여러분, 좋은 아침입니다. 월요일부터 동관 식사 트레이는 4층 pantry가 아니라 지하 주방에서 조립됩니다.",
-          "pantry 바닥 타일을 교체하는 동안의 임시 변경이며, 회차마다 6분쯤 더 걸립니다.",
+          "영양팀 직원 여러분, 좋은 아침입니다. 월요일부터 동관에 보낼 식사 쟁반을 4층 배식 준비실 대신 지하 주방에서 준비합니다.",
+          "배식 준비실 바닥 타일을 교체하는 동안의 임시 변경이며, 회차마다 6분쯤 더 걸립니다.",
           "벽에 붙은 일정표에 어느 병동이 먼저인지 나와 있습니다. 종양 병동은 오전 치료 일정 때문에 7시 15분까지는 나가야 합니다.",
           "두 병실이 창고로 바뀌었으니, 카트에 싣기 전에 병동 명단과 트레이 수를 대조해 주십시오.",
           "카트가 출발한 뒤 환자가 추가되면, 다음 회차를 기다리지 말고 주방으로 전화하십시오."
         ],
         "graphic": {
-          "title": "Tray Delivery Times",
-          "titleKo": "식사 배달 시간",
+          "title": "Tray Dispatch Times",
+          "titleKo": "배식 출발 시간",
           "rows": [
             [
               "Ward",
@@ -3619,14 +3619,14 @@
                 "주방에 전화한다",
                 "다음 회차를 기다린다",
                 "간호사에게 가져오게 한다",
-                "4층 pantry를 이용한다"
+                "4층 배식 준비실을 이용한다"
               ]
             },
             "explain": "(A) “call the kitchen rather than waiting for the next round”라 카트 출발 뒤 환자가 추가되면 주방에 전화합니다. (B) 다음 회차를 기다리면 안 되고, (C) 간호사에게 찾아오라고 하거나 (D) 4층 준비실을 쓰지 않습니다. round는 ‘한 차례 배달’입니다."
           },
           {
             "type": "graphic",
-            "q": "Look at the graphic. Which ward's trays are delivered last?",
+            "q": "Look at the graphic. Which ward's trays leave the kitchen last?",
             "choices": [
               "Cardiology",
               "Maternity",
@@ -3635,7 +3635,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "그래픽을 보시오. 어느 병동의 식사가 가장 나중에 배달되는가?",
+              "q": "그래픽을 보시오. 어느 병동의 식사 쟁반이 주방에서 가장 늦게 출발하는가?",
               "choices": [
                 "심장 병동",
                 "산부인과",
@@ -3690,12 +3690,12 @@
         "choices": [
           "on",
           "in",
-          "at",
-          "by"
+          "until",
+          "during"
         ],
         "answer": 1,
         "ko": "그 워크숍은 2층 메인 회의실에서 열릴 것이다.",
-        "explain": "(B) 행사가 열리는 곳이 회의실의 내부이므로 in을 씁니다. (A) on은 표면이나 층, (C) at은 지점, (D) by는 옆이나 가까이에 있다는 뜻입니다. be held는 ‘열리다’입니다."
+        "explain": "(B) 워크숍이 열리는 장소는 2층 회의실의 내부이므로 in을 씁니다. (A) on은 층을 직접 가리킬 때 on the second floor처럼 쓰이지만 이 빈칸 뒤에는 회의실이 나옵니다. (C) until은 끝나는 시각, (D) during은 어떤 일이 일어나는 기간을 나타냅니다. be held는 ‘열리다’입니다."
       },
       {
         "id": "m-p5-29-04",
@@ -3800,14 +3800,14 @@
         "difficulty": 1,
         "q": "------- the instructor's approval, no student may change the topic of the final project.",
         "choices": [
-          "Despite",
+          "Although",
           "During",
           "Because",
           "Without"
         ],
         "answer": 3,
         "ko": "강사의 승인 없이는 어떤 학생도 최종 과제의 주제를 바꿀 수 없다.",
-        "explain": "(D) 강사 승인이 없는 경우는 주제를 바꿀 수 없다는 뜻이라 Without이 맞습니다. (A) Despite는 승인에도 불구하고, (B) During은 진행 기간, (C) Because는 절을 요구합니다. without approval은 ‘승인 없이’입니다."
+        "explain": "(D) 주제를 바꾸려면 강사의 승인이 필요하므로 Without the instructor's approval이 맞습니다. (A) Although와 (C) Because 뒤에는 주어와 동사가 있는 절이 필요하지만, 이 문장에는 승인이라는 명사구가 옵니다. (B) During은 일이 진행되는 기간을 나타내며 승인 필요 조건을 나타내지 않습니다. without approval은 ‘승인 없이’입니다."
       },
       {
         "id": "m-p5-29-11",
@@ -3870,8 +3870,8 @@
           "for"
         ],
         "answer": 0,
-        "ko": "설문 참여는 자발적이지만, 모든 응답은 이번 주말까지 제출되어야 한다.",
-        "explain": "(A) 응답을 제출할 최종 기한이 이번 주말이므로 by를 씁니다. (B) until은 계속되는 행동의 종료점, (C) since는 과거 시작점, (D) for는 지속 기간입니다. submit responses는 ‘응답을 제출하다’입니다."
+        "ko": "설문 참여는 자발적이지만, 모든 응답은 이번 주가 끝날 때까지 제출되어야 한다.",
+        "explain": "(A) 응답을 제출할 최종 기한이 이번 주가 끝나는 때이므로 by를 씁니다. (B) until은 계속되는 행동의 종료점, (C) since는 과거 시작점, (D) for는 지속 기간입니다. submit responses는 ‘응답을 제출하다’입니다."
       },
       {
         "id": "m-p5-29-15",
@@ -4179,17 +4179,17 @@
               "complete",
               "will complete",
               "have completed",
-              "completed"
+              "completing"
             ],
             "ko": {
               "choices": [
                 "이수한다",
                 "이수할 것이다",
                 "이수해 왔다",
-                "이수했다"
+                "이수하는 중"
               ]
             },
-            "explain": "(C) 2023년 개설 이후 지금까지 9,000명 넘게 수료했으므로 have completed가 맞습니다. (A)는 현재의 일반 사실, (B)는 앞으로의 완료, (D)는 끝난 과거입니다. at least one은 ‘적어도 하나’입니다.",
+            "explain": "“Since the platform launched in 2023”부터 지금까지 9천 명 넘게 한 과정 이상을 이수했으므로 누적 실적을 나타내는 (C) have completed가 맞다. (A) complete는 평소 하는 활동을 말하는 현재형이다. (B) will complete는 앞으로 끝낼 과정을 가리킨다. (D) completing은 -ing형만으로 시제가 있는 서술어를 만들지 못한다. Complete a module은 교육 단원을 이수한다는 뜻이다.",
             "blank": 2,
             "answer": 2
           },
@@ -4254,12 +4254,12 @@
         ],
         "paragraphs": [
           "The east ward will close for renovation on February 2 and reopen in early April. During that period, the 22 patients now on the ward will be moved to the north wing, which has been {1} for this purpose since December. Its beds are being held for these patients until the move. Preparatory work began on January 5, and the service corridor closed that day.",
-          "The work includes new flooring, wider doorways, and a second nurses' station. Since the corridor closed, deliveries to the pharmacy {2} a longer route through the south entrance, and they will keep using it until April. Staff who park in the east lot should move their cars to the north lot by February 1.",
+          "The work includes new flooring, wider doorways, and a second nurses' station. Ever since the corridor closed, deliveries to the pharmacy {2} a longer route through the south entrance on twelve separate trips, and they will keep using it until April. Staff who park in the east lot should move their cars to the north lot by February 1.",
           "Two temporary sinks will be installed in the north wing so that staff do not have to walk to the east ward. {3} {4}, the pharmacy will keep its usual opening hours throughout the renovation and will deliver prescriptions as before."
         ],
         "paragraphsKo": [
           "동쪽 병동은 2월 2일 보수를 위해 문을 닫고 4월 초에 다시 엽니다. 그 기간에 현재 병동에 있는 환자 22명은 12월부터 이 목적으로 {1} 북쪽 별관으로 옮겨집니다. 환자들이 옮겨올 때까지 별관 병상을 이들을 위해 비워 둡니다. 준비 작업은 1월 5일에 시작되었고, 그날 서비스 통로가 폐쇄되었습니다.",
-          "공사에는 새 바닥재, 더 넓은 출입구, 두 번째 간호사 스테이션이 포함됩니다. 통로가 폐쇄된 뒤로 약국 배송은 남쪽 출입구를 지나는 더 긴 경로를 {2}, 4월까지 그 경로를 계속 이용할 것입니다. 동쪽 주차장에 차를 두는 직원은 2월 1일까지 북쪽 주차장으로 옮겨야 합니다.",
+          "공사에는 새 바닥재, 더 넓은 출입구, 두 번째 간호사 스테이션이 포함됩니다. 통로가 폐쇄된 뒤로 약국 배송은 남쪽 출입구를 지나는 더 긴 경로를 열두 차례 {2}, 4월까지 그 경로를 계속 이용할 것입니다. 동쪽 주차장에 차를 두는 직원은 2월 1일까지 북쪽 주차장으로 옮겨야 합니다.",
           "직원들이 동쪽 병동까지 걸어가지 않도록 북쪽 별관에 임시 세면대 두 개가 설치됩니다. {3} {4}, 약국은 보수 기간 내내 평소 영업시간을 유지하고 처방약도 이전과 같이 배송합니다."
         ],
         "questions": [
@@ -4273,10 +4273,10 @@
             ],
             "ko": {
               "choices": [
-                "배정되어",
-                "청소되어",
-                "측정되어",
-                "도색되어"
+                "배정된",
+                "청소한",
+                "측정한",
+                "도색한"
               ]
             },
             "explain": "(A) 북관은 동관의 환자를 옮겨 받을 목적으로 잡아 두었으므로 reserved가 맞습니다. (B) 청소, (C) 측정, (D) 도장 작업은 이 목적에 쓸 공간을 미리 확보하는 뜻이 아닙니다. reserve for는 ‘~을 위해 잡아 두다’입니다.",
@@ -4288,18 +4288,18 @@
             "choices": [
               "had taken",
               "will take",
-              "are taking",
+              "taking",
               "have taken"
             ],
             "ko": {
               "choices": [
                 "그 전에 이용했다",
                 "이용할 것이다",
-                "이용하고 있다",
+                "이용하는 중",
                 "이용해 왔다"
               ]
             },
-            "explain": "(D) 복도가 닫힌 뒤 지금까지 약국 배송편이 남쪽 입구를 돌았으므로 have taken을 씁니다. (A)는 과거 기준점 앞의 완료, (B)는 앞으로의 행동, (C)는 현재 진행입니다. take a route는 ‘특정 경로로 가다’입니다.",
+            "explain": "“Ever since the corridor closed” 이후 “on twelve separate trips”에서 긴 경로를 쓴 횟수를 현재까지 집계한 것이므로 (D) have taken이 맞다. (A) had taken을 쓰려면 열두 차례가 모두 더 이른 것으로 볼 다른 과거 기준점이 필요하다. (B) will take는 장차 발생할 운행을 뜻한다. (C) taking만으로는 deliveries의 시제가 있는 동사로 쓸 수 없다. take a route는 ‘특정 경로로 이동하다’이다.",
             "blank": 2,
             "answer": 3
           },
@@ -4419,17 +4419,17 @@
               "passes",
               "will pass",
               "has passed",
-              "passed"
+              "passing"
             ],
             "ko": {
               "choices": [
                 "통과한다",
                 "통과할 것이다",
                 "통과해 왔다",
-                "통과했다"
+                "통과하는 중"
               ]
             },
-            "explain": "(C) 2019년 이후 지금까지 감사에 세 차례 통과한 실적이므로 has passed입니다. (A)는 일반 현재, (B)는 미래, (D)는 끝난 과거 사건입니다. major finding은 ‘감사의 중대한 지적’입니다.",
+            "explain": "“three audits for other products since 2019”는 2019년 이후 누적된 공급업체 과거 실적을 현재 기준으로 센다. (C) has passed가 그 시점을 나타낸다. (A) passes는 반복적으로 통과하는 일에 쓰는 일반 현재다. (B) will pass는 앞으로 통과할 감사를 말한다. (D) passing은 조동사 없이는 The company의 유한 서술어가 되지 못한다. An audit finding은 감사에서 확인된 지적 사항이다.",
             "blank": 3,
             "answer": 2
           },
@@ -4480,7 +4480,7 @@
         "paragraphsKo": [
           "연구소는 올해 연구원 한 명당 학회 포스터 한 장을 지원합니다. 4월 14일 학회에 맞추려면 파일이 3월 27일까지 인쇄소에 도착해야 합니다. 그 이후에 제출된 포스터도 인쇄할 수 있지만, 비용은 연구자의 연구비로 {1}.",
           "{2} 인쇄소는 모든 글꼴이 포함된 PDF를 필요로 합니다. 대형 인쇄기는 글꼴을 대체할 수 없기 때문입니다. 발표 슬라이드 형식으로 보낸 파일은 인쇄 없이 반송됩니다.",
-          "최종 인쇄 전에 교정본 두 부를 요청할 수 있습니다. 교정에는 영업일 기준 사흘이 걸리며, 지난달 인쇄기를 바꾼 뒤로 무광 용지 인쇄물이 다소 차가운 색조를 {3} 점에 유의하십시오. 정확한 색조가 중요하면 교정본을 요청하십시오. 포스터의 {4} 학회 주최 측이 정하며 인쇄소가 정하지 않습니다."
+          "최종 인쇄 전에 교정본 두 부를 요청할 수 있습니다. 교정에는 영업일 기준 사흘이 걸리며, 지난달 인쇄기를 바꾼 뒤로 무광 용지 인쇄물이 다소 차가운 색조를 {3} 점에 유의하십시오. 정확한 색조가 중요하면 교정본을 요청하십시오. 포스터의 {4}는 학회 주최 측이 정하며 인쇄소가 정하지 않습니다."
         ],
         "questions": [
           {
@@ -4527,19 +4527,19 @@
             "type": "tense",
             "choices": [
               "have shown",
-              "showed",
-              "show",
+              "showing",
+              "shows",
               "will show"
             ],
             "ko": {
               "choices": [
-                "보여 왔다",
-                "보였다",
-                "보인다",
-                "보일 것이다"
+                "보여 왔다는",
+                "보여 주고 있는 중이라는",
+                "보인다는",
+                "보일 것이라는"
               ]
             },
-            "explain": "(A) 지난달 프린터 교체 이후부터 지금까지 색조가 달라 have shown이 맞습니다. (B)는 과거에만, (C)는 일반적인 현재 특성, (D)는 앞으로 나타날 색입니다. matte paper는 ‘무광 용지’입니다.",
+            "explain": "“since the shop changed printers last month” 이후 현재까지 무광 용지에서 확인한 색조이므로 (A) have shown이 맞다. (B) showing은 조동사 없이 문장 안의 서술어가 되지 않는다. (C) shows는 복수 주어 prints의 수와 맞지 않는다. (D) will show는 앞으로의 예측인데 글은 이미 확인한 차이를 근거로 교정본을 권한다. matte paper는 ‘무광 용지’이다.",
             "blank": 3,
             "answer": 0
           },
@@ -4643,7 +4643,7 @@
                 "병원 실험실이 너무 멀다고 생각한다"
               ]
             },
-            "explain": "(C) “a free slot at nine thirty, before the two-hour deadline”라 병원으로 옮기면 재채취를 피할 수 있습니다. (A) 새 장비 구입이나 (B) 분석 연기를 선호한다는 뜻이 아니고, (D) 병원은 길 건너에 있습니다. start again은 ‘처음부터 다시 하다’입니다.",
+            "explain": "(C) “a free slot at nine thirty, before the two-hour deadline”라 병원으로 옮기면 재채취를 피할 수 있습니다. (A) 새 장비 구입이나 (B) 추출을 미루는 일을 선호한다는 뜻이 아니고, (D) 병원은 길 건너에 있습니다. start again은 ‘처음부터 다시 하다’입니다.",
             "choiceOrder": [
               0,
               1,
@@ -5074,7 +5074,7 @@
             ],
             "body": [
               "Your article has been accepted, and we now need the final figure files. Photographs must be at least 300 dpi at the size they will appear in print. Line drawings and charts need 600 dpi, and all files should be supplied in CMYK rather than RGB. Figures that do not meet these standards may delay publication.",
-              "Name each file with the figure number, for example Fig1.tif, and send them through the link in your acceptance message by 12 August. Each figure should be sent as a separate file. Files larger than 20 megabytes should be split by figure rather than compressed. If a figure was created in another program, include the original file as well as the exported image. Please contact the production office if you are unsure which format to use."
+              "Name each file with the figure number, for example Fig1.tif, and send them through the link in your acceptance message by 12 August. Each figure should be sent as a separate file. If the files total more than 20 megabytes, upload them in separate batches without compressing them. If a figure was created in another program, include the original file as well as the exported image. Please contact the production office if you are unsure which format to use."
             ]
           }
         ],
@@ -5089,7 +5089,7 @@
             ],
             "body": [
               "귀하의 논문이 게재 확정되었으며, 이제 최종 그림 파일이 필요합니다. 사진은 인쇄에 실릴 크기에서 최소 300dpi여야 합니다. 선 그림과 도표는 600dpi가 필요하며, 모든 파일은 RGB가 아니라 CMYK로 제공해야 합니다. 이 기준을 충족하지 않는 그림은 출판을 지연시킬 수 있습니다.",
-              "각 파일 이름은 그림 번호로 지정하고(예: Fig1.tif) 8월 12일까지 게재 확정 메시지에 있는 링크로 보내 주십시오. 그림은 각각 별도 파일로 보내야 합니다. 20메가바이트가 넘는 파일은 압축하지 말고 그림별로 나누어 보내십시오. 다른 프로그램에서 그림을 만들었다면 내보낸 이미지와 함께 원본 파일도 포함해 주십시오. 어떤 형식을 써야 할지 확실하지 않으면 제작 사무국으로 연락해 주십시오."
+              "각 파일 이름은 그림 번호로 지정하고(예: Fig1.tif) 8월 12일까지 게재 확정 메시지에 있는 링크로 보내 주십시오. 그림은 각각 별도 파일로 보내야 합니다. 파일 용량의 합이 20메가바이트를 넘으면 압축하지 말고 여러 번에 나누어 올려 주십시오. 다른 프로그램에서 그림을 만들었다면 내보낸 이미지와 함께 원본 파일도 포함해 주십시오. 어떤 형식을 써야 할지 확실하지 않으면 제작 사무국으로 연락해 주십시오."
             ]
           }
         ],
@@ -5191,8 +5191,8 @@
             ],
             "body": [
               "Fennimore Press has released forty study titles in an audio format designed for readers with dyslexia. As the narrator speaks, the corresponding sentence is highlighted on the screen, and the reader can slow the narration without lowering the pitch.",
-              "The publisher developed the format with a dyslexia association, which tested early versions with 120 students. The students asked for shorter chapters and for the highlight to follow the text word by word rather than line by line. In a later trial, 78 percent said they finished more of the book than they would have in print.",
-              "The format is not offered for poetry, where line breaks carry meaning that a moving highlight can distort. The association will review the summaries before they are recorded. Fennimore plans to produce a summary at the end of each chapter for titles used in secondary schools."
+              "The publisher developed the format with a dyslexia association, which tested early versions with 120 students with dyslexia. The students asked for shorter chapters and for the highlight to follow the text word by word rather than line by line. In a later trial, 78 percent said they finished more of the book than they would have in print.",
+              "The format is not offered for poetry, where line breaks carry meaning that a moving highlight can distort. For titles used in secondary schools, Fennimore plans to produce a summary at the end of each chapter. The association will review the summaries before they are recorded."
             ]
           }
         ],
@@ -5204,15 +5204,15 @@
             ],
             "body": [
               "펜니모어 프레스는 난독증이 있는 독자를 위해 설계된 오디오 형식으로 학습 도서 마흔 권을 출시했습니다. 낭독자가 읽는 동안 화면에서 해당 문장이 강조되며, 독자는 음높이를 낮추지 않고 낭독 속도를 늦출 수 있습니다.",
-              "출판사는 난독증 협회와 함께 이 형식을 개발했고, 협회는 초기 버전을 학생 120명과 시험했습니다. 학생들은 장을 더 짧게 나누고, 강조 표시가 줄 단위가 아니라 단어 단위로 글자를 따라가기를 요청했습니다. 이후 시험에서 78퍼센트가 인쇄본으로 읽을 때보다 책을 더 많이 읽었다고 답했습니다.",
-              "이 형식은 시에는 제공되지 않습니다. 시에서는 줄바꿈이 의미를 담고 있는데, 움직이는 강조 표시가 그것을 왜곡할 수 있기 때문입니다. 협회는 요약을 녹음하기 전에 검토할 예정입니다. 펜니모어는 중등학교에서 쓰는 도서를 위해 각 장 끝에 요약을 넣을 계획입니다."
+              "출판사는 난독증 협회와 함께 이 형식을 개발했고, 협회는 초기 버전을 난독증이 있는 학생 120명을 대상으로 시험했습니다. 학생들은 장을 더 짧게 나누고, 강조 표시가 줄 단위가 아니라 단어 단위로 글자를 따라가기를 요청했습니다. 이후 시험에서 78퍼센트가 인쇄본으로 읽을 때보다 책을 더 많이 읽었다고 답했습니다.",
+              "이 형식은 시에는 제공되지 않습니다. 시에서는 줄바꿈이 의미를 담고 있는데, 움직이는 강조 표시가 그것을 왜곡할 수 있기 때문입니다. 펜니모어는 중등학교에서 쓰는 도서의 각 장 끝에 요약을 넣을 계획입니다. 협회는 요약을 녹음하기 전에 검토할 예정입니다."
             ]
           }
         ],
         "questions": [
           {
             "type": "detail",
-            "q": "What helps readers follow the text in the audio format?",
+            "q": "What shows readers which sentence is being narrated?",
             "choices": [
               "A printed bookmark",
               "A slower narrator",
@@ -5221,7 +5221,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "오디오 형식에서 독자가 글을 따라가는 데 도움이 되는 것은 무엇인가?",
+              "q": "독자에게 현재 낭독하고 있는 문장을 알려 주는 기능은 무엇인가?",
               "choices": [
                 "인쇄된 책갈피",
                 "더 느린 낭독자",
@@ -5229,7 +5229,7 @@
                 "각 장 앞의 요약"
               ]
             },
-            "explain": "(C) “the corresponding sentence is highlighted on the screen”이라 낭독하는 부분이 화면에 강조됩니다. (A) 책갈피 없이 화면에서 따라가고, (B) 속도 조절은 별도 기능이며, (D) 요약은 장 도입이 아닌 끝에 계획합니다. corresponding은 ‘해당하는’입니다.",
+            "explain": "(C) “the corresponding sentence is highlighted on the screen”이라 읽는 문장에 화면 강조 표시가 나타납니다. (A) 인쇄 책갈피는 화면의 현재 문장을 표시할 수 없습니다. (B) 속도를 낮춰도 화면에서 어느 문장을 읽는지는 표시하지 못합니다. (D) 요약은 장의 끝에 제공할 예정이며 낭독 위치와 관계없습니다. corresponding은 ‘해당하는’입니다.",
             "choiceOrder": [
               0,
               2,
@@ -5256,7 +5256,7 @@
                 "출판 협회 회원들"
               ]
             },
-            "explain": "(A) “tested early versions with 120 students”라 난독증 협회가 학생 120명에게 초기판을 시험했습니다. (B) 교직원, (C) 녹음 성우, (D) 출판 협회 구성원이 실제 시험 사용자였다는 말은 없습니다. early version은 ‘초기 버전’입니다."
+            "explain": "(A) “tested early versions with 120 students with dyslexia”라 난독증 협회가 난독증이 있는 학생 120명을 대상으로 초기판을 시험했습니다. (B) 교직원, (C) 녹음 성우, (D) 출판 협회 구성원이 실제 시험 사용자였다는 말은 없습니다. early version은 ‘초기 버전’입니다."
           },
           {
             "type": "synonym",
@@ -5361,7 +5361,7 @@
           },
           {
             "type": "detail",
-            "q": "What must Dr. Yarrow do by 20 July?",
+            "q": "What does the institute ask Dr. Yarrow to do by 20 July to accept the position?",
             "choices": [
               "Confirm acceptance of the offer",
               "Send two reference letters",
@@ -5370,9 +5370,9 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "야로 박사가 7월 20일까지 해야 하는 일은 무엇인가?",
+              "q": "야로 박사가 자리를 받아들이기로 했다면, 연구소는 7월 20일까지 무엇을 해 달라고 하는가?",
               "choices": [
-                "제안 수락 여부를 확정한다",
+                "제안을 수락한다고 알린다",
                 "추천서 두 통을 보낸다",
                 "전문 면허를 확인한다",
                 "주거를 마련한다"
@@ -5415,7 +5415,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This check usually takes ten working days, so please begin it promptly.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This check usually takes ten working days, so we will begin it promptly.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5424,7 +5424,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “이 확인은 보통 10영업일이 걸리므로 서둘러 시작해 주십시오.”",
+              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “이 확인은 보통 10영업일이 걸리므로 저희가 지체 없이 시작하겠습니다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5526,8 +5526,8 @@
               "남은 열 명으로 운영한다면 점심시간을 줄이고 방마다 다섯 명을 배정할 수 있어요. 시나리오가 20분이니 시간은 맞습니다.",
               "그럼 시험관들이 두 방을 모두 맡아야 해요. 그날 시험관은 세 명뿐입니다.",
               "시험관 한 명이 두 방을 오가고 나머지 두 명은 각 방에 있으면 됩니다. 오늘 밤 일정표를 다시 짤게요.",
-              "그럼 제가 전직 환자 네 명에게 먼저 전화하고 몇 명이 가능한지 알려 드릴게요.",
-              "전직 환자 네 명은 시험동에 들어가기 전에 신분증을 발급받아야 합니다.",
+              "그럼 제가 이전에 표준화 환자로 참여한 사람 네 명에게 먼저 전화하고 몇 명이 가능한지 알려 드릴게요.",
+              "이전에 표준화 환자로 참여한 사람 네 명은 시험동에 들어가기 전에 신분증을 발급받아야 합니다.",
               "금요일까지 이름을 보내면 경비실에서 교육 당일 아침에 발급할 수 있어요.",
               "각자 가능 여부를 서면으로 확인받겠습니다.",
               "좋아요. 그중 새 시나리오를 해 본 사람이 있는지도 확인해 주세요."
@@ -5541,20 +5541,20 @@
             "choices": [
               "She wants to cancel the exam.",
               "She thinks the lunch break should be removed entirely.",
-              "She prefers changing the schedule to recruiting more staff.",
-              "She plans to reduce the number of patients needed."
+              "Changing the schedule is a backup if two replacements cannot be found.",
+              "She plans to waive the training requirement."
             ],
             "answer": 2,
             "ko": {
-              "q": "오전 11시 7분에 손이 “사람을 더 쓰는 대신 방 두 개를 운영하고 점심시간을 줄이면 됩니다”라고 한 것은 무엇을 의미하는가?",
+              "q": "오전 11시 7분에 손이 “사람을 더 쓰는 대신 방 두 개를 운영하고 점심시간을 줄일 수 있습니다”라고 한 것은 무엇을 의미하는가?",
               "choices": [
                 "시험을 취소하려는 뜻이다",
                 "점심시간을 완전히 없애야 한다고 생각한다",
-                "직원을 더 구하는 대신 일정을 바꾸는 편을 선호한다",
-                "필요한 환자 수를 줄일 계획이다"
+                "대체 인력 두 명을 구하지 못하면 일정을 바꾸는 방법이 있다",
+                "교육 참석 요건을 면제할 계획이다"
               ]
             },
-            "explain": "(C) “One examiner can move between rooms while the other two stay”라 기존 인원으로 운영하도록 일정을 바꾸려는 뜻입니다. (A) 시험을 취소하지 않고, (B) 점심은 줄일 뿐 없애지 않으며, (D) 모집 목표는 유지하되 부족할 때를 대비합니다. shorten은 ‘시간을 줄이다’입니다.",
+            "explain": "(C) “If we cannot find two more”라는 조건을 두었으므로, 대체 인력을 못 구할 때에만 방 배치와 점심 일정을 바꾸어 기존 인원으로 운영하자는 뜻입니다. (A) 시험을 취소하지 않고, (B) 점심은 줄일 뿐 없애지 않으며, (D) 16일 교육은 모든 참가자에게 필요한 조건으로 유지됩니다. shorten은 ‘시간을 줄이다’입니다.",
             "choiceOrder": [
               0,
               2,
@@ -5976,7 +5976,7 @@
             ],
             "body": [
               "From June 1, prescriptions prepared at our Bellcrest branch can be delivered to your home or workplace. Orders placed before 11:00 A.M. are delivered the same day, between 2:00 and 6:00 P.M., Monday to Friday. Orders placed later are delivered on the next working day.",
-              "Delivery is free for orders over $40 going to an address within five kilometres of the branch. Addresses beyond five kilometres are charged $5 per delivery, and orders under $40 are charged $4 wherever they go.",
+              "Orders of $40 or less are charged $4 per delivery, regardless of distance. Orders over $40 are delivered free within five kilometres of the branch and are charged $5 per delivery beyond five kilometres.",
               "A signature is required at the door. If nobody is available, the order returns to the branch and can be collected during opening hours or delivered again for the same fee.",
               "The service covers prescription medicines only; vitamins, cosmetics, and other retail items are not delivered. For a care home, one delivery may cover medicines for several residents, provided the order lists each resident separately."
             ]
@@ -6006,7 +6006,7 @@
             ],
             "body": [
               "6월 1일부터 벨크레스트 지점에서 조제한 처방약을 집이나 직장으로 배송해 드립니다. 오전 11시 이전에 접수한 주문은 평일 오후 2시에서 6시 사이에 당일 배송됩니다. 그 이후 주문은 다음 근무일에 배송됩니다.",
-              "지점에서 5킬로미터 이내 주소로 가는 40달러 초과 주문은 배송비가 무료입니다. 5킬로미터를 넘는 주소에는 배송당 5달러가 부과되며, 40달러 미만 주문은 주소와 관계없이 4달러입니다.",
+              "40달러 이하 주문은 거리에 관계없이 배송당 4달러입니다. 40달러 초과 주문은 지점으로부터 5킬로미터 이내에서 무료이고, 그보다 먼 곳은 배송당 5달러입니다.",
               "문 앞에서 서명을 받아야 합니다. 받을 사람이 없으면 주문은 지점으로 돌아가며, 영업시간에 찾아가거나 같은 요금으로 다시 배송받을 수 있습니다.",
               "배송 대상은 처방약에 한하며, 비타민, 화장품, 기타 소매 상품은 배송하지 않습니다. 요양원의 경우 주문서에 입소자별로 따로 적으면 한 번의 배송으로 여러 입소자의 약을 함께 보낼 수 있습니다."
             ]
@@ -6101,7 +6101,7 @@
                 "9달러"
               ]
             },
-            "explain": "(B) “Addresses beyond five kilometres are charged $5 per delivery”라 7km인 요양원은 5달러를 냅니다. (A) 무료는 5km 이내 주소에 보내는 40달러 초과 주문에 적용되고, (C) 4달러는 40달러 미만 주문입니다. (D) 두 요금을 더하지 않습니다. beyond는 ‘~을 넘어’입니다.",
+            "explain": "(B) 공지에서 40달러 초과 주문은 “charged $5 per delivery beyond five kilometres”라고 합니다. 요양원 주문은 약 640달러이고 받을 주소는 7km 떨어져 있어 5달러입니다. (A) 무료는 이 금액의 주문이 5km 이내일 때 적용됩니다. (C) 4달러는 40달러 이하 주문의 단일 요금입니다. (D)는 서로 다른 주문에 적용되는 두 요금을 더한 값입니다. beyond는 ‘~을 넘어’입니다.",
             "crossRef": true,
             "choiceOrder": [
               0,
@@ -6213,7 +6213,7 @@
             "body": [
               "Dear Mr. Delacroix,",
               "Our renal unit opens on 3 March and will produce about 120 litres of clinical waste a day, seven days a week. At present we have three 240-litre bins, collected on Fridays, and they are often full by Thursday morning.",
-              "We are requesting a separate weekly collection contract for the new renal unit only. Its 120 litres per day are the only waste covered by the new quote. Could the collection also move from Friday to Monday? That would give the bins the weekend to be emptied before the unit's busiest days, and it would suit our portering team better.",
+              "We are requesting a separate weekly collection contract for the new renal unit only. Its 120 litres per day are the only waste covered by the new quote. Could the collection also move from Friday to Monday? A Monday collection would clear the waste accumulated over the weekend before the unit's busiest days, and it would suit our portering team better. We will open a separate locked compound for the new unit's bins before the unit starts operating.",
               "Please confirm what the monthly charge would be and whether the collection day can be moved without a new agreement. We would also like to know whether a larger bin is possible at our site."
             ]
           }
@@ -6256,7 +6256,7 @@
             "body": [
               "들라크루아 님께,",
               "저희 신장과가 3월 3일에 문을 열고, 주 7일 하루 약 120리터의 의료 폐기물이 나올 예정입니다. 현재 240리터 용기 세 개를 금요일에 수거하고 있는데, 목요일 아침이면 자주 가득 찹니다.",
-              "신장과 전용으로 주 1회 별도 수거 계약을 요청합니다. 새 견적에는 이 부서에서 하루에 나오는 120리터만 포함해 주십시오. 수거일도 금요일에서 월요일로 옮길 수 있을까요? 그러면 주말 동안 용기를 비운 뒤 신장과가 가장 바쁜 날을 맞을 수 있고, 이송팀에도 더 편합니다.",
+              "신장과 전용으로 주 1회 별도 수거 계약을 요청합니다. 새 견적에는 이 부서에서 하루에 나오는 120리터만 포함해 주십시오. 수거일도 금요일에서 월요일로 옮길 수 있을까요? 월요일에 수거하면 신장과가 가장 바쁜 날이 오기 전에 주말에 쌓인 양을 비울 수 있고 이송팀에도 더 편합니다. 신장과가 운영을 시작하기 전에 전용 잠금 보관 구역을 마련하겠습니다.",
               "월 요금이 얼마가 될지, 새 계약 없이 수거일을 바꿀 수 있는지 확인해 주십시오. 저희 사업장에 더 큰 용기가 가능한지도 알고 싶습니다."
             ]
           }
@@ -6492,7 +6492,7 @@
             ],
             "body": [
               "냉동고를 옮기는 일은 결코 온도만의 문제가 아닙니다. 연구 실험실 40곳을 대상으로 한 조사에서 상자 일곱 개 중 하나는 최신 재고 기록과 연결되지 않았고, 상자 다섯 개 중 하나는 라벨이 바래거나 덧쓰여 있었습니다.",
-              "그 원인은 대개 부주의가 아닙니다. 긴 실험이 끝날 무렵 서둘러 상자를 넣고, 학생이 떠나고, 내용을 적어 둔 표는 더 이상 갱신되지 않습니다. 오류는 검체가 필요할 때 찾을 수 없어야 비로소 드러납니다.",
+              "그 원인은 대개 부주의가 아닙니다. 긴 실험이 끝날 무렵 서둘러 상자를 넣고, 학생이 떠나고, 내용을 적어 둔 표는 더 이상 갱신되지 않습니다. 검체가 필요해졌는데도 찾을 수 없을 때에야 오류가 드러납니다.",
               "최근 2년 안에 냉동고를 교체한 실험실들은 이전 작업 때문에 기록을 다시 만들어야 했고, 대부분 새 기록이 예전보다 정확하다고 답했습니다. 다른 팀에 주는 교훈은 간단합니다. 이전을 단순한 반출 작업이 아니라 재고 점검으로 여기고, 라벨을 붙이기 전에 모든 상자를 확인하십시오."
             ]
           },
@@ -6686,7 +6686,7 @@
             "body": [
               "A small practice can lose a surprising amount of income to claims that are never submitted, submitted twice, or returned for a missing code. Aurelian Billing Services works only with medical practices and takes over as much of the process as you wish.",
               "Claim check — we review each claim before it leaves your practice and correct errors in coding and patient details. $1.20 per claim.",
-              "Full billing — we submit claims, follow up with insurers, and post payments to your accounts. 4 percent of monthly collections.",
+              "Full billing — we submit claims, follow up with insurers, and post payments to your account in our portal. 4 percent of monthly collections.",
               "Backlog clearance — we work through claims that are more than 90 days old, correct them, and resubmit. $2.00 per claim, with a minimum of 500 claims.",
               "Setup takes ten working days from the signed agreement. We need read-only access to your practice system and a named contact who can answer questions about clinical codes. There is no setup fee, and either side may end the service with 30 days' notice."
             ]
@@ -6730,7 +6730,7 @@
             "body": [
               "작은 의원도 제출되지 않거나, 두 번 제출되거나, 코드 누락으로 반송된 청구 때문에 적지 않은 수입을 잃을 수 있습니다. 아우렐리안 청구 서비스는 의료 기관만 상대하며, 원하는 만큼 업무를 넘겨받습니다.",
               "청구 점검 — 청구가 의원을 떠나기 전에 검토해 코딩과 환자 정보의 오류를 바로잡습니다. 청구당 1.20달러.",
-              "전체 청구 — 청구를 제출하고 보험사와 후속 협의를 하며 수납액을 장부에 기록합니다. 월 수납액의 4퍼센트.",
+              "전체 청구 — 청구를 제출하고 보험사와 후속 협의를 하며 수납액을 저희 포털의 고객 계정에 기록합니다. 월 수납액의 4퍼센트.",
               "밀린 청구 정리 — 90일이 넘은 청구를 처리해 바로잡고 다시 제출합니다. 청구당 2.00달러, 최소 500건.",
               "준비에는 계약서 서명 후 근무일 기준 10일이 걸립니다. 의원 시스템에 대한 읽기 전용 접근 권한과 임상 코드에 관해 답해 줄 담당자 한 명이 필요합니다. 준비 비용은 없으며 어느 쪽이든 30일 전에 통보하면 서비스를 끝낼 수 있습니다."
             ]
@@ -6741,7 +6741,7 @@
               "아우렐리안 청구 서비스 — 고객 안내"
             ],
             "body": [
-              "모든 기록은 국내 서버에 보관됩니다. 청구를 처리하는 직원은 모두 이중 인증이 적용된 개인 계정을 사용하며, 공용 로그인은 허용되지 않고 퇴사 당일 접근 권한이 회수됩니다.",
+              "모든 기록은 이 지역의 서버에 보관됩니다. 청구를 처리하는 직원은 모두 이중 인증이 적용된 개인 계정을 사용하며, 공용 로그인은 허용되지 않고 퇴사 당일 접근 권한이 회수됩니다.",
               "업무를 시작하기 전에 의원은 데이터 처리 계약서에 서명하고 접근 권한 승인을 담당할 사람 한 명을 지정해야 합니다. 저희는 매달 누가 어떤 기록을 언제 열었는지 보여 주는 감사 로그를 제공합니다.",
               "저희는 이메일로 데이터를 주고받지 않습니다. 파일은 저희 포털로 교환하며, 암호화된 파일을 보내고 싶은 의원은 보안 담당자의 동의를 받아야만 그렇게 할 수 있습니다.",
               "지원은 평일 오전 7시부터 오후 7시까지 제공되며, 긴급 사안은 두 시간 안에 답변합니다."

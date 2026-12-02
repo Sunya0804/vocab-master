@@ -7,11 +7,11 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "lab",
-        "alt": "여자가 탁자 뒤에서 얕은 둥근 접시 위로 가는 도구를 들고 있다. 오른쪽에 작은 병들이 세워져 있다.",
+        "alt": "여자가 작업대 뒤에 서서 얕은 접시 쪽으로 손을 뻗고 있다. 접시 오른쪽에는 작은 병 세 개가 놓여 있다.",
         "choices": [
           "She's labeling a row of glass bottles.",
           "She's wiping the counter with a cloth.",
-          "She's holding a tool over a shallow dish.",
+          "A shallow dish is on the counter in front of a woman.",
           "She's opening a new box of gloves."
         ],
         "answer": 2,
@@ -19,7 +19,7 @@
           "choices": [
             "여자가 유리병 여러 개에 표시를 붙이고 있다.",
             "여자가 천으로 작업대를 닦고 있다.",
-            "여자가 얕은 접시 위로 도구를 들고 있다.",
+            "여자 앞의 작업대 위에 얕은 접시가 놓여 있다.",
             "여자가 새 장갑 상자를 열고 있다."
           ]
         },
@@ -28,7 +28,7 @@
           "action",
           "absent"
         ],
-        "explain": "(C) 'over a shallow dish'는 ‘얕은 접시 위로’라는 뜻으로, 손에 든 도구 끝이 탁자의 얕은 접시 위에 있어 정답이다. (A)는 병에 표지를 붙이는 모습이 없고, (B)는 상판을 닦는 천을 들고 있지 않으며, (D)는 장갑 상자도 보이지 않는다.",
+        "explain": "(C) “A shallow dish is on the counter”와 같이 여자 앞 작업대에 얕은 접시가 놓여 있습니다. (A) 작은 병들은 오른쪽에 놓여 있고 여자가 라벨을 붙이지 않습니다. (B) 작업대를 닦는 천은 보이지 않습니다. (D) 장갑 상자를 여는 동작도 없습니다. shallow dish는 ‘얕은 접시’입니다.",
         "id": "m-p1-26-01",
         "test": 26,
         "image": "images/mock/m1-26-1-v2.webp"
@@ -574,23 +574,23 @@
         "q": "Have all the researchers signed the ethics forms?",
         "choices": [
           "The form is three pages long.",
-          "Two of them are still traveling.",
-          "Yes, the office closes at five."
+          "Two of them are still traveling, and we don't have their signatures yet.",
+          "The office closes at five."
         ],
         "answer": 1,
         "ko": {
           "q": "연구원 전원이 윤리 서약서에 서명했나요?",
           "choices": [
-            "그 서식은 세 장짜리예요.",
-            "두 명은 아직 출장 중이에요.",
-            "네, 사무실은 5시에 닫아요."
+            "그 서식은 세 쪽 분량이에요.",
+            "두 명은 아직 여행 중이고, 그분들의 서명은 아직 받지 못했어요.",
+            "사무실은 5시에 닫아요."
           ]
         },
         "trap": [
           "related-word",
           "wrong-subject"
         ],
-        "explain": "(B) “Two of them are still traveling”은 출장 중인 두 사람의 서명이 아직 남았다는 응답입니다. (A)는 서식 분량, (C)는 사무실 폐장 시각이라 서명을 마쳤는지와 관계가 없습니다. ethics form은 ‘연구윤리 서류’입니다.",
+        "explain": "(B) “we don't have their signatures yet”은 아직 여행 중인 연구원 두 사람의 서명이 남았다는 뜻입니다. (A)의 세 쪽은 서식 분량입니다. (C)의 사무실 마감 시각도 연구원들이 모두 서명했는지는 알려 주지 않습니다. signature는 ‘서명’입니다.",
         "test": 26,
         "id": "m-p2-26-14",
         "choiceOrder": [
@@ -802,7 +802,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "(C) “I'll get to it after this call”은 통화가 끝나면 검사실 물품을 채우겠다는 말입니다. (A)는 검사 날짜, (B)는 검사를 시행한 방식만 말합니다. restock은 ‘물품을 다시 채우다’입니다.",
+        "explain": "(A) “I'll get to it after this call”은 통화가 끝나면 진료실의 물품을 채우겠다는 응답입니다. (B)는 비슷하게 들리는 examined를 써서 꼼꼼히 검사됐다고 답합니다. (C)의 exams는 다음 주 시험을 가리키며 진료실 물품의 보충과는 관계없습니다. restock은 ‘물품을 다시 채우다’입니다.",
         "test": 26,
         "id": "m-p2-26-21",
         "choiceOrder": [
@@ -1018,7 +1018,7 @@
                 "추가 요금을 받는다."
               ]
             },
-            "explain": "(A) “That unit can take eight appointments on Thursday”라 목요일 이동 장비에 여덟 건을 배정할 수 있습니다. (B) 동관 안이 아니라 주차장에 있고, (C) 금요일 도착과 (D) 추가 요금은 모두 실제 안내와 다릅니다. appointment는 ‘진료 예약’입니다."
+            "explain": "(A) “That unit can take eight appointments on Thursday”에 따르면 목요일 이동 장비에 여덟 건을 배정할 수 있습니다. (B) 주차장에 있다는 말은 있지만 주차장이 동관 옆인지는 밝히지 않았습니다. (C) 장비는 이미 주차장에 있고 (D) 검사 비용은 평소와 같습니다. appointment는 ‘검사 예약’입니다."
           },
           {
             "type": "next",
@@ -1491,7 +1491,7 @@
               "He wants the incomplete forms deleted.",
               "He doubts that patients filled in the forms.",
               "He thinks the folder should be renamed.",
-              "He is troubled that the problem went unnoticed."
+              "He is concerned that the forms have not been reaching reception."
             ],
             "answer": 3,
             "ko": {
@@ -1500,10 +1500,10 @@
                 "미완성 서식을 삭제하려는 것이다.",
                 "환자들이 서식을 작성했는지 의심하는 것이다.",
                 "폴더 이름을 바꿔야 한다고 생각하는 것이다.",
-                "문제가 그동안 발견되지 않은 점을 걱정하는 것이다."
+                "양식이 접수처에 전달되지 않은 점을 걱정하는 것이다."
               ]
             },
-            "explain": "(D) “That's the second week of this”라 남자는 2주 동안 서식이 접수처까지 못 온 점을 문제 삼습니다. (A) 지우는 대신 출력하고, (B) 환자의 작성 사실을 의심하지 않으며, (C) 폴더 이름보다 저장 경로가 문제입니다. go nowhere는 여기서 ‘전달되지 않다’입니다."
+            "explain": "(D) “the forms are saving to a folder our system never checks”에서 제출된 양식은 접수처에서 보지 않는 폴더에 쌓였습니다. 남자는 그 문제로 환자들이 같은 내용을 다시 작성해 온 것을 우려합니다. (A) 미완성 양식을 삭제하자는 말은 없고 (B) 환자들이 양식을 입력한 사실은 확인했습니다. (C) 폴더 이름을 바꾸자는 말이 아니라 올바른 저장 위치로 고치려는 상황입니다. go nowhere는 여기서 ‘가야 할 곳에 전달되지 않다’입니다."
           }
         ]
       },
@@ -2897,7 +2897,7 @@
           }
         ],
         "scriptKo": [
-          "코란과 인근 지역의 간호사들은 이제 집을 떠나지 않고도 의무 보수 교육을 마칠 수 있어요.",
+          "코란과 인근 지역에서 면허를 가진 간호사들은 이제 집을 떠나지 않고도 의무 보수 교육을 마칠 수 있어요.",
           "루미에라 러닝의 온라인 모듈 열두 개는 감염 관리, 상처 간호, 그리고 가족과 나누는 어려운 대화를 다뤄요.",
           "모듈마다 40분 정도 걸리고, 중간에 멈췄다가 원할 때 다시 이어 볼 수 있어요.",
           "구독자에게는 인쇄된 학습 안내서와 연습 문제 은행 무제한 이용도 함께 드려요.",
@@ -3004,7 +3004,7 @@
         ],
         "scriptKo": [
           "좋은 아침입니다. 토요일 한 시간을 내어 이 기록 워크숍에 참석해 주셔서 감사해요.",
-          "지난달 감사에서 야간 근무조가 활력 징후를 활력 징후 표가 아니라 메모란에 입력하고 있었다는 점이 드러났어요.",
+          "지난달 감사에서 저녁 근무조가 활력 징후를 활력 징후 표가 아니라 메모란에 입력하고 있었다는 점이 드러났어요.",
           "그건 서류상의 문제가 아니에요. 새벽 2시에 환자가 중환자실로 옮겨질 때, 받는 간호사는 그 수치가 한곳에 모여 있어야 하거든요.",
           "그래서 오늘은 활력 징후 전체를 90초 안에 입력하는 연습을 할 거예요.",
           "평가하는 사람은 없고, 여기서 하는 실수는 오히려 쓸모가 있어요. 어떤 화면을 아직 바꿔야 하는지 보여 주니까요.",
@@ -3716,7 +3716,7 @@
         "test": 26,
         "type": "verb",
         "difficulty": 3,
-        "q": "The clinic's records showed that the vaccine shipment ------- at the wrong temperature for nearly six hours.",
+        "q": "The clinic's records showed that, before the shipment was moved to another refrigerator on Thursday, it ------- at the wrong temperature for nearly six hours.",
         "choices": [
           "has been kept",
           "is kept",
@@ -3724,8 +3724,8 @@
           "had been kept"
         ],
         "answer": 3,
-        "ko": "진료소 기록에 따르면 그 백신 화물은 거의 6시간 동안 잘못된 온도에 보관되어 있었던 것으로 드러났다.",
-        "explain": "(D) 과거에 기록을 확인하니 이미 잘못된 온도에서 6시간 보관된 상태였으므로 had been kept입니다. (A)는 현재완료, (B)는 현재의 수동형, (C)는 백신이 직접 보관한다는 능동형입니다. shipment는 ‘배송 물량’입니다."
+        "ko": "진료소 기록을 확인한 결과, 백신 배송분은 목요일에 다른 냉장고로 옮기기 전에 거의 6시간 동안 잘못된 온도에서 보관되었다.",
+        "explain": "(D) “before the shipment was moved”가 기준이 되는 과거 시점입니다. 잘못된 온도에서 보관한 일은 옮기기 전에 일어났고, 배송분은 보관되는 대상이므로 had been kept를 씁니다. (A) has been kept는 현재를 기준으로 삼고 (B) is kept는 현재의 보관 상태를 나타냅니다. (C) keeps는 배송분이 직접 무언가를 보관하는 능동형입니다. shipment는 ‘배송 물량’입니다."
       },
       {
         "id": "m-p5-26-05",
@@ -3741,7 +3741,7 @@
         ],
         "answer": 0,
         "ko": "엘스페스 펜윅 박사는 검사 결과를 주치의에게 전달하기 전에 직접 검토했다.",
-        "explain": "(A) 검토한 사람이 펜윅 박사 본인임을 강조하므로 herself가 맞습니다. (B) her는 목적격이나 소유격, (C) hers는 소유대명사, (D) she는 다음 절의 주격으로, 주어의 직접 행동을 강조하지 못합니다. forward는 ‘전달하다’입니다."
+        "explain": "(A) 검토한 사람이 펜윅 박사 본인임을 강조하므로 herself가 맞습니다. (B) her는 목적격이나 소유격, (C) hers는 소유대명사, (D) she는 절의 주어로 쓰는 대명사라 이미 주어와 서술어가 있는 문장에서 검토 행위의 주체를 강조하지 못합니다. forward는 ‘전달하다’입니다."
       },
       {
         "id": "m-p5-26-06",
@@ -4044,7 +4044,7 @@
           "purchased"
         ],
         "answer": 1,
-        "ko": "그 병원은 대기 시간을 줄이기 위해 올해 말 두 번째 MRI 장비를 구입할 계획이다.",
+        "ko": "그 병원은 대기 시간을 줄이기 위해 올해 안에 두 번째 MRI 장비를 구입할 계획이다.",
         "explain": "(B) plan 다음에 앞으로 하려는 구매를 to purchase로 씁니다. (A) purchase는 연결 표시 없는 원형이고, (C) purchasing은 이 문장의 plan과 직접 결합하지 않으며, (D) purchased는 분사입니다. reduce waiting times는 ‘대기 시간을 줄이다’입니다."
       },
       {
@@ -4340,20 +4340,20 @@
           {
             "type": "sentence",
             "choices": [
-              "Rinsing a container uses about two liters of water.",
+              "The loading dock was built in 2003.",
               "Please report any spill near the dock to the safety office without delay.",
               "The safety office is on the second floor of the north wing.",
               "Waste from the south wing is handled under a separate agreement."
             ],
             "ko": {
               "choices": [
-                "용기를 헹구는 데 물이 약 2리터 듭니다.",
+                "하역장은 2003년에 지어졌습니다.",
                 "하역장 근처에서 유출이 생기면 지체 없이 안전관리실에 알려 주십시오.",
                 "안전관리실은 북쪽 별관 2층에 있습니다.",
                 "남쪽 별관의 폐기물은 별도 계약에 따라 처리됩니다."
               ]
             },
-            "explain": "(B) 폐기물 집결 장소의 작업 안내를 “report any spill near the dock”이라는 유출 신고 지시로 마무리합니다. (A)는 세척 물 사용량, (C)는 안전팀의 위치, (D)는 남관의 별도 계약입니다. without delay는 ‘지체 없이’입니다.",
+            "explain": "(B) 빈 용기를 하역장 옆에 두라는 지시에 이어 “report any spill near the dock”으로 그 구역에서 유출을 발견했을 때 할 일까지 알려 줍니다. (A) 하역장 건립 연도는 작업 안내와 무관합니다. (C)는 안전관리실의 위치만 말하고 (D)는 이 안내의 대상이 아닌 남쪽 별관의 계약을 다룹니다. without delay는 ‘지체 없이’입니다.",
             "blank": 4,
             "answer": 1
           }
@@ -4492,7 +4492,7 @@
           "The air conditioning in the east room is {4} from a separate panel, so the temperature can be lowered for the afternoon sessions. Two of the folding tables have legs that can be raised, which will help if the floor is uneven. Please arrive fifteen minutes early on July 7 to help with the final setup."
         ],
         "paragraphsKo": [
-          "시설팀이 7월 3일에 지하실에서 접이식 탁자 네 개를 동쪽 교육실로 {1} 것입니다. {2} 우리 관리자 역량 과정의 7월 회차는 7월 7일에 시작하며, 참가자 두 명이 한 조가 되어 각자 탁자 하나를 사용합니다.",
+          "시설팀이 7월 3일에 지하실에서 접이식 탁자 네 개를 동쪽 교육실로 {1} 것입니다. {2} 우리 관리자 역량 과정의 7월 회차는 7월 7일에 시작하며, 참가자는 두 명씩 짝을 이루어 조마다 탁자 한 개를 함께 사용합니다.",
           "오래된 선반은 5월에 철거되었고, 낡은 카펫은 6월 30일에 {3}. 7월 1일에는 교실이 계속 닫혀 있었고 7월 3일에 다시 엽니다. 아래쪽 벽에는 선반을 고정했던 자리의 좁은 흔적이 남아 있어 탁자를 그쪽에서 떨어뜨려 놓아야 합니다. 첫 수업 전에 프로젝터 케이블이 새 배치까지 닿는지 확인해 주십시오.",
           "동쪽 교실의 냉방은 별도 패널에서 {4}, 오후 수업을 위해 온도를 낮출 수 있습니다. 접이식 탁자 중 두 개는 다리 높낮이를 조절할 수 있어 바닥이 고르지 않을 때 도움이 됩니다. 7월 7일에는 마무리 배치를 돕기 위해 15분 일찍 도착해 주십시오."
         ],
@@ -4948,7 +4948,7 @@
             ],
             "body": [
               "존경하는 인그램 선생님께,",
-              "7월 9일 진료 보조원 열네 명을 대상으로 하는 채혈 워크숍을 기대하고 있습니다. 저희 강사가 8시 30분에 도착해 준비하고, 수업은 9시부터 4시까지 진행됩니다. 강의실에는 탁자 여섯 개와 세면대가 있어야 하며, 채혈 도구와 날카로운 폐기물 용기는 저희가 가져갑니다. 참가자는 굽이 낮은 신발을 신고 진료소 신분증을 가져오십시오. 평가에는 최근 기록을 바탕으로 하는 짧은 사례 토론이 있습니다.",
+              "7월 9일 진료 보조원 열네 명을 대상으로 하는 채혈 워크숍을 기대하고 있습니다. 저희 강사가 8시 30분에 도착해 준비하고, 수업은 9시부터 4시까지 진행됩니다. 강의실에는 탁자 여섯 개를 갖추고 세면대를 이용할 수 있어야 하며, 채혈 도구와 날카로운 폐기물 용기는 저희가 가져갑니다. 참가자는 굽이 낮은 신발을 신고 진료소 신분증을 가져오십시오. 평가에는 최근 기록을 바탕으로 하는 짧은 사례 토론이 있습니다.",
               "참가자는 점심 전에 실기 평가를 받습니다. 평가를 통과하면 워크숍 후 10영업일 안에 수료증을 우편으로 보내 드립니다. 6월 25일까지 최종 명단을 보내 주시고, 승합차 두 대에 주차 허가증이 필요한지도 알려 주십시오. 차와 커피는 제공되며 점심은 포함되지 않습니다.",
               "감사합니다,",
               "로컨 펜윅, 교육 과정 책임자"
@@ -4992,11 +4992,11 @@
               "choices": [
                 "채혈 도구와 폐기물 용기",
                 "인쇄된 교재 열네 권",
-                "탁자 여섯 개와 세면대",
+                "탁자 여섯 개와 이용할 수 있는 세면대",
                 "강사용 승합차 두 대"
               ]
             },
-            "explain": "(C) “The room should have six tables and access to a sink”라 의원에는 탁자 여섯 개와 세면대를 준비할 책임이 있습니다. (A) 채혈 장비는 교육업체가 가져오고, (B) 교재 인쇄 없이 (D) 밴은 주차 허가 여부만 확인합니다. access to는 ‘~을 이용할 수 있음’입니다."
+            "explain": "(C) “six tables and access to a sink”는 탁자 여섯 개를 갖추고 세면대를 이용할 수 있어야 한다는 뜻입니다. (A)의 채혈 도구와 폐기물 용기는 교육 업체가 가져옵니다. (B)의 인쇄 교재를 준비해 달라는 요청은 없고, (D)의 차량은 주차 허가증이 필요한지만 확인합니다. access to는 ‘~을 이용할 수 있음’입니다."
           },
           {
             "type": "inference",
@@ -5137,7 +5137,7 @@
               ]
             ],
             "body": [
-              "전체 과정을 수강한 경우에만 표시된 시간이 기록됩니다. 15분 넘게 늦게 도착한 참가자는 해당 과정의 절반만 인정받습니다.",
+              "개별 수업을 처음부터 끝까지 들었을 때만 표에 나온 시간이 전부 인정됩니다. 15분 넘게 늦게 도착한 참가자는 해당 과정의 절반만 인정받습니다.",
               "과정을 놓친 직원은 6주 안에 벨크레스트 캠퍼스에서 같은 과정을 들을 수 있으며, 그 시간이 이 기록으로 이전됩니다. 기록에 관한 질문은 개별 강사가 아니라 전문성 개발 사무실로 보내야 합니다.",
               "작성된 기록은 매월 말 전문성 개발 사무실로 보내지며 5년간 보관됩니다."
             ]
@@ -5511,7 +5511,7 @@
               "네. 인쇄 허가는 이번 판에만 적용되어서 재쇄를 하려면 새로 신청해야 해요. 조판이 끝난 뒤 사진을 빼는 것보다 지금 디지털 사용료를 내는 편이 간단합니다.",
               "그래서 인쇄소에 뭔가를 보내기 전에 디지털 조건을 문서로 받아 두려는 거예요.",
               "오늘 디지털 허가를 신청할게요. 인쇄 부수와 판매 지역을 알려 달라고 했으니 두 가지를 알려 주세요.",
-              "인쇄 부수는 8,000부이고, 지역은 영어권 전 세계예요. 중동판도 같은 사진을 쓰니 허가 하나로 둘 다 커버될 거예요.",
+              "인쇄 부수는 8,000부이고, 영어판의 판매 지역은 전 세계예요. 중동판도 같은 사진을 쓰니 허가 하나로 둘 다 커버될 거예요.",
               "좋아요. 허가가 페이지를 보낸 뒤에 와도 교정 단계에서 출처 표시를 넣을 수 있어요.",
               "교정 일정에 여유가 있을 때만 가능해요. 인쇄소는 30일까지 최종 파일을 원합니다.",
               "28일까지는 한 페이지를 붙잡아 둘 수 있지만 그 이상은 안 돼요."
@@ -6128,7 +6128,7 @@
                 "2시간"
               ]
             },
-            "explain": "(C) 팀당 “a maximum of six hours in any week”이고 면역학 팀은 월·수요일에 3시간씩 이미 썼습니다. (A) 6시간은 추가분이 아닌 주간 한도이며 (B) 3시간과 (D) 2시간 모두 남아 있지 않습니다. weekly allowance는 ‘주간 허용 시간’입니다.",
+            "explain": "(C) 팀당 “a maximum of six hours in any week”이고 면역학 팀은 월·수요일에 3시간씩 이미 예약했습니다. (A) 6시간은 추가분이 아닌 주간 한도이며 (B) 3시간과 (D) 2시간 모두 남아 있지 않습니다. weekly allowance는 ‘주간 허용 시간’입니다.",
             "crossRef": true
           },
           {
@@ -6440,7 +6440,7 @@
             ],
             "body": [
               "From June 2, our couriers will call at member clinics three times each weekday: at 8:30 A.M., 12:30 P.M., and 4:30 P.M. Each clinic may hand over up to twenty boxes at one collection, and no single box may weigh more than four kilograms.",
-              "Routine samples that reach our laboratory before 6:00 P.M. are tested overnight and reported the next morning. A box that arrives after the last collection is stored and tested the following night.",
+              "Routine samples that reach our laboratory before 6:00 P.M. are tested overnight and reported the next morning. A box that reaches the laboratory at or after 6:00 P.M. is stored and tested the following night.",
               "Samples that need urgent handling carry a red label. These must not be placed in the courier boxes. The clinic should send them to the hospital laboratory on Corran Street with a member of its own staff; the hospital accepts urgent samples at any hour.",
               "Clinics that expect to need more boxes than usual should ask our supplies office for them two working days in advance."
             ]
@@ -6469,9 +6469,9 @@
             ],
             "body": [
               "Hello,",
-              "On Friday we will have 96 routine tubes ready by 11:00 A.M., and six clotting tests that need urgent handling will be ready at the same time. In the past we have sent two boxes, but I am not sure that will be enough now that our evening clinic has opened.",
+              "On Friday, June 6, we will have 96 routine tubes ready by 11:00 A.M., and six clotting tests that need urgent handling will be ready at the same time. In the past we have sent two boxes, but I am not sure that will be enough now that our evening clinic has opened.",
               "Our van driver leaves for the hospital at 11:30 A.M. on Friday. We plan to send the urgent samples with him.",
-              "Please confirm that the 12:30 collection can take everything, and let me know whether we should ask your supplies office for additional boxes for that day. Our clinic is in Dunmoor, about twenty minutes from your laboratory."
+              "Please confirm that the 12:30 collection can take all the routine samples, and let me know whether we should ask your supplies office for additional boxes for that day. Our clinic is in Dunmoor, about twenty minutes from your laboratory."
             ]
           }
         ],
@@ -6483,7 +6483,7 @@
             ],
             "body": [
               "6월 2일부터 저희 택배 기사가 평일마다 회원 의원을 세 번 방문합니다. 오전 8시 30분, 낮 12시 30분, 오후 4시 30분입니다. 각 의원은 한 번에 최대 20상자까지 맡길 수 있으며, 상자 하나의 무게는 4킬로그램을 넘을 수 없습니다.",
-              "오후 6시 이전에 저희 검사실에 도착한 일반 검체는 밤새 검사되어 다음 날 아침 보고됩니다. 마지막 수거 이후에 도착한 상자는 보관되었다가 그다음 날 밤에 검사됩니다.",
+              "오후 6시 전에 저희 검사실에 도착한 일반 검체는 밤새 검사되어 다음 날 아침 보고됩니다. 오후 6시 정각이나 그 뒤에 검사실에 도착한 상자는 보관되었다가 그다음 날 밤에 검사됩니다.",
               "긴급 처리가 필요한 검체에는 빨간 라벨을 붙입니다. 이런 검체는 택배 상자에 넣으면 안 됩니다. 의원 직원이 직접 코란 스트리트에 있는 병원 검사실로 가져가야 하며, 병원은 긴급 검체를 아무 때나 접수합니다.",
               "평소보다 상자가 더 필요할 것으로 예상되는 의원은 두 근무일 전에 저희 물품 사무소에 요청해야 합니다."
             ]
@@ -6510,9 +6510,9 @@
             ],
             "body": [
               "안녕하세요.",
-              "금요일에 일반 검체 96개가 오전 11시까지 준비되고, 긴급 처리가 필요한 응고 검사 6건도 같은 시각에 준비됩니다. 지금까지는 상자 두 개를 보내 왔지만, 야간 진료를 시작한 뒤로는 그것으로 충분할지 확실하지 않습니다.",
+              "6월 6일 금요일에 일반 검체 96개가 오전 11시까지 준비되고, 긴급 처리가 필요한 응고 검사 6건도 같은 시각에 준비됩니다. 지금까지는 상자 두 개를 보내 왔지만, 야간 진료를 시작한 뒤로는 그것으로 충분할지 확실하지 않습니다.",
               "저희 밴 운전기사는 금요일 오전 11시 30분에 병원으로 출발합니다. 긴급 검체는 그 편에 보낼 계획입니다.",
-              "12시 30분 수거로 모든 검체를 가져갈 수 있는지 확인해 주시고, 그날을 위해 물품 사무소에 상자를 더 요청해야 하는지도 알려 주십시오. 저희 의원은 던무어에 있고 검사실에서 차로 약 20분 거리입니다."
+              "12시 30분 수거로 일반 검체를 모두 가져갈 수 있는지 확인해 주시고, 그날을 위해 물품 사무소에 상자를 더 요청해야 하는지도 알려 주십시오. 저희 의원은 던무어에 있고 검사실에서 차로 약 20분 거리입니다."
             ]
           }
         ],
@@ -6609,7 +6609,7 @@
             "choices": [
               "That the clinic's portal account is active",
               "That urgent tests are reported within a day",
-              "That the 12:30 collection can take all the samples",
+              "That the 12:30 collection can take all the routine samples",
               "That the clinic can pay on a monthly account"
             ],
             "answer": 2,
@@ -6618,11 +6618,11 @@
               "choices": [
                 "의원의 포털 계정이 활성화되어 있는지",
                 "긴급 검사가 하루 안에 보고되는지",
-                "12시 30분 수거로 모든 검체를 가져갈 수 있는지",
+                "12시 30분 수거로 일반 검체를 모두 가져갈 수 있는지",
                 "의원이 월 단위로 대금을 낼 수 있는지"
               ]
             },
-            "explain": "(C) “Please confirm that the 12:30 collection can take everything”이라 12시 반 수거가 준비량을 감당할지 묻습니다. (A) 포털 활성화, (B) 긴급 검사 처리 시간, (D) 월별 결제 여부가 답변을 요청한 내용은 아닙니다. collection은 ‘수거편’입니다."
+            "explain": "(C) “the 12:30 collection can take all the routine samples”라 정오 이후 택배편에 일반 검체를 모두 실을 수 있는지 확인을 요청합니다. 긴급 검체는 앞서 병원에 가는 자체 기사편으로 보내기로 했습니다. (A) 포털 이용, (B) 긴급 검사 결과가 나오는 시간, (D) 월 단위 결제는 이 메일의 요청 사항이 아닙니다. routine sample은 ‘일반 검체’입니다."
           }
         ]
       },
@@ -6640,7 +6640,7 @@
             ],
             "body": [
               "The end of a clinic day is often spent typing. Kalliope Transcription turns your recorded notes into finished reports, laid out in your own template, with patient details checked against the recording.",
-              "Standard — returned within 24 hours. $0.09 per line.",
+              "Standard — returned within 24 hours, excluding weekends. $0.09 per line.",
               "Priority — returned within six hours, counted only between 8:00 A.M. and 6:00 P.M. on weekdays. $0.14 per line.",
               "Overnight — dictation received by 9:00 P.M. is returned by 7:00 A.M. on the next working day. $0.12 per line.",
               "Specialist vocabulary — reports in cardiology, orthopaedics, and oncology are checked by a transcriptionist who works only in that field. Add $0.02 per line.",
@@ -6684,7 +6684,7 @@
             ],
             "body": [
               "진료가 끝난 뒤의 시간은 대개 타이핑으로 흘러갑니다. 칼리오페는 녹음한 내용을 완성된 보고서로 만들어 귀 기관의 서식에 맞추어 배치하고, 환자 정보를 녹음과 대조해 확인합니다.",
-              "표준 — 24시간 이내 반환. 줄당 0.09달러.",
+              "표준 — 주말을 제외하고 24시간 이내 반환. 줄당 0.09달러.",
               "우선 — 6시간 이내 반환하며, 시간은 평일 오전 8시부터 오후 6시 사이만 계산합니다. 줄당 0.14달러.",
               "야간 — 오후 9시까지 접수된 녹음은 다음 근무일 오전 7시까지 반환합니다. 줄당 0.12달러.",
               "전문 용어 — 심장학, 정형외과, 종양학 보고서는 해당 분야만 담당하는 전문가가 확인합니다. 줄당 0.02달러가 추가됩니다.",
@@ -6784,7 +6784,7 @@
                 "전문 용어 옵션을 붙인 표준"
               ]
             },
-            "explain": "(C) “received by 9:00 P.M. is returned by 7:00 A.M. on the next working day”인 야간형은 저녁 녹음을 다음 날 8시 전에 줍니다. (A)는 24시간, (B)는 업무시간만 세고, (D) 전문용어 옵션은 표준형 시간을 줄이지 않습니다. overnight는 ‘야간 처리’입니다.",
+            "explain": "(C) “received by 9:00 P.M. is returned by 7:00 A.M. on the next working day”인 야간형은 저녁 녹음을 다음 날 8시 전에 줍니다. (A)는 주말을 제외하고 24시간 이내 반환, (B)는 업무시간만 세고, (D) 전문용어 옵션은 표준형 시간을 줄이지 않습니다. overnight는 ‘야간 처리’입니다.",
             "crossRef": true
           },
           {

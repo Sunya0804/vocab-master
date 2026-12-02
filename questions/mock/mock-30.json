@@ -71,7 +71,7 @@
         "choices": [
           "He's changing the bicycle's rear wheel.",
           "He's locking the bicycle to a rack.",
-          "He's inflating a bicycle tire with a pump.",
+          "He's holding the handle of a pump beside a bicycle.",
           "He's riding the bicycle on the sidewalk."
         ],
         "answer": 2,
@@ -79,7 +79,7 @@
           "choices": [
             "남자가 자전거 뒷바퀴를 교체하고 있다.",
             "남자가 자전거를 거치대에 묶고 있다.",
-            "남자가 펌프로 자전거 타이어에 바람을 넣고 있다.",
+            "남자가 자전거 옆에서 펌프 손잡이를 잡고 있다.",
             "남자가 보도에서 자전거를 타고 있다."
           ]
         },
@@ -88,7 +88,7 @@
           "action",
           "position"
         ],
-        "explain": "(C) 'inflating a bicycle tire with a pump'는 펌프로 자전거 타이어에 공기를 넣는 동작이다. 펌프 손잡이 아래의 호스가 바퀴에 닿는다. (A)는 뒷바퀴는 프레임 아래에 달려 있다, (B)는 자전거를 거치대에 잠그는 장치가 보이지 않는다, (D)는 남자는 자전거에 올라타지 않았다.",
+        "explain": "(C) 'holding the handle of a pump'는 ‘펌프 손잡이를 잡고 있다’는 뜻이다. 남자의 손은 자전거 옆에 세운 펌프의 가로 손잡이를 잡고 있다. (A)는 뒷바퀴가 이미 달려 있어 교체 중인 장면이 아니다. (B)는 자전거를 고정할 거치대가 보이지 않는다. (D)는 남자가 타고 있는 대신 자전거 옆에 서 있다.",
         "id": "m-p1-30-03",
         "test": 30,
         "image": "images/mock/m1-30-3-v2.webp"
@@ -548,7 +548,7 @@
         "q": "Is the training budget approved for next year?",
         "choices": [
           "The training is in March.",
-          "Yes, the budget meeting was long.",
+          "The budget meeting lasted two hours.",
           "It's still being discussed by finance."
         ],
         "answer": 2,
@@ -556,7 +556,7 @@
           "q": "내년 교육 예산은 승인됐나요?",
           "choices": [
             "교육은 3월에 있어요.",
-            "네, 예산 회의가 길었어요.",
+            "예산 회의는 두 시간 걸렸어요.",
             "재무팀이 아직 논의 중이에요."
           ]
         },
@@ -580,7 +580,7 @@
         "choices": [
           "Only those in direct contact with patients.",
           "The ward has twenty beds.",
-          "Yes, the shot is quick."
+          "The shot takes only a moment."
         ],
         "answer": 0,
         "ko": {
@@ -588,7 +588,7 @@
           "choices": [
             "환자를 직접 대하는 사람만 맞으면 돼요.",
             "병동에는 침대가 스무 개 있어요.",
-            "네, 주사는 금방 끝나요."
+            "주사는 잠깐이면 끝나요."
           ]
         },
         "trap": [
@@ -605,23 +605,23 @@
         "q": "Have the reviewers returned their comments on the thesis?",
         "choices": [
           "The thesis is ninety pages.",
-          "One of them asked for an extension.",
-          "Yes, the defense is in June."
+          "One of them still needs more time.",
+          "The defense is scheduled for June."
         ],
         "answer": 1,
         "ko": {
-          "q": "심사자들이 논문 의견을 돌려줬나요?",
+          "q": "심사위원들이 논문 심사 의견을 보내왔나요?",
           "choices": [
-            "논문은 구십 장이에요.",
-            "한 명이 기한 연장을 요청했어요.",
-            "네, 논문 심사는 6월에 있어요."
+            "논문은 구십 쪽 분량이에요.",
+            "한 명은 아직 시간이 더 필요하대요.",
+            "논문 구두 심사는 6월로 잡혔어요."
           ]
         },
         "trap": [
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(B) “One of them asked for an extension”이라 심사자 한 명이 기간을 더 달라고 해 의견이 모두 오지 않았습니다. (A)는 논문 분량, (C)는 구두 심사가 열리는 달입니다. ask for an extension은 ‘기한 연장을 요청하다’입니다.",
+        "explain": "(B) “One of them still needs more time”이라 심사위원 한 명이 아직 의견을 내지 않았음을 알 수 있습니다. (A)는 논문 분량, (C)는 구두 심사 일정으로, 서면 의견을 모두 받았는지는 알려 주지 않습니다. need more time은 ‘시간이 더 필요하다’입니다.",
         "test": 30,
         "id": "m-p2-30-15",
         "choiceOrder": [
@@ -813,7 +813,7 @@
         "choices": [
           "I'll be at a conference that day.",
           "The meeting starts at ten.",
-          "Yes, the findings were clear."
+          "The findings were very clear."
         ],
         "answer": 0,
         "ko": {
@@ -821,7 +821,7 @@
           "choices": [
             "저는 그날 학회에 가 있어요.",
             "회의는 10시에 시작해요.",
-            "네, 결과는 명확했어요."
+            "연구 결과는 아주 명확했어요."
           ]
         },
         "trap": [
@@ -882,7 +882,7 @@
           "q": "저널이 우리 원고를 거절했어요.",
           "choices": [
             "그 저널은 월간이에요.",
-            "다른 출판사에 시도해 보죠.",
+            "다른 학술지에 내 보죠.",
             "네, 원고가 길었어요."
           ]
         },
@@ -968,7 +968,7 @@
           }
         ],
         "scriptKo": [
-          "412호 홀로웨이 씨가 오늘 오후에 퇴원하는데, 따님이 여섯 시까지는 차를 가지러 올 수 없어요.",
+          "412호 홀로웨이 씨가 오늘 오후에 퇴원하는데, 따님은 여섯 시가 되어야 아버님을 데리러 올 수 있어요.",
           "퇴원 지시서에 계단을 오를 때 도와줄 사람과 함께 귀가해야 한다고 되어 있습니다.",
           "그러면 택시는 안 되겠네요. 병원 차량에는 도움을 줄 수 있는 기사가 있는데 네 시 삼십 분까지는 예약이 차 있어요.",
           "네 시 삼십 분이면 괜찮아요. 새로 처방받은 혈전 예방약 때문에 약사와 상담도 해야 합니다.",
@@ -1171,7 +1171,7 @@
           },
           {
             "s": "W",
-            "t": "Our rule is that the photo must be taken within the last two years. I can't accept this one."
+            "t": "The photo we use for check-in must be taken within the last two years. If your ID is still valid, we can accept a new passport photo alongside it."
           },
           {
             "s": "M",
@@ -1200,7 +1200,7 @@
         ],
         "scriptKo": [
           "자격 시험 접수를 하러 왔는데 신분증 사진이 육 년 전 것이에요.",
-          "규정상 사진은 최근 이 년 이내에 찍은 것이어야 해요. 이건 받을 수 없습니다.",
+          "접수에 쓰는 사진은 최근 이 년 이내에 찍은 것이어야 해요. 신분증이 아직 유효하다면 새 여권용 사진을 함께 가져오셔도 됩니다.",
           "시험이 사십 분 뒤에 시작해요. 근처에 사진 찍는 곳이 있을까요?",
           "1층 사진관에서 여권 사진을 십 분 만에 찍어 주는데, 네 명이 줄 서 있어요.",
           "줄이 줄면 사십 분이면 충분할 거예요. 접수 줄에서 제 자리를 지켜 주실 수 있나요?",
@@ -1229,7 +1229,7 @@
                 "경비원"
               ]
             },
-            "explain": "(B) “the photo must be taken within the last two years”를 근거로 신분증을 확인하고 대기 순서를 유지해 주는 시험 접수 담당자입니다. (A) 사진사는 지상층 스튜디오, (C) 응시자는 남자, (D) 경비보다 접수 업무에 가깝습니다. check in은 ‘접수하다’입니다."
+            "explain": "(B) “The photo we use for check-in must be taken within the last two years”를 근거로 신분증을 확인하고 대기 순서를 유지해 주는 시험 접수 담당자입니다. (A) 사진사는 지상층 스튜디오, (C) 응시자는 남자, (D) 경비보다 접수 업무에 가깝습니다. check in은 ‘접수하다’입니다."
           },
           {
             "type": "intention",
@@ -1291,7 +1291,7 @@
           },
           {
             "s": "W",
-            "t": "Neither. They go into the returns bin, and the distributor credits us for the unopened ones."
+            "t": "It depends on whether they have been opened. Put the unopened ones in the returns bin and the distributor will credit us for them."
           },
           {
             "s": "M",
@@ -1307,22 +1307,22 @@
           },
           {
             "s": "W",
-            "t": "Good. And check the fridge as well; the insulin boxes have shorter dates than the shelf stock."
+            "t": "Good. And check the fridge as well; some of the insulin boxes expire sooner than the products on the shelves."
           },
           {
             "s": "M",
-            "t": "I'll start with the fridge so nothing expires while we count the shelves."
+            "t": "I'll start with the fridge and pull anything that's past its use-by date."
           }
         ],
         "scriptKo": [
           "월간 유효기간 점검에서 열네 품목이 사용 기한을 넘긴 것으로 나왔어요. 대부분 기침 시럽과 점안액입니다.",
           "지금 선반에서 빼 올게요. 여기서 폐기하나요, 아니면 반품하나요?",
-          "둘 다 아니에요. 반품함에 넣으면 개봉하지 않은 것은 유통업체가 비용을 정산해 줘요.",
+          "개봉했는지에 따라 달라요. 개봉하지 않은 제품은 반품함에 넣으면 유통업체가 정산해 줍니다.",
           "세 병은 개봉되어 있는데 그건 어떻게 하나요?",
           "그것들은 현장에서 폐기하고 직원 두 명이 입회해야 해요. 제가 한 명으로 서명할게요.",
           "그럼 따로 두고 영업 전에 폐기 대장을 작성할게요.",
-          "좋아요. 냉장고도 확인하세요. 인슐린 상자가 선반 재고보다 유효기간이 짧아요.",
-          "선반을 세는 동안 만료되는 일이 없도록 냉장고부터 시작할게요."
+          "좋아요. 냉장고도 확인하세요. 일부 인슐린 상자는 선반에 있는 제품보다 사용 기한이 먼저 돌아와요.",
+          "냉장고부터 확인하고 사용 기한이 지난 제품은 모두 빼 둘게요."
         ],
         "graphic": null,
         "questions": [
@@ -1550,9 +1550,9 @@
           "2주 만에 독감 백신 재고를 거의 다 썼어요. 이제 육십 도즈밖에 남지 않았습니다.",
           "카운티 비축분도 적어요. 다른 의원 두 곳이 추가로 요청했거든요. 금요일에 마흔 도즈를 보내 드릴 수 있어요.",
           "다음 주 예약 접종과 예상 방문 접수 인원을 감당하기에는 부족해요.",
-          "일부 예약을 스물두 일의 후반부 접종으로 옮길 수 있나요? 새 물량이 그때 들어옵니다.",
-          "감염자가 늘고 있는 상황에서 예순다섯 살 이상 환자를 기다리게 할 수는 없어요. 우선 접종이 가능할까요?",
-          "네, 나머지 분들에게는 후반부 접종으로 오라고 안내하세요. 우선순위 대상은 카운티 기록에 남길게요.",
+          "일부 예약을 스물두 일 접종 일정으로 옮길 수 있나요? 새 물량이 그때 들어옵니다.",
+          "감염자가 늘고 있다면 예순다섯 살 이상 환자를 기다리게 해서는 안 돼요. 우선 접종이 가능할까요?",
+          "네, 나머지 분들에게는 스물두 일 접종에 오라고 안내하세요. 우선순위 대상은 카운티 기록에 남길게요.",
           "그럼 예순다섯 살 미만 환자들에게 전화해 일정을 옮길게요.",
           "좋아요. 옮긴 인원을 알려 주세요. 비축분을 조정하겠습니다."
         ],
@@ -1863,7 +1863,7 @@
         "script": [
           {
             "s": "W",
-            "t": "The wristband scanners stopped reading patient charts after yesterday's update. Nurses are writing everything on paper again."
+            "t": "The scanners stopped reading patient wristbands after yesterday's update, so we can't pull up the charts. Nurses are writing everything on paper again."
           },
           {
             "s": "M",
@@ -1895,7 +1895,7 @@
           }
         ],
         "scriptKo": [
-          "어제 업데이트 이후 손목 밴드 스캐너가 환자 차트를 읽지 못해요. 간호사들이 다시 손으로 기록하고 있습니다.",
+          "어제 업데이트 이후 스캐너가 환자의 손목띠를 읽지 못해 차트를 불러올 수 없어요. 간호사들이 다시 손으로 기록하고 있습니다.",
           "업데이트로 바코드 형식이 바뀌어서 스캐너에 새 프로필이 필요해요. 모든 병동에 원격으로 배포할 수 있어요.",
           "저녁 교대 전에 꼭 해 주세요. 손글씨 기록은 읽기 어렵고 잃어버리기도 쉬워요.",
           "중환자실부터 시작하고 일반 병동으로 넘어갈게요. 스캐너마다 일 분쯤 걸립니다.",
@@ -1925,7 +1925,7 @@
                 "업데이트 후 작동하지 않는 스캐너"
               ]
             },
-            "explain": "(D) “The wristband scanners stopped reading … after yesterday's update”라 업데이트 후 인식이 안 되는 스캐너를 고칩니다. (A) 기록 시스템 전면 교체, (B) 손목띠 부족, (C) 간호사 연수의 문제가 아닙니다. wristband scanner는 ‘손목띠 스캐너’입니다."
+            "explain": "(D) “The scanners stopped reading patient wristbands after yesterday's update”라 업데이트 후 인식이 안 되는 스캐너를 고칩니다. (A) 기록 시스템 전면 교체, (B) 손목띠 부족, (C) 간호사 연수의 문제가 아닙니다. wristband scanner는 ‘손목띠 스캐너’입니다."
           },
           {
             "type": "detail",
@@ -2570,7 +2570,7 @@
         ],
         "scriptKo": [
           "허스스톤 교육센터 첫날에 오신 것을 환영합니다. 저는 홀리스이고, 안내 데스크와 장비실을 맡고 있습니다.",
-          "사원증은 탁자 위 봉투에 있고, 각 사원증은 복사기도 사용할 수 있습니다.",
+          "교육생 배지는 탁자 위 봉투에 있으며, 복사기 카드로도 사용할 수 있습니다.",
           "구내식당은 7시 30분에 열고, 9시 전에는 커피가 무료입니다.",
           "수업은 9시부터 4시까지이며, 오전에 짧은 휴식, 정오에 긴 휴식이 있습니다.",
           "노트북이 필요하면 수업 중이 아니라 수업 전에 대여 신청하십시오.",
@@ -2610,7 +2610,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "사원증은 무엇에 쓸 수 있는가?",
+              "q": "교육생 배지는 무엇에 쓸 수 있는가?",
               "choices": [
                 "구내식당 문을 여는 데",
                 "복사기를 사용하는 데",
@@ -2884,7 +2884,7 @@
           },
           {
             "s": "W",
-            "t": "If you enroll this week, the printed flashcard set ships free with your first lesson."
+            "t": "If you enroll this week, we will include a printed flashcard set with your first lesson at no extra charge."
           },
           {
             "s": "W",
@@ -2897,10 +2897,10 @@
         ],
         "scriptKo": [
           "약국 기술자 시험에 합격하려면 약 이름과 용량표를 외우는 것만으로는 부족합니다.",
-          "벨웨더 프렙 과정에는 현직 약사가 만든 모의시험 여덟 개가 포함되어 있고, 모든 해설에는 짧은 설명이 붙습니다.",
+          "벨웨더 프렙 과정에는 현직 약사가 만든 모의시험 여덟 개가 포함되어 있고, 각 정답에는 짧은 해설이 붙습니다.",
           "수강생은 시험일까지만이 아니라 1년 내내 어떤 수업이든 다시 볼 수 있습니다.",
           "지난봄에는 수강생의 84퍼센트가 첫 응시로 합격했습니다.",
-          "이번 주에 등록하면 인쇄된 플래시카드 세트를 첫 수업과 함께 무료로 보내 드립니다.",
+          "이번 주에 등록하면 첫 수업에 인쇄된 암기 카드 세트를 추가 비용 없이 포함해 드립니다.",
           "분할 납부가 가능하고, 수강료에 모든 교재가 포함됩니다.",
           "다음 반은 4일에 시작하며, 자리는 이제 열두 개 남았습니다."
         ],
@@ -2967,7 +2967,7 @@
                 "무료 플래시카드"
               ]
             },
-            "explain": "(D) “the printed flashcard set ships free with your first lesson”이라 이번 주 등록하면 낱말 카드를 무료로 줍니다. (A) 시험비 할인, (B) 종이 교재, (C) 개인 교사가 추가 혜택은 아닙니다. flashcard는 ‘학습용 암기 카드’입니다."
+            "explain": "(D) “include a printed flashcard set with your first lesson at no extra charge”라 이번 주 등록자는 첫 수업과 함께 인쇄된 암기 카드를 추가 비용 없이 받습니다. (A) 시험 응시료는 이 혜택에서 다루지 않습니다. (B) 제공되는 인쇄물은 암기 카드 세트이며, (C) 개인 교사 배정도 언급되지 않습니다. flashcard는 ‘학습용 암기 카드’입니다."
           }
         ]
       },
@@ -3115,7 +3115,7 @@
         "scriptKo": [
           "출판 소식입니다. 어제 발표된 통계에 따르면 지역 독립 서점들이 3년 연속 매출 성장을 기록했습니다.",
           "애슈워터와 던무어의 서점들이 가장 좋은 실적을 냈는데, 지역 요리책과 아동 도서 판매가 힘을 보탰습니다.",
-          "반면 체인 서점은 소폭 감소했고, 분석가들은 시내 중심가를 찾는 쇼핑객가 줄어든 점을 원인으로 봅니다.",
+          "반면 체인 서점은 소폭 감소했고, 분석가들은 시내 중심가를 찾는 쇼핑객이 줄어든 점을 원인으로 봅니다.",
           "지역 최대 유통업체인 오린스 북 서플라이가 이에 대응해 독립 서점에 추가 비용 없이 익일 배송을 제공하기로 했습니다.",
           "이 사업은 4월에 시작해 네 개 카운티의 약 90개 매장을 대상으로 합니다.",
           "북부에서 비슷한 제도가 2년 전 비용 상승으로 실패한 바 있습니다.",
@@ -3566,7 +3566,7 @@
           "환자 정보 안내문을 번역할 업체를 골라야 하는데, 세 제안서는 주로 속도와 검토에서 차이가 납니다.",
           "가장 싼 곳은 5일 만에 납품하지만 번역가 한 명에 의학 검토자가 없습니다.",
           "두 번째 업체는 약사 검토를 포함하지만 열흘이 걸려서 3월 출시에는 너무 늦습니다.",
-          "세 번째는 가격이 더 높고 7일에 납품하며, 독립 검토를 두 번 합니다.",
+          "세 번째는 가격이 더 높고 7일 안에 납품하며, 독립 검토를 두 번 합니다.",
           "용량 지시가 잘못 번역되면 안전 문제라는 점을 고려하면, 추가 비용은 정당하다고 봅니다.",
           "계약하기 전에 각 업체에 샘플 페이지를 요청합시다."
         ],
@@ -3677,12 +3677,12 @@
         "choices": [
           "donate",
           "remove",
-          "upgrade",
-          "compare"
+          "replace",
+          "inspect"
         ],
         "answer": 2,
-        "ko": "그 병원은 낡은 영상 장비를 최신 모델로 교체하기로 결정했다.",
-        "explain": "(C) 병원이 구형 영상 장비를 더 새 모델로 개선하기로 해 upgrade가 맞습니다. (A) 기증, (B) 단순 제거, (D) 비교로는 낡은 장비를 더 나은 장비로 바꾸는 일이 표현되지 않습니다. a newer model은 ‘더 최신 모델’입니다.",
+        "ko": "그 병원은 낡은 영상 장비를 더 최근에 나온 모델로 교체하기로 결정했다.",
+        "explain": "(C) “the old imaging equipment with a newer model”에서 뒤에 나오는 더 최신 모델은 기존 장비를 대신해 들어옵니다. (A) donate는 장비를 기증할 때, (B) remove는 장비를 치울 때, (D) inspect는 상태를 점검할 때 쓰며 세 동사 모두 with 뒤에 교체품을 이어 주지 못합니다. replace는 ‘교체하다’입니다.",
         "choiceOrder": [
           0,
           2,
@@ -3727,16 +3727,16 @@
         "test": 30,
         "type": "verb",
         "difficulty": 3,
-        "q": "The technicians ------- the equipment for two hours when the power suddenly failed.",
+        "q": "The technicians ------- the equipment for two hours when a sudden power failure cut the test short.",
         "choices": [
-          "tested",
+          "testing",
           "have tested",
-          "were testing",
+          "were tested",
           "had been testing"
         ],
         "answer": 3,
-        "ko": "전원이 갑자기 나갔을 때, 기사들은 두 시간째 장비를 시험하고 있던 중이었다.",
-        "explain": "(D) 정전이 일어나기 전부터 두 시간 동안 시험을 하고 있었으므로 had been testing이 맞습니다. (A)는 과거의 완료 사실, (B)는 현재까지의 완료, (C)는 과거 한때의 진행을 나타내며 앞선 누적 시간을 강조하지 않습니다. power failed는 ‘정전이 났다’입니다."
+        "ko": "갑작스러운 정전으로 시험이 중단됐을 때, 기사들은 두 시간째 장비를 시험하고 있었다.",
+        "explain": "“a sudden power failure cut the test short”는 정전 당시 시험이 이미 진행 중이었음을 뜻한다. 그 시점까지 두 시간 동안 계속된 작업이므로 (D) had been testing이 맞다. (A) testing은 분사라 단독으로 주어의 유한 서술어가 되지 않는다. (B) have tested는 현재까지를 기준으로 삼으므로 정전이 난 과거보다 앞선 진행을 설명하지 못한다. (C) were tested는 기사들이 시험을 받는 수동형이라 장비를 목적어로 받을 수 없다. cut a test short는 ‘시험을 예정보다 일찍 중단하다’이다."
       },
       {
         "id": "m-p5-30-05",
@@ -3745,14 +3745,14 @@
         "difficulty": 2,
         "q": "The consultant recommended that the hospital update ------- scheduling software before the winter season.",
         "choices": [
-          "their",
+          "them",
           "theirs",
           "its",
           "it"
         ],
         "answer": 2,
         "ko": "그 컨설턴트는 병원이 겨울철 전에 예약 관리 소프트웨어를 업데이트하라고 권고했다.",
-        "explain": "(C) 소프트웨어의 소유자는 단수 기관 the hospital이므로 its가 필요합니다. (A) their는 복수 소유에, (B) theirs는 뒤에 명사 없이, (D) it은 주격이나 목적격으로 씁니다. scheduling software는 ‘일정 관리 프로그램’입니다."
+        "explain": "(C) 소프트웨어는 병원의 것이므로 scheduling software 앞에 소유 한정사 its를 씁니다. (A) them은 목적격이고, (B) theirs는 명사를 대신하는 소유대명사입니다. (D) it은 주어나 목적어 자리에 쓰는 인칭대명사입니다. scheduling software는 ‘일정 관리 프로그램’입니다."
       },
       {
         "id": "m-p5-30-06",
@@ -3857,7 +3857,7 @@
         "test": 30,
         "type": "verb",
         "difficulty": 3,
-        "q": "Had the alarm system been tested, the leak ------- detected earlier.",
+        "q": "Had the alarm system been tested, the leak ------- detected earlier than it was yesterday.",
         "choices": [
           "is",
           "will be",
@@ -3865,8 +3865,8 @@
           "would have been"
         ],
         "answer": 3,
-        "ko": "경보 시스템이 점검되었더라면, 그 누출은 더 일찍 발견되었을 것이다.",
-        "explain": "(D) Had the alarm system been tested는 과거에 시험하지 않았다는 가정이므로 결과에 would have been detected를 씁니다. (A)는 현재, (B)는 미래, (C)는 현재의 가정적 결과에 가깝습니다. detect a leak은 ‘누출을 발견하다’입니다."
+        "ko": "경보 시스템을 점검했더라면, 그 누출을 어제 실제로 발견한 시각보다 더 일찍 발견했을 것이다.",
+        "explain": "(D) Had the alarm system been tested는 과거 사실과 반대되는 조건입니다. 결과도 yesterday의 실제 발견보다 이른 과거 시점을 가리키므로 would have been detected가 맞습니다. (A) is는 현재, (B) will be는 미래를 사실로 진술하는 형태이고, (C) would be는 현재나 미래의 가정적 결과에는 쓸 수 있으나 이 문장의 과거 발견 시점을 나타내지 못합니다. detect a leak은 ‘누출을 발견하다’입니다."
       },
       {
         "id": "m-p5-30-12",
@@ -4277,7 +4277,7 @@
         "paragraphsKo": [
           "방문 접수 독감 예방접종이 10월 6일부터 11월 21일까지 1층 회의실에서 제공됩니다. 예약은 필요 없지만, 환자는 건강보험증과 복용 중인 약 목록을 가져와야 합니다. 지난해 접종 기간에 진료소는 하루 약 60명을 처리했으므로, 올해는 오전마다 간호사 한 명이 추가로 근무합니다.",
           "직원은 본관 로비가 비어 있도록 측면 출입구의 대기 줄을 {1}. 9월 22일에 접종 계획이 공지된 뒤로 300명이 넘는 주민이 접종 대상인지 {2}, 방문 접수는 여전히 가능합니다.",
-          "임신 중이거나, 열이 있거나, 이전에 백신에 심하게 반응한 적이 있는 환자는 먼저 간호사와 상담해야 합니다. 16세 미만의 경우 보호자가 서명지에 {3}. {4}"
+          "임신 중이거나, 열이 있거나, 이전에 백신에 심하게 반응한 적이 있는 환자는 먼저 간호사와 상담해야 합니다. 16세 미만의 경우 보호자의 서명이 {3}. {4}"
         ],
         "questions": [
           {
@@ -4303,20 +4303,20 @@
           {
             "type": "tense",
             "choices": [
-              "called",
+              "calling",
               "call",
               "will call",
               "have called"
             ],
             "ko": {
               "choices": [
-                "전화했다",
+                "전화하는 중",
                 "전화한다",
                 "전화할 것이다",
                 "전화해 왔다"
               ]
             },
-            "explain": "(D) 9월 22일 공지 뒤 지금까지 300명 넘게 전화했으므로 have called가 맞습니다. (A)는 한때 끝난 과거, (B)는 일반 현재, (C)는 앞으로의 전화입니다. eligibility는 ‘이용 자격’입니다.",
+            "explain": "“Since the campaign was announced on September 22”부터 현재까지 300명 넘게 전화했다는 누적 수치이므로 (D) have called가 맞다. (A) calling은 분사라 조동사 없이 주민들의 행동을 서술할 수 없다. (B) call은 주로 일반적 행동이나 반복을 표현한다. (C) will call은 미래의 전화여서 이미 확인한 집계에 맞지 않는다. eligibility는 ‘이용 자격’이다.",
             "blank": 2,
             "answer": 3
           },
@@ -4375,7 +4375,7 @@
         ],
         "paragraphs": [
           "Esterlyn Technical School has offered a daytime welding course for twenty years. Working adults in Esterlyn could rarely attend it, so the school now {1} a second section in the evening. The evening group meets twice a week from 6 to 9 P.M., and most students are employees of local manufacturers.",
-          "Since the evening section began, it {2} the workshop with the daytime class, so equipment must be cleaned between sessions. That arrangement has caused a few delays, but neither group has lost a full lesson.",
+          "Ever since the evening section began, it {2} the workshop with the daytime class, so equipment must be cleaned between sessions. That arrangement has caused a few delays, but neither group has lost a full lesson.",
           "The first term ended with a strong completion rate. {3} The second term, which began in January, has 22 students on a waiting list. {4}, the school has begun looking for a second instructor."
         ],
         "paragraphsKo": [
@@ -4409,18 +4409,18 @@
             "choices": [
               "will share",
               "has shared",
-              "shared",
-              "shares"
+              "sharing",
+              "share"
             ],
             "ko": {
               "choices": [
                 "함께 쓸 것이다",
                 "함께 써 왔다",
-                "함께 썼다",
+                "함께 쓰는 중",
                 "함께 쓴다"
               ]
             },
-            "explain": "(B) 저녁반 개설 때부터 지금까지 작업장을 주간반과 함께 써 왔으므로 has shared입니다. (A)는 미래, (C)는 과거에 끝난 일, (D)는 시작점과 지금의 연결을 명시하지 않는 현재형입니다. between sessions는 ‘수업 사이에’입니다.",
+            "explain": "“Ever since the evening section began” 이후 지금도 두 반이 실습실을 나눠 쓰고 수업 사이에 장비를 청소한다. 따라서 시작과 현재를 잇는 (B) has shared가 맞다. (A) will share는 미래의 공유다. (C) sharing만으로는 it의 시제가 있는 서술어가 되지 않는다. (D) share는 단수 주어 it에 맞는 일반 현재형이 아니다. share a workshop은 ‘실습실을 함께 쓰다’이다.",
             "blank": 2,
             "answer": 1
           },
@@ -4449,18 +4449,18 @@
             "choices": [
               "Nevertheless",
               "For instance",
-              "Meanwhile",
+              "On the contrary",
               "For this reason"
             ],
             "ko": {
               "choices": [
                 "그럼에도 불구하고",
                 "예를 들어",
-                "한편",
+                "그와는 반대로",
                 "이러한 이유로"
               ]
             },
-            "explain": "(D) 대기자가 22명이나 되어 두 번째 강사를 찾는 결과이므로 For this reason을 씁니다. (A) 역접, (B) 예시, (C) 같은 때의 다른 사건이 아니라 수요가 확대를 낳았습니다. waiting list는 ‘대기 명단’입니다.",
+            "explain": "(D) 저녁반에 22명이 대기하므로 학교가 강사를 더 구하기 시작했습니다. 이유를 가리키는 For this reason이 두 문장을 잇습니다. (A) Nevertheless는 앞 상황과 예상 밖의 결과를 잇고, (B) For instance는 앞말을 보여 주는 예를 이끕니다. (C) On the contrary는 앞 진술을 반박하지만 강사를 구한다는 말은 대기 인원을 부정하지 않습니다. waiting list는 ‘대기 명단’입니다.",
             "blank": 4,
             "answer": 3
           }
@@ -4484,13 +4484,13 @@
           "제목: 북부 지역 새 배송 경로"
         ],
         "paragraphs": [
-          "Beginning March 3, prescriptions for the north district will leave the Corran store at 1 P.M. instead of 3 P.M. The earlier departure lets drivers reach the retirement homes before their afternoon medication round. Drivers should {1} the route sheet at the counter before leaving, because the order of stops has changed.",
-          "The new timing has one consequence for the dispensary. Since the change was agreed in January, the packing team {2} north district orders before any other district each morning, and the store's opening checks now begin thirty minutes earlier.",
+          "Beginning March 3, prescriptions for the north district will leave the Corran store at 1 P.M. instead of 3 P.M. The earlier departure lets drivers reach the retirement homes before their afternoon medication round. Drivers should {1} the printed route sheet waiting at the counter before leaving, because the order of stops has changed.",
+          "The dispensary is already preparing for the new schedule. Ever since the change was agreed in January, the packing team {2} orders for the north district ahead of orders for all other districts each morning, and the store's opening checks now begin thirty minutes earlier.",
           "The two retirement homes must be served first to meet their 2 P.M. deadline. No other stop has a set delivery time. {3}, the remaining stops can be completed in any order. {4}"
         ],
         "paragraphsKo": [
-          "3월 3일부터 북부 지역 처방약은 코런 매장에서 오후 3시가 아니라 1시에 출발합니다. 출발이 앞당겨져 기사들이 오후 투약 시간 전에 요양원에 도착할 수 있습니다. 경유지 순서가 바뀌었으므로 기사는 출발 전에 접수대에서 경로표를 {1}.",
-          "새 시간은 조제실에도 영향을 줍니다. 1월에 변경이 합의된 뒤로 포장팀은 매일 아침 다른 어떤 지역보다 북부 지역 주문을 먼저 {2}, 매장의 개점 점검도 30분 일찍 시작됩니다.",
+          "3월 3일부터 북부 지역 처방약은 코런 매장에서 오후 3시가 아니라 1시에 출발합니다. 출발이 앞당겨져 기사들이 오후 투약 시간 전에 요양원에 도착할 수 있습니다. 경유지 순서가 바뀌었으므로 기사는 출발 전에 접수대에 준비된 인쇄 경로표를 {1}.",
+          "조제실은 이미 새 일정에 대비하고 있습니다. 1월에 일정 변경을 결정한 뒤로 포장팀은 매일 아침 다른 지역 주문보다 북부 지역 주문을 먼저 {2}, 매장의 개점 전 점검도 30분 일찍 시작합니다.",
           "두 요양원에는 오후 2시까지 배달해야 하므로 먼저 들러야 합니다. 다른 경유지에는 정해진 배송 시각이 없습니다. {3}, 나머지 경유지는 순서와 관계없이 처리할 수 있습니다. {4}"
         ],
         "questions": [
@@ -4500,17 +4500,17 @@
               "repair",
               "collect",
               "repeat",
-              "print"
+              "mail"
             ],
             "ko": {
               "choices": [
-                "수리하다",
-                "받아 가다",
-                "반복하다",
-                "인쇄하다"
+                "수리해야 합니다",
+                "받아 가야 합니다",
+                "반복해야 합니다",
+                "우편으로 보내야 합니다"
               ]
             },
-            "explain": "(B) 기사들은 출발 전 카운터에서 새 동선표를 받아 가므로 collect가 맞습니다. (A) 수리하거나 (C) 반복하는 것이 아니며, (D) 기사에게 출력하라고 하는 대신 카운터에서 가져갑니다. route sheet는 ‘배송 동선표’입니다.",
+            "explain": "(B) 출발하기 전에 카운터에 놓인 인쇄 경로표를 받아 가므로 collect가 맞습니다. (A) repair는 고치는 일이고, (C) repeat는 되풀이하는 일입니다. (D) mail은 우편 발송을 뜻하며 기사가 배달 경로를 확인할 종이를 직접 챙기는 상황에 맞지 않습니다. route sheet는 ‘배송 동선표’입니다.",
             "blank": 1,
             "answer": 1
           },
@@ -4519,18 +4519,18 @@
             "choices": [
               "will pack",
               "has packed",
-              "packed",
-              "packs"
+              "packing",
+              "is packed"
             ],
             "ko": {
               "choices": [
                 "포장할 것이다",
                 "포장해 왔다",
-                "포장했다",
-                "포장한다"
+                "포장하는 중",
+                "포장된다"
               ]
             },
-            "explain": "(B) 1월에 변경을 정한 뒤 현재까지 북부 주문부터 포장했으므로 has packed를 씁니다. (A)는 미래, (C)는 끝난 과거, (D)는 현재 습관을 말합니다. opening checks는 ‘영업 전 점검’입니다.",
+            "explain": "“Ever since the change was agreed in January”부터 포장팀이 매일 아침 북부 지역 주문을 우선 처리해 왔으므로 (B) has packed가 맞다. (A) will pack은 앞으로 시작할 작업을 말한다. (C) packing은 조동사 없이는 주어의 유한 서술어가 되지 않는다. (D) is packed는 포장팀을 포장되는 대상으로 만들고 orders for the north district를 목적어로 받지도 못한다. opening checks는 ‘개점 전 점검’이다.",
             "blank": 2,
             "answer": 1
           },
@@ -4804,7 +4804,7 @@
             ],
             "body": [
               "Dear Alumni,",
-              "To mark the institute's fortieth year, we are offering former students a 20 percent discount on one continuing education course taken before 31 December. The discount applies to the course fee only and cannot be combined with another offer.",
+              "To mark the institute's fortieth year, we are offering former students a 20 percent discount on one continuing education course starting by 31 December of this year. The discount applies to the course fee only and cannot be combined with another offer.",
               "Enroll through the alumni page and enter the code FORTY at payment. The code can be redeemed once and is valid for courses starting this year. Please have your alumni identification number ready, as the system will ask for it.",
               "We look forward to welcoming you back to a classroom.",
               "Yours sincerely,",
@@ -4821,7 +4821,7 @@
             ],
             "body": [
               "존경하는 동문 여러분,",
-              "연구소 설립 40주년을 맞아 12월 31일 전에 수강하는 보수 교육 과정 한 개에 20퍼센트 할인을 제공합니다. 할인은 수강료에만 적용되며 다른 혜택과 중복 사용할 수 없습니다.",
+              "연구소 설립 40주년을 맞아 올해 12월 31일까지 시작하는 보수 교육 과정 한 개에 20퍼센트 할인을 제공합니다. 할인은 수강료에만 적용되며 다른 혜택과 중복 사용할 수 없습니다.",
               "동문 페이지에서 등록하고 결제할 때 FORTY 코드를 입력하십시오. 코드는 한 번만 사용할 수 있고 올해 시작하는 과정에 유효합니다. 시스템이 동문 번호를 요구하므로 미리 준비해 주십시오.",
               "교실에서 다시 뵙기를 기대합니다.",
               "감사합니다,",
@@ -4903,7 +4903,7 @@
               "평점: 5점 만점에 2점 — 오렌 발푸어, 실험실 관리자"
             ],
             "body": [
-              "저희는 3년 동안 칼리오페 실험실 용품에서 유리 기구와 일회용 피펫을 주문해 왔고, 제품 자체는 거의 문제를 일으키지 않았습니다. 문제는 배송입니다. 최근 주문 여섯 건 중 네 건이 적어도 일주일 늦게 도착했고, 한 상자에는 잘못된 필터 크기가 들어 있었습니다.",
+              "저희는 3년 동안 칼리오페 실험실 용품에서 유리 기구와 일회용 피펫을 주문해 왔고, 제품 자체는 거의 문제를 일으키지 않았습니다. 문제는 배송입니다. 최근 주문 여섯 건 중 네 건이 적어도 일주일 늦게 도착했고, 한 상자에는 주문한 것과 규격이 다른 필터가 들어 있었습니다.",
               "잘못된 필터에 관해 전화했을 때 지원팀은 몇 분 만에 응답하고 다음 날 교체품을 보내 주었습니다. 그 대응은 훌륭했지만, 실습 수업 전에 도착할지 확실하지 않은 배송에 맞춰 교육 실험실을 계획할 수는 없습니다."
             ]
           }
@@ -5056,7 +5056,7 @@
             "body": [
               "바쁜 응급실에서는 의사가 타이핑에 쓰는 1분이 곧 환자에게서 멀어지는 1분입니다. 허스스톤 메디컬 스태핑은 의사가 진료할 때 동행해 병원 자체 시스템에 기록을 입력하는 교육받은 의료 서기를 제공합니다.",
               "저희 서기는 배치 전에 의학 용어와 문서 작성에 관한 6주 과정을 수료합니다. 10영업일 안에 부서 인력을 채울 수 있으며, 장기 계약 없이 4주 시범 운영도 가능합니다. 이 서비스는 진료팀을 바꾸지 않고 서류 부담을 덜어 줍니다. 서기는 부서의 전문 분야에 맞추어 배치되며, 첫 주에 관리자가 방문해 기록이 병원 기준을 충족하는지 확인합니다.",
-              "모든 서기는 의사의 감독 아래 일하며 매년 보수 교육을 받습니다. 시범 운영 후 계속 이용하는 부서는 서기 한 명당 월별 요금을 냅니다."
+              "모든 서기는 의사의 감독 아래 일하며 매년 보수 교육을 받습니다. 시범 운영 후 계속 이용하는 부서는 서기 한 명당 월별 요금을 냅니다. 이 요금에는 감독과 단기 결근 시 대체 인력 제공이 포함됩니다."
             ]
           }
         ],
@@ -5158,7 +5158,7 @@
             "body": [
               "던스미어 프린트 스튜디오는 모든 대학의 학생을 위해 학위논문을 인쇄하고 제본합니다. 기본 서비스에는 여백, 페이지 순서, 이미지 해상도 점검과 소프트커버 사본 세 부, 5영업일 내 배송이 포함됩니다. 5월과 6월에는 주문이 많으므로 학생들은 시간을 더 넉넉히 잡아야 합니다.",
               "책등에 제목을 인쇄하는 하드커버 제본은 추가 요금이 들며, 처음 10쪽을 넘는 컬러 페이지도 추가 요금이 부과됩니다. 신속 서비스는 정오 전에 파일이 도착하면 48시간 안에 사본을 돌려줍니다. 특히 사진이나 세부 도표가 들어 있는 문서는 최종 인쇄 전에 견본 한 부를 주문하시기를 권합니다.",
-              "파일은 스튜디오 웹사이트로 올리거나 메모리 카드에 담아 카운터로 가져올 수 있습니다. 요금은 주문을 수령할 때 결제하며 모든 주문에 영수증이 발급됩니다."
+              "파일은 스튜디오 웹사이트로 올리거나 USB 메모리에 담아 카운터로 가져올 수 있습니다. 요금은 주문품을 받으면서 현장에서 결제하며 모든 주문에 영수증이 발급됩니다."
             ]
           }
         ],
@@ -5765,7 +5765,7 @@
             ],
             "body": [
               "On 24 April we will close our doors at 8 Market Row and reopen on 28 April at Bellcrest Health Centre, 40 Fennimore Road, on the first floor. The telephone number and e-mail address do not change.",
-              "Repeat prescriptions ordered before 20 April can be collected from Market Row until 24 April. After that date they will be ready at the new site, and the pharmacy opposite the health centre will also accept orders for collection.",
+              "Repeat prescriptions ordered before 20 April can be collected from Market Row until 24 April. They can be collected at the new site from April 28, when it opens, and the pharmacy opposite the health centre will also accept orders for collection.",
               "The car park at the health centre has 30 spaces, including two for disabled patients, and is free for the first two hours. Patients who use our Corran branch are unaffected; that branch remains open as usual.",
               "Our cleaning contractor will finish at Market Row on 25 April, and the managing partner has asked for a certificate confirming that the premises have been cleaned."
             ]
@@ -5793,8 +5793,8 @@
               "벨크레스트 가정의원 — 환자 안내"
             ],
             "body": [
-              "4월 24일에 마켓 로 8번지 진료소를 닫고, 4월 28일에 페니모어 로드 40번지 벨크레스트 보건 센터 1층에서 다시 문을 엽니다. 전화번호와 이메일 주소는 바뀌지 않습니다.",
-              "4월 20일 이전에 주문한 재처방약은 4월 24일까지 마켓 로에서 받을 수 있습니다. 그 이후에는 새 진료소에서 준비되며, 보건 센터 맞은편 약국에서도 주문을 받아 찾아갈 수 있습니다.",
+              "4월 24일에 마켓 로 8번지 진료소를 닫고, 4월 28일에 페니모어 로드 40번지 벨크레스트 보건 센터 2층에서 다시 문을 엽니다. 전화번호와 이메일 주소는 바뀌지 않습니다.",
+              "4월 20일 이전에 주문한 재처방약은 4월 24일까지 마켓 로에서 받을 수 있습니다. 새 진료소에서는 문을 여는 4월 28일부터 받을 수 있으며, 보건 센터 맞은편 약국에서도 주문을 받아 찾아갈 수 있습니다.",
               "보건 센터 주차장에는 장애 환자용 두 자리를 포함해 30대의 주차 공간이 있고, 처음 두 시간은 무료입니다. 코란 분원을 이용하는 환자는 영향이 없으며 그 분원은 평소처럼 운영됩니다.",
               "청소 업체가 4월 25일에 마켓 로 작업을 마칠 예정이며, 대표 원장은 건물 청소를 확인하는 증명서를 요청해 두었습니다."
             ]
@@ -5855,7 +5855,7 @@
                 "마켓 로 주차장 옆"
               ]
             },
-            "explain": "(B) “on the first floor”가 보건센터 내 새 의원의 층입니다. (A) ground floor는 한 층 아래이고, (C) 코란 지점은 영향 없으며, (D) 마켓 로는 이전할 주소입니다. first floor는 여기서 ‘지상층 위층’입니다."
+            "explain": "(B) “on the first floor”가 보건센터 내 새 의원의 층입니다. (A) ground floor는 한 층 아래이고, (C) 코란 지점은 영향 없으며, (D) 마켓 로는 이전 전 주소입니다. first floor는 여기서 ‘지상층 위층’입니다."
           },
           {
             "type": "inference",
@@ -5966,7 +5966,7 @@
             ],
             "body": [
               "플라네타리움이 밴 하나에 들어갑니다. 저희 팽창식 돔은 한 번에 30명을 앉힐 수 있고, 진행자가 회당 45분 수업을 이끕니다. 수업은 유아부터 고등학교 마지막 학년까지 가르치는 연령에 맞추어 진행됩니다.",
-              "반나절은 3회 수업으로 420달러, 종일은 6회 수업으로 760달러입니다. 던무어에 있는 저희 기지에서 40킬로미터 이내는 이동비가 포함되며, 그 이상은 왕복 전체 거리에 대해 킬로미터당 1.20달러를 받습니다.",
+              "반나절은 3회 수업으로 420달러, 종일은 6회 수업으로 760달러입니다. 던무어에 있는 저희 기지에서 40킬로미터 이내는 이동비가 포함되며, 40킬로미터를 넘는 경우에는 왕복 전체 거리에 대해 킬로미터당 1.20달러를 받습니다.",
               "돔을 설치하려면 길이 8미터, 너비 6미터 이상이고 문 너비가 1.2미터 이상인 강당이나 체육관이 필요합니다. 수업 내내 교사가 강당에 있어야 합니다.",
               "저희 직원이 돔을 약 15분에 걸쳐 설치하며, 장비를 정리할 시간으로 수업 사이에 30분을 요청합니다. 수업은 가르치는 단원에 맞출 수 있으니, 태양계, 빛, 계절에 관한 단원을 지원하기를 원하시면 예약할 때 알려 주십시오.",
               "예약은 최소 3주 전에 해야 하며, 총액에 포함되는 100달러의 예약금을 내면 날짜를 확정합니다. 방문은 월요일부터 금요일까지입니다."
@@ -6109,9 +6109,9 @@
               "Research Briefing"
             ],
             "body": [
-              "A regional research ethics committee reviewed 200 applications last year and returned 82 of them before they reached a meeting. The reasons were almost never ethical objections; they were missing or out-of-date documents. The committee meets eleven times a year and reviews between 15 and 25 applications at each meeting.",
+              "A regional research ethics committee received 200 new applications last year and returned 82 of them before they reached a meeting. In most cases the office found missing or out-of-date documents. Ethical objections were rare. The committee meets eleven times a year and reviews between 15 and 25 applications at each meeting, including applications resubmitted with corrections.",
               "The most common problem was a consent form that did not match the version named in the protocol. Others included a missing supervisor signature and a protocol summary longer than the two pages the committee allows. A summary over that length is returned without review, however good the study is.",
-              "The committee meets on the second Friday of each month, and papers close ten working days before the meeting, counting only Monday through Friday. Applications that arrive after that date wait for the following month.",
+              "The committee meets on the second Friday of each month except August, and papers close ten working days before the meeting, counting only Monday through Friday. Applications that arrive after that date wait for the next scheduled meeting.",
               "The committee's secretary advises researchers to read the checklist as carefully as the guidance notes, because the checklist, not the notes, decides whether an application is accepted for the agenda. Most applications that are corrected are approved at a later meeting."
             ]
           },
@@ -6181,10 +6181,10 @@
               "연구 브리핑"
             ],
             "body": [
-              "한 지역 연구 윤리 위원회가 지난해 신청 200건을 검토해 그중 82건을 회의에 오르기 전에 반송했습니다. 사유는 거의 윤리적 문제가 아니라 누락되거나 오래된 서류였습니다. 위원회는 1년에 11번 회의를 열고 회의마다 15건에서 25건을 심의합니다.",
+              "한 지역 연구 윤리 위원회가 지난해 신규 신청 200건을 받아 그중 82건을 회의에 오르기 전에 반송했습니다. 사유는 대부분 윤리적 문제가 아닌 서류 누락이나 오래된 서류였습니다. 위원회는 1년에 11번 회의를 열고, 보완 후 재제출된 신청을 포함해 회의마다 15건에서 25건을 심의합니다.",
               "가장 흔한 문제는 동의서가 연구계획서에 적힌 판본과 일치하지 않는 것이었습니다. 지도교수 서명 누락과 위원회가 허용하는 두 쪽을 넘는 연구계획 요약도 있었습니다. 요약이 그 길이를 넘으면 연구가 아무리 좋아도 심사 없이 반송됩니다.",
-              "위원회는 매달 둘째 금요일에 회의를 열고, 서류는 회의 10영업일 전에 마감하며 월요일부터 금요일까지만 셉니다. 그 날짜 이후에 도착한 신청은 다음 달로 넘어갑니다.",
-              "위원회 간사는 안내문만큼 점검표를 주의 깊게 읽으라고 권합니다. 신청이 안건으로 접수되는지는 안내문이 아니라 점검표가 결정하기 때문입니다. 문제를 보완한 신청은 대부분 다음 회의에서 승인됩니다."
+              "위원회는 8월을 제외한 매달 둘째 금요일에 회의를 열고, 서류는 회의 10영업일 전에 마감하며 월요일부터 금요일까지만 셉니다. 그 날짜 이후에 도착한 신청은 다음에 예정된 회의로 넘어갑니다.",
+              "위원회 간사는 안내문만큼 점검표를 주의 깊게 읽으라고 권합니다. 신청이 안건으로 접수되는지는 안내문이 아니라 점검표가 결정하기 때문입니다. 문제를 보완한 신청은 대부분 이후에 열리는 회의에서 승인됩니다."
             ]
           },
           {
@@ -6325,7 +6325,7 @@
                 "3월 회의에서 심의된다.",
                 "다른 위원회로 보내진다.",
                 "심사 없이 반송된다.",
-                "심사자 메모와 함께 접수된다."
+                "심사자에게 전달할 메모를 첨부해 접수된다."
               ]
             },
             "explain": "(C) “A summary over that length is returned without review”라 3쪽 요약과 누락 서명으로는 심의 없이 돌려받습니다. (A) 3월 심의나 (D) 메모를 붙여 접수하는 처리가 아니고, (B) 다른 위원회로 보내지 않습니다. returned는 ‘반려되는’입니다.",
@@ -6333,7 +6333,7 @@
           },
           {
             "type": "detail",
-            "q": "What does Mr. Delacroix prefer to do with the interview schedule?",
+            "q": "What does the researcher prefer to do with the interview schedule?",
             "choices": [
               "Remove it from the summary",
               "Keep it in the summary",
@@ -6342,7 +6342,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "들라크루아는 면담 일정을 어떻게 하고 싶어 하는가?",
+              "q": "연구자는 면담 일정을 어떻게 하고 싶어 하는가?",
               "choices": [
                 "요약에서 뺀다.",
                 "요약에 그대로 둔다.",
@@ -6491,24 +6491,24 @@
           },
           {
             "type": "inference",
-            "q": "How many weeks will each student need to complete the required hours?",
+            "q": "In which week of a full-time placement will each student complete the required hours?",
             "choices": [
-              "Five",
-              "Seven",
-              "Eight",
-              "Six"
+              "Fifth",
+              "Seventh",
+              "Eighth",
+              "Sixth"
             ],
             "answer": 1,
             "ko": {
-              "q": "각 학생이 요구 시간을 채우려면 몇 주가 필요한가?",
+              "q": "각 학생은 전일제 실습의 몇 주 차에 요구 시간을 채우는가?",
               "choices": [
-                "5주",
-                "7주",
-                "8주",
-                "6주"
+                "5주 차",
+                "7주 차",
+                "8주 차",
+                "6주 차"
               ]
             },
-            "explain": "(B) 한 주 “37.5 hours”라 6주면 225시간으로 요구된 230시간에 5시간 모자랍니다. (A) 다섯 주와 (D) 여섯 주로는 부족하고 (C) 여덟 주까지 필요하지 않습니다. placement week는 ‘현장실습 한 주’입니다.",
+            "explain": "(B) 전일제 실습은 한 주 “37.5 hours”이므로 여섯 주를 마치면 225시간입니다. 요구된 230시간의 나머지 5시간은 일곱째 주에 채웁니다. (A) 다섯째 주와 (D) 여섯째 주에는 아직 시간이 부족하고, (C) 여덟째 주에는 이미 요구 시간을 채운 뒤입니다. placement week는 ‘현장실습 한 주’입니다.",
             "crossRef": true
           },
           {

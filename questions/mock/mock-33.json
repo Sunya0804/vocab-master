@@ -157,9 +157,9 @@
         "difficulty": 2,
         "photoType": "object",
         "place": "store",
-        "alt": "카운터 위에 카드 단말기와 손잡이가 달린 종이 쇼핑백 두 개가 놓여 있다.",
+        "alt": "손잡이가 달린 쇼핑백 두 개가 카운터 위에 나란히 놓여 있다.",
         "choices": [
-          "A card terminal and bags are on the counter.",
+          "Two bags with handles are sitting on the counter.",
           "The receipt roll has been placed on the floor.",
           "A customer is paying with a card.",
           "The shopping bags are being filled by a clerk."
@@ -167,7 +167,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "계산대 위에 카드 단말기와 쇼핑백이 놓여 있다.",
+            "손잡이가 달린 가방 두 개가 계산대에 놓여 있다.",
             "영수증 롤이 바닥에 놓여 있다.",
             "손님이 카드로 결제하고 있다.",
             "점원이 쇼핑백에 물건을 담고 있다."
@@ -178,7 +178,7 @@
           "absent",
           "being"
         ],
-        "explain": "(A) 'a card terminal and bags'는 카드 단말기와 가방을 뜻한다. 작은 단말기 오른쪽에 손잡이 달린 종이 가방 두 개가 서 있다. (B)는 바닥에 영수증 두루마리가 보이지 않는다, (C)는 손님이 카드를 내미는 모습이 없다, (D)는 가방에 물건을 넣는 직원이 없다.",
+        "explain": "(A) 'two bags with handles'는 손잡이가 달린 가방 두 개다. 손잡이가 달린 종이 쇼핑백 두 개가 계산대 위에 서 있다. (B)의 영수증 롤은 바닥에 보이지 않는다. (C)의 카드 결제를 하는 손님이나 (D)의 가방에 물건을 넣는 점원도 사진에 없다.",
         "id": "m-p1-33-06",
         "test": 33,
         "image": "images/mock/m1-33-6-v2.webp"
@@ -319,7 +319,7 @@
           "choices": [
             "12시 반에요.",
             "점심은 3시까지 해요.",
-            "길 건너 사무실 빌딩이 보수 중이래요."
+            "길 건너 사무실 건물이 보수 공사로 문을 닫았어요."
           ]
         },
         "trap": [
@@ -408,7 +408,7 @@
         ],
         "answer": 2,
         "ko": {
-          "q": "6번 테이블 손님 두 분이 결혼기념일을 맞았대요.",
+          "q": "6번 테이블 손님 두 분이 기념일을 맞았대요.",
           "choices": [
             "오늘 밤은 테이블 여섯 개가 예약됐어요.",
             "저는 기념일을 별로 안 챙겨요.",
@@ -528,7 +528,7 @@
         "choices": [
           "We can make the pasta without meat.",
           "The menu is on the wall.",
-          "Yes, I've been a vegetarian for years."
+          "I've been a vegetarian for years."
         ],
         "answer": 0,
         "ko": {
@@ -536,7 +536,7 @@
           "choices": [
             "파스타는 고기 없이 만들어 드릴 수 있어요.",
             "메뉴는 벽에 붙어 있어요.",
-            "네, 저는 몇 년째 채식주의자예요."
+            "저는 몇 년째 채식주의자예요."
           ]
         },
         "trap": [
@@ -589,7 +589,7 @@
         "q": "Can you bring us another basket of bread?",
         "choices": [
           "The bakery is closed.",
-          "Yes, we baked it ourselves.",
+          "We baked it ourselves this morning.",
           "Right away, I'll be back."
         ],
         "answer": 2,
@@ -597,7 +597,7 @@
           "q": "빵 한 바구니 더 갖다 주시겠어요?",
           "choices": [
             "빵집은 문을 닫았어요.",
-            "네, 저희가 직접 구웠어요.",
+            "오늘 아침에 저희가 직접 구웠어요.",
             "바로 갖다 드릴게요."
           ]
         },
@@ -674,7 +674,7 @@
         "ko": {
           "q": "예약 장부에 금요일 같은 이름으로 두 팀이 잡혀 있어요.",
           "choices": [
-            "두 분 모두에게 확인 전화를 하는 게 좋겠어요.",
+            "두 팀에 각각 확인 전화를 하는 게 좋겠어요.",
             "금요일이 가장 바쁜 날이에요.",
             "제 이름이 명단에 있어요."
           ]
@@ -795,7 +795,7 @@
           "choices": [
             "20달러 정도예요.",
             "구운 채소와 밥이 나와요.",
-            "연어는 오늘 아침에 들어왔어요."
+            "오늘 아침에 연어가 신선했어요."
           ]
         },
         "trap": [
@@ -818,7 +818,7 @@
         "choices": [
           "Not at all. How about the one by the window?",
           "We moved here last year.",
-          "Yes, it's very quiet tonight."
+          "It's very quiet tonight."
         ],
         "answer": 0,
         "ko": {
@@ -826,7 +826,7 @@
           "choices": [
             "그럼요, 창가 자리는 어떠세요?",
             "작년에 이사 왔어요.",
-            "네, 오늘은 아주 조용해요."
+            "오늘 밤은 아주 조용해요."
           ]
         },
         "trap": [
@@ -906,7 +906,7 @@
         "choices": [
           "The paperwork went in last month.",
           "The license plate is new.",
-          "Yes, we serve excellent wine."
+          "We serve excellent wine."
         ],
         "answer": 0,
         "ko": {
@@ -914,7 +914,7 @@
           "choices": [
             "서류는 지난달에 제출했어요.",
             "번호판이 새로 나왔어요.",
-            "네, 저희는 좋은 와인을 제공해요."
+            "저희는 좋은 와인을 제공해요."
           ]
         },
         "trap": [
@@ -1370,7 +1370,7 @@
           },
           {
             "type": "next",
-            "q": "What should the woman do if it rains?",
+            "q": "What should the woman do if she wants to change the rental date because of rain?",
             "choices": [
               "Return the bike early",
               "Call before nine in the morning",
@@ -1379,7 +1379,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "비가 오면 여자는 무엇을 해야 하는가?",
+              "q": "비 때문에 대여일을 바꾸고 싶다면 여자는 무엇을 해야 하는가?",
               "choices": [
                 "자전거를 일찍 반납한다",
                 "아침 9시 전에 전화한다",
@@ -1641,7 +1641,7 @@
           },
           {
             "s": "W",
-            "t": "After two on Friday. We don't open until nine, so earlier isn't possible."
+            "t": "After two on Friday. It won't be ready before then."
           },
           {
             "s": "M",
@@ -1654,7 +1654,7 @@
           "스무 명 정도라서 더 큰 걸로 주세요. 위에 '행운을 빌어, 키이라'라고 쓸 수 있나요?",
           "초콜릿으로 써 드릴 수 있어요. 사진도 인쇄할까요?",
           "아니요, 괜찮아요. 간단하게 해 주세요. 몇 시에 찾을 수 있나요?",
-          "금요일 2시 이후요. 9시에 문을 열어서 그전에는 안 돼요.",
+          "금요일 오후 2시 이후요. 그 전에는 케이크가 완성되지 않아요.",
           "2시 30분이면 괜찮아요. 지금 결제할게요."
         ],
         "graphic": null,
@@ -1720,7 +1720,7 @@
                 "금요일 2시 이후"
               ]
             },
-            "explain": "(D) “After two on Friday”에 수령할 수 있다고 하자 남자는 “Two thirty is fine”이라며 금요일 두 시 반을 택합니다. (A)의 아홉 시 전에는 가게도 열지 않고, (B)의 정오는 수령 시간 전입니다. (C)의 목요일 저녁은 날짜가 다릅니다. collect는 여기서 ‘물건을 찾아가다’입니다."
+            "explain": "(D) “After two on Friday”에 수령할 수 있다고 하자 남자는 “Two thirty is fine”이라며 금요일 오후 두 시 반을 택합니다. (A)의 아홉 시 전과 (B)의 정오는 모두 케이크가 완성되기 전입니다. (C)의 목요일 저녁은 수령 날짜보다 하루 이릅니다. collect는 ‘물건을 찾아가다’입니다."
           }
         ]
       },
@@ -1993,7 +1993,7 @@
         ],
         "scriptKo": [
           "배가 늦게 들어와서 농어는 내일 오후에나 도착해요.",
-          "어제 잡은 생선을 오늘 메뉴에 올릴 수는 없어요. 생선은 그날 아침에 잡힌 것이어야 해요.",
+          "어제 잡은 생선을 오늘 메뉴에 올릴 수는 없어요. 생선은 그날 아침 항구에 내려놓은 것이어야 해요.",
           "농어는 내일 가져올 수 있고, 오늘은 좋은 가리비와 큰 참치가 있어요.",
           "가리비는 전채로 쓸 수 있어요. 3시까지 배달해 주실 수 있나요?",
           "네, 그런데 참치는 냉동이고 신선하지 않아요. 냉동 생선은 안 쓰시는 걸로 알아요.",
@@ -2042,7 +2042,7 @@
                 "오늘 새 공급업체가 필요하다."
               ]
             },
-            "explain": "(A) “The fish has to be landed that morning”이라고 해 저녁에 낼 생선은 당일 아침 어획물이어야 하고 전날 잡은 것은 쓰지 않는다는 뜻입니다. (B)의 조기 마감과 (D)의 공급업체 교체는 없고, (C)와 달리 다른 해산물을 주문합니다."
+            "explain": "(A) “I can't put yesterday's catch on tonight's menu”는 전날 잡은 생선을 오늘 저녁에 내지 않겠다는 뜻입니다. 이어서 ‘당일 아침에 어획물을 항구에 내려놔야 한다’는 조건도 밝힙니다. (B)의 주방 조기 마감은 언급하지 않았고 (C)와 달리 가리비와 새우를 주문합니다. (D)처럼 공급업체를 바꾸지도 않습니다."
           },
           {
             "type": "suggest",
@@ -3623,7 +3623,7 @@
             [
               "Second floor",
               "Exhibition hall",
-              "Service lift only"
+              "Service lift only during large events"
             ]
           ]
         },
@@ -3765,11 +3765,11 @@
           "has prepared",
           "was preparing",
           "prepares",
-          "had prepared"
+          "was prepared"
         ],
         "answer": 1,
         "ko": "음식 평론가가 들어왔을 때 제과 파트는 새 디저트를 준비하고 있었다.",
-        "explain": "(B) “was preparing … when the food critic walked in”은 평론가가 들어온 과거 순간에 디저트를 준비하던 중이었다는 뜻입니다. (A)의 현재완료와 (C)의 현재형은 그 과거 순간을 기준으로 하지 않고, (D)의 과거완료는 입장 전에 준비가 끝났음을 뜻합니다.",
+        "explain": "(B) “was preparing … when the food critic walked in”은 평론가가 들어온 과거 순간에 제과 부서가 디저트를 준비하던 중이었다는 뜻입니다. (A)의 현재완료는 그 과거 시점과 어울리지 않고 (C)의 현재형은 일상적인 동작을 나타냅니다. (D)의 수동태로는 제과 부서가 준비를 당한 주어가 되며 뒤의 디저트를 직접목적어로 둘 수 없습니다.",
         "choiceOrder": [
           0,
           3,
@@ -3807,13 +3807,13 @@
         "q": "The manager wants to know ------- the new oven can be installed before the weekend.",
         "choices": [
           "what",
-          "that",
+          "whom",
           "which",
           "whether"
         ],
         "answer": 3,
         "ko": "지배인은 새 오븐을 주말 전에 설치할 수 있는지 알고 싶어 한다.",
-        "explain": "(D) “wants to know whether” 뒤에 새 오븐이 주말 전에 설치 가능한지를 묻는 간접 의문문이 붙습니다. (A) what과 (C) which는 절 안에서 가리킬 빠진 성분이나 선택 항목이 없습니다. (B) that은 설치 가능 여부가 아니라 이미 단정된 사실을 잇습니다.",
+        "explain": "(D) “wants to know whether” 다음에는 주말 전 설치가 가능한지 묻는 간접의문문이 옵니다. 뒤 절은 주어 the new oven과 can be installed를 갖췄으므로 (A)의 what이 채울 자리가 없습니다. (B)의 whom이 가리킬 사람이나 목적어가 없고 (C)의 which로 선택할 설치 대상도 열거하지 않았습니다.",
         "choiceOrder": [
           3,
           1,
@@ -4075,13 +4075,13 @@
         "q": "The dining room ------- redecorated twice since the hotel changed owners.",
         "choices": [
           "has been",
-          "was",
+          "be",
           "is",
           "will be"
         ],
         "answer": 0,
         "ko": "그 식당은 호텔 주인이 바뀐 뒤로 두 번 새로 단장되었다.",
-        "explain": "(A) “has been redecorated twice since”는 소유주가 바뀐 뒤 지금까지 식당 내부가 두 번 새로 꾸며졌다는 현재완료 수동태입니다. (B)의 단순 과거와 (C)의 현재 상태는 지금까지의 두 차례를 표현하지 않고, (D)는 앞으로 꾸밀 일을 나타냅니다.",
+        "explain": "(A) “has been redecorated twice since”는 소유주가 바뀐 뒤 지금까지 식당 내부가 두 번 단장된 일을 나타내는 현재완료 수동태입니다. (B)의 be는 조동사가 없는 주절에서 서술어가 될 수 없습니다. (C)의 is는 현재 상태를 나타내므로 누적된 두 차례의 단장과 어울리지 않고 (D)의 will be는 아직 일어나지 않은 일을 말합니다.",
         "choiceOrder": [
           3,
           1,
@@ -4355,19 +4355,19 @@
             "type": "tense",
             "choices": [
               "sells",
-              "sold",
+              "selling",
               "sell",
-              "has sold"
+              "to sell"
             ],
             "ko": {
               "choices": [
                 "매진된다",
-                "매진되었다",
+                "매진되는 중(분사)",
                 "매진된다(동사원형)",
-                "매진되었다"
+                "매진되다(to부정사)"
               ]
             },
-            "explain": "(A) “In July and August”마다 오전 아홉 시 배편이 미리 매진되는 반복적 상황이라 현재형 sells가 맞습니다. (B)의 과거형은 예전 일, (C)의 sell은 3인칭 단수 주어 it의 현재형과 일치하지 않습니다. (D)의 현재완료는 해마다 반복되는 성수기 경향을 직접 표현하지 않습니다. sell out은 ‘매진되다’입니다.",
+            "explain": "(A) “In July and August it sells out several days in advance”는 7월과 8월마다 오전 9시 배편이 며칠 전에 매진된다는 안내입니다. 주어 it은 단수이므로 (C)의 sell 대신 sells가 필요합니다. (B)의 분사 selling과 (D)의 부정사 to sell은 조동사 없이 이 절의 서술어가 될 수 없습니다. sell out은 ‘매진되다’입니다.",
             "blank": 2,
             "answer": 0
           },
@@ -4758,7 +4758,7 @@
             "title": "회사 야외 행사를 위한 피크닉 상자",
             "heading": [],
             "body": [
-              "솔미어 델리는 회의실보다 야외에서 식사하려는 팀을 위해 피크닉 상자를 준비합니다. 상자마다 샌드위치, 샐러드, 과일, 케이크 한 조각이 들어 있고, 음식을 네 시간 동안 차갑게 유지하는 보온 가방에 담겨 제공됩니다. 채식 상자도 있으며, 요청하는 손님에게는 견과류를 빼고 만들 수 있습니다.",
+              "솔미어 델리는 회의실보다 야외에서 식사하려는 팀을 위해 피크닉 상자를 준비합니다. 상자마다 샌드위치, 샐러드, 과일, 케이크 한 조각이 들어 있고, 음식을 네 시간 동안 차갑게 유지하는 보냉 가방에 담겨 제공됩니다. 채식 상자도 있으며, 요청하는 손님에게는 견과류를 빼고 만들 수 있습니다.",
               "상자는 개당 14달러이며 최소 주문 수량은 열 개입니다. 근무일 기준 이틀 전에 주문하면 아이보리데일 내 모든 주소로 오전 11시 전에 무료 배송됩니다. 더 급한 주문은 25달러의 추가 요금으로 가능합니다. 접이식 테이블과 담요도 보증금 40달러를 받고 대여해 드립니다."
             ]
           }
@@ -5899,7 +5899,7 @@
               "장애는 건물이 아니라 저희 업체 쪽에서 발생했습니다. 상태 페이지에 수정 사항을 시험 중이며 한 시간 안에 복구될 것이라고 나옵니다.",
               "한 시간은 6시 30분에는 별로 도움이 되지 않습니다. 8명짜리 일행 두 팀이 그때 오는데, 어느 테이블이 비었는지 알 수 없습니다.",
               "벽에 붙은 배치도는 아직 정확합니다. 예전에 보수 공사 때처럼 손으로 표시하고 종이 장부에 도착 명단을 적으면 됩니다.",
-              "기다리지 말고 지금 그렇게 하겠습니다. 손님을 안내하는 중에 시스템이 돌아오면, 자리가 정리될 때까지 예약을 입력하지 마십시오. 그러지 않으면 기록이 두 벌 생깁니다.",
+              "기다리지 말고 지금 그렇게 하는 게 좋겠습니다. 손님을 안내하는 중에 시스템이 돌아오면, 자리가 정리될 때까지 예약을 입력하지 마십시오. 그러지 않으면 기록이 두 벌 생깁니다.",
               "오늘 오후에 온라인으로 예약한 손님들은요? 그분들 이름은 장부에 없을 겁니다.",
               "4시에 백업한 목록을 내보낼 수 있습니다. 최근 두 시간 예약은 빠질 테니, 도착하는 손님마다 확인서가 있는지 물어보십시오.",
               "8명짜리 두 팀은 뒷방으로 안내하세요. 더 조용하고, 은퇴 축하 자리라고 합니다.",
@@ -5955,7 +5955,7 @@
             "q": "At 5:56 P.M., what does Mr. Bristow most likely mean when he writes, \"we will have two sets of records\"?",
             "choices": [
               "The staff will need to print two copies of the list.",
-              "Entering bookings twice would create conflicting information.",
+              "The paper log and the booking system could end up showing different information.",
               "Two employees should share the reservation work.",
               "The provider keeps a second copy of every booking."
             ],
@@ -5964,7 +5964,7 @@
               "q": "오후 5시 56분에 브리스토가 “we will have two sets of records”라고 쓴 의도는 무엇인가?",
               "choices": [
                 "직원이 목록을 두 부 출력해야 한다는 뜻이다.",
-                "예약을 두 번 입력하면 정보가 서로 어긋나게 된다는 뜻이다.",
+                "종이 장부와 예약 시스템의 기록이 서로 어긋날 수 있다는 뜻이다.",
                 "두 직원이 예약 업무를 나눠야 한다는 뜻이다.",
                 "업체가 모든 예약의 사본을 보관한다는 뜻이다."
               ]
@@ -6084,11 +6084,11 @@
                 "대형"
               ],
               [
-                "입실 시각",
+                "보관 시작 시각",
                 "오전 9시 20분"
               ],
               [
-                "퇴실 시각",
+                "보관 종료 시각",
                 "오후 3시 5분"
               ],
               [
@@ -6270,7 +6270,7 @@
               "수신: repairs@ysmaramarkets.example",
               "발신: 에스텔라 엘스워스",
               "날짜: 4월 22일",
-              "제목: 재봉 작업을 맡긴 식탁 의자"
+              "제목: 천 교체를 맡긴 식탁 의자"
             ],
             "body": [
               "담당자님께,",
@@ -6299,7 +6299,7 @@
                 "새 액자 서비스를 홍보하기 위해",
                 "시장 운영 시간 연장을 알리기 위해",
                 "이전에 관한 정보를 고객에게 알리기 위해",
-                "미수령 주문을 찾아가 달라고 요청하기 위해"
+                "대금을 내지 않은 주문품을 찾아가 달라고 요청하기 위해"
               ]
             },
             "explain": "(C) “will move its indoor market from Carver Hall to the former tram depot”라고 알리고 서비스별 이전일과 수령 장소를 알려 줍니다. (A)의 액자 서비스는 기존 업무이고, (B)의 영업시간 연장과 (D)의 미지급 주문 수령이 공지 목적은 아닙니다."
