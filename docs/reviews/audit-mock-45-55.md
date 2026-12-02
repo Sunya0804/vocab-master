@@ -5,6 +5,7 @@
 | 45 | 200 | 12 | 19 | 3 |
 | 46 | 200 | 18 | 18 | 5 |
 | 47 | 200 | 13 | 19 | 2 |
+| 48 | 200 | 20 | 18 | 3 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -117,3 +118,44 @@
 | m-p7-47-14 4번 | high | 공고는 폭 3m를 요구하지 않으며, 도슨은 배수로 때문에 폭 2m를 계획한다. 정답 A의 계획 변경을 단정한 해설에 근거가 없다. | 질문을 ‘Which part of Mr. Dawson’s plan differs from the report’s recommendations?’로 고치고 해설에 ‘기사는 폭 3m 이상을 권고하고 신청 이메일은 2m를 계획한다’고 쓴다. |
 | m-p7-47-15 3번 | critical | 신청서의 ‘Yes, both days’는 이틀 사용만 확정하고 요금 단위인 좌판 몇 개에 전기를 신청하는지 제시하지 않는다. 냉장고는 하나여서 180달러를 유일하게 도출할 수 없다. | 신청서 전기 칸을 ‘Both stalls on both dates’와 ‘이틀 모두 좌판 두 개에 전기 신청’으로 고친다. |
 | m-p7-47-15 4번 | critical | 잼에 자기 밭 과일을 쓴다는 말만으로 자가 재배 재료 비중이 50퍼센트 이상인지 알 수 없다. | 신청서에 ‘Fruit grown on our farm makes up 60 percent of the jam by weight.’와 ‘잼의 중량 중 60퍼센트는 저희 농장에서 재배한 과일입니다’를 추가한다. |
+| 48회 Part 1 사진 | medium | 전체가 회색 3D 렌더로 인물 동작과 라켓 줄, 네트, 거치대 등의 세부가 뭉개져 있다. | 빗자루 앞 낙엽, 살수 기구, 라켓 줄 작업, 상자 접는 손, 골대 네트 연결부, 자전거 거치대가 선명한 사진으로 교체한다. |
+| m-p1-48-01 | high | alt가 가로수, 마른 낙엽 더미 및 누런 종이 봉투를 묘사하지만 배경은 공 모양이 배열된 벽이고 봉투가 없다. | alt를 ‘긴 빗자루를 두 손으로 잡은 사람이 발 앞 바닥의 낙엽을 한곳에 모으고 있다’로 고친다. |
+| m-p1-48-02 | high | 물방울은 화분 두 개를 향하지만 분사하는 기구는 통처럼 보인다. 해설·alt에 나오는 밭고랑을 따라 이어지는 호스와 파란 물통이 보이지 않는다. | alt를 ‘여자가 기울인 작은 물통에서 물줄기가 화분의 식물을 향한다’로 바꾸고 해설도 사진의 물줄기를 근거로 쓴다. |
+| m-p1-48-03 | critical | 작업대 위 라켓처럼 보이는 물체에 손을 대고 있지만 ‘새 줄을 끼우다’라고 확인할 수 없다. alt·해설의 고정 틀과 실패도 보이지 않는다. | 스트링 머신에 고정한 라켓의 구멍에 새 줄을 통과시키는 손이 보이는 사진으로 교체한다. alt를 ‘남자가 고정한 라켓에 새 줄을 통과시키고 있다’로 고친다. |
+| m-p1-48-04 | high | alt는 두 사람이 바닥에 상자를 세워 접는다고 하지만 이미 열린 상자는 탁자 위에 있고 각자 그 근처에서 종이 또는 상자 면을 잡고 있다. | alt를 ‘두 사람이 빈 상자가 놓인 탁자 앞에서 상자 면을 잡고 있고 왼쪽에는 접힌 종이 상자들이 있다’로 쓴다. |
+| m-p1-48-05 | high | alt의 잔디와 축구공이 보이지 않고, 두 사람이 가로대와 하단 네트 가장자리를 각각 잡고 있다는 자세도 사진과 다르다. | alt를 ‘큰 직사각형 프레임의 격자 양쪽에 두 사람이 서 있고 아래에 접힌 줄이 보인다’로 고친다. 정답 동작을 유지하려면 손과 네트 연결부를 함께 보여 준다. |
+| m-p1-48-06 | high | alt와 해설에는 자전거 앞바퀴가 거치대 홈에 끼워져 있고 헬멧 두 개가 걸렸다고 하지만 사진에 바퀴 홈과 헬멧이 보이지 않는다. | B를 ‘Several bicycles are lined up near a rail.’, 번역을 ‘자전거 여러 대가 난간 가까이에 나란히 세워져 있다’로 바꾸고 alt도 같은 물체를 묘사한다. |
+| m-p2-48-04 | critical | 목요일 연습 레인 예약 요청에 A의 예약 확인뿐 아니라 B의 ‘클럽은 금요일에 모인다’도 날짜 착오를 지적하는 응답으로 성립한다. | B를 ‘The café opens on Fridays.’와 ‘카페는 금요일에 열어요’로 바꾼다. |
+| m-p2-48-16 | critical | 전광판 고장에 대체 장비를 제안하는 A뿐 아니라 ‘We won by two points’도 고장으로 알 수 없어진 점수를 알려 주는 대응이다. | C를 ‘The tennis lesson lasts two hours.’와 ‘테니스 수업은 두 시간이에요’로 고친다. |
+| m-p3-48-02 3번 | critical | 여자는 이동식 창고를 빌리는 A와 제작자의 다락을 택하는 D를 모두 제안한다. 질문은 마지막 제안 또는 선택을 특정하지 않는다. | ‘Where does the woman ultimately suggest storing the costumes?’와 ‘여자는 결국 의상을 어디에 보관하자고 제안하는가?’로 고치고 네 보기를 장소형으로 맞춘다. |
+| m-p3-48-03 2번 | critical | 심사 일곱 건과 수의팀 예방접종이 같은 시간에 겹친다고 해설까지 설명한다. 그래서 화면 B와 C가 모두 목요일 저녁에 성립하며, 대본은 신청자의 집을 방문하는 ‘home visits’를 보호소 커뮤니티실로 옮긴다고도 한다. | 대본의 ‘home visits’를 ‘adoption interviews’로 일관되게 바꾸고 질문을 ‘What is scheduled for seven applicants on Thursday evening?’으로, B를 ‘Adoption interviews’로 바꾼다. |
+| m-p3-48-05 2번 | high | 마지막 주자가 10시 30분쯤 들어오고 철거에 40분이 걸리면 최소 11시 10분이다. 남자는 11시 개방이 가능한지 묻자 ‘Barely’라고 답한다. | ‘No. We need about forty minutes after the last runner, so the barriers would still be up at eleven.’과 ‘어려워요. 마지막 주자가 들어온 뒤 약 40분이 필요해서 11시에도 바리케이드가 남아 있을 거예요’를 쓴다. |
+| m-p3-48-06 3번 | critical | 여자는 연장을 요청하는 A와 새 조사관을 찾는 B를 모두 제안한 뒤 하나를 택한다. | ‘What does the woman decide to do?’와 ‘여자는 무엇을 하기로 결정하는가?’로 고친다. |
+| m-p3-48-10 3번 | critical | 남자는 B의 짧은 영상을 만들자는 제안과 C의 수거함 뚜껑에 그림을 칠하자는 제안을 모두 한다. | ‘What do the speakers agree to do?’와 ‘화자들은 무엇을 하기로 합의하는가?’로 고친다. |
+| m-p3-48-11 1번 | critical | 목적은 가스 최다 사용 건물 진단인데, 최다인 작업장이 표에서만 드러난다. 끝부분의 ‘that site’는 직전 언급인 방문객 센터를 지칭할 수도 있다. 전기·가스 단위가 다르다는 대사와 달리 표는 둘 다 kWh다. | 대사를 ‘The report lists gas and electricity separately.’와 ‘Let’s request an audit of whichever building has the highest figure in the gas column.’으로 바꾼다. |
+| m-p3-48-11 2번 | high | 해설은 방문객 센터가 가스를 쓰지 않는다고 했지만 표는 3,100kWh의 가스 사용을 보여 준다. 대본의 범위는 난방이다. | 해설을 ‘방문객 센터의 난방은 지열 설비로 한다. 표에는 별도로 가스 소비량이 표시된다’로 고친다. |
+| m-p3-48-12 2번 | high | 네 역할의 필요 인원 합계는 39명인데 대본은 신청자 40명보다 더 필요하다고 한다. 대사에서 정답인 6명도 직접 알려 준다. | 첫 대사를 ‘Forty people have signed up, but some roles are still short.’로 바꾸고 ‘That leaves six to find’를 ‘We’ll still need more people at the water stations.’으로 고쳐 표와 대본을 함께 쓰게 한다. |
+| m-p4-48-02 2번 | high | 목·금요일 오후 수업을 ‘토요일 오전 같은 시간’으로 옮긴다고 해 오전과 오후 시각이 충돌한다. | ‘Lessons scheduled for Thursday and Friday afternoons will move to Saturday morning. Please check the noticeboard for the new times.’와 해당 번역으로 바꾼다. |
+| m-p4-48-05 1번 | medium | 한 사람이 회의에서 말하는 대본인데 질문은 복수의 ‘speakers’를 전제로 한다. | ‘What event is the speaker helping to plan?’과 ‘화자는 어떤 행사를 준비하고 있는가?’로 바꾼다. |
+| m-p4-48-06 2번 | high | ‘fund a new footpath’는 비용을 대는 조건이다. 한국어 대본은 개발사가 직접 산책로를 조성하라는 요구라고 번역한다. | ‘회사는 새 산책로 조성 비용을 부담하고 동쪽 경사면의 이탄 습지를 복원해야 합니다’로 쓴다. |
+| m-p4-48-09 1번 | medium | 한 명의 발표자가 교대표를 설명하지만 질문은 여러 주최자가 논의 중이라고 전제한다. | ‘What is the speaker mainly discussing?’과 ‘화자는 주로 무엇을 설명하는가?’로 고친다. |
+| m-p5-48-05 | critical | 화면 C ‘covered the cost’뿐 아니라 D ‘recovered the cost’도 재단이 운송 비용을 회수했다는 자연스러운 문장이다. 비용을 알아냈다는 A도 문법상 성립한다. | D를 ‘recovered from’, A를 ‘discovered that’, B를 ‘uncovered the reason for’로 교체한다. 이 중 B는 여전히 의미가 맞으므로 최종 B를 ‘uncovered that’으로 쓰고 C가 금액을 부담한다는 동사라고 해설한다. |
+| m-p5-48-11 | critical | ‘offers evening classes for no cost to residents’와 ‘at no cost to residents’ 모두 비용 없이 제공한다는 문장이다. | 화면 D ‘for’를 ‘by’로 바꾼다. |
+| m-p5-48-16 | critical | ‘During the heavy rain, the outdoor concert went ahead as planned’도 폭우가 내리는 동안 공연이 진행됐다는 완전한 문장이다. | 화면 A ‘During’을 ‘While’로 바꾸고 뒤에 명사구만 있어 접속사 ‘While’은 맞지 않는다고 설명한다. |
+| m-p6-48-01 3번 | critical | ‘Since then the total grew every year’도 첫 모금 이후 매년 증가했다는 과거 서술로 성립한다. | B ‘grew’를 ‘have grown’으로 바꾸고 단수 주어 ‘the total’에 ‘has grown’이 맞는다고 설명한다. |
+| m-p6-48-02 3번 | critical | 화면 A ‘register’가 표시 정답인데 문맥 ‘complete a short … at the turnstile’의 등록 절차와 해설은 화면 B ‘registration’을 가리킨다. | 정답을 ‘registration’의 원본 보기 인덱스로 바꾸고 현재 보기 순서에서 화면 B로 표시되는지 확인한다. |
+| m-p6-48-03 2번 | high | 해설은 점검표를 ‘클럽에’ 내는 의무를 근거로 ‘collect’를 배제하지만 영어 문장에는 제출처가 없다. 한국어 ‘점검표를 제출하다 하고’도 어색하다. | ‘the schools must {2} a signed checklist to the club after every session’으로, 한국어 지문을 ‘서명한 점검표를 회차마다 클럽에 {2} 하고’로 쓰고 B 번역을 ‘제출해야’로 바꾼다. |
+| m-p6-48-03 3번 | critical | ‘the boathouse stayed open through the winter for the first time in its history’가 지난겨울 일을 말하는 문장으로 성립한다. | 화면 B ‘stayed’를 ‘has been stayed’로 바꾸고 ‘stay open’은 수동으로 쓸 수 없는 상태 표현이라고 설명한다. |
+| m-p6-48-04 3번 | critical | 과거의 날짜를 ‘would’로 인용한 ‘has assured us in writing that …’도 현재 효력이 있는 서면 약속의 보고로 성립한다. | ‘On February 3, your representative {3} us in writing …’로 확정 과거 시점을 넣고 번역을 ‘2월 3일 귀사 담당자가 …’로 맞춘다. |
+| m-p7-48-07 1번 | high | ‘a van full of cables’의 van을 한국어 지문과 A에서 ‘밴드’로 옮겨 차량이 악단처럼 읽히고, 해설은 케이블이 아예 필요 없다고 한다. | ‘결승선에 케이블을 밴 한 대 분량이나 가져올 필요는 없습니다’로 고치고 A를 ‘밴 한 대 분량의 케이블’로 쓴다. 해설은 케이스 두 개에 들어가는 소형 구성임을 설명한다. |
+| m-p7-48-09 1번 | high | D는 ‘roadworks/도로 공사’라고 하지만 지문에서 폐쇄 대상은 도로가 아닌 운하 옆 산책로이며 작업은 재포장이다. 한국어 제목도 ‘전날’이라고 해 당일 아침 폐쇄와 다르다. | D를 ‘The towpath will be closed for resurfacing.’과 ‘운하 옆 길이 재포장으로 폐쇄된다’로 쓰고 제목을 ‘자선 달리기 당일 폐쇄되는 운하 옆 길’로 고친다. |
+| m-p7-48-12 1번 | high | 영어의 요건은 ‘assistant coach’이고 이메일 번역은 ‘보조 코치’인데 해설과 명단 번역은 ‘수석 코치’라고 쓴다. | 명단에 ‘보조 코치: 아직 정하지 않음’으로 쓰고 해설도 ‘12명 초과 팀의 보조 코치 요건’으로 고친다. |
+| m-p7-48-12 4번 | high | 화면 C와 해설의 ‘수석 코치’는 영어 ‘assistant coach’와 역할이 다르다. | C를 ‘보조 코치를 지정한다’, 해설을 ‘14명인 팀은 보조 코치를 명단에 기재해야 한다’로 고친다. |
+| m-p7-48-12 5번 | high | 명단 번역은 이적 선수 두 명이 이미 회비를 냈고 이전 클럽에서 이적을 확인했다는 문장을 빼고, 해설은 이적 선수 두 명이 신규 세 명에 포함된다고 근거 없이 말한다. | 명단에 ‘두 선수는 모두 회비를 냈고, 이전 클럽에서 이적을 확인했습니다’를 추가한다. 해설은 ‘리그 신규 선수 칸에 3명으로 표시된다’로 끝낸다. |
+| m-p7-48-13 3번 | critical | 질문의 Pereira는 이 세트에 없다. 이메일 발신자는 Nils Vogel이다. ‘충분한 여유’라는 표현만으로 도착이 마감 5분 전인 7시 편을 그가 선택할지도 확정할 수 없다. | ‘What is the latest shuttle Mr. Vogel can take to arrive by the required time?’과 ‘포겔이 정해진 시각까지 도착할 수 있는 마지막 셔틀은 무엇인가?’로 고친다. |
+| m-p7-48-13 4번 | critical | 질문의 Mr. Pereira는 세트에 없으며 출발 조가 알려진 인물은 Mr. Vogel뿐이다. | ‘When does the baggage desk close for Mr. Vogel?’과 ‘포겔의 출발 조를 위한 짐 보관소는 몇 시에 닫는가?’로 고친다. |
+| m-p7-48-13 5번 | critical | ‘Mr. Pereira’가 알고 싶어 하는 정보는 어느 지문에도 없다. 배번호를 묻는 이메일 발신자는 Nils Vogel이다. | ‘What does Mr. Vogel want to know?’와 ‘포겔이 알고 싶어 하는 것은 무엇인가?’로 고친다. |
+| m-p7-48-14 4번 | high | 오전 10시 예약의 무료 취소 기한은 11월 7일 오전 10시다. 날짜만 제시한 보기와 해설은 같은 날 오후에도 무료라고 읽힌다. | 질문을 ‘What is the latest time the club can cancel without a charge?’로, C를 ‘10:00 A.M. on November 7’과 ‘11월 7일 오전 10시’로 바꾼다. |
+| m-p7-48-15 2번 | critical | 새 잔디는 코르크를 쓰는 B뿐 아니라 새 배수층 위에 깔리는 D도 본문으로 확인된다. ‘What is different’라는 질문 자체로 두 변화 중 하나만 고를 수 없다. | 질문을 ‘What is different about the new pitch’s infill?’과 ‘새 경기장의 충전재는 무엇이 달라지는가?’로 고친다. |
+| m-p7-48-15 3번 | critical | 총예산 85만 달러에는 골대 교체와 배수 작업이 포함되지만 임대 조항은 경기 표면 개선비 15퍼센트만 말한다. 127,500달러의 계산 기준이 없다. | 편지에 ‘For this project, our lease applies the 15 percent share to the entire approved $850,000 budget, including drainage and goal frames.’를 넣고 번역에 적용 범위를 명시한다. |
+| m-p7-48-15 4번 | high | 기사는 주차장이 공사 내내 일반에 폐쇄된다고 하고 편지는 관람객 셔틀이 같은 주차장에서 출발한다고 한다. 접근할 수 있는 예외가 안내되지 않는다. | ‘The car park will be closed to public vehicles, but supporters may enter on foot for the pre-booked match coaches.’를 기사에 추가해 셔틀 이용 방법을 명시한다. |
