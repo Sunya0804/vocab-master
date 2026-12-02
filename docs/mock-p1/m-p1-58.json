@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "warehouse",
+    "alt": "여자 앞 작업대에 상자가 놓여 있고, 그 위에 감아 놓은 끈이 놓여 있다.",
+    "choices": [
+      "She's loading boxes onto a pallet.",
+      "She's putting on her gloves.",
+      "A coil of cord is resting on top of a box.",
+      "She's scanning a barcode on a carton."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "여자가 상자를 팔레트에 싣고 있다.",
+        "여자가 장갑을 끼는 중이다.",
+        "상자 위에 감아 놓은 끈이 놓여 있다.",
+        "여자가 상자의 바코드를 스캔하고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "wearing",
+      "association"
+    ],
+    "explain": "(C) ‘a coil of cord’는 고리 모양으로 감아 놓은 끈이다. 감긴 끈이 상자 윗면에 놓여 있다. (A)는 상자는 팔레트가 아닌 작업대 위에 있다, (B)는 여자가 장갑을 끼고 있지 않다, (D)는 여자의 손에는 스캐너가 없다.",
+    "id": "m-p1-58-01",
+    "test": 58,
+    "image": "images/mock/m1-58-1-v2.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "single",
+    "place": "outdoor-work",
+    "alt": "남자 옆 기둥에 밧줄이 여러 바퀴 감겨 있다. 그 뒤로 금속 난간이 이어져 있다.",
+    "choices": [
+      "He's unloading cargo from a truck.",
+      "He's putting on a life jacket.",
+      "He's coiling a hose on the dock.",
+      "A rope is looped around a post next to the man."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "남자가 트럭에서 화물을 내리고 있다.",
+        "남자가 구명조끼를 입는 중이다.",
+        "남자가 부두에서 호스를 감고 있다.",
+        "남자 옆 기둥에 줄이 감겨 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "wearing",
+      "action"
+    ],
+    "explain": "(D) ‘looped around a post’는 기둥 둘레에 감겨 있다는 뜻이다. 남자 옆 기둥 상단에 밧줄이 여러 바퀴 둘러져 있다. (A)는 화물을 내리는 트럭이 없다, (B)는 남자는 구명조끼를 입고 있지 않다, (C)는 밧줄은 기둥에 감겨 있고 호스를 잡은 손은 없다.",
+    "id": "m-p1-58-02",
+    "test": 58,
+    "image": "images/mock/m1-58-2-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "store",
+    "alt": "의자 세 개가 서 있고 그 뒤에 두 사람이 서 있다.",
+    "choices": [
+      "Several chairs are standing in front of the two people.",
+      "They're carrying boxes out to a truck.",
+      "One worker is assembling a table.",
+      "Both workers are sitting on the chairs."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "두 사람 앞에 의자 여러 개가 세워져 있다.",
+        "두 사람이 상자를 트럭으로 옮기고 있다.",
+        "직원 한 명이 탁자를 조립하고 있다.",
+        "두 직원이 모두 의자에 앉아 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "position"
+    ],
+    "explain": "(A) ‘in front of the two people’는 두 사람 앞이라는 뜻이다. 의자 세 개는 바닥에 있고 그 뒤에 두 사람이 보인다. (B)는 두 사람의 손에 들린 상자가 없다, (C)는 탁자를 조립하는 사람이 없다, (D)는 사람들은 서 있고 의자는 비어 있다.",
+    "id": "m-p1-58-03",
+    "test": 58,
+    "image": "images/mock/m1-58-3-v2.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "group",
+    "place": "home",
+    "alt": "소파의 왼쪽 끝과 오른쪽 끝에 한 사람씩 서 있다. 소파는 바닥에 놓여 있다.",
+    "choices": [
+      "They're sitting on the sofa.",
+      "They're putting on moving gloves.",
+      "They're unpacking a box on the floor.",
+      "Two people are standing at opposite ends of a sofa."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "두 사람이 소파에 앉아 있다.",
+        "두 사람이 이사용 장갑을 끼는 중이다.",
+        "두 사람이 바닥의 상자를 풀고 있다.",
+        "두 사람이 소파 양끝에 서 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "wearing",
+      "association"
+    ],
+    "explain": "(D) ‘at opposite ends’는 서로 반대편 양끝에 있다는 뜻이다. 소파 왼쪽 끝과 오른쪽 끝에 한 사람씩 서 있다. (A)는 두 사람의 엉덩이가 소파에 닿아 있지 않다, (B)는 두 사람은 장갑을 잡고 있지 않다, (C)는 상자를 열어 물건을 꺼내는 사람이 없다.",
+    "id": "m-p1-58-04",
+    "test": 58,
+    "image": "images/mock/m1-58-4-v2.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "object",
+    "place": "office",
+    "alt": "벽 게시판에 빈 카드 네 장이 두 줄로 붙어 있고 그 아래에는 좁은 선반이 있다.",
+    "choices": [
+      "Four blank cards are pinned to the board.",
+      "The cards are lying on the desk.",
+      "Someone is writing on a card.",
+      "Three cards have fallen off the board."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "빈 카드 네 장이 게시판에 핀으로 꽂혀 있다.",
+        "카드들이 책상 위에 놓여 있다.",
+        "누군가 카드에 글을 쓰고 있다.",
+        "카드 세 장이 게시판에서 떨어졌다."
+      ]
+    },
+    "trap": [
+      "position",
+      "being",
+      "position"
+    ],
+    "explain": "(A) ‘pinned to the board’는 게시판에 핀으로 고정됐다는 뜻이다. 카드 네 장은 위아래 두 줄로 붙어 있고 각각의 위쪽에 핀이 보인다. (B)는 카드는 책상 위에 누워 있지 않다, (C)는 카드에 글을 쓰는 사람이 없다, (D)는 네 카드가 모두 게시판에 붙어 있다.",
+    "id": "m-p1-58-05",
+    "test": 58,
+    "image": "images/mock/m1-58-5-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "lab",
+    "alt": "탁자 위 금속 용기 세 개 가운데 가운데 용기의 뚜껑만 열려 있다.",
+    "choices": [
+      "All three containers are closed.",
+      "A sample is being spooned into a container.",
+      "The middle container has been left open.",
+      "Five test tubes stand in a rack."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "용기 세 개가 모두 닫혀 있다.",
+        "용기에 시료를 스푼으로 넣고 있는 중이다.",
+        "가운데 용기가 열린 채로 놓여 있다.",
+        "시험관 다섯 개가 꽂이에 서 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "being",
+      "association"
+    ],
+    "explain": "(C) ‘the middle container’는 가운데 용기라는 뜻이다. 양쪽 용기의 뚜껑은 닫혔고 가운데 용기만 안쪽이 보인다. (A)는 가운데 뚜껑이 열려 있다, (B)는 용기 안으로 숟가락을 넣는 손은 없다, (D)는 시험관이나 시험관 거치대가 보이지 않는다.",
+    "id": "m-p1-58-06",
+    "test": 58,
+    "image": "images/mock/m1-58-6-v2.webp"
+  }
+]
