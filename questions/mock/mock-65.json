@@ -198,7 +198,7 @@
         "ko": {
           "q": "컨퍼런스는 어떻게 등록하나요?",
           "choices": [
-            "포털이 점검 중이라 이메일로 정보를 보내 주세요.",
+            "포털에 접속할 수 없으니 이메일로 정보를 보내 주세요.",
             "컨퍼런스는 사흘간 열려요.",
             "네, 등록이 열려 있어요."
           ]
@@ -252,7 +252,7 @@
           "choices": [
             "정문에서 열 시에 출발해요.",
             "네, 오늘 투어가 있어요.",
-            "투어 가이드가 아주 친절해요."
+            "투어 가이드는 아는 것이 많아요."
           ]
         },
         "trap": [
@@ -328,7 +328,7 @@
         "ko": {
           "q": "전시장에 카메라를 두고 온 것 같아요.",
           "choices": [
-            "전시장에서는 카메라를 쓸 수 없어요.",
+            "전시장에 카메라를 가지고 들어갈 수 없어요.",
             "전시장은 여섯 시에 닫아요.",
             "분실물 보관소는 프런트에 있어요."
           ]
@@ -381,7 +381,7 @@
           "q": "최종 일정은 언제 게시되나요?",
           "choices": [
             "일정은 세 개 트랙으로 나뉘어요.",
-            "네, 온라인에 게시돼요.",
+            "네, 이미 온라인에 올라와 있어요.",
             "아직 몰라요, 프로그램을 마무리 중이에요."
           ]
         },
@@ -745,7 +745,7 @@
           "q": "축제에 아직 자원봉사자가 필요한가요?",
           "choices": [
             "두 명 더 있으면 좋겠어요, 시간 되시면요.",
-            "자원봉사자는 티셔츠를 받아요.",
+            "자원봉사자는 무료 티셔츠를 받아요.",
             "축제는 주말 내내 열려요."
           ]
         },
@@ -1139,7 +1139,7 @@
           }
         ],
         "scriptKo": [
-          "저희 학교 단체는 11시 은 전시에 시간 지정 입장권이 있어요.",
+          "저희 학교 단체는 11시 은 공예 전시에 시간 지정 입장권이 있어요.",
           "동쪽 전시실에 전시물을 다시 설치하느라 문을 닫아 오늘은 평소 동선을 쓸 수 없어요.",
           "학생들은 목공 전시를 가장 기대하고 있어요. 그곳은 아직 열나요?",
           "네, 하지만 맨 끝에 있어요. 직물관에서 시작해서 목공 쪽으로 돌아 나오는 게 좋겠어요.",
@@ -1192,7 +1192,7 @@
               "choices": [
                 "직물관에서",
                 "도자기실에서",
-                "은 전시에서",
+                "은 공예 전시에서",
                 "안뜰에서"
               ]
             },
@@ -1218,7 +1218,7 @@
               "q": "단체가 건너뛸 전시실은 어디인가요?",
               "choices": [
                 "목공 전시",
-                "은 전시",
+                "은 공예 전시",
                 "직원 통로",
                 "도자기실"
               ]
@@ -1245,7 +1245,7 @@
           },
           {
             "s": "M",
-            "t": "I'm the grilled corn stall, and I was assigned space twelve. The other corn vendor is at seven."
+            "t": "I'm the grilled corn stall, and I was assigned space twelve. Space seven is still empty."
           },
           {
             "s": "W",
@@ -1274,7 +1274,7 @@
         ],
         "scriptKo": [
           "타코 가게 두 곳이 음식 구역에서 나란히 배치됐어요. 각 업체에는 서로 다른 종류의 음식이 가까이 오도록 약속했는데요.",
-          "저는 구운 옥수수 가게고 12번 자리를 배정받았어요. 다른 옥수수 업체는 7번에 있어요.",
+          "저는 구운 옥수수 가게고 12번 자리를 배정받았어요. 7번 자리는 아직 비어 있어요.",
           "제 실수네요. 7번은 타코 트럭, 12번은 사장님 자리로 되어 있었어요.",
           "옥수수 찜솥을 위해 수도 연결도 필요해요. 12번에는 있지만 7번에는 없어요.",
           "그럼 사장님은 12번에 두고 타코 트럭을 7번으로 옮길게요. 준비 시작 전에 두 업체에 알릴게요.",
@@ -1334,24 +1334,24 @@
           },
           {
             "type": "next",
-            "q": "What will the organizer do first?",
+            "q": "Where will the organizer send the sign painter first?",
             "choices": [
-              "Move the corn vendor to space seven",
-              "Open the gates at four",
-              "Send the sign painter to the corn stall",
-              "Cancel the taco truck's booking"
+              "To the other end of the food lane",
+              "To the festival entrance",
+              "To the corn vendor's stall",
+              "To the taco truck"
             ],
             "answer": 2,
             "ko": {
-              "q": "주최자는 무엇을 먼저 할 건가요?",
+              "q": "주최자는 간판 작업자를 어디로 먼저 보낼 건가요?",
               "choices": [
-                "옥수수 가게를 7번으로 옮긴다",
-                "4시에 문을 연다",
-                "간판 화가를 옥수수 부스로 보낸다",
-                "타코 트럭 예약을 취소한다"
+                "음식 구역 반대쪽 끝으로",
+                "축제 입구로",
+                "옥수수 판매대로",
+                "타코 트럭으로"
               ]
             },
-            "explain": "간판 화가 문의에 “I'll send him to your stall first”(당신 판매대에 그를 먼저 보내겠다)라 하므로 (C)다. (A) 옥수수점은 12번에 남고, (B) 입장은 5시, (D) 타코 트럭은 취소 대신 7번으로 옮긴다. on site는 현장에 있다는 뜻이다.",
+            "explain": "옥수수 판매자가 간판을 문의하자 주최자가 “I'll send him to your stall first”(작업자를 먼저 사장님 판매대로 보내겠다)라고 해 (C)다. (A) 음식 구역 반대쪽은 첫 방문지로 지정하지 않았다. (B) 입구는 5시 개장과 관련 있고, (D) 타코 트럭은 부스를 옮길 대상이다.",
             "choiceOrder": [
               0,
               2,
@@ -1674,7 +1674,7 @@
               "It is missing from the case.",
               "It points at the wrong screen.",
               "Its receiver is set to the wrong channel.",
-              "Its battery is almost empty."
+              "The receiver's battery is nearly dead."
             ],
             "answer": 3,
             "ko": {
@@ -1683,7 +1683,7 @@
                 "케이스에서 없어졌어요.",
                 "엉뚱한 화면을 가리켜요.",
                 "수신기가 다른 채널에 맞춰져 있어요.",
-                "배터리가 거의 다 됐어요."
+                "수신기 배터리가 거의 방전됐어요."
               ]
             },
             "explain": "“The receiver's battery is nearly dead”(수신기 배터리가 거의 방전됐다)라고 해 (D)다. (A) 리모컨을 잃어버리지 않았고, (B) 화면을 잘못 가리키거나 (C) 수신 채널이 틀리지 않았다. receiver는 신호를 받는 수신기다."
@@ -1974,7 +1974,7 @@
                 "다른 축제를 더 좋아한다는 뜻이에요."
               ]
             },
-            "explain": "“We're flying home Sunday morning”(일요일 오전에 귀국한다)이므로 새 날짜에 갈 수 없다는 (B)다. (A) 가격이 오르거나 (C) 일요일 늦게 도착하길 원한다는 뜻이 아니고, (D) 다른 축제를 찾는다는 말도 아니다. work for는 일정 등이 ~에게 맞다라는 뜻이다.",
+            "explain": "“We're flying home Sunday morning”(일요일 오전 비행기로 집에 돌아간다)이므로 새 날짜에 갈 수 없다는 (B)다. (A) 가격이 오르거나 (C) 일요일 늦게 도착하길 원한다는 뜻이 아니고, (D) 다른 축제를 찾는다는 말도 아니다. work for는 일정 등이 ~에게 맞다라는 뜻이다.",
             "choiceOrder": [
               0,
               3,
@@ -2153,11 +2153,11 @@
         "script": [
           {
             "s": "M",
-            "t": "Gate A is still blocked by the sidewalk repair, and the first shuttle arrives at four forty."
+            "t": "Gate A is still blocked by the sidewalk repair, and the first wave of shuttles arrives at four forty."
           },
           {
             "s": "W",
-            "t": "That shuttle carries about nine hundred people from the north lot. They'll all walk toward the nearest entrance."
+            "t": "Those shuttles carry about nine hundred people from the north lot. They'll all walk toward the nearest entrance."
           },
           {
             "s": "M",
@@ -2185,8 +2185,8 @@
           }
         ],
         "scriptKo": [
-          "A 게이트는 보도 공사 때문에 아직 막혀 있고, 첫 셔틀이 4시 40분에 도착해요.",
-          "그 셔틀에는 북쪽 주차장에서 온 900명쯤이 타고 있어요. 모두 가장 가까운 입구로 걸어갈 거예요.",
+          "A 게이트는 보도 공사 때문에 아직 막혀 있고, 첫 번째 셔틀 운행편들이 4시 40분에 도착해요.",
+          "그 셔틀들이 북쪽 주차장에서 약 900명을 태워 와요. 모두 가장 가까운 입구로 걸어갈 거예요.",
           "C 게이트가 가장 가깝지만 시각 자료를 보면 5시에 열도록 되어 있어요.",
           "4시 30분에 열고 A 게이트 요원들을 그쪽으로 옮기세요. 900명을 도로에 세워 둘 수는 없어요.",
           "C 게이트에는 두 명이 배정되어 있어요. A 게이트의 네 명을 더하면 입구에 여섯 명이 됩니다.",
@@ -3087,7 +3087,7 @@
           },
           {
             "type": "detail",
-            "q": "Where will the acoustic set take place if it rains?",
+            "q": "Where will the acoustic set take place if it rains before three?",
             "choices": [
               "Under the arcade",
               "In the old barn",
@@ -3096,7 +3096,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "비가 오면 어쿠스틱 공연은 어디에서 열리는가?",
+              "q": "오후 3시 전에 비가 오면 어쿠스틱 공연은 어디에서 열리는가?",
               "choices": [
                 "아케이드 아래",
                 "헛간에서",
@@ -3104,7 +3104,7 @@
                 "메인 무대에서"
               ]
             },
-            "explain": "“the acoustic set moves into the old barn”(어쿠스틱 공연이 옛 헛간으로 옮긴다)라 (B)다. (A) 아케이드 아래에는 공예 부스가 남고, (C) 체험 천막과 (D) 메인 무대는 우천 시 공연 장소로 지정되지 않았다. acoustic set은 어쿠스틱 음악 공연이다.",
+            "explain": "“If the rain arrives before three, the acoustic set moves into the old barn”(3시 전에 비가 오면 어쿠스틱 공연을 옛 헛간으로 옮긴다)라 (B)다. (A) 아케이드 아래에는 공예 부스가 남고, (C) 체험 천막과 (D) 메인 무대는 우천 시 공연 장소로 지정되지 않았다. acoustic set은 어쿠스틱 음악 공연이다.",
             "choiceOrder": [
               0,
               3,
@@ -4016,13 +4016,13 @@
         "q": "By the time the doors opened, the ushers ------- the programs on every seat.",
         "choices": [
           "have placed",
-          "were placing",
+          "will have placed",
           "place",
           "had placed"
         ],
         "answer": 3,
         "ko": "문이 열렸을 때 안내원들은 모든 좌석에 프로그램을 놓아 둔 상태였다.",
-        "explain": "개장이라는 과거 기준 전에 안내원이 자료를 전 좌석에 놓아 완료했으므로 (D) had placed다. (A) have placed는 현재 기준, (B) were placing은 개장 때 하는 중, (C) place는 현재의 행동이다. usher는 관객을 안내하는 직원이다."
+        "explain": "개장이라는 과거 기준 전에 안내원이 자료를 전 좌석에 놓아 완료했으므로 (D) had placed다. (A) have placed는 현재 기준, (B) will have placed는 미래의 기준 시점까지의 완료, (C) place는 현재의 행동이다. usher는 관객을 안내하는 직원이다."
       },
       {
         "id": "m-p5-65-04",
@@ -4807,7 +4807,7 @@
         ],
         "paragraphsKo": [
           "킹스웰 예술제는 7월 12일과 13일 개막 주말을 위해 자원봉사자 60명을 모집합니다. 자원봉사자들은 방문객을 맞이하고, 프로그램을 나눠 주고, 안내 텐트에서 일을 돕습니다. 이틀 모두 자원봉사자에게 점심을 제공합니다.",
-          "각 자원봉사자는 네 시간짜리 {1} 하나를 맡습니다. 오전 조는 8시에, 오후 조는 정오에 시작합니다.",
+          "각 자원봉사자는 {1} 하나를 맡아 네 시간 동안 일합니다. 오전 근무는 8시에, 오후 근무는 정오에 시작합니다.",
           "{2} 전에 자원봉사를 해 본 적이 없으면, 7월 10일에 짧은 교육을 받아야 합니다.",
           "모든 자원봉사자는 축제 티셔츠와 식권을 받습니다. {3} 데스크는 정문 옆에 있으며 오전 7시 30분에 엽니다. 자원봉사자는 근무 중에 {4} 식권을 지니고 있어야 합니다."
         ],
@@ -4826,7 +4826,7 @@
                 "선반",
                 "시트",
                 "축",
-                "근무조"
+                "근무 시간대"
               ]
             },
             "explain": "봉사자가 한 차례 맡는 네 시간의 근무를 뜻하는 (D) shift다. (A) shelf는 선반, (B) sheet는 종이 한 장, (C) shaft는 축이나 수직 통로로 오전·오후로 나뉜 근무를 세는 말이 아니다. morning shift는 오전 근무다.",
@@ -5274,7 +5274,7 @@
             "title": "웩스컴 인쇄 박물관에서 활자를 만나 보세요",
             "heading": [],
             "body": [
-              "10월 4일부터 웩스컴 인쇄 박물관이 올해 가장 큰 전시를 엽니다. ‘잉크와 철’은 손 인쇄기에서 최초의 웹 윤전기까지 이 도시의 신문 인쇄 역사를 따라가며, 실제 작동하는 장비를 매일 오전 11시와 오후 2시에 시연합니다. 전시는 기본 입장료에 포함되며 회원은 무료이고, 인쇄된 안내서는 데스크에서 2파운드에 구할 수 있습니다.",
+              "10월 4일부터 웩스컴 인쇄 박물관이 올해 가장 큰 전시를 엽니다. ‘잉크와 철’은 손 인쇄기에서 두루마리 종이를 쓰는 최초의 윤전기까지 이 도시의 신문 인쇄 역사를 따라가며, 실제 작동하는 장비를 매일 오전 11시와 오후 2시에 시연합니다. 전시는 기본 입장료에 포함되며 회원은 무료이고, 인쇄된 안내서는 데스크에서 2파운드에 구할 수 있습니다.",
               "10명 이상 단체는 큐레이터의 개인 해설을 예약할 수 있으나, 이 해설은 박물관 개관 전에 진행되며 최소 일주일 전에 신청해야 합니다. 전시 기간에는 박물관 상점에서 활판 인쇄 엽서를 소량 판매합니다. 열람실은 평소대로 운영되지만 일부 제본 도서는 시즌 동안 위층으로 옮겨졌습니다."
             ]
           }
@@ -6073,7 +6073,7 @@
               [
                 "Bertram Oakes",
                 "Full",
-                "Thu–Sat",
+                "Wed–Fri",
                 "The Business of Color",
                 "Vegetarian lunch"
               ],
@@ -6130,7 +6130,7 @@
               [
                 "버트럼 오크스",
                 "풀 패스",
-                "목–토",
+                "수–금",
                 "색의 비즈니스",
                 "채식 점심"
               ],
@@ -6595,7 +6595,7 @@
             ],
             "body": [
               "Harlowgate Pavilion agrees to rent the Laurel Room to the Northlight Photographic Society for the Coastal Routes Exhibition on Tuesday, May 14, from 6 P.M. to 10 P.M. The rental fee is $4,800 and includes ten round tables, eighty chairs, standard lighting, and parking for twenty vehicles. The client may enter at 4 P.M. for setup, and deliveries must use the service gate on Dock Lane.",
-              "The terrace may be used until 9 P.M. only. After 9 P.M. the terrace doors must stay closed. The pavilion supplies two staff members for the cloakroom and one for the entrance; additional staff are billed at $35 an hour. Candles and open flames are not permitted anywhere in the building. Music must be played through the pavilion's sound system, and the volume must be lowered at 9:30 P.M.",
+              "The terrace may be used until 9 P.M. only. After 9 P.M. the terrace doors must stay closed. A flat fee of $150 applies if the terrace heaters are used. The pavilion supplies two staff members for the cloakroom and one for the entrance; additional staff are billed at $35 an hour. Candles and open flames are not permitted anywhere in the building. Music must be played through the pavilion's sound system, and the volume must be lowered at 9:30 P.M.",
               "The event must end by 10 P.M. If it continues, a flat charge of $400 applies for each hour or part of an hour. Each table beyond the ten included costs $18, and each chair beyond eighty costs $4. Signs may be fixed only to the freestanding boards in the lobby.",
               "A deposit of $1,500 is required to confirm the booking and is applied to the rental fee. The pavilion may retain the deposit if the booking is canceled within thirty days of the event. Damage to the room or its furniture is charged at the cost of repair, plus a $75 administration fee. The client must provide a certificate of public liability insurance naming the pavilion as an additional insured no later than seven days before the event."
             ]
@@ -6675,7 +6675,7 @@
             ],
             "body": [
               "하를로게이트 파빌리언은 노스라이트 사진 협회에 5월 14일 화요일 오후 6시부터 10시까지 코스털 루트 전시회를 위해 로렐 룸을 대관합니다. 대관료는 4,800달러이며 원형 테이블 10개, 의자 80개, 기본 조명, 차량 20대 주차가 포함됩니다. 고객은 준비를 위해 오후 4시에 입장할 수 있고, 납품은 독 레인의 서비스 출입구를 이용해야 합니다.",
-              "테라스는 오후 9시까지만 사용할 수 있습니다. 오후 9시 이후에는 테라스 문을 닫아야 합니다. 파빌리언은 의류 보관소에 직원 2명, 입구에 1명을 제공하며 추가 인력은 시간당 35달러로 청구됩니다. 건물 어디에서도 양초와 불꽃은 허용되지 않습니다. 음악은 파빌리언의 음향 시스템으로만 재생해야 하고, 음량은 오후 9시 30분에 낮춰야 합니다.",
+              "테라스는 오후 9시까지만 사용할 수 있습니다. 오후 9시 이후에는 테라스 문을 닫아야 합니다. 테라스 난방기를 사용하면 정액 150달러가 부과됩니다. 파빌리언은 의류 보관소에 직원 2명, 입구에 1명을 제공하며 추가 인력은 시간당 35달러로 청구됩니다. 건물 어디에서도 양초와 불꽃은 허용되지 않습니다. 음악은 파빌리언의 음향 시스템으로만 재생해야 하고, 음량은 오후 9시 30분에 낮춰야 합니다.",
               "행사는 오후 10시까지 끝나야 합니다. 계속될 경우 한 시간 또는 그 일부마다 400달러의 정액이 부과됩니다. 기본 포함된 테이블 10개를 초과하는 테이블은 개당 18달러, 의자 80개를 초과하는 의자는 개당 4달러입니다. 간판은 로비의 이동식 게시판에만 부착할 수 있습니다.",
               "예약을 확정하려면 1,500달러의 보증금이 필요하며 대관료에서 차감됩니다. 행사 30일 이내에 예약을 취소하면 파빌리언은 보증금을 보유할 수 있습니다. 룸이나 가구의 손상은 수리 비용에 75달러의 행정 수수료를 더해 청구합니다. 고객은 행사 7일 전까지 파빌리언을 추가 피보험자로 지정한 공공 배상 책임 보험 증서를 제출해야 합니다."
             ]
