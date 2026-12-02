@@ -120,7 +120,7 @@
           "action",
           "position"
         ],
-        "explain": "(C) 바닥에 선 여자가 사다리 옆쪽을 쥐고 있다. (D)와 (B)에서 말한 발판과 조명을 잡은 사람은 남자 한 명뿐이고 (A) 창문을 닦는 사람은 없다. light fixture는 고정식 조명 기구다.",
+        "explain": "(C) 바닥에 선 여자가 사다리 옆쪽을 쥐고 있다. (B)의 조명은 남자만 잡고 있으며 (D)와 달리 발판 위에 선 사람도 남자 한 명뿐이다. (A)의 창문을 닦는 사람은 없다. light fixture는 고정식 조명 기구다.",
         "image": "images/mock/m1-101-4.webp"
       },
       {
@@ -204,7 +204,7 @@
           "q": "피아노들을 위층 스튜디오까지 어떻게 옮겼나요?"
         },
         "answer": 0,
-        "explain": "(A) How는 운반 방법을 묻는다. (B)는 열린 시각과 비교한 답이고 (C)는 방 구조다. freight elevator는 사람보다 큰 물품을 실어 나르는 화물 엘리베이터다. 이 응답에서 “We used the freight elevator at the rear”의 뜻은 “뒤쪽 화물 엘리베이터를 썼어요”이다.",
+        "explain": "(A) How는 운반 방법을 묻는다. (B)는 열린 시각과 비교한 답이고 (C)는 방 구조다. freight elevator는 무거운 짐이나 여러 물품을 실어 나르는 화물 엘리베이터다. 이 응답에서 “We used the freight elevator at the rear”의 뜻은 “뒤쪽 화물 엘리베이터를 썼어요”이다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -243,20 +243,20 @@
         "type": "wh",
         "q": "When will my savings statement be ready to download?",
         "choices": [
-          "Click the arrow above your balance.",
+          "Click the arrow to change how the balance is displayed.",
           "Your statement lists two recent deposits.",
           "We don't finish processing interest until Friday."
         ],
         "ko": {
           "choices": [
-            "잔액 위에 있는 화살표를 클릭하세요.",
+            "잔액 표시 방식을 바꾸려면 화살표를 클릭하세요.",
             "명세서에 최근 입금 두 건이 나와요.",
             "금요일까지는 이자 처리가 끝나지 않아요."
           ],
           "q": "제 저축 계좌 명세서를 언제 내려받을 수 있나요?"
         },
         "answer": 2,
-        "explain": "(C) 금요일에 이자 처리가 완료되어 그 전에는 내려받을 수 없음을 답한다. (A)는 다운로드 방법이고 (B)는 포함 정보라 가능한 시점을 말하지 않는다. process interest는 이자를 계산해 반영한다는 말이다. 이 응답에서 “We don't finish processing interest until Friday”의 뜻은 “금요일까지는 이자 처리가 끝나지 않아요”이다.",
+        "explain": "(C) 금요일에 이자 처리가 완료되어 그 전에는 내려받을 수 없음을 답한다. (A)는 잔액 표시 방식을 바꾸는 방법이고 (B)는 포함 정보라 가능한 시점을 말하지 않는다. process interest는 이자를 계산해 반영한다는 말이다. 이 응답에서 “We don't finish processing interest until Friday”의 뜻은 “금요일까지는 이자 처리가 끝나지 않아요”이다.",
         "difficulty": 3,
         "trap": [
           "wh-mismatch",
@@ -303,9 +303,9 @@
           "choices": [
             "버스 정류장 옆 열쇠 가게에서요.",
             "아래쪽 문을 여는 열쇠예요.",
-            "복제품 하나에 보통 6달러예요."
+            "복제 열쇠 하나에 보통 6달러예요."
           ],
-          "q": "이 캐비닛 열쇠의 복제품을 어디에서 살 수 있나요?"
+          "q": "이 캐비닛의 복제 열쇠는 어디에서 살 수 있나요?"
         },
         "answer": 0,
         "explain": "(A) Where에는 열쇠 가게라는 장소로 답한다. (B)는 열쇠가 여는 문을, (C)는 가격을 답한다. locksmith는 열쇠를 만들거나 자물쇠를 수리하는 가게나 기술자다. 이 응답에서 “At the locksmith's next to the bus stop”의 뜻은 “버스 정류장 옆 열쇠 가게에서요”이다.",
@@ -347,20 +347,20 @@
         "type": "choice",
         "q": "Would you rather meet in my office or use the conference room?",
         "choices": [
-          "My office has a view of the harbor.",
+          "My old office had a view of the harbor.",
           "The conference room would be better for six people.",
           "The meeting starts in half an hour."
         ],
         "ko": {
           "choices": [
-            "제 사무실에서는 항구가 보여요.",
+            "제 예전 사무실에서는 항구가 보였어요.",
             "여섯 명이면 회의실이 더 좋겠어요.",
             "회의는 30분 뒤 시작해요."
           ],
           "q": "제 사무실에서 만날까요, 회의실을 쓸까요?"
         },
         "answer": 1,
-        "explain": "(B) 두 장소 가운데 여섯 명이 앉기 좋은 회의실을 고른다. (C)는 회의 시각을, (A)는 응답자 사무실의 전망을 이야기한다. would rather는 둘 중 무엇을 더 선호하는지를 물을 때 쓴다. 이 응답에서 “The conference room would be better for six people”의 뜻은 “여섯 명이면 회의실이 더 좋겠어요”이다.",
+        "explain": "(B) 두 장소 가운데 여섯 명이 앉기 좋은 회의실을 고른다. (C)는 회의 시각을, (A)는 응답자가 예전에 쓰던 사무실의 전망을 이야기한다. would rather는 둘 중 무엇을 더 선호하는지를 물을 때 쓴다. 이 응답에서 “The conference room would be better for six people”의 뜻은 “여섯 명이면 회의실이 더 좋겠어요”이다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -868,7 +868,7 @@
           }
         ],
         "scriptKo": [
-          "실례합니다. 교환 행사에 이 코트를 가져왔어요. 이 옷걸이 중 하나에 두나요, 아니면 데스크 직원에게 건네나요?",
+          "실례합니다. 교환 행사에 이 코트를 가져왔어요. 이 진열대 중 하나에 두나요, 아니면 데스크 직원에게 건네나요?",
           "데스크로 가져가세요. 자원봉사자가 코트를 살펴보고 상태가 좋으면 교환표를 드릴 겁니다.",
           "교환표로 신발 한 켤레를 받을 수 있나요? 딸이 회사에 신고 갈 신발이 필요해요.",
           "네. 긴 진열대에서 아무거나 선택할 수 있어요. 문 쪽 짧은 진열대는 자원봉사자가 아직 확인 중인 물품을 놓아두는 곳이에요.",
@@ -912,12 +912,12 @@
                 "딸에게 맞는 신발을 찾은 뒤",
                 "계단 너머 데스크를 연 뒤",
                 "코트가 교환에 적합하다고 확인한 뒤",
-                "문 옆 짧은 옷걸이를 확인한 뒤"
+                "문 옆 짧은 진열대를 확인한 뒤"
               ],
               "q": "자원봉사자는 언제 여자에게 교환표를 주는가?"
             },
             "answer": 2,
-            "explain": "(C) “if it's in good condition”이라는 조건을 붙인다. (A) 신발은 교환표를 받은 뒤 고르고 (D)의 옷걸이와 (B)의 데스크 개장은 코트가 적합한지 판단하는 근거가 아니다. token은 여기서 물건을 바꿀 때 쓰는 교환표다."
+            "explain": "(C) “if it's in good condition”이라는 조건을 붙인다. (A) 신발은 교환표를 받은 뒤 고르고 (D)의 진열대와 (B)의 데스크 개장은 코트가 적합한지 판단하는 근거가 아니다. token은 여기서 물건을 바꿀 때 쓰는 교환표다."
           },
           {
             "type": "detail",
@@ -994,7 +994,7 @@
             ],
             "ko": {
               "choices": [
-                "영수증 인쇄가 읽을 수 없다.",
+                "영수증에 인쇄된 글자를 읽을 수 없다.",
                 "구내식당이 현금을 받지 않는다.",
                 "기계가 동전 묶음을 받지 않았다.",
                 "동전 쟁반이 창구에서 쓰기에 너무 작다."
@@ -1411,14 +1411,14 @@
             "type": "detail",
             "q": "What is the man preparing?",
             "choices": [
-              "A lecture for recently hired brokers",
+              "A lecture for new brokers",
               "A list of former clients for a newsletter",
               "A map for customers to follow",
               "A survey for a new data team"
             ],
             "ko": {
               "choices": [
-                "새로 채용된 중개인들을 위한 강연",
+                "신입 중개인을 위한 강연",
                 "소식지에 넣을 이전 고객 명단",
                 "고객이 찾아오면서 볼 지도",
                 "새 데이터팀을 위한 설문"
@@ -1454,14 +1454,14 @@
             "q": "Where should the edited map be used?",
             "choices": [
               "In a newsletter and an annual report",
-              "In the slides and the printed materials",
+              "In the presentation and the materials for attendees",
               "On the data team's internal dashboard",
               "On a branch's sign and its website"
             ],
             "ko": {
               "choices": [
                 "소식지와 연례 보고서에",
-                "발표 슬라이드와 인쇄 배포 자료에",
+                "발표와 참석자 배포 자료에",
                 "데이터팀 내부 현황판에",
                 "지점 안내판과 홈페이지에"
               ],
@@ -1822,7 +1822,7 @@
           },
           {
             "s": "M",
-            "t": "Good. I'll email the full room address to you now."
+            "t": "Good. I'll email the full location details for the new room to you now."
           }
         ],
         "scriptKo": [
@@ -1832,7 +1832,7 @@
           "4층이에요. 방문객이 리프트를 언제 이용할 수 있는지 알아볼게요.",
           "인원수는 연필로 적어 두세요. 보험사에서는 예상 참석 인원도 원하고 등록 마감은 내일이에요.",
           "오늘 예상 인원을 보내고 필요하다면 내일 확정 인원을 보낼게요.",
-          "좋아요. 지금 방의 전체 주소를 이메일로 보낼게요."
+          "좋아요. 지금 새 방의 자세한 위치 정보를 이메일로 보낼게요."
         ],
         "graphic": null,
         "questions": [
@@ -1885,19 +1885,19 @@
               "The hours of the registration desk",
               "The final list of visitors",
               "The revised insurance certificate",
-              "The new room's full address"
+              "The new room's full location details"
             ],
             "ko": {
               "choices": [
                 "등록 데스크 운영 시간",
                 "확정 방문객 명단",
                 "수정한 보험 증명서",
-                "새 방의 전체 주소"
+                "새 방의 자세한 위치 정보"
               ],
               "q": "첫 번째 남자는 이메일로 무엇을 보낼 것인가?"
             },
             "answer": 3,
-            "explain": "(D) 첫 번째 남자가 “email the full room address”라고 했다. (B)는 두 번째 남자가 나중에 보낼 수 있고 (C)는 보험사가 바꾼다. (A)의 데스크 시간은 그의 이메일 대상이 아니다. full address는 생략하지 않은 주소다."
+            "explain": "(D) 첫 번째 남자가 “email the full location details for the new room”라고 했다. (B)는 두 번째 남자가 나중에 보낼 수 있고 (C)는 보험사가 바꾼다. (A)의 데스크 시간은 그의 이메일 대상이 아니다. location details는 층과 방 이름처럼 장소를 찾는 데 필요한 정보다."
           }
         ]
       },
@@ -1934,7 +1934,7 @@
         ],
         "scriptKo": [
           "도서관이 4월에 여는 경리 워크숍 장소가 필요해요. 강사가 휴대용 영사 화면을 가져옵니다.",
-          "등록용 작은 방이 하나 더 필요할까요? 지난해에는 늦게 온 사람이 화면 앞을 가로질러 등록해야 했어요.",
+          "등록용 작은 방이 하나 더 필요할까요? 지난해에는 도착한 참석자이 화면 앞을 가로질러 등록해야 했어요.",
           "이번에는 회의실 밖에 접수 카운터가 있는 곳이 필요해요. 안내서에 나온 방 네 곳 모두 좌석 수는 충분해요.",
           "등록 양식은 제가 챙길 수 있지만 워크숍 시작 전에 방이 몇 층인지 참석자에게 알려야 해요.",
           "네. 찾아오는 길을 보내고 계산기를 가져오라고 알려 주세요.",
@@ -2253,7 +2253,7 @@
               "q": "도표를 보라. 여자는 어느 창구를 이용해야 하는가?"
             },
             "answer": 2,
-            "explain": "“a counter that accepts items with fitted batteries”는 배터리가 이미 장착된 물건을 받아 주는 창구여서 (C)가 맞다. (D)는 편지, (B)는 배터리가 없는 전자제품을 받으며 (A)는 접수 후 직접 찾아가는 물건을 처리한다. fitted는 부착하거나 장착한 상태다."
+            "explain": "“a counter that accepts items with fitted batteries”는 배터리가 이미 장착된 물건을 받아 주는 창구여서 (C)가 맞다. (A)의 D 창구는 보관 중인 소포 수령만 맡고, (B)의 B 창구는 배터리가 없는 전자제품을 받는다. (D)의 A 창구는 편지와 봉투를 받는다. fitted는 부착하거나 장착한 상태다."
           },
           {
             "type": "suggest",
@@ -2329,7 +2329,7 @@
           }
         ],
         "scriptKo": [
-          "안녕하세요. Kestlin Office Supply의 Leif입니다. 귀사의 고객 응대실용으로 주문하신 책상 매트 두 개가 든 소포를 배송 기사가 막 가져왔습니다.",
+          "안녕하세요. Kestlin Office Supply의 Leif입니다. 귀사의 고객 응대실용으로 주문하신 책상 매트 두 개가 든 소포를 배송 기사가 저희 쪽으로 막 가져 돌아왔습니다.",
           "라벨에 우편실의 옛 주소가 표시된 것 같습니다. 현재 주소를 받는 대로 소포를 다시 발송할 수 있습니다.",
           "제 이메일에 건물 번호와 새 우편실 데스크 담당자 이름을 적어 답장해 주세요.",
           "정오 전에 답장하시면 오늘 오후 수거 편으로 소포를 보낼 수 있습니다.",
@@ -2656,7 +2656,7 @@
                 "무대를 설치한 시공업체",
                 "식사를 제공한 자원봉사자"
               ],
-              "q": "행사에서 누구에게 공로를 인정하는가?"
+              "q": "이 행사는 누구의 공로를 기리는가?"
             },
             "answer": 3,
             "explain": "(D) “for the volunteers who served those meals”가 행사의 대상이다. (A)의 냉장고는 초기 여건이고 (B) 조리법을 낸 사람은 자원봉사자다. (C) 시공업체를 축하하지 않는다. recognize는 공로를 인정하다는 뜻으로도 쓰인다."
@@ -2936,8 +2936,8 @@
         ],
         "scriptKo": [
           "잠금쇠가 부러진 은 귀걸이 한 쌍이 있으신가요? Lintell Jewelry Repair에서는 눈에 보이는 귀걸이 부분을 바꾸지 않고 잠금쇠를 교체할 수 있습니다.",
-          "하나만 수선이 필요해도 짝도 함께 데려오세요. 새 잠금쇠를 달아도 양쪽 귀걸이가 같은 높이로 걸려야 합니다.",
-          "두 짝을 거울 시험에 맡겨 보세요. 작은 받침에 두 짝을 걸어 모양을 비교해 본 뒤 돌려드립니다.",
+          "하나만 수선이 필요해도 반대쪽 귀걸이도 함께 가져오세요. 새 잠금쇠를 달아도 양쪽 귀걸이가 같은 높이로 걸려야 합니다.",
+          "두 귀걸이를 거울에 비추듯 맞춰 볼게요. 작은 받침에 한 쌍을 걸어 양쪽 높이를 비교한 뒤 돌려드립니다.",
           "이번 주 오후 중 언제든 카운터에 귀걸이를 맡길 수 있습니다.",
           "수선을 승인하기 전에 서면 견적을 요청하세요. 카운터 직원이 수선에 얼마나 걸릴지 설명해 드릴 수 있습니다."
         ],
@@ -2976,14 +2976,14 @@
             "ko": {
               "choices": [
                 "카탈로그용 새 사진을 요청하려고",
-                "고객에게 귀걸이 두 짝을 비교해 보자고 하려고",
+                "고객에게 귀걸이 한 쌍을 비교해 보자고 하려고",
                 "은 제품을 모두 닦아 주겠다고 하려고",
                 "귀걸이와 함께 거울을 사라고 하려고"
               ],
-              "q": "화자는 왜 “두 짝을 거울 시험에 맡겨 보세요”라고 하는가?"
+              "q": "화자는 왜 “두 귀걸이를 거울에 비추듯 맞춰 볼게요”라고 하는가?"
             },
             "answer": 1,
-            "explain": "(B) “compare the way the pair hangs”라는 설명에서 수선 후 두 짝을 나란히 대조한다는 뜻이다. (D) 실제 거울 판매나 (A) 사진 제작, (C) 은 세척을 제안한 것이 아니다. pair는 두 개가 짝을 이루는 한 벌이다."
+            "explain": "(B) “compare the way the pair hangs”라는 설명에서 수선 후 한 쌍을 나란히 대조한다는 뜻이다. (D) 실제 거울 판매나 (A) 사진 제작, (C) 은 세척을 제안한 것이 아니다. pair는 두 개가 짝을 이루는 한 벌이다."
           },
           {
             "type": "suggest",
@@ -3446,7 +3446,7 @@
         ],
         "answer": 2,
         "ko": "두 상담 직원은 서로 다른 방에 있지만 어느 쪽이든 교체 카드 요청을 승인할 수 있다.",
-        "explain": "(C) 두 명 중 어느 한쪽이든 가능함을 표현하는 either가 주어다. (A)는 서로를 뜻해 주어가 될 수 없고 (D)는 뒤에 절이 완성되어야 하며 (B)는 명사 앞 소유격이다. separate rooms는 별개의 방들이다."
+        "explain": "(C) 두 명 중 어느 한쪽이든 가능함을 표현하는 either가 주어다. (A)는 서로를 뜻해 주어가 될 수 없고 (D)는 ‘승인할 수 있는 누구든’이라는 명사절을 만들지만 그 명사절을 주어로 받을 주절의 동사가 없고 (B)는 명사 앞 소유격이다. separate rooms는 별개의 방들이다."
       },
       {
         "id": "m-p5-101-06",
@@ -3458,11 +3458,11 @@
           "reconcile",
           "exaggerate",
           "appraise",
-          "abandon"
+          "expose"
         ],
         "answer": 0,
         "ko": "기존 교정쇄에는 역명이 색인에 한 번, 시간표에 두 번 나오며 철자가 매번 다르다. 수정 안내서를 인쇄업체에 보내기 전에 세 표기를 일치시켜야 한다.",
-        "explain": "문장의 단서는 “each time with a different spelling”, 즉 “나올 때마다 철자가 다른 채로”이다. (A) 한 역명의 세 표기를 서로 맞춰야 하므로 reconcile이 적절하다. (D)는 포기하다, (C)는 평가하다, (B)는 과장하다라 서로 다른 표기를 통일하지 않는다. proof는 인쇄하기 전 교정쇄다."
+        "explain": "문장의 단서는 “each time with a different spelling”, 즉 “나올 때마다 철자가 다른 채로”이다. (A) 한 역명의 세 표기를 서로 맞춰야 하므로 reconcile이 적절하다. (D)는 감춰진 것을 드러내다, (C)는 평가하다, (B)는 과장하다라 서로 다른 표기를 통일하지 않는다. proof는 인쇄하기 전 교정쇄다."
       },
       {
         "id": "m-p5-101-07",
@@ -3814,7 +3814,7 @@
         ],
         "answer": 2,
         "ko": "수리한 캐비닛에 라벨을 눌러 붙이기 전에 보호지를 떼어 내세요.",
-        "explain": "(C) pressing으로 표시한 동작보다 먼저 보호지를 제거하므로 before가 맞다. (B)는 양보, (D)는 이유, (A)는 목적을 이끄는 접속사라 이 지시에서 동명의 두 동작을 시간상 연결하지 못한다. press onto는 ‘눌러서 무엇에 붙이다’라는 뜻이다."
+        "explain": "(C) pressing으로 표시한 동작보다 먼저 보호지를 제거하므로 before가 맞다. (B)는 양보, (D)는 이유, (A)는 목적을 잇는 접속사다. 여기서 pressing으로 시작하는 동명사구 앞에 와 두 동작의 시간 순서를 보여 주는 것은 before다. press onto는 ‘눌러서 무엇에 붙이다’라는 뜻이다."
       },
       {
         "id": "m-p5-101-29",
@@ -4678,14 +4678,14 @@
               "What bank branches charge for transfers",
               "How many counters can process withdrawals",
               "What customers pay for a printout",
-              "How often staff need to fix a number"
+              "How many figures needed correction"
             ],
             "ko": {
               "choices": [
                 "지점이 이체에 청구하는 비용",
                 "인출을 처리할 수 있는 창구 수",
                 "고객이 출력물에 내는 요금",
-                "직원이 숫자를 수정해야 하는 빈도"
+                "수정해야 했던 수치의 건수"
               ],
               "q": "관리자는 시험을 확대하기 전에 어떤 점을 살펴보는가?"
             },
@@ -4873,7 +4873,7 @@
               "q": "Kellory 씨는 왜 편지를 쓰는가?"
             },
             "answer": 0,
-            "explain": "(A) 기사가 평일 오전 “use the loading area”할 수 있도록 조건을 바꿔 달라고 한다. (B) 새 카트는 보관 중이고 (C) 취업이나 (D) 문 이전을 신청하는 편지는 아니다. loading area는 물품을 내리거나 싣는 공간이다."
+            "explain": "(A) 기사가 평일 오전 “use the loading area”할 수 있도록 조건을 바꿔 달라고 한다. (B)는 구매 취소인데, 판매자는 다음 달 초까지 새 카트를 보관해 줄 수 있다고 했고 (C) 취업이나 (D) 문 이전을 신청하는 편지는 아니다. loading area는 물품을 내리거나 싣는 공간이다."
           },
           {
             "type": "inference",
@@ -4967,7 +4967,7 @@
             "lines": [
               "Lanton Tool Cooperative의 기념 책자를 편집하고 있어요. 초안에는 개장 이후 도구를 9천 개 빌려줬다고 나와요.",
               "예약 명단을 합한 수치예요. 어떤 분들은 물건을 예약하고 찾아오지 않았어요.",
-              "반납 대장이 더 좋은 기준일 수 있어요. 데스크로 실제 돌아온 도구가 다 있어요.",
+              "반납 대장이 더 좋은 기준일 수 있어요. 실제로 데스크에 반납한 도구를 다 기록해요.",
               "그러면 아직 작업대에 있는 물건이 전부 빠져요. 견습생 몇 명이 이달 말까지 목공 도구 세트를 빌려 쓰고 있어요.",
               "수령 전표를 쓸까요? 직원이 전표에 도구 하나하나를 기재하고 대여자가 물품을 가져갈 때 서명해요.",
               "네. 지점 직원들이 전표를 월별로 보관했어요. 지점별로 합산해서 수치를 보내 달라고 할게요.",
@@ -5023,7 +5023,7 @@
           },
           {
             "type": "detail",
-            "q": "Why do the speakers choose to count collection slips?",
+            "q": "Why do the speakers choose to use collection slips to count loans?",
             "choices": [
               "The slips list all orders awaiting collection.",
               "Each slip lists several future reservation dates.",
@@ -5037,7 +5037,7 @@
                 "온라인 예약 고객만 전표를 받는다.",
                 "대여자가 받아 가는 도구를 전표에 빠짐없이 기록한다."
               ],
-              "q": "화자들은 왜 수령 전표를 세기로 하는가?"
+              "q": "화자들은 왜 수령 전표로 대여 건수를 집계하기로 하는가?"
             },
             "answer": 3,
             "explain": "(D) “lists each individual tool on a slip”이고 실제로 대여자가 받아 갈 때 서명한다. (A) 대기 중인 주문과 (B) 미래 예약일로는 물건을 실제로 가져갔는지 모른다. (C) 온라인 예약 고객에게만 전표를 준다는 조건은 없다. collection slip은 수령 전표다."
@@ -5314,7 +5314,7 @@
             "title": "The poster cartons are ready",
             "body": [
               "The shop sent the notice this morning confirming both cartons of our exhibition posters have reached the shopping district branch. I paid the total when I placed the order, and I have copied the code from the notice below. I can't lift the larger carton since I hurt my wrist last weekend. Would you collect both cartons for me? If nobody from the print shop can help, please call me before you try lifting them.",
-              "The exhibition coordinator has already set aside a space for the posters at the back of the conference hall. The door closest to that space will remain locked until one. You can enter through the café and ask someone to open it from inside. Please leave the cartons closed, because the coordinator wants to check the printed sizes against the order form before we unpack them. There is a dolly near the café entrance. Ask the coordinator before borrowing it, since other exhibitors will also use it."
+              "The exhibition coordinator has already set aside a space for the posters at the back of the conference hall. The door closest to that space will remain locked until one. You can enter through the café and ask someone to open it from inside. Please leave the cartons closed, because the coordinator wants to check the sizes printed on the carton labels against the order form before we unpack them. There is a dolly near the café entrance. Ask the coordinator before borrowing it, since other exhibitors will also use it."
             ],
             "heading": [
               "From: Livia Kent",
@@ -5334,7 +5334,7 @@
             "title": "포스터 상자 수령 관련 준비",
             "body": [
               "오늘 아침 인쇄소에서 전시 포스터 두 상자가 모두 상업 지구 지점에 도착했다고 통지를 보냈습니다. 주문할 때 전액을 냈고, 통지에 나온 코드를 아래에 옮겨 적었습니다. 지난 주말에 손목을 다쳐 큰 상자를 들 수 없어요. 상자 두 개를 대신 받아 주시겠어요? 인쇄소에 도와줄 사람이 없다면 들기 전에 전화해 주세요.",
-              "전시 코디네이터가 회의장 뒤쪽에 포스터를 둘 자리를 미리 잡아 뒀습니다. 그 공간과 가장 가까운 문은 한 시까지 잠겨 있습니다. 카페로 들어가서 안에서 문을 열어 달라고 하면 됩니다. 포장을 풀기 전에 코디네이터가 인쇄물 치수를 주문서와 대조하려고 하니 상자는 닫아 두세요. 카페 입구 근처에 운반용 손수레가 있습니다. 다른 전시업체도 이용할 예정이므로 빌리기 전에 코디네이터에게 물어보세요."
+              "전시 코디네이터가 회의장 뒤쪽에 포스터를 둘 자리를 미리 잡아 뒀습니다. 그 공간과 가장 가까운 문은 한 시까지 잠겨 있습니다. 카페로 들어가서 안에서 문을 열어 달라고 하면 됩니다. 포장을 풀기 전에 코디네이터가 상자 라벨에 인쇄된 규격을 주문서와 대조하려고 하니 상자는 닫아 두세요. 카페 입구 근처에 운반용 손수레가 있습니다. 다른 전시업체도 이용할 예정이므로 빌리기 전에 코디네이터에게 물어보세요."
             ],
             "heading": [
               "보낸 사람: Livia Kent",
@@ -5447,7 +5447,7 @@
               "q": "상자들을 왜 닫아 두어야 하는가?"
             },
             "answer": 2,
-            "explain": "(C) “check the printed sizes against the order form before we unpack them”이 상자를 열지 않으라는 이유다. (A) 코드나 (B) 카페 보관, (D) 반송과 관련된 요청이 아니다. check against는 ‘기준 자료와 대조하다’라는 뜻이다."
+            "explain": "(C) “check the sizes printed on the carton labels against the order form before we unpack them”이 상자를 열지 않으라는 이유다. (A) 코드나 (B) 카페 보관, (D) 반송과 관련된 요청이 아니다. check against는 ‘기준 자료와 대조하다’라는 뜻이다."
           }
         ]
       },
@@ -5539,7 +5539,7 @@
               "q": "편집자는 지점 사진에 어느 상태를 적용해야 하는가?"
             },
             "answer": 1,
-            "explain": "현장에 원본을 전시할 수 있으나 추가 복제는 금지돼 있으므로 메모의 “Reading room” 분류인 (B)가 맞다. (C)는 온라인 허가에 해당하고, (D)는 추가 요청을 보내야 할 때, (A)는 현장에서도 이용할 수 없을 때 적용한다. reproduce는 원본을 복제한다는 뜻이다.",
+            "explain": "현장에 원본을 전시할 수 있으나 추가 복제는 금지돼 있으므로 메모의 “Reading room” 분류인 (B)가 맞다. (C)는 온라인 허가에 해당하고, (D)는 추가 권한 요청을 이미 보냈을 때, (A)는 현장에서도 이용할 수 없을 때 적용한다. reproduce는 원본을 복제한다는 뜻이다.",
             "crossRef": true
           },
           {
@@ -5786,9 +5786,9 @@
             "ko": {
               "choices": [
                 "전부 측면 하역장에",
-                "집게는 측면 하역장, 이젤는 메인 데스크에",
+                "집게는 측면 하역장, 이젤은 메인 데스크에",
                 "전부 메인 데스크에",
-                "이젤는 측면 하역장, 집게는 메인 데스크에"
+                "이젤은 측면 하역장, 집게는 메인 데스크에"
               ],
               "q": "자원봉사자는 이메일에 언급된 빌린 부품을 어디에 반납해야 하는가?"
             },
@@ -5798,7 +5798,7 @@
           },
           {
             "type": "detail",
-            "q": "What does Ms. Lang say she will buy from a display supply shop?",
+            "q": "What does Ms. Lang say would cost $25 at a display supply shop?",
             "choices": [
               "Two clamps for a table",
               "Another tall display easel",
@@ -5812,10 +5812,10 @@
                 "여분 장비 카트 한 대",
                 "교체용 완충재 가방"
               ],
-              "q": "Lang 씨는 전시 용품점에서 무엇을 살 예정이라고 하는가?"
+              "q": "Lang 씨는 전시 용품점에서 무엇을 사려면 25달러가 든다고 하는가?"
             },
             "answer": 3,
-            "explain": "(D) 자기 소유 “a padded bag”을 전시 용품점에서 새로 사는 데 25달러가 든다고 한다. (A) 집게와 (B) 높은 이젤는 임차 부품이고 (C) 카트 자체를 교체한다고 하지 않는다. padded는 충격을 줄이는 물질을 덧댄 상태다."
+            "explain": "(D) 자기 소유 “a padded bag”을 전시 용품점에서 새로 사는 데 25달러가 든다고 한다. (A) 집게와 (B) 높은 이젤은 임차 부품이고 (C) 카트 자체를 교체한다고 하지 않는다. padded는 충격을 줄이는 물질을 덧댄 상태다."
           },
           {
             "type": "inference",
@@ -6155,7 +6155,7 @@
           {
             "title": "현물 후원자 표기 안내",
             "body": [
-              "Lanner Community Radio는 생방송 행사에 물품이나 서비스를 제공하는 단체를 후원자로 표기합니다. 표기를 요청하려면 단체별로 양식 한 부를 작성하세요. 행사 관리자가 신고 금액과 공개 가치 평가표를 비교합니다. 물품을 두 개 이상 받으면 해당 기관에 해당하는 평가액을 합하세요. 귀 단체가 일반적으로 해당 물품에 청구하는 가격를 기입하지 마세요.",
+              "Lanner Community Radio는 생방송 행사에 물품이나 서비스를 제공하는 단체를 후원자로 표기합니다. 표기를 요청하려면 단체별로 양식 한 부를 작성하세요. 행사 관리자가 신고 금액과 공개 가치 평가표를 비교합니다. 물품을 두 개 이상 받으면 해당 기관에 해당하는 평가액을 합하세요. 귀 단체가 일반적으로 해당 물품에 청구하는 가격을 기입하지 마세요.",
               "합산 금액이 80달러 미만이면 감사 카드를 보냅니다. 80달러에서 150달러까지는 스튜디오 밖 게시판에 단체명을 표시합니다. 150달러를 초과하면 생방송 행사의 소개 말에 단체명을 넣습니다. 단체는 언제든 공개 표기를 거절할 수 있습니다. 특정 표기 방식을 요청하면 행사 관리자의 승인을 받아야 합니다. 직원은 개인 연락처를 게시판에 올리지 마세요. 양식을 제출한 뒤 약속한 서비스가 취소되면 프로그램 시작 전에 행사 관리자에게 연락하세요. 관리자가 금액을 수정하고 앞서 정한 감사 표기가 여전히 적용되는지 확인합니다."
             ]
           },
