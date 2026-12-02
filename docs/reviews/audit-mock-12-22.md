@@ -8,8 +8,9 @@
 | 15 | 200 | 0 | 4 | 5 |
 | 16 | 200 | 0 | 11 | 0 |
 | 17 | 200 | 2 | 11 | 0 |
-| 18 | 200 | 0 | 0 | 0 |
-| 19 | 200 | 0 | 0 | 0 |
+| 18 | 200 | 0 | 9 | 2 |
+| 19 | 200 | 0 | 9 | 5 |
+| 20 | 200 | 1 | 10 | 2 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -75,28 +76,41 @@
 | `m-p7-17-02` 2번 | high | 질문은 발 받침대의 부분 환불이 확정된 것처럼 묻는다. 약관은 불필요해진 제품 중 미사용 제품만 15%를 공제 후 환불하며, 표는 사용 여부를 밝히지 않는다. | 영어 질문을 `Which items qualify for a reduced refund only if they are unused?`로, 한국어를 ‘어떤 물품은 미사용인 경우에 한해 일부 금액을 공제하고 환불하는가?’로 바꾼다. |
 | `m-p7-17-09` 1번 | high | B는 클래식에서 모든 최신 세금 정보를 쓸 수 없게 된다고 한다. 공지가 확정한 것은 회사의 온라인 세율표와의 연결 중단이다. | B를 `Its connection to the online tax tables will end.`로 고치고 ‘온라인 세율표와의 연결이 종료된다.’로 옮긴다. |
 | `m-p7-17-09` 2번 | high | 정답 C는 온라인판 전환 고객 모두 첫해에 아무 비용도 내지 않는다고 단정한다. 무료 1년 이용은 클래식 사용권을 교환하는 조건이며 추가 사용자의 가격도 따로 있다. | C를 `They can exchange an existing Classic license for one free year of Online.`으로 고치고 ‘기존 클래식 사용권을 온라인판 1년 무료 이용권으로 교환할 수 있다.’로 옮긴다. |
-| `m-p2-18-04` | 높음 | B의 `it moves quickly`는 줄을 선 사람들이 빠르게 앞으로 이동한다는 말인데 번역의 ‘빨리 줄어요’는 줄의 길이가 감소한다는 뜻이다. | B를 ‘네, 하지만 줄이 빨리 움직여서 금방 차례가 와요.’로 번역한다. |
-| `m-p3-18-04` 3번 | 높음 | 대본의 `Tent companies usually need a week's notice in June`은 천막 업체에 미리 연락해야 한다는 뜻이다. 번역은 업체가 일주일 전에 알려 주어야 한다고 주체를 바꾼다. | ‘6월에는 천막 대여 업체에 보통 일주일 전에 알려 줘야 해요.’로 고친다. |
-| `m-p3-18-12` 2번 | 높음 | D가 하역 장비 전체가 없다고 일반화한다. 대본이 확인하는 것은 지게차가 없다는 점이며 크레인은 10시에 도착한다고 별도로 안내한다. | D를 `There is no forklift available to unload the pipes when the van arrives.`와 ‘밴이 도착할 때 파이프를 내릴 지게차를 쓸 수 없다.’로 좁힌다. |
-| `m-p4-18-07` 1번 | 높음 | 해설은 해럴드가 오래된 계산기를 아직 쓴다고 설명하지만 대본이 밝히는 것은 계산기가 아직 작동한다는 점이다. | ‘계산기가 아직 작동한다고 강조하고 새 시스템 도입을 미룬 일화를 함께 들려주므로, 해럴드가 익숙한 방식을 쉽게 바꾸지 않음을 알 수 있다.’로 고친다. |
-| `m-p4-18-08` 2번 | 높음 | D와 해설은 공사 시작일을 반드시 미뤄야 한다고 단정한다. 대본에 현재 날짜가 없어 6월 1일까지 보고서 작성과 심의가 불가능한지 판단할 수 없다. | D를 `The required report and review may delay the start of construction.`과 ‘필요한 보고서 작성과 심의 때문에 공사 시작이 늦어질 수 있다.’로 조정하고 해설에도 가능성으로 적는다. |
-| `m-p4-18-10` 2번 | 중간 | 대본에서 26층 카페를 `rooftop café`라고 부르지만 같은 투어는 30층에서 끝난다. 별도 옥상이 설명되지 않아 위치를 묻는 문항의 단서가 혼란스럽다. | 대본과 1번 오답의 `rooftop`을 빼고 카페 위치를 `the café on the twenty-sixth floor`로 설명한다. 한국어 대본과 해설도 맞춘다. |
-| `m-p5-18-12` | 중간 | `procure an alternative source of raw materials`는 실제로 조달하는 원자재 대신 원자재 공급처를 조달 동사의 목적어로 둔다. | 빈칸 뒤를 `------- raw materials from an alternative source`로 바꾸고 ‘대체 공급처에서 원자재를 조달해야 했다’로 옮긴다. 해설은 원자재 확보가 `procure`의 목적이라고 설명한다. |
-| `m-p6-18-02` 4번 | 높음 | 해설은 목요일 수리가 확정됐다고 설명하지만 메일은 목요일 오전을 희망 일정으로 제안한다. | ‘기술자는 목요일 오전 수리를 제안하며, B는 수리 전까지 대체 프린터를 쓰라고 안내한다. D의 오늘 오후 설치는 롤러가 수요일에 도착할 예정이라는 정보와 어긋난다.’로 고친다. |
-| `m-p7-18-01` 2번 | 높음 | C의 `A record of what was destroyed`는 파쇄한 문서의 종류나 목록을 기록한 것으로 읽힌다. 지문이 보증하는 기록 항목은 파쇄일과 무게다. | C를 `A certificate recording the date and weight of the shredding`과 ‘파쇄일과 파쇄한 양의 무게가 적힌 증명서’로 바꾼다. |
-| `m-p7-18-11` 2번 | 높음 | C의 `Pickup of paid orders at a counter`는 창구가 수령 장소라는 뜻인데 ‘창구에서 결제한 주문품 수령’은 창구를 결제 장소로 바꾼다. 공지는 선결제를 요구한다. | C를 ‘선결제한 주문품을 판매 창구에서 수령’으로 고친다. |
-| `m-p7-18-14` 5번 | 높음 | 메일은 10월 14일에 로고 파일이 프리야에게 전달됐다고만 밝힌다. 질문과 B는 발송자가 오우수였다고 특정하며 해설도 이를 사실로 설명한다. | 질문을 `What happened on October 14?`로 바꾸고 B를 `The logo file was sent to the organizers.`와 ‘로고 파일이 주최 측에 전달되었다.’로 고친다. 다른 선택지도 사건형으로 맞춘다. |
-| `m-p2-19-01` | 높음 | `sign for this package`의 핵심인 수령 서명이 한국어 질문 ‘이 소포 대신 받아 줄 수 있어요?’에서 빠졌다. 오답에 `sign`을 쓴 이유도 흐려진다. | 질문을 ‘제가 점심 먹는 동안 이 소포를 대신 받고 수령 서명도 해 주실 수 있나요?’로 고친다. |
-| `m-p3-19-09` 3번 | 높음 | 해설은 기업 요금과 방 수량이 논의되지 않았다고 하지만 남자는 약 40실을 요청하고 여자는 1박 120달러를 제시한다. | ‘기업 요금과 필요한 방 수는 앞에서 나왔다. 인용문 바로 앞에서는 9월 22일까지 방을 잡아 줄 수 있다고 말하고 있으므로 더 늘릴 수 없는 것은 명단 제출 기한이다.’로 고친다. |
-| `m-p3-19-12` 2번 | 높음 | 질문과 D는 남자가 음식을 옮겼다고 특정한다. 대본의 `Yes, everything is in freezer one now`는 결과만 전하고 누가 옮겼는지는 밝히지 않는다. | 남자의 대사를 `Yes, I've moved everything to freezer one.`과 ‘네, 제가 전부 1번 냉동고로 옮겼어요.’로 바꾼다. |
-| `m-p4-19-02` 3번 | 중간 | 정답의 `her presentation file`이 파텔 박사의 성별을 특정하지만 통화에서는 이름이나 대명사로 그 성별이 제시되지 않는다. | C를 `E-mail the presentation slides`로 바꾸어 대본과 맞춘다. |
-| `m-p5-19-05` | 높음 | 해설은 `having`이 동사가 될 수 없다고 설명한다. `having`은 동사 `have`의 형태이고 이 자리에 필요한 것은 독립절의 정형동사다. | ‘`having`은 비정형 형태라 이 문장에서 단독으로 주절의 서술어가 될 수 없다.’로 고친다. |
-| `m-p6-19-01` 1번 | 높음 | 해설은 안내원이 ‘메시지를 남기는 서비스’라고 한다. `take detailed messages`는 전화를 건 사람이 남기는 내용을 안내원이 받아 적는다는 뜻이다. | ‘안내원이 고객사 이름으로 전화를 응대하고 전달할 메시지를 받아 적는 서비스이므로 `handle`이 맞다.’로 고친다. |
-| `m-p6-19-03` 2번 | 높음 | 첫 안내는 박람회 개막 5일 전까지 `send`하라고 하고, 바로 다음 문장부터는 그 날짜까지 창고에 도착해야 무료라고 한다. 발송과 도착을 같은 마감으로 읽게 된다. | `Please make sure your crates arrive at Brannock's warehouse at least five days before the expo opens.`와 ‘박람회 개막 최소 5일 전까지 상자가 브래녹 창고에 도착하도록 보내 주십시오.’로 마감을 명시한다. 4번 해설도 도착 기준으로 맞춘다. |
-| `m-p6-19-04` 1번 | 중간 | `Our engineering division no longer needs that many users`는 부서가 사용자 수 자체를 필요로 한다는 뜻으로 읽힌다. 협상 대상은 갱신할 라이선스 수다. | 빈칸 뒤를 `that many licenses`로 바꾸고 ‘저희 엔지니어링 부서에는 더 이상 그만큼의 라이선스가 필요하지 않습니다.’로 옮긴다. 해설도 사용자 25명이 줄어 라이선스 95개를 갱신한다고 설명한다. |
-| `m-p7-19-01` 1번 | 중간 | 원문이 5월 30일을 `last working day`와 `national bank holiday`로 함께 부른다. 회사의 근무일과 은행 영업일이 다르다는 점이 빠져 급여 규칙과 예외의 기준이 모호하다. | 첫 문단을 `Salaries are normally paid on the last weekday of each month. This May, that date is Friday, May 30, a bank holiday when banks will not process transfers.`로 바꾸고 ‘매달 마지막 평일’로 번역한다. |
-| `m-p7-19-06` 1·3번 | 높음 | 1번 해설은 한 층씩 작업한다는 근거를 둘째 문단으로 가리키지만 본문 첫 문단에 있다. 3번의 자리 안내 이메일은 셋째가 아니라 둘째 문단에 있다. | 1번은 ‘첫 문단에서’, 3번은 ‘둘째 문단에서’로 고친다. |
-| `m-p7-19-09` 3번 | 높음 | D의 한국어 ‘작고 새로운 회사들’은 두 조건을 동시에 충족하는 회사를 뜻한다. 본문은 소규모 회사와 신생 기업 두 집단을 제시한다. | D를 `Small businesses and recently established companies`와 ‘소규모 업체와 신생 기업’으로 맞춘다. |
-| `m-p7-19-10` 3번 | 높음 | 해설은 5일을 넘는 공사‘만’ 주중 요금이라고 단정한다. 지문은 그 길이의 공사에 동일 요금을 보장하며 더 짧은 공사의 요율은 명시하지 않는다. | ‘동일 요금이 명시된 범위는 5일을 넘는 공사다. 사흘짜리 주말 공사는 같은 요금을 보장받지 않으므로 평일 작업보다 비쌀 수 있다.’로 고친다. |
-| `m-p7-19-13` 3번 | 중간 | 공지에는 촬영 전날 창고 반입 마감이 있지만 사진작가의 메일은 장착한 샘플과 예비 뚜껑을 `bring`하고 ‘오시기 전에’ 조명을 시험하겠다고 이어져 촬영일 지참으로 읽힐 수 있다. | 메일에 `When you drop off the products at the storeroom by 4:00 P.M. on June 11, please include one container of each size with its lid fitted, plus one separate set of lids.`라고 반입 시점과 준비물을 함께 적는다. |
-| `m-p7-19-15` 4번 | 중간 | 18명이 버치 룸에 들어가는 것은 확인되지만 시더 룸과 메이플 스위트에도 들어간다. 안내 페이지의 ‘단체 규모에 따라’만으로는 맞는 방 중 가장 작은 방으로 재배정한다는 규칙이 드러나지 않는다. | 지문을 `We assign each group to the smallest room that can accommodate its final confirmed number.`와 ‘최종 확정 인원을 수용할 수 있는 가장 작은 방을 배정합니다.’로 구체화한다. |
+| `m-p2-18-04` | high | B의 `it moves quickly`는 줄을 선 사람들이 빠르게 앞으로 이동한다는 말인데 번역의 ‘빨리 줄어요’는 줄의 길이가 감소한다는 뜻이다. | B를 ‘네, 하지만 줄이 빨리 움직여서 금방 차례가 와요.’로 번역한다. |
+| `m-p3-18-04` 3번 | high | 대본의 `Tent companies usually need a week's notice in June`은 천막 업체에 미리 연락해야 한다는 뜻이다. 번역은 업체가 일주일 전에 알려 주어야 한다고 주체를 바꾼다. | ‘6월에는 천막 대여 업체에 보통 일주일 전에 알려 줘야 해요.’로 고친다. |
+| `m-p3-18-12` 2번 | high | D가 하역 장비 전체가 없다고 일반화한다. 대본이 확인하는 것은 지게차가 없다는 점이며 크레인은 10시에 도착한다고 별도로 안내한다. | D를 `There is no forklift available to unload the pipes when the van arrives.`와 ‘밴이 도착할 때 파이프를 내릴 지게차를 쓸 수 없다.’로 좁힌다. |
+| `m-p4-18-07` 1번 | high | 해설은 해럴드가 오래된 계산기를 아직 쓴다고 설명하지만 대본이 밝히는 것은 계산기가 아직 작동한다는 점이다. | ‘계산기가 아직 작동한다고 강조하고 새 시스템 도입을 미룬 일화를 함께 들려주므로, 해럴드가 익숙한 방식을 쉽게 바꾸지 않음을 알 수 있다.’로 고친다. |
+| `m-p4-18-08` 2번 | high | D와 해설은 공사 시작일을 반드시 미뤄야 한다고 단정한다. 대본에 현재 날짜가 없어 6월 1일까지 보고서 작성과 심의가 불가능한지 판단할 수 없다. | D를 `The required report and review may delay the start of construction.`과 ‘필요한 보고서 작성과 심의 때문에 공사 시작이 늦어질 수 있다.’로 조정하고 해설에도 가능성으로 적는다. |
+| `m-p4-18-10` 2번 | medium | 대본에서 26층 카페를 `rooftop café`라고 부르지만 같은 투어는 30층에서 끝난다. 별도 옥상이 설명되지 않아 위치를 묻는 문항의 단서가 혼란스럽다. | 대본과 1번 오답의 `rooftop`을 빼고 카페 위치를 `the café on the twenty-sixth floor`로 설명한다. 한국어 대본과 해설도 맞춘다. |
+| `m-p5-18-12` | medium | `procure an alternative source of raw materials`는 실제로 조달하는 원자재 대신 원자재 공급처를 조달 동사의 목적어로 둔다. | 빈칸 뒤를 `------- raw materials from an alternative source`로 바꾸고 ‘대체 공급처에서 원자재를 조달해야 했다’로 옮긴다. 해설은 원자재 확보가 `procure`의 목적이라고 설명한다. |
+| `m-p6-18-02` 4번 | high | 해설은 목요일 수리가 확정됐다고 설명하지만 메일은 목요일 오전을 희망 일정으로 제안한다. | ‘기술자는 목요일 오전 수리를 제안하며, B는 수리 전까지 대체 프린터를 쓰라고 안내한다. D의 오늘 오후 설치는 롤러가 수요일에 도착할 예정이라는 정보와 어긋난다.’로 고친다. |
+| `m-p7-18-01` 2번 | high | C의 `A record of what was destroyed`는 파쇄한 문서의 종류나 목록을 기록한 것으로 읽힌다. 지문이 보증하는 기록 항목은 파쇄일과 무게다. | C를 `A certificate recording the date and weight of the shredding`과 ‘파쇄일과 파쇄한 양의 무게가 적힌 증명서’로 바꾼다. |
+| `m-p7-18-11` 2번 | high | C의 `Pickup of paid orders at a counter`는 창구가 수령 장소라는 뜻인데 ‘창구에서 결제한 주문품 수령’은 창구를 결제 장소로 바꾼다. 공지는 선결제를 요구한다. | C를 ‘선결제한 주문품을 판매 창구에서 수령’으로 고친다. |
+| `m-p7-18-14` 5번 | high | 메일은 10월 14일에 로고 파일이 프리야에게 전달됐다고만 밝힌다. 질문과 B는 발송자가 오우수였다고 특정하며 해설도 이를 사실로 설명한다. | 질문을 `What happened on October 14?`로 바꾸고 B를 `The logo file was sent to the organizers.`와 ‘로고 파일이 주최 측에 전달되었다.’로 고친다. 다른 선택지도 사건형으로 맞춘다. |
+| `m-p2-19-01` | high | `sign for this package`의 핵심인 수령 서명이 한국어 질문 ‘이 소포 대신 받아 줄 수 있어요?’에서 빠졌다. 오답에 `sign`을 쓴 이유도 흐려진다. | 질문을 ‘제가 점심 먹는 동안 이 소포를 대신 받고 수령 서명도 해 주실 수 있나요?’로 고친다. |
+| `m-p3-19-09` 3번 | high | 해설은 기업 요금과 방 수량이 논의되지 않았다고 하지만 남자는 약 40실을 요청하고 여자는 1박 120달러를 제시한다. | ‘기업 요금과 필요한 방 수는 앞에서 나왔다. 인용문 바로 앞에서는 9월 22일까지 방을 잡아 줄 수 있다고 말하고 있으므로 더 늘릴 수 없는 것은 명단 제출 기한이다.’로 고친다. |
+| `m-p3-19-12` 2번 | high | 질문과 D는 남자가 음식을 옮겼다고 특정한다. 대본의 `Yes, everything is in freezer one now`는 결과만 전하고 누가 옮겼는지는 밝히지 않는다. | 남자의 대사를 `Yes, I've moved everything to freezer one.`과 ‘네, 제가 전부 1번 냉동고로 옮겼어요.’로 바꾼다. |
+| `m-p4-19-02` 3번 | medium | 정답의 `her presentation file`이 파텔 박사의 성별을 특정하지만 통화에서는 이름이나 대명사로 그 성별이 제시되지 않는다. | C를 `E-mail the presentation slides`로 바꾸어 대본과 맞춘다. |
+| `m-p5-19-05` | high | 해설은 `having`이 동사가 될 수 없다고 설명한다. `having`은 동사 `have`의 형태이고 이 자리에 필요한 것은 독립절의 정형동사다. | ‘`having`은 비정형 형태라 이 문장에서 단독으로 주절의 서술어가 될 수 없다.’로 고친다. |
+| `m-p6-19-01` 1번 | high | 해설은 안내원이 ‘메시지를 남기는 서비스’라고 한다. `take detailed messages`는 전화를 건 사람이 남기는 내용을 안내원이 받아 적는다는 뜻이다. | ‘안내원이 고객사 이름으로 전화를 응대하고 전달할 메시지를 받아 적는 서비스이므로 `handle`이 맞다.’로 고친다. |
+| `m-p6-19-03` 2번 | high | 첫 안내는 박람회 개막 5일 전까지 `send`하라고 하고, 바로 다음 문장부터는 그 날짜까지 창고에 도착해야 무료라고 한다. 발송과 도착을 같은 마감으로 읽게 된다. | `Please make sure your crates arrive at Brannock's warehouse at least five days before the expo opens.`와 ‘박람회 개막 최소 5일 전까지 상자가 브래녹 창고에 도착하도록 보내 주십시오.’로 마감을 명시한다. 4번 해설도 도착 기준으로 맞춘다. |
+| `m-p6-19-04` 1번 | medium | `Our engineering division no longer needs that many users`는 부서가 사용자 수 자체를 필요로 한다는 뜻으로 읽힌다. 협상 대상은 갱신할 라이선스 수다. | 빈칸 뒤를 `that many licenses`로 바꾸고 ‘저희 엔지니어링 부서에는 더 이상 그만큼의 라이선스가 필요하지 않습니다.’로 옮긴다. 해설도 사용자 25명이 줄어 라이선스 95개를 갱신한다고 설명한다. |
+| `m-p7-19-01` 1번 | medium | 원문이 5월 30일을 `last working day`와 `national bank holiday`로 함께 부른다. 회사의 근무일과 은행 영업일이 다르다는 점이 빠져 급여 규칙과 예외의 기준이 모호하다. | 첫 문단을 `Salaries are normally paid on the last weekday of each month. This May, that date is Friday, May 30, a bank holiday when banks will not process transfers.`로 바꾸고 ‘매달 마지막 평일’로 번역한다. |
+| `m-p7-19-06` 1·3번 | high | 1번 해설은 한 층씩 작업한다는 근거를 둘째 문단으로 가리키지만 본문 첫 문단에 있다. 3번의 자리 안내 이메일은 셋째가 아니라 둘째 문단에 있다. | 1번은 ‘첫 문단에서’, 3번은 ‘둘째 문단에서’로 고친다. |
+| `m-p7-19-09` 3번 | high | D의 한국어 ‘작고 새로운 회사들’은 두 조건을 동시에 충족하는 회사를 뜻한다. 본문은 소규모 회사와 신생 기업 두 집단을 제시한다. | D를 `Small businesses and recently established companies`와 ‘소규모 업체와 신생 기업’으로 맞춘다. |
+| `m-p7-19-10` 3번 | high | 해설은 5일을 넘는 공사‘만’ 주중 요금이라고 단정한다. 지문은 그 길이의 공사에 동일 요금을 보장하며 더 짧은 공사의 요율은 명시하지 않는다. | ‘동일 요금이 명시된 범위는 5일을 넘는 공사다. 사흘짜리 주말 공사는 같은 요금을 보장받지 않으므로 평일 작업보다 비쌀 수 있다.’로 고친다. |
+| `m-p7-19-13` 3번 | medium | 공지에는 촬영 전날 창고 반입 마감이 있지만 사진작가의 메일은 장착한 샘플과 예비 뚜껑을 `bring`하고 ‘오시기 전에’ 조명을 시험하겠다고 이어져 촬영일 지참으로 읽힐 수 있다. | 메일에 `When you drop off the products at the storeroom by 4:00 P.M. on June 11, please include one container of each size with its lid fitted, plus one separate set of lids.`라고 반입 시점과 준비물을 함께 적는다. |
+| `m-p7-19-15` 4번 | medium | 18명이 버치 룸에 들어가는 것은 확인되지만 시더 룸과 메이플 스위트에도 들어간다. 안내 페이지의 ‘단체 규모에 따라’만으로는 맞는 방 중 가장 작은 방으로 재배정한다는 규칙이 드러나지 않는다. | 지문을 `We assign each group to the smallest room that can accommodate its final confirmed number.`와 ‘최종 확정 인원을 수용할 수 있는 가장 작은 방을 배정합니다.’로 구체화한다. |
+| `m-p1-20-03` | high | D와 대체 텍스트는 접시를 꺼낸다고 단정한다. 사진에서는 여자가 열린 세척기의 바구니 위쪽에서 접시를 잡고 있어 넣는 중인지 꺼내는 중인지 방향이 구분되지 않는다. | D를 `She's holding a plate next to the open dishwasher.`와 ‘여자가 열린 식기세척기 옆에서 접시를 들고 있다.’로 바꾸고 대체 텍스트와 해설도 관찰되는 동작으로 적는다. |
+| `m-p2-20-15` | critical | A의 ‘이번 주 날씨에 달렸어요’와 C의 `I repaired it myself`가 모두 자연스러운 응답이다. C는 `it`을 주차장으로 받아 수리가 이미 끝났다는 뜻으로 답할 수 있다. | C를 `It was repaved five years ago.`와 ‘5년 전에 다시 포장했어요.’로 바꿔 이번 보수의 완료를 암시하지 않게 한다. |
+| `m-p3-20-03` 2번 | medium | 요청은 11시 전에 배달해 달라는 것이고 개업일은 금요일이다. 금요일 오전 배달이 필요하다는 단서가 없어 ‘목요일 오후’도 시간 조건을 문자 그대로 충족한다. | 남자의 대사를 `The opening reception starts at eleven on Friday, so please deliver the flowers that morning before eleven.`으로 바꾸고 B를 `Before eleven on Friday morning`으로 명시한다. |
+| `m-p4-20-05` 2번 | high | 원고는 보조금 상한을 5,000달러로 정하면서 시가 모든 사업비의 절반을 내고 업체도 같은 금액만 내면 된다고 한다. 총사업비가 10,000달러를 넘으면 두 조건을 동시에 만족시킬 수 없다. | `The city will cover up to half the project cost, with a maximum grant of $5,000. Businesses must pay the rest.`로 바꾸고 해설에서 업체가 남은 비용을 부담한다고 설명한다. |
+| `m-p4-20-07` 3번 | high | D는 다른 입주사가 청자에게 제시된 갱신 조건을 받아들였다고 특정한다. 대본은 같은 층에서 이미 계약했다는 사실만 밝히고 임대료 인상률이나 계약 기간이 같은지는 제시하지 않는다. | D를 `Other tenants on the same floor have already renewed their leases.`와 ‘같은 층의 다른 입주사들이 이미 임대를 갱신했다.’로 바꾼다. |
+| `m-p5-20-14` | high | 해설이 `comment`를 `on`과 쓰는 자동사라고 단정한다. `comment that ...`도 가능하며 여기서 배제할 근거는 가격을 받는 뜻으로 `comment higher prices`를 쓸 수 없다는 점이다. | ‘`comment`는 `comment on higher prices`처럼 가격에 관해 의견을 말한다는 뜻이므로, 더 높은 값을 받았다는 문맥에 맞지 않는다.’로 고친다. |
+| `m-p6-20-01` 2·4번 | high | 첫 문단은 반환한 의자를 모두 부품 교체 후 재판매하는 것처럼 읽히지만 둘째 문단은 수리 불가품의 재활용을 밝힌다. 또한 ‘원래 가격의 약 60%’는 A의 ‘현재 신품보다 40% 저렴’과 기준이 다르고, 해설의 ‘원가’도 소비자 판매가와 다르다. | 첫 문단을 `The company will inspect each returned chair, refurbish those it can repair, and sell them for about 60 percent of the current price of the same model new.`로 고친다. 4번 A와 해설에는 ‘같은 모델의 신품 판매가보다 약 40% 저렴’이라고 적는다. |
+| `m-p7-20-01` 2번 | high | 분실물 공지가 ‘그 밖의 물건은 폐기’한다고 한 다음 휴대 전화 등을 관리자에게 넘긴다고 한다. 휴대 전화가 폐기 대상에서 제외된다는 표현이 없어 질문의 D도 지문 한 문장과 맞는다. | 지갑·휴대 전화·열쇠의 인계 규정을 먼저 제시한 뒤 `All remaining unclaimed items are disposed of after thirty days.`라고 적어 폐기 범위를 명확히 한다. |
+| `m-p7-20-04` 1·2번 | high | 해설의 문단 번호가 하나씩 밀렸다. 포털 기능은 인사말 다음 첫 본문 문단에, 주 사용자 변경 통보는 둘째 본문 문단에 있다. | 1번의 ‘둘째 문단’을 ‘첫 본문 문단’으로, 2번의 ‘셋째 문단’을 ‘둘째 본문 문단’으로 고친다. |
+| `m-p7-20-09` 2번 | high | 대화와 정답의 `tall box`가 모두 ‘큰 상자’로 번역됐다. 램프 높이를 비교해 아크 모델용 상자만 별도 보관하자는 근거가 흐려진다. | 대화와 B, 해설의 ‘큰 상자’를 문맥에 맞춰 ‘높이가 더 높은 상자’ 또는 ‘키가 큰 상자’로 고친다. |
+| `m-p7-20-11` 1번 | high | `printed on site`를 ‘직접 인쇄’로 옮겨 인쇄 장소를 누락했다. ‘모든 주문을 스튜디오를 떠나기 전에’도 누가 또는 무엇이 떠나는지 모호하다. | 본문을 ‘이곳 스튜디오에서 명함을 인쇄하므로 모든 주문품을 출고 전에 검사할 수 있습니다.’로 바꾸고 질문은 ‘스튜디오에서 인쇄하는 것의 장점’으로 고친다. |
+| `m-p7-20-12` 3·4번 | medium | 4번은 3번을 푸는 데 필요한 복귀 지연 10분을 묻는다. 두 문항을 함께 보면 왕복 합계의 한 성분을 선택지로 검산할 수 있다. | 3번의 왕복 계산은 유지한다. 4번은 `Which roads will the drivers use to avoid the bridge closure?`로 바꾸고 C를 `Mill Street and Quarry Lane`으로 두며 다른 선택지는 서로 다른 도로 조합으로 구성한다. |
+| `m-p7-20-13` 4번 | high | B는 두 시간 동안의 이론상 최대치 80랙이다. 질문에는 `maximum` 조건이 없어, 같은 시간에 식당이 실제로 씻을 수 있는 수량인 C의 75랙과 구분이 약하다. | `What is the maximum number of racks the RapidClean 40 can wash in the two-hour lunch period?`와 ‘두 시간의 점심시간 동안 래피드클린 40이 세척할 수 있는 최대 랙 수는 얼마인가?’로 고친다. |
