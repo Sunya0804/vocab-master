@@ -421,49 +421,49 @@
 | m-p7-54-14 2번 | high | 전화기에 딸린 ‘handset’을 ‘본체’로 옮겼다. 영문은 수화기가 빠진 전화기 세트를 거절한다는 규정이다. | ‘전화기에는 수화기와 전원 케이블이 있어야 한다. 수화기가 없으면 접수하지 않는다’로 고친다.<br>**반영** |
 | m-p7-54-14 3번 | high | 질문은 한 대에서 차감하는 금액인지 여섯 대 묶음에서 차감하는 합계인지 지정하지 않는다. | ‘What is the total deduction for all six T2 phones?’ 및 ‘T2 여섯 대 전체에서 차감되는 금액은?’으로 바꾼다.<br>**반영** |
 | m-p7-54-15 4번 | high | 차감 금액을 제한 없이 묻고 바로 앞 문항은 조기 지급 할인을 다룬다. 170달러 예시는 공제 전 8,500달러를 기준으로 하고 청구서의 할인 전 잔액은 8,100달러다. | ‘What amount can be deducted under the approved September credit note, before any early-payment discount?’로 범위를 좁힌다.<br>**반영** |
-| 55회 Part 1 사진 | medium | 여섯 장 모두 단색의 각진 3D 장면이다. 특히 현미경 렌즈와 얼굴, 클립보드와 손, 의류 접힌 부분의 경계가 흐리다. | 각 정답 동작과 사물이 명확히 보이는 촬영 구도로 교체한다. |
-| m-p1-55-01 | high | 현미경을 들여다보는 모습은 보이지만 대체 텍스트의 의자 등받이에 건 가운과 쟁반 속 슬라이드 여섯 장은 사진에서 확인되지 않는다. | ‘한 사람이 작업대 위 현미경을 들여다보고 있다’로 대체 텍스트와 해설을 맞춘다. |
-| m-p1-55-02 | high | 사진에는 탐지기, 열린 케이스, 작은 깃발 두 개가 보인다. 해설과 대체 텍스트에는 열린 케이스 안의 삽과 깃발 세 개가 나온다. | 깃발을 두 개라고 쓰고 케이스 속 삽 묘사를 삭제한다. |
-| m-p1-55-03 | high | 카운터 뒤에 서 있는 직원과 카운터 앞에 선 방문자는 식별되지만, 대체 텍스트의 앉은 자세, 명찰 더미, 옆 직원의 손가락 동작은 확인되지 않는다. | ‘카운터 뒤의 두 사람 중 한 명이 방문객 쪽으로 클립보드를 내밀고 있다’로 해설과 대체 텍스트를 바꾼다. |
-| m-p1-55-04 | high | 사진에서 오른쪽 직원은 탁자 뒤에 손을 내린 채 서 있다. 대체 텍스트의 니트 옷걸이, 거울, 가격표 부착기와 계산대는 확인되지 않는다. | ‘직원 두 명이 옷을 쌓아 둔 탁자 뒤에 서 있고 왼쪽 직원이 옷 한 벌을 접고 있다’로 바꾼다. |
-| m-p2-55-08 | critical | 소포를 거부한 이유를 묻는 말에 A ‘Packages must be labeled’도 라벨 미부착을 뜻하는 간접 답변이 될 수 있다. ‘refuse’를 한국어에서 기사에게 수거된 뒤 ‘반송했다’로 바꿨다. | A를 ‘The courier’s uniform is blue.’로 바꾸고 발문을 ‘택배 기사가 왜 소포를 받지 않았나요?’로 쓴다. |
-| m-p2-55-11 | critical | 파손된 물품 처리에 C처럼 공급업체와 상의할 수도 있고 B처럼 이미 교체품을 주문했다고 알려 줄 수도 있다. B는 취한 조치를 전달하는 대화 응답이다. | B를 ‘The goods came from the central warehouse.’로 바꾼다. |
-| m-p2-55-14 | critical | 열쇠를 찾아 달라는 부탁에는 C의 수락과 A의 발견 위치 안내가 모두 적절하다. 해설에 A가 엉뚱한 장소라고 했지만 어느 걸이인지 대사에 없다. | A를 ‘These keys are made of brass.’로 바꿔 분실한 열쇠의 위치를 주지 않게 한다. |
-| m-p2-55-23 | high | ‘she left a note on it’의 주어는 회계 담당자이고 ‘it’은 주문 건이다. 한국어는 누가 어디에 메모를 남겼는지 빠져 화자가 남긴 것으로도 읽힌다. | A를 ‘잘 모르겠어요. 회계 담당자가 그 주문서에 메모를 남겼어요’로 바꾼다. |
-| m-p2-55-25 | critical | A~C 중 B ‘End of this month’와 C ‘Yes, it’s on Friday’ 모두 마감 시점을 말한다. C 첫머리의 ‘Yes’만으로 금요일 답변이 무효가 되지 않는다. | C를 ‘The vendor meeting is on Friday.’와 ‘거래처 회의는 금요일이에요’로 고친다. |
-| m-p3-55-02 2번 | high | ‘the wrong account ending in four’가 ‘끝자리 4번이 다른 계좌로 들어갔네요’로 번역되어 입금액과 계좌가 뒤섞인다. | ‘입금액이 끝자리 4번인 다른 계좌에 잘못 들어갔네요’로 바꾼다. |
-| m-p3-55-03 2번 | critical | 화면 정답 A는 9시~1시이나 대화와 해설에는 감사팀이 9시~3시로 예약했다는 내용이 나온다. 발문도 기간을 물으면서 시각 구간을 고르게 한다. | 화면 B ‘Nine to three’를 정답으로 설정하고 ‘What hours have the auditors booked the room for?’ 및 ‘감사팀은 몇 시부터 몇 시까지 예약했는가?’로 바꾼다. |
-| m-p3-55-04 1번 | critical | ‘What is different about the new film?’에는 지난달 바꿔 사용한 필름이라는 A ‘newer’와 폭이 5cm 더 넓다는 C ‘wider’가 모두 들어맞는다. | ‘How does the new film’s width compare with the old film’s?’로 폭의 비교를 특정한다. |
-| m-p3-55-05 1번 | medium | ‘언제’라는 발문에 C ‘현금으로’와 D ‘고객이’는 지급 수단·지급 주체라 시간을 읽기 전에 제거된다. | C를 ‘After three months’, D를 ‘During the employee’s first week’처럼 지급 시점으로 맞춘다. |
-| m-p3-55-06 3번 | high | 한국어 대사에 수령 시 지참할 사진 신분증이 없고, 화폐 도착을 통지하겠다는 응답도 없이 요청만 있는데 발문은 남성의 행동으로 확정한다. | ‘사원증과 사진이 있는 신분증을 가져오세요’로 복원하고 ‘What does the woman ask the man to do when the currency arrives?’로 바꾼다. |
-| m-p3-55-08 3번 | medium | 대화는 남성 한 명과 여성 한 명인데 발문은 ‘두 번째 남자’를 가리킨다. | ‘What will the man do?’와 ‘남자는 무엇을 할 것인가?’로 바꾼다. |
-| m-p3-55-11 1번 | high | 유연형 승차권은 수수료 없이 시간을 바꿀 수 있다고 하는데 한국어는 무료 조건을 생략했다. | ‘유연형은 수수료 없이 시간을 바꿀 수 있어요’로 복원한다. |
-| m-p3-55-11 3번 | high | 남성은 예약 가능 여부부터 확인한다고 했고 아직 좌석 가능 여부가 없다. 발문은 예약과 발송을 당장 확정된 행동처럼 묻는다. | ‘What does the woman ask the man to do after checking availability?’로 바꾼다. |
-| m-p3-55-12 3번 | high | ‘this week before Friday’에서 금요일 전이라는 마감이 한국어 대사에 빠졌다. | ‘이번 주 금요일 전에 서류를 처리할게요’로 옮긴다. |
-| m-p4-55-04 2번 | high | 원문 ‘more than a week’는 7일을 초과한 투숙이다. 한국어 대본·정답·해설의 ‘일주일 이상’은 7일을 포함한다. | 모두 ‘일주일 넘게 머무는 손님’으로 바꾼다. |
-| m-p4-55-05 3번 | high | 영어 B는 주요 불만에 우선순위를 두는 말이다. 한국어 B와 해설은 발화에 없는 ‘덜 잦은 의견’, ‘빈도가 낮은 의견’을 덧붙였다. | B와 해설을 ‘실제로 제기된 주요 고객 불만을 먼저 해결하려고’로 맞춘다. |
-| m-p4-55-06 3번 | high | 이번 달에 무료 현장 점검을 예약해야 첫 필터 세트가 가격에 포함되는데 발문은 이번 달에 자동으로 받는 혜택처럼 묻는다. | ‘What is included in the price if customers book a free site survey this month?’로 바꾸고 화면 C를 ‘The first set of filters’로 쓴다. |
-| m-p4-55-08 1번 | high | 한국어의 ‘실내로 들여올 만큼 크지 않아서’는 영어 ‘too large to bring inside’와 정반대이며 한국어 정답 D와도 모순된다. | ‘날개가 너무 커서 실내에 들여올 수 없으므로 현장에서 수리합니다’로 바꾼다. |
-| m-p4-55-08 3번 | high | ‘the person who signed off on it’은 최종 확인·승인자다. 영어 보기 D는 모든 검사자를 의미할 수 있는 ‘inspector’로 바뀌었다. | D를 ‘A log naming the person who approved the rebuilt part.’로 바꾼다. |
-| m-p5-55-09 | high | ‘a former employee’가 ‘전 직원’으로 쓰여 전체 직원이 워크숍을 진행했다는 뜻으로 읽힌다. | ‘이전에 근무했던 직원 한 명이 워크숍을 진행했다’로 바꾼다. |
-| m-p5-55-22 | critical | 일반 기능의 ‘collects’ 외에 D ‘has collected’도 새 앱이 지금까지 표준 기능으로 의견을 자동 수집해 왔다는 설명이 된다. | D를 ‘collecting’으로 교체해 관계절에 활용 동사가 필요하다는 조건으로 답을 제한한다. |
-| m-p5-55-26 | critical | 결과가 거의 같으면 취향 C로 골라도 되고 작업 방식에 관한 개인 원칙 A로 골라도 된다. ‘personal principle’도 뜻과 문법이 성립한다. | A를 ‘principal’로 바꾸고 ‘개인이 어느 방식을 더 좋아하는지에 따라 고르는 상황’이라고 해설한다. |
-| m-p6-55-01 4번 | critical | 질문이나 형식 안내 바로 앞에 C 배경 조건 예시뿐 아니라 B 사진에 직책을 표기하라는 지시도 자연스럽다. | 다음 문장을 ‘Questions about the background requirements may be sent to the HR mailbox.’로 바꾸고 B의 ‘photo caption’을 본문에 없는 ‘paper form’으로 교체한다. |
-| m-p6-55-02 2번 | high | ‘지점장이 도착했을 때’가 번역에 이미 있고 ‘이미’까지 있어 보기 A에 해당하는 표현을 넣을 수 없다. | ‘지점장이 {2} 기술자는 전화 통화 중이었습니다’로 쓰고 A를 ‘도착했을 때에는 이미’로 바꾼다. |
-| m-p6-55-02 3번 | high | ‘경보 설정을 점검했다 다음’은 접속이 성립하지 않는다. | D를 ‘점검한’으로 바꾸고 나머지 보기도 ‘다음’과의 접속을 비교할 수 있게 정리한다. |
-| m-p6-55-03 2번 | critical | A ‘If’는 등록 안 된 카드에서 문이 안 열린다는 조건이고 D ‘Because’도 현재 카드가 미등록이어서 문을 열지 않는다는 이유가 된다. 한국어는 이미 조건을 넣었다. | 본문을 ‘{2} a tenant tries to use an unregistered card, the reader will not open the door.’로 쓰고 D를 ‘Despite’로 바꾼다. 번역의 빈칸을 ‘미등록 카드를 {2} 리더기가 문을 열지 않습니다’로 쓰며 A를 ‘사용하려 하면’으로 둔다. |
-| m-p6-55-03 3번 | critical | 시간 외 시설 이용 수칙에는 C 사용 후 기구 닦기와 A 공휴일 휴관 안내가 둘 다 들어갈 수 있다. 어느 문장도 뒤의 수건 안내에 필요한 연결 표현이 없다. | 다음 문장을 ‘After wiping the equipment, place the used towel in the basket by the exit.’로 바꿔 C에 의존하게 한다. |
-| m-p7-55-03 1번 | high | 조명이 유연한 팔로 검사 부위를 비춘다는 제품 소개인데 클램프를 댄 위치를 비춘다고 해 빛을 원하는 곳으로 향하게 하는 기능이 빠졌다. | ‘The lamp mounts on a flexible arm so you can direct the light at the part you are inspecting.’으로 바꾸고 그 기능을 한국어에 옮긴다. |
-| m-p7-55-04 2번 | high | 해설은 레이아웃까지 새로 설계해야 한다고 하나 대화는 크기와 배치를 유지한다고 한다. 이름 변경만으로 파일 전체를 다시 만들어야 하는 기술적 이유도 없다. | ‘The old lettering was flattened into the artwork, so it cannot be edited separately.’를 추가하고 해설에 배치를 유지한 채 파일을 재제작한다고 쓴다. |
-| m-p7-55-05 2번 | high | ‘held’는 출고하지 않고 보관했다는 뜻인데 한국어 B와 설명은 물리적으로 ‘묶여 있는’이라고 한다. | B를 ‘보관된’으로 고치고 설명을 ‘다시 출고하지 않고 보관한’으로 맞춘다. |
-| m-p7-55-07 1번 | critical | 정비는 예정일 또는 주행거리 한도 중 먼저 도달하는 기준으로 한다. 표에는 차량별 현재 주행 거리만 있고 한도와 이후 예상 주행 정보가 없어 최초 정비 차량을 확정할 수 없다. | ‘Which van has the earliest scheduled service date shown in the log?’로 바꾸고 한국어에도 ‘표에 적힌 정비 예정일’을 명시한다. |
-| m-p7-55-08 3번 | high | 두 디자인의 어두운 배경 면적 때문에 잉크 양이 달랐다. 정답 D는 지문이 비교하지 않은 색 개수보다 더 영향이 컸다고 단정한다. | D를 ‘The area covered by a dark background accounted for the difference in ink use.’로 바꾼다. |
-| m-p7-55-09 4번 | critical | 정답 위치에 넣는 삽입문은 오류 내용을 입력해야 접수한다고 한다. 직전 문장은 오류 메시지 없이 일반 설명만 쓴 요청도 접수하여 순위를 정한다. | ‘This is why the form gives callers an optional field for the error message.’로 바꿔 입력이 선택임을 명시한다. |
-| m-p7-55-10 4번 | high | 서명 면제 대상의 ‘existing bracket’은 사진으로 확인한 기존 설치품으로 읽히나 뒤에서는 가져갈 예비품처럼 말한다. 무엇을 옮기는지 불명확하다. | 11:06에 ‘the existing bracket already attached to the wall’를 쓰고 11:10을 ‘I’ll bring a spare bracket from our stock as well.’로 바꾸고 A를 ‘A new bracket and a spare bracket from the company’s stock’으로 쓴다. |
-| m-p7-55-11 4번 | critical | 화면 A는 ‘No, one code lasts the whole day’라며 부정으로 답하면서 종일 유효하다고 한다. 지문에 따르면 클라이언트 코드 하나면 하루 사용이 가능하고 다른 선택지에도 맞는 답이 없다. | A를 ‘Yes, one Client code is valid for the whole day.’ 및 ‘예, 클라이언트 코드 하나로 하루 종일 사용할 수 있다’로 바꾼다. |
-| m-p7-55-13 1번 | high | 원문은 스탠다드에 ‘recorded minutes’를 포함하고 이그제큐티브에 ‘written transcript’를 제공한다. 한국어 D가 ‘녹취록’이라 두 문서를 혼동하게 한다. 해외 요금 ‘by the minute’도 시간당 요금으로 바뀌었다. | 스탠다드는 ‘회의록’, 이그제큐티브는 ‘발언 전사본’, 해외 통화는 ‘분 단위로 요금이 부과된다’로 통일한다. |
-| m-p7-55-13 2번 | critical | 회의는 참가자에게 전화할 사람과 서면 전사본이 모두 필요하다. 프라이어티에만 발신 교환원이 명시되고 이그제큐티브에는 진행자와 전사본만 있어 C가 두 요건을 충족한다고 확정할 수 없다. | ‘The Executive line also includes an operator who can call participants.’를 상품 설명에 추가한다. |
-| m-p7-55-13 3번 | critical | ‘scheduled end time’의 ‘scheduled’는 ‘arranged’와 ‘planned’ 모두 미리 정했다는 뜻으로 대체할 수 있다. | A를 ‘estimated’로 교체하고 한국어 A도 ‘추정된’으로 바꾼다. |
-| m-p7-55-14 4번 | high | 신청서 영어에는 고객이 주전자를 선물용으로 샀다고 되어 있으나 한국어에는 선물로 받았다고 되어 있다. | ‘고객은 이 주전자를 선물용으로 구입했고 원래 포장을 가지고 있다’로 바꾼다. |
-| m-p7-55-15 2번 | critical | 15달러 상한은 영수증이 없을 때다. 제출된 영수증에 요금은 있고 경로만 없으므로 보완 요청 또는 상한 적용 중 무엇이 맞는지 규정에서 알 수 없다. | ‘If the receipt is missing or does not show the route, reimbursement is capped at $15.’로 바꿔 경우를 명시한다. |
-| m-p7-55-15 3번 | critical | 지문에는 재제출 횟수만 있고 재제출 기한은 없다. C ‘A deadline for resubmission’과 D ‘A discount for group travel’가 모두 언급되지 않았다. | C를 ‘A one-time limit for resubmission’ 및 ‘재제출은 한 번만 가능하다는 제한’으로 바꾼다. |
+| 55회 Part 1 사진 | medium | 여섯 장 모두 단색의 각진 3D 장면이다. 특히 현미경 렌즈와 얼굴, 클립보드와 손, 의류 접힌 부분의 경계가 흐리다. | 각 정답 동작과 사물이 명확히 보이는 촬영 구도로 교체한다.<br>**사진 워커 담당** |
+| m-p1-55-01 | high | 현미경을 들여다보는 모습은 보이지만 대체 텍스트의 의자 등받이에 건 가운과 쟁반 속 슬라이드 여섯 장은 사진에서 확인되지 않는다. | ‘한 사람이 작업대 위 현미경을 들여다보고 있다’로 대체 텍스트와 해설을 맞춘다.<br>**사진 워커 담당** |
+| m-p1-55-02 | high | 사진에는 탐지기, 열린 케이스, 작은 깃발 두 개가 보인다. 해설과 대체 텍스트에는 열린 케이스 안의 삽과 깃발 세 개가 나온다. | 깃발을 두 개라고 쓰고 케이스 속 삽 묘사를 삭제한다.<br>**사진 워커 담당** |
+| m-p1-55-03 | high | 카운터 뒤에 서 있는 직원과 카운터 앞에 선 방문자는 식별되지만, 대체 텍스트의 앉은 자세, 명찰 더미, 옆 직원의 손가락 동작은 확인되지 않는다. | ‘카운터 뒤의 두 사람 중 한 명이 방문객 쪽으로 클립보드를 내밀고 있다’로 해설과 대체 텍스트를 바꾼다.<br>**사진 워커 담당** |
+| m-p1-55-04 | high | 사진에서 오른쪽 직원은 탁자 뒤에 손을 내린 채 서 있다. 대체 텍스트의 니트 옷걸이, 거울, 가격표 부착기와 계산대는 확인되지 않는다. | ‘직원 두 명이 옷을 쌓아 둔 탁자 뒤에 서 있고 왼쪽 직원이 옷 한 벌을 접고 있다’로 바꾼다.<br>**사진 워커 담당** |
+| m-p2-55-08 | critical | 소포를 거부한 이유를 묻는 말에 A ‘Packages must be labeled’도 라벨 미부착을 뜻하는 간접 답변이 될 수 있다. ‘refuse’를 한국어에서 기사에게 수거된 뒤 ‘반송했다’로 바꿨다. | A를 ‘The courier’s uniform is blue.’로 바꾸고 발문을 ‘택배 기사가 왜 소포를 받지 않았나요?’로 쓴다.<br>**다르게 반영: A를 교체하고 발문 번역을 고쳤으며 대화에 맞는 화면 B로 정답을 수정함.** |
+| m-p2-55-11 | critical | 파손된 물품 처리에 C처럼 공급업체와 상의할 수도 있고 B처럼 이미 교체품을 주문했다고 알려 줄 수도 있다. B는 취한 조치를 전달하는 대화 응답이다. | B를 ‘The goods came from the central warehouse.’로 바꾼다.<br>**다르게 반영: B를 교체하고 처리 방법을 제안하는 화면 C로 정답을 수정함.** |
+| m-p2-55-14 | critical | 열쇠를 찾아 달라는 부탁에는 C의 수락과 A의 발견 위치 안내가 모두 적절하다. 해설에 A가 엉뚱한 장소라고 했지만 어느 걸이인지 대사에 없다. | A를 ‘These keys are made of brass.’로 바꿔 분실한 열쇠의 위치를 주지 않게 한다.<br>**다르게 반영: A를 오래된 열쇠 재질의 일반 설명으로 바꿔 ‘이 열쇠’가 잃어버린 열쇠를 가리킬 가능성도 없앰.** |
+| m-p2-55-23 | high | ‘she left a note on it’의 주어는 회계 담당자이고 ‘it’은 주문 건이다. 한국어는 누가 어디에 메모를 남겼는지 빠져 화자가 남긴 것으로도 읽힌다. | A를 ‘잘 모르겠어요. 회계 담당자가 그 주문서에 메모를 남겼어요’로 바꾼다.<br>**반영** |
+| m-p2-55-25 | critical | A~C 중 B ‘End of this month’와 C ‘Yes, it’s on Friday’ 모두 마감 시점을 말한다. C 첫머리의 ‘Yes’만으로 금요일 답변이 무효가 되지 않는다. | C를 ‘The vendor meeting is on Friday.’와 ‘거래처 회의는 금요일이에요’로 고친다.<br>**반영** |
+| m-p3-55-02 2번 | high | ‘the wrong account ending in four’가 ‘끝자리 4번이 다른 계좌로 들어갔네요’로 번역되어 입금액과 계좌가 뒤섞인다. | ‘입금액이 끝자리 4번인 다른 계좌에 잘못 들어갔네요’로 바꾼다.<br>**반영** |
+| m-p3-55-03 2번 | critical | 화면 정답 A는 9시~1시이나 대화와 해설에는 감사팀이 9시~3시로 예약했다는 내용이 나온다. 발문도 기간을 물으면서 시각 구간을 고르게 한다. | 화면 B ‘Nine to three’를 정답으로 설정하고 ‘What hours have the auditors booked the room for?’ 및 ‘감사팀은 몇 시부터 몇 시까지 예약했는가?’로 바꾼다.<br>**반영** |
+| m-p3-55-04 1번 | critical | ‘What is different about the new film?’에는 지난달 바꿔 사용한 필름이라는 A ‘newer’와 폭이 5cm 더 넓다는 C ‘wider’가 모두 들어맞는다. | ‘How does the new film’s width compare with the old film’s?’로 폭의 비교를 특정한다.<br>**반영** |
+| m-p3-55-05 1번 | medium | ‘언제’라는 발문에 C ‘현금으로’와 D ‘고객이’는 지급 수단·지급 주체라 시간을 읽기 전에 제거된다. | C를 ‘After three months’, D를 ‘During the employee’s first week’처럼 지급 시점으로 맞춘다.<br>**반영** |
+| m-p3-55-06 3번 | high | 한국어 대사에 수령 시 지참할 사진 신분증이 없고, 화폐 도착을 통지하겠다는 응답도 없이 요청만 있는데 발문은 남성의 행동으로 확정한다. | ‘사원증과 사진이 있는 신분증을 가져오세요’로 복원하고 ‘What does the woman ask the man to do when the currency arrives?’로 바꾼다.<br>**반영** |
+| m-p3-55-08 3번 | medium | 대화는 남성 한 명과 여성 한 명인데 발문은 ‘두 번째 남자’를 가리킨다. | ‘What will the man do?’와 ‘남자는 무엇을 할 것인가?’로 바꾼다.<br>**반영** |
+| m-p3-55-11 1번 | high | 유연형 승차권은 수수료 없이 시간을 바꿀 수 있다고 하는데 한국어는 무료 조건을 생략했다. | ‘유연형은 수수료 없이 시간을 바꿀 수 있어요’로 복원한다.<br>**반영** |
+| m-p3-55-11 3번 | high | 남성은 예약 가능 여부부터 확인한다고 했고 아직 좌석 가능 여부가 없다. 발문은 예약과 발송을 당장 확정된 행동처럼 묻는다. | ‘What does the woman ask the man to do after checking availability?’로 바꾼다.<br>**반영** |
+| m-p3-55-12 3번 | high | ‘this week before Friday’에서 금요일 전이라는 마감이 한국어 대사에 빠졌다. | ‘이번 주 금요일 전에 서류를 처리할게요’로 옮긴다.<br>**반영** |
+| m-p4-55-04 2번 | high | 원문 ‘more than a week’는 7일을 초과한 투숙이다. 한국어 대본·정답·해설의 ‘일주일 이상’은 7일을 포함한다. | 모두 ‘일주일 넘게 머무는 손님’으로 바꾼다.<br>**반영** |
+| m-p4-55-05 3번 | high | 영어 B는 주요 불만에 우선순위를 두는 말이다. 한국어 B와 해설은 발화에 없는 ‘덜 잦은 의견’, ‘빈도가 낮은 의견’을 덧붙였다. | B와 해설을 ‘실제로 제기된 주요 고객 불만을 먼저 해결하려고’로 맞춘다.<br>**반영** |
+| m-p4-55-06 3번 | high | 이번 달에 무료 현장 점검을 예약해야 첫 필터 세트가 가격에 포함되는데 발문은 이번 달에 자동으로 받는 혜택처럼 묻는다. | ‘What is included in the price if customers book a free site survey this month?’로 바꾸고 화면 C를 ‘The first set of filters’로 쓴다.<br>**반영** |
+| m-p4-55-08 1번 | high | 한국어의 ‘실내로 들여올 만큼 크지 않아서’는 영어 ‘too large to bring inside’와 정반대이며 한국어 정답 D와도 모순된다. | ‘날개가 너무 커서 실내에 들여올 수 없으므로 현장에서 수리합니다’로 바꾼다.<br>**반영** |
+| m-p4-55-08 3번 | high | ‘the person who signed off on it’은 최종 확인·승인자다. 영어 보기 D는 모든 검사자를 의미할 수 있는 ‘inspector’로 바뀌었다. | D를 ‘A log naming the person who approved the rebuilt part.’로 바꾼다.<br>**반영** |
+| m-p5-55-09 | high | ‘a former employee’가 ‘전 직원’으로 쓰여 전체 직원이 워크숍을 진행했다는 뜻으로 읽힌다. | ‘이전에 근무했던 직원 한 명이 워크숍을 진행했다’로 바꾼다.<br>**반영** |
+| m-p5-55-22 | critical | 일반 기능의 ‘collects’ 외에 D ‘has collected’도 새 앱이 지금까지 표준 기능으로 의견을 자동 수집해 왔다는 설명이 된다. | D를 ‘collecting’으로 교체해 관계절에 활용 동사가 필요하다는 조건으로 답을 제한한다.<br>**다르게 반영: D를 분사로 바꾸고 B도 능동 관계절에 들어갈 수 없는 수동태로 바꿈.** |
+| m-p5-55-26 | critical | 결과가 거의 같으면 취향 C로 골라도 되고 작업 방식에 관한 개인 원칙 A로 골라도 된다. ‘personal principle’도 뜻과 문법이 성립한다. | A를 ‘principal’로 바꾸고 ‘개인이 어느 방식을 더 좋아하는지에 따라 고르는 상황’이라고 해설한다.<br>**반영** |
+| m-p6-55-01 4번 | critical | 질문이나 형식 안내 바로 앞에 C 배경 조건 예시뿐 아니라 B 사진에 직책을 표기하라는 지시도 자연스럽다. | 다음 문장을 ‘Questions about the background requirements may be sent to the HR mailbox.’로 바꾸고 B의 ‘photo caption’을 본문에 없는 ‘paper form’으로 교체한다.<br>**반영** |
+| m-p6-55-02 2번 | high | ‘지점장이 도착했을 때’가 번역에 이미 있고 ‘이미’까지 있어 보기 A에 해당하는 표현을 넣을 수 없다. | ‘지점장이 {2} 기술자는 전화 통화 중이었습니다’로 쓰고 A를 ‘도착했을 때에는 이미’로 바꾼다.<br>**다르게 반영: 중복 번역을 고치고 도착 이전을 나타내는 절 접속사가 유일하도록 오답을 명사구용 표현으로 바꿈.** |
+| m-p6-55-02 3번 | high | ‘경보 설정을 점검했다 다음’은 접속이 성립하지 않는다. | D를 ‘점검한’으로 바꾸고 나머지 보기도 ‘다음’과의 접속을 비교할 수 있게 정리한다.<br>**다르게 반영: D를 ‘점검한’으로 옮기고 B를 영어에서 정동사가 아닌 형태로 바꿔 시점과 절 구조를 함께 검증함.** |
+| m-p6-55-03 2번 | critical | A ‘If’는 등록 안 된 카드에서 문이 안 열린다는 조건이고 D ‘Because’도 현재 카드가 미등록이어서 문을 열지 않는다는 이유가 된다. 한국어는 이미 조건을 넣었다. | 본문을 ‘{2} a tenant tries to use an unregistered card, the reader will not open the door.’로 쓰고 D를 ‘Despite’로 바꾼다. 번역의 빈칸을 ‘미등록 카드를 {2} 리더기가 문을 열지 않습니다’로 쓰며 A를 ‘사용하려 하면’으로 둔다.<br>**반영** |
+| m-p6-55-03 3번 | critical | 시간 외 시설 이용 수칙에는 C 사용 후 기구 닦기와 A 공휴일 휴관 안내가 둘 다 들어갈 수 있다. 어느 문장도 뒤의 수건 안내에 필요한 연결 표현이 없다. | 다음 문장을 ‘After wiping the equipment, place the used towel in the basket by the exit.’로 바꿔 C에 의존하게 한다.<br>**반영** |
+| m-p7-55-03 1번 | high | 조명이 유연한 팔로 검사 부위를 비춘다는 제품 소개인데 클램프를 댄 위치를 비춘다고 해 빛을 원하는 곳으로 향하게 하는 기능이 빠졌다. | ‘The lamp mounts on a flexible arm so you can direct the light at the part you are inspecting.’으로 바꾸고 그 기능을 한국어에 옮긴다.<br>**반영** |
+| m-p7-55-04 2번 | high | 해설은 레이아웃까지 새로 설계해야 한다고 하나 대화는 크기와 배치를 유지한다고 한다. 이름 변경만으로 파일 전체를 다시 만들어야 하는 기술적 이유도 없다. | ‘The old lettering was flattened into the artwork, so it cannot be edited separately.’를 추가하고 해설에 배치를 유지한 채 파일을 재제작한다고 쓴다.<br>**반영** |
+| m-p7-55-05 2번 | high | ‘held’는 출고하지 않고 보관했다는 뜻인데 한국어 B와 설명은 물리적으로 ‘묶여 있는’이라고 한다. | B를 ‘보관된’으로 고치고 설명을 ‘다시 출고하지 않고 보관한’으로 맞춘다.<br>**반영** |
+| m-p7-55-07 1번 | critical | 정비는 예정일 또는 주행거리 한도 중 먼저 도달하는 기준으로 한다. 표에는 차량별 현재 주행 거리만 있고 한도와 이후 예상 주행 정보가 없어 최초 정비 차량을 확정할 수 없다. | ‘Which van has the earliest scheduled service date shown in the log?’로 바꾸고 한국어에도 ‘표에 적힌 정비 예정일’을 명시한다.<br>**반영** |
+| m-p7-55-08 3번 | high | 두 디자인의 어두운 배경 면적 때문에 잉크 양이 달랐다. 정답 D는 지문이 비교하지 않은 색 개수보다 더 영향이 컸다고 단정한다. | D를 ‘The area covered by a dark background accounted for the difference in ink use.’로 바꾼다.<br>**반영** |
+| m-p7-55-09 4번 | critical | 정답 위치에 넣는 삽입문은 오류 내용을 입력해야 접수한다고 한다. 직전 문장은 오류 메시지 없이 일반 설명만 쓴 요청도 접수하여 순위를 정한다. | ‘This is why the form gives callers an optional field for the error message.’로 바꿔 입력이 선택임을 명시한다.<br>**다르게 반영: 오류 메시지란이 선택 사항임을 명시하고 접수 방식에 맞춰 callers 대신 customers를 씀.** |
+| m-p7-55-10 4번 | high | 서명 면제 대상의 ‘existing bracket’은 사진으로 확인한 기존 설치품으로 읽히나 뒤에서는 가져갈 예비품처럼 말한다. 무엇을 옮기는지 불명확하다. | 11:06에 ‘the existing bracket already attached to the wall’를 쓰고 11:10을 ‘I’ll bring a spare bracket from our stock as well.’로 바꾸고 A를 ‘A new bracket and a spare bracket from the company’s stock’으로 쓴다.<br>**다르게 반영: 벽에 붙은 기존품과 차량에 싣는 새 부품·재고 예비품을 구별하고, 후속 대화와 인용 발문도 맞춤.** |
+| m-p7-55-11 4번 | critical | 화면 A는 ‘No, one code lasts the whole day’라며 부정으로 답하면서 종일 유효하다고 한다. 지문에 따르면 클라이언트 코드 하나면 하루 사용이 가능하고 다른 선택지에도 맞는 답이 없다. | A를 ‘Yes, one Client code is valid for the whole day.’ 및 ‘예, 클라이언트 코드 하나로 하루 종일 사용할 수 있다’로 바꾼다.<br>**반영** |
+| m-p7-55-13 1번 | high | 원문은 스탠다드에 ‘recorded minutes’를 포함하고 이그제큐티브에 ‘written transcript’를 제공한다. 한국어 D가 ‘녹취록’이라 두 문서를 혼동하게 한다. 해외 요금 ‘by the minute’도 시간당 요금으로 바뀌었다. | 스탠다드는 ‘회의록’, 이그제큐티브는 ‘발언 전사본’, 해외 통화는 ‘분 단위로 요금이 부과된다’로 통일한다.<br>**반영** |
+| m-p7-55-13 2번 | critical | 회의는 참가자에게 전화할 사람과 서면 전사본이 모두 필요하다. 프라이어티에만 발신 교환원이 명시되고 이그제큐티브에는 진행자와 전사본만 있어 C가 두 요건을 충족한다고 확정할 수 없다. | ‘The Executive line also includes an operator who can call participants.’를 상품 설명에 추가한다.<br>**반영** |
+| m-p7-55-13 3번 | critical | ‘scheduled end time’의 ‘scheduled’는 ‘arranged’와 ‘planned’ 모두 미리 정했다는 뜻으로 대체할 수 있다. | A를 ‘estimated’로 교체하고 한국어 A도 ‘추정된’으로 바꾼다.<br>**다르게 반영: A 외에 예정과 혼동될 수 있는 D도 교체함.** |
+| m-p7-55-14 4번 | high | 신청서 영어에는 고객이 주전자를 선물용으로 샀다고 되어 있으나 한국어에는 선물로 받았다고 되어 있다. | ‘고객은 이 주전자를 선물용으로 구입했고 원래 포장을 가지고 있다’로 바꾼다.<br>**반영** |
+| m-p7-55-15 2번 | critical | 15달러 상한은 영수증이 없을 때다. 제출된 영수증에 요금은 있고 경로만 없으므로 보완 요청 또는 상한 적용 중 무엇이 맞는지 규정에서 알 수 없다. | ‘If the receipt is missing or does not show the route, reimbursement is capped at $15.’로 바꿔 경우를 명시한다.<br>**반영** |
+| m-p7-55-15 3번 | critical | 지문에는 재제출 횟수만 있고 재제출 기한은 없다. C ‘A deadline for resubmission’과 D ‘A discount for group travel’가 모두 언급되지 않았다. | C를 ‘A one-time limit for resubmission’ 및 ‘재제출은 한 번만 가능하다는 제한’으로 바꾼다.<br>**반영** |
