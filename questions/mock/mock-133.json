@@ -530,7 +530,7 @@
         "type": "wh",
         "q": "Which entrance should the guests use during the morning broadcast?",
         "choices": [
-          "We'll be recording beside the main door until noon.",
+          "They should use the side door. We're recording beside the main door until noon.",
           "The broadcast studio is on the top floor.",
           "The guests are due to arrive in pairs."
         ],
@@ -538,12 +538,12 @@
         "ko": {
           "q": "아침 방송 중에 손님들은 어느 입구를 써야 하나요?",
           "choices": [
-            "정오까지 정문 옆에서 녹음할 거예요.",
+            "옆문으로 들어오시면 돼요. 정오까지 정문 옆에서 녹음해요.",
             "방송 스튜디오는 꼭대기 층에 있어요.",
             "손님들이 두 명씩 도착할 예정이에요."
           ]
         },
-        "explain": "(A) ‘We’ll be recording beside the main door until noon’은 정문 쪽에서 오전에 녹음하므로 손님에게 그 입구를 피해야 함을 알려 준다. (B)는 방송실의 층을 설명한다, (C)는 두 명씩 도착한다는 정보는 사용할 문을 고르는 데 도움이 되지 않는다. ‘main door’는 건물로 들어가는 주 출입문이다.",
+        "explain": "(A)는 “They should use the side door”라고 하면서 정오까지 정문 옆에서 녹음하기 때문에 옆문을 써야 한다고 안내한다. (B)는 방송실이 있는 층이고, (C)는 손님이 두 명씩 도착한다는 말이므로 어느 문을 써야 할지 알려 주지 않는다. side door는 ‘옆문’이다.",
         "trap": [
           "repeat-word",
           "repeat-word"
@@ -764,20 +764,20 @@
         "type": "yesno",
         "q": "Will the editor be able to approve our proof today?",
         "choices": [
-          "She's given the managing editor approval rights for this week.",
+          "She's away today, but the managing editor can sign off on it.",
           "I edited the picture last night.",
           "The proof is in the bottom drawer."
         ],
         "answer": 0,
         "ko": {
           "choices": [
-            "이번 주 승인 권한은 편집 책임자에게 넘겼어요.",
+            "오늘 자리를 비웠지만 책임 편집자가 승인할 수 있어요.",
             "어젯밤 사진을 편집했어요.",
             "교정쇄는 맨 아래 서랍에 있어요."
           ],
           "q": "편집자가 오늘 교정쇄를 승인할 수 있을까요?"
         },
-        "explain": "(A) ‘given the managing editor approval rights’는 이번 주에는 책임 편집자에게 교정 승인 권한을 넘겼다는 응답이다. (B)는 어젯밤에 그림을 고친 행동이다, (C)는 서랍 속 원고의 위치로는 오늘 승인할 사람을 알 수 없다. ‘approval rights’는 자료를 검토해 공식 승인할 수 있는 권한이다.",
+        "explain": "(A)의 “She's away today”에 따르면 그 편집자는 자리를 비웠고 대신 책임 편집자가 교정쇄를 승인할 수 있다. (B)는 전날 사진을 편집한 작업이고, (C)는 교정쇄 보관 위치라 오늘 승인 여부와 관계없다. sign off on은 ‘~을 공식 승인하다’라는 뜻이다.",
         "trap": [
           "repeat-word",
           "repeat-word"
@@ -3616,7 +3616,7 @@
         ],
         "answer": 2,
         "ko": "직원들이 어느 단계가 이해하기 어려운지 보고하면 교육 접수처가 인쇄 지침을 수정할 것이다.",
-        "explain": "(C) 이해하기 어려운 단계를 보고받은 뒤 인쇄 지침을 고치는 흐름이므로 ‘revise the printed instructions’가 자연스럽다. (A)는 subtract는 수치를 빼다는 뜻이다, (B)는 price는 가격을 책정하다라는 뜻이다, (D)는 foresee는 일을 미리 예상하다라는 뜻이다. ‘revise’는 내용을 검토해 수정하다는 뜻이다."
+        "explain": "“after staff report which steps are difficult to understand”라 했으므로 직원들의 의견을 받은 뒤 인쇄 지침을 고치는 (C) revise가 맞다. (A) 수치 차감, (B) 가격 책정, (D) 사전 예측은 이미 작성한 설명을 더 쉽게 고치는 작업과 다르다. revise는 ‘내용을 검토해 수정하다’다."
       },
       {
         "id": "m-p5-133-15",
@@ -3719,16 +3719,16 @@
         "test": 133,
         "type": "vocab",
         "difficulty": 2,
-        "q": "Until the signed agreement arrives, please ------- the use of the photograph to the staff training website.",
+        "q": "Until the signed agreement arrives, please ------- the use of the photograph to the staff training website and nowhere else.",
         "choices": [
           "measure",
           "renew",
           "restrict",
-          "permit all"
+          "extend"
         ],
         "answer": 2,
-        "ko": "서명된 계약이 오기 전까지는 사진 사용을 직원 연수 웹사이트로 제한해 주세요.",
-        "explain": "(C) 서명한 계약이 도착할 때까지 사진 사용을 직원 교육 웹사이트로 한정하므로 ‘restrict the use … to’가 맞다. (A)는 measure는 양이나 정도를 재는 말이다, (B)는 renew는 기간 등을 갱신하는 말이다, (D)는 permit all은 모든 사용을 허용한다는 뜻이라 범위를 한정하는 문맥과 어긋난다. ‘restrict A to B’는 A의 범위를 B로 제한하다라는 뜻이다."
+        "ko": "서명된 계약이 도착할 때까지 사진을 직원 교육 웹사이트에서만 사용하도록 제한해 주세요.",
+        "explain": "“the staff training website and nowhere else”에 따라 사진을 그 사이트에서만 쓰도록 한정하므로 (C) restrict가 맞다. (A)는 양을 측정하고, (B)는 기간을 갱신하고, (D)는 사용 범위를 늘리는 뜻이므로 한 곳만 허용한다는 문맥에 맞지 않는다. restrict ... to는 ‘~의 범위를 특정 대상으로 제한하다’다."
       },
       {
         "id": "m-p5-133-22",
@@ -3847,7 +3847,7 @@
         "test": 133,
         "type": "vocab",
         "difficulty": 2,
-        "q": "Before the rentals are taken, the transport desk will ------- a vehicle that can carry the rigid exhibit panels.",
+        "q": "Before all suitable rental vehicles are booked, the transport desk will ------- one that can carry the rigid exhibit panels.",
         "choices": [
           "service",
           "translate",
@@ -3855,8 +3855,8 @@
           "reserve"
         ],
         "answer": 3,
-        "ko": "대여 차량에 예약이 차기 전에 운송 데스크가 단단한 전시 패널을 실을 차량을 예약할 것이다.",
-        "explain": "(D) 대여 차량이 다 나가기 전에 전시 패널을 실을 차를 확보해야 하므로 ‘reserve a vehicle’이 자연스럽다. (A)는 service는 차량을 점검하거나 정비하다는 뜻이다, (B)는 translate는 언어를 번역하다라는 뜻이다, (C)는 warn은 사람에게 위험 등을 경고할 때 쓴다. ‘reserve’는 나중에 사용할 것을 미리 예약하다는 뜻이다."
+        "ko": "적합한 대여 차량이 모두 예약되기 전에 운송 데스크는 단단한 전시 패널을 실을 수 있는 차량 한 대를 예약할 것이다.",
+        "explain": "“Before all suitable rental vehicles are booked”라 했으므로 적절한 차량이 다 차기 전에 미리 잡아 두는 (D) reserve가 맞다. (A) 차량 정비, (B) 언어 번역, (C) 위험 경고는 나중에 쓸 차량을 확보한다는 뜻이 아니다. reserve는 ‘미리 예약해 두다’라는 뜻이다."
       },
       {
         "id": "m-p5-133-30",
