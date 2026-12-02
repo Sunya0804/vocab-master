@@ -764,7 +764,7 @@
         "choices": [
           "The sticker is blue.",
           "I'll book an appointment for next week.",
-          "The month ends on Friday."
+          "The inspection station has two service bays."
         ],
         "answer": 1,
         "ko": {
@@ -772,14 +772,14 @@
           "choices": [
             "스티커는 파란색이에요.",
             "다음 주로 예약을 잡을게요.",
-            "이달은 금요일에 끝나요."
+            "검사소에는 작업 공간이 두 곳 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“I'll book an appointment for next week”는 검사 스티커 만료 전에 다음 주 점검을 예약하겠다는 (B)다. (A)는 스티커 색상을 말할 뿐이다. (C)는 월말이 금요일이라고 확인하지만 점검을 예약하는 조치는 제시하지 않는다.",
+        "explain": "(B) “I'll book an appointment for next week”는 점검 일정을 다음 주로 예약하겠다는 대응이다. (A)는 스티커의 색이고, (C)는 검사소의 작업 공간 수를 말한다. inspection sticker는 ‘검사 확인 스티커’이다.",
         "test": 22,
         "id": "m-p2-22-23"
       },
@@ -790,7 +790,7 @@
         "choices": [
           "That will add an hour to most routes.",
           "The warehouse has three loading bays.",
-          "Kestria is a lovely city."
+          "Warehouse signs come in three standard sizes."
         ],
         "answer": 0,
         "ko": {
@@ -798,14 +798,14 @@
           "choices": [
             "그럼 대부분 노선이 한 시간씩 늘어나겠네요.",
             "그 창고에는 하역장이 세 개 있어요.",
-            "케스트리아는 아름다운 도시예요."
+            "창고 표지판은 표준 규격이 세 가지예요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“That will add an hour to most routes”는 창고 이전으로 대부분의 배송 경로가 한 시간 길어진다는 (A)의 반응이다. (B)는 창고에 있는 하역장 수이고, (C)는 Kestria에 대한 개인적인 평이라 업무에 미칠 영향을 짚지 않는다.",
+        "explain": "(A) “That will add an hour to most routes”는 창고를 이전하면 운행 대부분에 한 시간이 더 걸린다는 반응이다. (B)는 하역장 개수, (C)는 창고 표지판의 규격을 말한다. parts warehouse는 ‘부품 창고’이다.",
         "test": 22,
         "id": "m-p2-22-24"
       },
