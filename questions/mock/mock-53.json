@@ -20,7 +20,7 @@
             "여자가 펜으로 서류에 서명하고 있다.",
             "여자가 봉투를 봉하고 있다.",
             "여자가 안경을 끼는 중이다.",
-            "여자가 서류에 스탬프를 찍고 있다."
+            "여자 앞의 문서 위에 도장이 놓여 있다."
           ],
           "3": "여자 앞의 문서 위에 도장이 놓여 있다."
         },
@@ -43,7 +43,7 @@
           "A man is holding a tube next to a rack.",
           "He's labeling the sample tubes.",
           "He's putting on his safety glasses.",
-          "He's sorting the tubes into the rack."
+          "He's taking the rack off the table."
         ],
         "answer": 0,
         "ko": {
@@ -51,7 +51,7 @@
             "사람 한 명이 시료 거치대 옆에서 관을 들고 있다.",
             "남자가 시료관에 라벨을 붙이고 있다.",
             "남자가 보안경을 쓰는 중이다.",
-            "남자가 시료관을 랙에 분류해 넣고 있다."
+            "남자가 탁자에서 거치대를 들어 올리고 있다."
           ],
           "0": "남자가 거치대 옆에서 관 하나를 들고 있다."
         },
@@ -60,7 +60,7 @@
           "wearing",
           "position"
         ],
-        "explain": "(A) ‘holding a tube next to a rack’은 거치대 옆에서 관을 들고 있다는 뜻이다. 남자의 손에 관 하나가 있고 탁자 위 거치대에는 네 개가 꽂혀 있다. (B) 라벨을 붙이지 않고, (C) 보안경을 쓰는 모습이 없으며, (D) 손에 든 관은 아직 거치대 칸 밖에 있다.",
+        "explain": "(A) ‘holding a tube next to a rack’은 거치대 옆에서 관을 들고 있다는 뜻이다. 남자의 손에 관 하나가 있고 탁자 위 거치대에는 네 개가 꽂혀 있다. (B) 라벨을 붙이지 않고, (C) 보안경을 쓰는 모습이 없으며, (D) 거치대는 탁자 위에 놓인 상태다.",
         "id": "m-p1-53-02",
         "test": 53,
         "image": "images/mock/m1-53-2-v2.webp"
@@ -81,7 +81,7 @@
           "choices": [
             "탁자에서 접시들이 치워지고 있다.",
             "의자들이 밖으로 옮겨지고 있다.",
-            "한 작업자가 탁자를 닦고 있다.",
+            "두 사람 사이의 탁자 위에 천이 놓여 있다.",
             "두 사람이 앞치마를 입는 중이다."
           ],
           "2": "두 사람 사이의 탁자 위에 천이 놓여 있다."
@@ -143,7 +143,7 @@
             "뚜껑이 들어 올려지고 있는 중이다.",
             "쓰레통 하나가 옆으로 누워 있다.",
             "작업자가 재활용품을 분류하고 있다.",
-            "재활용 쓰레통 세 개가 보도에 나란히 놓여 있다."
+            "뚜껑이 있는 통 세 개가 포장된 바닥에 줄지어 있다."
           ],
           "3": "뚜껑이 있는 통 세 개가 포장된 바닥에 줄지어 있다.",
           "1": "통 하나가 옆으로 누워 있다."
@@ -281,7 +281,7 @@
         "choices": [
           "Posters are printed in full color.",
           "Good catch, we'll reprint them.",
-          "The event is in June."
+          "Last year's event was held in June."
         ],
         "answer": 1,
         "ko": {
@@ -289,14 +289,14 @@
           "choices": [
             "포스터는 컬러로 인쇄됐어요.",
             "잘 봤네요, 다시 인쇄할게요.",
-            "행사는 6월이에요."
+            "지난해 행사는 6월에 열렸어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“The wrong date is printed on our event posters”에서 포스터에 행사 날짜가 틀렸다는 말에 발견해 준 데 감사하고 다시 인쇄하겠다고 답한다. 정답은 (B)다. (A) 인쇄 색상만 말하고, (C) 행사가 열리는 달만 말한다. 핵심 표현은 reprint(다시 인쇄하다)이다.",
+        "explain": "“The wrong date is printed on our event posters”에서 포스터에 행사 날짜가 틀렸다는 말에 발견해 준 데 감사하고 다시 인쇄하겠다고 답한다. 정답은 (B)다. (A) 인쇄 색상만 말하고, (C) 지난해 행사 시점을 말할 뿐 이번 행사 날짜를 바로잡지 않는다. 핵심 표현은 reprint(다시 인쇄하다)이다.",
         "test": 53,
         "id": "m-p2-53-04"
       },
@@ -3126,7 +3126,7 @@
         ],
         "scriptKo": [
           "고객 센터가 혼잡 시간의 기차역처럼 시끄러운가요?",
-          "콰이어트라인은 10명 이상 팀에 소음 제거 헤드셋을 좌석당 월 요금으로 공급합니다.",
+          "콰이어트라인은 10명 이상 팀에 소음 제거 헤드셋을 상담원 1인당 월 요금으로 공급합니다.",
           "모든 헤드셋은 발송 전에 꼼꼼히 소독하며, 여분의 이어 패드가 모든 상자에 함께 들어 있습니다.",
           "고객 지원 전화는 벨이 두 번 울리는 이내에 받으므로 고장 난 헤드셋 때문에 근무조 전체가 멈추지 않습니다.",
           "상담원이나 업무에 맞지 않으면 30일 안에 어떤 제품이든 반품할 수 있습니다.",
@@ -3268,7 +3268,7 @@
           },
           {
             "type": "detail",
-            "q": "Who buys most of the notebooks?",
+            "q": "Where are most of the notebooks sent?",
             "choices": [
               "Schools",
               "Offices",
@@ -3277,7 +3277,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "공책은 주로 누가 구매하는가?",
+              "q": "공책은 대부분 어디로 보내지는가?",
               "choices": [
                 "학교",
                 "사무실",
@@ -3285,7 +3285,7 @@
                 "기차역"
               ]
             },
-            "explain": "“most go to schools rather than offices”에서 하루에 만드는 약 11,000권의 공책은 대부분 학교에 공급된다. 정답은 (A)다. (B) 사무실보다 학교에 많이 보내고, (C) 호텔과, (D) 기차역은 주 구매처로 나오지 않는다. 핵심 표현은 notebooks go to schools(공책이 학교에 납품되다)이다."
+            "explain": "“most go to schools rather than offices”에서 하루에 만드는 약 11,000권의 공책은 대부분 학교에 공급된다. 정답은 (A)다. (B) 사무실보다 학교에 많이 보내고, (C) 호텔과, (D) 기차역은 배송처로 나오지 않는다. 핵심 표현은 notebooks go to schools(공책이 학교에 납품되다)이다."
           },
           {
             "type": "intention",
@@ -3402,7 +3402,7 @@
             "type": "detail",
             "q": "What will stay the same for customers?",
             "choices": [
-              "The location of the city office",
+              "The location of the call center",
               "The number of jobs",
               "The training schedule",
               "Phone numbers and opening hours"
@@ -3411,13 +3411,13 @@
             "ko": {
               "q": "고객에게 변하지 않는 것은 무엇인가?",
               "choices": [
-                "도심 사무실 위치",
+                "콜센터 위치",
                 "일자리 수",
                 "교육 일정",
                 "전화번호와 영업 시간"
               ]
             },
-            "explain": "“Customers will notice no change in phone numbers or opening hours”에서 고객은 콜센터가 옮겨 가도 기존 업무 전화번호와 운영시간을 계속 이용할 수 있다. 정답은 (D)다. (A) 고객에게 유지된다고 직접 밝힌 것은 번호와 시간이고, (B) 일자리는 약 200개가 이동하며, (C) 교육은 가을에 시작한다. 핵심 표현은 opening hours(영업시간)이다."
+            "explain": "“Customers will notice no change in phone numbers or opening hours”에서 고객은 콜센터가 옮겨 가도 기존 업무 전화번호와 운영시간을 계속 이용할 수 있다. 정답은 (D)다. (A) 콜센터는 도심에서 다른 도시로 옮기고, (B) 일자리는 약 200개가 이동하며, (C) 교육은 가을에 시작한다. 핵심 표현은 opening hours(영업시간)이다."
           }
         ]
       },
@@ -3831,7 +3831,7 @@
         ],
         "answer": 3,
         "ko": "새 정책은 노동조합과 이미 협의를 마친 직후에 발표됐다.",
-        "explain": "“after the union had already been consulted”에서 노조와 협의한 뒤 얼마 지나지 않아 정책을 발표했으므로 시간 부사 shortly가 맞다. 정답은 (D)다. (A) short는 짧다는 형용사이고, (B) shortness는 짧음이라는 명사이며, (C) shorten은 짧게 만든다는 동사다. 핵심 표현은 shortly after(…한 뒤 얼마 지나지 않아)이다."
+        "explain": "“after the union had already been consulted”에서 노조와 협의한 뒤 얼마 지나지 않아 정책을 발표했으므로 시간 부사 shortly가 맞다. 정답은 (D)다. (A) short는 ‘짧은’이라는 형용사나 ‘완전히 이어 가지 않고’라는 뜻의 부사로 쓰이지만 이 문장의 shortly after 자리에 맞지 않고, (B) shortness는 짧음이라는 명사이며, (C) shorten은 짧게 만든다는 동사다. 핵심 표현은 shortly after(…한 뒤 얼마 지나지 않아)이다."
       },
       {
         "id": "m-p5-53-09",
@@ -3959,7 +3959,7 @@
         ],
         "answer": 2,
         "ko": "건축가는 원래 외벽을 보존했다는 점에서 그 리모델링을 성공적이라고 평가했다.",
-        "explain": "“described the renovation as -------”에서 원래 건물 정면을 보존한 개수 작업을 성공적이라고 평가하는 형용사가 필요하다. 정답은 (C)다. (A) success는 명사로 이 뜻이라면 a success가 되며, (B) successfully는 부사이며, (D) successiveness는 연속성을 가리키는 명사다. 핵심 표현은 describe A as successful(A를 성공적으로 평가하다)이다."
+        "explain": "“described the renovation as -------”에서 원래 건물 정면을 보존한 개수 작업을 성공적이라고 평가하는 형용사가 필요하다. 정답은 (C)다. (A) success는 명사로 이 뜻이라면 a success가 되며, (B) successfully는 부사이며, (D) successiveness는 연속성을 가리키는 명사다. 핵심 표현은 describe A as successful(A를 성공적이라고 평가하다)이다."
       },
       {
         "id": "m-p5-53-17",
@@ -3990,8 +3990,8 @@
           "throughout"
         ],
         "answer": 3,
-        "ko": "근무 시간 내내 모든 출입문은 잠기지 않은 상태여야 한다.",
-        "explain": "“remain unlocked ------- working hours”에서 운영하는 시간 내내 비상구 문을 잠그지 말아야 한다는 규정이라 throughout을 쓴다. 정답은 (D)다. (A) among은 여럿의 가운데를 뜻하고, (B) as long as는 뒤에 절이 필요하며, (C) beside는 바로 옆이라는 장소다. 핵심 표현은 throughout working hours(근무시간 내내)이다."
+        "ko": "근무 시간 내내 모든 출구 문은 잠기지 않은 상태여야 한다.",
+        "explain": "“remain unlocked ------- working hours”에서 운영하는 시간 내내 출구 문을 잠그지 말아야 한다는 규정이라 throughout을 쓴다. 정답은 (D)다. (A) among은 여럿의 가운데를 뜻하고, (B) as long as는 뒤에 절이 필요하며, (C) beside는 바로 옆이라는 장소다. 핵심 표현은 throughout working hours(근무시간 내내)이다."
       },
       {
         "id": "m-p5-53-19",
@@ -4208,13 +4208,13 @@
           "Two cordless microphones were ordered for the March 16 town hall. Only one has arrived so far, and the second microphone is expected within a week. The meeting will be recorded, so both need to be working.",
           "Please check the remaining battery {1} in each microphone before the rehearsal on March 15. {2} a battery pack is low, replace it rather than relying on the spare cables.",
           "Last year's town hall used a single microphone. The sound technician {3} it without any problems. The new model has not been tested yet, so he will arrive early.",
-          "{4} Please return the cases to the storage room after the meeting."
+          "{4} He will connect both microphones to that mixer before the rehearsal. Please return the cases to the storage room after the meeting."
         ],
         "paragraphsKo": [
           "3월 16일 타운홀 미팅용으로 무선 마이크 두 개를 주문했습니다. 지금까지 하나만 도착했고, 나머지는 일주일 안에 올 예정입니다. 회의가 녹음되므로 두 개 모두 작동해야 합니다.",
           "3월 15일 리허설 전에 각 마이크의 배터리 {1}을 확인해 주십시오. 배터리 잔량이 {2} 예비 케이블에 의지하지 말고 팩을 교체하십시오.",
           "지난해 타운홀 미팅에서는 마이크가 한 개만 사용되었습니다. 음향 기사는 그 마이크를 문제없이 {3}. 새 모델은 아직 테스트되지 않았으므로 그가 일찍 도착할 예정입니다.",
-          "{4} 미팅이 끝나면 케이스를 보관실에 반납해 주십시오."
+          "{4} 기사는 리허설 전에 두 마이크를 그 믹서에 연결할 예정입니다. 미팅이 끝나면 케이스를 보관실에 반납해 주십시오."
         ],
         "questions": [
           {
@@ -4294,7 +4294,7 @@
                 "리허설은 오후 세 시에 시작됩니다."
               ]
             },
-            "explain": "“The new model has not been tested yet”에서 새 기기의 작동을 확인하기 위해 기사가 일찍 온다는 내용에 여분 팩과 믹서를 가져온다는 말을 이을 수 있다. 정답은 (C)다. (A) 장소가 바뀌지 않았고, (B) 녹음 전송 기한은 준비물 단락과 별개이며, (D) 리허설 시작 시각을 확정하지 않는다. 핵심 표현은 a spare battery pack(여분의 배터리 팩)이다.",
+            "explain": "“The new model has not been tested yet”에서 기사가 새 마이크를 일찍 점검하러 온다. 이어지는 that mixer는 빈칸에 나온 소형 믹서를 가리킨다. 정답은 (C)다. (A) 장소가 바뀌지 않았고, (B) 녹음 전송 기한은 준비물 단락과 별개이며, (D) 리허설 시작 시각을 확정하지 않는다. 핵심 표현은 a spare battery pack(여분의 배터리 팩)이다.",
             "answer": 2
           }
         ]
@@ -4317,7 +4317,7 @@
           "Managers say the new schedule has also reduced the number of {4} items."
         ],
         "paragraphsKo": [
-          "{1} 아드웰 호텔은 도내 여섯 개 숙박 시설에서 사용한 리넨을 매일 아침 수거한다. 과거에는 트럭이 오전 6시에 도착했고, 그때는 투숙객이 아직 자고 있는 경우가 많았다. 새 일정은 오전 9시부터 시작된다.",
+          "{1} 아드웰 호텔은 시내 여섯 개 숙박 시설에서 사용한 리넨을 매일 아침 수거한다. 과거에는 트럭이 오전 6시에 도착했고, 그때는 투숙객이 아직 자고 있는 경우가 많았다. 새 일정은 오전 9시부터 시작된다.",
           "객실 요원은 이제 새벽에 복도에 리넨 더미를 쌓아 둘 필요가 없다. 오전 객실 정리를 먼저 마치고 리넨을 잠긴 보관함에 둘 수 있다. {2} 이른 아침 소음도 사라졌다.",
           "세탁 업체는 몇 달 전부터 수거 시간을 늦추는 방안을 논의해 왔다. 투숙객 여러 명이 창밖의 트럭 소음을 불평한 뒤 논의가 시작되었다. 업체는 승인되기 전 거의 1년 동안 그 변경을 {3}.",
           "관리자들은 새 일정으로 {4} 물건의 수가 줄었다고 말한다."
@@ -4350,17 +4350,17 @@
               "For example",
               "Nevertheless",
               "As a result",
-              "At the same time"
+              "Before that"
             ],
             "ko": {
               "choices": [
                 "예를 들어",
                 "그럼에도 불구하고",
                 "결과적으로",
-                "동시에"
+                "그 전에"
               ]
             },
-            "explain": "“the early-morning noise has disappeared”에서 차량이 늦게 오고 새벽에 복도에서 린넨을 모으지 않게 된 결과로 소음이 사라졌다. 정답은 (C)다. (A) For example은 예를 들고, (B) Nevertheless는 역접이며, (D) At the same time은 앞선 변경의 결과를 직접 나타내지 않는다. 핵심 표현은 as a result(그 결과)이다.",
+            "explain": "“the early-morning noise has disappeared”에서 차량이 늦게 오고 새벽에 복도에서 린넨을 모으지 않게 된 결과로 소음이 사라졌다. 정답은 (C)다. (A) For example은 예를 들고, (B) Nevertheless는 역접이며, (D) Before that은 소음이 근무 일정이 바뀌기 전에 사라졌다는 뜻이 된다. 핵심 표현은 as a result(그 결과)이다.",
             "answer": 2
           },
           {
@@ -4532,13 +4532,13 @@
           "The annex doors were rekeyed over the holidays. Each floor now has a separate key, and the old ones no longer work. {1} Coordinators should collect two copies from the property office by January 20.",
           "A signed key register is kept at the front desk. {2} a key is lost, the coordinator must report it on the same day so that the lock can be changed.",
           "The rekeying took place in December. Staff have been using new keys since then. The front desk {3} the register continuously since that month, so please check the name next to your entry in the register before signing.",
-          "{4} The property office will charge a fee for additional copies."
+          "{4} These returned keys can then be issued to the next team. The property office will charge a fee for additional copies."
         ],
         "paragraphsKo": [
-          "별관 문은 휴가 기간 동안 키가 교체되었습니다. 이제 층마다 별도의 열쇠가 있고, 기존 열쇠는 더 이상 작동하지 않습니다. {1} 코디네이터는 1월 20일까지 자산관리실에서 사본 두 개를 가져가야 합니다.",
+          "별관 문은 휴가 기간 동안 키가 교체되었습니다. 이제 층마다 별도의 열쇠가 있고, 기존 열쇠는 더 이상 작동하지 않습니다. {1} 코디네이터는 1월 20일까지 자산관리실에서 새 열쇠 두 개를 가져가야 합니다.",
           "서명이 있는 열쇠 대장이 안내 데스크에 보관됩니다. 열쇠를 {2} 자물쇠를 교체할 수 있도록 코디네이터가 그날 바로 신고해야 합니다.",
           "12월에 열쇠를 교체한 뒤 직원들은 새 열쇠를 사용하고 있습니다. 안내 데스크에서는 그달부터 대장을 계속 {3}. 서명하기 전에 열쇠 대장의 본인 항목 옆에 적힌 이름을 확인해 주십시오.",
-          "{4} 추가 사본은 자산관리실에서 비용을 청구합니다."
+          "{4} 반납받은 열쇠는 다음 팀에 지급할 수 있습니다. 추가 열쇠는 자산관리실에서 비용을 청구합니다."
         ],
         "questions": [
           {
@@ -4614,11 +4614,11 @@
               "choices": [
                 "여분 열쇠를 청소 업체에 전달해 주십시오.",
                 "대장을 밤새 책상에 두어 주십시오.",
-                "팀이 별관 사용을 중단하면 사본 두 개를 반납해 주십시오.",
+                "팀이 별관 사용을 중단하면 지급받은 열쇠 두 개를 반납해 주십시오.",
                 "본관용 새 자물쇠를 주문해 주십시오."
               ]
             },
-            "explain": "“The property office will charge a fee for additional copies”에서 별관 사용을 그만두면 지급받은 두 열쇠를 반납하도록 한 뒤 추가 열쇠의 비용을 설명할 수 있다. 정답은 (C)다. (A) 청소 업체에 넘기지 않고, (B) 대장은 접수대 관리 물품이며, (D) 본관의 새 자물쇠를 주문한다는 내용이 아니다. 핵심 표현은 return both copies(두 개 모두 반납하다)이다.",
+            "explain": "“The property office will charge a fee for additional copies”에서 별관 사용을 그만두면 지급받은 두 열쇠를 반납해야 다음 팀에 건넬 수 있다. 바로 다음 문장의 these returned keys가 빈칸의 반납 지시를 이어 받는다. 정답은 (C)다. (A) 청소 업체에 넘기지 않고, (B) 대장은 접수대 관리 물품이며, (D) 본관의 새 자물쇠를 주문한다는 내용이 아니다. 핵심 표현은 return both copies(두 개 모두 반납하다)이다.",
             "answer": 2
           }
         ]
@@ -4816,7 +4816,7 @@
             "title": "A dispenser that cuts tape as you pull",
             "heading": [],
             "body": [
-              "Wrapping stations waste time when a roll of tape has to be cut with scissors or a knife. The Palta T-5 dispenser holds a standard roll and cuts the strip against a fixed edge as you draw it out, so both hands stay free to hold the box.",
+              "Wrapping stations waste time when a roll of tape has to be cut with scissors or a knife. The Palta T-5 dispenser holds a standard roll and cuts the strip against a fixed edge as you draw it out, so you can hold the box with one hand while pulling tape with the other.",
               "The weighted base keeps the unit steady on a packing bench, and a removable guard covers the cutting edge when the dispenser is moved between stations. It handles tape up to five centimeters wide and needs neither batteries nor a power outlet.",
               "Palta Supply offers a trial to packing teams that send a short note describing their busiest hour of the day."
             ]
@@ -4827,7 +4827,7 @@
             "title": "당기면 테이프가 잘리는 디스펜서",
             "heading": [],
             "body": [
-              "포장대에서 테이프를 가위나 칼로 잘라야 하면 시간이 낭비됩니다. 팔타 T-5 디스펜서는 규격 롤을 장착하고, 테이프를 잡아당길 때 고정된 날에 닿아 잘리므로 상자를 잡은 두 손을 그대로 쓸 수 있습니다.",
+              "포장대에서 테이프를 가위나 칼로 잘라야 하면 시간이 낭비됩니다. 팔타 T-5 디스펜서는 규격 롤을 장착하고, 테이프를 잡아당길 때 고정된 날에 닿아 잘리므로 한 손으로 상자를 잡은 채 다른 손으로 테이프를 당길 수 있습니다.",
               "무게가 있는 받침대 덕분에 포장대 위에서 흔들리지 않고, 이동할 때는 분리 가능한 덮개가 날을 감싸 줍니다. 폭 5센티미터까지의 테이프를 사용할 수 있으며 배터리나 전원이 필요 없습니다.",
               "팔타 서플라이가 하루 중 가장 바쁜 시간대를 간단히 적어 보내는 포장팀에 시험 사용 기회를 제공합니다."
             ]
@@ -6130,7 +6130,7 @@
                 "500달러"
               ]
             },
-            "explain": "“I have attached the repair invoice for $2,400”에서 프린터가 교체가 아니라 수리를 마쳤으므로 규정대로 실제 수리 청구액인 2,400달러를 지급한다. 정답은 (B)다. (A) 20,000달러는 보상 상한이고, (C) 1,000달러는 방문 없이 처리하는 기준이며, (D) 500달러는 청구 접수 기준이다. 핵심 표현은 repair invoice(수리비 청구서)이다.",
+            "explain": "“I have attached the repair invoice for $2,400”에서 프린터가 교체가 아니라 수리를 마쳤으므로 규정대로 실제 수리 청구액인 2,400달러를 지급한다. 정답은 (B)다. (A) 20,000달러는 보상 상한이고, (C) 1,000달러 미만은 방문 없이 지급하며, (D) 500달러 미만은 처리하지 않는다. 핵심 표현은 repair invoice(수리비 청구서)이다.",
             "crossRef": true
           },
           {
@@ -6692,7 +6692,7 @@
             "q": "What does a Basic fare include?",
             "choices": [
               "Two cabin bags and two checked bags",
-              "One cabin bag and one checked bag",
+              "One cabin bag up to 8 kilograms and up to two 20-kilogram checked bags",
               "Two checked bags up to 32 kilograms",
               "A separate equipment allowance"
             ],
@@ -6701,12 +6701,12 @@
               "q": "베이직 운임에는 무엇이 포함되는가?",
               "choices": [
                 "기내 2개와 위탁 2개",
-                "기내 1개와 위탁 1개",
+                "8킬로그램 이하 기내 가방 한 개와 개당 20킬로그램 이하 위탁 가방 최대 두 개",
                 "32킬로그램 이하 위탁 2개",
                 "별도의 장비 수하물"
               ]
             },
-            "explain": "“one cabin bag up to 8 kilograms and one checked bag up to 20 kilograms”에서 베이직 운임 기본 구성은 기내 가방 하나와 위탁 가방 하나이고 일정 조건에서 두 번째 위탁품도 실을 수 있다. 정답은 (B)다. (A) 기내 가방 두 개를 허용하지 않고, (C) 32킬로그램 기준은 비즈니스이며, (D) 장비 전용 허용량은 없다. 핵심 표현은 Basic fare(기본 운임)이다."
+            "explain": "“one cabin bag up to 8 kilograms and one checked bag up to 20 kilograms”에서 베이직에는 8킬로그램 이하 기내 가방 하나와 20킬로그램 이하 위탁 가방 하나가 포함되고, 같은 무게 한도의 위탁 가방을 개수 추가 요금 없이 하나 더 맡길 수 있다. 정답은 (B)다. (A) 기내 가방 두 개를 허용하지 않고, (C) 32킬로그램 기준은 비즈니스이며, (D) 장비 전용 허용량은 없다. 핵심 표현은 Basic fare(기본 운임)이다."
           },
           {
             "type": "inference",
@@ -6953,8 +6953,8 @@
               "애스터 디자인 클라우드 — 요금제"
             ],
             "body": [
-              "애스터 디자인 클라우드는 세 가지 구독 요금제를 제공합니다. 솔로는 좌석 1개에 월 30달러입니다. 팀은 최대 6개 좌석에 월 108달러입니다. 스튜디오는 최대 20개 좌석에 월 240달러입니다. 모든 요금제는 프로젝트 수량 제한이 없고 공용 자산 라이브러리를 이용할 수 있습니다.",
-              "12개월을 미리 결제하면 2개월이 무료이므로 연간 가격은 월 가격의 10배입니다. 월별 청구서는 매월 1일에 보냅니다. 요금제 변경은 현재 기간 중이 아니라 다음 갱신일부터 적용됩니다. 각 요금제의 최대 좌석 수는 넘길 수 없습니다. 기간 중에 추가하는 좌석은 남은 개월 수만큼 좌석당 18달러입니다. 변경할 요금제가 확정되면 새 기간이 시작되기 전에 갱신 청구서를 보내며, 받은 뒤 14일 안에 지불해야 합니다.",
+              "애스터 디자인 클라우드는 세 가지 구독 요금제를 제공합니다. 솔로는 사용권 1개에 월 30달러입니다. 팀은 사용권 최대 6개에 월 108달러입니다. 스튜디오는 사용권 최대 20개에 월 240달러입니다. 모든 요금제는 프로젝트 수량 제한이 없고 공용 자산 라이브러리를 이용할 수 있습니다.",
+              "12개월을 미리 결제하면 2개월이 무료이므로 연간 가격은 월 가격의 10배입니다. 월별 청구서는 매월 1일에 보냅니다. 요금제 변경은 현재 기간 중이 아니라 다음 갱신일부터 적용됩니다. 각 요금제의 최대 사용권 수는 넘길 수 없습니다. 기간 중에 사용권을 추가하면 남은 기간에 사용권 하나당 월 18달러가 청구됩니다. 변경할 요금제가 확정되면 새 기간이 시작되기 전에 갱신 청구서를 보내며, 받은 뒤 14일 안에 지불해야 합니다.",
               "계정 소유자는 결제 담당자를 지정할 수 있고 그 사람에게 청구서 사본이 발송됩니다. 지원은 평일에 제공하며 요금제 변경 요청은 계정 페이지에서 해야 합니다. 해지된 계정은 기간 종료 후 30일 동안 파일에 접근할 수 있습니다. 계정 소유자는 지난 18개월의 청구서를 내려받을 수 있고, 지원팀은 삭제된 프로젝트를 7일 안에 복구해 줍니다."
             ]
           },
@@ -6975,7 +6975,7 @@
                 "팀"
               ],
               [
-                "좌석",
+                "사용권",
                 "5개"
               ],
               [
@@ -6996,7 +6996,7 @@
               ]
             ],
             "body": [
-              "이 영수증은 현재 기간만 확인한다. 현재 기간은 작년 11월 1일에 시작해 10월 31일에 끝난다. 기간 중에 추가된 좌석은 없다. 계정 소유자가 결제 담당자로 등록되어 있고 다른 담당자는 지정되지 않았다. 갱신일 전에 요청한 요금제 변경은 다음 청구서에 반영된다."
+              "이 영수증은 현재 기간만 확인한다. 현재 기간은 작년 11월 1일에 시작해 10월 31일에 끝난다. 기간 중에 추가된 사용권은 없다. 계정 소유자가 결제 담당자로 등록되어 있고 다른 담당자는 지정되지 않았다. 갱신일 전에 요청한 요금제 변경은 다음 청구서에 반영된다."
             ]
           },
           {
@@ -7009,7 +7009,7 @@
             ],
             "body": [
               "안녕하세요.",
-              "10월 20일에 디자이너 3명이 합류해 필요한 좌석 수가 8개가 됩니다. 재무팀은 월별 결제보다 연간 결제를 유지하기를 원하며, 다음 청구서가 회계연도 종료 전에 승인될 수 있도록 이번 달에 오기를 바랍니다.",
+              "10월 20일에 디자이너 3명이 합류해 필요한 사용권 수가 8개가 됩니다. 재무팀은 월별 결제보다 연간 결제를 유지하기를 원하며, 다음 청구서가 회계연도 종료 전에 승인될 수 있도록 이번 달에 오기를 바랍니다.",
               "갱신일 전에 변경을 처리하고 금액을 확인해 주십시오. 다음 주 일부 기간에 자리가 없으므로 답변은 운영 담당자에게도 보내 주시기 바랍니다. 계정 소유자는 그 기간에 승인할 수 없습니다. 계정 페이지에서 확인해 보니 이번 기간에는 아직 변경이 없습니다. 운영 담당자가 10월에 공급업체 계정을 맡고 있습니다.",
               "감사합니다.",
               "레이 카바나"
@@ -7030,13 +7030,13 @@
             "ko": {
               "q": "스튜디오 요금제에 포함된 것은 무엇인가?",
               "choices": [
-                "월 108달러에 최대 6개 좌석",
-                "월 30달러에 좌석 1개",
+                "월 108달러에 사용권 최대 6개",
+                "월 30달러에 사용권 1개",
                 "14일 결제 기한뿐",
                 "무제한 프로젝트와 자산 라이브러리"
               ]
             },
-            "explain": "“unlimited projects and access to the shared asset library”에서 스튜디오를 포함한 모든 상품에는 프로젝트 무제한과 공유 자료 라이브러리 이용이 들어 있다. 정답은 (D)다. (A) 6석과 월 108달러는 팀이고, (B) 1석과 월 30달러는 솔로이며, (C) 14일은 갱신 요금 결제 기한이다. 핵심 표현은 shared asset library(공유 자료 라이브러리)이다."
+            "explain": "“unlimited projects and access to the shared asset library”에서 스튜디오를 포함한 모든 상품에는 프로젝트 무제한과 공유 자료 라이브러리 이용이 들어 있다. 정답은 (D)다. (A) 사용권 6개와 월 108달러는 팀이고, (B) 사용권 1개와 월 30달러는 솔로이며, (C) 14일은 갱신 요금 결제 기한이다. 핵심 표현은 shared asset library(공유 자료 라이브러리)이다."
           },
           {
             "type": "inference",
@@ -7054,10 +7054,10 @@
                 "솔로",
                 "팀",
                 "스튜디오",
-                "좌석 2개를 추가한 팀"
+                "사용권 2개를 추가한 팀"
               ]
             },
-            "explain": "“will bring the number of seats we need to eight”에서 기존 5석에 세 사람이 합류해서 8석 이상이 필요하므로 최대 20석인 스튜디오에 가입해야 한다. 정답은 (C)다. (A) 솔로는 한 자리이고, (B) 팀은 최대 6석이며, (D) 추가 비용을 내도 각 상품의 최대 인원을 넘을 수 없다. 핵심 표현은 seat limit(이용자 자리 수의 한도)이다.",
+            "explain": "“will bring the number of seats we need to eight”에서 기존 사용권 5개에 세 사람이 합류해서 총 8개가 필요하므로 최대 20개를 제공하는 스튜디오에 가입해야 한다. 정답은 (C)다. (A) 솔로는 사용권 1개이고, (B) 팀은 최대 6개이며, (D) 추가 비용을 내도 각 상품의 최대 인원을 넘을 수 없다. 핵심 표현은 seat limit(사용권 수의 한도)이다.",
             "crossRef": true
           },
           {
@@ -7075,11 +7075,11 @@
               "choices": [
                 "연간 지불 금액",
                 "갱신일",
-                "좌석 수",
+                "사용권 수",
                 "스튜디오 요금제 가격"
               ]
             },
-            "explain": "“Current-term payment receipt”에서 영수증은 기존 팀 상품의 결제를 확인하므로 별개의 상품인 스튜디오 가격은 나타내지 않는다. 정답은 (D)다. (A) 연간 납부액은 1,080달러이고, (B) 11월 1일 갱신과, (C) 현재 좌석 다섯 개도 적혀 있다. 핵심 표현은 payment receipt(결제 영수증)이다."
+            "explain": "“Current-term payment receipt”에서 영수증은 기존 팀 상품의 결제를 확인하므로 별개의 상품인 스튜디오 가격은 나타내지 않는다. 정답은 (D)다. (A) 연간 납부액은 1,080달러이고, (B) 11월 1일 갱신과, (C) 현재 사용권 다섯 개도 적혀 있다. 핵심 표현은 payment receipt(결제 영수증)이다."
           },
           {
             "type": "inference",
@@ -7100,7 +7100,7 @@
                 "18달러"
               ]
             },
-            "explain": "“the annual price is ten times the monthly price”에서 승인받아 스튜디오로 바꾸고 1년치를 미리 내면 월 요금 240달러의 열 배인 2,400달러가 된다. 정답은 (B)다. (A) 1,080달러는 현재 팀 연 요금이고, (C) 30달러는 솔로 월 요금이며, (D) 18달러는 기간 중 좌석 한 개를 추가할 때의 월 요금이다. 핵심 표현은 pay annually(연 단위로 결제하다)이다.",
+            "explain": "“the annual price is ten times the monthly price”에서 승인받아 스튜디오로 바꾸고 1년치를 미리 내면 월 요금 240달러의 열 배인 2,400달러가 된다. 정답은 (B)다. (A) 1,080달러는 현재 팀 연 요금이고, (C) 30달러는 솔로 월 요금이며, (D) 18달러는 기간 중 사용권 한 개를 추가할 때의 월 요금이다. 핵심 표현은 pay annually(연 단위로 결제하다)이다.",
             "crossRef": true
           },
           {
