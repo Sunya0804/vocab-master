@@ -7,6 +7,7 @@
 | 47 | 200 | 13 | 19 | 2 |
 | 48 | 200 | 20 | 18 | 3 |
 | 49 | 200 | 13 | 18 | 5 |
+| 50 | 200 | 14 | 14 | 5 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -196,3 +197,36 @@
 | m-p7-49-13 4번 | critical | 난방로 공사를 할 예정이라는 사실만으로 환급되지 않는다. 권장 사항에 포함되고 6개월 안에 끝내고 영수증을 내야 하며 지문에 출장비 적용 여부도 확정할 주소가 없다. | 신청서에 ‘The house is in Valecrest.’를 추가하고 질문을 ‘What will the net assessment fee be if the report recommends the furnace work, Ms. Quinlan completes it in July, and she submits the receipts?’로 바꾼다. |
 | m-p7-49-14 3번 | high | 정비 기록의 ‘Work carried out’ 칸에는 S-07 제어 장치 교체가 완료된 것처럼 나온다. 기록 본문과 6월 시험 공지는 부품을 주문했고 교체 중이라고 한다. | S-07의 작업 칸을 ‘Control unit ordered; replacement pending’과 ‘제어 장치 주문, 교체 예정’으로 쓰고 질문은 ‘Where is the siren that will remain silent during the June test located?’로 좁힌다. |
 | m-p7-49-15 3번 | high | 한국어 질문이 ‘한 달 동안’ 쓸 최저가 상품을 묻지만 가족권은 최소 3개월을 구매해야 한다. 영어는 월간 비용 비교를 뜻한다. | ‘Which unlimited option has the lowest monthly rate for the whole family, assuming they sign up for at least three months?’와 ‘최소 3개월 가입한다고 할 때 가족 모두의 무제한 수영 월 요금이 가장 낮은 상품은 무엇인가?’로 바꾼다. |
+| 50회 Part 1 사진 | medium | 6장이 모두 회색 3D 렌더여서 사람의 손이 가리거나 물체가 실제 물건으로 식별되기 어렵다. | 손과 봉투, 키보드, 과일, 액자, 의자, 축구공이 각각 식별되는 사진으로 교체한다. |
+| m-p1-50-01 | critical | 화면 A의 종이 봉투와 집게를 식별할 수 없다. 사람이 손을 대는 쪽에는 빵처럼 생긴 물체들과 손잡이 모양이 있는 사각 용기가 보인다. | 종이 봉투를 한 손으로 벌리고 집게로 빵을 넣는 장면을 찍는다. alt에는 사진에 보이는 봉투와 집게의 위치를 쓴다. |
+| m-p1-50-02 | critical | 헤드셋과 모니터는 보이지만 손이 가려져 키보드를 치는지 확인되지 않는다. alt·해설의 의자, 머그잔은 보이지 않는다. | 헤드셋을 쓰고 키보드의 키에 양손을 올린 모습을 옆에서 보여 준다. 연출을 유지한다면 C를 ‘A woman wearing a headset is looking at a computer monitor.’로 바꾸고 alt를 보이는 물체에 맞춰 고친다. |
+| m-p1-50-03 | critical | 사과의 형태가 뚜렷하지 않고 남자가 무엇을 떼어내는지 알 수 없다. alt·해설의 사다리가 없고, 바닥의 낮은 쟁반에는 물체가 있다. | 가지에 달린 사과와 이를 쥔 손, 사다리가 함께 보이는 사진으로 교체하고 alt를 ‘남자가 사다리 위에서 가지에 달린 사과를 따고 있다’로 맞춘다. |
+| m-p1-50-05 | high | 화면 C의 의자는 확인되지만 이미지에 남녀, 긴 탁자, 접시가 없다. alt와 해설이 두 사람이 탁자를 나른다고 한다. | alt와 해설을 ‘벽 가까이에 의자 네 개가 한 줄로 놓여 있다. 탁자와 인물은 보이지 않는다’로 고친다. |
+| m-p1-50-06 | high | alt는 그물 자루가 두 개이고 옆에 선반이 있다고 하나 사진에는 공이 든 바닥 자루 한 개, 서랍장, 격자가 보인다. | alt를 ‘공 여러 개가 든 그물 자루 하나가 격자 앞 바닥에 놓여 있다’로 바꾼다. |
+| m-p2-50-10 | critical | 교육 장소를 묻는 질문에 B의 신규 봉사자 편의에 맞추자는 답과 A의 현장이 청소 중이라는 간접적인 온라인 교육 제안이 모두 자연스럽다. | A를 ‘The cleaning supplies arrived yesterday.’와 ‘청소용품은 어제 도착했어요’로 고친다. |
+| m-p3-50-03 3번 | critical | 화면 D에 해당하는 전화를 여자가 자신이 하겠다고 하지 않는다. 여자가 주문서를 수정하겠다는 남자에게 ‘And call the three members …’라고 지시한다. | 질문을 ‘Who does the woman ask the man to call?’과 ‘여자는 남자에게 누구에게 전화하라고 하는가?’로 바꾸고 보기를 ‘The supplier’, ‘The delivery driver’, ‘The co-op manager’, ‘The three waiting members’로 통일한다. |
+| m-p3-50-04 2번 | medium | 대본의 ‘the code is locked’는 접근 코드 자체가 잠긴다는 뜻으로 어색하다. 뒤에서는 관리자가 코드를 알고 있다고 한다. | ‘I can, but the controller is locked and I don’t have the access code.’와 ‘설정은 할 수 있지만 제어기가 잠겨 있고 저는 접근 코드를 몰라요’로 고친다. |
+| m-p3-50-06 1번 | high | ‘were taken with the wrong depth’는 채취 깊이를 나타내는 영어 전치사 결합이 어긋난다. | ‘but twelve were taken from the wrong depth’로 고친다. |
+| m-p3-50-09 2번 | high | 남자는 전화 불통이 부족액의 원인일 가능성을 제기한다. 질문과 해설은 그것이 확정된 원인이라고 한다. | ‘According to the man, what probably contributed to the shortfall?’와 ‘남자는 무엇이 모금 부족액에 영향을 주었을 가능성이 크다고 보는가?’로 고친다. |
+| m-p3-50-11 3번 | high | 대본은 전지 수업에 세 자리가 남았다고 하면서 같은 수업의 대기자 세 명에게 새 수업을 안내하라고 한다. 대기자를 받지 않고 여유 좌석이 있는 이유가 없다. | 대기자 메일 전 ‘The three people on the waiting list can only come in the afternoon.’과 ‘대기 명단의 세 명은 오후에만 올 수 있어요’를 추가한다. |
+| m-p3-50-12 1번 | high | 표에 8시 30분 출발인 2번 밴이 있다. 대본은 9시 출발 트럭을 7시 30분에 쓸 수 있다는 이유로 선택하지만 더 늦게 출발하는 두 차량 중 왜 2번 밴은 쓸 수 없는지 설명하지 않는다. | ‘Van 2 is being serviced until 8:30; it won’t be available at 7:30.’와 ‘2번 밴은 8시 30분까지 정비 중이어서 7시 30분에는 쓸 수 없어요’를 넣는다. |
+| m-p3-50-13 2번 | critical | 필드스톤은 표에서 둘째 줄이지만 80명 기준으로는 가장 비싸다. 대본의 ‘middle bid includes staff’가 어느 입찰인지 확정할 수 없어 필드스톤에 인력비가 붙는지 불명확하다. | ‘Fieldstone’s service fee includes staff; the other two firms charge extra.’라고 대본에 쓰고, 표에 ‘Staff included’ 열을 추가해 Fieldstone에는 ‘Yes’를 표시한다. |
+| m-p4-50-04 2번 | medium | 남성 화자의 대사인데 질문에서 ‘when she says’를 쓴다. | ‘What does the speaker mean by “visitor satisfaction rather than income”?’로 고친다. |
+| m-p4-50-05 3번 | medium | ‘What … need confirmed’에 확인할 대상을 나타내는 명사구는 A뿐이다. 나머지는 행동을 지시하는 동사구여서 대본 없이 A를 고를 수 있다. | B·C·D를 ‘The number of spare spades’, ‘The condition of the eastern ditch’, ‘The time of the refreshment break’와 대응하는 한국어 명사구로 바꾼다. |
+| m-p4-50-08 2번 | high | 15,000달러 상한을 말한 다음 18,000달러 신청의 대안으로 외부 재원 증명만 제시한다. 외부 재원이 있어도 같은 신청액은 상한을 넘는다. | ‘Please revise the request to $15,000 or less. If your project still costs $18,000, show how you will fund the difference.’와 대응 번역으로 고친다. |
+| m-p4-50-10 2번 | critical | 180명에게 30분 안에 서빙해야 한다는 조건이 있지만 표는 직원 수만 제시한다. 화면 C가 시간 조건을 충족하는지 판단할 수 없고 해설도 그 조건을 누락한다. | 표에 ‘Time to serve 180 guests’를 넣고 Greenvale에 ‘28 minutes’로 표기한다. 기존 ‘Price per head’를 ‘Price per head incl. staff’로 명시한다. |
+| m-p5-50-01 | critical | 화면 C ‘imposed a ban’과 화면 A ‘opposed a ban’ 모두 시가 어떤 금지 정책에 취할 수 있는 자연스러운 조치다. 시행되었다는 단서가 없다. | A를 ‘opposed to’로 바꾸고 ‘has opposed to a ban’ 구조로는 성립하지 않는다고 설명한다. |
+| m-p5-50-18 | high | 해설은 강조 재귀대명사 ‘herself’가 동사 뒤에 와야 한다고 하지만 빈칸은 ‘inspected’ 앞이다. | ‘이 문장에서는 주어 The director를 강조하는 herself가 주어 바로 뒤, 동사 inspected 앞에 온다’로 바꾼다. |
+| m-p5-50-20 | high | ‘freely available’은 제약 없이 쉽게 구할 수 있다는 뜻이며 무료라는 가격을 반드시 뜻하지 않는다. 한국어는 무료라고 단정한다. | 번역을 ‘탐방로 지도는 입구 안내소에서 누구나 쉽게 구할 수 있다’로 고친다. |
+| m-p6-50-02 1번 | critical | 유료 수업이 꾸준한 관객 또는 수강층을 찾았다는 ‘found a steady audience’도 뒤의 매진 사실로 뒷받침된다. | 화면 A ‘audience’를 ‘audiences’로 바꾸고 ‘a steady’가 붙어 단수 명사가 필요하다고 설명한다. |
+| m-p6-50-02 3번 | critical | ‘Since the classes began, the shop trained three volunteers …’도 수업 개설 이후 완료한 교육을 나타낼 수 있다. | 화면 B ‘trained’를 ‘has been trained’로 바꾸고 ‘the shop’이 자원봉사자를 교육하는 주어로 쓰였다고 설명한다. |
+| m-p6-50-03 2번 | critical | ‘Since May we phased the old wooden crates out of use’도 5월 이후의 단계적 폐지를 서술하는 문장으로 성립한다. | C를 ‘has phased’로 바꾸고 ‘we’에는 ‘have phased’가 호응한다고 설명한다. |
+| m-p6-50-03 4번 | high | 지문 첫 문단의 새 도착 예정 시각은 오전 6시 20분이다. 정답 B가 ‘the six o’clock slot’ 때문에 문제가 생기면 알려 달라고 해 앞서 조정한 시간과 어긋난다. | B를 ‘If the revised arrival time of about 6:20 A.M. is inconvenient, let me know and we can deliver at 7 A.M.’으로, 한국어도 ‘변경된 오전 6시 20분’으로 맞춘다. |
+| m-p6-50-04 2번 | critical | 화면 A ‘The forecast suggested dry weather’와 D ‘The forecast suggests dry weather’는 확인한 시점이나 현재 예보 중 무엇을 말하는지에 따라 둘 다 가능하다. | A를 ‘suggesting’으로 바꾸고 D 해설에 ‘단수 주어 The forecast의 현재 서술어는 suggests’라고 쓴다. |
+| m-p7-50-05 3번 | high | 정답 B는 늦은 보고서를 낸 단체가 다음 차수에서 제외된다고만 한다. 원문은 보고서를 받을 때까지 제외한다고 한정한다. | B를 ‘They cannot be considered for the next round until the report is received.’와 ‘보고서를 접수할 때까지 다음 차수 심사에 오를 수 없다’로 고친다. |
+| m-p7-50-10 1번 | high | 해설의 ‘토요일은 매달 첫 운영일’은 지문 어디에도 없다. | ‘첫 문단에 공구 대여 기간은 최대 일주일이라고 나온다’로 끝낸다. |
+| m-p7-50-11 1번 | medium | ‘What does the article mainly describe?’에 모든 보기가 목적을 나타내는 ‘To …’로 되어 있다. | 질문을 ‘What is the main purpose of the article?’와 ‘이 기사의 주된 목적은 무엇인가?’로 고친다. |
+| m-p7-50-11 4번 | high | 이메일에서 농산물 물량이 확보되는 날은 화요일, 창고로 실제 배송을 제안한 날은 수요일이다. 해설은 매주 화요일 배송한다고 읽힌다. | ‘매주 화요일 확보되는 팔레트 세 개를 수요일 오전에 정기 배송하자고 제안했다’로 고친다. |
+| m-p7-50-14 4번 | critical | 자체평가 78점은 공식 심사 점수가 아니다. 방문을 제안한 이메일은 심사위원에게 전달되었다고만 한다. 정답 C의 ‘because its score is above the threshold’를 입증하는 자료가 없다. | 이메일에 ‘The two reviewers gave your application a final score of 76, so it qualifies for a site visit.’와 대응 번역을 추가하고 해설에 공식 점수 76을 쓴다. |
+| m-p7-50-15 1번 | high | ‘lantern-making workshop’이 예약 양식과 A 번역에서 ‘초등 만들기 워크숍’으로 잘못 표시된다. | 예약 양식을 ‘등불 만들기 워크숍을 연 뒤 함께 식사하려 합니다’, A를 ‘등불 만들기 워크숍을 광고하기 위해’로 바꾼다. |
+| m-p7-50-15 3번 | critical | 채팅에서 30분 추가 이용을 허용하지만 요금 여부가 불명확하고, 할인 규칙은 개인 주민 대상이어서 단체 할인 적용 여부도 명확하지 않다. 따라서 162달러를 유일하게 확정할 수 없다. | 접수 직원에게 ‘The extra half hour is free, and your association qualifies for the 10 percent resident discount.’를 말하게 하고, 질문을 ‘How much will the association pay in hire charges, excluding the refundable deposit?’로 고친다. |
