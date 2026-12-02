@@ -6,6 +6,8 @@
 
 | 2 | 200 | 0 | 7 | 2 |
 
+| 3 | 200 | 2 | 9 | 2 |
+
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
 | m-p2-1-03 | high | 질문은 `refunded purchases` 전체를 묻지만 정답 A의 `returned orders`는 물건을 반품한 주문만 가리킨다. | A를 `That's right. We don't earn any commission on refunded orders.`로, 번역을 `맞아요. 환불된 주문에는 수수료가 발생하지 않아요.`로 바꾼다. |
@@ -29,3 +31,16 @@
 | m-p7-2-03 1번 | high | 해설은 기술 설명이 `승인되었다`고 단정한다. 이메일은 기술팀의 `review`가 끝났다고만 밝힌다. | 해설을 `첫 문단은 출원 준비를 위해 이름 철자와 주소를 확인해 달라고 한다. 기술팀의 설명 검토는 끝났으며 이메일은 설계 수정을 요청하지 않는다.`로 고친다. |
 | m-p7-2-03 2번 | high | 해설에 `전원 회신 후 제출` 조건이 적혀 있지만 이메일은 회신 요청 기한과 제출 예약만 제시한다. 질문도 이름만 맞으면 언제나 확인 회신을 하게 읽히며, 지문은 모든 정보가 맞아야 확인 회신을 요구한다. | 질문을 `What should employees do if both their names and addresses are correct?`로 바꾼다. 번역은 `이름과 주소가 모두 맞는 직원은 무엇을 해야 하는가?`로, 해설은 `둘째 문단은 정보가 모두 맞는 직원에게도 간단한 확인 회신을 요청한다.`로 고친다. |
 | m-p7-2-09 4번 | medium | A의 근무 기간과 D의 이전 직무 관련 날짜는 사실상 같은 근거를 사용한다. 부정형 질문에서 두 보기를 동시에 지울 수 있다. | D를 `The name of the team the applicant previously worked on`으로 바꾸고, 마지막 발언을 `I will submit a factual summary covering her responsibilities, the team name, and the dates she worked there.`로 고친다. 번역은 각각 `지원자가 이전에 일한 팀의 이름`, `그 직원의 담당 업무, 팀 이름, 그 팀에서 근무한 기간을 정리한 사실 자료를 제출하겠습니다.`로 맞춘다. |
+| m-p2-3-21 | medium | 단계 전체의 순서를 뒤집어 달라는 요청에 A는 마지막 단계만 맨 앞으로 옮기겠다고 한다. | A를 `Sure. I'll arrange all the steps from last to first.`로, 번역을 `네. 모든 단계를 마지막부터 첫 번째까지 거꾸로 배열할게요.`로 바꾼다. |
+| m-p3-3-02 1번 | high | 질문과 해설은 남자가 코드 사용법을 물었다고 하지만, 첫 발언은 이메일로 코드를 받았고 집에 프린터가 없다는 진술이다. | 질문을 `What problem does the man mention?`으로, 번역을 `남자가 말한 문제는 무엇인가?`로 고친다. A는 `He doesn't have a printer at home.`(`집에 프린터가 없다.`), 해설은 `첫 발언에서 코드를 받았지만 집에 프린터가 없다고 한다.`로 바꾼다. |
+| m-p3-3-13 1번 | high | 정답 C의 `Initial design work`는 설계 작업비 자체를 지급했다는 뜻으로 읽힌다. 대본과 표가 이미 지급했다고 확인하는 것은 `design deposit`이다. | C를 `The design deposit`으로, 번역을 `설계 계약금`으로 고친다. |
+| m-p4-3-07 2번 | high | 대본의 `harmless vapor`를 `무해한 수증기`로 번역해 성분이 물이라고 단정한다. | 이 문장을 `무해한 증기를 가느다랗게 흘려 공기 흐름을 보여 주며, 카메라는 흐름이 차체에서 떨어져 나가는 위치를 기록합니다.`로 고친다. |
+| m-p4-3-08 2번 | high | 대본 번역의 `해당 발신자`는 실제 메시지를 보낸 사람으로 읽힐 수 있다. `supposed sender`는 메시지에서 발신자로 사칭된 사람이다. | `의심스러운 요청을 확인할 때는 메시지에 적힌 연락처 대신 회사 명부에 이미 등록된 번호로, 메시지를 보냈다고 표시된 사람에게 직접 전화하세요.`로 고친다. |
+| m-p4-3-10 1번 | high | `inventory totals`와 `inventory balance`가 한국어에서 `재고 총액`, `재고 잔액`으로 번역돼 수량 대조가 금액 대조로 바뀐다. | 대본 마지막 문장을 `그 봉지가 미확인 자재로 이미 집계됐을 수 있으므로 지금 확인된 재고 총수량을 바꿀 필요는 없습니다.`로, B를 `모든 재고 수량을 바꿨다`로 고친다. |
+| m-p5-3-08 | high | `loose tea leaves`의 `loose`는 찻잎이 티백에 들어 있지 않다는 뜻인데 번역은 `느슨한 찻잎`이다. | 번역을 `차를 따를 때 분리형 거름망이 티백에 넣지 않은 찻잎을 걸러 잎이 컵에 들어가지 않게 한다.`로 고친다. |
+| m-p5-3-11 | medium | 오답 세 개는 얼룩·주름·윤곽으로 모서리에 올려 눌러 놓는 물건이 될 수 없다. 문장에 들어갈 물건의 종류를 비교할 필요가 없다. | 문장을 `To flatten the poster without marking it, place a smooth ------- on each corner to hold it down until the curled edges settle.`로 바꾸고 A, B, D를 `clip`, `pin`, `spacer`로 교체한다. 번역은 `포스터에 자국을 내지 않고 펴려면 말린 가장자리가 펴질 때까지 각 모서리를 매끈한 누름추로 눌러 두십시오.`로 맞춘다. |
+| m-p6-3-04 1번 | critical | A `Conversely`는 빈 방과 붐비는 방의 대조를, B `For example`은 인원수에 맞춘 풍량 조절의 두 번째 예시를 자연스럽게 연결한다. 해설은 `For example`이 직전 문장의 핵심 동작을 받을 가능성을 놓친다. | B를 `Previously`(`이전에는`)로 교체하고, 해설을 `기존 시스템은 고정 시간표대로 작동하며 새 시스템은 빈 방의 가동을 줄이는 한편 사람이 많은 방에 공기를 더 보낸다. 두 사용 상황을 대조하는 Conversely가 맞다.`로 바꾼다. |
+| m-p7-3-09 3번 | high | 정답과 해설은 대여 전에 보험사 동의를 반드시 받으라고 단정한다. 지문은 대여 전에 논의할 것을 권하고, 비용의 별도 검토에는 담당팀 승인이 필요하다고 조건을 나눠 설명한다. | C를 `Discuss the proposed rental with the claims team`(`대여 계획을 보험금 청구 담당팀과 상의한다`)으로, 해설을 `넷째 문단은 대여 계약 전에 담당팀과 대여 계획을 상의하고, 추가 비용은 승인을 받으면 별도로 검토할 수 있다고 설명한다.`로 바꾼다. |
+| m-p7-3-10 1번 | high | 해설은 사무용 건물의 연간 총 에너지 수요가 공장과 `비슷하다`고 단정한다. 지문은 연간 합계만 맞추면 시점 차이가 가려졌을 것이라는 가정을 제시한다. | 해설을 `세탁업체는 용해로 가동 시간에 온수가 필요하지만 사무용 건물 수요는 주로 겨울 아침에 몰렸다. 열이 공급되는 시간과 수요가 겹치는 세탁업체가 더 적합했다.`로 고친다. |
+| m-p7-3-10 3번 | high | 지문에서 공제하는 것은 펌프가 사용한 전기인데 A와 번역은 `power needed`와 `필요한 전력`으로 순간 전력과 사용량을 혼동할 수 있다. | A를 `The electricity consumed by the new circulation pumps`로, 번역을 `새 순환 펌프가 사용한 전력량`으로 고친다. |
+| m-p7-3-13 3번 | critical | `What distance from the table belongs in the ... total?`은 합계에 포함될 표의 개별 거리도 묻는 것으로 읽힌다. B의 620 km는 실제로 포함되고 표시 정답 D의 1,520 km는 표의 개별 행에 없는 합계다. | 질문을 `What is the total distance of the completed journeys listed for the first reporting quarter?`로 고치고, 번역을 `표에 나열된 여정 중 첫 보고 분기에 실제로 완료한 여정의 거리 합계는 얼마인가?`로 맞춘다. |
