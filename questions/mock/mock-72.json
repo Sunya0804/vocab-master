@@ -27,7 +27,7 @@
           "wrong-action",
           "related-object"
         ],
-        "explain": "남자의 한 손이 반쯤 열린 뚜껑 위에 있다. (C)과 달리 케이스는 작업대에 있고, (A)처럼 남자가 바닥에 있지 않다. (D)의 선반 장비에는 손을 대지 않는다. 핵심 표현은 lid 뚜껑.",
+        "explain": "(B) “has a hand on the lid of a case”처럼 남자가 한 손을 반쯤 열린 뚜껑에 얹었다. (A)(X) 남자는 작업대에 서 있고, (C)(X) 케이스는 작업대 위에 놓여 있다. (D)(X) 남자의 손은 선반 위 기기에 닿지 않으며, lid는 ‘뚜껑’이다.",
         "answer": 1,
         "image": "images/mock/m1-72-1.webp",
         "id": "m-p1-72-01",
@@ -49,7 +49,7 @@
             "남자가 정사각형 타일을 세워 잡고 있다.",
             "남자가 나무 상자 가장자리에 앉아 있다.",
             "남자가 사다리를 벽에 기대고 있다.",
-            "남자가 나무 창구 윗면을 닦고 있다."
+            "남자가 나무 상판을 닦고 있다."
           ]
         },
         "trap": [
@@ -57,7 +57,7 @@
           "related-object",
           "wrong-action"
         ],
-        "explain": "남자는 네모난 타일의 가장자리를 잡아 상자 위에 세우고 있다. (C)에는 보이지 않는 사다리가 나오며, (B)와 달리 남자는 서 있다. (D)과 달리 손은 타일을 잡고 있다. 핵심 표현은 upright 똑바로 세운 채.",
+        "explain": "(A) “holding a square tile upright”처럼 남자가 네모난 타일 가장자리를 잡고 세웠다. (B)(X) 상자 앞에 서 있고, (C)(X) 남자의 손에는 사다리 대신 타일이 있다. (D)(X) 나무 상판을 닦지 않으며, upright는 ‘똑바로 세운’이다.",
         "answer": 0,
         "image": "images/mock/m1-72-2.webp",
         "id": "m-p1-72-02",
@@ -87,7 +87,7 @@
           "wrong-position",
           "wrong-action"
         ],
-        "explain": "여자의 손이 열린 철망 문에 닿아 있다. (C)과 달리 자전거는 남자가 걸어서 밀고, (B)와 달리 두 사람은 지붕 바깥에 있다. (A)처럼 자전거를 들어 올리지 않는다. 핵심 표현은 hold ~ open ~을 열린 채로 잡다.",
+        "explain": "(D) “holding a gate open”처럼 여자가 한 손으로 열린 철망 문을 잡고 있다. (A)(X) 자전거 바퀴는 땅에 있고, (B)(X) 여자는 지붕 바깥에 서 있다. (C)(X) 남자가 자전거를 밀고 있으며, hold open은 ‘열린 채 잡고 있다’다.",
         "answer": 3,
         "image": "images/mock/m1-72-3.webp",
         "id": "m-p1-72-03",
@@ -107,7 +107,7 @@
         "ko": {
           "choices": [
             "사람들이 높은 선반에 상자들을 싣고 있다.",
-            "남자가 상자를 들고 창구에서 멀어지고 있다.",
+            "남자가 상자를 들고 작업대에서 멀어지고 있다.",
             "사람들이 열린 상자를 내려다보고 있다.",
             "여자가 테이프 한 통으로 소포를 감고 있다."
           ]
@@ -117,7 +117,7 @@
           "wrong-position",
           "related-object"
         ],
-        "explain": "세 사람이 탁자 위 개봉된 상자 쪽을 보고 있다. (A)의 높은 선반은 뒤에 있고, (D)의 테이프는 앞쪽 거치대에 놓였다. (B)과 달리 남자는 창구에 붙어 서 있다. 핵심 표현은 look down at ~을 내려다보다.",
+        "explain": "(C) “looking down at an open box”처럼 세 사람이 작업대 위 상자 안을 내려다본다. (A)(X) 상자는 선반에 올리지 않고, (B)(X) 남자는 작업대 곁에 서 있다. (D)(X) 테이프는 절단기에 놓여 있으며, look down at은 ‘내려다보다’다.",
         "answer": 2,
         "image": "images/mock/m1-72-4.webp",
         "id": "m-p1-72-04",
@@ -147,7 +147,7 @@
           "wrong-position",
           "related-object"
         ],
-        "explain": "오른쪽 작업대 가장자리에 클램프의 몸통과 나사가 붙어 있다. (A)의 선반은 벽에 달려 있고 (C)의 창은 가려지지 않았다. (B)처럼 바닥에 공구를 놓지 않았다. 핵심 표현은 attach to ~에 부착하다.",
+        "explain": "(D) “clamps are attached to a workbench”처럼 오른쪽 작업대에 클램프가 물려 있다. (A)(X) 선반은 벽에 고정돼 있고, (B)(X) 바닥은 비어 있다. (C)(X) 창문 앞에 쌓인 케이스가 없으며, clamp는 ‘고정용 죔쇠’다.",
         "answer": 3,
         "image": "images/mock/m1-72-5.webp",
         "id": "m-p1-72-05",
@@ -177,7 +177,7 @@
           "related-object",
           "wrong-position"
         ],
-        "explain": "쉼터보다 앞쪽에 빈 고리형 자전거 거치대가 있다. (B)의 벽돌 가림막 대신 투명한 벽이 보이고 (D)의 지붕은 기둥 위에 달려 있다. (C)처럼 자전거를 세워 두지 않았다. 핵심 표현은 in front of ~앞에.",
+        "explain": "(A) “a bicycle rack in front of the shelter”처럼 빈 자전거 거치대가 쉼터의 앞쪽에 있다. (B)(X) 벤치 뒤 벽은 투명하고, (C)(X) 유리 뒤에는 자전거가 없다. (D)(X) 지붕은 기둥 위에 있으며, shelter는 ‘비바람을 피하는 쉼터’다.",
         "answer": 0,
         "image": "images/mock/m1-72-6.webp",
         "id": "m-p1-72-06",
@@ -1001,7 +1001,7 @@
               ]
             },
             "answer": 3,
-            "explain": "남자는 긴 카드가 “the captions for the two large wall cases”라고 했다. 벽에 있는 큰 전시장이 쓰므로 (D)다. (A) 여분 판 아래에는 작은 카드가 있고, (B) 좁은 틀에는 작은 것을 쓴다. (C) 설계 탁자는 긴 카드를 잠시 둘 곳이다. caption은 ‘전시 설명문’이다."
+            "explain": "긴 카드는 “the captions for the two large wall cases”이므로 (D)다. (A)(X) 여분 판 아래에는 작은 설명문 봉투가 있고, (B)(X) 좁은 액자에는 작은 것을 쓴다. (C)(X) 배치도 탁자는 임시 보관 장소이며, caption은 ‘전시 설명문’이다."
           },
           {
             "type": "reason",
@@ -1234,7 +1234,7 @@
               ]
             },
             "answer": 2,
-            "explain": "남자는 “so no one could read the names while walking past”라고 했다. 지나가는 사람이 이름을 못 보게 덮은 (C)다. (A) 봉투에서 움직이지 않게 하려는 게 아니고, (B) 빈 서랍을 표시하지 않는다. (D) 수업 시간은 봉투 겉에 쓸 예정이다. walk past는 ‘지나가다’다."
+            "explain": "남자는 “so no one could read the names while walking past”라고 하므로 (C)다. (A)(X) 카드는 아직 가방이나 봉투에 넣지 않았고, (B)(X) 빈 서랍을 표시한 것이 아니다. (D)(X) 수업 시각은 봉투 겉에 적으며, walk past는 ‘지나가다’다."
           },
           {
             "type": "suggest",
@@ -1255,7 +1255,7 @@
               ]
             },
             "answer": 3,
-            "explain": "두 수업 학생의 카드가 섞이지 않도록 “Use separate envelopes”라고 했다. 따라서 (D)다. (A) 다른 서랍에 넣거나 (B) 같은 표지 밑에 놓지 않는다. (C) 빈 종이는 이름을 가리는 데 사용했다. get mixed up은 ‘뒤섞이다’다."
+            "explain": "오전과 저녁 카드가 섞이지 않게 “Use separate envelopes”라고 하므로 (D)다. (A)(X) 서랍에 나누어 넣으라는 말은 없고, (B)(X) 각 봉투 겉에 수업 시간을 적는다. (C)(X) 빈 종이는 이름을 가리는 데 썼으며, get mixed up은 ‘뒤섞이다’다."
           }
         ],
         "id": "m-p3-72-04",
@@ -1319,7 +1319,7 @@
               ]
             },
             "answer": 2,
-            "explain": "남자는 “The cart takes a few seconds to clear the doorway”라고 했다. 운반차가 충분히 지나간 뒤 문이 닫히게 하여 (C)다. (A) 개방 패드에 쟁반이 걸린다는 말이 없고, (B) 바닥이 마르는 건 시험 전 기다림이다. (D) 수레 회전 속도를 높이지 않는다. clear the doorway는 ‘문을 완전히 통과하다’다."
+            "explain": "“The cart takes a few seconds to clear the doorway”라고 하므로 (C)다. (A)(X) 개방 패드에 쟁반이 닿는 문제는 나오지 않고, (B)(X) 바닥이 마르는 것은 시험 전 조건이다. (D)(X) 카트의 회전 속도는 바뀌지 않으며, clear the doorway는 ‘문을 완전히 통과하다’다."
           },
           {
             "type": "suggest",
@@ -1430,7 +1430,7 @@
               ]
             },
             "answer": 0,
-            "explain": "사무실은 “compare the colors against last month’s page”를 해야 라벨을 승인한다. 전후 인쇄 색을 비교하는 (A)다. (B) 투명 상자의 크기를 재거나 (C) 빠진 페이지를 보충하지 않는다. (D) 날짜는 여백에 새로 기록한다. compare against는 ‘~와 대조하다’다."
+            "explain": "지난달 페이지는 “compare the colors against last month’s page” 때문에 필요하므로 (A)다. (B)(X) 상자 크기를 재지 않고, (C)(X) 페이지가 빠졌다는 말은 없다. (D)(X) 새 인쇄 날짜는 여백에 적으며, compare against는 ‘~와 대조하다’다."
           },
           {
             "type": "suggest",
@@ -1536,7 +1536,7 @@
               ]
             },
             "answer": 2,
-            "explain": "새 자물쇠 상자에는 “a single key inside the box”가 들어 있었다. 두 개 중 한 개만 와서 (C)다. (A) 다른 열쇠가 든 편지는 나중에 오고, (B) 전표에는 아직 서명하지 않았다. (D) 기존 자물쇠는 장에 쓸 물건이다. single key는 ‘열쇠 하나’다."
+            "explain": "배송 상자에는 “a single key inside the box”만 있었으므로 (C)다. (A)(X) 다른 열쇠는 우편으로 추후 도착하고, (B)(X) 전표는 아직 서명하지 않았다. (D)(X) 기존 자물쇠는 임시로 사용하며, single은 ‘하나뿐인’이다."
           },
           {
             "type": "intention",
@@ -1548,7 +1548,7 @@
               "Wait for the missing key before confirming delivery."
             ],
             "ko": {
-              "q": "여자가 “두 번째 열쇠는 제 이름으로 서명하면 돼요”라고 한 뜻은 무엇인가?",
+              "q": "여자가 “두 번째 열쇠가 자기 몫의 서명을 할 거예요”라고 한 뜻은 무엇인가?",
               "choices": [
                 "공급업체에 두 번째 주문에 서명하라고 한다.",
                 "우편을 보낼 때 그 편지에 서명한다.",
@@ -1557,7 +1557,7 @@
               ]
             },
             "answer": 3,
-            "explain": "여자가 전표를 “by the mail tray, not in today’s completed file”에 두라고 했다. 나머지 열쇠를 받은 뒤 배송 완료를 확인하는 (D)다. (A) 공급사에 새 주문서 서명을 받거나 (B) 편지에 서명하는 말이 아니다. (C) 열쇠별 라벨을 쓰라는 뜻도 아니다. delivery slip은 ‘납품 전표’다."
+            "explain": "전표를 “by the mail tray, not in today’s completed file”에 두라는 말이므로 (D) 나머지 열쇠를 받은 뒤 인수한다. (A)(X) 공급사의 추가 서명을 요구하지 않고, (B)(X) 우편물은 열쇠를 보내는 데 쓰인다. (C)(X) 열쇠에 라벨을 달라는 지시도 없으며, delivery slip은 ‘납품 전표’다."
           },
           {
             "type": "suggest",
@@ -1648,7 +1648,7 @@
             "type": "suggest",
             "q": "How should the error in the program be handled?",
             "choices": [
-              "Put a printed correction in each box.",
+              "Put a correction slip in each box.",
               "Send the incorrect boxes to the market first.",
               "Place the original labels on the copier.",
               "Reprint all copies of the program."
@@ -1663,7 +1663,7 @@
               ]
             },
             "answer": 0,
-            "explain": "여자는 “Put a slip with the correct names in each one”라고 했다. 상자마다 정정지를 넣는 (A)다. (B) 장터로는 아직 발송하지 않았고, (C) 복사기 옆에 상자가 있을 뿐 라벨을 그 위에 두지 않는다. (D) 프로그램 전체를 재인쇄하지 않는다. slip은 ‘쪽지’다."
+            "explain": "“Put a slip with the correct names in each one”이라고 하므로 (A) 정정 쪽지를 상자마다 넣는다. (B)(X) 아직 장터로 보내지 않았고, (C)(X) 복사기 옆에 있는 것은 상자다. (D)(X) 안내지는 다시 인쇄하지 않으며, slip은 ‘쪽지’다."
           },
           {
             "type": "next",
@@ -1748,7 +1748,7 @@
               ]
             },
             "answer": 1,
-            "explain": "“The roll for the floor has a strip of paper between the layers”라고 했다. 층 사이에 종이가 들어 있어 (B)다. (A) 금속판은 없고, (C) 먼지는 문턱에 있다. (D) 포장용은 별도의 롤 자체다. layer는 ‘층’이다."
+            "explain": "바닥용 테이프는 “a strip of paper between the layers”가 있으므로 (B)다. (A)(X) 금속판은 언급되지 않고, (C)(X) 먼지는 문턱에 있다. (D)(X) 포장용은 자재 사이에 끼운 물건이 아닌 다른 테이프 롤이며, layer는 ‘층’이다."
           },
           {
             "type": "reason",
@@ -1769,7 +1769,7 @@
               ]
             },
             "answer": 2,
-            "explain": "“Wait until the floor has been cleaned”라고 했고 문턱에 아직 먼지가 남아 있다. 청소 뒤 부착하는 (C)다. (A) 두 롤을 포장에 다 쓰지 않고, (B) 승강기의 하역 여부는 언급되지 않는다. (D) 라벨이 잘못됐다는 말은 없다. threshold는 ‘문턱’이다."
+            "explain": "문턱에 먼지가 있어 “Wait until the floor has been cleaned”라고 하므로 (C)다. (A)(X) 포장 라인용 테이프는 별도로 있고, (B)(X) 승강기로 배송 중이라는 말은 없다. (D)(X) 테이프는 층 사이 종이로 구분하며, threshold는 ‘문턱’이다."
           },
           {
             "type": "next",
@@ -1845,7 +1845,7 @@
               "The tape marks on the floor"
             ],
             "ko": {
-              "q": "대표는 무엇을 제자리에 두려 하는가?",
+              "q": "소유주는 무엇을 제자리에 두려 하는가?",
               "choices": [
                 "벽에 달린 캐비닛",
                 "길을 가로막는 짧은 선반",
@@ -1854,7 +1854,7 @@
               ]
             },
             "answer": 0,
-            "explain": "소유주는 “the wall cabinets need to stay where they are”라고 했다. 벽에 달린 장을 유지해야 해 (A)다. (B) 튀어나온 짧은 선반은 한 안에서 빼기로 하고, (C) 운반차는 시험용이다. (D) 바닥의 테이프는 떼어 낼 수 있다. stay where it is는 ‘현 위치에 있다’다."
+            "explain": "소유주는 “the wall cabinets need to stay where they are”라고 했으므로 (A)다. (B)(X) 돌출 선반을 없애는 안을 검토하고, (C)(X) 접이식 카트는 통로 시험용이다. (D)(X) 바닥 테이프는 떼어 낼 수 있으며, stay where they are는 ‘제자리에 있다’다."
           },
           {
             "type": "intention",
@@ -1863,7 +1863,7 @@
               "Ask staff to count votes at the entrance.",
               "Allow staff at the door to select a designer.",
               "Move the wall units ahead of the freestanding shelf.",
-              "Choose the layout that opens the route near the entrance."
+              "Prioritize the layout that opens the route near the entrance."
             ],
             "ko": {
               "q": "남자가 “문에 첫 표를 주겠어요”라고 한 뜻은 무엇인가?",
@@ -1875,7 +1875,7 @@
               ]
             },
             "answer": 3,
-            "explain": "남자가 두 번째 설계의 “footprint marks … onto the floor”를 옮기라며 직접 지나가 보자고 했다. 입구 통행이 쉬운 안을 우선하는 (D)다. (A) 입구에서 실제로 표를 세거나 (B) 설계자를 선출하는 게 아니다. (C) 벽장은 이동하지 않는다. footprint는 ‘바닥에서 차지하는 자리’다."
+            "explain": "남자가 두 번째 안의 “footprint marks … onto the floor”라고 지시해 출입구가 넓어지는 안을 먼저 시험하므로 (D)다. (A)(X) 실제 투표를 세거나 (B)(X) 설계자를 뽑는 말이 아니다. (C)(X) 벽장은 제자리에 두며, footprint는 ‘바닥을 차지하는 범위’다."
           },
           {
             "type": "suggest",
@@ -1990,7 +1990,7 @@
               ]
             },
             "answer": 2,
-            "explain": "남자가 “Our regular driver is away”라고 해서 대신 운전할 사람이 필요하다. 따라서 (C)다. (A) 지도가 늦게 도착했다거나 (B) 운송업체가 상자를 잃었다는 말은 없다. (D) 작은 소포의 합계도 4kg으로 이미 알려 줬다. be away는 ‘자리를 비우다’다."
+            "explain": "“Our regular driver is away”라고 하므로 (C) 대체 기사가 필요하다. (A)(X) 지도 상자는 이미 준비했고, (B)(X) 상자를 잃어버렸다는 말은 없다. (D)(X) 소포 두 개는 합계 4kg이며, be away는 ‘자리를 비우다’다."
           },
           {
             "type": "graphic",
@@ -2141,13 +2141,13 @@
               "q": "검사원은 왜 종이 라벨을 원하는가?",
               "choices": [
                 "검사 전에 라벨을 짧게 줄이려고 한다.",
-                "파이프 두 대를 다시 칠하려고 한다.",
+                "파이프 두 개를 다시 칠하려고 한다.",
                 "멀리서 색이 있는 표시를 볼 수 있다.",
                 "더 쉽게 쓸 수 있다."
               ]
             },
             "answer": 3,
-            "explain": "“The colored plastic ones can be hard to write on”이라고 했다. 종이는 기입하기 더 쉬워 (D)다. (A) 길이를 줄이거나 (B) 관을 다시 칠하려는 게 아니다. (C) 멀리서 색 표기를 보려는 조건도 아니다. write on은 ‘~에 글씨를 쓰다’다."
+            "explain": "“The colored plastic ones can be hard to write on”이라 종이 라벨을 고르는 (D)다. (A)(X) 띠는 최소 30cm가 필요하고, (B)(X) 관은 이미 칠했다. (C)(X) 색이 없는 종이를 요청했으며, write on은 ‘~에 글씨를 쓰다’다."
           },
           {
             "type": "suggest",
@@ -2168,7 +2168,7 @@
               ]
             },
             "answer": 2,
-            "explain": "여자는 “leave room for the inspectors to date the labels themselves”라고 했다. 검사 날짜는 검사원이 쓰게 두는 (C)다. (A) 띠의 길이나 (B) 보관장 글자를 적는 지시는 없다. (D) 관 번호는 지금 적어야 한다. date는 동사로 ‘날짜를 적다’다."
+            "explain": "“leave room for the inspectors to date the labels themselves”라고 하므로 (C) 날짜 칸을 비워 둔다. (A)(X) 길이는 띠를 고르는 조건이고, (B)(X) 보관장 문자는 띠를 찾는 표다. (D)(X) 관 번호는 지금 써 두며, date는 ‘날짜를 적다’다."
           }
         ],
         "id": "m-p3-72-12",
@@ -2375,7 +2375,7 @@
               ]
             },
             "answer": 3,
-            "explain": "수리 직원은 “We replaced the thin bar in the center”라고 했다. 무거운 상자를 놓자 움직인 가운데 막대라 (D)다. (A) 기존 받침은 멀쩡했고, (B) 상자는 하중 시험에 썼다. (C) 앞쪽 브래킷을 교체했다는 말은 없다. thin bar는 ‘가는 막대’다."
+            "explain": "수리 직원이 “We replaced the thin bar in the center”라고 하므로 (D)다. (A)(X) 기존 지지대는 멀쩡하고, (B)(X) 상자는 하중 시험용이다. (C)(X) 앞쪽 브래킷을 바꿨다는 말은 없으며, thin bar는 ‘가는 막대’다."
           },
           {
             "type": "detail",
@@ -2396,7 +2396,7 @@
               ]
             },
             "answer": 0,
-            "explain": "“written the dimensions of the replacement bar on the receipt”라 새 막대의 치수를 영수증에 적었다. 그래서 (A)다. (B) 5시 반은 수령 창구 마감 때고, (C) 정문은 좁다고만 했다. (D) 시험 상자의 정확한 무게는 적지 않았다. dimensions는 ‘치수’다."
+            "explain": "“the dimensions of the replacement bar on the receipt”이라고 하므로 (A)다. (B)(X) 언급한 시각은 수령 창구 마감이고, (C)(X) 정문은 좁다고만 했다. (D)(X) 시험 상자의 무게 수치는 주지 않으며, dimensions는 ‘치수’다."
           },
           {
             "type": "suggest",
@@ -2779,7 +2779,7 @@
               ]
             },
             "answer": 1,
-            "explain": "각 블록에는 “a sample of gravel held in place with clear resin”이 들어 있다. 수지로 굳힌 자갈 견본인 (B)다. (A) 지도는 위치를 찾는 데 쓰고, (C) 라벨은 유리 바깥에 붙어 있다. (D) 금속 도구는 나오지 않는다. resin은 ‘수지’다."
+            "explain": "각 블록은 “a sample of gravel held in place with clear resin”을 담으므로 (B)다. (A)(X) 지도는 채취 지점을 찾는 데 쓰고, (C)(X) 표지는 진열장 유리 바깥에 있다. (D)(X) 금속 도구가 들어 있다는 말은 없으며, gravel은 ‘자갈’이다."
           },
           {
             "type": "intention",
@@ -2800,7 +2800,7 @@
               ]
             },
             "answer": 2,
-            "explain": "한 줄은 벽 설치 전이고 다른 줄은 “samples taken a year later”라고 했다. 같은 장소의 두 해 표본을 비교할 수 있어 (C)다. (A) 수지가 굳는 기간이나 (B) 옮겨야 할 계절을 뜻하지 않는다. (D) 내년 전시 재료를 얘기한 것도 아니다. side by side는 ‘나란히’다."
+            "explain": "한 줄은 강둑에 벽을 세우기 전, 다른 줄은 “samples taken a year later”이므로 (C) 두 해 자료를 비교할 수 있다. (A)(X) 수지가 굳는 기간을 말하지 않고, (B)(X) 진열물을 옮기라는 지시도 없다. (D)(X) 내년의 재료량을 언급하지 않으며, side by side는 ‘나란히’다."
           },
           {
             "type": "suggest",
@@ -2880,7 +2880,7 @@
               ]
             },
             "answer": 0,
-            "explain": "센터는 “residents can borrow reusable packing blankets”인 방을 다시 열 계획이다. 물품을 감싸는 담요 대여인 (A)다. (B) 차량 표지를 인쇄하거나 (C) 주민 방을 칠해 주지 않는다. (D) 보관 공간을 돈을 받고 파는 서비스도 아니다. packing blanket은 ‘포장용 담요’다."
+            "explain": "센터가 “residents can borrow reusable packing blankets”인 방을 다시 여므로 (A)다. (B)(X) 기존 표지 대신 보관 칸에 도형을 쓴다는 안내이고, (C)(X) 벽은 대여실에서 칠했다. (D)(X) 보관 공간은 대여물 수령용이며, packing blanket은 ‘포장용 담요’다."
           },
           {
             "type": "detail",
@@ -2901,7 +2901,7 @@
               ]
             },
             "answer": 0,
-            "explain": "빌리는 사람은 “a card with the outline of a shape”를 받고 보관 공간 위 표지와 맞춘다. 따라서 (A)다. (B) 번호 사물함을 대신하는 방식이고, (C) 담요는 도착 후 꺼낸다. (D) 벽의 새 색으로 찾는 게 아니다. outline은 ‘윤곽’이다."
+            "explain": "“a card with the outline of a shape”를 보관 공간 위 표지와 맞추므로 (A)다. (B)(X) 번호를 쓰던 방식이 바뀌었고, (C)(X) 담요는 해당 칸 안에 있다. (D)(X) 벽의 색과 맞추는 절차가 아니며, outline은 ‘윤곽’이다."
           },
           {
             "type": "detail",
@@ -3234,7 +3234,7 @@
               ]
             },
             "answer": 2,
-            "explain": "상자 세 개에 자리가 각각 필요하고 “level with the vehicle floor”여야 한다. (C) Cedar는 3자리이며 높이가 맞다. (A) Crest는 1자리, (B) Ash는 2자리다. (D) Birch는 4자리지만 차량 바닥과 높이가 다르다. level with는 ‘~와 높이가 같은’이다."
+            "explain": "상자 세 자리와 “level with the vehicle floor”가 모두 필요하므로 (C) Cedar다. (A)(X) Crest에는 한 자리, (B)(X) Ash에는 두 자리만 있다. (D)(X) Birch는 네 자리이지만 바닥 높이가 맞지 않으며, level with는 ‘~와 높이가 같은’이다."
           },
           {
             "type": "suggest",
@@ -3344,7 +3344,7 @@
               ]
             },
             "answer": 3,
-            "explain": "게이지 다섯 개가 준비됐고 “a sixth will come from the test lab after lunch”라고 했다. 마지막 것은 (D) 시험실에서 온다. (A) 기사는 운반하고, (B) 제조사는 반납받는다. (C) 포장 목록은 상자 규격을 보는 데 쓴다. test lab은 ‘시험실’이다."
+            "explain": "“a sixth will come from the test lab after lunch”라고 하므로 (D)다. (A)(X) 기사는 포장이 끝나면 운송하고, (B)(X) 제작사는 최종 반납처다. (C)(X) 포장 목록으로 상자 규격을 확인하며, test lab은 ‘시험실’이다."
           },
           {
             "type": "suggest",
@@ -4568,7 +4568,7 @@
               ]
             },
             "answer": 0,
-            "explain": "Anita는 공조기가 켜져 있을 이유를 “because the room has no windows”라고 했다. 창문이 없어 (A)다. (B) 녹음 장비를 더 넣거나 (C) 낭독자가 방을 바꾸라는 말이 없다. (D) 행사가 다음 날까지 계속된다고도 하지 않는다. stay on은 ‘계속 켜져 있다’다."
+            "explain": "공조기는 “because the room has no windows”라서 켜 두므로 (A)다. (B)(X) 별도 파일을 만들지만 장비를 추가하지 않고, (C)(X) 다른 방으로 옮기지 않는다. (D)(X) 행사가 다음 날까지 이어진다는 말은 없으며, stay on은 ‘계속 켜져 있다’다."
           },
           {
             "type": "intention",
@@ -4589,7 +4589,7 @@
               ]
             },
             "answer": 2,
-            "explain": "Anita가 “record the empty room for a little while”이라고 구체화한다. 말하기 전에 방 자체의 배경 소리를 녹음하는 (C)다. (A) 녹음실을 하나 더 준비하거나 (B) 다른 전선에 공조기를 잇는 말이 아니다. (D) 낭독자에게 방 이름을 말해 달라는 것도 아니다. background noise는 ‘배경 소음’이다."
+            "explain": "Anita가 “record the empty room for a little while”이라고 받아서 사람 목소리 없이 방의 소리를 녹음하는 (C)다. (A)(X) 별도 녹음실 대신 현재 방을 쓰고, (B)(X) 전원을 다시 연결하지 않는다. (D)(X) 방 번호는 파일 이름에 쓰며, background noise는 ‘배경 소음’이다."
           }
         ],
         "id": "m-p7-72-03",
@@ -4664,7 +4664,7 @@
               ]
             },
             "answer": 0,
-            "explain": "“return the coats next Tuesday”라면서 정오 전 보관실에서 만날 수 있는지 묻는다. 외투 반납 약속인 (A)다. (B) 실내 직원 외투를 더 달라고 하거나 (C) 표 확인 장소를 바꾸지 않는다. (D) 청소 일정을 앞당기려는 것도 아니다. meet는 ‘만나다’다."
+            "explain": "“return the coats next Tuesday”라며 정오 전 보관실에서 만날 수 있는지 물으므로 (A)다. (B)(X) 실내 담당자에게 줄 외투도 이미 있고, (C)(X) 입장권 확인 장소를 바꾸지 않는다. (D)(X) 홀 청소가 끝난 뒤 반납하며, meet는 ‘만나다’다."
           }
         ],
         "id": "m-p7-72-04",
@@ -4818,7 +4818,7 @@
               ]
             },
             "answer": 1,
-            "explain": "시험실 직원은 “had to finish a sample at five”여서 5시 출발에 맞추지 못했다. 아직 일하고 있었으므로 (B)다. (A) 보안실에서 표를 받거나 (D) 출발 문이 바뀐 일이 아니다. (C) 시내버스는 셔틀을 놓친 뒤 이용했다. reach the stop은 ‘정류장에 도착하다’다."
+            "explain": "일부 직원은 “had to finish a sample at five”여서 그 시각 셔틀을 놓쳤으므로 (B)다. (A)(X) 경비 부스는 후속 차량이 대기하는 곳이고, (C)(X) 시내버스는 셔틀을 놓친 뒤 선택한 수단이다. (D)(X) 셔틀 정류장은 그대로이며, reach the stop은 ‘정류장에 도착하다’다."
           },
           {
             "type": "reason",
@@ -4916,7 +4916,7 @@
               ]
             },
             "answer": 3,
-            "explain": "화요일에는 “chalk dust collected across its screen”이라 작은 줄을 읽으려 두 번 닦았다. 먼지로 보기 힘들었던 (D)다. (A) 프린터 화면은 작동했고, (B) 잘못된 롤을 썼다는 말은 없다. (C) 줄이 비어 있던 게 아니다. chalk dust는 ‘분필 가루’다."
+            "explain": "“chalk dust collected across its screen”이라 작은 줄을 읽으려 두 번 닦아야 했으므로 (D)다. (A)(X) 화면은 정상 작동했고, (B)(X) 시험용 롤은 목요일에 가져올 예정이다. (C)(X) 줄이 비어 있던 것은 아니며, chalk dust는 ‘분필 가루’다."
           },
           {
             "type": "synonym",
@@ -5075,7 +5075,7 @@
               ]
             },
             "answer": 2,
-            "explain": "Clara는 “one from the practice shelf in the training room”을 쓰자고 했다. 훈련실에 둔 팔레트인 (C)다. (A) 라벨이 붙은 건 반품용이고, (B) 기존 홀은 조명을 교체한다. (D) 승강기 옆의 다른 팔레트는 윗판에 금이 갔다. practice shelf는 ‘실습용 선반’이다."
+            "explain": "Clara가 “one from the practice shelf in the training room”을 원하므로 (C)다. (A)(X) 라벨이 있는 것은 반송용이고, (B)(X) 기존 홀은 조명 교체 중이다. (D)(X) 승강기 옆의 다른 팔레트는 윗판이 갈라졌으며, practice shelf는 ‘실습용 선반’이다."
           },
           {
             "type": "intention",
@@ -5096,7 +5096,7 @@
               ]
             },
             "answer": 0,
-            "explain": "Clara가 “leave a space so I can add his name later”라고 했다. 참석을 결정하지 않은 견습생 자리를 남겨 달라는 (A)다. (B) 실습을 늦추거나 (C) 조명 교체 후 재연락하라는 뜻이 아니다. (D) 기사가 포장을 벗길 시간도 관계없다. confirmed name은 ‘참석이 확정된 이름’이다."
+            "explain": "견습생이 아직 결정하지 않아 “leave a space so I can add his name later”라고 하므로 (A)다. (B)(X) 실습은 오전에 진행하고, (C)(X) 조명 수리와 별개로 훈련실을 예약한다. (D)(X) 반송 차량은 다른 팔레트를 수거하며, leave a space는 ‘빈칸을 남기다’다."
           },
           {
             "type": "next",
@@ -5215,7 +5215,7 @@
               ]
             },
             "answer": 1,
-            "explain": "카드 홀더는 “does not lock into the base”라 접은 표지판을 옮기기 전에 분리해야 한다. 따라서 (B)다. (A) 회전 한계는 페인트 표시가 알려 주고, (C) 접힌 부품을 잠그는 기능은 없다. (D) 홀더는 꼭대기에 꽂는다. lock into는 ‘~에 맞물려 고정되다’다."
+            "explain": "카드 홀더는 “does not lock into the base”이므로 (B) 운반할 때 빠지지 않게 먼저 분리한다. (A)(X) 회전 한계는 그려진 선으로 보고, (C)(X) 잠금 버튼이 받침대에 따로 있다. (D)(X) 홀더는 표지판 위에 꽂으며, lock into는 ‘~에 맞물려 고정되다’다."
           },
           {
             "type": "insertion",
@@ -5313,7 +5313,7 @@
               ]
             },
             "answer": 3,
-            "explain": "같은 자투리를 다음에도 쓰고 싶으면 직원이 쟁반을 ‘set … aside’한다. 별도 용도로 남겨 두는 (D)다. (A) 규격에 맞게 자르거나 (B) 다른 물건과 교환하는 뜻이 아니다. (C) 통로로 옮긴다는 위치 설명도 없다. set aside는 ‘따로 확보해 두다’다.",
+            "explain": "다음 회차에 같은 금속을 쓰려는 사람을 위해 “set a small tray aside”하므로 (D)다. (A)(X) 금속을 자르는 작업이 아니고, (B)(X) 같은 물건을 다시 쓸 상황이다. (C)(X) 통로로 옮기지 않으며, set aside는 ‘따로 남겨 두다’다.",
             "ref": {
               "passage": 0,
               "paragraph": 0
@@ -5540,7 +5540,7 @@
               ]
             },
             "answer": 1,
-            "explain": "Cale은 “temporary plastic markers to try beside the doors before drilling any holes”라고 했다. 천공 전에 설치 위치를 시험하는 (B)다. (A) 옛 구멍 수리나 (C) 접착 표지를 덮는 게 아니다. (D) 청구서 코드 체계를 바꾸지도 않는다. temporary marker는 ‘임시 표식’이다."
+            "explain": "“temporary plastic markers to try beside the doors before drilling any holes”라고 하므로 (B)다. (A)(X) 이전 구멍을 수리하는 작업이 아니고, (C)(X) 접착 부품은 영구 표지와 함께 온다. (D)(X) 청구서 코드는 차이를 신고할 때 쓰며, temporary marker는 ‘임시 표식’이다."
           },
           {
             "type": "infer",
@@ -5687,7 +5687,7 @@
               ]
             },
             "answer": 0,
-            "explain": "공고에 “temporary assistants during the move to the new sample center”를 구한다고 했다. 견본 센터 이전 때문인 (A)다. (B) 수업이 취소되거나 (C) 컴퓨터 시험을 한다는 말은 없다. (D) 업체 계약이 끝나는 것도 이유가 아니다. temporary assistant는 ‘임시 보조 인력’이다."
+            "explain": "공고가 “temporary assistants during the move to the new sample center”를 구하므로 (A)다. (B)(X) 교육은 지원자의 이전 업무이고, (C)(X) 일부 업무에 기존 계정만 필요하다. (D)(X) 업체와 계약이 끝난다는 말은 없으며, move는 ‘이전’이다."
           },
           {
             "type": "detail",
@@ -5959,7 +5959,7 @@
               ]
             },
             "answer": 1,
-            "explain": "검토용 도면에는 “every point at which a part attaches to a frame”을 표시하라고 했다. 모든 장착 지점인 (B)다. (A) 운송 폴더 치수나 (C) 검토자의 집 주소는 도면에 넣지 않는다. (D) 실제 견본은 별도 서비스로 보낸다. attach to a frame은 ‘틀에 부착하다’다."
+            "explain": "“every point at which a part attaches to a frame”을 도면에 표시하므로 (B)다. (A)(X) 폴더 치수는 배송 규격이고, (C)(X) 표지에 쓰는 것은 예약 번호다. (D)(X) 실제 견본과 가격은 검토 도면에 넣지 않으며, attach는 ‘부착하다’다."
           },
           {
             "type": "detail",
@@ -6327,7 +6327,7 @@
               ]
             },
             "answer": 3,
-            "explain": "“The entrance is wider but has a high step”이라 넓어도 운반차가 높은 단을 넘어야 한다. 따라서 (D)다. (A) 60cm는 상인들이 쓰는 다른 틈이고, (B) 호스는 화분 밑으로 지나간다. (C) 입구를 기존 화분이 막는다고 하지 않았다. high step은 ‘높은 단’이다."
+            "explain": "“The entrance is wider but has a high step”이라고 하므로 (D)다. (A)(X) 60cm는 상인들이 쓰는 통로의 폭이고, (B)(X) 호스는 화분 받침 쪽에 숨긴다. (C)(X) 입구를 화분이 막았다고 하지 않으며, high step은 ‘높은 단차’다."
           },
           {
             "type": "infer",
