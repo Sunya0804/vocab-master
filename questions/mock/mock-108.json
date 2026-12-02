@@ -580,7 +580,7 @@
         "test": 108,
         "difficulty": 3,
         "type": "wh",
-        "q": "Where can I get the keypad cover replaced today?",
+        "q": "Where can I get the keypad cover replaced here today?",
         "choices": [
           "The cover is made of clear plastic.",
           "The keypad uses four digits.",
@@ -588,7 +588,7 @@
         ],
         "answer": 2,
         "ko": {
-          "q": "오늘 키패드 덮개를 어디에서 교체할 수 있나요?",
+          "q": "오늘 여기서 키패드 덮개를 어디에서 교체할 수 있나요?",
           "choices": [
             "덮개는 투명 플라스틱으로 만들었어요.",
             "키패드는 숫자 네 자리를 사용해요.",
@@ -661,7 +661,7 @@
         "q": "The carpenter hasn't cut the new shelves yet, has he?",
         "choices": [
           "He's waiting for the order to be signed.",
-          "No, the shelves don't need new brackets.",
+          "The shelf brackets were replaced yesterday.",
           "The shelves in the store were discounted."
         ],
         "answer": 0,
@@ -669,11 +669,11 @@
           "q": "목수가 새 선반을 아직 재단하지 않았죠?",
           "choices": [
             "주문서에 서명하기를 기다리고 있어요.",
-            "아뇨, 선반에 새 받침쇠는 필요 없어요.",
+            "선반 받침쇠는 어제 교체했어요.",
             "매장의 선반은 할인됐어요."
           ]
         },
-        "explain": "(A) “He's waiting for the order to be signed”는 발주서에 서명하기를 기다려 목수가 아직 선반을 자르지 않았다는 뜻이다. (B) 받침쇠가 새로 필요한지에 답한다, (C) 상점 선반 할인 소식이다. cut은 ‘자르다’이다.",
+        "explain": "(A) “He's waiting for the order to be signed”는 발주서에 서명하기를 기다려 목수가 아직 선반을 자르지 않았다는 뜻이다. (B) 기존 받침쇠를 교체한 시점을 말해 새 선반 재단 여부를 알려 주지 않는다, (C) 상점 선반 할인 소식이다. cut은 ‘자르다’이다.",
         "trap": [
           "repeat-word",
           "related-word"
@@ -751,7 +751,7 @@
             "고정하기 전에 잘라 내면 되겠어요."
           ]
         },
-        "explain": "(C) “We can trim it before we fasten it”는 맨 아래 계단에 비해 너무 넓은 디딤판의 폭을 줄인 뒤 고정하자는 뜻이다. (A) 계단 개수만 말한다, (B) 줄자가 있는 선반 위치다. tread는 ‘계단 디딤판’이다.",
+        "explain": "(C) “We can trim it before we fasten it”는 맨 아래 계단에 비해 너무 넓은 디딤판의 폭을 줄인 뒤 고정하자는 뜻이다. (A) 계단 개수만 말한다, (B) 테이프가 있는 선반 위치다. tread는 ‘계단 디딤판’이다.",
         "trap": [
           "repeat-word",
           "related-word"
@@ -1567,7 +1567,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "여자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "여자가 “그러면 벽에는 그 화살표를 표시하지 마세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "공급업체가 화면에 경로 안내를 더 넣지 말아야 한다.",
                 "인쇄 안내에는 지금 이용 가능한 경로만 표시해야 한다.",
@@ -1587,7 +1587,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Have you seen the note from the gloss tester? The new display countertop reflected the ceiling panels, but it didn't reflect a light held at the same height."
+            "t": "Have you seen the note from the gloss tester? The new display countertop reflected the ceiling panels, but it didn't reflect a hand light held level with the counter."
           },
           {
             "s": "M",
@@ -1611,7 +1611,7 @@
           }
         ],
         "scriptKo": [
-          "광택 검사 담당자의 메모를 봤나요? 새 전시용 조리대에 천장 패널은 비쳤지만 같은 높이에서 든 조명은 비치지 않았어요.",
+          "광택 검사 담당자의 메모를 봤나요? 새 전시용 조리대에 천장 패널은 비쳤지만 조리대와 같은 높이에서 든 휴대 조명은 비치지 않았어요.",
           "그러면 옆 가림판이 손 조명을 가렸나 봐요. 검사 담당자는 가림판이 아직 왼쪽 지지대에 있다고 했어요.",
           "방문객 시연을 하려면 가림판을 그대로 둬야 해요. 조명을 더 높은 받침대에 달아 다시 시험할 수 있을까요?",
           "남는 카메라 받침대를 쓰면 돼요. 고정 부품도 맞고 전시대 받침을 둘러 다리를 벌릴 수 있어요.",
@@ -1763,7 +1763,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "두 번째 남자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "두 번째 남자가 “아직 크기별로 분류하지 마세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "다른 도구로 부품을 재야 한다.",
                 "건축가가 온 방에 같은 마감을 골라야 한다.",
@@ -1914,7 +1914,7 @@
           },
           {
             "s": "M",
-            "t": "Look for the shape that has six points. The screws in the access cover won't turn with a straight blade."
+            "t": "Look for the six-point star shape. The screws in the access cover won't turn with a straight blade."
           },
           {
             "s": "W",
@@ -1935,7 +1935,7 @@
         ],
         "scriptKo": [
           "공용 전동 드라이버 세트에 긴 비트들이 없어졌어요. 대여 캐비닛에 교체 세트가 있지만 선반에 여러 모양이 섞여 있어요.",
-          "끝에 꼭짓점이 여섯 개 있는 모양을 찾으세요. 점검 덮개 나사는 일자 비트로는 돌아가지 않아요.",
+          "꼭짓점이 여섯 개인 별 모양을 찾으세요. 점검 덮개 나사는 일자 비트로는 돌아가지 않아요.",
           "저희 팀들이 합해서 긴 비트가 정확히 세 개 필요해요. 한 세트로 충분하면 여러 세트를 살 필요가 없어요.",
           "세 개 이상 들어 있는 세트 중 가장 적게 든 세트 하나로 가져가세요. 하나가 남으면 비상용으로 서랍에 두면 돼요.",
           "프로젝트 카드로 결제한 뒤 다른 수리 영수증과 함께 전표를 둘게요.",
@@ -1992,7 +1992,7 @@
                 "M 세트"
               ]
             },
-            "explain": "(C) “the shape that has six points” 및 “the smallest single pack that gives you at least three”는 별 모양 긴 비트가 한 팩에 세 개 이상 있어야 한다는 말이다. (A) 별 모양이지만 두 개다, (B) 네 개지만 사각형이다, (D) 낱개 두 개이고 일자형이다. bit는 ‘드라이버에 끼우는 날’이다."
+            "explain": "(C) “the six-point star shape” 및 “the smallest single pack that gives you at least three”는 별 모양 긴 비트가 한 팩에 세 개 이상 있어야 한다는 뜻이다. 조건을 충족하는 가장 작은 팩은 네 개가 든 O다. (A) 별 모양이지만 두 개다, (B) 네 개지만 사각형이다, (D) 낱개 두 개이고 일자형이다. bit는 ‘드라이버에 끼우는 날’이다."
           },
           {
             "type": "detail",
@@ -2149,7 +2149,7 @@
                 "N2"
               ]
             },
-            "explain": "(C) “the film can come off in a month” 및 “more than half of the visible light”는 필름을 뗄 수 있고 가시광을 절반 넘게 통과시켜야 한다는 뜻이다. (A) 뗄 수 없으며 35퍼센트다, (B) 70퍼센트지만 뗄 수 없다, (D) 제거는 가능하나 45퍼센트다. visible light는 ‘가시광’이다."
+            "explain": "(C) “the film can come off in a month” 및 “more than half of the visible light”는 필름을 뗄 수 있고 가시광을 절반 넘게 통과시켜야 한다는 뜻이다. O3는 떼어 낼 수 있고 60퍼센트를 통과시킨다. (A) 뗄 수 없으며 35퍼센트다, (B) 70퍼센트지만 뗄 수 없다, (D) 제거는 가능하나 45퍼센트다. visible light는 ‘가시광’이다."
           },
           {
             "type": "next",
@@ -2311,7 +2311,7 @@
                 "O-3"
               ]
             },
-            "explain": "(B) “choose the one that reaches that stage soonest” 및 “Hard enough for tape”는 테이프를 붙일 정도로 가장 빨리 굳는 도료를 고르라는 말이다. (A) 그 단계까지 4시간이다, (C) 만져 보기에는 가장 빨라도 6시간이다, (D) 테이프를 붙이려면 5시간 걸린다. harden은 ‘굳다’이다."
+            "explain": "(B) “choose the one that reaches that stage soonest” 및 “Hard enough for tape”는 테이프를 붙일 정도로 가장 빨리 굳는 도료를 고르라는 말이다. N-6는 3시간이면 테이프를 붙일 수 있다. (A) 그 단계까지 4시간이다, (C) 만져 보기에는 가장 빨라도 6시간이다, (D) 테이프를 붙이려면 5시간 걸린다. harden은 ‘굳다’이다."
           }
         ]
       }
@@ -2688,7 +2688,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “벽 쪽에 여유를 조금 둡시다”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "벽에 붙은 센서를 다른 사무실로 옮긴다.",
                 "기록팀 직원에게 휴식을 취하라고 한다.",
@@ -2853,7 +2853,7 @@
           "첫 장에 담는 내용을 좀 줄입시다. 새 유지보수 상품의 영업 안내서는 현재 자잘한 수리 목록을 길게 나열하며 시작합니다.",
           "상품 세 가지를 비교하는 사람은 연간 방문 횟수를 먼저 찾으려고 세부 수리 항목 전체를 읽지는 않을 겁니다. 첫 칸에 방문 횟수와 월 이용료를 넣으세요.",
           "뒤에 떼어 낼 수 있는 장에 전체 수리 목록을 넣을 자리가 있습니다. 고객이 나란히 대조하도록 제외 항목도 같은 종이에 넣으세요.",
-          "수정한 뒤 사무실 프린터로 한 부 출력하세요. 작은 칸이 여백 안에 들어가는지 확인해 주세요.",
+          "수정한 뒤 사무실 프린터로 한 부 출력하세요. 작은 칸이 여백을 침범하지 않고 인쇄 영역에 들어가는지 확인해 주세요.",
           "전 지점에 파일을 보내기 전에 견본을 읽겠습니다."
         ],
         "graphic": null,
@@ -2869,7 +2869,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “첫 장에 담는 내용을 좀 줄입시다”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "고객에게 상품마다 첫 페이지만 준다.",
                 "안내문 맨 앞의 세부 내용을 줄인다.",
@@ -2898,7 +2898,7 @@
                 "떼어 낼 수 있는 장에"
               ]
             },
-            "explain": "(D) “on the detachable sheet at the back”은 수리 전체 목록을 뒤쪽의 떼어 낼 수 있는 장에 놓으라는 뜻이다. (A) 고객이 제외 항목과 비교할 수 있게 한다, (B) 월 요금 아래는 방문 횟수를 둘 자리다, (C) 요금표 바깥면에 싣는다는 언급이 없다. detachable은 ‘분리할 수 있는’이다."
+            "explain": "(D) “on the detachable sheet at the back”은 수리 전체 목록을 뒤쪽의 떼어 낼 수 있는 장에 놓으라는 뜻이다. (A) 고객이 제외 항목과 비교할 수 있게 한다, (B) 월 요금과 방문 횟수는 맨 앞 장의 같은 칸에 넣는다, (C) 요금표 바깥면에 싣는다는 언급이 없다. detachable은 ‘분리할 수 있는’이다."
           },
           {
             "type": "suggest",
@@ -2915,11 +2915,11 @@
               "choices": [
                 "수리 목록에 잉크가 충분히 쓰이는지",
                 "고객이 방문 날짜를 바꿀 수 있는지",
-                "칸이 여백 안에 들어가는지",
+                "칸이 여백을 침범하지 않고 인쇄 영역에 들어가는지",
                 "지점마다 프린터를 교체할 수 있는지"
               ]
             },
-            "explain": "(C) “Check whether the small boxes stay within the page margins”는 시험 인쇄한 뒤 작은 상자들이 페이지 여백 안에 들어가는지 확인하라는 말이다. (A) 잉크 양을 확인하는 게 아니다, (B) 방문 날짜 변경은 점검 항목이 아니다, (D) 지점에 파일을 보내기 전 내부에서 확인한다. margin은 ‘여백’이다."
+            "explain": "(C) “Check whether the small boxes stay within the page margins”는 시험 인쇄한 뒤 작은 상자들이 페이지 여백을 침범하지 않는지 확인하라는 말이다. (A) 잉크 양을 확인하는 게 아니다, (B) 방문 날짜 변경은 점검 항목이 아니다, (D) 지점에 파일을 보내기 전 내부에서 확인한다. margin은 ‘여백’이다."
           }
         ]
       },
@@ -3107,16 +3107,16 @@
             "q": "What does the speaker mean by \"The form comes first\"?",
             "choices": [
               "Ask the stock team to remove both wheels.",
-              "Report the problem without bringing the equipment over.",
+              "Leave the equipment in place and report the problem at the table.",
               "Describe the missing straps instead of the wheels.",
               "Collect a new numbered wheel from the workshop."
             ],
             "answer": 1,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “먼저 기록부터 처리해 주세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "재고팀에 두 바퀴를 빼 달라고 한다.",
-                "장비를 옮겨 오기 전에 문제를 신고한다.",
+                "장비는 제자리에 두고 탁자로 돌아와 문제를 신고한다.",
                 "바퀴 대신 빠진 끈에 관해 설명한다.",
                 "작업장에서 번호가 붙은 새 바퀴를 수령한다."
               ]
@@ -3231,7 +3231,7 @@
                 "N-13"
               ]
             },
-            "explain": "(A) “The sample painted on Monday should go back” 및 “the first one ready for review”는 월요일 것을 제외하고 확인 가능 시간이 가장 빠른 견본을 내놓으라는 뜻이다. (B) 화요일 11시 30분으로 더 늦다, (C) 월요일에 칠해 제외된다, (D) 화요일 오후 2시가 되어야 볼 수 있다. ready for review는 ‘검토할 준비가 된’이다."
+            "explain": "(A) “The sample painted on Monday should go back” 및 “the first one ready for review”는 월요일 것을 제외하고 화요일 오전 11시에 가장 먼저 검토할 수 있는 M-04를 내놓으라는 뜻이다. (B) 화요일 11시 30분으로 더 늦다, (C) 월요일에 칠해 제외된다, (D) 화요일 오후 2시가 되어야 볼 수 있다. ready for review는 ‘검토할 준비가 된’이다."
           },
           {
             "type": "suggest",
@@ -3383,7 +3383,7 @@
                 "M"
               ]
             },
-            "explain": "(A) “shouldn't start on either route that uses them” 및 “view the finished slab”은 자갈에서 출발하지 않고 마지막에 마감 슬래브를 보여 주라는 뜻이다. (B) 자갈에서 시작해 임시 격자판으로 간다, (C) 마감 콘크리트로 가지만 자갈에서 시작한다, (D) 타일에서 출발하지만 임시 격자판으로 간다. grating은 ‘격자판’이다."
+            "explain": "(A) “shouldn't start on either route that uses them” 및 “view the finished slab”은 자갈에서 출발하지 않고 마감 슬래브를 보여 주라는 뜻이다. O는 타일로 시작해 마감 콘크리트로 이어진다. (B) 자갈에서 시작해 임시 격자판으로 간다, (C) 마감 콘크리트로 가지만 자갈에서 시작한다, (D) 타일에서 출발하지만 임시 격자판으로 간다. grating은 ‘격자판’이다."
           }
         ]
       }
@@ -3586,7 +3586,7 @@
         "test": 108,
         "type": "vocab",
         "difficulty": 3,
-        "q": "The folding partition came with a separate ------- listing the plates and screws that cannot be ordered individually.",
+        "q": "To help the installer check that no parts were missing, the folding partition came with a separate ------- listing the plates and screws in the carton.",
         "choices": [
           "inventory",
           "inspection",
@@ -3594,8 +3594,8 @@
           "forecast"
         ],
         "answer": 0,
-        "ko": "접이식 칸막이에는 개별적으로 주문할 수 없는 판과 나사를 열거한 별도의 구성품 목록이 들어 있었다.",
-        "explain": "(A) 따로 주문할 수 없는 판과 나사를 열거했으므로 해당 문서는 구성품 목록이다. (B) 검사 행위라는 뜻이다, (C) 예상 가격이나 수량을 쓴 견적이다, (D) 미래 상태를 예상하는 문서다. individually는 ‘개별로’이다."
+        "ko": "접이식 칸막이에는 설치 기사가 빠진 부품이 없는지 확인할 수 있도록 상자에 든 판과 나사를 나열한 별도의 구성품 목록이 들어 있었다.",
+        "explain": "(A) 배송된 상자에서 빠진 부품이 있는지 확인하도록 판과 나사를 열거했으므로 해당 문서는 구성품 목록이다. (B) 검사 행위라는 뜻이다, (C) 예상 가격이나 수량을 쓴 견적이다, (D) 미래 상태를 예상하는 문서다. carton은 ‘포장 상자’이다."
       },
       {
         "id": "m-p5-108-14",
@@ -3786,7 +3786,7 @@
           "had connected"
         ],
         "answer": 1,
-        "ko": "개관식이 시작할 무렵에는 전기 기사들이 천장 조명 설치를 모두 연결해 둔 상태일 것이다.",
+        "ko": "개관식이 시작할 무렵이면 전기 기사들이 마지막 천장 조명까지 연결해 둔 상태일 것이다.",
         "explain": "(B) 기준이 되는 개관식 시작은 미래이며 그보다 먼저 전기 기사들이 조명 연결을 끝내므로 능동형 미래완료를 쓴다. (A) 기사들이 연결되는 현재 진행 수동이다, (C) 기사들이 연결되는 미래완료 수동이다, (D) 과거 기준의 완료다. by the time은 ‘~할 때쯤에는’이다."
       },
       {
@@ -4023,7 +4023,7 @@
                 "회의 전에 나눠 주었습니다"
               ]
             },
-            "explain": "(C) “She is waiting for the second measurement”는 담당자가 배치도에 추가할 두 번째 실측값을 아직 기다린다는 뜻이다. 최종 배치도를 발행하지 않았다. (A) 회의 뒤 물러난다는 뜻이 아니다, (B) 이미 회람했다는 시간 관계가 맞지 않는다, (D) 회의 전에 배포한 것은 최종 배치도가 아니다. layout은 ‘배치도’이다."
+            "explain": "(C) “She is waiting for the second measurement”는 담당자가 배치도에 추가할 두 번째 실측값을 아직 기다린다는 뜻이다. 최종 배치도를 발행하지 않았다. (A) 회의 뒤 이미 배포된 배치도를 거둔다는 뜻이어서 미완성 상태와 맞지 않는다, (B) 이미 회람했다는 시간 관계가 맞지 않는다, (D) 회의 전에 배포한 것은 최종 배치도가 아니다. layout은 ‘배치도’이다."
           },
           {
             "blank": 2,
@@ -4120,7 +4120,7 @@
               "Separately",
               "For example",
               "As a consequence",
-              "Otherwise"
+              "Instead"
             ],
             "answer": 0,
             "ko": {
@@ -4128,10 +4128,10 @@
                 "별도로",
                 "예를 들어",
                 "그 결과",
-                "그렇지 않으면"
+                "그 대신"
               ]
             },
-            "explain": "(A) “only for the tester's name” 및 “the separate comment area”에서 점검자 이름과 이상 소리의 상세 내용을 서로 다른 곳에 기재하므로 분리를 뜻하는 부사가 맞다. (B) 이름 기입의 예시가 아니다, (C) 이름을 적었기 때문에 소리가 난 것이 아니다, (D) 부연 설명을 적는 영역을 별도로 지정한다. separately는 ‘별도로’이다."
+            "explain": "(A) “only for the tester's name” 및 “the separate comment area”에서 점검자 이름과 이상 소리의 상세 내용을 서로 다른 곳에 기재하므로 분리를 뜻하는 부사가 맞다. (B) 이름 기입의 예시가 아니다, (C) 이름을 적었기 때문에 소리가 난 것이 아니다, (D) Instead는 점검자 이름을 쓰는 대신 소리만 기록하라는 뜻이 된다. separately는 ‘별도로’이다."
           },
           {
             "blank": 2,
@@ -4390,7 +4390,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 10시 5분에 노릴 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오전 10시 5분에 노릴 씨가 “번호를 보니 알겠네요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "기사는 통 안에 기둥이 40개 들어 있는지 확인해야 한다.",
                 "작업자들은 다른 고객의 소포를 개봉하지 말아야 한다.",
@@ -5117,7 +5117,7 @@
             "body": [
               "Morlinet Business Square has started replacing its freestanding signs at the junction by the public steps. Each old sign carried arrows pointing to rooms in two separate buildings. When tenants moved, the owners had to order another wide panel even when only one arrow changed. [1] The panel also gave the same amount of room to destinations that drew very different numbers of people.",
               "A local fabricator has made a tall frame that accepts individual signs from the side. The first six slots carry permanent directions printed on metal. Two smaller spaces below them hold cards for visitors to short events, including one in the meeting hall that runs only in the evening.",
-              "The property office invited the bakery and training center to try the layout for two weeks. Both asked for the event cards to be readable by people waiting at the bottom of the steps. [2] They could read the permanent signs from there, but the event cards were partly hidden behind the pedestrian rail. [3] The fabricator has raised the two lower slots and ordered a sample with larger type.",
+              "The property office invited the bakery and training center to try the layout for two weeks. Both asked for the event cards to be readable by people waiting at the bottom of the steps. [2] During that check, they could read the permanent signs, but the event cards were partly hidden behind the pedestrian rail. [3] The fabricator has raised the two lower slots and ordered a sample with larger type.",
               "The modified sample will be installed on the next quiet morning. [4] Staff will move it back to the workshop if a person standing by the rail can still see only the top row of each event card."
             ]
           }
@@ -5129,7 +5129,7 @@
             "body": [
               "몰리넷 비즈니스 스퀘어가 공용 계단 옆 교차 지점의 독립형 표지판을 교체하기 시작했다. 기존 표지판에는 건물 두 곳의 방을 가리키는 화살표가 적혀 있었다. 임차사가 이사하면 화살표 하나만 달라져도 소유주는 넓은 패널 전체를 다시 주문해야 했다. [1] 안내를 찾는 사람의 수가 서로 크게 다른 목적지에도 패널은 똑같은 공간을 배정했다.",
               "지역 제작업체는 옆에서 개별 표지판을 끼울 수 있는 높은 틀을 만들었다. 위쪽 슬롯 여섯 개는 금속에 인쇄한 고정 방향 표지판을 담는다. 아래쪽 작은 공간 두 개에는 저녁에만 회의 홀에서 열리는 행사를 비롯해 단기 행사 방문객을 위한 카드를 끼운다.",
-              "자산 관리 사무실은 제과점과 교육 센터에 2주간 이 배치를 시험해 달라고 요청했다. 두 업체 다 계단 맨 아래에서 기다리는 사람이 행사 카드도 읽을 수 있게 해 달라고 했다. [2] 그곳에서 고정 표지판은 읽을 수 있지만 행사 카드는 보행자 난간 뒤에 일부 가려져 있었다. [3] 제작업체는 아래 슬롯 두 개의 위치를 높이고 큰 글자로 된 견본을 주문했다.",
+              "자산 관리 사무실은 제과점과 교육 센터에 2주간 이 배치를 시험해 달라고 요청했다. 두 업체 다 계단 맨 아래에서 기다리는 사람이 행사 카드도 읽을 수 있게 해 달라고 했다. [2] 확인해 보니 고정 표지판은 읽을 수 있었지만 행사 카드는 보행자 난간 뒤에 일부 가려져 있었다. [3] 제작업체는 아래 슬롯 두 개의 위치를 높이고 큰 글자로 된 견본을 주문했다.",
               "다음 번 조용한 아침에 수정한 견본을 설치한다. [4] 난간 옆에서 행사 카드마다 맨 윗줄만 계속 보인다면 직원이 견본을 작업장으로 다시 옮긴다."
             ]
           }
@@ -5200,7 +5200,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"From that spot, the lettering on the cards was at eye level with the rail itself.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The office arranged a reading check from that spot before sending the request to the fabricator.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5209,7 +5209,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "다음 문장이 들어갈 가장 알맞은 위치는 어디인가? “그 위치에서 보면 카드의 글자가 난간과 같은 눈높이에 놓였다.”",
+              "q": "다음 문장이 들어갈 가장 알맞은 위치는 어디인가? “제작업체에 요청을 보내기 전에 관리 사무실은 그 위치에서 표지판이 읽히는지 확인하도록 했다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5217,7 +5217,7 @@
                 "[4]"
               ]
             },
-            "explain": "(B) “people waiting at the bottom of the steps” 및 “partly hidden behind the pedestrian rail”에서 계단 아래를 that spot으로 받으며 카드가 가려진 이유를 설명하므로 두 내용 사이에 넣는다. (A) 계단 아래를 아직 언급하지 않았다, (C) 카드가 가려진다는 결과 뒤다, (D) 개선된 견본을 설치할 때다. at eye level은 ‘눈높이에’이다."
+            "explain": "두 업체가 계단 아래에서 카드를 읽을 수 있게 해 달라고 요청한 직후인 (B) [2]에 그 자리에서 확인했다는 문장이 들어간다. 바로 뒤 “During that check”가 이 확인을 가리킨다. (A) [1]은 기존 패널의 교체 문제다, (C) [3]에서는 이미 확인 결과를 말한 뒤다, (D) [4]는 새 견본을 설치하는 단계다. arrange a check는 ‘확인이 이뤄지도록 준비하다’이다."
           }
         ]
       },
@@ -5322,7 +5322,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "오전 11시 35분에 오랜넌 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오전 11시 35분에 오랜넌 씨가 “벽이 조용하게 해 둡시다”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "팀은 답변을 모두 편집실에서 녹음해야 한다.",
                 "팀은 출연자를 공용 벽에서 멀리 옮겨야 한다.",
@@ -5570,7 +5570,7 @@
             ],
             "body": [
               "The student group will stay in the studio while I take the readings tomorrow. I need the drummer and the guitarist to play for two minutes at each stop. I'll carry the device from the left edge of the stage to the two far seats after the first reading.",
-              "I visited the empty studio this morning to check where both steps are. Please put the loan case by the stage door rather than inside the rehearsal room; the students will be bringing in instruments at the same time and need the inside of the doorway clear. I will return the equipment to your office after lunch, well before the evening rehearsals. Please confirm that the desk will remain staffed then."
+              "I visited the empty studio this morning to check where both sets of steps are. Please put the loan case by the stage door rather than inside the rehearsal room; the students will be bringing in instruments at the same time and need the inside of the doorway clear. I will return the equipment to your office after lunch, well before the evening rehearsals. Please confirm that the desk will remain staffed then."
             ]
           }
         ],
@@ -5665,7 +5665,7 @@
                 "고정 공실 보고서"
               ]
             },
-            "explain": "(C) “mobile equipment in an occupied room” 및 “The student group will stay in the studio”에서 사용자가 있는 실내에서 장비를 들고 이동하며 측정하는 유형을 고른다. (A) 사람은 있지만 고정 장비가 조건이다, (B) 움직이는 장비를 빈 방에서 쓴다, (D) 빈 방과 고정 장비 조합이다. occupied는 ‘사람이 있는’이다.",
+            "explain": "(C) “mobile equipment in an occupied room” 및 “The student group will stay in the studio”에서 사용자가 있는 실내에서 장비를 들고 이동하며 측정하므로 행사 보고서를 고른다. (A) 사람은 있지만 고정 장비가 조건이다, (B) 움직이는 장비를 빈 방에서 쓴다, (D) 빈 방과 고정 장비 조합이다. occupied는 ‘사람이 있는’이다.",
             "crossRef": true
           },
           {
@@ -5687,7 +5687,7 @@
                 "계단 두 곳이 어디에 있는지"
               ]
             },
-            "explain": "(D) “to check where both steps are”는 아침에 빈 스튜디오에서 두 계단의 위치를 확인했다는 뜻이다. (A) 마이크는 대여 계측기에 있는 분리형 부품이다, (B) 제작 사무실의 위치를 알아본 것이 아니다, (C) 기타를 칠 학생은 내일 연주하는 사람이다. preliminary는 ‘사전의’이다."
+            "explain": "(D) “to check where both sets of steps are”는 아침에 빈 스튜디오에서 두 계단의 위치를 확인했다는 뜻이다. (A) 마이크는 대여 계측기에 있는 분리형 부품이다, (B) 제작 사무실의 위치를 알아본 것이 아니다, (C) 기타를 칠 학생은 내일 연주하는 사람이다. preliminary는 ‘사전의’이다."
           },
           {
             "type": "detail",
@@ -5878,7 +5878,7 @@
                 "잠글 수 없는 문을 닫기 위해"
               ]
             },
-            "explain": "(A) “hide the entire set of exposed boards”는 벽화를 떼는 동안 드러난 뒤판 전체를 가리라는 뜻이다. (B) 공지문은 화면 바깥 길 쪽에 보이게 단다, (C) 가림막으로 벽화를 들어 올리지 않는다, (D) 매표소 문을 가리지 말라고 했다. exposed는 ‘드러난’이다."
+            "explain": "(A) “hide the entire set of exposed boards”는 벽화를 떼는 동안 드러난 뒤판 전체를 가리라는 뜻이다. (B) 공지문은 가림막의 거리 쪽 면에 보이게 단다, (C) 가림막으로 벽화를 들어 올리지 않는다, (D) 매표소 문을 가리지 말라고 했다. exposed는 ‘드러난’이다."
           },
           {
             "type": "detail",
@@ -5920,7 +5920,7 @@
                 "멜런"
               ]
             },
-            "explain": "(C) “218 centimeters available” 및 “Use the widest screen that fits” 및 “a place to hang the temporary work notice”는 218센티미터 이내 최대 폭에서 공지문을 걸 수 있는 것을 고르라는 뜻이다. (A) 210센티미터지만 홀더가 없다, (B) 180센티미터로 더 좁다, (D) 240센티미터로 범위를 넘는다. holder는 ‘고정대’이다.",
+            "explain": "(C) “218 centimeters available” 및 “Use the widest screen that fits” 및 “a place to hang the temporary work notice”는 218센티미터 이내 최대 폭에서 공지문을 걸 수 있는 것을 고르라는 뜻이다. 210센티미터에 안내문 홀더가 달린 오스트가 맞다. (A) 210센티미터지만 홀더가 없다, (B) 180센티미터로 더 좁다, (D) 240센티미터로 범위를 넘는다. holder는 ‘고정대’이다.",
             "crossRef": true
           },
           {
@@ -6223,7 +6223,7 @@
               "Monverne Business Center security desk"
             ],
             "body": [
-              "During the trial, the west side doors will accept older staff passes until the controller for each entrance is replaced. A fully replaced controller reads only passes issued after October 1. The date printed under the portrait is the date of issue. Please direct anyone with a pass issued earlier than October 1 to the reception desk if the controller at their entrance has already been replaced.",
+              "During the trial, the west side doors will accept older staff passes until the controller for each entrance is replaced. A fully replaced controller reads only passes issued on or after October 1. The date printed under the portrait is the date of issue. Please direct anyone with a pass issued earlier than October 1 to the reception desk if the controller at their entrance has already been replaced.",
               "If a pass fails at an entrance with the old controller, ask the employee to hold it flat against the reader once more. A second failure on the old equipment should go into the log for that entrance. Do not collect a person's pass or put a full name in an incident report. The desk needs only the number under the portrait and the time of the incident."
             ]
           },
@@ -6274,7 +6274,7 @@
               "Subject: Two employees waiting near the entrance"
             ],
             "body": [
-              "Two staff members came to the desk this afternoon. The first is a stock clerk who tried her usual west loading door twice. She is carrying a pass issued in September. The second is an accountant with a pass issued on September 27. He had just tried the reader at the west office door once. I also received word that a cleaner tried the north side door twice at one o’clock. A filing clerk tried the west office reader twice after lunch and then went back to her desk.",
+              "Two staff members came to the desk this afternoon. The first is a stock clerk whose pass was rejected twice at her usual west loading door. She is carrying a pass issued in September. The second is an accountant with a pass issued on September 27. He had just tried the reader at the west office door once. I also received word that a cleaner tried the north side door twice at one o’clock. A filing clerk tried the west office reader twice after lunch and then went back to her desk.",
               "I wrote down the time of each incident on a piece of paper. We expect another group to arrive for a shift at three. Could you print a copy of the rules and put it on the holder beside my keyboard? I will help anyone who has to use another door."
             ]
           }
@@ -6286,7 +6286,7 @@
               "몬버른 비즈니스 센터 보안 창구"
             ],
             "body": [
-              "시범 운영 동안 서쪽 출입문은 각 출입구 제어기를 교체하기까지 기존 직원 이용증을 인식합니다. 교체가 완료된 제어기는 10월 1일 이후 발급된 이용증만 인식합니다. 사진 아래 적힌 날짜는 발급일입니다. 10월 1일 전에 발급된 이용증을 가진 사람의 출입구 제어기가 이미 교체됐다면 안내 데스크로 안내하세요.",
+              "시범 운영 동안 서쪽 출입문은 각 출입구 제어기를 교체하기까지 기존 직원 이용증을 인식합니다. 교체가 완료된 제어기는 10월 1일 당일 또는 그 이후에 발급된 이용증만 인식합니다. 사진 아래 적힌 날짜는 발급일입니다. 10월 1일 전에 발급된 이용증을 가진 사람의 출입구 제어기가 이미 교체됐다면 안내 데스크로 안내하세요.",
               "기존 제어기가 있는 출입구에서 이용증이 인식되지 않으면 판독기에 평평하게 한 번 더 대 달라고 하세요. 기존 장비에서 두 번째로 실패하면 해당 출입구의 기록에 올리세요. 직원 이용증을 거두거나 신고에 성명을 적지 않습니다. 창구에는 사진 아래의 번호와 발생 시각만 필요합니다."
             ]
           },
@@ -6335,7 +6335,7 @@
               "제목: 출입구 근처에서 기다리는 직원 두 명"
             ],
             "body": [
-              "오늘 오후 직원 두 명이 창구에 왔습니다. 첫 번째 사람은 재고 담당 직원으로 평소 쓰는 서쪽 하역장 출입문에서 두 번 시도했습니다. 9월에 발급된 이용증을 갖고 있습니다. 두 번째 사람은 회계 직원이며 이용증은 9월 27일에 발급됐습니다. 서쪽 사무실 출입문의 판독기를 바로 전에 한 번 이용해 보았습니다. 청소 직원도 1시에 북쪽 출입문에서 두 번 시도했다는 연락을 받았습니다. 서류 담당자는 점심 식사 후 서쪽 사무실 판독기를 두 번 이용하고 자기 자리로 돌아갔습니다.",
+              "오늘 오후 직원 두 명이 창구에 왔습니다. 첫 번째 재고 담당 직원은 평소 쓰는 서쪽 하역장 출입문에서 이용증 인식이 두 번 거부됐습니다. 9월에 발급된 이용증을 갖고 있습니다. 두 번째 사람은 회계 직원이며 이용증은 9월 27일에 발급됐습니다. 서쪽 사무실 출입문의 판독기를 바로 전에 한 번 이용해 보았습니다. 청소 직원도 1시에 북쪽 출입문에서 두 번 시도했다는 연락을 받았습니다. 서류 담당자는 점심 식사 후 서쪽 사무실 판독기를 두 번 이용하고 자기 자리로 돌아갔습니다.",
               "일이 일어난 시각을 각각 종이에 적었습니다. 3시에 교대 근무를 하러 다른 일행이 올 것으로 보입니다. 규정 사본을 출력해 제 키보드 옆 거치대에 두실 수 있나요? 다른 문을 이용해야 하는 분들을 돕겠습니다."
             ]
           }
@@ -6424,7 +6424,7 @@
                 "서류 담당자가 서쪽 사무실 판독기를 두 번 이용한 일"
               ]
             },
-            "explain": "(C) “A second failure on the old equipment” 및 “west loading door twice” 및 “Scheduled for October 12”에서 10월 9일에 아직 교체 전인 하역장 출입문에서 두 번 실패한 사례를 기록한다. (A) 회계 직원은 한 번 시도했다, (B) 북측 제어기는 8일에 교체했다, (D) 서쪽 사무실은 이미 교체했다. log는 ‘기록부’이다.",
+            "explain": "(C) “A second failure on the old equipment” 및 “was rejected twice at her usual west loading door” 및 “Scheduled for October 12”에서 10월 9일에 아직 교체 전인 하역장 출입문에서 두 번 실패한 사례를 기록한다. (A) 회계 직원은 한 번 시도했다, (B) 북측 제어기는 8일에 교체했다, (D) 서쪽 사무실은 이미 교체했다. log는 ‘기록부’이다.",
             "crossRef": true
           },
           {
