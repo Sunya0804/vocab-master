@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "restaurant",
+    "alt": "여자가 접시 한 장을 들고 탁자 뒤에 서 있다. 상판에는 접시 더미와 컵이 놓여 있다.",
+    "choices": [
+      "Several chairs are arranged around the table.",
+      "She's wiping the table with a cloth.",
+      "A woman is holding a plate.",
+      "She's carrying a tray of food."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "탁자 주위에 의자가 여러 개 놓여 있다.",
+        "여자가 천으로 테이블을 닦고 있다.",
+        "한 여자가 접시를 들고 있다.",
+        "여자가 음식이 담긴 쟁반을 나르고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "association"
+    ],
+    "explain": "(C) 'holding a plate'는 ‘접시를 들고 있다’라는 뜻으로, 탁자에 쌓인 접시와 따로 여자의 손에 접시 한 장이 보이므로 정답이다. (A)는 탁자 주위에는 의자가 없고, (B)는 여자는 천으로 상판을 닦고 있지 않으며, (D)는 여자가 들고 있는 것은 접시다.",
+    "id": "m-p1-25-01",
+    "test": 25,
+    "image": "images/mock/m1-25-1-v3.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "street",
+    "alt": "남자가 난간 앞 땅에 서서 나무 가까이에 긴 도구를 들고 있다.",
+    "choices": [
+      "He's climbing a ladder.",
+      "He's picking fruit from the tree.",
+      "He's watering the plants.",
+      "He's standing on the ground."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "남자가 사다리를 오르고 있다.",
+        "남자가 나무에서 열매를 따고 있다.",
+        "남자가 식물에 물을 주고 있다.",
+        "남자가 땅에 서 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "action",
+      "position"
+    ],
+    "explain": "(D) 'standing on the ground'는 ‘땅에 서 있다’라는 뜻으로, 남자의 양발이 나무 옆 땅에 그대로 닿아 있어 정답이다. (A)는 사다리가 보이지 않고, (B)는 열매를 손에 들고 있지 않으며, (C)는 물뿌리개나 물줄기도 보이지 않는다.",
+    "id": "m-p1-25-02",
+    "test": 25,
+    "image": "images/mock/m1-25-2-v3.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "home",
+    "alt": "전자레인지의 검은 문이 왼쪽으로 열려 있고, 기기 안쪽 입구에 밝은 그릇이 보인다.",
+    "choices": [
+      "He's opening a drawer beneath the counter.",
+      "He's drying a dish with a cloth.",
+      "The microwave door is closed.",
+      "A bowl is visible at the opening of the microwave."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "남자가 조리대 아래 서랍을 열고 있다.",
+        "남자가 천으로 접시를 닦고 있다.",
+        "전자레인지 문이 닫혀 있다.",
+        "전자레인지의 열린 입구에 그릇이 보인다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "being"
+    ],
+    "explain": "(D) 'visible at the opening'는 ‘입구에서 보이는’이라는 뜻으로, 문이 열린 전자레인지 입구에서 그릇의 둥근 몸체를 볼 수 있어 정답이다. (A)는 카운터 아래에 열린 서랍이 없고, (B)는 남자는 천을 들고 있지 않으며, (C)는 전자레인지 문은 열려 있다.",
+    "id": "m-p1-25-03",
+    "test": 25,
+    "image": "images/mock/m1-25-3-v3.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "warehouse",
+    "alt": "롤러 컨베이어 가운데에 닫힌 상자가 놓여 있고 뒤쪽 양옆에 두 사람이 서 있다.",
+    "choices": [
+      "They're loading boxes into a truck.",
+      "A box is resting on a roller conveyor.",
+      "The man is pushing the conveyor away.",
+      "Several boxes are stacked on the floor."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "두 사람이 트럭에 상자를 싣고 있다.",
+        "상자 하나가 롤러 컨베이어 위에 놓여 있다.",
+        "남자가 컨베이어를 밀어 옮기고 있다.",
+        "상자 여러 개가 바닥에 쌓여 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "action",
+      "being"
+    ],
+    "explain": "(B) 'resting on a roller conveyor'는 ‘롤러 컨베이어 위에 놓여 있다’라는 뜻으로, 상자의 바닥이 가로로 배열된 롤러 위에 닿아 있어 정답이다. (A)는 트럭이 보이지 않고, (C)는 남자는 컨베이어를 밀고 있지 않으며, (D)는 바닥에는 상자가 없다.",
+    "id": "m-p1-25-04",
+    "test": 25,
+    "image": "images/mock/m1-25-4-v3.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "transport",
+    "alt": "두 사람이 큰 차량 옆에 서 있고 그 사이 바닥에 바퀴 하나가 세워져 있다.",
+    "choices": [
+      "Two people are standing beside a vehicle and a wheel.",
+      "They're washing the side of the bus.",
+      "The bus is being driven out of the garage.",
+      "The woman is sitting in the driver's seat."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "두 사람이 차량과 바퀴 옆에 서 있다.",
+        "정비사들이 버스 옆면을 씻고 있다.",
+        "버스가 정비소 밖으로 나가고 있다.",
+        "여자가 운전석에 앉아 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "association",
+      "position"
+    ],
+    "explain": "(A) 'beside a vehicle and a wheel'는 ‘차량과 바퀴 옆에’라는 뜻으로, 두 사람 가까이 바퀴가 서 있고 바로 뒤에 차량 옆면이 보이므로 정답이다. (B)는 물을 뿌리거나 차를 닦지 않고, (C)는 차량을 운전하는 사람이 없으며, (D)는 여자는 차량 밖에 서 있다.",
+    "id": "m-p1-25-05",
+    "test": 25,
+    "image": "images/mock/m1-25-5-v3.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "outdoor-work",
+    "alt": "손잡이와 앞쪽 통풍구가 있는 상자형 발전기 두 대가 실내 바닥에 나란히 놓여 있다.",
+    "choices": [
+      "The units are stacked one on top of the other.",
+      "A worker is refueling a generator.",
+      "Two generators are set up side by side.",
+      "The cable reels are lying on the ground."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "장비가 위아래로 쌓여 있다.",
+        "작업자가 발전기에 연료를 넣고 있다.",
+        "발전기 두 대가 나란히 설치되어 있다.",
+        "케이블 릴들이 바닥에 누워 있다."
+      ]
+    },
+    "trap": [
+      "sound",
+      "absent",
+      "position"
+    ],
+    "explain": "(C) 'side by side'는 ‘나란히’라는 뜻으로, 손잡이와 통풍구가 달린 발전기 두 대가 같은 바닥에 좌우로 놓여 있어 정답이다. (A)는 장비의 높이가 같고, (B)는 연료를 보충하는 사람이 없으며, (D)는 바닥에 전선 릴이 놓여 있지 않다.",
+    "id": "m-p1-25-06",
+    "test": 25,
+    "image": "images/mock/m1-25-6-v3.webp"
+  }
+]
