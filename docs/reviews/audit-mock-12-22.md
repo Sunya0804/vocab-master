@@ -6,6 +6,7 @@
 | 13 | 200 | 0 | 4 | 7 |
 | 14 | 200 | 0 | 5 | 4 |
 | 15 | 200 | 0 | 4 | 5 |
+| 16 | 200 | 0 | 11 | 0 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -47,3 +48,14 @@
 | `m-p4-15-08` 1번 | high | C가 화물을 맡긴 생산자들이 요금을 낸다고 단정한다. 대본은 생산자 화물을 내륙 도매상으로 옮긴다고 설명하며, 누가 운송비를 지불하는지는 밝히지 않는다. | C를 `The previously empty return journeys now carry commercial cargo.`로 바꾸고 ‘전에는 빈 차로 돌아왔지만 이제는 돌아오는 길에 상업 화물을 싣는다.’로 옮긴다. |
 | `m-p5-15-04` | medium | `provide a short introduction to each panelist`는 토론자를 청중에게 소개하는 것과 각 토론자에게 소개를 제공하는 것을 구분하기 어렵다. | 문항을 `The organizers will ------- each panelist to the audience before the discussion begins.`로, 보기를 `introduce / introduces / introduced / introducing`으로 바꾼다. 번역은 ‘주최 측은 토론이 시작되기 전에 청중에게 각 토론자를 소개할 것이다.’로 맞춘다. |
 | `m-p7-15-04` 1번 | high | 영어 C의 `An active video participant`는 위원인지, 투표에 끝까지 참여하는지 조건을 제시하지 않는다. 한국어 C만 ‘영상으로 전 과정에 참여하는 위원’이라고 명시한다. | C를 `A committee member who can hear the discussion and vote by live video throughout the vote`로 바꾼다. 한국어는 ‘실시간 영상으로 논의를 들을 수 있고 투표 내내 참여할 수 있는 위원’으로 맞춘다. |
+| `m-p1-16-05` | high | 대체 텍스트에서 세면대를 수건걸이 아래라고 하지만, 사진에서 세면대는 수건걸이 왼쪽의 둥근 거울 아래에 있다. | 대체 텍스트를 ‘벽 오른쪽의 수건걸이에 수건 세 장이 나란히 걸려 있다. 왼쪽의 둥근 거울 아래 세면대 위에는 비누 받침과 컵이 있다.’로 고친다. |
+| `m-p2-16-18` | high | 영어에서 부정 확인 질문에 `No, they're the same ...`은 인상되지 않았다는 확인이다. 한국어 부정 확인 ‘올린 건 아니죠?’ 뒤의 ‘아니요’는 앞부분만 들으면 인상했다는 응답으로 해석될 수 있다. | 한국어 B를 ‘네, 지난 분기와 같은 가격이에요.’로 옮긴다. |
+| `m-p2-16-24` | high | `website traffic`을 ‘웹사이트 방문자 수’로 옮겨 같은 사람의 반복 방문을 포함하는 트래픽을 고유 방문자 수로 좁혔다. | 질문을 ‘업데이트 후 웹사이트 유입량이 크게 줄었어요.’로 바꾸고 해설에도 ‘유입량 감소’로 쓴다. |
+| `m-p3-16-01` 3번 | high | 대본은 시안을 승인하면 금요일에 인쇄물이 준비된다고 한다. 질문의 `receive the cards by Friday`는 사무실 배송 도착 시점까지 금요일로 가정한다. | 질문을 `What must the woman do for the cards to be ready on Friday?`로 바꾸고 ‘명함이 금요일에 준비되려면 여자는 무엇을 해야 하는가?’로 옮긴다. |
+| `m-p3-16-11` 2번 | high | 대본은 열 상자에 대한 할인 견적을 문의하기로 했으므로 표 가격이 실제 결제액으로 확정되지 않았다. A는 할인 전 기본 운임이다. | 질문을 `According to the graphic, what is the listed rate per parcel before any discount?`로 바꾸고 ‘시각 자료에서 할인 전 소포당 기본 운임은 얼마인가?’로 옮긴다. |
+| `m-p4-16-02` 3번 | high | 대본은 지상층 회의실을 권한다. B의 `bottom floor`와 ‘맨 아래층’은 지하층이 있는 건물에서 다른 위치를 가리킨다. | B를 `Using the ground-floor conference rooms`로 바꾸고 ‘지상 1층 회의실을 이용한다’로 옮긴다. |
+| `m-p4-16-03` 3번 | high | 대본은 모두 직원 휴게실에서 커피를 마시며 원하면 관리자에게 질문할 수 있다고 한다. 정답 A는 청자들이 질문을 할 것이라고 단정한다. | A를 `Have coffee in the staff lounge`(직원 휴게실에서 커피를 마신다)로 바꾸고 해설에 ‘원하는 청자는 그 자리에서 운영 관리자에게 질문할 수도 있다.’를 덧붙인다. |
+| `m-p5-16-19` | high | 해설은 평균 배송 기간 단축과 배송 지연 불만 증가가 모순이라고 한다. 평균이 줄어도 일부 배송 지연에 대한 불만은 늘 수 있고, `since`만으로 두 사건의 인과관계가 정해지지 않는다. | 문항을 `As a result of the two-day reduction in average shipping times, customers’ complaints about delayed deliveries have ------- considerably.`로 바꾼다. 번역에 ‘평균 배송 기간이 이틀 줄어든 결과’를 반영한다. |
+| `m-p5-16-21` | high | `binding`은 결정을 따라야 할 의무를 뜻한다. 문장과 해설은 그 단어가 법원에 이의를 제기할 수 없다는 뜻이라고 정의한다. | 문항을 `The arbitrator's decision is -------, meaning both companies are required to comply with it.`으로 고친다. 번역은 ‘중재인의 결정은 구속력이 있어 두 회사 모두 이를 따라야 한다.’로 맞춘다. |
+| `m-p7-16-12` 5번 | high | 이메일의 `issue a full credit`을 ‘전액 적립’으로 옮겨, 부적합 제품 대금을 거래 계정에서 차감한다는 뜻이 포인트 적립으로 읽힌다. | 이메일·A·해설을 ‘부적합한 파우치를 회수하고 해당 금액 전액을 청구 계정에서 차감 처리한다.’로 맞춘다. |
+| `m-p7-16-13` 2번 | high | 해설과 C는 520kg 화물을 몇 분 만에 하역한 사실에서 지게차를 미리 예약했다고 단정한다. 공지는 예약하지 않은 화물이 오래 기다릴 수 있다고만 말한다. | C를 `It required a forklift because it exceeded the weight threshold.`로 바꾸고 ‘기준 무게를 넘어 하역에 지게차가 필요했다.’로 옮긴다. 해설은 T2의 520kg과 500kg 초과 규정을 연결한다. |
