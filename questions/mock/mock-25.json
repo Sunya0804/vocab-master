@@ -450,16 +450,16 @@
         "difficulty": 2,
         "q": "How do we apply for the equipment upgrade budget?",
         "choices": [
-          "The spare laptop is in the cabinet.",
-          "The staff parking lot is full.",
+          "Upgrade the software first.",
+          "The budget spreadsheet has three tabs.",
           "Submit a request through your manager."
         ],
         "answer": 2,
         "ko": {
           "q": "장비 개선 예산은 어떻게 신청하나요?",
           "choices": [
-            "예비 노트북은 보관함에 있어요.",
-            "직원 주차장은 꽉 찼어요.",
+            "먼저 소프트웨어를 업그레이드하세요.",
+            "예산 스프레드시트에는 탭이 세 개 있어요.",
             "관리자를 통해 요청서를 내세요."
           ]
         },
@@ -467,7 +467,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "(C) “Submit a request through your manager”는 관리자를 통해 예산을 신청하는 절차입니다. (A)의 노트북 보관 위치와 (B)의 주차장 상태는 예산 신청 절차와 무관합니다. submit a request는 ‘요청서를 제출하다’입니다.",
+        "explain": "(C) “Submit a request through your manager”는 관리자를 통해 예산을 신청하는 절차입니다. (A)는 소프트웨어를 먼저 갱신하라는 지시입니다. 장비 예산 신청은 별개의 절차입니다. (B)는 예산 스프레드시트의 구성을 말합니다. submit a request는 ‘요청서를 제출하다’입니다.",
         "test": 25,
         "id": "m-p2-25-11"
       },
@@ -607,7 +607,7 @@
         "q": "The vendor hasn't shipped the molds yet, has it?",
         "choices": [
           "They said the molds need one more inspection.",
-          "The office has a new phone number.",
+          "The mold is broken.",
           "Ship it by Friday."
         ],
         "answer": 0,
@@ -615,7 +615,7 @@
           "q": "업체가 아직 금형을 보내지 않았죠?",
           "choices": [
             "금형을 한 번 더 검사해야 한다고 했어요.",
-            "사무실 전화번호가 바뀌었어요.",
+            "금형이 깨졌어요.",
             "금요일까지 보내세요."
           ]
         },
@@ -623,7 +623,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "(A) “the molds need one more inspection”은 금형을 한 번 더 검사해야 해 발송 전이라는 뜻입니다. (B)는 사무실 전화번호 변경이고, (C)는 금요일까지 보내라는 지시라 업체의 현재 발송 여부를 설명하지 않습니다. ship은 ‘발송하다’입니다.",
+        "explain": "(A) “the molds need one more inspection”은 금형을 한 번 더 검사해야 해 발송 전이라는 뜻입니다. (B)는 파손을 말하고, (C)는 금요일까지 보내라는 지시라 업체의 현재 발송 여부를 설명하지 않습니다. ship은 ‘발송하다’입니다.",
         "test": 25,
         "id": "m-p2-25-17"
       },
@@ -632,7 +632,7 @@
         "difficulty": 2,
         "q": "Should we replace the motor now or wait for the annual shutdown?",
         "choices": [
-          "The workshop walls were painted gray.",
+          "The motor is loud.",
           "Now—we can't risk another stoppage.",
           "The shutdown was announced."
         ],
@@ -640,7 +640,7 @@
         "ko": {
           "q": "모터를 지금 교체할까요, 연례 가동 중단 때 할까요?",
           "choices": [
-            "작업장 벽을 회색으로 칠했어요.",
+            "모터가 시끄러워요.",
             "지금이요, 또 멈출 위험을 질 수 없어요.",
             "가동 중단이 발표됐어요."
           ]
@@ -649,7 +649,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "(B) “Now—we can't risk another stoppage”는 또 멈출 위험을 감수하기 어려워 지금 모터를 바꾸자는 답입니다. (A)는 벽의 색, (C)는 정기 중단 발표 사실이므로 모터를 어느 때 바꿀지 말하지 않습니다. stoppage는 ‘가동 중단’입니다.",
+        "explain": "(B) “Now—we can't risk another stoppage”는 또 멈출 위험을 감수하기 어려워 지금 모터를 바꾸자는 답입니다. (A)는 큰 소음, (C)는 정기 중단 공지만 가리켜 두 시점을 고르지 않습니다. stoppage는 ‘가동 중단’입니다.",
         "test": 25,
         "id": "m-p2-25-18"
       },
@@ -685,7 +685,7 @@
         "q": "Could you label these boxes before the shift ends?",
         "choices": [
           "Of course, I'll start now.",
-          "The break room has three tables.",
+          "The boxes are empty.",
           "The shift was long."
         ],
         "answer": 0,
@@ -693,7 +693,7 @@
           "q": "근무 끝나기 전에 이 상자들에 라벨을 붙여 줄 수 있어요?",
           "choices": [
             "물론이죠, 지금 시작할게요.",
-            "휴게실에는 탁자가 세 개 있어요.",
+            "상자들은 비어 있어요.",
             "근무가 길었어요."
           ]
         },
@@ -701,7 +701,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "(A) “Of course, I'll start now”에서 화자는 교대가 끝나기 전 상자에 라벨을 붙이기 시작하겠다고 합니다. (B)는 휴게실의 탁자 수, (C)는 지난 근무 시간의 길이를 말하므로 상자에 라벨을 붙여 달라는 부탁에 답하지 않습니다. label은 여기서 ‘라벨을 붙이다’입니다.",
+        "explain": "(A) “Of course, I'll start now”에서 화자는 교대가 끝나기 전 상자에 라벨을 붙이기 시작하겠다고 합니다. (B)는 상자의 내용물, (C)는 근무 시간의 길이를 말합니다. label은 여기서 ‘라벨을 붙이다’입니다.",
         "test": 25,
         "id": "m-p2-25-20"
       },
@@ -710,7 +710,7 @@
         "difficulty": 2,
         "q": "Would you mind showing the auditors the storage area?",
         "choices": [
-          "The cafeteria serves soup on Mondays.",
+          "The audit report is twelve pages long.",
           "Not at all—I'll meet them at nine.",
           "I stored it upstairs."
         ],
@@ -718,7 +718,7 @@
         "ko": {
           "q": "감사관들에게 보관 구역을 안내해 줄 수 있어요?",
           "choices": [
-            "구내식당에서는 월요일에 수프를 제공해요.",
+            "감사 보고서는 열두 쪽이에요.",
             "그럼요, 9시에 만나기로 할게요.",
             "저는 그걸 위층에 보관했어요."
           ]
@@ -727,7 +727,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "(B) “Not at all—I'll meet them at nine”은 감사자에게 보관 구역을 보여 주는 부탁을 받아들여 9시에 만나겠다는 뜻입니다. (A)의 월요일 메뉴와 (C)의 물건 보관 위치는 감사관 안내를 맡을 수 있는지와 무관합니다. not at all은 여기서 ‘물론 괜찮다’입니다.",
+        "explain": "(B) “Not at all—I'll meet them at nine”은 감사자에게 보관 구역을 보여 주는 부탁을 받아들여 9시에 만나겠다는 뜻입니다. (A)는 감사 보고서 분량, (C)는 물건을 둔 위치를 말합니다. 둘 다 감사관에게 보관 구역을 안내해 달라는 부탁에 답하지 않습니다. not at all은 여기서 ‘물론 괜찮다’입니다.",
         "test": 25,
         "id": "m-p2-25-21"
       },
