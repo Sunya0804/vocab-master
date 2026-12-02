@@ -40,7 +40,7 @@
         "photoType": "single",
         "place": "shop",
         "image": "images/mock/m1-113-2.webp",
-        "alt": "남자가 걸이대에 걸린 코트의 가로 솔기를 따라 줄자를 대고 있다.",
+        "alt": "남자가 걸이대에 걸린 코트의 허리 부분에 가로로 줄자를 대고 있다.",
         "choices": [
           "A man is measuring a hanging garment.",
           "A man is wearing a coat with a hood.",
@@ -56,7 +56,7 @@
             "남자가 재봉틀로 옷을 꿰매고 있다."
           ]
         },
-        "explain": "(A) “A man is measuring a hanging garment”는 남자가 걸이대에 걸린 옷의 솔기에 줄자를 대어 치수를 잰다는 뜻이다. (B) 코트는 남자가 입지 않고 걸려 있다, (C) 걸이대는 움직이지 않는다, (D) 재봉틀이 아니라 줄자를 쓰고 있다. garment는 ‘옷’이다.",
+        "explain": "(A) “A man is measuring a hanging garment”는 남자가 걸이대에 걸린 옷의 허리 부분에 줄자를 대어 치수를 잰다는 뜻이다. (B) 코트는 남자가 입지 않고 걸려 있다, (C) 걸이대는 움직이지 않는다, (D) 재봉틀이 아니라 줄자를 쓰고 있다. garment는 ‘옷’이다.",
         "trap": [
           "position",
           "action",
@@ -172,7 +172,7 @@
           "choices": [
             "바구니 한 개가 열린 문에 걸려 있다.",
             "출입구가 널빤지로 막혀 있다.",
-            "계단 양쪽에 바구니가 하나씩 놓여 있다.",
+            "낮은 돌계단 양쪽에 바구니가 하나씩 놓여 있다.",
             "바구니들이 창 옆에 포개져 있다."
           ]
         },
@@ -387,7 +387,7 @@
             "틀은 참나무 원목으로 만들었어요."
           ]
         },
-        "explain": "(B) “My current visit ends in ten minutes”는 지금 하는 방문이 10분 뒤에 끝나므로 그 후에 문틀을 봐 줄 수 있다는 뜻이다. (A) check를 은행에 넣은 수표라는 뜻으로 썼다, (C) 문틀의 재질이다. door frame은 ‘문틀’이다.",
+        "explain": "(B) “My current visit ends in ten minutes”는 지금 진행 중인 방문을 10분 뒤에 마치므로 그때부터 다음 일을 볼 수 있다는 답이다. (A) check를 은행에 넣은 수표라는 뜻으로 썼다, (C) 문틀의 재질이다. door frame은 ‘문틀’이다.",
         "trap": [
           "repeat-word",
           "related-word"
@@ -487,7 +487,7 @@
           "q": "건물 견학에 몇 명이 등록했나요?",
           "choices": [
             "동쪽 현관 밖에서요.",
-            "건물주 사무실의 두 명을 포함해 여덟 명이에요.",
+            "건물주 사무실에서 온 두 명을 포함해 여덟 명이에요.",
             "목요일에 계약서에 서명했어요."
           ]
         },
@@ -614,7 +614,7 @@
         ],
         "answer": 2,
         "ko": {
-          "q": "페인트공들이 계단실을 끝내지 못한 이유가 뭔가요?",
+          "q": "페인트공들이 계단실 도장을 끝내지 못한 이유가 뭔가요?",
           "choices": [
             "네, 계단은 사용할 수 있어요.",
             "페인트는 연한 파란색이었어요.",
@@ -640,7 +640,7 @@
         ],
         "answer": 2,
         "ko": {
-          "q": "서비스 승강기는 정오까지 쓸 수 없죠?",
+          "q": "화물용 승강기는 정오까지 쓸 수 없죠?",
           "choices": [
             "점심 메뉴는 온라인에 있어요.",
             "제가 혼자 상자를 들었어요.",
@@ -935,11 +935,11 @@
               "choices": [
                 "흙 자루",
                 "호스",
-                "새 받침대",
+                "새 팔레트",
                 "인쇄한 견학 지도"
               ]
             },
-            "explain": "(B) “I'll get the hose so we can empty those first”에서 두 물통의 물을 빼기 위해 먼저 호스를 가져온다고 한다. (A)의 흙은 남겨 둘 물통이 필요한 이유다. (C)의 팔레트는 물을 뺀 통을 놓을 곳이고, (D)의 견학 안내도는 물을 빼는 도구가 아니며, empty는 ‘비우다’라는 뜻이다."
+            "explain": "(B) “I'll get the hose so we can empty those first”에서 두 물통의 물을 빼기 위해 먼저 호스를 가져온다고 한다. (A)의 흙은 남겨 둘 물통이 필요한 이유다. (C)의 팔레트는 물을 뺀 통을 놓을 곳이고 새것을 가져오지는 않으며, (D)의 견학 안내도는 물을 빼는 도구가 아니며, empty는 ‘비우다’라는 뜻이다."
           }
         ]
       },
@@ -1151,7 +1151,7 @@
                 "층 번호"
               ]
             },
-            "explain": "(D) “I'll add the floor numbers just before I seal the box”는 상자를 봉하기 직전에 봉투에 각각의 층 번호를 적겠다는 뜻이다. (A) 방문 날짜를 적는 게 아니다, (B) 배송료를 기록하는 것이 아니다, (C) 건물 주소는 이미 적혀 있다. seal은 ‘봉하다’이다."
+            "explain": "(D) “I'll add the floor numbers just before I seal the box”는 상자를 봉하기 직전에 봉투에 각각의 층 번호를 적겠다는 뜻이다. (A) 방문 날짜를 적는 게 아니다, (B) 배송료를 기록하는 것이 아니다, (C) 이미 적힌 주소는 배송할 건물의 주소이며 공급업체 주소를 새로 적지 않는다. seal은 ‘봉하다’이다."
           }
         ]
       },
@@ -1297,8 +1297,8 @@
           "저희가 세탁 업체까지 러그를 직접 가져다줬어요. 맡길 때 받은 영수증에 가게 주소가 나올 거예요.",
           "그러네요. 계산원이 하단에 저희 기사 이름도 적었어요.",
           "세탁 업체 회계 데스크에 사본을 보내세요. 구매팀에 전달하기 전에 새 송장을 요청하세요.",
-          "오늘 아침에 연락할게요. 지급 번호도 같이 넣을까요?",
-          "아직 지급하지 않았으니 대신 송장 번호를 넣으세요."
+          "오늘 아침에 연락할게요. 결제 참조 번호도 같이 넣을까요?",
+          "아직 결제하지 않았으니 대신 송장 번호를 넣으세요."
         ],
         "graphic": null,
         "questions": [
@@ -1358,12 +1358,12 @@
               "q": "여자는 어느 번호를 보내야 하는가?",
               "choices": [
                 "러그의 재고 번호",
-                "지급 번호",
+                "결제 참조 번호",
                 "송장 번호",
                 "기사 전화번호"
               ]
             },
-            "explain": "(C) “We haven't paid yet, so include the invoice number instead”는 아직 결제하지 않아 결제 번호 대신 송장 번호를 보내라는 뜻이다. (A) 러그의 재고 관리 번호가 아니다, (B) 결제가 이루어지지 않았다, (D) 기사 정보는 영수증에 있는 이름이다. invoice number는 ‘송장 번호’이다."
+            "explain": "(C) “We haven't paid yet, so include the invoice number instead”는 아직 결제하지 않아 결제 참조 번호 대신 송장 번호를 보내라는 뜻이다. (A) 러그의 재고 관리 번호가 아니다, (B) 결제가 이루어지지 않았다, (D) 기사 정보는 영수증에 있는 이름이다. invoice number는 ‘송장 번호’이다."
           }
         ]
       },
@@ -1512,7 +1512,7 @@
         "scriptKo": [
           "이 타일 견본을 데스크에 맡겨도 될까요? 디자이너가 오후 예산 회의 전에 들러요.",
           "물론이죠. 두 상자 모두 디자이너용인가요? 아니면 작은 건 저희가 만드는 진열에 쓰는 건가요?",
-          "둘 다 디자이너용이에요. 작은 상자에는 큰 상자 속 타일에 어울리는 줄눈 색상 견본이 있어요.",
+          "둘 다 디자이너용이에요. 작은 상자에는 큰 상자 속 타일에 어울리는 줄눈재 색상 견본이 있어요.",
           "좋아요. 그분이 오실 때까지 카운터 밑에 둘게요. 받으실 때 서명해야 하나요?",
           "아니요, 하지만 주문서 사본을 가져가시라고 해 주세요.",
           "두 상자 사이에 사본 한 부를 넣을게요."
@@ -1554,7 +1554,7 @@
               "q": "작은 상자에는 무엇이 들어 있는가?",
               "choices": [
                 "진열용 공구",
-                "줄눈 색상 견본",
+                "줄눈재 색상 견본",
                 "타일 견본 몇 개",
                 "영수증 모음"
               ]
@@ -1619,7 +1619,7 @@
           "페인트공이 이 방에서 시작할 수 있도록 물품 선반을 비웠어요. 페인트가 마르면 세척제 병을 다시 둘까요?",
           "깊은 쟁반이 있는 선반은 비워 두세요. 새 수습 직원에게 줄 손 공구 세트를 주문했어요.",
           "공구가 케이스에 들어 올까요? 그 선반과 위 칸 사이 공간이 적어요.",
-          "상자에 따로따로 담겨 와요. 떨어지지 않게 쟁반에 눕혀 둘 수 있어요.",
+          "고정하지 않고 판지 상자에 담아 보내요. 떨어지지 않게 쟁반에 눕혀 둘 수 있어요.",
           "그럼 쟁반 앞 가장자리에 수습 직원 이름을 적을게요.",
           "나중에 다른 직원이 쓸 수 있으니 떼기 쉬운 라벨을 쓰세요."
         ],
@@ -1661,7 +1661,7 @@
               "choices": [
                 "이미 이름을 표시했다.",
                 "전용 케이스에 담겨 배송된다.",
-                "상자에 따로따로 담겨 도착한다.",
+                "고정되지 않은 채 판지 상자에 담겨 도착한다.",
                 "교육을 받고 반납해야 한다."
               ]
             },
@@ -1856,7 +1856,7 @@
                 "다른 단체가 테라스를 예약했다."
               ]
             },
-            "explain": "“because the outside benches are being replaced”에서 야외 벤치 교체 때문에 워크숍을 실내에서 열기로 했으므로 (B)가 답이다. (A)의 비 예보나 (C)의 식물 보온은 장소 변경 이유로 제시되지 않았다. (D)와 달리 테라스 예약 문제가 아닌 시설 교체이며, replace는 ‘교체하다’다."
+            "explain": "(B) “because the outside benches are being replaced”는 야외 벤치 교체 때문에 워크숍을 실내로 옮긴다는 뜻이다. (A) 폭우 예보는 대화에 나오지 않는다. (C) 식물을 따뜻한 곳에 보관해야 한다는 지시가 없다. (D) 다른 단체의 예약이 아니라 기존 공간의 시설 공사 때문에 옮긴다. replace는 ‘교체하다’이다."
           },
           {
             "type": "next",
@@ -2008,7 +2008,7 @@
                 "지문이 잘 보였다."
               ]
             },
-            "explain": "“the gloss version showed fingerprints”에서 이전에 유광 마감을 쓰자 손자국이 보였으므로 (D)다. (A)의 밝은 색이 아닌 광택의 차이를 비교했고, (B)의 재고나 (C)의 절단 가능 여부를 따지지 않았다. 마감이 바뀐 이유는 지문이 잘 드러나기 때문이며, gloss는 ‘광택이 있는 마감’이다."
+            "explain": "(D) “the gloss version showed fingerprints”에서 이전 작업에서 사용한 유광 마감에 손자국이 눈에 띄었기 때문에 새틴 마감을 골랐다. (A)는 색이 너무 밝았다는 뜻이지만 문제는 표면에 남은 손자국이다. (B)의 지역 재고는 논의하지 않는다. (C)의 절단 여부는 견본판을 전시용 받침에 맞출지에 관한 질문이다. gloss는 ‘유광 마감’이다."
           },
           {
             "type": "next",
@@ -2280,7 +2280,7 @@
                 "길이가 서로 다르다."
               ]
             },
-            "explain": "(B) “There's still dust left from the cutting machine”은 자르고 난 뒤 견본 뒤쪽에 먼지가 남았다는 뜻이다. 붙이기 전에 이를 닦는다. (A) 마감을 각각 다르게 할 필요가 없다, (C) 잘못된 라벨이 이미 붙었다는 말이 아니다, (D) 너비는 모두 16센티미터다. wipe는 ‘닦다’이다."
+            "explain": "(B) “There's still dust left from the cutting machine”은 자르고 난 뒤 견본 뒤쪽에 먼지가 남았다는 뜻이다. 붙이기 전에 이를 닦는다. (A) 마감을 각각 다르게 할 필요가 없다, (C) 잘못된 라벨이 이미 붙었다는 말이 아니다, (D) 견본의 길이 차이로 닦는 게 아니다. 절단 과정에서 뒷면에 먼지가 남았다고 한다. wipe는 ‘닦다’이다."
           },
           {
             "type": "graphic",
@@ -2439,7 +2439,7 @@
           "오래된 양수장의 이 구역은 밸브 갤러리로 불립니다. 난간 옆의 바퀴들이 한때 마을 각지로 흐르는 물을 조절했습니다.",
           "테두리 폭이 넓은 바퀴는 매일 아침 돌려 강 건너 세탁 건물에 물을 공급하는 데 썼습니다.",
           "배관에는 이제 물이 흐르지 않지만 작은 바퀴 하나를 바닥 조명에 연결해 방문객이 옛 경로를 보도록 했습니다.",
-          "그 바퀴를 돌린 뒤 불빛을 따라 앞벽으로 가서 그곳에 게시된 그림과 이동 경로를 비교해 보세요.",
+          "그 바퀴를 돌린 뒤 불빛을 따라 앞벽으로 가서 그곳에 게시된 도면과 불빛이 나타내는 옛 물길을 비교해 보세요.",
           "차례대로 하세요. 일행 모두가 해 보면 기관실로 가겠습니다."
         ],
         "graphic": null,
@@ -2937,7 +2937,7 @@
           },
           {
             "s": "W",
-            "t": "We will confirm when the regular path has reopened in our lunchtime update."
+            "t": "In our lunchtime update, we will confirm whether the regular path has reopened."
           }
         ],
         "scriptKo": [
@@ -3010,7 +3010,7 @@
                 "저녁 주민 회의에서"
               ]
             },
-            "explain": "(A) “confirm when the regular path has reopened in our lunchtime update”는 정오 무렵 방송에서 원래 통로를 다시 열었는지 알려 준다는 뜻이다. (B) 보트 사무소는 통행 지점이다, (C) 계단에는 방향 표지가 있다, (D) 저녁 회의에서 알리는 일이 아니다. reopen은 ‘다시 열다’이다."
+            "explain": "(A) “In our lunchtime update, we will confirm whether the regular path has reopened”는 정오 무렵 방송에서 원래 통로를 다시 열었는지 알려 준다는 뜻이다. (B) 보트 사무소는 통행 지점이다, (C) 계단에는 방향 표지가 있다, (D) 저녁 회의에서 알리는 일이 아니다. reopen은 ‘다시 열다’이다."
           }
         ]
       },
@@ -3131,7 +3131,7 @@
           },
           {
             "s": "M",
-            "t": "The staff members will work there in the morning, so send them a list of requests that still need a visit before the desk closes today."
+            "t": "The staff members will work there in the morning, so before the desk closes today, send them a list of the requests that still need a visit."
           },
           {
             "s": "M",
@@ -3789,7 +3789,7 @@
         "test": 113,
         "type": "pos",
         "difficulty": 1,
-        "q": "The engineer explained how the new heating controls would make temperature adjustments more ------- throughout the building.",
+        "q": "The engineer explained how the new heating controls would maintain more ------- temperature levels throughout the building.",
         "choices": [
           "consistency",
           "consistently",
@@ -3797,8 +3797,8 @@
           "consisting of"
         ],
         "answer": 2,
-        "ko": "기술자는 새 난방 제어장치로 건물 전체에서 온도를 더 일정하게 조절하는 방법을 설명했다.",
-        "explain": "(C) make 뒤에 목적어 temperature adjustments가 오고 조정 방식의 상태를 나타내는 형용사가 필요하다. (A) ‘일관성’이라는 명사다, (B) ‘일관되게’라는 부사다, (D) ‘~로 이루어진’이라는 분사구다. consistent는 ‘일관된’이다."
+        "ko": "기술자는 새 난방 제어 장치가 건물 곳곳의 온도를 더 일정하게 유지하는 원리를 설명했다.",
+        "explain": "(C) more와 명사구 temperature levels 사이에는 온도 수준을 꾸미는 형용사가 필요하다. (A) consistency는 ‘일관성’이라는 명사로 more consistency temperature levels는 성립하지 않는다. (B) consistently는 부사라 temperature levels를 직접 꾸미지 못한다. (D) consisting of의 뒤에는 구성 요소가 필요한데, 온도 수준을 무엇으로 구성한다는 뜻은 문맥과 어긋난다. consistent는 여기서 ‘일정한’이다."
       },
       {
         "id": "m-p5-113-27",
@@ -3889,7 +3889,7 @@
         "paragraphsKo": [
           "목요일 작업팀이 로비 안내판 뒤 벽을 칠합니다. 유리는 제자리에 둬도 되지만 벽을 칠하는 동안 {1} 덮개가 필요합니다. 방문자 명부 옆 책상에 투명 필름 한 롤을 놓았습니다. 그 필름을 사용하세요.",
           "틀 양옆을 모두 감쌀 수 있을 정도로 크게 한 조각 자르세요. {2} 필름을 붙이고 방문객이 필름을 통해 여전히 호실 번호를 읽을 수 있는지 확인하세요.",
-          "페인트공이 마지막 공구를 가져갈 {3} 필름을 붙여 두세요. 쓰지 않은 필름은 데스크로 가져오세요. 다음 {4} 작업을 위해 그곳에 보관하겠습니다."
+          "페인트공이 마지막 공구까지 거둘 {3} 필름을 붙여 두세요. 쓰지 않은 필름은 데스크로 가져오세요. 다음 {4} 작업을 위해 그곳에 보관하겠습니다."
         ],
         "questions": [
           {
@@ -3930,7 +3930,7 @@
                 "테이프가 이름을 덮지 않도록 뒤쪽에 붙이세요."
               ]
             },
-            "explain": "“visitors can still read the suite numbers through it”에 따라 테이프로 이름을 가리지 않도록 필름을 뒤에 고정하는 (D)가 앞에 들어간다. (A)의 연말 교체나 (B)의 방문록 서명은 필름을 붙이는 방법을 설명하지 않는다. (C)의 임대차 계약도 필름을 통과해 읽을 정보가 아니며, fasten은 ‘고정하다’다."
+            "explain": "(D)는 필름을 틀 뒤에 고정해 테이프가 이름을 가리지 않도록 하라는 지시다. 필름을 자른 뒤 안내판을 읽을 수 있는지 확인하기 전에 들어갈 작업이다. (A)의 연말 교체는 지금 필름을 붙이는 절차가 아니다. (B)의 방문록 서명으로는 필름을 고정하는 방법을 알 수 없다. (C)의 임대차 계약서 사본은 안내판을 읽게 하는 데 필요 없다. fasten은 ‘고정하다’이다."
           },
           {
             "blank": 3,
@@ -3993,7 +3993,7 @@
         "paragraphsKo": [
           "대여 물품의 반납 시기가 되면 메시지를 보냅니다. 이 알림을 받으려면 계정 전화번호가 {1} 확인하세요. 최근 전화번호가 바뀌어도 작성된 예약표는 그대로입니다.",
           "개인 기기에서는 전화번호란을 수정할 수 없습니다. {2} 담당자가 계정을 갱신하고 바꾼 번호로 짧은 시험 메시지를 보냅니다. 창구를 떠나기 전에 메시지가 전화기에 도착하는지 확인하세요.",
-          "부서 계정을 공동으로 이용하는 사용자는 두 번째 연락처 번호를 {3} 수 있습니다. 두 번호에 모두 보내 달라고 요청하지 않으면 알림 한 건마다 한 사람만 받습니다. 계정을 갱신하는 데 {4}는 없습니다."
+          "부서 계정을 공동으로 이용하는 사용자는 두 번째 연락처 번호를 {3} 수 있습니다. 두 번호에 모두 보내 달라고 요청하지 않으면 알림 한 건마다 한 사람만 받습니다. 계정 정보를 바꾸는 데 드는 {4}는 없습니다."
         ],
         "questions": [
           {
@@ -4071,7 +4071,7 @@
                 "요금들",
                 "요금",
                 "청구된",
-                "그들을 청구함"
+                "그들에게 요금을 청구하는 행위"
               ]
             },
             "explain": "(B) “for updating an account”는 계정을 갱신하는 일에 관한 표현이다. no 뒤에 갱신 요금을 뜻하는 명사가 필요하다. (A) There is와 맞지 않는 복수 명사다, (C) 과거형이나 과거분사다, (D) 사람에게 요금을 청구하는 동명사구가 보어로 들어가지 않는다. charge는 ‘요금’이다."
@@ -4142,7 +4142,7 @@
                 "지난달 자원봉사자가 울타리에 페인트칠했습니다."
               ]
             },
-            "explain": "“The electrical test is due to start at nine and continue until ten”에서 9~10시 시험 동안 평소 하역 구역을 비우라는 (A)가 뒤의 임시 하역 안내를 설명한다. (B)의 보관료와 (C)의 운전 교육 장소는 기존 콘센트에 접근할 공간을 확보하는 이유가 아니다. (D)의 울타리 도색은 과거 일이며, keep clear는 ‘비워 두다’다."
+            "explain": "(A)는 아홉 시부터 열 시까지 콘센트를 시험하는 전기 기사가 들어갈 수 있도록 평소 하역 구역을 비우라는 지시다. 다음 문장에서 그 시간에 배송 차량을 임시 위치로 보내는 이유가 된다. (B)의 보관료는 하역 공간을 비울 근거가 아니다. (C)의 기사 교육 장소 변경은 배송 차량이 정차할 위치와 관계없다. (D)의 울타리 도색은 지난달의 일이며 당일 하역 구역을 쓸 수 없는 이유가 아니다. keep clear는 ‘비워 두다’이다."
           },
           {
             "blank": 3,
@@ -4381,7 +4381,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 10시 14분에 마든 씨가 인용된 말을 한 의도는 무엇인가?",
+              "q": "오전 10시 14분에 마든 씨가 “지금 있는 걸로 해결해 보죠”라고 말한 의도는 무엇인가?",
               "choices": [
                 "수업 중 소음이 나는 선풍기를 계속 써야 한다.",
                 "여분 선풍기를 쓸 수 있도록 자리를 조정할 수 있다.",
@@ -4431,7 +4431,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "화분을 벽에서 치워야 하는 이유는 무엇인가?",
+              "q": "화분을 낮은 담 위에서 치워야 하는 이유는 무엇인가?",
               "choices": [
                 "자전거 쉼터를 옮겨야 한다.",
                 "물 때문에 화분이 길로 떨어질 수 있다.",
@@ -4805,7 +4805,7 @@
               "q": "직원은 무엇을 이용해 손상을 신고해야 하는가?",
               "choices": [
                 "방 열쇠에 새겨진 번호",
-                "전시장 문에 집은 메모",
+                "전시장 문에 집게로 붙인 메모",
                 "창고에 있는 점검표",
                 "공급업체가 준 장비 목록"
               ]
@@ -5016,7 +5016,7 @@
                 "금요일 설치 기사가 오기 전에"
               ]
             },
-            "explain": "“wait for a message from me before returning any project files”는 모얼리의 연락을 기다리라는 뜻이므로 (C)다. (A)처럼 옛 장이 철거되자마자 가져오는 게 아니라 임시 선반을 먼저 쓴다. (B)의 수첩은 별도 보관품이고, (D)와 달리 새 장이 하중을 견딜 수 있다는 설치 기사의 확인이 필요하며, return은 ‘돌려놓다’다."
+            "explain": "“wait for a message from me before returning any project files”는 몰리 씨의 연락을 기다리라는 뜻이므로 (C)다. (A)처럼 옛 장이 철거되자마자 가져오는 게 아니라 임시 선반을 먼저 쓴다. (B)의 수첩은 별도 보관품이고, (D)와 달리 새 장이 하중을 견딜 수 있다는 설치 기사의 확인이 필요하며, return은 ‘돌려놓다’다."
           },
           {
             "type": "insertion",
@@ -5163,7 +5163,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 9시 16분에 멜러 씨가 인용된 말을 한 의도는 무엇인가?",
+              "q": "오전 9시 16분에 멜러 씨가 “그건 비상용으로 남겨 두죠”라고 말한 의도는 무엇인가?",
               "choices": [
                 "방문객이 나갈 때까지 공구를 주머니에 둘 수 있다.",
                 "첫 계획에 문제가 생기면 작은 모형을 쓸 수 있다.",
@@ -5326,7 +5326,7 @@
               "Facilities Support - customer copy"
             ],
             "body": [
-              "If a booked site visit is missed, the credit depends on two details: who canceled and whether notice reached the other party at least four hours before the appointment. Credits are applied against your next work order and do not change the price of the open order. The amounts below apply to individual visits.",
+              "If a booked site visit is missed, the credit depends on two details: who canceled and whether notice reached the other party at least four hours before the appointment. The credit may be applied to an unpaid order that has already been submitted, but it cannot be applied to the order for the canceled visit. The amounts in the table apply to individual visits.",
               "Confirm the cancellation by e-mail to the area coordinator. Give the original order number and the entrance listed for the visit. If staff rearrange the appointment at the same time as the cancellation, use the original time when calculating the notice period. You do not need to send a second cancellation form for that visit."
             ],
             "table": [
@@ -5367,7 +5367,7 @@
             ],
             "body": [
               "This confirms that our technician cannot attend this afternoon's visit to adjust the new entrance door. We were due to arrive at three. I spoke with your office at twelve thirty, and the assistant confirmed that she had entered the cancellation then. The technician has to stay with a crew at another building after a bracket broke during an installation.",
-              "The assistant has booked a new time for eight tomorrow under T86. We will use the same entrance and bring both door spacers. Please keep the old spacer available until we compare its width with the new one, since it may still be useful as a guide. I expect the visit to take less than an hour. As for the other orders, T83 has been paid, T92 for cabinet repairs has just been opened, and T97 remains a draft."
+              "The assistant has booked a new time for eight tomorrow under T86. We will use the same entrance and bring both door spacers. Please keep the old spacer available until we compare its width with the new one, since it may still be useful as a guide. I expect the visit to take less than an hour. As for the other orders, T83 has been paid, T92 for cabinet repairs has just been submitted and remains unpaid, and T97 remains a draft."
             ]
           }
         ],
@@ -5378,7 +5378,7 @@
               "시설 지원팀 고객 사본"
             ],
             "body": [
-              "예약한 현장 방문이 이뤄지지 않으면 누가 취소했는지, 방문 시각 최소 네 시간 전에 상대방에게 통지가 도착했는지에 따라 크레디트를 정합니다. 크레디트는 다음 작업 주문에 적용하고 진행 중인 주문의 가격은 바꾸지 않습니다. 아래 금액은 방문 건별로 적용됩니다.",
+              "예약한 현장 방문이 이뤄지지 않으면 누가 취소했는지, 방문 시각 최소 네 시간 전에 상대방에게 통지가 도착했는지에 따라 크레디트를 정합니다. 공제액은 접수했지만 아직 결제하지 않은 주문에 적용할 수 있습니다. 취소한 방문의 원래 주문에는 적용할 수 없습니다. 표의 금액은 방문 건별로 적용됩니다.",
               "지역 조정자에게 이메일로 취소를 확인하세요. 원래 주문 번호와 방문에 사용할 출입구를 적으세요. 취소와 동시에 일정을 다시 잡아도 통지 시간을 계산할 때는 원래 시각을 쓰세요. 그 방문에 대한 두 번째 취소 양식은 보낼 필요가 없습니다."
             ],
             "table": [
@@ -5418,7 +5418,7 @@
             ],
             "body": [
               "오늘 오후에 기사가 새 입구 문을 조정하러 갈 수 없음을 확인합니다. 도착 예정은 세 시였습니다. 12시 30분에 귀사 사무실과 통화했고 보조 직원이 그때 취소를 입력했다고 확인했습니다. 다른 건물 설치 중 브래킷이 부러져 기사가 그 작업팀과 함께 있어야 합니다.",
-              "보조 직원이 T86으로 내일 여덟 시를 새로 예약했습니다. 같은 출입구를 쓰고 도어 간격재 두 개를 모두 가져가겠습니다. 옛것이 아직 기준이 될 수 있으므로 새것과 너비를 대조할 때까지 남겨 주세요. 방문은 한 시간 미만 걸릴 것으로 봅니다. 다른 주문 중 T83은 결제했고 캐비닛 수리용 T92는 막 접수했으며 T97은 초안으로 남아 있습니다."
+              "보조 직원이 T86으로 내일 여덟 시를 새로 예약했습니다. 같은 출입구를 쓰고 도어 간격재 두 개를 모두 가져가겠습니다. 옛것이 아직 기준이 될 수 있으므로 새것과 너비를 대조할 때까지 남겨 주세요. 방문은 한 시간 미만 걸릴 것으로 봅니다. 다른 주문 중 T83은 결제했고 캐비닛 수리용 T92는 막 접수했고 미결제 상태이며 T97은 초안으로 남아 있습니다."
             ]
           }
         ],
@@ -5476,7 +5476,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "취소된 방문에 얼마의 크레디트가 적용되는가?",
+              "q": "취소된 방문에 얼마의 공제액이 적용되는가?",
               "choices": [
                 "15달러",
                 "25달러",
@@ -5489,7 +5489,7 @@
           },
           {
             "type": "inference",
-            "q": "Which order can receive the cancellation credit?",
+            "q": "Which order is currently eligible for the cancellation credit?",
             "choices": [
               "T92",
               "T83",
@@ -5498,7 +5498,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "취소 크레디트를 어느 주문에 적용할 수 있는가?",
+              "q": "현재 어느 주문에 취소 공제액을 적용할 수 있는가?",
               "choices": [
                 "T92",
                 "T83",
@@ -5506,7 +5506,7 @@
                 "T86"
               ]
             },
-            "explain": "(A) “applied against your next work order” 및 “T92 for cabinet repairs has just been opened”에서 공제는 다음 작업 주문에 붙으므로 새로 등록된 캐비닛 수리 건이 해당한다. (B) 결제가 끝난 주문이다, (C) 아직 초안이다, (D) 취소한 방문의 원래 주문에는 적용하지 않는다. work order는 ‘작업 주문’이다.",
+            "explain": "(A) T92는 이미 접수되었고 아직 결제 전인 별도 캐비닛 수리 주문이라 취소 공제액을 적용할 수 있다. (B) T83은 이미 대금을 냈다. (C) T97은 접수 전 초안이다. (D) T86은 방문을 취소한 원래 주문이므로 공제 대상에서 제외한다. work order는 ‘작업 주문’이다.",
             "crossRef": true
           },
           {
@@ -6099,7 +6099,7 @@
             ],
             "body": [
               "봄 부동산 전시회에서 큰 지도 두 장을 나란히 전시합니다. 좁은 가림막 하나에는 도면 폭이 너무 넓고 주최자는 좁은 두 개를 잇게 하지 않습니다. 도면의 전시 구역에 빈 벽 2.5미터가 있으므로 넓은 가림막으로 요청해 주세요.",
-              "가림막은 오전에 도착해도 되지만 지도가 준비될 때까지 케이스에 둬야 합니다. 사진사는 열 시까지 바닥이 비어 있어야 합니다. 우리 팀이 받을 준비가 될 때까지 배송 책임자에게 입구 사무실 옆에 기다리라고 해 주세요."
+              "가림막은 오전에 도착해도 되지만 지도가 준비될 때까지 케이스에 둬야 합니다. 사진사는 열 시까지 바닥을 비워 두기를 원합니다. 우리 팀이 받을 준비가 될 때까지 배송 책임자에게 입구 사무실 옆에 기다리라고 해 주세요."
             ]
           },
           {
@@ -6130,7 +6130,7 @@
                 "케이스를 행사장으로 가져갈 수 없다.",
                 "사진사가 빌려야 한다.",
                 "벽 폭이 2미터가 안 된다.",
-                "지도 두 장이 한 곳에 들어가지 않는다."
+                "지도 두 장을 좁은 가림막 하나에 붙일 수 없다."
               ]
             },
             "explain": "(D) “The drawings are too wide for one narrow screen”는 지도 두 장을 나란히 전시하기에는 좁은 화면 하나의 폭이 부족하다는 뜻이다. (A) 케이스를 행사장에 배달할 수 있다, (B) 사진사는 바닥 공간을 비워 달라고 했다, (C) 벽은 2.5미터의 여유가 있다. side by side는 ‘나란히’이다."
@@ -6190,7 +6190,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "사진사는 몇 시까지 바닥이 비어 있어야 하는가?",
+              "q": "사진사는 몇 시까지 바닥을 비워 두기를 원하는가?",
               "choices": [
                 "열 시까지",
                 "정오까지",
@@ -6392,7 +6392,7 @@
                 "기사가 주문 요약을 받으면 계산에 넣는다."
               ]
             },
-            "explain": "“Count only the orders that have already been delivered”대로 아직 배달되지 않은 자 주문을 제외하는 (B)가 답이다. (A)의 선결제 자체는 완료 조건이 아니다. (C)처럼 다른 주문에 옮기거나 (D)처럼 기사에게 주문 요약을 줘도 수령 전이라는 상태는 달라지지 않으며, delivery remains pending은 ‘배송이 아직 남아 있다’다.",
+            "explain": "(B) 할인에 포함되는 주문은 배송이 완료된 주문뿐이다. 긴 자 주문은 결제했어도 아직 배송을 기다리고 있다. (A) 선결제는 배송 완료를 뜻하지 않는다. (C) 장착용 판 주문으로 합치라는 규정이 없다. (D) 기사가 주문 요약을 받아도 긴 자의 배송 상태는 바뀌지 않는다. pending은 ‘아직 처리되지 않은’이다.",
             "crossRef": true
           },
           {
