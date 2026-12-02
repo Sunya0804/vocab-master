@@ -178,7 +178,7 @@
           "being",
           "absent"
         ],
-        "explain": "(D) 'two of the containers are open'는 용기 중 두 개가 열렸다는 뜻이다. 왼쪽과 가운데 용기 안쪽이 보이며 오른쪽만 뚜껑이 덮여 있다. (A)는 세 용기 모두 뚜껑을 닫지 않았다, (B)는 용기 앞에 더러운 접시가 놓이지 않았다, (C)는 접시에 음식을 담는 손님이 없다.",
+        "explain": "(D) 'two of the containers are open'는 용기 중 두 개가 열렸다는 뜻이다. 왼쪽과 가운데 용기 안쪽이 보이며 오른쪽만 뚜껑이 덮여 있다. (A)는 왼쪽과 가운데 용기가 열려 있어 틀리다, (B)는 용기 앞에 더러운 접시가 놓이지 않았다, (C)는 접시에 음식을 담는 손님이 없다.",
         "id": "m-p1-30-06",
         "test": 30,
         "image": "images/mock/m1-30-6-v2.webp"
@@ -238,7 +238,7 @@
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(B) “Two paragraphs about the methods”는 편집자가 기사에서 빼 달라고 한 방법론 관련 두 문단입니다. (A)의 금요일은 원고 제출 기한입니다. (C)의 “Yes”는 편집자가 글을 손봤음을 확인하지만, What으로 요구한 삭제 대상을 가리키지 않습니다.",
+        "explain": "(B) “Two paragraphs about the methods”는 편집자가 기사에서 빼 달라고 한 방법론 관련 두 문단입니다. (A)의 금요일은 원고 제출 기한입니다. What으로 삭제 대상을 묻는 의문사 질문에는 (C)처럼 Yes로 답할 수 없습니다. cut from the article은 ‘기사에서 빼다’입니다.",
         "test": 30,
         "id": "m-p2-30-02"
       },
@@ -1235,7 +1235,7 @@
             "type": "intention",
             "q": "What does the first woman mean by \"before the doors close at nine\"?",
             "choices": [
-              "She can help him only within the time limit.",
+              "He must return and be seated before nine.",
               "She wants to cancel his exam.",
               "She thinks the old photo is acceptable.",
               "She will let him start the exam late."
@@ -1244,7 +1244,7 @@
             "ko": {
               "q": "첫 번째 여자가 “아홉 시에 문을 닫기 전”이라고 말한 의도는 무엇인가?",
               "choices": [
-                "정해진 시간 안에서만 도와줄 수 있다는 것이다.",
+                "그가 아홉 시 전에 돌아와 자리에 앉아 있어야 한다는 것이다.",
                 "시험을 취소하려는 것이다.",
                 "예전 사진도 괜찮다고 생각하는 것이다.",
                 "늦게 시험을 시작하게 해 주겠다는 것이다."
@@ -1423,7 +1423,7 @@
           },
           {
             "s": "W",
-            "t": "No, the clinic will handle that. Just make sure both interpreters arrive fifteen minutes early for the briefing."
+            "t": "No, the clinic will handle that. Just make sure both interpreters arrive for the briefing fifteen minutes before the appointments."
           },
           {
             "s": "M",
@@ -1437,7 +1437,7 @@
           "제가 열 시에 심장 상담을 맡고 동료에게 산전 진료를 부탁할 수 있어요. 그 동료는 스페인어를 합니다.",
           "산전 환자분 언어가 스페인어인가요? 확인해 볼게요. 네, 그 동료도 열 시에 비어 있어요.",
           "그럼 지금 전화해서 확인할게요. 환자분들께 변경을 알려야 하나요?",
-          "아니요, 그건 의원에서 처리할게요. 두 통역사 모두 브리핑 십오 분 전에 도착하게만 해 주세요.",
+          "아니요, 그건 의원에서 처리할게요. 두 통역사 모두 예약 시간 15분 전에 도착해 브리핑을 듣게 해 주세요.",
           "아홉 시 사십오 분까지 도착하고, 동료에게도 그렇게 전할게요."
         ],
         "graphic": null,
@@ -1489,7 +1489,7 @@
             "q": "What does the woman tell the man to do?",
             "choices": [
               "Reschedule the cardiology visit",
-              "Make sure both interpreters arrive fifteen minutes before the briefing.",
+              "Make sure both interpreters arrive for the briefing fifteen minutes before the appointments.",
               "Call both patients",
               "Attend the briefing alone"
             ],
@@ -1498,12 +1498,12 @@
               "q": "여자는 남자에게 무엇을 하라고 하는가?",
               "choices": [
                 "심장 상담 일정을 바꾼다",
-                "두 통역사 모두 브리핑 15분 전에 도착하게 한다.",
+                "두 통역사 모두 예약 시간 15분 전에 와서 브리핑을 듣게 한다.",
                 "두 환자에게 전화한다",
                 "브리핑에 혼자 참석한다"
               ]
             },
-            "explain": "(B) “make sure both interpreters arrive fifteen minutes early for the briefing”이라 두 통역사가 설명을 듣도록 이른 도착을 확인합니다. (A) 심장내과 예약은 유지하고, (C) 환자 연락은 의원이 맡으며, (D) 두 사람이 모두 옵니다. briefing은 ‘사전 설명’입니다."
+            "explain": "(B) “arrive for the briefing fifteen minutes before the appointments”에 따라 두 통역사가 예약 시간 15분 전인 9시 45분까지 와서 사전 설명을 듣게 합니다. (A) 심장내과 예약은 유지하고, (C) 환자 연락은 의원이 맡으며, (D) 두 사람이 모두 옵니다. briefing은 ‘사전 설명’입니다."
           }
         ]
       },
@@ -1616,7 +1616,7 @@
                 "당일 접종을 중단한다",
                 "다른 백신을 주문한다",
                 "금요일 배송을 취소한다",
-                "일부 환자를 후반부 접종으로 옮긴다"
+                "일부 환자의 예약을 나중 접종 일정으로 옮긴다"
               ]
             },
             "explain": "(D) “switch some appointments to the later clinic on the twenty-second”라 일부 환자를 22일 보충 물량이 올 때로 옮깁니다. (A) 현장 접종 폐쇄나 (B) 다른 제품 도입이 아니고, (C) 금요일 40회분도 받을 계획입니다. switch an appointment는 ‘예약을 옮기다’입니다."
@@ -2489,7 +2489,7 @@
                 "당일에 돌려준다."
               ]
             },
-            "explain": "(C) “They collect on Mondays and return them within five days”라 업체는 월요일에 장비를 수거합니다. (A) 무료가 아니고, (B) 기본 서비스는 외부로 보내며, (D) 당일이 아니라 닷새 이내에 돌려줍니다. collect equipment는 ‘장비를 수거하다’입니다."
+            "explain": "(C) “They collect on Mondays and return them within five days”라 업체는 월요일에 장비를 수거합니다. (A) 무료가 아니고, (B) 기본 서비스는 외부로 보내며, (D) 반환 기한은 닷새 이내로, 당일 반환을 보장하지 않습니다. collect equipment는 ‘장비를 수거하다’입니다."
           },
           {
             "type": "graphic",
@@ -3784,13 +3784,13 @@
         "q": "The new scanner captures fine detail ------- than the previous model.",
         "choices": [
           "more clearly",
-          "clearer",
+          "clearly",
           "most clearly",
           "clearest"
         ],
         "answer": 0,
         "ko": "새 스캐너는 이전 모델보다 미세한 부분을 더 선명하게 잡아낸다.",
-        "explain": "(A) captures라는 동사의 방식을 than으로 비교해 부사 clearly의 비교급 more clearly를 씁니다. (B) clearer는 형용사, (C) most clearly는 최상급 부사, (D) clearest는 최상급 형용사입니다. fine detail은 ‘미세한 부분’입니다.",
+        "explain": "(A) captures라는 동사의 방식을 than으로 비교해 부사 clearly의 비교급 more clearly를 씁니다. (B) clearly는 비교급이 아닌 부사 원급, (C) most clearly는 최상급 부사, (D) clearest는 최상급 형용사입니다. fine detail은 ‘미세한 부분’입니다.",
         "choiceOrder": [
           1,
           0,
@@ -4376,12 +4376,12 @@
         "paragraphs": [
           "Esterlyn Technical School has offered a daytime welding course for twenty years. Working adults in Esterlyn could rarely attend it, so the school now {1} a second section in the evening. The evening group meets twice a week from 6 to 9 P.M., and most students are employees of local manufacturers.",
           "Since the evening section began, it {2} the workshop with the daytime class, so equipment must be cleaned between sessions. That arrangement has caused a few delays, but neither group has lost a full lesson.",
-          "Attendance in the first term was better than the school had expected. {3} The second term, which began in January, has 22 students on a waiting list. {4}, the school has begun looking for a second instructor."
+          "The first term ended with a strong completion rate. {3} The second term, which began in January, has 22 students on a waiting list. {4}, the school has begun looking for a second instructor."
         ],
         "paragraphsKo": [
           "에스털린 기술학교는 20년 동안 주간 용접 과정을 운영해 왔습니다. 에스털린의 직장인들은 이 과정에 거의 다닐 수 없어서, 학교는 이제 저녁 반을 하나 더 {1}. 저녁 반은 주 2회 오후 6시부터 9시까지 수업하며, 학생 대부분은 지역 제조업체 직원입니다.",
           "저녁반은 개설 이후 주간반과 작업장을 {2}, 수업 사이에 장비를 청소해야 합니다. 이 방식 때문에 지연이 몇 번 있었지만, 어느 반도 수업을 통째로 놓치지는 않았습니다.",
-          "1학기 출석률은 학교가 예상했던 것보다 좋았습니다. {3} 1월에 시작한 2학기에는 22명이 대기 명단에 올라 있습니다. {4}, 학교는 두 번째 강사를 구하기 시작했습니다."
+          "첫 학기에는 높은 수료율을 기록했습니다. {3} 1월에 시작한 2학기에는 22명이 대기 명단에 올라 있습니다. {4}, 학교는 두 번째 강사를 구하기 시작했습니다."
         ],
         "questions": [
           {
@@ -4427,7 +4427,7 @@
           {
             "type": "sentence",
             "choices": [
-              "Nineteen of the first twenty-four students completed the certificate.",
+              "Nineteen of the first twenty-four students earned the certificate.",
               "Welding helmets must be replaced every five years.",
               "The daytime course costs less per hour.",
               "Esterlyn has three large manufacturing employers."
@@ -4440,7 +4440,7 @@
                 "에스털린에는 대형 제조업체가 세 곳 있습니다."
               ]
             },
-            "explain": "(A) 첫 학기 출석률이 높다는 말 다음에 “Nineteen of the first twenty-four students completed the certificate”로 결과를 구체화합니다. (B) 헬멧 교체, (C) 주간반 가격, (D) 지역 업체 수는 수료 실적과 다릅니다. complete는 ‘수료하다’입니다.",
+            "explain": "(A) 첫 학기 수료율이 높았다는 말 다음에 “Nineteen of the first twenty-four students earned the certificate”로 실제 수료 인원을 제시합니다. (B) 헬멧 교체, (C) 주간반 가격, (D) 지역 업체 수는 수료 실적과 다릅니다. earn a certificate는 ‘수료증을 받다’입니다.",
             "blank": 3,
             "answer": 0
           },
@@ -4614,8 +4614,8 @@
             ],
             "ko": {
               "choices": [
-                "제출해 왔다",
-                "제출했다",
+                "회신했다",
+                "회신했다(단수 주어에 쓰는 형태)",
                 "제출한다",
                 "제출할 것이다"
               ]
@@ -4853,7 +4853,7 @@
           },
           {
             "type": "synonym",
-            "q": "In the letter, the word \"redeemed\" in paragraph 3 is closest in meaning to",
+            "q": "In the letter, the word \"redeemed\" in the instructions for using the discount code is closest in meaning to",
             "ref": {
               "passage": 0,
               "paragraph": 2
@@ -4866,7 +4866,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "편지 3문단에서 “redeemed”와 의미가 가장 가까운 것은 무엇인가?",
+              "q": "편지의 할인 코드 사용 안내에서 “redeemed”와 의미가 가장 가까운 것은 무엇인가?",
               "choices": [
                 "복사되다",
                 "사용되다",
@@ -5599,7 +5599,7 @@
                 "새 프레임과 로고 표지"
               ]
             },
-            "explain": "(B) “print a new header and side panel”이라 상단판과 측면판을 새로 인쇄합니다. (A) 모든 판과 (C) 뒷면은 재사용하고, (D) 골격도 그대로 둡니다. side panel은 ‘측면 패널’입니다."
+            "explain": "(B) “print a new header and side panel”이라 상단판과 측면판을 새로 인쇄합니다. (A) 전체 패널 중 새로 인쇄하는 것은 상단과 측면뿐입니다. (C) 뒷면 패널은 재사용하며, (D) 프레임도 기존 것을 씁니다. side panel은 ‘측면 패널’입니다."
           },
           {
             "type": "detail",
@@ -5810,7 +5810,7 @@
               "이 편지는 마켓 로 8번지 임대차 계약이 4월 30일에 끝난다는 사실을 확인합니다. 보증금 4,200달러는 저희가 보관하고 있으며 임대 종료 후 근무일 20일 안에 반환합니다.",
               "건물은 깨끗하고 비어 있는 상태로 남겨야 합니다. 공인 업체의 청소 증명서를 제출하지 않으면 저희가 청소를 진행하고 보증금에서 300달러를 공제합니다. 최종 검침도 마쳤습니다. 마지막 검침 이후 사용한 전기료 140달러도 같은 방식으로 공제됩니다.",
               "보관하고 싶은 간판이나 설비는 떠나기 전에 철거해야 합니다. 5월 7일 이후에도 남아 있는 물건은 저희 업체가 철거하고 비용을 청구합니다.",
-              "증명서와 전송 주소를 이 사무소로 보내 주십시오."
+              "증명서와 이전 후 우편물을 받을 주소를 이 사무소로 보내 주십시오."
             ]
           }
         ],
@@ -5937,7 +5937,7 @@
             ],
             "body": [
               "A planetarium fits in a van. Our inflatable dome seats 30 students at a time, and a presenter leads each session for 45 minutes. Sessions are written for the age group you teach, from early years to sixth form.",
-              "A half day includes three sessions and costs $420. A full day includes six sessions and costs $760. Travel is included for schools no more than 40 kilometres of our base in Dunmoor; beyond that we charge $1.20 per kilometre for the whole journey.",
+              "A half day includes three sessions and costs $420. A full day includes six sessions and costs $760. Travel is included for schools no more than 40 kilometres from our base in Dunmoor; beyond that we charge $1.20 per kilometre for the whole journey.",
               "The dome needs a hall or gymnasium at least 8 metres long and 6 metres wide, with a door at least 1.2 metres wide. A teacher must stay in the hall throughout.",
               "Our staff inflate the dome in about fifteen minutes, and we ask for thirty minutes between sessions to reset the equipment. Sessions can be adapted to a topic you are teaching; tell us when you book if you would like the presentation to support a unit on the solar system, light, or the seasons.",
               "Bookings must be made at least three weeks in advance, and a $100 deposit, which is applied to the total, secures the date. We visit schools Monday to Friday."
@@ -6070,7 +6070,7 @@
                 "1,940달러"
               ]
             },
-            "explain": "(C) “A full day includes six sessions”와 반일 세 세션을 합쳐 270석, 760+420=1,180달러입니다. 40km는 무료입니다. (A) 반일 두 번은 180석뿐이고, (B)와 (D)는 같은 학생 수를 더 비싸게 계산합니다. travel included는 ‘출장비 포함’입니다.",
+            "explain": "(C) “A full day includes six sessions”와 반일 세 세션을 합쳐 270석, 760+420=1,180달러입니다. 이 학교는 기지에서 40km 떨어져 있어 별도 이동비가 없습니다. (A) 반일 두 번은 180석뿐이고, (B)는 1,180달러보다 높고 이 학교에 추가할 이동비가 없습니다. (D)는 종일 두 번에 반일 한 번까지 예약한 값으로 필요한 수용 인원을 넘습니다. travel included는 ‘출장비 포함’입니다.",
             "crossRef": true
           },
           {
@@ -6391,7 +6391,7 @@
             "type": "email",
             "title": "E-mail",
             "heading": [
-              "To: placements@marisoltrust.example",
+              "To: placements@lumieratrust.example",
               "From: Elspeth Grimaldi, Ward Manager, Ward 6",
               "Date: March 18",
               "Subject: Students from Corran University"
@@ -6433,7 +6433,7 @@
           {
             "title": "이메일",
             "heading": [
-              "수신: placements@marisoltrust.example",
+              "수신: placements@lumieratrust.example",
               "발신: 엘스페스 그리말디, 6병동 관리자",
               "날짜: 3월 18일",
               "제목: 코란 대학교 학생"
