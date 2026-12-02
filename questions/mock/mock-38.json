@@ -707,7 +707,7 @@
         "difficulty": 3,
         "q": "Should I book a taxi or use the company car?",
         "choices": [
-          "The taxi stand is near the exit.",
+          "The taxi receipt lists the driver's name.",
           "Take the company car—it's already outside.",
           "I booked a hotel for Tuesday."
         ],
@@ -715,7 +715,7 @@
         "ko": {
           "q": "택시를 부를까요, 아니면 회사 차를 쓸까요?",
           "choices": [
-            "택시 승강장은 출구 근처에 있어요.",
+            "택시 영수증에 기사 이름이 적혀 있어요.",
             "회사 차를 쓰세요. 이미 밖에 있어요.",
             "화요일로 호텔을 예약했어요."
           ]
@@ -724,7 +724,7 @@
           "related-word",
           "similar-sound"
         ],
-        "explain": "“Take the company car—it's already outside”에서 바로 쓸 수 있는 회사 차를 택해 (B)다. (A) 택시 승강장 위치만으로 어느 쪽을 선택할지 정하지 않고, (C) 예약한 것은 교통편이 아닌 호텔이다. company car는 회사가 업무용으로 제공하는 차다.",
+        "explain": "“Take the company car—it's already outside”에서 바로 쓸 수 있는 회사 차를 택해 (B)다. (A) 기사 이름은 영수증에 기재된 정보이고, (C) 예약한 것은 교통편이 아닌 호텔이다. company car는 회사가 업무용으로 제공하는 차다.",
         "test": 38,
         "id": "m-p2-38-18",
         "choiceOrder": [
@@ -1123,7 +1123,7 @@
                 "배송 일정"
               ]
             },
-            "explain": "“I've read the supplier's draft, and the liability section worries me”라며 부품 공급 계약의 배상 한도를 바꾸려 해 (B)다. (A) 출시일은 서명 시한의 배경이고, (C) 아직 발생한 사고를 청구하지 않으며, (D) 배송 일정을 조율하지 않는다. liability section은 배상 책임 조항을 담은 부분이다."
+            "explain": "“I've read the supplier's draft, and the liability section worries me”라며 부품 공급 계약의 배상 한도를 바꾸려 해 (B)다. (A) 출시일은 서명 시한의 배경이고, (C) 보험금을 청구하는 장면은 없고 공급업체의 배상 한도를 검토하며, (D) 배송 일정을 조율하지 않는다. liability section은 배상 책임 조항을 담은 부분이다."
           },
           {
             "type": "detail",
@@ -1560,7 +1560,7 @@
           "어제 고객사 수표를 입금했는데 일부만 사용할 수 있네요.",
           "확인해 볼게요. 수표 금액은 9천 달러이고, 그중 5천 달러를 지금 사용하실 수 있어요.",
           "나머지는 왜 보류되나요? 그 고객사는 전에도 결제한 적이 있어요.",
-          "저희 은행에 새로 만든 계좌에서 5천 달러를 넘는 수표에는 보류가 적용돼요.",
+          "저희 은행의 신규 계좌에서 발행된 5천 달러 초과 수표에는 보류가 적용돼요.",
           "남은 4천 달러는 언제 사용할 수 있나요?",
           "보통 영업일 기준 사흘이에요. 금요일이 되겠네요.",
           "서면으로 확인해 주실 수 있나요? 공급업체에 입금 증명이 필요해요.",
@@ -2213,7 +2213,7 @@
                 "매도자가 내기로 해서"
               ]
             },
-            "explain": "“Their loan is smaller than we first assumed, so the lender's fee should drop”이라서 (C)다. (A) 최초 구매 여부가 기준이 아니고, (B) 감정비는 다른 항목이며, (D) 매도인이 대신 내는 게 아니라 대출액 구간이 달라진다. lender's fee는 대출 기관이 받는 수수료다."
+            "explain": "“Their loan is smaller than we first assumed, so the lender's fee should drop”이라서 (C)다. (A) 최초 구매 여부가 기준이 아니고, (B) 감정비는 다른 항목이며, (D) 수수료가 내려가는 이유는 대출액이 줄었기 때문이다. 매도인이 부담한다는 말은 없다. lender's fee는 대출 기관이 받는 수수료다."
           },
           {
             "type": "inference",
@@ -4223,7 +4223,7 @@
         ],
         "paragraphsKo": [
           "라크스퍼 물건에 대한 귀하의 금리 확정은 10월 3일에 {1}. 이 확정은 8월에 제시해 드린 금리를 보호해 주지만, 그 날짜가 지나면 같은 금리를 다시 열 수 없습니다. 아직 서류에 두 가지가 빠져 있습니다. 서명된 매매 계약서와 부동산 감정서입니다.",
-          "감정은 9월 24일로 예정되어 있습니다. 인수 심사는 보고서가 도착한 뒤 보통 5영업일이 걸립니다. {2} 따라서 두 서류를 9월 26일까지 받고자 합니다.",
+          "감정은 9월 24일로 예정되어 있습니다. 대출 심사는 감정서가 도착한 뒤 보통 5영업일이 걸립니다. {2} 따라서 두 서류를 9월 26일까지 받고자 합니다.",
           "8월 통화 중에 귀하께서는 5년 고정 금리를 {3}, 그 금리는 지금도 적용됩니다. 금리 자체는 더 이상 시장에서 가장 낮은 수준이 아닙니다. {4} 이번 달 킹스포트 대부분 대출 기관이 제시하는 것보다는 여전히 낮습니다."
         ],
         "questions": [
@@ -4896,7 +4896,7 @@
                 "노스클리프 부동산이 다른 구매자에게 팔린다는 뜻이다."
               ]
             },
-            "explain": "“The owner there has already waited two weeks”라고 한 뒤 오늘 오후에 돌아가겠다고 하므로 대기 기간이 몇 시간 길어져도 큰 문제가 없다는 (C)다. (A) 노스클리프 감정을 취소하지 않고 오후에 돌아가며, (B) 감정서 제출 기한을 미룬다는 말은 없고, (D) 노스클리프의 매수자가 바뀐다는 말도 없다. return this afternoon은 오늘 오후에 다시 온다는 뜻이다."
+            "explain": "오늘 오후에 돌아가겠다고 한 뒤 “The owner there has already waited two weeks”라고 덧붙인다. 몇 시간 더 기다려도 큰 문제가 없을 거라는 뜻이므로 (C)다. (A) 노스클리프 감정을 취소하지 않고 오후에 돌아가며, (B) 감정서 제출 기한을 미룬다는 말은 없고, (D) 노스클리프의 매수자가 바뀐다는 말도 없다. return this afternoon은 오늘 오후에 다시 온다는 뜻이다."
           }
         ]
       },
@@ -4948,7 +4948,7 @@
                 "미납 소프트웨어 구독료"
               ]
             },
-            "explain": "“It included a review of the previous year's filing, which found an error worth about 3,000 dollars”라서 (C)다. (A) 이번 신고는 오히려 기한 전에 했고, (B) 연구 공제는 작성자가 문의한 항목이며, (D) 소프트웨어는 가격 비교 대상이다. previous year's filing은 지난해 제출한 신고서다."
+            "explain": "“It included a review of the previous year's filing, which found an error worth about 3,000 dollars”라서 (C)다. (A) 전년도 검토에서 찾아낸 것은 금액 오류이고 마감일 누락은 언급되지 않는다. (B) 세무 신고 담당자는 이미 신청한 연구 세액 공제에 대해 물었으며, (D) 소프트웨어는 가격 비교 대상이다. previous year's filing은 지난해 제출한 신고서다."
           },
           {
             "type": "detail",
@@ -5368,7 +5368,7 @@
             "heading": [],
             "body": [
               "모번 계곡의 농민들은 수십 년 동안 가뭄에 대비해 작물 보험에 가입해 왔지만, 청구 절차는 늘 느렸습니다. 사정인이 밭을 방문해 손실을 추정하고 보상액을 협상합니다. [1] 그랜섬 뮤추얼이 제공하는 상품은 다른 방식을 취합니다.",
-              "이 상품은 정해진 기간에 지정 기상 관측소의 강우량이 일정 수준 아래로 떨어지면 정액을 지급합니다. [2] 사정인이 농장을 방문하지 않으며 작물을 추정할 필요도 없습니다. 측정은 보험사가 아니라 기상청이 합니다.",
+              "이 상품은 정해진 기간에 지정 기상 관측소의 강우량이 일정 수준 아래로 떨어지면 정액을 지급합니다. [2] 사정인이 농장을 방문하지 않으며 작물 손실을 추정할 필요도 없습니다. 측정은 보험사가 아니라 기상청이 합니다.",
               "장점은 속도입니다. [3] 시범 운영에서 지급은 측정 기간이 끝난 뒤 9일 안에 이루어졌는데, 기존 청구의 평균 7주와 비교됩니다.",
               "단점은 정밀도입니다. 농장은 흉작을 겪는데 20킬로미터 떨어진 관측소는 충분한 비가 내린 것으로 기록될 수 있습니다. [4] 한 사례에서는 재배 농가가 작물의 절반 가까이를 잃고도 아무것도 받지 못했습니다. 상품은 규정대로 작동한 것입니다.",
               "그랜섬 뮤추얼은 상품 판매 전에 이 한계를 설명하며 두 번째 관측소를 선택 사항으로 제공한다고 밝혔습니다. 회사는 또한 두 관측소의 과거 측정치를 공개해 농민이 스스로 위험을 판단할 수 있게 합니다. 중개인들에 따르면 대부분의 구매자는 두 측정치가 얼마나 다를 수 있는지 확인한 뒤 두 번째 관측소를 선택합니다."
@@ -5573,7 +5573,7 @@
             "q": "What does Ms. Farnsworth ask for besides the invoice and contract?",
             "choices": [
               "A letter from the supplier",
-              "The purchase order and shipping documents",
+              "The purchase order, plus shipping documents if the goods have left",
               "A copy of the company's accounts",
               "Approval from the bank's manager"
             ],
@@ -5582,7 +5582,7 @@
               "q": "판스워스 씨가 청구서와 계약서 외에 요청하는 것은 무엇인가?",
               "choices": [
                 "공급업체의 서한",
-                "발주서와 선적 서류",
+                "발주서와, 물건이 출고된 경우의 선적 서류",
                 "회사 회계 자료 사본",
                 "은행 관리자의 승인"
               ]
@@ -5617,7 +5617,7 @@
               "Contact the sender about the delay",
               "Speak to the customer's supplier",
               "Release the payment without documents",
-              "Stay with the customer while he collects the files"
+              "Stay on the line while the customer collects the files"
             ],
             "answer": 3,
             "ko": {
@@ -5626,7 +5626,7 @@
                 "지연에 관해 송금자에게 연락한다.",
                 "고객의 공급업체와 이야기한다.",
                 "서류 없이 입금을 해제한다.",
-                "고객이 서류를 준비하는 동안 함께 있겠다."
+                "고객이 서류를 준비하는 동안 통화를 유지한다."
               ]
             },
             "explain": "“I will stay on the line with Mr. Eldridge while he gathers the files”에서 고객이 문서를 모을 동안 연결을 유지하는 (D)다. (A) 송금인에게 연락하지 않고, (B) 공급업체와 직접 통화하지 않으며, (C) 문서를 모은 뒤 검토에 보낸다. stay on the line은 통화를 끊지 않는 것이다."
@@ -5706,7 +5706,7 @@
                 "월간 청구서"
               ]
             },
-            "explain": "“The platform records completion automatically and produces the summary that regulators ask for”라서 (B)다. (A) 미이수 목록은 회사가 보는 정보이고, (C) 고객 약속을 추적하지 않으며, (D) 월별 보고는 진도이고 청구서가 아니다. completion summary는 끝낸 과정을 정리한 기록이다."
+            "explain": "“The platform records completion automatically and produces the summary that regulators ask for”라서 (B)다. (A) 규제 기관이 받는 것은 앞으로 할 모듈 목록이 아니라 이미 이수한 교육의 요약본이고, (C) 고객 약속을 추적하지 않으며, (D) 월별 보고는 진도이고 청구서가 아니다. completion summary는 끝낸 과정을 정리한 기록이다."
           },
           {
             "type": "synonym",
@@ -6281,7 +6281,7 @@
           {
             "title": "사무실 이전 견적서",
             "heading": [
-              "라크스퍼 이사",
+              "라치몬트 이사",
               "킹스포트 3호",
               "7월 2일"
             ],
@@ -6379,7 +6379,7 @@
                 "새 층 청소"
               ]
             },
-            "explain": "“The price includes packing materials, two vans, four staff and insurance cover up to $20,000”라서 (B)다. (A) 이삿짐 업체는 주차면을 제공해 달라고 하며, (C) 문서 보관은 계획서에 있고, (D) 새 층 청소는 포함 항목에 없다. packing materials는 상자와 완충재 등 포장재다."
+            "explain": "“The price includes packing materials, two vans, four staff and insurance cover up to $20,000”라서 (B)다. (A) 이삿짐 업체는 주차면을 제공해 달라고 하며, (C) 계획서는 문서고를 마지막에 옮긴다고만 하며 야간 보관은 견적에 없고, (D) 새 층 청소는 포함 항목에 없다. packing materials는 상자와 완충재 등 포장재다."
           },
           {
             "type": "inference",
@@ -6788,7 +6788,7 @@
             ]
           },
           {
-            "title": "프로젝트 접수 — 라크스퍼 클리닉",
+            "title": "프로젝트 접수 — 라치몬트 클리닉",
             "heading": [
               "머턴 어드바이저리",
               "8월 12일 접수"
@@ -6824,7 +6824,7 @@
               ]
             ],
             "body": [
-              "고객은 현장마다 문제가 달라서 최소 두 곳의 클리닉을 방문해 주기를 원합니다. 또한 보고서만 넘겨받는 것이 아니라 자사 데이터팀과 함께 일해 줄 사람을 원합니다. 고객은 현장 방문 때마다 서면 요약을 요청했습니다."
+              "고객은 현장마다 문제가 달라서 최소 두 곳의 클리닉을 방문해 주기를 원합니다. 또한 보고서만 넘겨받는 것이 아니라 자사 데이터팀과 함께 일해 줄 사람을 원합니다. 고객은 현장 방문을 마칠 때마다 서면 요약을 요청했습니다."
             ]
           },
           {
@@ -6833,7 +6833,7 @@
               "머턴 어드바이저리 — 파트너"
             ],
             "lines": [
-              "라크스퍼 클리닉이 첫 문의를 보내 왔습니다. 9월 1일에 시작하고 싶어 합니다.",
+              "라치몬트 클리닉이 첫 문의를 보내 왔습니다. 9월 1일에 시작하고 싶어 합니다.",
               "9월 개선 프로젝트 시작 자리 두 건은 은행과 제조업체가 이미 차지했습니다.",
               "그러면 10월을 제안하겠습니다. 이유는 범위 확인 통화에서 설명하겠습니다.",
               "좋습니다. 클리닉마다 상황이 다르니 그 통화에 운영 관리자들을 참석시켜 달라고 하십시오.",
@@ -6878,7 +6878,7 @@
               "q": "고객은 업무에 무엇이 포함되기를 요청하는가?",
               "choices": [
                 "최소 두 곳의 클리닉 방문",
-                "각 현장의 상주 관리자",
+                "각 현장의 정규 관리자",
                 "새 예약 시스템",
                 "데이터팀 교육"
               ]
