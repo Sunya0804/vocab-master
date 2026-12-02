@@ -217,7 +217,7 @@
         "q": "Did the appraiser measure the warehouse?",
         "choices": [
           "The warehouse is on Oakridge Road.",
-          "Where is the staff break room?",
+          "What is the appraiser's phone number?",
           "She's coming back with a laser measure."
         ],
         "answer": 2,
@@ -225,7 +225,7 @@
           "q": "감정평가사가 창고 치수를 쟀나요?",
           "choices": [
             "창고는 오크리지 로드에 있어요.",
-            "직원 휴게실은 어디에 있나요?",
+            "감정평가사 전화번호가 어떻게 되나요?",
             "레이저 측정기를 가지고 다시 올 거예요."
           ]
         },
@@ -233,7 +233,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "“She's coming back with a laser measure”에서 감정사가 측정기를 갖고 다시 올 예정이라 (C)다. (A) 창고의 주소로는 측정이 끝났는지 알 수 없고, (B)는 직원 휴게실 위치를 묻는다. laser measure는 레이저 거리 측정기다.",
+        "explain": "“She's coming back with a laser measure”에서 감정사가 측정기를 갖고 다시 올 예정이라 (C)다. (A) 창고의 주소로는 측정이 끝났는지 알 수 없고, (B) 감정평가사의 전화번호를 묻는 말은 창고를 쟀는지 답하지 않는다. laser measure는 레이저 거리 측정기다.",
         "test": 37,
         "id": "m-p2-37-02",
         "choiceOrder": [
@@ -249,7 +249,7 @@
         "choices": [
           "Ms. Cunningham's team is handling it.",
           "It should be ready by June.",
-          "The lights in the corridor were replaced."
+          "The agreement template has four pages."
         ],
         "answer": 0,
         "ko": {
@@ -257,14 +257,14 @@
           "choices": [
             "커닝햄 씨 팀이 맡고 있어요.",
             "6월이면 준비될 거예요.",
-            "복도 전등을 교체했어요."
+            "계약서 양식은 네 쪽이에요."
           ]
         },
         "trap": [
           "wh-mismatch",
           "repeat-word"
         ],
-        "explain": "“Ms. Cunningham's team is handling it”은 계약 초안의 담당 팀을 알려 줘 (A)다. (B) 6월은 완료 예정 시점이고, (C)는 복도 전등을 교체했다는 말이다. draft an agreement는 계약의 초안을 쓰는 것이다.",
+        "explain": "“Ms. Cunningham's team is handling it”은 계약 초안의 담당 팀을 알려 줘 (A)다. (B) 6월은 완료 예정 시점이고, (C)는 계약서 양식의 분량을 알려 준다. draft an agreement는 계약의 초안을 쓰는 것이다.",
         "test": 37,
         "id": "m-p2-37-03",
         "choiceOrder": [
@@ -336,7 +336,7 @@
         "q": "Could you forward the client's tax file?",
         "choices": [
           "I'll send it as soon as it's scanned.",
-          "The bicycle rack is full.",
+          "The client filed an extension.",
           "The client's address changed last month."
         ],
         "answer": 0,
@@ -344,7 +344,7 @@
           "q": "고객의 세무 파일을 전달해 주시겠어요?",
           "choices": [
             "스캔되는 대로 보내 드릴게요.",
-            "자전거 거치대가 꽉 찼어요.",
+            "고객이 기한 연장을 신청했어요.",
             "고객 주소가 지난달에 바뀌었어요."
           ]
         },
@@ -352,7 +352,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“I'll send it as soon as it's scanned”라며 파일을 스캔한 뒤 전달하겠다고 해 (A)다. (B)는 자전거 거치대에 빈자리가 없다는 말이다. (C)는 고객 주소가 바뀐 시점을 알려 준다. as soon as는 어떤 일이 끝나는 즉시다.",
+        "explain": "“I'll send it as soon as it's scanned”라며 파일을 스캔한 뒤 전달하겠다고 해 (A)다. (B) 고객이 연장을 신청한 일과 (C) 고객 주소가 바뀐 일은 파일을 보내 달라는 요청을 처리하지 못한다. as soon as는 어떤 일이 끝나는 즉시다.",
         "test": 37,
         "id": "m-p2-37-06"
       },
@@ -424,7 +424,7 @@
         "q": "Should we meet at the courthouse or your office?",
         "choices": [
           "Your office is closer to the station.",
-          "There are pencils on the table.",
+          "The hearing was postponed.",
           "I've already met the judge."
         ],
         "answer": 0,
@@ -432,7 +432,7 @@
           "q": "법원에서 만날까요, 아니면 사무실에서 만날까요?",
           "choices": [
             "사무실이 역에서 더 가까워요.",
-            "탁자 위에 연필이 있어요.",
+            "심리는 연기됐어요.",
             "저는 이미 판사를 만났어요."
           ]
         },
@@ -440,7 +440,7 @@
           "related-word",
           "wrong-subject"
         ],
-        "explain": "“Your office is closer to the station”이라며 접근하기 쉬운 사무실 쪽을 선택해 (A)다. (B)는 연필이 놓인 곳을 말하고, (C) 판사를 이미 만났다는 말도 모임 장소를 정하지 않는다. courthouse는 법원 건물이다.",
+        "explain": "“Your office is closer to the station”이라며 접근하기 쉬운 사무실 쪽을 선택해 (A)다. (B) 심리가 연기됐다는 사실은 두 장소 중 하나를 고르지 않고, (C) 판사를 이미 만났다는 말도 모임 장소를 정하지 않는다. courthouse는 법원 건물이다.",
         "test": 37,
         "id": "m-p2-37-09",
         "choiceOrder": [
@@ -480,7 +480,7 @@
         "difficulty": 2,
         "q": "Have the tenants received the new parking permits?",
         "choices": [
-          "The mirror in the lift was cleaned.",
+          "The parking lot is being repaved.",
           "A replacement permit costs twenty dollars.",
           "Building management is still printing them."
         ],
@@ -488,7 +488,7 @@
         "ko": {
           "q": "입주자들이 새 주차 허가증을 받았나요?",
           "choices": [
-            "엘리베이터 안 거울을 닦았어요.",
+            "주차장을 다시 포장하고 있어요.",
             "재발급 비용은 20달러예요.",
             "건물 관리팀이 아직 인쇄 중이에요."
           ]
@@ -497,7 +497,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "“Building management is still printing them”에서 주차증을 아직 만드는 중이라 (C)다. (A)는 엘리베이터 거울을 청소했다는 말이고, (B) 20달러는 재발급 비용이다. parking permit는 주차할 권한이 있음을 보여 주는 증표다.",
+        "explain": "“Building management is still printing them”에서 주차증을 아직 만드는 중이라 (C)다. (A) 포장 공사만으로는 배부 여부를 알 수 없고, (B) 20달러는 재발급 비용이다. parking permit는 주차할 권한이 있음을 보여 주는 증표다.",
         "test": 37,
         "id": "m-p2-37-11",
         "choiceOrder": [
@@ -661,7 +661,7 @@
         "difficulty": 3,
         "q": "The tenants are asking for a shorter lease.",
         "choices": [
-          "The thermometer is in the lobby.",
+          "The tenant pays rent on time.",
           "The building has twelve units.",
           "A one-year term might work for us."
         ],
@@ -669,7 +669,7 @@
         "ko": {
           "q": "입주자들이 더 짧은 임대 기간을 요구하고 있어요.",
           "choices": [
-            "온도계는 로비에 있어요.",
+            "그 입주자는 월세를 제때 내요.",
             "건물에는 열두 세대가 있어요.",
             "1년 조건이면 우리도 괜찮을 것 같아요."
           ]
@@ -678,7 +678,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“A one-year term might work for us”라며 기간을 줄일 수 있는 안을 고려하므로 (C)다. (A)는 온도계가 놓인 곳을 말하고, (B) 건물의 호실 수는 계약 기간과 다르다. lease term은 임대차 계약 기간이다.",
+        "explain": "“A one-year term might work for us”라며 기간을 줄일 수 있는 안을 고려하므로 (C)다. (A) 임대료를 제때 낸다는 말은 더 짧은 기간에 대한 답이 아니고, (B) 건물의 호실 수는 계약 기간과 다르다. lease term은 임대차 계약 기간이다.",
         "test": 37,
         "id": "m-p2-37-17",
         "choiceOrder": [
@@ -694,7 +694,7 @@
         "choices": [
           "Ask Ms. Upton—she keeps the master copy.",
           "The auditors arrive on Monday.",
-          "The spare batteries are in the drawer."
+          "It's bound in blue."
         ],
         "answer": 0,
         "ko": {
@@ -702,14 +702,14 @@
           "choices": [
             "업턴 씨에게 물어보세요. 원본은 그분이 갖고 있어요.",
             "감사관들은 월요일에 와요.",
-            "예비 건전지는 서랍에 있어요."
+            "파란색으로 제본돼 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“Ask Ms. Upton—she keeps the master copy”에서 보관 담당자에게 인쇄본과 전자본 중 필요한 형식을 확인하라는 (A)가 맞다. (B) 월요일은 감사인 방문일이고, (C)는 예비 건전지의 보관 위치를 말한다. master copy는 다른 사본의 기준이 되는 원본이다.",
+        "explain": "“Ask Ms. Upton—she keeps the master copy”에서 보관 담당자에게 인쇄본과 전자본 중 필요한 형식을 확인하라는 (A)가 맞다. (B) 월요일은 감사인 방문일이고, (C) 파란 제본은 이미 있는 인쇄본의 모양이다. master copy는 다른 사본의 기준이 되는 원본이다.",
         "test": 37,
         "id": "m-p2-37-18",
         "choiceOrder": [
@@ -755,7 +755,7 @@
         "q": "Is the property insured against flooding?",
         "choices": [
           "The property tax is due soon.",
-          "Does the fax machine need more paper?",
+          "How far is the river from the property?",
           "The policy excludes it, unfortunately."
         ],
         "answer": 2,
@@ -763,7 +763,7 @@
           "q": "그 부동산이 홍수 피해 보상 대상인가요?",
           "choices": [
             "재산세 납부 기한이 곧 다가와요.",
-            "팩스에 종이를 더 넣어야 하나요?",
+            "그 부동산에서 강까지는 얼마나 먼가요?",
             "아쉽지만 보험에서 제외돼 있어요."
           ]
         },
@@ -771,7 +771,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“The policy excludes it, unfortunately”에서 홍수 피해가 보장 범위에서 빠지므로 (C)다. (A) 재산세 납부는 보험 범위와 별개이고, (B)는 팩스에 용지를 더 넣어야 하는지 묻는다. exclude는 보장 대상에서 제외하는 것이다.",
+        "explain": "“The policy excludes it, unfortunately”에서 홍수 피해가 보장 범위에서 빠지므로 (C)다. (A) 재산세 납부는 보험 범위와 별개이고, (B) 강까지의 거리를 묻는 말이라 보험 보장 여부를 알려 주지 않는다. exclude는 보장 대상에서 제외하는 것이다.",
         "test": 37,
         "id": "m-p2-37-20",
         "choiceOrder": [
@@ -787,7 +787,7 @@
         "choices": [
           "I'll check with the court reporter.",
           "The deposition lasted two hours.",
-          "A new notice was posted in the office."
+          "The witness lives out of state."
         ],
         "answer": 0,
         "ko": {
@@ -795,14 +795,14 @@
           "choices": [
             "법원 속기사와 확인해 볼게요.",
             "증언 녹취는 두 시간 걸렸어요.",
-            "사무실에 새 안내문을 붙였어요."
+            "증인은 다른 주에 살아요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“I'll check with the court reporter”라며 월요일로 옮길 수 있는지 기록 담당자에게 확인해 (A)다. (B) 두 시간은 지난 증언의 길이이고, (C)는 사무실에 새 안내문이 게시됐다는 말이다. reschedule은 일정을 다른 때로 옮기는 것이다.",
+        "explain": "“I'll check with the court reporter”라며 월요일로 옮길 수 있는지 기록 담당자에게 확인해 (A)다. (B) 두 시간은 지난 증언의 길이이고, (C) 증인 거주지는 월요일 가능 여부를 확정하지 않는다. reschedule은 일정을 다른 때로 옮기는 것이다.",
         "test": 37,
         "id": "m-p2-37-21",
         "choiceOrder": [
@@ -818,7 +818,7 @@
         "choices": [
           "The closing is on the twentieth.",
           "The title insurance was more expensive.",
-          "We keep the mugs in the lower cupboard."
+          "We estimated it last month."
         ],
         "answer": 1,
         "ko": {
@@ -826,14 +826,14 @@
           "choices": [
             "잔금일은 20일이에요.",
             "소유권 보험이 더 비쌌어요.",
-            "머그잔은 아래쪽 찬장에 보관해요."
+            "지난달에 견적을 냈어요."
           ]
         },
         "trap": [
           "repeat-word",
           "wh-mismatch"
         ],
-        "explain": "“The title insurance was more expensive”에서 소유권 보험료가 예상을 넘어 비용이 높아졌으므로 (B)다. (A) 20일은 거래 종결 예정이고, (C)는 머그잔을 보관하는 곳을 말한다. closing costs는 거래 종결 때 내는 각종 비용이다.",
+        "explain": "“The title insurance was more expensive”에서 소유권 보험료가 예상을 넘어 비용이 높아졌으므로 (B)다. (A) 20일은 거래 종결 예정이고, (C) 지난달에 견적을 냈다는 말은 비용 차이의 원인이 아니다. closing costs는 거래 종결 때 내는 각종 비용이다.",
         "test": 37,
         "id": "m-p2-37-22"
       },
@@ -842,16 +842,16 @@
         "difficulty": 3,
         "q": "The adjuster hasn't sent the damage report.",
         "choices": [
-          "The envelopes are in the supply closet.",
-          "The exhibition brochure is green.",
+          "The damage was minor.",
+          "Friday is a public holiday in Oakridge.",
           "I'll follow up with his office today."
         ],
         "answer": 2,
         "ko": {
           "q": "손해 사정사가 손해 보고서를 아직 보내지 않았어요.",
           "choices": [
-            "봉투는 비품 보관실에 있어요.",
-            "전시회 안내 책자는 초록색이에요.",
+            "피해는 경미했어요.",
+            "오크리지에서는 금요일이 공휴일이에요.",
             "오늘 그의 사무실에 후속 연락을 할게요."
           ]
         },
@@ -859,7 +859,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“I'll follow up with his office today”라며 보고서를 받기 위해 담당자에게 다시 연락해 (C)다. (A)는 봉투 보관 위치를 말하고, (B)는 전시회 안내 책자의 색을 설명한다. follow up with는 진행 상황을 확인하려 다시 연락하는 것이다.",
+        "explain": "“I'll follow up with his office today”라며 보고서를 받기 위해 담당자에게 다시 연락해 (C)다. (A) 피해 규모로는 보고서가 올 때를 알 수 없고, (B) 공휴일 소식은 오늘 요청을 대신하지 못한다. follow up with는 진행 상황을 확인하려 다시 연락하는 것이다.",
         "test": 37,
         "id": "m-p2-37-23",
         "choiceOrder": [
@@ -899,7 +899,7 @@
         "difficulty": 3,
         "q": "Has the seller signed the purchase agreement yet?",
         "choices": [
-          "The lid on the copier is open.",
+          "The seller wants to keep the appliances.",
           "We're expecting it back this afternoon.",
           "The purchase price was fair."
         ],
@@ -907,7 +907,7 @@
         "ko": {
           "q": "매도자가 매매 계약서에 서명한 상태인가요?",
           "choices": [
-            "복사기 덮개가 열려 있어요.",
+            "매도자는 가전제품을 남기고 싶어 해요.",
             "오늘 오후면 돌아올 것으로 보고 있어요.",
             "매매 가격은 적절했어요."
           ]
@@ -916,7 +916,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“We're expecting it back this afternoon”에서 아직 서명본을 돌려받지 않고 오후를 기다려 (B)다. (A)는 복사기 덮개가 열려 있다는 말이고, (C) 가격 평가만으로 서명 여부를 확인할 수 없다. expect it back은 보낸 문서가 돌아올 것으로 예상한다는 뜻이다.",
+        "explain": "“We're expecting it back this afternoon”에서 아직 서명본을 돌려받지 않고 오후를 기다려 (B)다. (A) 가전제품을 남겨 둘지는 별도 거래 조건이고, (C) 가격 평가만으로 서명 여부를 확인할 수 없다. expect it back은 보낸 문서가 돌아올 것으로 예상한다는 뜻이다.",
         "test": 37,
         "id": "m-p2-37-25"
       }
