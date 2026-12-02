@@ -7,12 +7,12 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "office",
-        "alt": "사무실 책상 앞에 남자 한 명이 서서 왼손으로 서류 묶음의 가장자리를 잡고 오른손으로 손잡이가 달린 고무 도장을 종이 위에 힘껏 눌러 찍고 있다. 책상 위에는 도장 받침대와 서류 더미가 가지런히 놓여 있고, 옆 의자 등받이에는 재킷이 걸려 있다. 도장 자국에는 읽을 수 있는 글자가 없다.",
+        "alt": "남자 앞 탁자 위에 종이가 여러 장 포개져 있다.",
         "choices": [
           "He's signing his name on a form.",
           "He's opening a stack of envelopes.",
           "He's putting the stamp into a drawer.",
-          "He's stamping a stack of documents."
+          "A stack of documents is on the table in front of the man."
         ],
         "answer": 3,
         "ko": {
@@ -20,7 +20,7 @@
             "남자가 서식에 이름을 서명하고 있다.",
             "남자가 봉투 묶음을 뜯고 있다.",
             "남자가 도장을 서랍에 넣고 있다.",
-            "남자가 서류 묶음에 도장을 찍고 있다."
+            "남자 앞 탁자에 서류 더미가 있다."
           ]
         },
         "trap": [
@@ -28,16 +28,16 @@
           "absent",
           "action"
         ],
-        "explain": "남자가 손잡이가 달린 도장을 서류 위에 눌러 찍고 있다. 펜을 들고 있지 않고 서랍은 사진에 없다.",
+        "explain": "(D) 'a stack of documents'는 여러 장을 쌓은 서류 더미다. 남자가 서 있는 곳 바로 앞 탁자에 종이 여러 장이 포개져 있다. (A)는 남자가 펜으로 이름을 쓰고 있지 않다, (B)는 봉투를 뜯는 동작이 없다, (C)는 서랍에 도장을 넣지 않는다.",
         "id": "m-p1-30-01",
         "test": 30,
-        "image": "images/mock/m1-30-1.webp"
+        "image": "images/mock/m1-30-1-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "single",
         "place": "store",
-        "alt": "철물점 안 작업대 앞에 남자 한 명이 서서 열쇠 복제기의 고정 나사에 은색 열쇠 하나를 물리고 있다. 다른 손으로는 기계 옆 레버를 잡아 아래로 내리고 있고, 기계 아래 받침에는 같은 열쇠 두 개가 나란히 놓여 있다. 작업대 뒤 벽에는 열쇠 고리들이 줄지어 걸려 있고, 가게 안에 손님은 보이지 않는다.",
+        "alt": "남자 앞 작업대의 복제 가공기에 열쇠 두 개가 나란히 물려 있으며 그 옆에 금속 절삭 바퀴가 있다.",
         "choices": [
           "He's cutting a key on a machine.",
           "He's unlocking the shop door.",
@@ -58,16 +58,16 @@
           "action",
           "association"
         ],
-        "explain": "남자가 복제기 나사에 열쇠를 물리고 레버를 내려 열쇠를 깎고 있다. 문을 여는 동작이 아니고 자전거 자물쇠는 사진에 없다.",
+        "explain": "(A) 'cutting a key on a machine'는 기계에 열쇠를 물려 깎는 동작이다. 두 열쇠가 금속 죔쇠에 물려 절삭 바퀴 쪽을 향한다. (B)는 열쇠가 가게 문 자물쇠에 닿아 있지 않다, (C)는 열쇠를 거는 판이 보이지 않는다, (D)는 작업대의 물건은 자전거 잠금 장치가 아니다.",
         "id": "m-p1-30-02",
         "test": 30,
-        "image": "images/mock/m1-30-2.webp"
+        "image": "images/mock/m1-30-2-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "single",
         "place": "street",
-        "alt": "보도 가장자리에 세워진 자전거 옆에 남자 한 명이 쪼그려 앉아 있다. 남자는 두 손으로 바닥형 펌프의 손잡이를 잡아 위로 당기고 있고, 펌프 호스 끝은 뒷바퀴 밸브에 연결되어 있다. 자전거 앞바퀴는 거치대에 걸려 있지 않고, 옆 바닥에는 작은 공구 주머니가 놓여 있다. 지나가는 행인은 없다.",
+        "alt": "남자가 자전거 옆에서 바닥 펌프의 손잡이를 잡고 있다. 펌프의 호스가 자전거 바퀴 쪽으로 이어져 있다.",
         "choices": [
           "He's changing the bicycle's rear wheel.",
           "He's locking the bicycle to a rack.",
@@ -88,19 +88,19 @@
           "action",
           "position"
         ],
-        "explain": "남자가 바닥형 펌프 손잡이를 당겨 호스가 연결된 뒷바퀴에 바람을 넣고 있다. 바퀴를 떼어 내지 않았고 자전거에 타고 있지 않다.",
+        "explain": "(C) 'inflating a bicycle tire with a pump'는 펌프로 자전거 타이어에 공기를 넣는 동작이다. 펌프 손잡이 아래의 호스가 바퀴에 닿는다. (A)는 뒷바퀴는 프레임 아래에 달려 있다, (B)는 자전거를 거치대에 잠그는 장치가 보이지 않는다, (D)는 남자는 자전거에 올라타지 않았다.",
         "id": "m-p1-30-03",
         "test": 30,
-        "image": "images/mock/m1-30-3.webp"
+        "image": "images/mock/m1-30-3-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "group",
         "place": "home",
-        "alt": "집 현관문이 활짝 열려 있고, 여자 한 명이 문 안쪽에서 손잡이를 잡아 문을 붙들고 있다. 남자 한 명이 커다란 종이 상자를 두 팔로 안은 채 문턱을 넘어 안으로 들어오고 있다. 상자 위에는 아무것도 얹혀 있지 않고, 현관 바닥에는 이미 옮겨 온 상자 두 개가 놓여 있다. 문 밖 도로에는 트럭이 보이지 않는다.",
+        "alt": "문을 사이에 두고 왼쪽에 남자, 오른쪽에 여자가 서 있다.",
         "choices": [
           "They're washing the glass door.",
-          "The woman is holding the door for the man.",
+          "Two people are standing on either side of a door.",
           "The man is sitting on a box.",
           "A truck is parked outside the door."
         ],
@@ -108,7 +108,7 @@
         "ko": {
           "choices": [
             "두 사람이 유리문을 닦고 있다.",
-            "여자가 남자를 위해 문을 잡아 주고 있다.",
+            "두 사람이 문 양쪽에 서 있다.",
             "남자가 상자 위에 앉아 있다.",
             "문 밖에 트럭이 세워져 있다."
           ]
@@ -118,26 +118,26 @@
           "position",
           "absent"
         ],
-        "explain": "여자가 열린 유리문을 잡고 있고 남자는 그 옆에 서 있다. 유리를 닦는 도구나 동작은 없다.",
+        "explain": "(B) 'on either side of a door'는 문의 양옆이라는 뜻이다. 문틀 왼쪽에 한 사람, 오른쪽에 한 사람이 서 있다. (A)는 문에 청소 도구를 대는 사람이 없다, (C)는 남자는 상자에 앉지 않고 서 있다, (D)는 문 밖에 트럭이 보이지 않는다.",
         "id": "m-p1-30-04",
         "test": 30,
-        "image": "images/mock/m1-30-4.webp"
+        "image": "images/mock/m1-30-4-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "warehouse",
-        "alt": "창고 통로에서 남자 한 명이 큰 금속 드럼통을 앞에서 두 손으로 당기고, 여자 한 명이 뒤에서 드럼통 위쪽을 밀며 함께 굴리고 있다. 드럼통은 세워진 채 바닥을 따라 조금씩 움직이고 있고, 옆에는 같은 크기의 드럼통 하나가 똑바로 서 있다. 통로 끝의 셔터 문은 닫혀 있고 지게차는 보이지 않는다.",
+        "alt": "금속 드럼통 하나가 옆면을 바닥에 댄 채 누워 있다.",
         "choices": [
-          "They're rolling a drum across the floor.",
+          "The drum is standing upright.",
           "They're lifting the drum onto a shelf.",
           "The drum is lying on its side.",
           "A forklift is moving the drum."
         ],
-        "answer": 0,
+        "answer": 2,
         "ko": {
           "choices": [
-            "두 사람이 드럼통을 바닥에서 굴리고 있다.",
+            "드럼통이 똑바로 서 있다.",
             "두 사람이 드럼통을 선반 위로 들어 올리고 있다.",
             "드럼통이 옆으로 누워 있다.",
             "지게차가 드럼통을 옮기고 있다."
@@ -148,16 +148,16 @@
           "position",
           "absent"
         ],
-        "explain": "남자가 앞에서 당기고 여자가 뒤에서 밀어 드럼통을 세운 채로 굴리고 있다. 들어 올리는 동작이 아니고 지게차는 사진에 없다.",
+        "explain": "(C) 'lying on its side'는 옆으로 누워 있다는 뜻이다. 드럼통의 둥근 옆면이 바닥에 닿고 마개가 있는 면은 옆을 향한다. (A)는 통의 둥근 면을 밑으로 세우지 않았다, (B)는 높은 선반에 통을 올리는 사람이 없다, (D)는 지게차를 써서 움직이는 모습이 없다.",
         "id": "m-p1-30-05",
         "test": 30,
-        "image": "images/mock/m1-30-5.webp"
+        "image": "images/mock/m1-30-5-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "restaurant",
-        "alt": "식당 뷔페 카운터 위에 스테인리스 보온 용기 네 개가 나란히 놓여 있다. 왼쪽 두 용기의 뚜껑은 위로 젖혀져 열려 있고 안은 비어 있으며, 오른쪽 두 용기는 뚜껑이 닫혀 있다. 용기 앞에는 빈 접시가 가지런히 쌓여 있고, 카운터 옆 바닥에는 아무것도 떨어져 있지 않다. 음식을 덜어 가는 손님은 보이지 않는다.",
+        "alt": "탁자 위 금속 용기 세 개 가운데 왼쪽 두 개는 입구가 열려 있고 오른쪽 한 개는 뚜껑이 닫혀 있다.",
         "choices": [
           "All of the lids have been closed.",
           "The dishes in front of the containers are dirty.",
@@ -178,10 +178,10 @@
           "being",
           "absent"
         ],
-        "explain": "왼쪽 두 용기의 뚜껑만 젖혀져 열려 있고 오른쪽 두 개는 닫혀 있다. 앞의 접시는 빈 채로 쌓여 있고 손님은 사진에 없다.",
+        "explain": "(D) 'two of the containers are open'는 용기 중 두 개가 열렸다는 뜻이다. 왼쪽과 가운데 용기 안쪽이 보이며 오른쪽만 뚜껑이 덮여 있다. (A)는 세 용기 모두 뚜껑을 닫지 않았다, (B)는 용기 앞에 더러운 접시가 놓이지 않았다, (C)는 접시에 음식을 담는 손님이 없다.",
         "id": "m-p1-30-06",
         "test": 30,
-        "image": "images/mock/m1-30-6.webp"
+        "image": "images/mock/m1-30-6-v2.webp"
       }
     ],
     "2": [

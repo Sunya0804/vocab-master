@@ -7,9 +7,9 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "office",
-        "alt": "호텔 프런트 카운터 뒤에 남자 직원 한 명이 서서 오른손에 든 객실 키카드를 작은 단말기 위에 올려놓고 있다. 카운터 위에는 닫힌 장부와 펜이 나란히 놓여 있고, 전화 수화기는 받침대에 올려져 있다. 카운터 앞 로비에는 손님이 보이지 않는다.",
+        "alt": "남자가 카운터 뒤에 서서 카운터 위 단말기 위에 한 손을 얹고 있다. 오른쪽에는 작은 화병이 있다.",
         "choices": [
-          "He's activating a key card at the front desk.",
+          "A man is standing behind a counter with one hand on a device.",
           "He's handing a key card to a guest.",
           "He's writing in the guest book.",
           "He's answering the telephone."
@@ -17,7 +17,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "그는 프런트에서 키카드를 활성화하고 있다.",
+            "남자가 카운터 뒤에 서서 기기 위에 한 손을 얹고 있다.",
             "그는 손님에게 키카드를 건네고 있다.",
             "그는 투숙객 장부에 글을 쓰고 있다.",
             "그는 전화를 받고 있다."
@@ -28,19 +28,19 @@
           "action",
           "association"
         ],
-        "explain": "남자 직원은 키카드를 단말기에 대어 활성화하고 있다. 카운터 앞에 손님이 없어 건네는 장면이 아니고, 장부는 닫혀 있으며 수화기도 받침대에 올려져 있다.",
+        "explain": "(A) ‘with one hand on a device’는 기기 위에 한 손을 얹은 자세다. 남자의 손은 카운터 위 단말기에 닿아 있다. (B)는 카드를 건네받는 손님이 없다, (C)는 남자의 손에 장부나 펜은 없다, (D)는 수화기를 들고 있지 않다.",
         "id": "m-p1-61-01",
         "test": 61,
-        "image": "images/mock/m1-61-1.webp"
+        "image": "images/mock/m1-61-1-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "office",
-        "alt": "호텔 객실 복도에 하우스키핑 카트가 세워져 있고, 여자 직원이 카트 위쪽 선반에서 접힌 수건 더미를 두 손으로 들어 올리고 있다. 카트 옆에 선 남자 직원은 아래 칸에서 빈 쓰레기 봉투를 꺼내 걸고 있다. 객실 문은 닫혀 있고 복도에 청소기는 보이지 않는다.",
+        "alt": "바퀴 달린 카트 위에 접힌 수건이 쌓여 있다. 카트 옆 여자 한 명이 수건 더미에 한 손을 얹고 있다.",
         "choices": [
           "A housekeeper is vacuuming the carpet.",
-          "One housekeeper is lifting towels off the cart.",
+          "A stack of folded towels is resting on a cart.",
           "Both housekeepers are making a bed.",
           "The cart is being pushed into a room."
         ],
@@ -48,7 +48,7 @@
         "ko": {
           "choices": [
             "하우스키퍼가 카펫에 청소기를 돌리고 있다.",
-            "하우스키퍼 한 명이 카트에서 수건을 들어 올리고 있다.",
+            "접힌 수건 더미가 카트 위에 놓여 있다.",
             "두 하우스키퍼가 모두 침대를 정리하고 있다.",
             "카트가 객실 안으로 밀려 들어가고 있다."
           ]
@@ -58,20 +58,20 @@
           "absent",
           "being"
         ],
-        "explain": "여자 직원이 카트 위층의 수건을 들어 올리고 있다. 청소기는 복도에 없고, 객실 문이 닫혀 있어 침대를 정리하는 장면도 아니며, 카트는 복도에 세워져 있을 뿐 방으로 밀려 들어가지 않는다.",
+        "explain": "(B) ‘a stack of folded towels’는 접어서 쌓아 놓은 수건 더미다. 더미는 카트의 위쪽 선반 위에 놓여 있다. (A)는 여자는 청소기를 잡고 있지 않다, (C)는 침대를 정리하는 두 사람은 없다, (D)는 카트는 바퀴를 바닥에 댄 채 서 있다.",
         "id": "m-p1-61-02",
         "test": 61,
-        "image": "images/mock/m1-61-2.webp"
+        "image": "images/mock/m1-61-2-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "restaurant",
-        "alt": "호텔 연회장에서 남자 직원과 여자 직원이 긴 테이블 양쪽 끝에서 흰 식탁보를 펼쳐 테이블 위에 덮고 있다. 남자는 식탁보 한쪽 끝을 당겨 맞추고, 여자는 반대쪽 끝을 테이블 모서리에 내려 놓고 있다. 테이블 위에는 아직 접시가 놓이지 않았고, 의자들은 벽 쪽에 포개어 쌓여 있다.",
+        "alt": "두 사람이 탁자 뒤에 서서 탁자 위에 놓인 줄무늬 천의 양쪽 끝을 잡고 있다. 오른쪽에는 접시 하나가 놓여 있다.",
         "choices": [
           "They're setting plates on the tables.",
           "They're ironing the tablecloth.",
-          "They're covering a table with a cloth.",
+          "They're holding a cloth over a table.",
           "The chairs are being arranged around the table."
         ],
         "answer": 2,
@@ -79,7 +79,7 @@
           "choices": [
             "두 사람이 테이블에 접시를 놓고 있다.",
             "두 사람이 식탁보에 다림질을 하고 있다.",
-            "두 사람이 테이블 위에 식탁보를 덮고 있다.",
+            "두 사람이 탁자 위에서 천을 잡고 있다.",
             "의자들이 테이블 주변에 배치되고 있다."
           ]
         },
@@ -88,21 +88,21 @@
           "association",
           "being"
         ],
-        "explain": "두 직원이 식탁보를 펼쳐 테이블을 덮고 있다. 접시는 아직 테이블에 없고, 다림질 도구도 보이지 않으며, 의자는 벽 쪽에 쌓여 있어 테이블 주변에 배치되는 중이 아니다.",
+        "explain": "(C) ‘holding a cloth over a table’는 탁자 위에서 천을 잡고 있다는 뜻이다. 두 사람의 손이 줄무늬 천의 양쪽 가장자리 쪽에 있다. (A)는 접시는 이미 놓여 있고 두 사람이 잡은 것은 천이다, (B)는 다리미가 없다, (D)는 옮기거나 배치하는 의자는 보이지 않는다.",
         "id": "m-p1-61-03",
         "test": 61,
-        "image": "images/mock/m1-61-3.webp"
+        "image": "images/mock/m1-61-3-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "single",
         "place": "restaurant",
-        "alt": "호텔 주방에서 앞치마를 두른 남자 요리사가 두 손으로 집게를 잡고 접시 위 스테이크 옆에 허브 잎을 올려놓고 있다. 앞에는 고명을 올린 접시 세 개가 일렬로 놓여 있고, 입가에 대고 있는 숟가락은 없다. 뒤쪽 싱크대는 비어 있고, 앞치마는 이미 허리에 두른 상태다.",
+        "alt": "남자가 탁자 위 접시 위에 집게 모양의 조리 도구를 들고 있다. 접시 왼쪽에는 작은 그릇이 놓여 있다.",
         "choices": [
           "He's tasting the sauce from a spoon.",
           "He's putting on a clean apron.",
           "The plates are being washed in the sink.",
-          "He's placing a garnish on a plate."
+          "A man is holding a utensil above a plate."
         ],
         "answer": 3,
         "ko": {
@@ -110,7 +110,7 @@
             "그는 숟가락으로 소스 맛을 보고 있다.",
             "그는 깨끗한 앞치마를 입는 중이다.",
             "접시들이 싱크대에서 씻기고 있다.",
-            "그는 접시에 고명을 올리고 있다."
+            "남자가 접시 위에 조리 도구를 들고 있다."
           ]
         },
         "trap": [
@@ -118,16 +118,16 @@
           "wearing",
           "being"
         ],
-        "explain": "요리사는 집게로 접시에 허브를 올리고 있다. 숟가락으로 맛을 보는 장면이 아니고, 앞치마는 이미 입고 있으며, 싱크대가 비어 있어 접시를 씻는 중도 아니다.",
+        "explain": "(D) ‘a utensil above a plate’는 접시 위의 조리 도구다. 남자가 쥔 집게 끝은 탁자 위 흰 접시 위에 있다. (A)는 조리 도구는 입이 아니라 접시 쪽을 향한다, (B)는 손에 앞치마를 들지 않았다, (C)는 접시는 싱크대가 아닌 탁자 위에 있다.",
         "id": "m-p1-61-04",
         "test": 61,
-        "image": "images/mock/m1-61-4.webp"
+        "image": "images/mock/m1-61-4-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "object",
         "place": "warehouse",
-        "alt": "호텔 세탁실의 스테인리스 작업대 위에 접힌 흰 수건 네 장이 가지런히 쌓여 있고, 그 옆에 빈 세탁 바구니가 놓여 있다. 뒤쪽 대형 건조기는 문이 활짝 열려 안이 비어 있으며, 벽에는 아무 옷도 걸려 있지 않다. 다림판은 접혀 벽에 기대어 서 있다.",
+        "alt": "탁자 위에 접힌 수건 세 장이 쌓여 있고 오른쪽에 접힌 수건 한 장이 따로 놓여 있다.",
         "choices": [
           "The dryer door is closed.",
           "A stack of folded towels is on the counter.",
@@ -148,20 +148,20 @@
           "being",
           "absent"
         ],
-        "explain": "작업대 위에 접힌 수건이 쌓여 있다. 건조기 문은 열려 있고, 사람이 없어 수건을 넣는 중이 아니며, 벽에는 옷이 걸려 있지 않다.",
+        "explain": "(B) ‘a stack of folded towels’는 접힌 수건 더미다. 접힌 세 장이 쌓여 있는 더미와 따로 놓인 한 장이 보인다. (A)는 건조기가 보이지 않는다, (C)는 수건을 집어 넣는 사람이 없다, (D)는 벽에 걸린 유니폼이 없다.",
         "id": "m-p1-61-05",
         "test": 61,
-        "image": "images/mock/m1-61-5.webp"
+        "image": "images/mock/m1-61-5-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "object",
         "place": "outdoor-work",
-        "alt": "야외 수영장 데크에 흰 라운지 체어 세 개가 나란히 놓여 있고, 각 체어 위에는 접힌 수건이 얹혀 있다. 가운데 체어 옆에는 접힌 파라솔이 받침대에 세워져 있으며, 수영장 물에는 아무것도 떠 있지 않다. 데크에 사람은 보이지 않는다.",
+        "alt": "난간 앞 좌석 옆에 접힌 파라솔 하나가 받침대에 꽂혀 있다.",
         "choices": [
           "The pool is being covered with a tarp.",
           "Towels are floating in the pool.",
-          "A folded umbrella stands beside a lounger.",
+          "A folded umbrella is beside a seat.",
           "Guests are lying on the lounge chairs."
         ],
         "answer": 2,
@@ -169,7 +169,7 @@
           "choices": [
             "수영장이 방수포로 덮이고 있다.",
             "수건들이 수영장 물에 떠 있다.",
-            "접힌 파라솔이 라운지 체어 옆에 서 있다.",
+            "접힌 파라솔이 좌석 옆에 있다.",
             "손님들이 라운지 체어에 누워 있다."
           ]
         },
@@ -178,10 +178,10 @@
           "position",
           "absent"
         ],
-        "explain": "가운데 라운지 체어 옆에 접힌 파라솔이 세워져 있다. 수영장을 덮는 작업은 진행 중이 아니고, 물에 떠 있는 수건도 없으며, 체어는 비어 있다.",
+        "explain": "(C) ‘a folded umbrella’는 접힌 파라솔이다. 천이 기둥에 묶인 파라솔은 난간 앞 의자 옆에 서 있다. (A)는 수영장에 덮개를 씌우는 움직임이 보이지 않는다, (B)는 물과 그 위에 뜬 수건이 없다, (D)는 의자는 비어 있다.",
         "id": "m-p1-61-06",
         "test": 61,
-        "image": "images/mock/m1-61-6.webp"
+        "image": "images/mock/m1-61-6-v2.webp"
       }
     ],
     "2": [

@@ -7,9 +7,9 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "lab",
-        "alt": "실험실 작업대 앞에 흰 가운을 입은 여자 한 명이 서 있다. 보안경은 작업대 왼쪽에 벗겨 놓여 있다. 그녀는 오른손으로 피펫을 잡고 왼쪽의 시험관에서 액체를 빨아들여, 앞에 놓은 랙의 여섯 개 바이얼 중 두 개에 옮기고 있다. 랙 옆에는 펜이 그대로 놓인 열린 공책이 있고, 오른쪽에는 여분의 뚜껑이 일렬로 놓여 있다.",
+        "alt": "여자가 작업대 위 시료병 거치대 근처에서 끝이 가는 실험 도구를 손에 들고 있다.",
         "choices": [
-          "She's transferring liquid into the vials with a pipette.",
+          "A person is holding an instrument beside a row of vials.",
           "She's putting on her safety goggles.",
           "She's taking notes in the open notebook.",
           "She's capping the filled vials."
@@ -17,7 +17,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "여자가 피펫으로 바이얼에 액체를 옮기고 있다.",
+            "사람 한 명이 시료병이 놓인 줄 옆에서 실험 도구를 들고 있다.",
             "여자가 보안경을 쓰는 중이다.",
             "여자가 펼쳐진 공책에 메모를 하고 있다.",
             "여자가 액체가 든 바이얼에 뚜껑을 닫고 있다."
@@ -28,16 +28,16 @@
           "action",
           "association"
         ],
-        "explain": "여자는 피펫으로 랙의 바이얼에 액체를 옮기고 있다. 보안경은 작업대에 놓여 있어 쓰는 중이 아니고, 펜도 공책 위에 그대로 있으며 여분 뚜껑은 옆에 놓여 있을 뿐이다.",
+        "explain": "(A) ‘beside a row of vials’는 시료병들이 줄지어 놓인 곳 옆이라는 뜻이다. 여자가 한 손에 도구를 들고 시료병 가까이 서 있다. (B)는 여자의 손에 보안경이 없다, (C)는 공책에 펜을 대고 있지 않다, (D)는 시료병에 마개를 씌우는 손동작이 없다.",
         "id": "m-p1-51-01",
         "test": 51,
-        "image": "images/mock/m1-51-1.webp"
+        "image": "images/mock/m1-51-1-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "single",
         "place": "home",
-        "alt": "여자가 조리대 앞에서 손에 든 용기를 기울이고 있다. 조리대 위에는 작은 잔 두 개가 있다.",
+        "alt": "여자가 카운터 위의 빈 공간을 향해 용기 하나를 기울여 들고 있다. 오른쪽에 컵이 놓여 있다.",
         "choices": [
           "She's filling the kettle on the stove.",
           "She's tilting a container over the counter.",
@@ -58,21 +58,21 @@
           "action",
           "wearing"
         ],
-        "explain": "여자는 손에 든 용기를 조리대 쪽으로 기울이고 있다. 잔을 씻거나 앞치마를 입는 동작은 보이지 않는다.",
+        "explain": "(B) ‘tilting a container’는 용기를 비스듬히 기울인다는 뜻이다. 여자가 들고 있는 용기의 밑면과 입구가 비스듬하다. (A)는 가열 기구 위 주전자가 없다, (C)는 여자는 유리잔을 물로 씻고 있지 않다, (D)는 여자가 앞치마를 잡고 있지 않다.",
         "id": "m-p1-51-02",
         "test": 51,
-        "image": "images/mock/m1-51-2.webp"
+        "image": "images/mock/m1-51-2-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "office",
-        "alt": "회의실 긴 탁자 앞에 세 사람이 있다. 남자 한 명은 탁자 아래로 몸을 숙여 바닥의 콘센트에 전원 스트립을 꽂고 있고, 옆에 선 여자는 코일처럼 감긴 케이블을 들고 그 끝을 탁자 오른쪽 끝에 서 있는 남자에게 건네고 있다. 오른쪽 남자 옆에는 작은 프로젝터가 실린 바퀴 달린 카트가 있다. 벽에 고정된 화면은 꺼져 있고, 탁자 끝에는 의자 네 개가 포개어 쌓여 있다.",
+        "alt": "남자와 여자가 마주 보고 서서 가운데 늘어진 케이블의 양 끝을 잡고 있다.",
         "choices": [
           "They're watching a slide presentation.",
           "The screen is being lowered from the ceiling.",
           "Both technicians are crouched under the table.",
-          "One worker is handing a cable to a coworker."
+          "Two workers are holding opposite ends of a cable."
         ],
         "answer": 3,
         "ko": {
@@ -80,7 +80,7 @@
             "사람들이 슬라이드 발표를 보고 있다.",
             "화면이 천장에서 내려지고 있다.",
             "기술자 두 명이 모두 탁자 아래에 쪼그려 있다.",
-            "한 작업자가 동료에게 케이블을 건네고 있다."
+            "두 작업자가 케이블의 양 끝을 잡고 있다."
           ]
         },
         "trap": [
@@ -88,19 +88,19 @@
           "being",
           "position"
         ],
-        "explain": "코일을 든 여자가 케이블 끝을 카트 쪽 남자에게 건네고 있다. 화면은 벽에 고정되어 내려오지 않고, 탁자 아래에 쪼그린 사람은 한 명뿐이며 발표는 시작되지 않았다.",
+        "explain": "(D) ‘opposite ends of a cable’는 케이블의 서로 반대쪽 끝이라는 뜻이다. 케이블은 두 사람의 손 사이에서 고리 모양으로 늘어져 있다. (A)는 슬라이드가 표시되는 화면이 없다, (B)는 천장에서 내리는 화면이 없다, (C)는 두 사람은 몸을 낮추지 않고 바닥에 서 있다.",
         "id": "m-p1-51-03",
         "test": 51,
-        "image": "images/mock/m1-51-3.webp"
+        "image": "images/mock/m1-51-3-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "restaurant",
-        "alt": "카페 카운터 뒤에 앞치마를 입은 바리스타 두 명이 서 있다. 왼쪽 바리스타는 에스프레소 머신의 스팀 완드를 천으로 닦고 있고, 오른쪽 바리스타는 깨끗한 컵들을 거꾸로 뒤집어 쟁반에 가지런히 놓고 있다. 계산대 앞에는 손님 한 명이 기다리고 있고, 카운터 앞 테이블은 비어 있다.",
+        "alt": "두 사람이 타일 벽 앞 카운터 뒤에 서 있다. 카운터 왼쪽에 컵 두 개가 놓여 있다.",
         "choices": [
           "Both baristas are standing at the register.",
-          "One barista is wiping the steam wand.",
+          "Two people are standing behind a counter.",
           "Clean cups are being filled with coffee.",
           "They're putting on their aprons."
         ],
@@ -108,7 +108,7 @@
         "ko": {
           "choices": [
             "바리스타 두 명이 모두 계산대에 서 있다.",
-            "한 바리스타가 스팀 완드를 닦고 있다.",
+            "두 사람이 카운터 뒤에 서 있다.",
             "깨끗한 컵들에 커피가 담기고 있다.",
             "바리스타들이 앞치마를 입는 중이다."
           ]
@@ -118,16 +118,16 @@
           "being",
           "wearing"
         ],
-        "explain": "왼쪽 바리스타가 스팀 완드를 천으로 닦고 있다. 계산대에 선 사람은 손님 한 명이고, 컵은 거꾸로 놓여 커피가 담기지 않으며 앞치마는 이미 입고 있다.",
+        "explain": "(B) ‘standing behind a counter’는 카운터 뒤에 서 있다는 뜻이다. 컵이 놓인 카운터가 두 사람 앞을 가로막고 있다. (A)는 두 사람이 계산대를 조작하지 않는다, (C)는 컵에 커피 줄기가 들어가지 않는다, (D)는 두 사람은 앞치마를 손에 들고 있지 않다.",
         "id": "m-p1-51-04",
         "test": 51,
-        "image": "images/mock/m1-51-4.webp"
+        "image": "images/mock/m1-51-4-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "object",
         "place": "transport",
-        "alt": "기차역 플랫폼의 나무 벤치 아래에 여행 가방 네 개가 지퍼를 닫은 채 나란히 세워져 있다. 각 가방 손잡이에는 작은 이름표가 매달려 있다. 벤치 위에는 아무도 앉아 있지 않고, 오른쪽에는 쓰레기통 하나가 놓여 있다. 사람은 보이지 않는다.",
+        "alt": "나무 벤치 아래에 바퀴 달린 여행 가방 네 개가 나란히 놓여 있다.",
         "choices": [
           "Four suitcases are lined up under a bench.",
           "The suitcases are stacked on top of one another.",
@@ -148,16 +148,16 @@
           "being",
           "association"
         ],
-        "explain": "가방 네 개가 벤치 아래 바닥에 나란히 놓여 있다. 포개어 쌓인 것이 아니고 이름표는 이미 매달려 있으며, 이곳은 기차역 플랫폼이므로 비행기에 실리는 장면이 아니다.",
+        "explain": "(A) ‘lined up under a bench’는 벤치 아래에 나란히 놓여 있다는 뜻이다. 같은 바닥에 여행 가방 네 개가 줄을 이루고 있다. (B)는 가방은 서로 위에 포개져 있지 않다, (C)는 손잡이에 이름표를 다는 사람이 없다, (D)는 가방은 비행기에 실리는 중이 아니다.",
         "id": "m-p1-51-05",
         "test": 51,
-        "image": "images/mock/m1-51-5.webp"
+        "image": "images/mock/m1-51-5-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "store",
-        "alt": "철물점 벽의 페그보드에 페인트 롤러 다섯 개가 손잡이를 위로 한 채 고리에 걸려 있고, 롤러 헤드는 아래로 향해 있다. 아래 바닥에는 얕은 페인트 트레이 두 개가 놓여 있는데, 한쪽 트레이에는 롤러 프레임 하나가 들어 있고 다른 쪽은 비어 있다. 페인트 통은 뚜껑이 닫힌 채 선반에 놓여 있고 사람은 없다.",
+        "alt": "페인트 롤러 다섯 개가 손잡이를 아래로 향한 채 구멍 난 판에 걸려 있다.",
         "choices": [
           "The rollers are lying in the paint trays.",
           "A roller is being dipped into paint.",
@@ -178,10 +178,10 @@
           "being",
           "association"
         ],
-        "explain": "롤러 다섯 개가 페그보드 고리에 매달려 있다. 트레이에는 프레임 하나만 들어 있고, 페인트 통은 닫혀 있어 롤러를 담그거나 페인트를 섞는 중이 아니다.",
+        "explain": "(C) ‘hanging from a pegboard’는 구멍이 뚫린 공구판에 매달려 있다는 뜻이다. 다섯 롤러의 손잡이가 아래로 향해 있다. (A)는 페인트 쟁반 안에 놓인 롤러가 없다, (B)는 롤러를 페인트에 담그는 손이 없다, (D)는 페인트를 젓는 사람도 없다.",
         "id": "m-p1-51-06",
         "test": 51,
-        "image": "images/mock/m1-51-6.webp"
+        "image": "images/mock/m1-51-6-v2.webp"
       }
     ],
     "2": [

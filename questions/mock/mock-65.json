@@ -7,11 +7,11 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "office",
-        "alt": "컨퍼런스 등록 데스크 뒤에 여자 직원이 서서 손에 든 이름표를 목걸이 줄에 끼우고 있다. 데스크 위에는 빈 등록 양식 더미와 펜이 놓여 있고, 목걸이는 아직 그녀의 목에 걸려 있지 않다. 데스크 앞에는 방문객이 보이지 않는다.",
+        "alt": "카운터 뒤에 서 있는 여자가 양손으로 짧은 줄을 잡고 있다. 카운터 오른쪽에 바구니가 놓여 있다.",
         "choices": [
           "She's putting on a lanyard.",
           "A visitor is signing in at the desk.",
-          "She's attaching a badge to a lanyard.",
+          "A woman is standing behind a counter, holding a cord.",
           "She's writing on a registration form."
         ],
         "answer": 2,
@@ -19,7 +19,7 @@
           "choices": [
             "그녀는 목걸이 줄을 목에 거는 중이다.",
             "방문객이 데스크에서 서명하고 있다.",
-            "그녀는 이름표를 목걸이 줄에 끼우고 있다.",
+            "여자가 카운터 뒤에 서서 줄을 손에 들고 있다.",
             "그녀는 등록 양식에 글을 쓰고 있다."
           ]
         },
@@ -28,29 +28,29 @@
           "absent",
           "action"
         ],
-        "explain": "직원이 이름표를 목걸이 줄에 끼우고 있다. 목걸이는 아직 목에 걸지 않았고, 데스크 앞에 방문객이 없으며, 펜은 종이 위에 놓여 있을 뿐이다.",
+        "explain": "(C) ‘holding a cord’는 줄을 손에 들고 있다는 뜻으로, 여자는 카운터 뒤에서 양손으로 줄을 잡고 있다. (A)는 줄이 목에 걸려 있지 않고, (B)는 서명하는 방문객이 없으며, (D)는 여자의 손에 펜 대신 줄이 들려 있어 맞지 않는다.",
         "id": "m-p1-65-01",
         "test": 65,
-        "image": "images/mock/m1-65-1.webp"
+        "image": "images/mock/m1-65-1-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "warehouse",
-        "alt": "전시장 뒤편에서 남자 작업자 두 명이 부스 패널 두 장을 세워 맞대고 있다. 한 명이 패널을 붙잡고 있고, 다른 한 명이 렌치로 연결 부위의 볼트를 조이고 있다. 안전모 두 개는 바닥에 내려놓여 있고, 카펫 롤과 트럭, 사다리는 보이지 않는다.",
+        "alt": "전시장 바닥에 받침이 달린 패널 두 장이 나란히 세워져 있고, 두 사람이 그 뒤에 서 있다.",
         "choices": [
           "They're rolling up a carpet.",
-          "Both workers are standing on a ladder.",
+          "Both people are standing in front of the panels.",
           "The panels are being loaded onto a truck.",
-          "They're fastening two panels together."
+          "Two people are standing behind a pair of panels."
         ],
         "answer": 3,
         "ko": {
           "choices": [
             "두 사람이 카펫을 말고 있다.",
-            "두 작업자가 모두 사다리 위에 서 있다.",
+            "두 사람이 모두 패널 앞에 서 있다.",
             "패널들이 트럭에 실리고 있다.",
-            "두 사람이 패널 두 장을 서로 고정하고 있다."
+            "두 사람이 패널 두 장 뒤에 서 있다."
           ]
         },
         "trap": [
@@ -58,21 +58,21 @@
           "position",
           "being"
         ],
-        "explain": "두 작업자가 패널을 맞대고 볼트를 조이고 있다. 카펫 롤은 없고, 안전모는 바닥에 있어 쓰지 않았으며, 트럭과 사다리도 보이지 않는다.",
+        "explain": "(D) ‘behind a pair of panels’는 패널 두 장 뒤라는 뜻이다. 두 사람의 몸 앞에 패널이 보이므로 앞에 서 있다는 (B)는 틀리고, (A)의 카펫은 보이지 않으며, (C)와 달리 패널은 전시장 바닥에 세워져 있다.",
         "id": "m-p1-65-02",
         "test": 65,
-        "image": "images/mock/m1-65-2.webp"
+        "image": "images/mock/m1-65-2-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "object",
         "place": "store",
-        "alt": "미술관 전시실의 흰 벽에 액자에 든 그림 세 점이 같은 높이로 나란히 걸려 있다. 가장 오른쪽 그림 앞에는 낮은 로프 차단막이 설치되어 있고, 방 가운데에는 빈 나무 벤치가 놓여 있다. 관람객은 보이지 않는다.",
+        "alt": "벽에 액자 그림 세 점이 서로 조금 다른 높이로 걸려 있고, 벽 앞에 빈 나무 벤치가 있다.",
         "choices": [
           "A visitor is examining a painting.",
           "The paintings are being rehung.",
           "Three framed paintings hang on the wall.",
-          "The rope barrier is lying on the floor."
+          "The bench is directly beneath a window."
         ],
         "answer": 2,
         "ko": {
@@ -80,7 +80,7 @@
             "관람객이 그림을 살펴보고 있다.",
             "그림들이 다시 걸리고 있다.",
             "액자 그림 세 점이 벽에 걸려 있다.",
-            "로프 차단막이 바닥에 누워 있다."
+            "벤치가 창문 바로 아래에 있다."
           ]
         },
         "trap": [
@@ -88,21 +88,21 @@
           "being",
           "position"
         ],
-        "explain": "벽에 액자 그림 세 점이 걸려 있다. 관람객은 없고, 그림은 이미 걸려 있어 다시 거는 중이 아니며, 로프 차단막은 바닥에 누워 있지 않고 세워져 있다.",
+        "explain": "(C) ‘framed paintings’는 액자에 든 그림이라는 뜻으로, 벽에 서로 높이가 조금 다른 세 점이 걸려 있다. (A)와 달리 관람객이 없고, (B)의 다시 거는 동작도 보이지 않으며, (D)의 벤치는 창문이 아닌 그림 앞쪽에 있다.",
         "id": "m-p1-65-03",
         "test": 65,
-        "image": "images/mock/m1-65-3.webp"
+        "image": "images/mock/m1-65-3-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "street",
-        "alt": "광장에서 가이드 한 명이 작은 깃발을 높이 들어 올리고 있고, 여행객 네 명이 그 주위에 서서 건물 쪽을 바라보고 있다. 가이드는 모자를 이미 쓰고 있고, 손에 든 지도는 접혀 있다. 버스는 광장에 보이지 않는다.",
+        "alt": "돌벽 앞에 세 사람이 서 있고, 그 오른쪽 기둥에 화살표가 있는 표지판이 붙어 있다.",
         "choices": [
           "The tourists are boarding a bus.",
           "The guide is putting on a hat.",
           "A map is being passed around.",
-          "A guide is holding up a small flag."
+          "Three people are standing near a sign on a post."
         ],
         "answer": 3,
         "ko": {
@@ -110,7 +110,7 @@
             "여행객들이 버스에 타고 있다.",
             "가이드가 모자를 쓰는 중이다.",
             "지도가 돌려지고 있다.",
-            "가이드가 작은 깃발을 들어 올리고 있다."
+            "세 사람이 기둥에 붙은 표지판 근처에 서 있다."
           ]
         },
         "trap": [
@@ -118,18 +118,18 @@
           "wearing",
           "being"
         ],
-        "explain": "가이드가 작은 깃발을 들어 올리고 있다. 버스는 없고, 모자는 이미 쓰고 있으며, 지도는 가이드 손에 접힌 채 있어 돌려보는 중이 아니다.",
+        "explain": "(D) ‘a sign on a post’는 기둥에 붙은 표지판이라는 뜻이다. 화살표 표지판 가까이에 세 사람이 서 있고, (A)의 버스는 없으며, (B)와 달리 모자를 쓰는 사람이 없고 (C)처럼 지도를 주고받는 사람도 없다.",
         "id": "m-p1-65-04",
         "test": 65,
-        "image": "images/mock/m1-65-4.webp"
+        "image": "images/mock/m1-65-4-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "single",
         "place": "outdoor-work",
-        "alt": "야외 축제 무대 위에서 남자 기술자가 삼각대에 올린 조명을 두 손으로 잡고 각도를 조정하고 있다. 발치에는 감긴 케이블이 놓여 있고, 무대 옆에는 스피커 두 개가 세워져 있다. 헤드폰은 목에 걸려 있고, 악기는 무대에 없다.",
+        "alt": "나무 바닥 위에 남자가 서 있고 그 오른쪽에 삼각대에 고정된 둥근 조명이 있다.",
         "choices": [
-          "He's adjusting a light on a stand.",
+          "A man is standing beside a light mounted on a stand.",
           "He's playing a guitar on stage.",
           "The speakers are being carried off the stage.",
           "He's putting on headphones."
@@ -137,7 +137,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "그는 삼각대 위의 조명을 조정하고 있다.",
+            "남자가 받침대에 고정된 조명 옆에 서 있다.",
             "그는 무대에서 기타를 치고 있다.",
             "스피커들이 무대 밖으로 옮겨지고 있다.",
             "그는 헤드폰을 쓰는 중이다."
@@ -148,29 +148,29 @@
           "being",
           "wearing"
         ],
-        "explain": "기술자가 삼각대의 조명 각도를 조정하고 있다. 무대에 악기가 없고, 스피커는 세워져 있으며, 헤드폰은 이미 목에 걸려 있다.",
+        "explain": "(A) ‘mounted on a stand’는 받침대에 고정됐다는 뜻으로, 남자 옆의 둥근 조명은 삼각대 위에 달려 있다. 남자의 손에는 (B)의 기타나 (D)의 헤드폰이 들려 있지 않고, (C)처럼 스피커를 옮기는 사람도 없다.",
         "id": "m-p1-65-05",
         "test": 65,
-        "image": "images/mock/m1-65-5.webp"
+        "image": "images/mock/m1-65-5-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "outdoor-work",
-        "alt": "테마파크 입구에 회전식 개찰구 세 개가 나란히 있고, 가운데 개찰구에만 금속 체인이 가로로 걸려 있다. 왼쪽 난간 옆에는 접히지 않은 유모차 한 대가 세워져 있고, 매표소 창은 닫혀 있다. 방문객은 보이지 않는다.",
+        "alt": "철제 문 앞에 고리로 된 체인이 가로로 늘어져 있고, 가운데에 자물쇠가 달려 있다.",
         "choices": [
           "Visitors are lining up at the gate.",
           "A chain stretches across one gate.",
-          "All three gates are open.",
-          "A stroller is being folded by a visitor."
+          "The gate has been left open.",
+          "Someone is unlocking the gate."
         ],
         "answer": 1,
         "ko": {
           "choices": [
             "방문객들이 개찰구에 줄을 서고 있다.",
             "한 개찰구에 체인이 가로로 걸려 있다.",
-            "세 개찰구가 모두 열려 있다.",
-            "방문객이 유모차를 접고 있다."
+            "문이 열린 채로 있다.",
+            "누군가 문을 열기 위해 자물쇠를 풀고 있다."
           ]
         },
         "trap": [
@@ -178,10 +178,10 @@
           "position",
           "being"
         ],
-        "explain": "가운데 개찰구에만 체인이 걸려 있다. 방문객은 없고, 세 개찰구가 모두 열려 있지도 않으며, 유모차는 펼쳐진 채 세워져 있다.",
+        "explain": "(B) ‘stretches across’는 가로질러 걸려 있다는 뜻으로, 금속 고리가 이어진 체인이 철제 문 양쪽을 잇고 있다. (A)처럼 줄을 서거나 (D)처럼 자물쇠를 푸는 사람은 없으며, 문짝이 두 기둥 사이를 막고 있어 (C)도 틀리다.",
         "id": "m-p1-65-06",
         "test": 65,
-        "image": "images/mock/m1-65-6.webp"
+        "image": "images/mock/m1-65-6-v2.webp"
       }
     ],
     "2": [

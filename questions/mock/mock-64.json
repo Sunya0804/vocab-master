@@ -7,12 +7,12 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "warehouse",
-        "alt": "매장 창고의 선반 앞에 여자 직원이 서서 한 손에 든 클립보드의 종이를 보며 다른 손의 펜으로 표시를 하고 있다. 선반에는 비닐로 싼 셔츠 더미가 가지런히 쌓여 있고, 발밑에는 뚜껑이 열린 빈 상자가 놓여 있다. 상자 안에는 아무것도 없고, 선반의 셔츠는 그대로 가지런히 쌓여 있다.",
+        "alt": "여자가 종이 한 장을 들고 상자들이 놓인 선반 옆에 서 있다.",
         "choices": [
           "She's folding shirts into a box.",
           "She's carrying a box to the sales floor.",
           "The shelves are being emptied.",
-          "She's checking stock against a list."
+          "A woman is holding a sheet beside a shelving unit."
         ],
         "answer": 3,
         "ko": {
@@ -20,7 +20,7 @@
             "그녀는 상자에 셔츠를 개어 넣고 있다.",
             "그녀는 상자를 매장으로 옮기고 있다.",
             "선반들이 비워지고 있다.",
-            "그녀는 목록과 재고를 대조하고 있다."
+            "여자가 선반 옆에서 종이 한 장을 들고 있다."
           ]
         },
         "trap": [
@@ -28,19 +28,19 @@
           "action",
           "being"
         ],
-        "explain": "직원이 클립보드의 목록을 보며 선반의 재고를 확인하고 있다. 상자는 바닥에 비어 있고, 선반의 셔츠는 그대로 쌓여 있어 다른 작업은 진행되지 않는다.",
+        "explain": "(D) ‘beside a shelving unit’는 선반 옆이라는 뜻이다. 여자는 종이 한 장을 들고 있고 (A)의 셔츠를 접거나 (B)의 상자를 나르지 않는다. 상자들은 선반 위에 놓여 있고 꺼내는 사람이 없으므로 (C)도 틀리다.",
         "id": "m-p1-64-01",
         "test": 64,
-        "image": "images/mock/m1-64-1.webp"
+        "image": "images/mock/m1-64-1-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "store",
-        "alt": "의류 매장 피팅룸 앞에서 손님 여자가 낮은 발판 위에 서서 드레스를 입고 있고, 여자 직원이 무릎을 꿇고 드레스 밑단에 핀을 꽂고 있다. 옆 벽에는 재킷이 옷걸이에 걸려 있고, 전신 거울은 벽에 고정되어 있다. 두 사람 모두 옷을 개고 있지 않다.",
+        "alt": "여자가 재단용 몸통 모형 옆에 서 있다. 모형은 목과 상체만 있고 아래로 받침대가 이어진다.",
         "choices": [
           "The customer is trying on a jacket.",
-          "A shop assistant is pinning the hem of a dress.",
+          "A woman is standing next to a dress form.",
           "Both women are folding clothes.",
           "A mirror is being moved across the room."
         ],
@@ -48,7 +48,7 @@
         "ko": {
           "choices": [
             "손님이 재킷을 입어 보고 있다.",
-            "여자 직원이 드레스 밑단에 핀을 꽂고 있다.",
+            "여자가 의류용 마네킹 옆에 서 있다.",
             "두 여자가 모두 옷을 개고 있다.",
             "거울이 방 안에서 옮겨지고 있다."
           ]
@@ -58,21 +58,21 @@
           "action",
           "being"
         ],
-        "explain": "직원이 손님이 입은 드레스 밑단에 핀을 꽂고 있다. 손님은 재킷이 아니라 드레스를 입고 있고, 옷을 개는 사람은 없으며, 거울은 벽에 고정되어 있다.",
+        "explain": "(B) ‘dress form’은 옷의 형태를 잡는 데 쓰는 의류용 마네킹이다. 여자는 받침대에 고정된 모형 옆에 서 있고, (A)처럼 재킷을 입어 보거나 (C)처럼 다른 여자와 옷을 접지 않는다. (D)의 거울을 옮기는 사람도 없다.",
         "id": "m-p1-64-02",
         "test": 64,
-        "image": "images/mock/m1-64-2.webp"
+        "image": "images/mock/m1-64-2-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "single",
         "place": "store",
-        "alt": "매장 계산대 뒤에 여자 직원이 서서 오른손으로 상품들의 바코드를 하나씩 스캐너 위로 지나가게 하고 있다. 계산대 위에는 아직 접혀 있는 종이 쇼핑백과 영수증 롤이 놓여 있고, 앞쪽에는 손님이 보이지 않는다. 앞치마는 이미 입고 있다.",
+        "alt": "카운터 뒤에 한 여자가 서 있으며 카운터 위에 작은 단말기, 프린터와 화면이 놓여 있다.",
         "choices": [
           "She's bagging the groceries.",
           "She's restocking the shelves beside the register.",
           "A customer is paying with cash.",
-          "She's scanning items at the register."
+          "Several devices are on the counter in front of the woman."
         ],
         "answer": 3,
         "ko": {
@@ -80,7 +80,7 @@
             "그녀는 식료품을 봉투에 담고 있다.",
             "그녀는 계산대 옆 선반에 상품을 채우고 있다.",
             "손님이 현금으로 계산하고 있다.",
-            "그녀는 계산대에서 상품을 스캔하고 있다."
+            "여자 앞 카운터에 기기가 몇 대 놓여 있다."
           ]
         },
         "trap": [
@@ -88,16 +88,16 @@
           "action",
           "absent"
         ],
-        "explain": "직원이 상품을 스캐너에 대고 있다. 쇼핑백은 접혀 있어 담는 중이 아니고, 계산대 옆에 선반은 보이지 않으며, 계산대 앞에 손님이 없다.",
+        "explain": "(D) ‘on the counter in front of the woman’은 여자 앞 카운터 위라는 뜻이다. 단말기와 화면 등 여러 기기가 놓여 있고, (A)처럼 물건을 봉투에 담거나 (B)처럼 선반에 채우는 동작이 없으며, (C)의 손님도 없다.",
         "id": "m-p1-64-03",
         "test": 64,
-        "image": "images/mock/m1-64-3.webp"
+        "image": "images/mock/m1-64-3-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "object",
         "place": "store",
-        "alt": "가게 쇼윈도 안에 긴 코트를 입은 마네킹 두 명이 나란히 서 있고, 그 앞 작은 나무 벤치 위에는 접힌 스카프가 놓여 있다. 마네킹의 머리에는 모자가 없고, 쇼윈도 안쪽에 사다리는 보이지 않는다. 쇼윈도 유리에는 아무 표시도 붙어 있지 않다.",
+        "alt": "등받이가 있는 나무 벤치 한가운데에 줄무늬가 있고 끝에 술이 달린 스카프가 접혀 놓여 있다.",
         "choices": [
           "The mannequins are wearing hats.",
           "The display is being rearranged.",
@@ -118,18 +118,18 @@
           "being",
           "position"
         ],
-        "explain": "벤치 위에 스카프가 접혀 있다. 마네킹은 모자를 쓰지 않았고, 사람이 없어 진열을 바꾸는 중이 아니며, 사다리도 보이지 않는다.",
+        "explain": "(C) ‘folded on a bench’는 접힌 채 벤치 위에 있다는 뜻이다. 줄무늬가 있는 스카프가 좌판 위에 놓여 있고, (A)의 모자를 쓴 마네킹, (D)의 유리에 기댄 사다리는 보이지 않는다. (B)처럼 진열을 바꾸는 사람도 없다.",
         "id": "m-p1-64-04",
         "test": 64,
-        "image": "images/mock/m1-64-4.webp"
+        "image": "images/mock/m1-64-4-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "single",
         "place": "warehouse",
-        "alt": "물류 창고 통로에서 여자 작업자가 손에 든 휴대용 스캐너를 선반 칸의 바코드 가까이에 대고 있다. 다른 손에는 빈 바구니가 들려 있고, 옆 통로에는 지게차가 세워져 있지만 운전자는 없다. 선반 위 상자들은 그대로 쌓여 있고 트럭은 보이지 않는다.",
+        "alt": "여자가 선반 위 상자 앞에 손을 뻗어 작은 휴대용 스캐너를 들고 있다.",
         "choices": [
-          "She's scanning a barcode on a shelf.",
+          "She's holding a handheld scanner near a box.",
           "She's driving a forklift.",
           "She's stacking boxes on a pallet.",
           "The boxes are being unloaded from a truck."
@@ -137,7 +137,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "그녀는 선반의 바코드를 스캔하고 있다.",
+            "여자가 상자 가까이에서 휴대용 스캐너를 들고 있다.",
             "그녀는 지게차를 운전하고 있다.",
             "그녀는 팔레트에 상자를 쌓고 있다.",
             "상자들이 트럭에서 내려지고 있다."
@@ -148,19 +148,19 @@
           "action",
           "being"
         ],
-        "explain": "작업자는 휴대용 스캐너를 선반의 바코드에 대고 있다. 지게차에는 아무도 타지 않았고, 상자는 이미 선반에 쌓여 있으며, 트럭도 보이지 않는다.",
+        "explain": "(A) ‘handheld scanner’는 손으로 드는 스캐너다. 여자는 선반의 상자 앞에서 스캐너를 들고 있고, (B)처럼 지게차를 운전하거나 (C)처럼 팔레트에 상자를 쌓지 않는다. (D)와 달리 상자는 트럭이 아닌 선반 위에 놓여 있다.",
         "id": "m-p1-64-05",
         "test": 64,
-        "image": "images/mock/m1-64-5.webp"
+        "image": "images/mock/m1-64-5-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "street",
-        "alt": "시장 노점의 나무 테이블 아래에 나무 상자 세 개가 포개어 쌓여 있고, 그 옆에 접힌 손수레가 테이블 다리에 기대어 서 있다. 노점 위쪽의 차양은 말려 올라가 있고, 테이블 위에는 아무 물건도 놓여 있지 않다. 트럭은 보이지 않고 상인과 손님도 없다.",
+        "alt": "바퀴 두 개 달린 손수레가 탁자 왼쪽에 세워져 있다. 탁자 아래에는 상자 한 개가 있다.",
         "choices": [
           "The crates are being loaded onto a truck.",
-          "A folded hand truck leans against the stall.",
+          "A hand truck is standing beside the table.",
           "The awning is being rolled out over the counter.",
           "The hand truck is standing on top of the crates."
         ],
@@ -168,7 +168,7 @@
         "ko": {
           "choices": [
             "상자들이 트럭에 실리고 있다.",
-            "접힌 손수레가 노점에 기대어 서 있다.",
+            "손수레가 탁자 옆에 세워져 있다.",
             "차양이 카운터 위로 펼쳐지고 있다.",
             "손수레가 상자 위에 서 있다."
           ]
@@ -178,10 +178,10 @@
           "being",
           "position"
         ],
-        "explain": "접힌 손수레가 테이블 다리에 기대어 있다. 상자는 트럭에 실리는 중이 아니고, 차양은 말려 올라가 있으며, 손수레는 상자 위가 아니라 바닥에 있다.",
+        "explain": "(B) ‘a hand truck’은 물건을 실어 나르는 손수레다. 손수레가 탁자 왼쪽 바닥에 서 있고, (D)에서 말하는 상자 위에는 올라가 있지 않다. 상자는 탁자 아래에 있으며 (A)의 트럭이나 (C)의 차양을 펼치는 장면은 보이지 않는다.",
         "id": "m-p1-64-06",
         "test": 64,
-        "image": "images/mock/m1-64-6.webp"
+        "image": "images/mock/m1-64-6-v2.webp"
       }
     ],
     "2": [

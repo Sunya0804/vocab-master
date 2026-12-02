@@ -7,10 +7,10 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "transport",
-        "alt": "공항 체크인 카운터 앞에서 여자 직원 한 명이 두 손으로 큰 여행 가방을 들어 바닥의 낮은 저울 위에 올려놓고 있다. 저울의 표시창은 카운터 쪽을 향하고 있고 숫자는 보이지 않는다. 카운터 위에는 노란색 태그 한 장과 펜이 놓여 있고, 뒤쪽 컨베이어 벨트는 비어 있다. 줄을 선 승객은 없다.",
+        "alt": "카운터 위에 저울이 놓여 있고 저울의 받침 위에 작은 여행 가방이 서 있다. 카운터 뒤에 여자가 서 있다.",
         "choices": [
           "She's opening the suitcase on the counter.",
-          "She's lifting a suitcase onto a scale.",
+          "A suitcase is resting on a scale on the counter.",
           "She's attaching a tag to a passenger's bag.",
           "The conveyor belt is full of luggage."
         ],
@@ -18,7 +18,7 @@
         "ko": {
           "choices": [
             "여자가 카운터에서 가방을 열고 있다.",
-            "여자가 여행 가방을 저울 위로 들어 올리고 있다.",
+            "카운터의 저울 위에 여행 가방이 놓여 있다.",
             "여자가 승객의 가방에 태그를 달고 있다.",
             "컨베이어 벨트가 짐으로 가득 차 있다."
           ]
@@ -28,21 +28,21 @@
           "action",
           "position"
         ],
-        "explain": "여자가 여행 가방을 들어 저울 위에 올리고 있다. 가방을 열거나 태그를 다는 동작이 아니고, 뒤쪽 벨트는 비어 있다.",
+        "explain": "(B) 'resting on a scale'는 저울 위에 놓여 있다는 뜻이다. 가방 바퀴가 카운터의 저울 받침 위에 있다. (A)는 가방 뚜껑이 벌어져 있지 않다, (C)는 여자가 가방에 꼬리표를 달고 있지 않다, (D)는 컨베이어 벨트가 아니라 저울 위 가방 한 개다.",
         "id": "m-p1-32-01",
         "test": 32,
-        "image": "images/mock/m1-32-1.webp"
+        "image": "images/mock/m1-32-1-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "single",
         "place": "home",
-        "alt": "호텔 객실 침대 옆에 유니폼을 입은 여자 한 명이 서서, 양손으로 흰 베갯잇을 벌린 채 베개 끝을 안쪽으로 밀어 넣고 있다. 베갯잇은 아직 절반만 씌워져 있고 아래쪽에 주름이 잡혀 있다. 침대 위에는 시트가 펴져 있고 이불은 접혀 발치에 놓여 있다. 협탁 위에는 빈 컵 하나가 있고 커튼은 닫혀 있다.",
+        "alt": "여자가 탁자 뒤에 서 있고 탁자 위에 접어 포갠 리넨 두 더미가 있다.",
         "choices": [
           "She's folding a blanket at the foot of the bed.",
           "She's removing a pillow from its case.",
           "She's sitting on the edge of the bed.",
-          "She's putting a pillow into a case."
+          "A woman is standing behind a table with folded linens on it."
         ],
         "answer": 3,
         "ko": {
@@ -50,7 +50,7 @@
             "여자가 침대 발치에서 이불을 개고 있다.",
             "여자가 베갯잇에서 베개를 빼내고 있다.",
             "여자가 침대 가장자리에 앉아 있다.",
-            "여자가 베개를 베갯잇에 넣고 있다."
+            "여자가 접힌 리넨이 놓인 탁자 뒤에 서 있다."
           ]
         },
         "trap": [
@@ -58,16 +58,16 @@
           "action",
           "position"
         ],
-        "explain": "여자가 베갯잇을 벌려 베개를 안으로 밀어 넣고 있다. 이불을 개거나 베개를 빼내는 동작이 아니고, 침대에 앉아 있지 않다.",
+        "explain": "(D) 'folded linens'는 접어 놓은 천류다. 탁자 위에 접힌 리넨 더미가 놓였고 여자는 그 뒤에 서 있다. (A)는 침대 앞에서 담요를 접지 않는다, (B)는 베개를 빼는 동작이 없다, (C)는 여자는 침대 가장자리에 앉지 않고 서 있다.",
         "id": "m-p1-32-02",
         "test": 32,
-        "image": "images/mock/m1-32-2.webp"
+        "image": "images/mock/m1-32-2-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "street",
-        "alt": "관광지 광장 한쪽에 여행객 다섯 명이 모여 서 있고, 그 앞에 선 여자 가이드 한 명이 짧은 막대 끝에 달린 작은 천 깃발을 높이 들어 올리고 있다. 깃발에는 무늬 없이 한 가지 색만 칠해져 있다. 가이드는 다른 손으로 어깨에 멘 가방 끈을 잡고 있고, 여행객들은 모두 가이드 쪽을 바라보고 있다. 광장 바닥에는 분수대가 보이지만 물은 나오지 않는다.",
+        "alt": "한 사람이 깃발 달린 표지 막대를 들고 있고 그 옆에 다른 두 사람이 서 있다.",
         "choices": [
           "A guide is holding up a flag for a tour group.",
           "The tourists are taking pictures of a fountain.",
@@ -88,28 +88,28 @@
           "position",
           "absent"
         ],
-        "explain": "가이드가 작은 깃발을 높이 들어 여행객들을 이끌고 있다. 사진을 찍는 사람은 없고 가이드는 서 있으며, 버스는 사진에 없다.",
+        "explain": "(A) 'holding up a flag'는 깃발을 들어 올리고 있다는 뜻이다. 왼쪽 남자가 깃발이 달린 가는 막대를 손으로 높이 잡고 있다. (B)는 분수를 찍는 카메라를 든 사람이 없다, (C)는 깃발을 든 남자는 앉지 않고 서 있다, (D)는 버스에 올라타는 모습이 없다.",
         "id": "m-p1-32-03",
         "test": 32,
-        "image": "images/mock/m1-32-3.webp"
+        "image": "images/mock/m1-32-3-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "outdoor-work",
-        "alt": "야외 행사장 입구 바닥에 두 사람이 긴 검은 매트를 함께 펴고 있다. 여자 한 명이 이미 펴진 쪽 끝을 발로 밟아 고정하고 있고, 남자 한 명이 허리를 굽혀 돌돌 말린 부분을 양손으로 밀어 앞으로 나아가고 있다. 매트는 아직 절반쯤 말려 있고, 옆 바닥에는 말린 매트 두 개가 세워져 있다. 주변에 다른 사람은 없다.",
+        "alt": "두 사람 앞 바닥에 긴 매트가 펼쳐져 있고 오른쪽 끝이 둥글게 말려 있다.",
         "choices": [
-          "They're rolling up a mat after an event.",
+          "They are carrying the mat away.",
           "They're sweeping the entrance floor.",
-          "They're unrolling a long mat on the ground.",
+          "A long mat is partly rolled up on the ground.",
           "The mats are hanging on a fence."
         ],
         "answer": 2,
         "ko": {
           "choices": [
-            "두 사람이 행사가 끝난 뒤 매트를 말고 있다.",
+            "두 사람이 매트를 들어 옮기고 있다.",
             "두 사람이 입구 바닥을 쓸고 있다.",
-            "두 사람이 긴 매트를 바닥에 펴고 있다.",
+            "긴 매트가 바닥에 일부 말린 채 놓여 있다.",
             "매트들이 울타리에 걸려 있다."
           ]
         },
@@ -118,19 +118,19 @@
           "action",
           "position"
         ],
-        "explain": "남자가 말린 매트를 밀어 펴고 여자가 펴진 끝을 밟아 고정하고 있다. 마는 동작이 아니고, 매트는 바닥에 있지 울타리에 걸려 있지 않다.",
+        "explain": "(C) 'partly rolled up'는 일부가 말려 있다는 뜻이다. 매트의 한쪽은 평평하고 오른쪽 끝은 원통처럼 감겨 있다. (A)는 두 사람이 매트를 들어 나르지 않는다, (B)는 손에 빗자루를 잡지 않았다, (D)는 매트는 울타리가 아니라 바닥에 있다.",
         "id": "m-p1-32-04",
         "test": 32,
-        "image": "images/mock/m1-32-4.webp"
+        "image": "images/mock/m1-32-4-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "object",
         "place": "transport",
-        "alt": "공항 보안 검색대 옆 선반에 회색 플라스틱 트레이 여러 개가 포개져 쌓여 있다. 트레이 안에는 아무것도 담겨 있지 않고, 맨 위 트레이의 손잡이가 이쪽을 향해 있다. 그 옆 바닥에는 금속 검색대 문 하나가 서 있고 문 위쪽 표시등은 꺼져 있다. 검색대 앞 줄에는 사람이 없고 벨트도 멈춰 있다.",
+        "alt": "비어 있는 쟁반들이 바퀴 달린 운반차에 쌓여 있다. 운반차 오른쪽 뒤에 선반이 있다.",
         "choices": [
           "Passengers are placing their belongings in the trays.",
-          "Empty trays are stacked beside a security checkpoint.",
+          "Empty trays are stacked on a cart beside a shelving unit.",
           "The trays have been filled with small items.",
           "The scanner is being moved to another gate."
         ],
@@ -138,7 +138,7 @@
         "ko": {
           "choices": [
             "승객들이 소지품을 트레이에 넣고 있다.",
-            "빈 트레이들이 보안 검색대 옆에 쌓여 있다.",
+            "빈 쟁반이 선반 옆 운반차에 쌓여 있다.",
             "트레이들이 작은 물건으로 채워져 있다.",
             "검색 장비가 다른 탑승구로 옮겨지고 있다."
           ]
@@ -148,21 +148,21 @@
           "position",
           "being"
         ],
-        "explain": "빈 트레이들이 검색대 옆에 포개져 있다. 트레이 안은 비어 있고 승객은 보이지 않으며, 검색대는 제자리에 서 있다.",
+        "explain": "(B) 'stacked on a cart'는 운반차 위에 포개어 놓였다는 뜻이다. 쟁반 여러 장이 바퀴 달린 차 위에 포개져 있다. (A)는 승객이 쟁반에 물건을 넣는 장면이 없다, (C)는 맨 위 쟁반 안쪽이 비어 있다, (D)는 다른 곳으로 옮기는 검색기가 없다.",
         "id": "m-p1-32-05",
         "test": 32,
-        "image": "images/mock/m1-32-5.webp"
+        "image": "images/mock/m1-32-5-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "office",
-        "alt": "여행사 사무실 벽에 가로로 긴 지도 한 장이 고정되어 있고, 지도 위 여러 지점에 색이 다른 압정이 꽂혀 있다. 지도에는 국경선과 도로만 그려져 있고 글자는 없다. 지도 아래 긴 탁자에는 말린 지도 두 장과 돋보기가 놓여 있으며, 사무실 의자들은 비어 있다. 벽 반대편에 서 있는 사람은 없다.",
+        "alt": "여러 곡선이 나란히 표시된 직사각형 판이 실내 벽에 고정되어 있다.",
         "choices": [
           "Someone is drawing lines on a map.",
           "The map is lying rolled up on the table.",
           "Some pictures are being hung above the desk.",
-          "A map has been pinned to the wall."
+          "A panel with several curved lines is mounted on the wall."
         ],
         "answer": 3,
         "ko": {
@@ -170,7 +170,7 @@
             "누군가 지도 위에 선을 긋고 있다.",
             "지도가 탁자 위에 말린 채 놓여 있다.",
             "책상 위에 그림 몇 점이 걸리고 있다.",
-            "지도가 벽에 고정되어 있다."
+            "여러 곡선이 그려진 판이 벽에 붙어 있다."
           ]
         },
         "trap": [
@@ -178,10 +178,10 @@
           "position",
           "being"
         ],
-        "explain": "벽에 걸린 지도 위에 압정이 꽂혀 있다. 지도를 그리는 사람은 없고, 탁자 위의 지도는 따로 말려 있으며 벽에는 그림이 걸리고 있지 않다.",
+        "explain": "(D) 'curved lines'는 굽은 선을 뜻한다. 벽에 달린 판 앞면에 물결 모양의 선이 여러 개 보인다. (A)는 판에 선을 그리는 사람이 없다, (B)는 판은 말려 있지 않고 평평하게 벽에 놓였다, (C)는 책상 위에 그림을 거는 사람이 없다.",
         "id": "m-p1-32-06",
         "test": 32,
-        "image": "images/mock/m1-32-6.webp"
+        "image": "images/mock/m1-32-6-v2.webp"
       }
     ],
     "2": [

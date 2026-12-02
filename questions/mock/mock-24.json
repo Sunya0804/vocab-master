@@ -7,10 +7,10 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "store",
-        "alt": "상점 계산대 앞에 여자 점원 한 명이 서서 계산대 위의 작은 상자 두 개를 종이 가방 안에 넣고 있다. 가방은 계산대 위에 세워져 있고 옆에는 접힌 영수증과 카드 단말기가 놓여 있다. 계산대 앞 바닥에는 손님이 서 있지 않고, 뒤쪽 진열대의 물건은 가지런히 놓여 있다.",
+        "alt": "한 사람이 작업대 뒤에 서 있고 작업대에는 손잡이 달린 용기와 병과 컵이 놓여 있다.",
         "choices": [
           "She's scanning a price tag.",
-          "She's putting items in a paper bag.",
+          "A handled container is sitting on the counter.",
           "She's handing a bag to a customer.",
           "A customer is paying at the register."
         ],
@@ -18,7 +18,7 @@
         "ko": {
           "choices": [
             "여자가 가격표를 스캔하고 있다.",
-            "여자가 물건을 종이 가방에 담고 있다.",
+            "손잡이가 달린 용기가 카운터 위에 놓여 있다.",
             "여자가 손님에게 가방을 건네고 있다.",
             "손님이 계산대에서 결제하고 있다."
           ]
@@ -28,21 +28,21 @@
           "action",
           "absent"
         ],
-        "explain": "점원이 계산대 위의 상자를 종이 가방에 넣고 있다. 가격표를 읽는 동작이 아니고 계산대 앞에 손님은 없다.",
+        "explain": "(B) 'sitting on the counter'는 ‘카운터 위에 놓여 있다’라는 뜻으로, 상판 한가운데에서 손잡이 달린 용기의 바닥이 상판에 닿아 있어 정답이다. (A)는 가격표를 읽는 스캐너가 보이지 않고, (C)는 가방을 건네는 손이 없으며, (D)는 계산하는 사람도 보이지 않는다.",
         "id": "m-p1-24-01",
         "test": 24,
-        "image": "images/mock/m1-24-1-v2.webp"
+        "image": "images/mock/m1-24-1-v3.webp"
       },
       {
         "difficulty": 1,
         "photoType": "single",
         "place": "outdoor-work",
-        "alt": "도로 공사 구간 가장자리에 안전 조끼와 안전모를 갖춘 여자 한 명이 서서 오른팔을 수평으로 들어 차량을 멈추게 하고 있다. 왼손은 허리 근처에 내려져 있다. 여자 뒤쪽으로는 파인 도랑과 쌓인 아스팔트 자재가 보이고, 그 너머로 지나가는 차량은 없다.",
+        "alt": "여자가 차와 세워진 표지판 사이에 서 있다. 팔 하나를 굽혀 손을 머리 높이로 들고 있다.",
         "choices": [
           "She's digging a trench with a shovel.",
           "She's putting on her hard hat.",
           "She's sitting in a vehicle.",
-          "She's directing traffic with a hand signal."
+          "A woman is standing next to a vehicle with one arm raised."
         ],
         "answer": 3,
         "ko": {
@@ -50,7 +50,7 @@
             "여자가 삽으로 도랑을 파고 있다.",
             "여자가 안전모를 쓰는 중이다.",
             "여자가 차 안에 앉아 있다.",
-            "여자가 손짓으로 차량 통행을 유도하고 있다."
+            "한 여자가 차 옆에 서서 한 팔을 들고 있다."
           ]
         },
         "trap": [
@@ -58,29 +58,29 @@
           "wearing",
           "position"
         ],
-        "explain": "여자가 오른팔을 들어 차량을 멈추게 하고 있다. 삽을 들고 있지 않고 안전모는 이미 쓴 상태이며 차 안에 앉아 있지도 않다.",
+        "explain": "(D) 'with one arm raised'는 ‘한 팔을 들어 올린 채’라는 뜻으로, 여자 옆에 차가 서 있고 여자는 한쪽 손을 머리 높이까지 올려 정답이다. (A)는 삽으로 땅을 파지 않고, (B)는 안전모를 쓰려는 모습도 없으며, (C)는 여자는 차량 밖에 서 있다.",
         "id": "m-p1-24-02",
         "test": 24,
-        "image": "images/mock/m1-24-2-v2.webp"
+        "image": "images/mock/m1-24-2-v3.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "store",
-        "alt": "가구 매장 안에서 작업복 차림의 두 사람이 긴 소파의 양 끝을 각각 두 손으로 잡고 들어 올려 통로 쪽으로 옮기고 있다. 소파 위에는 쿠션이 놓여 있지 않고, 옆 진열 공간에는 빈 카트 한 대가 서 있다. 바닥에는 포장 비닐이 깔려 있고 매장 안에 손님은 없다.",
+        "alt": "긴 소파가 바닥에 놓여 있고 남자와 여자가 소파의 양 끝에 서 있다.",
         "choices": [
-          "They're lifting a sofa together.",
+          "Two people are standing on either side of a sofa.",
           "They're sitting on the sofa.",
           "They're assembling a bookshelf.",
-          "The sofa has already been sold."
+          "The sofa is standing on its end."
         ],
         "answer": 0,
         "ko": {
           "choices": [
-            "두 사람이 함께 소파를 들어 올리고 있다.",
+            "두 사람이 소파 양쪽에 한 명씩 서 있다.",
             "두 사람이 소파에 앉아 있다.",
             "두 사람이 책장을 조립하고 있다.",
-            "소파가 이미 판매되었다."
+            "소파가 한쪽 끝을 바닥에 대고 세워져 있다."
           ]
         },
         "trap": [
@@ -88,20 +88,20 @@
           "action",
           "association"
         ],
-        "explain": "두 사람이 소파 양 끝을 잡고 들어 올려 옮기고 있다. 소파에 앉아 있지 않고 책장이나 조립 도구도 사진에 없다.",
+        "explain": "(A) 'on either side of a sofa'는 ‘소파 양쪽에 한 명씩’이라는 뜻으로, 남자는 소파 왼쪽에서, 여자는 오른쪽에서 서 있어 정답이다. (B)는 두 사람은 서 있고, (C)는 조립 중인 책장이 없으며, (D)는 소파는 긴 바닥면이 바닥과 평행하게 놓여 있다.",
         "id": "m-p1-24-03",
         "test": 24,
-        "image": "images/mock/m1-24-3-v2.webp"
+        "image": "images/mock/m1-24-3-v3.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "lab",
-        "alt": "재료 시험실 작업대 위에 손바닥만 한 태양광 패널이 놓여 있다. 여자 한 명이 두 손으로 패널 양쪽을 받치고 있고, 옆에 선 남자 한 명이 멀티미터의 두 탐침을 패널 단자에 대고 있다. 남자의 눈은 계기 화면을 향하고 있고 화면에는 글자가 없다. 뒤쪽 창문에는 블라인드가 올라가 있다.",
+        "alt": "왼쪽 남자가 격자형 패널을 들고 있고, 오른쪽 여자가 패널에 줄로 연결된 작은 기기 쪽에 손을 대고 있다.",
         "choices": [
           "They're installing panels on a roof.",
           "The woman is soldering two wires.",
-          "They're testing a solar panel with a meter.",
+          "A meter is connected to a solar panel.",
           "They're looking out the window."
         ],
         "answer": 2,
@@ -109,7 +109,7 @@
           "choices": [
             "두 사람이 지붕에 패널을 설치하고 있다.",
             "여자가 전선 두 가닥을 납땜하고 있다.",
-            "두 사람이 계기로 태양광 패널을 시험하고 있다.",
+            "측정기가 태양광 패널에 연결되어 있다.",
             "두 사람이 창밖을 보고 있다."
           ]
         },
@@ -118,29 +118,29 @@
           "action",
           "position"
         ],
-        "explain": "여자가 패널을 받치고 남자가 멀티미터 탐침을 단자에 대고 있다. 인두를 든 사람은 없고 두 사람의 시선은 계기와 패널을 향하고 있다.",
+        "explain": "(C) 'connected to a solar panel'는 ‘태양광 패널에 연결된’이라는 뜻으로, 격자형 패널 아래에서 나온 선이 여성 앞의 작은 측정기에 이어져 있어 정답이다. (A)는 두 사람은 바닥에 서 있고, (B)는 인두를 보거나 전선을 납땜하는 모습이 없으며, (D)는 두 사람 앞에 창문이 없다.",
         "id": "m-p1-24-04",
         "test": 24,
-        "image": "images/mock/m1-24-4-v2.webp"
+        "image": "images/mock/m1-24-4-v3.webp"
       },
       {
         "difficulty": 1,
         "photoType": "object",
         "place": "transport",
-        "alt": "주차장 입구에 금속 차단기 한 대가 설치되어 있고 막대는 위로 올라가 있다. 차단기 옆에 요금 정산기가 서 있고 화면과 버튼에는 글자가 없다. 입구 바닥에는 정지선이 그려져 있고 차단기 아래로 지나가는 차량은 없다. 옆 보도에 작은 표지판 하나가 서 있다.",
+        "alt": "입구의 차단기 막대가 비스듬히 올라가 있고 그 뒤에 차 한 대가 보인다.",
         "choices": [
           "The barrier gate is lowered across the entrance.",
           "A parking barrier is raised at the entrance.",
-          "A car is waiting in front of the gate.",
-          "The payment machine has been removed."
+          "Two cars are parked next to the gate.",
+          "A payment machine is lying in the roadway."
         ],
         "answer": 1,
         "ko": {
           "choices": [
             "차단기 막대가 입구를 가로질러 내려와 있다.",
             "주차장 입구의 차단기 막대가 올라가 있다.",
-            "차 한 대가 차단기 앞에서 기다리고 있다.",
-            "요금 정산기가 철거되어 있다."
+            "차단기 옆에 차 두 대가 서 있다.",
+            "결제기가 차로에 눕혀져 있다."
           ]
         },
         "trap": [
@@ -148,16 +148,16 @@
           "absent",
           "being"
         ],
-        "explain": "차단기 막대가 위로 올라가 있고 옆에 요금 정산기가 서 있다. 막대는 내려와 있지 않고 차단기 앞에 차량도 없다.",
+        "explain": "(B) 'a parking barrier is raised'는 ‘주차장 차단기가 올라가 있다’라는 뜻으로, 받침에 고정된 막대가 위로 비스듬히 올라가 있어 정답이다. (A)는 막대가 바닥과 평행으로 내려와 있지 않고, (C)는 옆에는 차 한 대만 있으며, (D)는 차로에 눕혀진 결제기는 보이지 않는다.",
         "id": "m-p1-24-05",
         "test": 24,
-        "image": "images/mock/m1-24-5-v2.webp"
+        "image": "images/mock/m1-24-5-v3.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "restaurant",
-        "alt": "식당 입구 옆 대기 공간에 나무 벤치 두 개가 벽을 따라 나란히 놓여 있다. 벤치 맞은편에 메뉴판 받침대 하나가 서 있고 판면에는 글자가 없다. 바닥에는 아무 물건도 없고 벤치 위에도 가방이나 외투가 놓여 있지 않다. 안쪽 홀의 테이블은 비어 있다.",
+        "alt": "벽을 따라 벤치 두 개가 서로 떨어져 놓여 있고 양쪽 벤치 위 벽에는 방향을 표시한 판이 걸려 있다.",
         "choices": [
           "Customers are seated on the benches.",
           "A menu is lying on the floor.",
@@ -178,10 +178,10 @@
           "position",
           "position"
         ],
-        "explain": "나무 벤치 두 개가 벽을 따라 일정한 간격으로 놓여 있다. 벤치에 앉은 사람은 없고 메뉴판은 받침대에 세워져 있으며 벤치는 서로 떨어져 있다.",
+        "explain": "(D) 'two benches are placed along the wall'는 ‘벽을 따라 벤치 두 개가 놓여 있다’라는 뜻이다. 두 벤치의 등받이가 같은 벽을 향하고 사이에 빈틈이 있어 정답이다. (A)는 벤치에 앉은 사람이 없고, (B)는 바닥에 메뉴가 떨어져 있지 않으며, (C)는 벤치 두 개 사이에는 간격이 있다.",
         "id": "m-p1-24-06",
         "test": 24,
-        "image": "images/mock/m1-24-6-v2.webp"
+        "image": "images/mock/m1-24-6-v3.webp"
       }
     ],
     "2": [

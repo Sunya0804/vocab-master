@@ -7,9 +7,9 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "warehouse",
-        "alt": "제약 회사 출하 창고에서 남자 한 명이 열린 종이 상자 앞에 서서 안에서 작은 유리병 하나를 꺼내 눈높이로 들어 살펴보고 있다. 병에는 마개가 닫혀 있고 안의 액체는 투명하다. 상자 안에는 같은 병이 꽂힌 받침이 들어 있고, 옆 작업대에는 빈 쟁반과 포장 테이프가 놓여 있다. 뒤쪽 셔터 문은 닫혀 있다.",
+        "alt": "남자가 탁자 위 열린 상자 옆에서 한 손으로 병을 들고 있다.",
         "choices": [
-          "He's examining a bottle from a box.",
+          "A man is holding a bottle next to an open box.",
           "He's filling the bottle with liquid.",
           "He's closing the cardboard box.",
           "He's carrying the box to a truck."
@@ -17,7 +17,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "남자가 상자에서 꺼낸 병을 살펴보고 있다.",
+            "남자가 열린 상자 옆에서 병을 들고 있다.",
             "남자가 병에 액체를 채우고 있다.",
             "남자가 종이 상자를 닫고 있다.",
             "남자가 상자를 트럭으로 옮기고 있다."
@@ -28,20 +28,20 @@
           "action",
           "absent"
         ],
-        "explain": "남자가 상자에서 병 하나를 꺼내 눈높이로 들어 확인하고 있다. 병은 마개가 닫힌 채이고 트럭은 사진에 없다.",
+        "explain": "(A) 'next to an open box'는 ‘열린 상자 옆에’라는 뜻으로, 남자의 손에 병이 있고 바로 옆 탁자에 뚜껑이 열린 상자가 있어 정답이다. (B)는 병에 액체를 붓는 도구가 없고, (C)는 상자 뚜껑이 열린 채이며, (D)는 상자는 계속 탁자 위에 놓여 있다.",
         "id": "m-p1-29-01",
         "test": 29,
-        "image": "images/mock/m1-29-1.webp"
+        "image": "images/mock/m1-29-1-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "single",
         "place": "outdoor-work",
-        "alt": "공원 화단 가장자리에서 여자 한 명이 무릎을 꿇고 삽으로 판 작은 구덩이에 어린 묘목의 뿌리를 넣고 있다. 한 손은 묘목 줄기를 세워 잡고 다른 손으로 흙을 구덩이 쪽으로 밀어 넣고 있다. 옆 바닥에는 묘목 두 그루가 눕혀져 있고 물뿌리개 하나가 서 있으며, 화단 뒤쪽으로는 낮은 울타리가 이어져 있다.",
+        "alt": "여자가 화분 옆에 서 있고, 화분 가까이에 긴 손잡이 도구가 있다.",
         "choices": [
           "She's pulling weeds out of the flower bed.",
           "She's watering the plants with a can.",
-          "She's planting a young tree in the soil.",
+          "A woman is standing beside a potted plant.",
           "She's sitting on the fence."
         ],
         "answer": 2,
@@ -49,7 +49,7 @@
           "choices": [
             "여자가 화단에서 잡초를 뽑고 있다.",
             "여자가 물뿌리개로 식물에 물을 주고 있다.",
-            "여자가 흙에 어린 나무를 심고 있다.",
+            "여자가 화분 옆에 서 있다.",
             "여자가 울타리에 앉아 있다."
           ]
         },
@@ -58,28 +58,28 @@
           "action",
           "position"
         ],
-        "explain": "여자가 구덩이에 묘목을 세우고 흙을 밀어 넣고 있다. 물뿌리개는 옆에 서 있을 뿐 들고 있지 않고 여자는 무릎을 꿇고 있다.",
+        "explain": "(C) 'beside a potted plant'는 ‘화분 옆에’라는 뜻으로, 잎이 나 있는 화분과 여자 사이의 위치 관계가 사진에 보여 정답이다. (A)는 바닥의 잡초를 뽑고 있지 않고, (B)는 물뿌리개가 보이지 않으며, (D)는 여자는 서 있다.",
         "id": "m-p1-29-02",
         "test": 29,
-        "image": "images/mock/m1-29-2.webp"
+        "image": "images/mock/m1-29-2-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "transport",
-        "alt": "버스 정류장 앞 보도에서 남자 한 명이 접힌 유모차의 손잡이를 잡아 위로 당기고, 옆에 선 여자 한 명이 앞바퀴 쪽을 발로 눌러 고정하고 있다. 유모차는 아직 완전히 펴지지 않았고 좌석 위에는 아무것도 없다. 정류장 벤치는 비어 있고 도착한 버스는 보이지 않는다. 두 사람 옆에는 큰 가방이 세워져 있다.",
+        "alt": "남자와 여자가 바퀴 달린 수레 가까이에 나란히 서 있다.",
         "choices": [
-          "They're folding a stroller to board a bus.",
-          "They're unfolding a stroller at a bus stop.",
-          "They're sitting on the bench together.",
+          "They are both seated.",
+          "Two people are standing beside a wheeled cart.",
+          "The man is standing behind a bus.",
           "A bus is pulling into the stop."
         ],
         "answer": 1,
         "ko": {
           "choices": [
-            "두 사람이 버스에 타려고 유모차를 접고 있다.",
-            "두 사람이 버스 정류장에서 유모차를 펴고 있다.",
-            "두 사람이 함께 벤치에 앉아 있다.",
+            "두 사람 모두 앉아 있다.",
+            "두 사람이 바퀴 달린 수레 옆에 서 있다.",
+            "남자가 버스 뒤에 서 있다.",
             "버스가 정류장으로 들어오고 있다."
           ]
         },
@@ -88,21 +88,21 @@
           "position",
           "absent"
         ],
-        "explain": "남자가 손잡이를 당기고 여자가 바퀴를 눌러 유모차를 펴는 중이다. 접는 동작이 아니고 벤치는 비어 있으며 버스는 보이지 않는다.",
+        "explain": "(B) 'beside a wheeled cart'는 ‘바퀴 달린 수레 옆에’라는 뜻으로, 수레 양옆의 인물이 발을 바닥에 딛고 서 있어 정답이다. (A)는 둘 다 서 있고, (C)는 남자 뒤에 버스가 없으며, (D)는 정류장으로 들어오는 버스도 보이지 않는다.",
         "id": "m-p1-29-03",
         "test": 29,
-        "image": "images/mock/m1-29-3.webp"
+        "image": "images/mock/m1-29-3-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "group",
         "place": "restaurant",
-        "alt": "남자가 반쯤 열린 문 손잡이를 잡고 있고, 맞은편에 여자가 쟁반을 들고 서 있다.",
+        "alt": "열린 문을 사이에 두고 두 사람이 서 있고 남자의 팔이 문쪽으로 뻗어 있다.",
         "choices": [
           "They're cleaning the kitchen door.",
           "The woman is sitting at a table.",
           "They're carrying a table through the door.",
-          "The man is holding a door open for her."
+          "A man is standing beside an open door."
         ],
         "answer": 3,
         "ko": {
@@ -110,7 +110,7 @@
             "두 사람이 주방 문을 청소하고 있다.",
             "여자가 테이블에 앉아 있다.",
             "두 사람이 문으로 테이블을 나르고 있다.",
-            "남자가 여자를 위해 문을 열어 주고 있다."
+            "남자가 열린 문 옆에 서 있다."
           ]
         },
         "trap": [
@@ -118,16 +118,16 @@
           "position",
           "action"
         ],
-        "explain": "남자가 열린 문 손잡이를 잡고 있고 여자는 문 앞에서 쟁반을 든 채 서 있다. 두 사람이 테이블을 들고 있지는 않다.",
+        "explain": "(D) 'beside an open door'는 ‘열린 문 옆에’라는 뜻으로, 문짝이 문틀과 각을 이루고 남자가 바로 옆에 서 있어 정답이다. (A)는 문을 닦는 도구가 보이지 않고, (B)는 여자는 서 있으며, (C)는 두 사람 손에 운반하는 탁자가 없다.",
         "id": "m-p1-29-04",
         "test": 29,
-        "image": "images/mock/m1-29-4-v2.webp"
+        "image": "images/mock/m1-29-4-v3.webp"
       },
       {
         "difficulty": 2,
         "photoType": "object",
         "place": "store",
-        "alt": "약국 유리창 안쪽에 작은 선반 세 단이 벽에 고정되어 있다. 위 두 단에는 뚜껑이 닫힌 작은 병들이 색깔별로 나란히 놓여 있고, 맨 아래 단은 완전히 비어 있다. 선반 아래 바닥에는 빈 나무 상자 하나가 놓여 있고, 유리창 앞 인도에는 아무도 서 있지 않다. 병에는 글자나 상표가 없다.",
+        "alt": "작은 병들이 위쪽 두 선반에 놓여 있고 맨 아래 선반은 비어 있다.",
         "choices": [
           "The lowest shelf is full of bottles.",
           "A customer is looking at the display.",
@@ -148,18 +148,18 @@
           "absent",
           "being"
         ],
-        "explain": "위 두 단에 작은 병이 색깔별로 놓여 있고 맨 아래 단은 비어 있다. 병은 모두 뚜껑이 닫혀 있고 유리창 앞에 사람은 없다.",
+        "explain": "(C) 'on two shelves'는 ‘선반 두 단 위에’라는 뜻으로, 병들이 위 두 단에 나뉘어 줄지어 놓여 있어 정답이다. (A)는 맨 아래 단에는 병이 없고, (B)는 진열대를 살피는 사람이 없으며, (D)는 병 윗부분에는 뚜껑이 보인다.",
         "id": "m-p1-29-05",
         "test": 29,
-        "image": "images/mock/m1-29-5.webp"
+        "image": "images/mock/m1-29-5-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "transport",
-        "alt": "지하철역 대합실에 개찰구 네 대가 나란히 설치되어 있다. 세 대의 투입구 덮개는 열려 있고, 맨 왼쪽 한 대는 덮개가 내려져 있어 통행이 막혀 있다. 개찰구 앞 바닥에는 노란 선이 그어져 있고, 옆 기둥에는 글자 없는 안내판이 붙어 있다. 개찰구를 지나는 승객은 보이지 않는다.",
+        "alt": "낮은 출입문 앞쪽에 사슬이 걸려 있고 양옆에 짧은 기둥이 서 있다.",
         "choices": [
-          "One of the ticket gates is closed.",
+          "A chain hangs across a low gate.",
           "All of the gates are open for passengers.",
           "A passenger is passing through a gate.",
           "The gates have been removed from the station."
@@ -167,7 +167,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "개찰구 한 대가 닫혀 있다.",
+            "낮은 출입문에 사슬이 걸려 있다.",
             "모든 개찰구가 승객 통행을 위해 열려 있다.",
             "승객 한 명이 개찰구를 지나고 있다.",
             "개찰구들이 역에서 철거되어 있다."
@@ -178,10 +178,10 @@
           "absent",
           "being"
         ],
-        "explain": "맨 왼쪽 개찰구의 덮개가 내려져 통행이 막혀 있고 나머지 세 대는 열려 있다. 지나가는 승객은 사진에 없다.",
+        "explain": "(A) 'hangs across a low gate'는 ‘낮은 출입문을 가로질러 걸려 있다’라는 뜻으로, 사슬 양끝이 출입구 옆 기둥에 닿아 있어 정답이다. (B)는 사슬이 통로를 가로막고 있고, (C)는 출입문을 통과하는 사람이 없으며, (D)는 출입구의 기둥과 문이 그대로 서 있다.",
         "id": "m-p1-29-06",
         "test": 29,
-        "image": "images/mock/m1-29-6.webp"
+        "image": "images/mock/m1-29-6-v2.webp"
       }
     ],
     "2": [

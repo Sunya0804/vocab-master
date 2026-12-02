@@ -7,7 +7,7 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "street",
-        "alt": "낯선 거리 모퉁이에 남자 한 명이 서서 양손으로 큰 종이 지도를 가슴 앞까지 펼쳐 들고 있다. 지도에는 도로와 구역만 그려져 있고 글자는 보이지 않는다. 남자는 한 손으로 지도의 한 부분을 가리키며 고개를 살짝 숙이고 있고, 발 옆에는 작은 배낭이 내려놓여 있다. 지나가는 사람은 없다.",
+        "alt": "남자가 난간 앞에 서서 두 손으로 지도를 펼쳐 들고 있다.",
         "choices": [
           "He's rolling up a large map.",
           "He's putting a map into his backpack.",
@@ -28,18 +28,18 @@
           "action",
           "position"
         ],
-        "explain": "남자가 거리에서 펼친 지도를 두 손으로 들고 한 부분을 가리키고 있다. 지도를 말거나 배낭에 넣는 동작이 아니고, 벤치에 앉아 있지 않다.",
+        "explain": "(C) 'holding an open map'는 펼친 지도를 들고 있다는 뜻이다. 길이 그려진 종이를 두 손으로 펼쳐 몸 앞에 들고 있다. (A)는 지도는 말리지 않고 평평하게 펼쳐져 있다, (B)는 남자가 배낭을 들고 있지 않다, (D)는 남자는 앉지 않고 두 발로 서 있다.",
         "id": "m-p1-35-01",
         "test": 35,
-        "image": "images/mock/m1-35-1.webp"
+        "image": "images/mock/m1-35-1-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "single",
         "place": "restaurant",
-        "alt": "식당 홀의 빈 테이블 옆에 앞치마를 두른 여자 한 명이 서서 두 손으로 빵이 담긴 작은 바구니를 테이블 가운데에 내려놓고 있다. 테이블에는 이미 접시 두 개와 물잔이 놓여 있고, 바구니 옆에는 접힌 냅킨이 있다. 의자들은 비어 있고 홀 안에 손님은 보이지 않는다.",
+        "alt": "조리대 뒤에 여자가 서 있다. 조리대에는 빵이 든 바구니와 그 왼쪽에 포갠 접시들이 놓여 있다.",
         "choices": [
-          "She's setting a basket of bread on a table.",
+          "A basket of bread is on the counter.",
           "She's taking bread out of an oven.",
           "She's clearing the plates from the table.",
           "The basket is empty on the table."
@@ -47,7 +47,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "여자가 테이블 위에 빵 바구니를 놓고 있다.",
+            "조리대 위에 빵이 담긴 바구니가 놓여 있다.",
             "여자가 오븐에서 빵을 꺼내고 있다.",
             "여자가 테이블에서 접시를 치우고 있다.",
             "테이블 위 바구니가 비어 있다."
@@ -58,16 +58,16 @@
           "action",
           "position"
         ],
-        "explain": "여자가 빵이 담긴 바구니를 테이블 가운데에 내려놓고 있다. 오븐은 사진에 없고, 접시는 테이블에 놓인 채이며 바구니는 비어 있지 않다.",
+        "explain": "(A) 'a basket of bread'는 빵이 담긴 바구니다. 바구니는 조리대에 놓였고 그 안에 둥근 빵이 여러 개 있다. (B)는 빵을 꺼내는 오븐이 보이지 않는다, (C)는 왼쪽 접시는 쌓인 채 있다, (D)는 바구니 안에 빵이 보인다.",
         "id": "m-p1-35-02",
         "test": 35,
-        "image": "images/mock/m1-35-2.webp"
+        "image": "images/mock/m1-35-2-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "single",
         "place": "home",
-        "alt": "집 서재 바닥에 남자 한 명이 무릎을 꿇고 앉아, 책장 맨 아래 칸에서 책 몇 권을 꺼내 옆의 종이 상자 안에 세워 넣고 있다. 상자에는 책이 이미 절반쯤 차 있고, 바닥에는 포장 테이프와 책 두 권이 놓여 있다. 책장 위쪽 칸의 책들은 그대로 꽂혀 있고, 방 안에 다른 사람은 없다.",
+        "alt": "남자가 탁자 뒤에서 열린 종이 상자 위에 책을 한 권 들고 있다. 왼쪽에는 책이 몇 권 쌓여 있다.",
         "choices": [
           "He's reading a book on the floor.",
           "He's carrying a box of books upstairs.",
@@ -88,16 +88,16 @@
           "action",
           "position"
         ],
-        "explain": "남자가 책장에서 꺼낸 책을 상자 안에 세워 담고 있다. 책을 읽거나 상자를 나르는 동작이 아니고, 책장 위쪽 칸에는 책이 그대로 꽂혀 있다.",
+        "explain": "(D) 'packing books into a cardboard box'는 종이 상자에 책을 넣는 동작이다. 남자의 손에 든 책은 탁자 위 열린 상자의 입구에 있다. (A)는 남자는 바닥에 앉아 책을 읽지 않는다, (B)는 상자는 계단을 오르는 손에 들려 있지 않다, (C)는 탁자 위에 놓인 책을 다루는 장면으로 선반을 비우는 모습이 없다.",
         "id": "m-p1-35-03",
         "test": 35,
-        "image": "images/mock/m1-35-3.webp"
+        "image": "images/mock/m1-35-3-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "transport",
-        "alt": "렌터카 반납 구역에 회색 승용차 한 대가 세워져 있고, 그 옆에 남자 직원과 여자 손님이 함께 서 있다. 남자 한 명이 허리를 굽혀 앞 범퍼 쪽을 손전등으로 비추고 있고, 여자 한 명이 차 문 옆에 서서 손가락으로 뒷문 표면을 가리키고 있다. 차의 트렁크는 닫혀 있고, 주변에 다른 차량은 없다.",
+        "alt": "두 사람이 차 옆에 서 있다. 왼쪽 사람이 차 옆면에 있는 작은 흠집 쪽으로 팔을 뻗고 있다.",
         "choices": [
           "They're washing the car with a hose.",
           "They're inspecting a car for damage.",
@@ -118,20 +118,20 @@
           "action",
           "position"
         ],
-        "explain": "남자가 손전등으로 범퍼를 비추고 여자가 뒷문 표면을 가리키며 차 상태를 확인하고 있다. 씻거나 짐을 싣는 동작이 아니고, 차는 야외 반납 구역에 서 있다.",
+        "explain": "(B) 'inspecting a car for damage'는 자동차의 손상 여부를 살피는 동작이다. 왼쪽 남자가 차체 옆의 짧은 흠집 쪽으로 손을 내밀었다. (A)는 차에 물을 뿌리는 호스가 없다, (C)는 가방을 트렁크에 넣는 자세가 아니다, (D)는 차 옆에 열린 차고 문이 보이지 않는다.",
         "id": "m-p1-35-04",
         "test": 35,
-        "image": "images/mock/m1-35-4.webp"
+        "image": "images/mock/m1-35-4-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "store",
-        "alt": "옷가게 통로에서 직원 두 명이 긴 옷걸이대 하나를 사이에 두고 서로 마주 보고 있다. 여자 한 명이 한쪽 끝을 두 손으로 잡아 들어 올렸고, 남자 한 명이 반대쪽 끝을 잡아 바퀴가 바닥에 닿은 채로 밀고 있다. 옷걸이대에는 셔츠가 여러 벌 걸려 있고, 그 아래 바닥에는 옷이 떨어져 있지 않다. 매장 안에 손님은 보이지 않는다.",
+        "alt": "옷 네 벌이 걸린 옷걸이대 양끝에 한 사람씩 서 있다.",
         "choices": [
           "They're hanging shirts on a rack.",
           "They're folding shirts on a table.",
-          "They're moving a clothing rack through a store.",
+          "Two people are standing at opposite ends of a clothing rack.",
           "The rack has been knocked over."
         ],
         "answer": 2,
@@ -139,7 +139,7 @@
           "choices": [
             "두 사람이 옷걸이대에 셔츠를 걸고 있다.",
             "두 사람이 테이블에서 셔츠를 개고 있다.",
-            "두 사람이 매장 안에서 옷걸이대를 옮기고 있다.",
+            "두 사람이 옷걸이대의 양쪽 끝에 서 있다.",
             "옷걸이대가 넘어져 있다."
           ]
         },
@@ -148,16 +148,16 @@
           "action",
           "position"
         ],
-        "explain": "두 직원이 옷걸이대의 양쪽 끝을 잡고 매장 통로로 옮기고 있다. 셔츠를 걸거나 개는 동작이 아니고, 옷걸이대는 똑바로 서 있다.",
+        "explain": "(C) 'at opposite ends of a clothing rack'는 옷걸이대의 서로 반대편 끝에 있다는 뜻이다. 한 명은 옷걸이대 왼쪽, 다른 한 명은 오른쪽에 서 있다. (A)는 옷은 이미 가로 막대에 걸려 있다, (B)는 옷을 접는 탁자가 없다, (D)는 옷걸이대는 세워져 있다.",
         "id": "m-p1-35-05",
         "test": 35,
-        "image": "images/mock/m1-35-5.webp"
+        "image": "images/mock/m1-35-5-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "restaurant",
-        "alt": "식당 주방 가스레인지 위쪽 벽에 금속 걸이 막대가 가로로 고정되어 있고, 거기에 프라이팬과 냄비가 크기별로 매달려 있다. 맨 왼쪽에는 손잡이가 긴 작은 프라이팬 한 개가 걸려 있고, 그 오른쪽으로 넓은 냄비 두 개가 나란히 매달려 있다. 레인지 위에는 뚜껑이 덮인 큰 냄비 하나가 놓여 있고 불은 꺼져 있다. 주방 안에 사람은 없다.",
+        "alt": "가로 막대에 손잡이가 달린 프라이팬 네 개가 걸려 있다. 아래 조리대에는 둥근 화구 두 개와 손잡이가 달린 냄비가 있다.",
         "choices": [
           "Pots and pans are hanging above a stove.",
           "A cook is taking a pan off the rack.",
@@ -178,10 +178,10 @@
           "position",
           "being"
         ],
-        "explain": "프라이팬과 냄비가 레인지 위 걸이 막대에 크기별로 매달려 있다. 사진에 사람은 없고, 프라이팬은 조리대에 쌓여 있지 않다.",
+        "explain": "(A) 'pans are hanging above a stove'는 팬들이 조리 기구 위에 매달려 있다는 뜻이다. 둥근 팬 네 개가 가로 막대에서 화구 쪽으로 매달려 있다. (B)는 팬을 빼는 사람이 없다, (C)는 팬들은 조리대 위로 쌓여 있지 않다, (D)는 화구를 닦는 손이 없다.",
         "id": "m-p1-35-06",
         "test": 35,
-        "image": "images/mock/m1-35-6.webp"
+        "image": "images/mock/m1-35-6-v2.webp"
       }
     ],
     "2": [

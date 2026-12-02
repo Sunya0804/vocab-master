@@ -7,7 +7,7 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "office",
-        "alt": "사무실 책상 앞에 앉은 남자 한 명이 서류 한 장 위에 펜을 대고 서명하고 있다. 다른 손은 종이의 위쪽 가장자리를 눌러 고정하고 있고, 책상 위에는 서명이 끝난 서류가 몇 장 포개져 있다. 옆에는 뚜껑이 닫힌 만년필 한 자루와 커피잔이 놓여 있다. 뒤쪽 창문에는 블라인드가 반쯤 내려져 있다.",
+        "alt": "남자가 책상 앞에 서서 상판 위 종이에 펜을 대고 있다. 옆에 다른 종이 한 장이 놓여 있다.",
         "choices": [
           "He's reading a document aloud.",
           "He's signing a document at his desk.",
@@ -28,21 +28,21 @@
           "action",
           "association"
         ],
-        "explain": "남자가 서류 위에 펜을 대고 서명하고 있다. 서랍은 사진에 없고, 도장이 아닌 펜을 들고 있다.",
+        "explain": "(B) 'signing a document'는 문서에 서명한다는 뜻이다. 남자의 손이 펜을 잡고 펼친 종이 위에 끝을 대고 있다. (A)는 문서를 손에 들어 읽지 않는다, (C)는 남자는 펜을 서랍에 넣지 않는다, (D)는 손에 도장이 아닌 펜을 들고 있다.",
         "id": "m-p1-34-01",
         "test": 34,
-        "image": "images/mock/m1-34-1.webp"
+        "image": "images/mock/m1-34-1-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "single",
         "place": "restaurant",
-        "alt": "카페 카운터 뒤에 앞치마를 두른 남자 한 명이 서서, 에스프레소 머신 아래 받침에 빈 유리컵을 올려놓고 오른손으로 머신 위쪽 레버를 아래로 내리고 있다. 컵 안으로는 아직 커피가 나오지 않고, 머신 옆에는 같은 컵 두 개가 엎어져 있다. 카운터 앞 손님석은 비어 있고 계산대에는 아무도 없다.",
+        "alt": "남자가 카운터 뒤에 서 있다. 커피 머신의 받침 위에 손잡이가 있는 컵이 놓여 있다.",
         "choices": [
           "He's wiping the counter with a cloth.",
           "He's pouring milk into a cup.",
           "A cup is being filled with water.",
-          "He's placing a cup under a coffee machine."
+          "A cup is sitting under a coffee machine."
         ],
         "answer": 3,
         "ko": {
@@ -50,7 +50,7 @@
             "남자가 천으로 카운터를 닦고 있다.",
             "남자가 컵에 우유를 따르고 있다.",
             "컵에 물이 채워지고 있다.",
-            "남자가 커피 머신 아래에 컵을 놓고 있다."
+            "커피 머신 아래에 컵이 놓여 있다."
           ]
         },
         "trap": [
@@ -58,16 +58,16 @@
           "action",
           "being"
         ],
-        "explain": "남자가 머신 받침 위에 컵을 올려놓고 레버를 내리고 있다. 우유를 따르는 동작이 아니고, 물이 나오는 장면도 아니며 컵은 아직 비어 있다.",
+        "explain": "(D) 'under a coffee machine'는 커피 머신 아래라는 뜻이다. 컵이 머신의 움푹 들어간 부분 아래 받침 위에 있다. (A)는 남자의 손에 닦는 천이 없다, (B)는 우유를 따르는 용기가 없다, (C)는 컵으로 들어가는 물줄기가 없다.",
         "id": "m-p1-34-02",
         "test": 34,
-        "image": "images/mock/m1-34-2.webp"
+        "image": "images/mock/m1-34-2-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "group",
         "place": "office",
-        "alt": "사무실 책상 위에 노트북 한 대가 펼쳐져 있고, 남자와 여자 두 사람이 나란히 서서 화면을 함께 들여다보고 있다. 여자 한 명이 화면의 한 부분을 손가락으로 가리키고 있고, 남자 한 명은 팔짱을 낀 채 고개를 숙이고 있다. 책상 위에는 노트 한 권과 펜이 놓여 있고, 옆 의자들은 비어 있다. 화면에는 글자가 보이지 않는다.",
+        "alt": "두 사람이 열린 노트북을 사이에 두고 탁자 뒤에 서 있다. 노트북 오른쪽에 종이 몇 장이 놓여 있다.",
         "choices": [
           "Two coworkers are looking at a laptop together.",
           "They're sitting at separate desks.",
@@ -88,20 +88,20 @@
           "action",
           "absent"
         ],
-        "explain": "두 사람이 책상 위 노트북 화면을 함께 들여다보고 있다. 의자에 앉아 있지 않고 노트북은 열려 있으며, 화이트보드는 사진에 없다.",
+        "explain": "(A) 'looking at a laptop together'는 노트북 한 대를 함께 살펴보는 모습이다. 열린 화면이 두 사람 사이 탁자 위에 있고 두 사람은 그쪽을 보고 있다. (B)는 두 사람이 각각의 책상에 앉아 있지 않다, (C)는 노트북 화면은 열린 상태다, (D)는 화이트보드에 쓰는 장면이 없다.",
         "id": "m-p1-34-03",
         "test": 34,
-        "image": "images/mock/m1-34-3.webp"
+        "image": "images/mock/m1-34-3-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "store",
-        "alt": "옷가게 탈의실 앞 큰 거울 앞에 여자 손님 한 명이 재킷을 입은 채 서 있고, 뒤에 선 여자 점원이 양손으로 재킷의 어깨선을 잡아 내려 주고 있다. 손님의 팔은 소매에 들어가 있고 단추는 아직 채워지지 않았다. 옆 의자 위에는 손님이 벗어 둔 코트가 놓여 있고, 탈의실 커튼은 절반쯤 열려 있다.",
+        "alt": "남자 옆에 선 여자가 남자의 어깨 쪽으로 한 팔을 뻗고 있다.",
         "choices": [
           "The clerk is folding a jacket on a table.",
           "The customer is paying for the jacket.",
-          "A clerk is adjusting a jacket on a customer.",
+          "One person is reaching toward the other person's shoulder.",
           "The jacket is hanging on a rack."
         ],
         "answer": 2,
@@ -109,7 +109,7 @@
           "choices": [
             "점원이 테이블에서 재킷을 개고 있다.",
             "손님이 재킷 값을 치르고 있다.",
-            "점원이 손님의 재킷을 고쳐 입혀 주고 있다.",
+            "한 사람이 다른 사람의 어깨 쪽으로 팔을 뻗고 있다.",
             "재킷이 옷걸이에 걸려 있다."
           ]
         },
@@ -118,21 +118,21 @@
           "association",
           "position"
         ],
-        "explain": "점원이 손님이 입은 재킷의 어깨선을 잡아 바로잡아 주고 있다. 재킷을 개거나 계산하는 동작이 아니고, 재킷은 손님 몸에 입혀져 있다.",
+        "explain": "(C) 'reaching toward the other person's shoulder'는 다른 사람의 어깨를 향해 팔을 뻗고 있다는 뜻이다. 여자의 손은 남자의 어깨 가까이에 있다. (A)는 탁자에서 재킷을 접는 장면이 없다, (B)는 대금을 치르는 손님이나 계산대가 없다, (D)는 옷걸이에 재킷이 보이지 않는다.",
         "id": "m-p1-34-04",
         "test": 34,
-        "image": "images/mock/m1-34-4.webp"
+        "image": "images/mock/m1-34-4-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "lab",
-        "alt": "실험실 작업대 위에 뚜껑이 닫힌 원심분리기 두 대가 나란히 놓여 있고, 각 뚜껑 위에는 아무것도 얹혀 있지 않다. 기계 오른쪽에 빈 시험관 거치대가 세워져 있고 그 안에는 관이 하나도 꽂혀 있지 않다. 작업대 뒤 벽의 시약 선반에는 마개가 닫힌 병들이 한 줄로 놓여 있다. 실험실 안에 사람은 보이지 않는다.",
+        "alt": "작업대 위에 뚜껑이 닫힌 원심분리 장비 두 대가 나란히 놓여 있고 앞쪽에 시험관이 꽂힌 거치대가 있다.",
         "choices": [
           "The lids of the centrifuges are open.",
           "Two centrifuges stand side by side on a bench.",
           "A technician is loading tubes into a machine.",
-          "The tube rack is filled with test tubes."
+          "The tube rack is mounted on the wall."
         ],
         "answer": 1,
         "ko": {
@@ -140,7 +140,7 @@
             "원심분리기들의 뚜껑이 열려 있다.",
             "원심분리기 두 대가 작업대 위에 나란히 서 있다.",
             "기사가 기계에 시험관을 넣고 있다.",
-            "시험관 거치대가 시험관으로 가득 차 있다."
+            "시험관 거치대가 벽에 설치되어 있다."
           ]
         },
         "trap": [
@@ -148,16 +148,16 @@
           "absent",
           "position"
         ],
-        "explain": "원심분리기 두 대가 뚜껑을 닫은 채 작업대 위에 나란히 있다. 뚜껑은 열려 있지 않고 거치대는 비어 있으며, 기계를 다루는 사람은 사진에 없다.",
+        "explain": "(B) 'two centrifuges stand side by side'는 원심분리기 두 대가 나란히 있다는 뜻이다. 둥근 상단 뚜껑이 있는 두 장비가 작업대 위에 있다. (A)는 두 장비 모두 둥근 뚜껑을 닫았다, (C)는 관을 장비에 넣는 작업자가 없다, (D)는 거치대는 벽이 아니라 작업대 위에 놓였다.",
         "id": "m-p1-34-05",
         "test": 34,
-        "image": "images/mock/m1-34-5.webp"
+        "image": "images/mock/m1-34-5-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "object",
         "place": "street",
-        "alt": "축제가 열리는 거리 보도 위로 굵은 전선 여러 가닥이 이어져 있고, 사람이 밟고 지나갈 수 있도록 그 위에 검은 고무 매트가 길게 덮여 있다. 매트 가장자리는 바닥에 테이프로 고정되어 있고, 전선은 건물 벽의 임시 배전함까지 이어진다. 보도 옆 도로에는 차량이 세워져 있지 않고, 지나가는 행인도 없다.",
+        "alt": "바닥에 펼친 사각 고무 덮개가 있고 양끝으로 검은 전선이 나와 있다.",
         "choices": [
           "The mats have been rolled up on the sidewalk.",
           "A worker is laying cables along the street.",
@@ -178,10 +178,10 @@
           "absent",
           "position"
         ],
-        "explain": "보도에 깔린 전선 위로 고무 매트가 덮여 있고 가장자리가 테이프로 고정되어 있다. 매트는 펴져 있고, 전선을 까는 작업자는 보이지 않는다.",
+        "explain": "(D) 'cables are covered with mats'는 전선이 덮개 아래에 있다는 뜻이다. 바닥에 평평하게 놓인 고무 덮개 양옆으로 전선 끝이 드러난다. (A)는 덮개는 말리지 않고 펼쳐져 있다, (B)는 전선을 까는 작업자가 사진에 없다, (C)는 전선은 높은 곳에 매달리지 않고 바닥을 지난다.",
         "id": "m-p1-34-06",
         "test": 34,
-        "image": "images/mock/m1-34-6.webp"
+        "image": "images/mock/m1-34-6-v2.webp"
       }
     ],
     "2": [

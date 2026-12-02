@@ -7,9 +7,9 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "office",
-        "alt": "사무실 책상 앞에 서 있는 남자 한 명이 손에 든 소형 라벨 프린터에서 길게 나온 흰 라벨 띠를 당겨 떼어, 책상 위의 작은 택배 상자 옆면에 붙이고 있다. 상자 오른쪽에는 접힌 송장 한 장과 검은 펜이 나란히 놓여 있고, 왼쪽에는 투명 테이프 디스펜서가 있다. 작업 장갑은 끼지 않았으며 접힌 장갑이 책상 모서리에 놓여 있다. 책상 뒤 벽의 게시판은 비어 있다.",
+        "alt": "남자 앞 작업대에 밝은 상자가 놓여 있고 상자 앞면에 흰 라벨이 붙어 있다.",
         "choices": [
-          "He's attaching a label to the box.",
+          "A label is attached to the front of the box.",
           "He's putting on his work gloves.",
           "He's sealing the box with tape.",
           "He's reading the shipping form."
@@ -17,7 +17,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "남자가 상자에 라벨을 붙이고 있다.",
+            "상자 앞면에 라벨이 붙어 있다.",
             "남자가 작업 장갑을 끼는 중이다.",
             "남자가 테이프로 상자를 봉하고 있다.",
             "남자가 송장을 읽고 있다."
@@ -28,19 +28,19 @@
           "action",
           "association"
         ],
-        "explain": "남자는 라벨 프린터에서 떼어낸 라벨을 상자 옆면에 붙이고 있다. 장갑은 책상 모서리에 접혀 있어 끼는 중이 아니고, 테이프 디스펜서와 송장은 그냥 놓여 있을 뿐 사용하지 않고 있다.",
+        "explain": "(A) ‘attached to the front’는 앞면에 붙어 있다는 뜻이다. 흰 라벨이 남자 앞 작업대의 상자 정면에 보인다. (B)는 남자의 두 손에는 장갑이 없다, (C)는 테이프를 붙이는 손동작이 없다, (D)는 남자가 손에 배송 양식을 들고 있지 않다.",
         "id": "m-p1-56-01",
         "test": 56,
-        "image": "images/mock/m1-56-1.webp"
+        "image": "images/mock/m1-56-1-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "single",
         "place": "store",
-        "alt": "서점 진열대 앞에 여자 한 명이 서서 위쪽 선반에서 책 두 권을 꺼내 아래쪽 빈 칸에 표지를 위로 향해 세워 꽂고 있다. 왼쪽 팔에는 책 한 권이 더 들려 있고, 발밑 바닥에는 접힌 종이 봉투가 놓여 있다. 진열대 위에는 접힌 안경이 놓여 있고 계산대는 비어 있으며, 진열대 오른쪽 끝에는 얇은 책받침이 서 있다.",
+        "alt": "여자 옆 선반에 서로 높이가 다른 책 여러 권이 세워져 있다.",
         "choices": [
           "She's paying for the books at the counter.",
-          "She's shelving books on the lower shelf.",
+          "Several books are standing upright on a shelf beside the woman.",
           "She's putting on her glasses.",
           "She's wrapping a book in paper."
         ],
@@ -48,7 +48,7 @@
         "ko": {
           "choices": [
             "여자가 계산대에서 책 값을 지불하고 있다.",
-            "여자가 아래쪽 선반에 책을 꽂고 있다.",
+            "여자 옆 선반에 책 여러 권이 세워져 있다.",
             "여자가 안경을 쓰는 중이다.",
             "여자가 책을 종이로 포장하고 있다."
           ]
@@ -58,21 +58,21 @@
           "wearing",
           "action"
         ],
-        "explain": "여자는 위쪽 선반의 책을 꺼내 아래 칸에 꽂고 있다. 계산대는 비어 있고, 안경은 접힌 채 진열대에 놓여 있어 쓰는 중이 아니며, 종이 봉투도 접혀 있어 포장하지 않고 있다.",
+        "explain": "(B) ‘standing upright on a shelf’는 선반 위에 세워져 있다는 뜻이다. 여자 옆 선반에 놓인 여러 책의 책등이 세로로 보인다. (A)는 계산대에서 돈을 내는 모습이 없다, (C)는 여자가 안경을 손에 들지 않았다, (D)는 책은 선반에 꽂혀 있고 손에 든 포장지는 없다.",
         "id": "m-p1-56-02",
         "test": 56,
-        "image": "images/mock/m1-56-2.webp"
+        "image": "images/mock/m1-56-2-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "restaurant",
-        "alt": "레스토랑 주방에서 앞치마를 두른 요리사 두 명이 마주 서 있다. 왼쪽 요리사가 긴 금속 집게로 큰 냄비에서 면을 건져, 오른쪽 요리가 두 손으로 내민 금속 소쿠리에 담고 있다. 소쿠리 옆 조리대에는 작은 국자와 뚜껑, 빈 그릇 세 개가 놓여 있고 왼쪽 뒤에는 빈 싱크대가 있다. 뒤쪽 스팀 테이블은 꺼져 있고, 장갑은 조리대 끝에 놓인 채 두 요리사 모두 장갑을 끼지 않았다.",
+        "alt": "두 사람이 조리대 뒤에 서 있다. 조리대 왼쪽에 큰 냄비가 있고 냄비 오른쪽에 그릇 하나가 놓여 있다.",
         "choices": [
           "Both cooks are washing dishes in the sink.",
           "A cook is putting on a pair of gloves.",
           "The soup is being ladled into the bowls.",
-          "One cook is lifting noodles out of a pot."
+          "A bowl is sitting on the counter to the right of the pot."
         ],
         "answer": 3,
         "ko": {
@@ -80,7 +80,7 @@
             "두 요리사가 모두 싱크대에서 설거지를 하고 있다.",
             "요리사 한 명이 장갑을 끼는 중이다.",
             "국이 그릇에 국자로 퍼 담기고 있다.",
-            "요리사 한 명이 냄비에서 면을 건져 올리고 있다."
+            "냄비 오른쪽 조리대 위에 그릇이 놓여 있다."
           ]
         },
         "trap": [
@@ -88,16 +88,16 @@
           "wearing",
           "being"
         ],
-        "explain": "집게를 든 요리사가 냄비의 면을 소쿠리에 옮기고 있다. 싱크대는 비어 있고 장갑은 조리대에 놓여 있으며, 국자는 그냥 놓여 있어 국을 퍼 담는 일은 일어나지 않고 있다.",
+        "explain": "(D) ‘to the right of the pot’는 냄비 오른쪽이라는 뜻이다. 손잡이가 달린 큰 냄비와 그 오른쪽에 놓인 낮은 그릇이 보인다. (A)는 두 사람이 싱크대에서 설거지하는 모습이 없다, (B)는 장갑을 끼는 사람이 없다, (C)는 국자로 국을 뜨고 있는 사람이 없다.",
         "id": "m-p1-56-03",
         "test": 56,
-        "image": "images/mock/m1-56-3.webp"
+        "image": "images/mock/m1-56-3-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "warehouse",
-        "alt": "두 사람이 선반 양옆에 서 있고 그 사이에 있는 선반 위에 상자 하나가 놓여 있다.",
+        "alt": "두 사람이 선반 양옆 바닥에 서 있고 그 사이 선반 위에 상자 한 개가 놓여 있다.",
         "choices": [
           "They're stacking cartons on a pallet.",
           "A box is resting on a shelf between two people.",
@@ -118,16 +118,16 @@
           "position",
           "absent"
         ],
-        "explain": "두 사람이 선반 양옆에 서 있다. 그 사이의 선반 위에 상자 하나가 놓여 있다.",
+        "explain": "(B) ‘resting on a shelf’는 선반 위에 놓여 있다는 뜻이다. 상자가 두 사람 사이에 있는 선반 위에 놓여 있다. (A)는 팔레트 위에 상자를 쌓고 있지 않다, (C)는 두 사람은 바닥에 서 있어 사다리를 타지 않았다, (D)는 통로로 지게차를 모는 사람은 없다.",
         "id": "m-p1-56-04",
         "test": 56,
-        "image": "images/mock/m1-56-4.webp"
+        "image": "images/mock/m1-56-4-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "object",
         "place": "home",
-        "alt": "거실 낮은 유리 테이블 위에 접힌 신문 세 부가 한쪽으로 포개어 놓여 있다. 그 옆에 연필 하나가 얇은 메모 패드 위에 가로로 놓여 있고, 오른쪽에는 빈 흰 머그잔이 놓여 있다. 테이블 아래 바닥에는 표지가 위를 향한 책 두 권이 나란히 놓여 있고, 뒤쪽 선반에는 주전자가 놓여 있다.",
+        "alt": "탁자 위 메모 패드에 연필이 가로로 놓여 있고 오른쪽에 작은 스탠드가 있다.",
         "choices": [
           "The newspapers are spread open across the table.",
           "A book is resting on top of the newspapers.",
@@ -148,16 +148,16 @@
           "position",
           "being"
         ],
-        "explain": "연필이 메모 패드 위에 가로로 놓여 있다. 신문은 접혀 있고 책은 테이블 아래 바닥에 있으며, 사진에 사람은 없어 메모를 쓰는 사람도 없다.",
+        "explain": "(C) ‘lying across the notepad’는 메모장 위를 가로질러 놓여 있다는 뜻이다. 연필이 메모장의 가운데를 가로지른다. (A)는 탁자 위에 펼친 신문이 없다, (B)는 신문 위에 올려놓은 책이 보이지 않는다, (D)는 글을 쓰고 있는 사람이 사진에 없다.",
         "id": "m-p1-56-05",
         "test": 56,
-        "image": "images/mock/m1-56-5.webp"
+        "image": "images/mock/m1-56-5-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "object",
         "place": "street",
-        "alt": "벽 앞에 우체통 두 개가 나란히 있다. 왼쪽 투입구에서 흰 봉투가 비스듬히 나와 있고 오른쪽 투입구는 비어 있다.",
+        "alt": "벽에 우편함 두 개가 붙어 있고 왼쪽 우편함의 틈에서 밝은 봉투가 반쯤 나와 있다.",
         "choices": [
           "An envelope is partly inside the left mailbox.",
           "A letter is sticking out of the right mailbox.",
@@ -178,10 +178,10 @@
           "being",
           "position"
         ],
-        "explain": "왼쪽 투입구에서는 접는 선이 있는 흰 봉투가 튀어나와 있다. 오른쪽 투입구는 비어 있고 주변에 사람은 없다.",
+        "explain": "(A) ‘partly inside the left mailbox’는 왼쪽 우편함에 일부가 들어 있다는 뜻이다. 왼쪽 우편함 틈에 봉투가 끼어 바깥쪽 일부가 보인다. (B)는 오른쪽 우편함의 틈은 비어 있다, (C)는 오른쪽 우편함에 편지를 넣는 손이 없다, (D)는 어느 우편함 위에도 신문이 놓여 있지 않다.",
         "id": "m-p1-56-06",
         "test": 56,
-        "image": "images/mock/m1-56-6-v2.webp"
+        "image": "images/mock/m1-56-6-v3.webp"
       }
     ],
     "2": [

@@ -9,8 +9,8 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "office",
-        "image": "images/mock/m1-42-1.webp",
-        "alt": "책상 앞 의자에 앉은 여자 한 명이 그래픽 태블릿 위에 왼손을 얹고 오른손 펜으로 화면을 문지르듯 선을 긋고 있다. 태블릿은 책상 가운데에 눕혀져 있고, 그 뒤 모니터에는 글자 없이 색 면과 도형만 보인다. 책상 오른쪽에 펜이 꽂힌 컵과 커피잔이 놓여 있고, 옆자리는 비어 있다. 벽에는 액자가 걸려 있지 않다.",
+        "image": "images/mock/m1-42-1-v2.webp",
+        "alt": "여자가 작업대 앞에서 한 손의 스타일러스를 태블릿에 대고 있다. 작업대 왼쪽에 납작한 물건 몇 개가 쌓여 있다.",
         "choices": [
           "She's drawing on a digital tablet with a stylus.",
           "She's typing on a keyboard with both hands.",
@@ -31,7 +31,7 @@
           "absent",
           "action"
         ],
-        "explain": "여자가 펜을 쥐고 태블릿 위에 선을 긋고 있다. 키보드를 두드리거나 문서를 출력하는 동작은 없고, 벽에는 액자가 없다."
+        "explain": "(A) ‘drawing on a digital tablet with a stylus’는 디지털 태블릿에 전용 펜으로 그리는 동작이다. 여자의 한 손에서 길고 가는 펜 끝이 평판 화면에 닿아 있다. (B)는 양손으로 키보드에 입력하지 않는다, (C)는 종이를 뽑는 프린터가 보이지 않는다, (D)는 벽의 액자를 다루고 있지 않다."
       },
       {
         "id": "m-p1-42-02",
@@ -39,8 +39,8 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "home",
-        "image": "images/mock/m1-42-2.webp",
-        "alt": "거실 낮은 선반 위에 작은 공유기 한 대가 세워져 있고, 여자 한 명이 그 앞 바닥에 무릎을 꿇고 있다. 여자는 오른손으로 케이블 끝의 플러그를 공유기 뒤쪽 구멍에 밀어 넣고 있고, 왼손에는 둥글게 감긴 케이블이 걸려 있다. 공유기 앞면에는 작은 불빛 여러 개가 켜져 있고, 선반 옆 바닥에는 다른 전선이 놓여 있지 않다. 소파와 텔레비전은 사진에 보이지 않는다.",
+        "image": "images/mock/m1-42-2-v2.webp",
+        "alt": "여자가 작업대에 놓인 공유기 뒤쪽의 단자에 케이블을 대고 있다. 공유기 위에 안테나 두 개가 있다.",
         "choices": [
           "She's connecting a cable to a router.",
           "She's watching television on a sofa.",
@@ -61,7 +61,7 @@
           "absent",
           "action"
         ],
-        "explain": "여자가 무릎을 꿇고 케이블 플러그를 공유기 뒤쪽에 끼우고 있다. 소파와 텔레비전, 스탠드 조명은 사진에 없다."
+        "explain": "(A) ‘connecting a cable to a router’는 공유기에 케이블을 연결하는 동작이다. 안테나가 있는 장치의 포트 쪽에 케이블 끝이 닿아 있다. (B)는 여자는 소파에 앉아 있지 않다, (C)는 손이 닿는 것은 창문이 아닌 장치다, (D)는 케이블 끝이 벽 콘센트로 가지 않는다."
       },
       {
         "id": "m-p1-42-03",
@@ -69,11 +69,11 @@
         "difficulty": 3,
         "photoType": "group",
         "place": "office",
-        "image": "images/mock/m1-42-3.webp",
-        "alt": "사무실 한쪽 탁자 위에 작은 삼각대가 세워져 있고, 그 위에 휴대전화가 가로로 물려 있다. 여자 한 명이 두 손으로 전화의 각도를 살짝 돌리고 있고, 옆에 선 남자 한 명이 둥근 조명을 스탠드에 고정한 채 조명 방향을 전화 쪽으로 돌리고 있다. 탁자에는 닫힌 노트북과 케이블 한 가닥이 놓여 있고, 벽에는 화면이 걸려 있지 않다. 두 사람 모두 서 있다.",
+        "image": "images/mock/m1-42-3-v2.webp",
+        "alt": "두 사람이 서로 다른 삼각대 옆에 서 있다. 왼쪽 삼각대에는 가로로 놓인 휴대전화, 오른쪽에는 둥근 조명이 달려 있다.",
         "choices": [
           "They're repairing a broken camera lens.",
-          "Two coworkers are setting up a phone for recording.",
+          "A phone and a light are mounted on separate stands.",
           "They're watching a video on a large screen.",
           "One of them is taking a picture of the other."
         ],
@@ -81,7 +81,7 @@
         "ko": {
           "choices": [
             "두 사람이 고장 난 카메라 렌즈를 고치고 있다.",
-            "동료 두 명이 휴대전화를 촬영용으로 설치하고 있다.",
+            "휴대전화와 조명이 각각의 받침대에 달려 있다.",
             "두 사람이 큰 화면으로 영상을 보고 있다.",
             "한 사람이 다른 사람의 사진을 찍고 있다."
           ]
@@ -91,7 +91,7 @@
           "absent",
           "action"
         ],
-        "explain": "여자가 삼각대에 물린 전화의 각도를 잡고 남자가 조명을 전화 쪽으로 향하게 하고 있다. 벽의 큰 화면은 없고 서로 사진을 찍는 동작도 아니다."
+        "explain": "(B) ‘mounted on separate stands’는 각각의 받침대에 달려 있다는 뜻이다. 삼각대 하나에 전화기가 고정됐고 다른 삼각대에 조명이 달려 있다. (A)는 렌즈를 빼내 수리하는 모습이 없다, (C)는 함께 들여다보는 대형 화면이 없다, (D)는 전화기는 다른 사람 쪽이 아닌 앞쪽을 향한다."
       },
       {
         "id": "m-p1-42-04",
@@ -99,13 +99,13 @@
         "difficulty": 2,
         "photoType": "group",
         "place": "store",
-        "image": "images/mock/m1-42-4.webp",
-        "alt": "가전 매장 진열 공간 바닥에 큰 텔레비전 상자가 뚜껑을 열어 놓은 채 놓여 있고, 직원 두 명이 그 앞에서 화면을 세워 들어 올리고 있다. 왼쪽 남자는 화면 아래쪽을 두 손으로 받치고, 오른쪽 여자는 화면 옆면을 잡아 진열대 위에 올려놓는 중이다. 상자 옆 바닥에는 흰 완충재가 몇 조각 떨어져 있고, 진열대에는 같은 크기의 화면이 한 대 더 서 있다. 매장 안에 손님은 없다.",
+        "image": "images/mock/m1-42-4-v2.webp",
+        "alt": "두 사람이 받침대 위 큰 텔레비전 양옆에서 화면 테두리에 손을 대고 있다.",
         "choices": [
           "Some customers are comparing two televisions.",
           "They're carrying a sofa through the aisle.",
           "A television is being repaired on a workbench.",
-          "Two employees are lifting a television onto a stand."
+          "Two people are holding the sides of a television on a stand."
         ],
         "answer": 3,
         "ko": {
@@ -113,7 +113,7 @@
             "손님 몇 명이 텔레비전 두 대를 비교하고 있다.",
             "두 사람이 소파를 통로로 나르고 있다.",
             "작업대에서 텔레비전이 수리되고 있다.",
-            "직원 두 명이 텔레비전을 진열대 위로 들어 올리고 있다."
+            "두 사람이 받침대 위 텔레비전 양쪽을 잡고 있다."
           ]
         },
         "trap": [
@@ -121,7 +121,7 @@
           "association",
           "being"
         ],
-        "explain": "두 직원이 상자에서 꺼낸 텔레비전을 진열대 위로 올리고 있다. 매장에 손님은 없고 소파나 수리 작업대도 사진에 없다."
+        "explain": "(D) ‘holding the sides of a television’는 텔레비전 양쪽을 잡고 있다는 뜻이다. 큰 화면의 양쪽에 있는 두 사람의 한 손씩이 테두리에 닿아 있다. (A)는 화면은 한 대뿐이다, (B)는 두 사람의 손에 소파가 들려 있지 않다, (C)는 작업대에 공구를 놓고 수리하는 모습이 없다."
       },
       {
         "id": "m-p1-42-05",
@@ -129,12 +129,12 @@
         "difficulty": 3,
         "photoType": "object",
         "place": "warehouse",
-        "image": "images/mock/m1-42-5.webp",
-        "alt": "창고 벽 옆에 바퀴가 달린 충전 카트 한 대가 서 있고, 카트 안쪽에는 칸이 여러 줄로 나뉘어 있다. 각 칸에 태블릿이 세워져 꽂혀 있으며 맨 아래 칸 하나만 비어 있다. 카트 위쪽 뚜껑은 열려 있고, 옆면에서 나온 전원 케이블이 벽 콘센트까지 이어져 바닥에 느슨하게 놓여 있다. 카트를 미는 사람은 없고 복도에는 다른 물건이 보이지 않는다.",
+        "image": "images/mock/m1-42-5-v2.webp",
+        "alt": "바퀴 달린 카트의 세로 칸 몇 곳에 태블릿이 꽂혀 있고 가운데는 비어 있다. 카트 아래에 검은 연결선이 늘어져 있다.",
         "choices": [
           "All of the slots in the cart are full.",
           "A cart is being pushed down a hallway.",
-          "Several tablets are charging in a storage cart.",
+          "Several tablets are stored upright in a wheeled cart.",
           "The cart has been folded and stored in a corner."
         ],
         "answer": 2,
@@ -142,7 +142,7 @@
           "choices": [
             "카트의 모든 칸이 가득 차 있다.",
             "카트 한 대가 복도로 밀려가고 있다.",
-            "태블릿 여러 대가 보관 카트에서 충전되고 있다.",
+            "태블릿 여러 대가 바퀴 달린 카트에 세로로 꽂혀 있다.",
             "카트가 접힌 채 구석에 보관되어 있다."
           ]
         },
@@ -151,7 +151,7 @@
           "being",
           "position"
         ],
-        "explain": "태블릿이 카트 칸에 꽂혀 충전되고 있다. 맨 아래 칸 하나가 비어 있어 모든 칸이 찬 것은 아니고, 카트를 미는 사람도 없다."
+        "explain": "(C) ‘stored upright in a wheeled cart’는 바퀴 달린 카트에 세로로 꽂혀 있다는 뜻이다. 여러 태블릿이 칸에 세워졌고 아래쪽에 케이블이 보인다. (A)는 가운데에 빈 칸이 있다, (B)는 카트를 복도에서 미는 사람이 없다, (D)는 카트 기둥과 선반은 펼쳐져 세워져 있다."
       },
       {
         "id": "m-p1-42-06",
@@ -159,8 +159,8 @@
         "difficulty": 2,
         "photoType": "object",
         "place": "restaurant",
-        "image": "images/mock/m1-42-6.webp",
-        "alt": "식당 카운터 위에 작은 태블릿이 받침대에 세로로 끼워져 있고, 화면에는 글자 없이 색 띠만 보인다. 태블릿 오른쪽에는 카드 결제 단자가 세워져 있고, 그 앞에 영수증 롤이 축에 끼워진 채 놓여 있다. 카운터 한쪽에는 빈 쟁반 여러 개가 포개져 있고, 카운터 앞 바닥에는 아무것도 떨어져 있지 않다. 주방 문은 닫혀 있고 사람은 보이지 않는다.",
+        "image": "images/mock/m1-42-6-v2.webp",
+        "alt": "카운터에 놓인 기둥형 받침대에 가로 화면이 고정되어 있다. 카운터 왼쪽에 작은 단말기가 놓여 있다.",
         "choices": [
           "A cook is preparing food in the kitchen.",
           "Some menus are being printed at the counter.",
@@ -181,7 +181,7 @@
           "being",
           "position"
         ],
-        "explain": "태블릿이 카운터 받침대에 세로로 끼워져 있다. 주방 문은 닫혀 있어 요리사가 보이지 않고, 영수증 롤은 카운터 위에 있다."
+        "explain": "(D) ‘mounted on a stand’는 받침대에 고정되어 있다는 뜻이다. 가로형 태블릿이 카운터에서 올라온 기둥에 부착돼 있다. (A)는 음식을 조리하는 사람이 없다, (B)는 카운터에서 메뉴를 뽑는 기계가 작동하지 않는다, (C)는 바닥에 영수증 두루마리가 놓여 있지 않다."
       }
     ],
     "2": [

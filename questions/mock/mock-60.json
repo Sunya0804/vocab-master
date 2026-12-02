@@ -7,10 +7,10 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "home",
-        "alt": "거실 책장 앞에 여자 한 명이 서서 중간 칸에서 책 한 권을 뽑아 두 손으로 펼치고 있다. 책장 아래쪽 칸에는 책이 가지런히 꽂혀 있고, 옆 작은 탁자에는 안경과 접힌 천 조각이 놓여 있다. 테이블 위에는 책 두 권이 포개어져 있지만 여자는 만지지 않고 있다.",
+        "alt": "여자가 책이 여러 권 세워진 선반 옆에 서 있다.",
         "choices": [
           "She's dusting the shelf with a cloth.",
-          "She's taking a book from the shelf.",
+          "A woman is standing beside a shelf with several books on it.",
           "She's putting on her glasses.",
           "She's stacking books on the table."
         ],
@@ -18,7 +18,7 @@
         "ko": {
           "choices": [
             "여자가 천으로 선반을 닦고 있다.",
-            "여자가 선반에서 책을 꺼내고 있다.",
+            "여자가 책 여러 권이 놓인 선반 옆에 서 있다.",
             "여자가 안경을 쓰는 중이다.",
             "여자가 책을 테이블에 포개어 쌓고 있다."
           ]
@@ -28,29 +28,29 @@
           "wearing",
           "association"
         ],
-        "explain": "여자는 선반에서 책을 뽑아 펼치고 있다. 천은 탁자에 놓여 있어 먼지를 털지 않고, 안경도 쓰는 중이 아니며 테이블의 책은 그대로다.",
+        "explain": "(B) ‘beside a shelf’는 선반 옆이라는 뜻이다. 책이 여러 권 세워진 선반과 나란히 여자가 서 있다. (A)는 여자가 청소용 천을 들고 있지 않다, (C)는 안경을 얼굴 쪽으로 가져가는 손동작이 없다, (D)는 책은 탁자가 아닌 선반 위에 세워져 있다.",
         "id": "m-p1-60-01",
         "test": 60,
-        "image": "images/mock/m1-60-1.webp"
+        "image": "images/mock/m1-60-1-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "single",
         "place": "transport",
-        "alt": "버스 정류장 벤치에 남자 한 명이 앉아 손에 든 접힌 지도를 펼쳐 무릎 위에서 보고 있다. 벤치 오른쪽에는 접힌 신문이 놓여 있고, 배낭은 옆에 내려놓아 메지 않았다. 정류장 표지판은 비어 있고 자동판매기는 보이지 않는다.",
+        "alt": "남자가 펼친 종이 한 장을 앞에 두 손으로 들고 내려다보고 있다.",
         "choices": [
           "He's buying a ticket at a machine.",
-          "He's looking at a map.",
+          "A man is holding an open sheet in front of him.",
           "He's putting on his backpack.",
-          "He's reading a newspaper."
+          "He's folding a sheet and putting it into a bag."
         ],
         "answer": 1,
         "ko": {
           "choices": [
             "남자가 기계에서 표를 사고 있다.",
-            "남자가 지도를 보고 있다.",
+            "남자가 펼친 종이를 앞에 들고 있다.",
             "남자가 배낭을 메는 중이다.",
-            "남자가 신문을 읽고 있다."
+            "남자가 종이를 접어 가방에 넣고 있다."
           ]
         },
         "trap": [
@@ -58,20 +58,20 @@
           "wearing",
           "position"
         ],
-        "explain": "남자는 펼친 지도를 보고 있다. 자동판매기는 없고 배낭은 벤치에 내려놓여 있어 메는 중이 아니며 신문은 접혀 있다.",
+        "explain": "(B) ‘holding an open sheet’는 펼친 종이를 들고 있다는 뜻이다. 남자는 종이 양쪽을 잡고 몸 앞에서 펼쳐 들고 있다. (A)는 승차권 단말기가 보이지 않는다, (C)는 배낭을 어깨에 올리고 있지 않다, (D)는 종이는 펼쳐져 있고 넣을 가방도 없다.",
         "id": "m-p1-60-02",
         "test": 60,
-        "image": "images/mock/m1-60-2.webp"
+        "image": "images/mock/m1-60-2-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "group",
         "place": "restaurant",
-        "alt": "카페 테이블에 여자 두 명이 마주 앉아 있다. 왼쪽 여자가 종이컵을 오른쪽 여자에게 내밀고, 오른쪽 여자는 두 손을 테이블 위에 올려 놓고 받아 들 준비를 하고 있다. 테이블의 노트북 두 대는 모두 덮여 있고, 의자 등받이에는 외투가 걸려 있다. 카운터는 비어 있다.",
+        "alt": "두 여자가 탁자 뒤에 서서 가운데 놓인 큰 컵 쪽으로 손을 내밀고 있다. 탁자 오른쪽에는 작은 컵 세 개가 있다.",
         "choices": [
           "They're placing an order at the counter.",
           "They're putting on their coats.",
-          "One woman is handing a cup to the other.",
+          "Two women are reaching toward a cup on a table.",
           "Both women are typing on laptops."
         ],
         "answer": 2,
@@ -79,7 +79,7 @@
           "choices": [
             "두 사람이 카운터에서 주문하고 있다.",
             "두 사람이 외투를 입는 중이다.",
-            "한 여자가 다른 여자에게 컵을 건네고 있다.",
+            "두 여자가 탁자 위 컵 쪽으로 손을 뻗고 있다.",
             "두 여자가 모두 노트북으로 타이핑하고 있다."
           ]
         },
@@ -88,19 +88,19 @@
           "wearing",
           "position"
         ],
-        "explain": "한 여자가 종이컵을 건네고 있다. 카운터는 비어 있고 외투는 이미 걸려 있으며 노트북은 덮여 있어 타이핑하지 않는다.",
+        "explain": "(C) ‘reaching toward a cup’는 컵을 향해 손을 뻗고 있다는 뜻이다. 두 여자의 손은 둘 사이 탁자에 놓인 큰 컵 쪽을 향해 있다. (A)는 별도로 주문을 받는 직원이 없다, (B)는 두 사람이 외투를 손에 들지 않았다, (D)는 탁자 위에 노트북이 없다.",
         "id": "m-p1-60-03",
         "test": 60,
-        "image": "images/mock/m1-60-3.webp"
+        "image": "images/mock/m1-60-3-v2.webp"
       },
       {
         "difficulty": 3,
         "photoType": "group",
         "place": "outdoor-work",
-        "alt": "공원 산책로 옆에서 작업원 두 명이 작은 야외 테이블을 조립하고 있다. 왼쪽 남자가 테이블 다리 하나를 잡아 세우고, 오른쪽 남자가 손나사로 그 다리를 상판에 고정하고 있다. 바닥에는 여분의 볼트 몇 개와 드라이버가 놓여 있고, 안전모 두 개는 옆에 내려놓아 쓰지 않았다. 트럭은 보이지 않는다.",
+        "alt": "두 사람이 탁자 뒤에 서 있고 앞의 큰 작업대 위에 다리를 위로 향하게 놓은 작은 탁자가 있다.",
         "choices": [
           "They're carrying the table to a truck.",
-          "They're fastening the legs of a table.",
+          "Two people are standing at a table with its legs facing up.",
           "They're putting on hard hats.",
           "They're digging post holes."
         ],
@@ -108,7 +108,7 @@
         "ko": {
           "choices": [
             "두 사람이 테이블을 트럭으로 옮기고 있다.",
-            "두 사람이 테이블 다리를 고정하고 있다.",
+            "두 사람이 다리를 위로 향하게 놓은 탁자 앞에 서 있다.",
             "두 사람이 안전모를 쓰는 중이다.",
             "두 사람이 기둥 구멍을 파고 있다."
           ]
@@ -118,16 +118,16 @@
           "wearing",
           "association"
         ],
-        "explain": "두 작업원이 테이블 다리를 상판에 고정하고 있다. 트럭은 없고 안전모는 바닥에 놓여 있어 쓰는 중이 아니며 구멍을 파는 도구도 없다.",
+        "explain": "(B) ‘with its legs facing up’는 다리가 위쪽을 향한 상태다. 작업대에 닿은 것은 작은 탁자의 상판이며 다리는 위로 뻗어 있다. (A)는 두 사람이 탁자를 들어 트럭으로 옮기고 있지 않다, (C)는 안전모를 착용하고 있지 않다, (D)는 땅을 파는 도구나 구멍이 없다.",
         "id": "m-p1-60-04",
         "test": 60,
-        "image": "images/mock/m1-60-4.webp"
+        "image": "images/mock/m1-60-4-v2.webp"
       },
       {
         "difficulty": 1,
         "photoType": "object",
         "place": "home",
-        "alt": "주방 벽의 금속 걸이에 프라이팬 두 개가 손잡이를 위로 향해 나란히 걸려 있다. 팬 옆에는 뚜껑 하나가 걸려 있고, 아래 조리대에는 나무 도마가 놓여 있다. 싱크대는 비어 있고 사람은 보이지 않는다.",
+        "alt": "조리대 위쪽 벽의 가로 걸이에 프라이팬 두 개가 나란히 걸려 있다.",
         "choices": [
           "The pans are lying on the counter.",
           "Two pans are hanging on the wall rack.",
@@ -148,16 +148,16 @@
           "being",
           "position"
         ],
-        "explain": "프라이팬 두 개가 벽 걸이에 걸려 있다. 조리대에는 도마만 있고 싱크대는 비어 있으며 걸린 뚜껑은 하나뿐이다.",
+        "explain": "(B) ‘hanging on the wall rack’는 벽에 붙은 걸이에 걸려 있다는 뜻이다. 손잡이가 올라간 프라이팬 두 개가 가로 걸이 아래에 매달려 있다. (A)는 팬은 조리대 위에 놓여 있지 않다, (C)는 팬을 씻는 사람이 없다, (D)는 걸이에 달린 것은 뚜껑이 아니라 팬 두 개다.",
         "id": "m-p1-60-05",
         "test": 60,
-        "image": "images/mock/m1-60-5.webp"
+        "image": "images/mock/m1-60-5-v2.webp"
       },
       {
         "difficulty": 2,
         "photoType": "object",
         "place": "office",
-        "alt": "사무실 벽의 둥근 시계 아래에 서류 보관함 두 개가 포개어 놓여 있다. 위쪽 보관함의 뚜껑은 닫혀 있고 아래쪽 보관함의 뚜껑만 열려 내부가 비어 있다. 보관함 옆에는 빈 서류철이 서 있고, 시계는 벽에 단단히 고정되어 있다.",
+        "alt": "선반 앞쪽으로 돌출된 수납함 두 개가 위아래로 놓여 있고 두 함의 윗부분이 열려 있다.",
         "choices": [
           "The lower file box has been left open.",
           "Both file boxes are closed.",
@@ -178,10 +178,10 @@
           "being",
           "being"
         ],
-        "explain": "아래쪽 서류함만 뚜껑이 열려 있다. 위쪽은 닫혀 있고 시계는 이미 고정되어 있으며 사람이 없어 서류를 정리하는 중이 아니다.",
+        "explain": "(A) ‘has been left open’은 열린 채로 있다는 뜻이다. 아래쪽 수납함의 윗부분이 열려 안쪽이 보이며 위쪽 함도 열려 있어 (B)는 틀리다. 벽에 (C)의 시계를 달거나 (D)처럼 함에 서류를 넣는 사람은 없다.",
         "id": "m-p1-60-06",
         "test": 60,
-        "image": "images/mock/m1-60-6.webp"
+        "image": "images/mock/m1-60-6-v2.webp"
       }
     ],
     "2": [

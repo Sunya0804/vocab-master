@@ -9,8 +9,8 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "store",
-        "image": "images/mock/m1-38-1.webp",
-        "alt": "상점 계산대 뒤에 앞치마를 두른 여자 직원 한 명이 서서 두 손으로 작은 상자를 포장지로 감싸고 있다. 한쪽 손은 접힌 모서리를 누르고 있고, 다른 손에는 리본이 걸려 있다. 계산대 위에는 같은 크기의 빈 상자 두 개와 가위가 놓여 있고, 옆에 테이프 디스펜서가 있다. 계산대 앞에는 손님이 없다.",
+        "image": "images/mock/m1-38-1-v2.webp",
+        "alt": "여자가 탁자 위 상자 양쪽에 손을 대고 윗면에 펼친 얇은 포장지를 정리하고 있다. 오른쪽에 가느다란 도구가 놓여 있다.",
         "choices": [
           "She's opening a package from a customer.",
           "She's cutting paper with scissors.",
@@ -31,7 +31,7 @@
           "action",
           "wearing"
         ],
-        "explain": "여자가 두 손으로 상자를 포장지에 싸고 있다. 가위는 계산대 위에 놓여 있을 뿐 쓰고 있지 않고, 종이 모자나 소포는 사진에 없다."
+        "explain": "(D) 'wrapping a box with paper'는 종이로 상자를 감싸는 동작이다. 여자의 양손이 포장지가 펼쳐진 상자 양쪽에 있다. (A)는 손님에게서 소포를 받아 여는 장면이 없다, (B)는 가위로 종이를 자르고 있지 않다, (C)는 여자의 머리에 종이로 접은 모자가 없다."
       },
       {
         "id": "m-p1-38-02",
@@ -39,11 +39,11 @@
         "difficulty": 3,
         "photoType": "single",
         "place": "home",
-        "image": "images/mock/m1-38-2.webp",
-        "alt": "식탁에 앉은 여자 한 명이 오른손으로 계산기를 두드리고 있고, 왼손은 펼친 고지서 더미의 한 장을 짚고 있다. 식탁 위에는 봉투 여러 개가 가지런히 쌓여 있고, 옆에 볼펜과 커피 잔이 놓여 있다. 여자는 안경을 쓴 채이며 소매를 걷어 올렸다. 맞은편 의자는 비어 있다.",
+        "image": "images/mock/m1-38-2-v2.webp",
+        "alt": "여자가 탁자 뒤에 서서 종이 한 장을 탁자 위로 들고 있다.",
         "choices": [
           "She's writing a letter by hand.",
-          "She's reviewing some bills at the dining table.",
+          "A woman is holding a sheet of paper over a table.",
           "She's paying for groceries at a store.",
           "A stack of envelopes is being sealed."
         ],
@@ -51,7 +51,7 @@
         "ko": {
           "choices": [
             "여자가 손으로 편지를 쓰고 있다.",
-            "여자가 식탁에서 고지서들을 살펴보고 있다.",
+            "여자가 탁자 위에서 종이 한 장을 들고 있다.",
             "여자가 가게에서 식료품 값을 치르고 있다.",
             "봉투 더미가 봉해지고 있다."
           ]
@@ -61,7 +61,7 @@
           "association",
           "being"
         ],
-        "explain": "여자가 식탁에서 고지서를 짚은 채 계산기를 두드리고 있다. 편지를 쓰는 모습이 아니고, 가게가 아니며 봉투는 쌓여 있을 뿐 봉하는 동작은 없다."
+        "explain": "(B) 'holding a sheet of paper'는 종이 한 장을 손으로 들고 있다는 뜻이다. 여자는 손으로 탁자보다 위에서 한 장을 세워 잡고 있다. (A)는 손에 펜을 들어 편지를 쓰지 않는다, (C)는 물건 값을 받는 계산대가 없다, (D)는 접착제를 발라 봉하는 봉투 더미가 없다."
       },
       {
         "id": "m-p1-38-03",
@@ -69,10 +69,10 @@
         "difficulty": 3,
         "photoType": "group",
         "place": "office",
-        "image": "images/mock/m1-38-3.webp",
-        "alt": "회의실 탁자 위에 긴 도면 한 장이 펼쳐지고 있고, 여자 한 명이 한쪽 끝을 두 손으로 잡아 당기고 있으며 남자 한 명이 반대쪽 끝을 눌러 고정하고 있다. 도면에는 선과 구획만 있고 글자는 없다. 탁자 옆 바닥에는 말린 도면 두 개가 세워져 있고, 의자 세 개는 비어 있다. 두 사람은 서 있다.",
+        "image": "images/mock/m1-38-3-v2.webp",
+        "alt": "두 사람이 탁자 뒤에 서서 펼쳐진 큰 도면의 양쪽에 손을 내밀고 있다.",
         "choices": [
-          "Two people are spreading out a floor plan.",
+          "A floor plan is spread out on the table between two people.",
           "They're folding up a large document.",
           "They're hanging a picture on the wall.",
           "The rolled plans are lying on the floor."
@@ -80,7 +80,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "두 사람이 도면을 펼치고 있다.",
+            "두 사람 사이의 탁자 위에 평면도가 펼쳐져 있다.",
             "두 사람이 큰 문서를 접고 있다.",
             "두 사람이 벽에 그림을 걸고 있다.",
             "말린 도면들이 바닥에 눕혀져 있다."
@@ -91,7 +91,7 @@
           "association",
           "position"
         ],
-        "explain": "두 사람이 탁자 위에서 도면을 양쪽에서 잡아 펼치고 있다. 접는 동작이 아니고, 말린 도면은 바닥에 세워져 있으며 벽에 거는 그림은 없다."
+        "explain": "(A) 'a floor plan is spread out'는 평면도가 펼쳐져 있다는 뜻이다. 방의 구획선이 그려진 큰 종이가 작업대 위에 넓게 놓여 있다. (B)는 큰 종이를 접지 않았다, (C)는 액자는 벽에 걸려 있지 않다, (D)는 도면이 바닥이 아니라 탁자 위에 있다."
       },
       {
         "id": "m-p1-38-04",
@@ -99,12 +99,12 @@
         "difficulty": 1,
         "photoType": "group",
         "place": "store",
-        "image": "images/mock/m1-38-4.webp",
-        "alt": "신발 매장 벽면 진열대 앞에 직원 두 명이 서 있다. 여자 직원이 오른손으로 운동화 한 짝을 들어 벽의 빈 칸에 올려놓고 있고, 남자 직원은 아래 칸에서 다른 신발 한 짝의 위치를 손으로 고르고 있다. 진열대에는 신발이 한 짝씩 가지런히 놓여 있고, 바닥에는 빈 상자 하나가 있다. 손님은 없다.",
+        "image": "images/mock/m1-38-4-v2.webp",
+        "alt": "두 사람이 각각 물건이 놓인 진열대의 왼쪽과 오른쪽에 서 있다.",
         "choices": [
           "Some customers are trying on shoes.",
           "Some shoes are being put into boxes.",
-          "The employees are arranging shoes on a display.",
+          "Two people are standing on either side of a display shelf.",
           "The man is tying his shoelaces."
         ],
         "answer": 2,
@@ -112,7 +112,7 @@
           "choices": [
             "손님 몇 명이 신발을 신어 보고 있다.",
             "신발 몇 켤레가 상자에 담기고 있다.",
-            "직원들이 진열대에 신발을 정리하고 있다.",
+            "두 사람이 진열대 양옆에 서 있다.",
             "남자가 신발 끈을 묶고 있다."
           ]
         },
@@ -121,7 +121,7 @@
           "being",
           "action"
         ],
-        "explain": "직원 두 명이 벽면 진열대의 신발을 한 짝씩 올려놓고 있다. 손님은 없고, 신발은 상자가 아니라 진열대에 놓이며 남자는 끈을 묶지 않는다."
+        "explain": "(C) 'on either side of a display shelf'는 진열대의 서로 반대쪽에 있다는 뜻이다. 물건이 올려진 선반 양옆에 한 사람씩 있다. (A)는 신발을 신어 보는 사람이 없다, (B)는 신발을 넣는 상자가 없다, (D)는 남자는 발을 향해 몸을 숙이지 않고 서 있다."
       },
       {
         "id": "m-p1-38-05",
@@ -129,19 +129,19 @@
         "difficulty": 2,
         "photoType": "object",
         "place": "home",
-        "image": "images/mock/m1-38-5.webp",
-        "alt": "집 서재 책상 위에 두꺼운 책 두 권이 펼쳐진 채 겹쳐 놓여 있고, 그 옆에 검은 테의 안경과 볼펜, 식은 커피가 담긴 머그잔이 있다. 책상 스탠드 조명은 켜져 있어 펼친 책 위를 비추고 있고, 책장에는 같은 책들이 가지런히 꽂혀 있다. 책상 앞 의자는 비어 있다. 사람은 없다.",
+        "image": "images/mock/m1-38-5-v2.webp",
+        "alt": "탁자 위에 펼친 책 한 권과 스탠드 조명이 나란히 놓여 있다.",
         "choices": [
-          "The desk lamp has been turned off.",
-          "A lamp is lighting an open book on a desk.",
+          "The lamp has been placed on a shelf.",
+          "An open book is lying next to a lamp.",
           "Some books are being put back on a shelf.",
           "A cup has been knocked over on the desk."
         ],
         "answer": 1,
         "ko": {
           "choices": [
-            "책상 스탠드가 꺼져 있다.",
-            "스탠드가 책상 위 펼친 책을 비추고 있다.",
+            "조명이 선반 위에 놓여 있다.",
+            "펼친 책 한 권이 조명 옆에 놓여 있다.",
             "책 몇 권이 책장에 다시 꽂히고 있다.",
             "책상 위 컵이 넘어져 있다."
           ]
@@ -151,7 +151,7 @@
           "being",
           "position"
         ],
-        "explain": "켜진 스탠드가 책상 위 펼친 책을 비추고 있다. 사람이 없어 책을 꽂는 동작은 없고, 컵은 바로 서 있으며 스탠드는 켜져 있다."
+        "explain": "(B) 'next to a lamp'는 조명 옆이라는 뜻이다. 열린 책의 두 쪽이 보이고 오른쪽에 조명이 서 있다. (A)는 조명은 선반이 아니라 책과 같은 상판에 놓였다, (C)는 책을 선반으로 옮기는 사람이 없다, (D)는 책 옆에 쓰러진 컵이 없다."
       },
       {
         "id": "m-p1-38-06",
@@ -159,8 +159,8 @@
         "difficulty": 1,
         "photoType": "object",
         "place": "street",
-        "image": "images/mock/m1-38-6.webp",
-        "alt": "보도에 세워진 버스 정류장 쉼터 안에 금속 벤치 하나가 비어 있고, 벤치 위에는 아무것도 없다. 쉼터 옆면의 시간표 판은 비어 있어 글자가 없고, 기둥에는 노선도가 걸려 있지 않다. 바닥에는 쓰레기통 하나가 서 있고, 그 옆에 낙엽이 조금 쌓여 있다. 지나가는 사람은 없다.",
+        "image": "images/mock/m1-38-6-v2.webp",
+        "alt": "지붕을 받치는 네 기둥 사이에 빈 벤치가 있고 오른쪽에 화살표를 표시한 작은 표지판이 서 있다.",
         "choices": [
           "A bench is occupied by waiting passengers.",
           "Some travelers are getting on a bus.",
@@ -181,7 +181,7 @@
           "absent",
           "position"
         ],
-        "explain": "정류장 쉼터 안 벤치가 비어 있고 시간표 판에도 아무것도 붙어 있지 않다. 사람과 버스는 사진에 없다."
+        "explain": "(D) 'a bus shelter stands empty'는 버스 정류장의 쉼터 안이 비어 있다는 뜻이다. 지붕 아래 벤치에 아무도 앉아 있지 않다. (A)는 벤치에 기다리는 승객이 없다, (B)는 버스에 타는 모습이 없다, (C)는 표지판은 화살표만 보이며 시간표가 없다."
       }
     ],
     "2": [
