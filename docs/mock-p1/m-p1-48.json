@@ -1,0 +1,182 @@
+[
+  {
+    "id": "m-p1-48-01",
+    "test": 48,
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "street",
+    "image": "images/mock/m1-48-1-v2.webp",
+    "alt": "남자가 긴 빗자루를 잡고 발 앞 바닥의 낙엽 더미 쪽에 빗자루 솔을 대고 있다.",
+    "choices": [
+      "He's sweeping leaves into a pile.",
+      "He's raking soil in a garden.",
+      "He's emptying a bag into a bin.",
+      "Some leaves are being burned in a barrel."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "남자가 낙엽을 한데 쓸어 모으고 있다.",
+        "남자가 정원의 흙을 갈퀴로 긁고 있다.",
+        "남자가 봉투를 비워 쓰레기통에 붓고 있다.",
+        "낙엽 몇 개가 통 안에서 타고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "absent"
+    ],
+    "explain": "(A) ‘sweeping leaves into a pile’는 낙엽을 한곳으로 쓸어 모은다는 뜻이다. 바닥에 모인 낙엽 가장자리에 넓은 빗자루 솔이 닿아 있다. (B)는 남자의 도구는 갈퀴가 아니라 빗자루다, (C)는 통에 부을 봉투를 들고 있지 않다, (D)는 낙엽은 통에 들어 있지 않고 불도 보이지 않는다."
+  },
+  {
+    "id": "m-p1-48-02",
+    "test": 48,
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "outdoor-work",
+    "image": "images/mock/m1-48-2-v2.webp",
+    "alt": "여자가 기울인 작은 물뿌리개의 주둥이에서 물줄기가 나와 나무 탁자 위 화분을 향한다.",
+    "choices": [
+      "She's picking vegetables into a crate.",
+      "She's pouring water onto a potted plant.",
+      "She's connecting a hose to a faucet.",
+      "The hose has been coiled on the ground."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "여자가 상자에 채소를 따 담고 있다.",
+        "여자가 화분의 식물에 물을 주고 있다.",
+        "여자가 호스를 수도꼭지에 연결하고 있다.",
+        "호스가 바닥에 둥글게 감겨 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "position"
+    ],
+    "explain": "(B) ‘pouring water onto a potted plant’는 화분의 식물 쪽으로 물을 붓는 동작이다. 주둥이에서 나온 물줄기가 화분 안을 향한다. (A)는 채소를 담는 상자가 없다, (C)는 여자의 손에 호스가 없다, (D)는 바닥에 감아 둔 호스도 없다."
+  },
+  {
+    "id": "m-p1-48-03",
+    "test": 48,
+    "difficulty": 3,
+    "photoType": "single",
+    "place": "store",
+    "image": "images/mock/m1-48-3-v2.webp",
+    "alt": "남자가 작업대에 고정된 라켓 위에서 가는 줄을 잡아 라켓 테두리 쪽으로 가져가고 있다.",
+    "choices": [
+      "He's choosing a racket from a display.",
+      "He's replacing the grip on a racket.",
+      "A racket has been hung on the wall for sale.",
+      "He's threading new strings into a racket."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "남자가 진열대에서 라켓을 고르고 있다.",
+        "남자가 라켓의 그립을 교체하고 있다.",
+        "라켓 한 개가 판매용으로 벽에 걸려 있다.",
+        "남자가 라켓에 새 줄을 매고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "association",
+      "position"
+    ],
+    "explain": "(D) ‘threading new strings into a racket’는 라켓의 구멍에 새 줄을 꿰는 동작이다. 남자가 잡은 가는 줄이 고정된 라켓 테두리로 이어진다. (A)는 라켓을 진열대에서 고르고 있지 않다, (B)는 남자의 손은 라켓의 손잡이에 닿아 있지 않다, (C)는 라켓은 벽에 매달리지 않고 작업대 위에 있다."
+  },
+  {
+    "id": "m-p1-48-04",
+    "test": 48,
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "office",
+    "image": "images/mock/m1-48-4-v2.webp",
+    "alt": "두 사람이 탁자 위 열린 빈 상자의 서로 다른 쪽에 손을 대고 있다. 탁자 왼쪽에는 접혀 납작한 상자들이 놓여 있다.",
+    "choices": [
+      "They're unloading boxes from a delivery truck.",
+      "Some boxes are being taped shut.",
+      "Two workers are holding the sides of an open box.",
+      "All of the boxes have been filled with papers."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "두 사람이 배달 트럭에서 상자를 내리고 있다.",
+        "상자 몇 개가 테이프로 봉해지고 있다.",
+        "두 작업자가 열린 상자의 양쪽 면을 잡고 있다.",
+        "모든 상자에 서류가 가득 들어 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "being",
+      "position"
+    ],
+    "explain": "(C) ‘holding the sides of an open box’는 열린 상자의 양쪽 면을 잡고 있다는 뜻이다. 두 사람 손이 열린 상자의 서로 다른 쪽에 있다. (A)는 상자를 트럭에서 내리는 모습이 없다, (B)는 상자는 테이프로 닫힌 채가 아니다, (D)는 열린 상자 안에 종이가 차 있지 않다."
+  },
+  {
+    "id": "m-p1-48-05",
+    "test": 48,
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "outdoor-work",
+    "image": "images/mock/m1-48-5-v2.webp",
+    "alt": "잔디 위 직사각형 골대에 그물이 펼쳐져 있고 그 양쪽에 한 사람씩 서 있다. 아래쪽에는 감아 놓은 줄이 있다.",
+    "choices": [
+      "Two people are standing on either side of a goal net.",
+      "A goalpost has been taken apart on the field.",
+      "They're rolling up a net on the ground.",
+      "A ball is being kicked across the field."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "두 사람이 골대 그물 양옆에 서 있다.",
+        "골대가 운동장에서 분해되어 있다.",
+        "두 사람이 바닥에서 네트를 말고 있다.",
+        "공이 운동장을 가로질러 차이고 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "action",
+      "absent"
+    ],
+    "explain": "(A) ‘on either side of a goal net’는 골대 그물의 양쪽에 있다는 뜻이다. 격자 그물의 왼쪽과 오른쪽에 한 사람씩 서 있다. (B)는 골대 프레임은 해체되지 않았다, (C)는 그물은 바닥에 말려 있지 않다, (D)는 발로 공을 차는 사람이 없다."
+  },
+  {
+    "id": "m-p1-48-06",
+    "test": 48,
+    "difficulty": 1,
+    "photoType": "object",
+    "place": "warehouse",
+    "image": "images/mock/m1-48-6-v2.webp",
+    "alt": "금속 난간 앞에 자전거 여러 대가 같은 방향을 향해 나란히 세워져 있다.",
+    "choices": [
+      "A bicycle is being repaired on a stand.",
+      "Several bicycles are lined up near a rail.",
+      "The bicycles have been laid flat on the floor.",
+      "Some helmets are being handed out."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "자전거 한 대가 받침대 위에서 수리되고 있다.",
+        "자전거 여러 대가 난간 가까이에 나란히 세워져 있다.",
+        "자전거들이 바닥에 눕혀져 있다.",
+        "헬멧 몇 개가 나눠지고 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "absent"
+    ],
+    "explain": "(B) ‘lined up near a rail’는 난간 근처에 줄지어 있다는 뜻이다. 자전거 세 대가 난간 앞에서 바퀴를 바닥에 대고 서 있다. (A)는 자전거를 들어 수리하는 사람이 없다, (C)는 자전거는 바닥에 옆으로 눕혀져 있지 않다, (D)는 헬멧을 건네는 사람이 없다."
+  }
+]
