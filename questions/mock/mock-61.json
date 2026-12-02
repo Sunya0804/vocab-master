@@ -37,10 +37,10 @@
         "difficulty": 2,
         "photoType": "group",
         "place": "office",
-        "alt": "바퀴 달린 카트 위에 접힌 수건이 쌓여 있다. 카트 옆 여자 한 명이 수건 더미에 한 손을 얹고 있다.",
+        "alt": "카트 위쪽 선반에 밝은색 네모난 물건이 포개져 있다. 카트 옆 여자가 맨 위 물건에 한 손을 얹고 있다.",
         "choices": [
           "A housekeeper is vacuuming the carpet.",
-          "A stack of folded towels is resting on a cart.",
+          "Several light-colored items are stacked on the upper shelf of a cart.",
           "Both housekeepers are making a bed.",
           "The cart is being pushed into a room."
         ],
@@ -48,7 +48,7 @@
         "ko": {
           "choices": [
             "하우스키퍼가 카펫에 청소기를 돌리고 있다.",
-            "접힌 수건 더미가 카트 위에 놓여 있다.",
+            "카트 위쪽 선반에 밝은색 물건 여러 개가 포개져 있다.",
             "두 하우스키퍼가 모두 침대를 정리하고 있다.",
             "카트가 객실 안으로 밀려 들어가고 있다."
           ]
@@ -58,7 +58,7 @@
           "absent",
           "being"
         ],
-        "explain": "(B) ‘a stack of folded towels’는 접어서 쌓아 놓은 수건 더미다. 더미는 카트의 위쪽 선반 위에 놓여 있다. (A)는 여자는 청소기를 잡고 있지 않다, (C)는 침대를 정리하는 두 사람은 없다, (D)는 카트는 바퀴를 바닥에 댄 채 서 있다.",
+        "explain": "(B)의 “stacked on the upper shelf”는 위쪽 선반에 포개져 있다는 뜻이다. 여자가 바퀴 달린 카트 위의 밝은색 더미에 손을 얹고 있다. (A)의 청소기나 (C)의 침대가 보이지 않고, (D)처럼 카트를 밀어 넣는 출입구도 없다.",
         "id": "m-p1-61-02",
         "test": 61,
         "image": "images/mock/m1-61-2-v2.webp"
@@ -127,10 +127,10 @@
         "difficulty": 1,
         "photoType": "object",
         "place": "warehouse",
-        "alt": "탁자 위에 접힌 수건 세 장이 쌓여 있고 오른쪽에 접힌 수건 한 장이 따로 놓여 있다.",
+        "alt": "작업대 왼쪽에 밝은색 네모난 물건 세 개가 포개져 있고, 오른쪽에는 한 개가 따로 놓여 있다.",
         "choices": [
           "The dryer door is closed.",
-          "A stack of folded towels is on the counter.",
+          "Three light-colored items are stacked on the counter.",
           "The towels are being put into the dryer.",
           "Uniforms are hanging on the wall."
         ],
@@ -138,7 +138,7 @@
         "ko": {
           "choices": [
             "건조기 문이 닫혀 있다.",
-            "접힌 수건 더미가 작업대 위에 있다.",
+            "밝은색 물건 세 개가 작업대 위에 포개져 있다.",
             "수건들이 건조기에 넣어지고 있다.",
             "유니폼들이 벽에 걸려 있다."
           ]
@@ -148,7 +148,7 @@
           "being",
           "absent"
         ],
-        "explain": "(B) ‘a stack of folded towels’는 접힌 수건 더미다. 접힌 세 장이 쌓여 있는 더미와 따로 놓인 한 장이 보인다. (A)는 건조기가 보이지 않는다, (C)는 수건을 집어 넣는 사람이 없다, (D)는 벽에 걸린 유니폼이 없다.",
+        "explain": "(B)의 “stacked on the counter”는 작업대 위에 포개져 있다는 뜻이다. 왼쪽에는 밝은색 물건 세 개가 포개져 있다. (A)의 건조기와 (D)의 벽에 걸린 유니폼은 없고, (C)처럼 건조기 안에 무언가를 넣는 사람도 없다.",
         "id": "m-p1-61-05",
         "test": 61,
         "image": "images/mock/m1-61-5-v2.webp"
@@ -294,7 +294,7 @@
         "difficulty": 2,
         "q": "Can I keep my room until two tomorrow?",
         "choices": [
-          "Checkout is usually at noon.",
+          "I can print you a copy of your bill.",
           "The room faces the courtyard.",
           "I'll ask housekeeping and call you back."
         ],
@@ -302,7 +302,7 @@
         "ko": {
           "q": "내일 두 시까지 객실을 쓸 수 있을까요?",
           "choices": [
-            "체크아웃은 보통 정오예요.",
+            "계산서 사본을 인쇄해 드릴 수 있어요.",
             "객실은 안뜰 쪽을 향하고 있어요.",
             "하우스키핑에 확인하고 다시 전화드릴게요."
           ]
@@ -311,7 +311,7 @@
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "“I’ll ask housekeeping and call you back”(객실 담당에 물어본 후 다시 전화하겠다)라는 (C)가 늦은 퇴실 요청에 대한 조치다. (A)의 정오는 통상 시간이고 (B)는 방의 방향을 말한다. call back은 다시 연락하다이다.",
+        "explain": "“I’ll ask housekeeping and call you back”(객실 담당에 물어본 후 다시 전화하겠다)라는 (C)가 늦은 퇴실 요청에 대한 조치다. (A)는 계산서 사본에 관한 제안이고 (B)는 방의 방향을 말한다. call back은 다시 연락하다이다.",
         "test": 61,
         "id": "m-p2-61-05"
       },
@@ -1120,7 +1120,7 @@
           },
           {
             "s": "W",
-            "t": "I'll ask the driver to stop for one. Thank you."
+            "t": "I'll ask the driver for a receipt. Thank you."
           }
         ],
         "scriptKo": [
@@ -1130,7 +1130,7 @@
           "그럼 택시를 타세요. 요금은 25달러까지 저희가 부담할게요.",
           "청구하려면 영수증이 필요한가요?",
           "네, 돌아오실 때 데스크로 가져오시거나 다시 오지 않으시면 사진을 이메일로 보내 주세요.",
-          "기사님께 영수증을 받으려고 잠깐 세워 달라고 할게요. 감사해요."
+          "택시 기사님께 영수증을 달라고 할게요. 감사합니다."
         ],
         "graphic": null,
         "questions": [
@@ -1186,7 +1186,7 @@
             "type": "next",
             "q": "What will the woman ask the taxi driver to do?",
             "choices": [
-              "Stop so she can get a receipt",
+              "Give her a receipt",
               "Drive to the bus depot",
               "Wait at the airport",
               "Call the front desk"
@@ -1195,13 +1195,13 @@
             "ko": {
               "q": "여자는 택시 기사에게 무엇을 부탁할 것인가?",
               "choices": [
-                "영수증을 받으려고 잠깐 세워 달라고 한다",
+                "영수증을 달라고 한다",
                 "버스 차고로 가 달라고 한다",
                 "공항에서 기다려 달라고 한다",
                 "프런트에 전화해 달라고 한다"
               ]
             },
-            "explain": "영수증이 필요하다는 답을 듣고 “I’ll ask the driver to stop for one”(영수증을 받도록 기사에게 정차를 부탁하겠다)라고 해 (A)다. (B)의 차고 대신 공항으로 가며, (C)의 대기나 (D)의 호텔 연락을 기사에게 부탁하지 않는다. claim은 비용을 돌려 달라고 청구하다이다.",
+            "explain": "영수증이 필요하다는 답을 듣고 “I’ll ask the driver for a receipt”(기사에게 영수증을 달라고 하겠다)라고 해 (A)다. (B)의 차고 대신 공항으로 가며, (C)의 대기나 (D)의 호텔 연락을 기사에게 부탁하지 않는다. claim은 비용을 돌려 달라고 청구하다이다.",
             "choiceOrder": [
               1,
               0,
@@ -1998,7 +1998,7 @@
           },
           {
             "s": "W",
-            "t": "The sensor tray records each item lifted, so it may have counted something you moved and put back."
+            "t": "The tray's sensor may have counted the same soda twice while you moved it aside and put it back."
           },
           {
             "s": "M",
@@ -2023,7 +2023,7 @@
         ],
         "scriptKo": [
           "계산서에 탄산음료 두 병이 있는데 저는 미니바에서 물 한 병만 꺼냈어요.",
-          "센서 트레이가 들어 올린 물건을 기록해서, 옮겼다가 다시 넣은 것을 세었을 수 있어요.",
+          "음료를 옆으로 옮겼다가 제자리에 놓는 동안 트레이의 센서가 같은 병을 두 번 기록했을 수 있어요.",
           "물을 꺼내려고 탄산음료를 옮기긴 했어요. 열지는 않았어요.",
           "그러면 설명이 되네요. 하우스키핑이 병 봉인과 트레이 수량을 확인할 수 있어요.",
           "얼마나 걸리나요? 택시가 기다리고 있어요.",
@@ -2055,24 +2055,24 @@
           },
           {
             "type": "reason",
-            "q": "What does the clerk suggest may have triggered a soda charge?",
+            "q": "What does the clerk suggest may have caused the two soda charges?",
             "choices": [
               "The guest opened them.",
               "Housekeeping made an error.",
               "The minibar was restocked late.",
-              "The sensor may have registered a bottle that was moved and put back."
+              "The sensor may have counted the same soda twice."
             ],
             "answer": 3,
             "ko": {
-              "q": "직원은 탄산음료 요금이 청구된 원인으로 어떤 가능성을 제시하는가?",
+              "q": "직원은 탄산음료 두 병의 요금이 청구된 원인으로 어떤 가능성을 제시하는가?",
               "choices": [
                 "손님이 병을 열었다.",
                 "하우스키핑이 실수했다.",
                 "미니바 재고가 늦게 채워졌다.",
-                "센서가 옮겼다가 다시 놓은 병을 기록했을 수 있다."
+                "센서가 같은 탄산음료를 두 번 기록했을 수 있다."
               ]
             },
-            "explain": "“it may have counted something you moved and put back”(옮겼다가 도로 놓은 물건을 센서가 셌을 수 있다)라 (D)다. (A) 손님은 병을 열지 않았고, (B) 객실 관리팀은 이제 봉인을 확인하며, (C) 채워 넣은 시간이 문제가 아니다. put back은 원래 자리에 돌려놓다라는 뜻이다.",
+            "explain": "센서가 “may have counted the same soda twice”(같은 음료를 두 번 기록했을 수 있다)고 하므로 (D)다. (A)와 달리 손님은 병을 열지 않았다. (B)의 객실 관리팀은 봉인을 확인할 예정이고, (C)의 재입고 시각은 언급하지 않는다. put back은 제자리에 돌려놓다이다.",
             "choiceOrder": [
               0,
               3,
@@ -4264,13 +4264,13 @@
         "paragraphs": [
           "Thank you for choosing the Dunmere Grand Hotel for your sales conference. We have {1} a group rate of $145 per night for the eight rooms you requested.",
           "The rate includes breakfast and parking. Please send us the final list of guests by May 5 so we can prepare the name badges. Your group arrives on May 12. By then, the welcome packets {2}.",
-          "The group rate applies only to reservations made before April 28. {3}, rooms not claimed by the group will return to general inventory.",
+          "The group rate applies only to reservations made on or before April 28. {3}, rooms not claimed by the group will return to general inventory.",
           "Our meeting rooms on the second floor are available for your presentations. {4} We look forward to welcoming your team."
         ],
         "paragraphsKo": [
           "5월 영업 콘퍼런스 장소로 던미어 그랜드 호텔을 선택해 주셔서 감사합니다. 요청하신 객실 여덟 개에 대해 1박 145달러의 단체 요금을 {1}.",
           "요금에는 조식과 주차가 포함됩니다. 이름 명찰을 준비할 수 있도록 5월 5일까지 최종 투숙객 명단을 보내 주십시오. 일행은 5월 12일에 도착합니다. 그때까지 환영 패킷은 {2}.",
-          "단체 요금은 4월 28일 이전에 예약한 건에만 적용됩니다. {3} 그날까지 확정되지 않은 객실은 일반 판매 재고로 돌아갑니다.",
+          "단체 요금은 4월 28일까지 예약한 건에만 적용됩니다. {3} 그날까지 확정되지 않은 객실은 일반 판매 재고로 돌아갑니다.",
           "2층 회의실은 발표에 사용하실 수 있습니다. {4} 일행을 맞이할 수 있기를 기대합니다."
         ],
         "questions": [
@@ -4278,20 +4278,20 @@
             "blank": 1,
             "type": "vocab",
             "choices": [
-              "estimated",
-              "published",
+              "estimation",
+              "refunded",
               "negotiated",
               "standard"
             ],
             "ko": {
               "choices": [
-                "추정한",
-                "공표한",
-                "협상한",
+                "추정함",
+                "환불했습니다",
+                "협의를 통해 확정했습니다",
                 "표준의"
               ]
             },
-            "explain": "요청한 객실 여덟 개에 1박 145달러를 적용하기로 정했으므로 (C) negotiated가 들어간다. (A) estimated는 가늠한 금액, (B) published는 공개한 요금이라 단체에 맞춰 정한 맥락과 다르고, (D) standard는 have 뒤 과거분사가 아니다. nightly rate는 1박 요금이다.",
+            "explain": "요청한 객실 여덟 개의 단체 숙박 요금을 합의했으므로 (C)의 negotiated가 맞다. (A)의 estimation은 명사, (B)의 refunded는 이미 받은 돈을 돌려주는 일이다. (D)는 형용사라 have 뒤의 과거분사 자리에 맞지 않는다. negotiate a rate는 요금을 협의하다이다.",
             "answer": 2
           },
           {
@@ -4503,10 +4503,10 @@
             ],
             "ko": {
               "choices": [
-                "찢은",
-                "줄인",
-                "접은",
-                "다린"
+                "찢었다",
+                "줄였다",
+                "접었다",
+                "다렸다"
               ]
             },
             "explain": "수건을 다시 쓰는 정책으로 세탁에 보내는 양이 줄었으므로 (B) cut이 맞다. (A) torn은 직물을 찢다, (C) folded는 개다, (D) pressed는 다리거나 누르다라는 뜻이라 amount의 감소를 표현하지 못한다. linen은 여기서 시트나 수건 같은 리넨류다.",
@@ -5834,7 +5834,7 @@
             "body": [
               "The Sablewood Hotel occupies a quiet side street ten minutes on foot from Central Station. Our forty-eight rooms look onto a walled garden or the old courtyards of the printing district. Guests have access to a restaurant, a small spa, and a library on the ground floor. Every rate includes breakfast and Wi-Fi, and rooms are ready from 3 P.M.",
               "Garden Room — a queen bed and a view of the courtyard. $180 per night. Terrace Room — a king bed and a private outdoor terrace. $230 per night. Corner Suite — a separate sitting room, a king bed, and windows on two sides. $310 per night. A crib is provided free of charge; an extra bed is $30 per night.",
-              "The Two-Night Escape takes 10 percent off stays of three nights or longer. The Celebration Stay adds a bottle of local cider, breakfast served in the room on one morning, and a checkout time of 2 P.M. It costs $45 and can be added to any room.",
+              "The Three-Night Escape takes 10 percent off stays of three nights or longer. The Celebration Stay adds a bottle of local cider, breakfast served in the room on one morning, and a checkout time of 2 P.M. It costs $45 and can be added to any room.",
               "A deposit equal to one night's rate is taken when a booking is made, and the balance is paid at checkout. Bookings cancelled at least 72 hours before arrival are refunded in full; later cancellations lose the deposit. Parking is $18 per day. Pets are welcome in Garden and Terrace Rooms for $25 per stay. The airport shuttle runs every hour from 6 A.M. to 10 P.M. and costs $12 one way, free for suite guests. The courtyard garden is open until 10 P.M."
             ]
           },
@@ -5865,7 +5865,7 @@
             "body": [
               "사베우드 호텔은 중앙역에서 도보로 10분 거리의 조용한 골목에 있습니다. 48개의 객실은 담장으로 둘러싸인 정원이나 인쇄 지구의 오래된 안뜰을 바라봅니다. 투숙객은 1층의 레스토랑, 작은 스파, 도서실을 이용할 수 있습니다. 모든 요금에는 조식과 와이파이가 포함되며 객실은 오후 3시부터 준비됩니다.",
               "가든 룸 — 퀸 침대와 안뜰 전망. 1박 180달러. 테라스 룸 — 킹 침대와 전용 야외 테라스. 1박 230달러. 코너 스위트 — 별도의 거실, 킹 침대, 양면 창문. 1박 310달러. 아기 침대는 무료로 제공되고 추가 침대는 1박 30달러입니다.",
-              "투 나이트 이스케이프는 3박 이상 숙박 시 10퍼센트를 할인합니다. 셀러브레이션 스테이는 지역 사과주 한 병, 어느 한 아침의 객실 조식, 오후 2시 체크아웃을 추가합니다. 비용은 45달러이며 어떤 객실에도 추가할 수 있습니다.",
+              "스리 나이트 이스케이프는 3박 이상 숙박 시 10퍼센트를 할인합니다. 셀러브레이션 스테이는 지역 사과주 한 병, 어느 한 아침의 객실 조식, 오후 2시 체크아웃을 추가합니다. 비용은 45달러이며 어떤 객실에도 추가할 수 있습니다.",
               "예약 시 1박 요금에 해당하는 보증금을 받고 잔액은 체크아웃 때 지불합니다. 도착 72시간 전까지 취소하면 전액 환불되고 그 이후 취소는 보증금을 잃습니다. 주차는 1일 18달러입니다. 반려동물은 가든 룸과 테라스 룸에서 1회 25달러로 환영합니다. 공항 셔틀은 오전 6시부터 오후 10시까지 매시간 운행하며 편도 12달러이고 스위트 투숙객은 무료입니다. 안뜰 정원은 오후 10시까지 개방됩니다."
             ]
           },
@@ -5938,7 +5938,7 @@
               "The hotel has a library.",
               "The airport shuttle runs every hour.",
               "Breakfast is included in every rate.",
-              "Parking is free for all guests."
+              "Rail fares are discounted for hotel guests."
             ],
             "answer": 3,
             "ko": {
@@ -5947,10 +5947,10 @@
                 "호텔에 도서실이 있다.",
                 "공항 셔틀이 매시간 운행된다.",
                 "모든 요금에 조식이 포함된다.",
-                "모든 투숙객에게 주차가 무료다."
+                "호텔 투숙객은 철도 요금을 할인받는다."
               ]
             },
-            "explain": "광고에 “Parking is $18 per day”(주차는 하루 18달러)라고 해 (D)의 무료 주차 정보는 없다. (A) 1층 도서관, (B) 매시간 출발하는 셔틀, (C) 모든 요금에 포함된 조식은 실제로 나온다. per day는 하루당이라는 뜻이다."
+            "explain": "광고에는 (D)의 철도 요금 할인이 없다. (A)는 1층 도서실, (B)는 매시간 도는 공항 셔틀, (C)는 모든 객실 요금에 포함된 조식에 해당한다. every rate includes breakfast는 모든 요금에 조식이 포함된다는 뜻이다."
           },
           {
             "type": "inference",
@@ -6287,7 +6287,7 @@
               "choices": [
                 "호텔 투숙객만",
                 "페이셜을 예약한 손님 모두",
-                "한 시간 이상 트리트먼트를 받는 손님",
+                "한 시간 이상 트리트먼트를 예약한 손님",
                 "스위트 이용료를 내는 손님"
               ]
             },
