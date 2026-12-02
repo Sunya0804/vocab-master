@@ -450,16 +450,16 @@
         "difficulty": 2,
         "q": "How do we apply for the equipment upgrade budget?",
         "choices": [
-          "Upgrade the software first.",
-          "The budget was approved.",
+          "The spare laptop is in the cabinet.",
+          "The staff parking lot is full.",
           "Submit a request through your manager."
         ],
         "answer": 2,
         "ko": {
           "q": "장비 개선 예산은 어떻게 신청하나요?",
           "choices": [
-            "먼저 소프트웨어를 업그레이드하세요.",
-            "예산은 승인됐어요.",
+            "예비 노트북은 보관함에 있어요.",
+            "직원 주차장은 꽉 찼어요.",
             "관리자를 통해 요청서를 내세요."
           ]
         },
@@ -467,7 +467,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "(C) “Submit a request through your manager”는 관리자를 통해 예산을 신청하는 절차입니다. (A)의 소프트웨어 업그레이드는 실제 작업이고, (B)는 이미 승인된 상태라 요청 방법을 설명하지 않습니다. submit a request는 ‘요청서를 제출하다’입니다.",
+        "explain": "(C) “Submit a request through your manager”는 관리자를 통해 예산을 신청하는 절차입니다. (A)의 노트북 보관 위치와 (B)의 주차장 상태는 예산 신청 절차와 무관합니다. submit a request는 ‘요청서를 제출하다’입니다.",
         "test": 25,
         "id": "m-p2-25-11"
       },
@@ -607,7 +607,7 @@
         "q": "The vendor hasn't shipped the molds yet, has it?",
         "choices": [
           "They said the molds need one more inspection.",
-          "The mold is broken.",
+          "The office has a new phone number.",
           "Ship it by Friday."
         ],
         "answer": 0,
@@ -615,7 +615,7 @@
           "q": "업체가 아직 금형을 보내지 않았죠?",
           "choices": [
             "금형을 한 번 더 검사해야 한다고 했어요.",
-            "금형이 깨졌어요.",
+            "사무실 전화번호가 바뀌었어요.",
             "금요일까지 보내세요."
           ]
         },
@@ -623,7 +623,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "(A) “the molds need one more inspection”은 금형을 한 번 더 검사해야 해 발송 전이라는 뜻입니다. (B)는 파손을 말하고, (C)는 금요일까지 보내라는 지시라 업체의 현재 발송 여부를 설명하지 않습니다. ship은 ‘발송하다’입니다.",
+        "explain": "(A) “the molds need one more inspection”은 금형을 한 번 더 검사해야 해 발송 전이라는 뜻입니다. (B)는 사무실 전화번호 변경이고, (C)는 금요일까지 보내라는 지시라 업체의 현재 발송 여부를 설명하지 않습니다. ship은 ‘발송하다’입니다.",
         "test": 25,
         "id": "m-p2-25-17"
       },
@@ -632,7 +632,7 @@
         "difficulty": 2,
         "q": "Should we replace the motor now or wait for the annual shutdown?",
         "choices": [
-          "The motor is loud.",
+          "The workshop walls were painted gray.",
           "Now—we can't risk another stoppage.",
           "The shutdown was announced."
         ],
@@ -640,7 +640,7 @@
         "ko": {
           "q": "모터를 지금 교체할까요, 연례 가동 중단 때 할까요?",
           "choices": [
-            "모터가 시끄러워요.",
+            "작업장 벽을 회색으로 칠했어요.",
             "지금이요, 또 멈출 위험을 질 수 없어요.",
             "가동 중단이 발표됐어요."
           ]
@@ -649,7 +649,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "(B) “Now—we can't risk another stoppage”는 또 멈출 위험을 감수하기 어려워 지금 모터를 바꾸자는 답입니다. (A)는 큰 소음, (C)는 정기 중단 공지만 가리켜 두 시점을 고르지 않습니다. stoppage는 ‘가동 중단’입니다.",
+        "explain": "(B) “Now—we can't risk another stoppage”는 또 멈출 위험을 감수하기 어려워 지금 모터를 바꾸자는 답입니다. (A)는 벽의 색, (C)는 정기 중단 발표 사실이므로 모터를 어느 때 바꿀지 말하지 않습니다. stoppage는 ‘가동 중단’입니다.",
         "test": 25,
         "id": "m-p2-25-18"
       },
@@ -685,7 +685,7 @@
         "q": "Could you label these boxes before the shift ends?",
         "choices": [
           "Of course, I'll start now.",
-          "The boxes are empty.",
+          "The break room has three tables.",
           "The shift was long."
         ],
         "answer": 0,
@@ -693,7 +693,7 @@
           "q": "근무 끝나기 전에 이 상자들에 라벨을 붙여 줄 수 있어요?",
           "choices": [
             "물론이죠, 지금 시작할게요.",
-            "상자들은 비어 있어요.",
+            "휴게실에는 탁자가 세 개 있어요.",
             "근무가 길었어요."
           ]
         },
@@ -701,7 +701,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "(A) “Of course, I'll start now”에서 화자는 교대가 끝나기 전 상자에 라벨을 붙이기 시작하겠다고 합니다. (B)는 상자의 내용물, (C)는 근무 시간의 길이를 말합니다. label은 여기서 ‘라벨을 붙이다’입니다.",
+        "explain": "(A) “Of course, I'll start now”에서 화자는 교대가 끝나기 전 상자에 라벨을 붙이기 시작하겠다고 합니다. (B)는 휴게실의 탁자 수, (C)는 지난 근무 시간의 길이를 말하므로 상자에 라벨을 붙여 달라는 부탁에 답하지 않습니다. label은 여기서 ‘라벨을 붙이다’입니다.",
         "test": 25,
         "id": "m-p2-25-20"
       },
@@ -710,7 +710,7 @@
         "difficulty": 2,
         "q": "Would you mind showing the auditors the storage area?",
         "choices": [
-          "The area is small.",
+          "The cafeteria serves soup on Mondays.",
           "Not at all—I'll meet them at nine.",
           "I stored it upstairs."
         ],
@@ -718,7 +718,7 @@
         "ko": {
           "q": "감사관들에게 보관 구역을 안내해 줄 수 있어요?",
           "choices": [
-            "그 구역은 좁아요.",
+            "구내식당에서는 월요일에 수프를 제공해요.",
             "그럼요, 9시에 만나기로 할게요.",
             "저는 그걸 위층에 보관했어요."
           ]
@@ -727,7 +727,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "(B) “Not at all—I'll meet them at nine”은 감사자에게 보관 구역을 보여 주는 부탁을 받아들여 9시에 만나겠다는 뜻입니다. (A)는 공간이 작다는 말, (C)는 물건을 둔 위치입니다. not at all은 여기서 ‘물론 괜찮다’입니다.",
+        "explain": "(B) “Not at all—I'll meet them at nine”은 감사자에게 보관 구역을 보여 주는 부탁을 받아들여 9시에 만나겠다는 뜻입니다. (A)의 월요일 메뉴와 (C)의 물건 보관 위치는 감사관 안내를 맡을 수 있는지와 무관합니다. not at all은 여기서 ‘물론 괜찮다’입니다.",
         "test": 25,
         "id": "m-p2-25-21"
       },
@@ -2296,7 +2296,7 @@
           "A-4는 색상 검사에도 떨어져요.",
           "그러면 세 요건을 모두 통과하는 패널은 하나만 남네요.",
           "그럼 이 배치를 승인하고 결과를 고객에게 보낼 수 있겠네요.",
-          "승인 메일에 시험지를 첨부할게요."
+          "승인 메일에 시험 결과표를 첨부할게요."
         ],
         "graphic": {
           "title": "Coating Test Results",
@@ -2392,7 +2392,7 @@
               "choices": [
                 "패널을 모두 다시 칠한다",
                 "고객에게 전화한다",
-                "시험지를 이메일에 첨부한다",
+                "시험 결과표를 이메일에 첨부한다",
                 "색상을 바꾼다"
               ]
             },
@@ -3424,8 +3424,8 @@
         ],
         "scriptKo": [
           "안녕하세요, 카반 건설 교육 센터에 오신 것을 환영합니다. 위층으로 올라가기 전에 강의실 목록을 확인해 주십시오.",
-          "크레인 안전 과정은 동쪽 별관 엘리베이터 점검 때문에 1층 대강당으로 옮겼습니다.",
-          "비계 점검 과정은 2층에 그대로 있지만, 서쪽 계단을 이용해 올라가 주십시오.",
+          "크레인 안전 과정은 동쪽 별관 엘리베이터 점검 때문에 지상층 대강당으로 옮겼습니다.",
+          "비계 점검 과정은 지상층 위 두 번째 층에 그대로 있지만, 서쪽 계단을 이용해 올라가 주십시오.",
           "점심은 12시 30분에 야드 캐빈에서 제공되고, 오후 수업은 1시 15분에 시작합니다.",
           "안전모를 아직 받지 않은 분은 실습 전에 창고에서 받아 주십시오.",
           "센터는 5시에 문을 닫고, 주차장 게이트는 10분 뒤에 잠깁니다."
@@ -3684,14 +3684,14 @@
         "difficulty": 2,
         "q": "The city asked residents to ------- the use of nonessential appliances during peak hours.",
         "choices": [
-          "refuse",
+          "recycle",
           "reduce",
-          "reject",
+          "repair",
           "remove"
         ],
         "answer": 1,
         "ko": "시는 주민들에게 사용량이 많은 시간대에 불필요한 가전제품 사용을 줄여 달라고 요청했다.",
-        "explain": "(B) 피크 시간대에 꼭 필요하지 않은 가전제품의 사용량을 낮추려는 요청이라 reduce the use가 맞습니다. (A) refuse와 (C) reject는 거부이고 (D) remove는 제거입니다. peak hours는 ‘수요가 몰리는 시간대’입니다.",
+        "explain": "(B) 피크 시간대에 꼭 필요하지 않은 가전제품의 사용량을 낮추려는 요청이라 reduce the use가 맞습니다. (A) recycle은 물건이나 자재를 재활용하고, (C) repair는 기기를 수리하는 동작입니다. (D) remove는 대상을 없애는 뜻으로 사용량을 줄인다는 말과 다릅니다. peak hours는 ‘수요가 몰리는 시간대’입니다.",
         "choiceOrder": [
           0,
           3,
@@ -3965,11 +3965,11 @@
           "although",
           "because of",
           "despite",
-          "during"
+          "beyond"
         ],
         "answer": 2,
         "ko": "납품이 여러 차례 지연되었음에도 불구하고 그 사업은 제때 완료되었다.",
-        "explain": "(C) 배송이 늦었는데도 제시간에 끝났다는 양보를 나타내는 despite가 맞습니다. (A) although는 절을 요구하고, (B) because of는 원인, (D) during은 동시에 지속되는 기간을 나타냅니다. on time은 ‘제시간에’입니다."
+        "explain": "(C) 배송이 늦었는데도 제시간에 끝났다는 양보를 나타내는 despite가 맞습니다. (A) although는 절을 요구하고, (B) because of는 원인, (D) beyond는 범위나 한계를 넘어선다는 뜻으로 지연에도 제때 끝냈다는 양보가 성립하지 않습니다. on time은 ‘제시간에’입니다."
       },
       {
         "id": "m-p5-25-23",
@@ -4438,18 +4438,18 @@
             "choices": [
               "The port handles about 2,000 vessel calls a year.",
               "Dredging equipment is stored at the eastern yard.",
-              "Tide heights are measured in meters above chart datum.",
+              "The terminal cafe closes at six on weekdays.",
               "Operators should check it before confirming a slot with a carrier."
             ],
             "ko": {
               "choices": [
                 "이 항만은 연간 약 2,000척의 선박을 처리한다.",
                 "준설 장비는 동부 야적장에 보관되어 있다.",
-                "조석 높이는 기준면 위 높이를 미터로 측정한다.",
+                "터미널 카페는 평일 오후 6시에 문을 닫는다.",
                 "운영팀은 운항사와 선석을 확정하기 전에 그것을 확인해야 한다."
               ]
             },
-            "explain": "(D) “check it before confirming a slot”의 it이 바로 앞의 조석표로 이어집니다. (A)는 연간 입항 횟수, (B)는 준설 장비 보관 장소, (C)는 조위 표시 기준으로 운영자가 취할 행동이 아닙니다. tide table은 ‘조석표’입니다.",
+            "explain": "(D) “check it before confirming a slot”의 it이 바로 앞의 조석표로 이어집니다. (A)는 연간 입항 횟수, (B)는 준설 장비 보관 장소, (C)는 카페의 영업 시간으로 조석표나 선석 예약과 관련이 없습니다. tide table은 ‘조석표’입니다.",
             "blank": 4,
             "answer": 3
           }
@@ -4736,7 +4736,7 @@
                 "공급업체가 잘못된 시멘트를 사용했다."
               ]
             },
-            "explain": "(C) “18 megapascals. The mix design assumed 21 by this age”에서 7일 강도가 18MPa로 목표 21보다 낮습니다. (A)는 강도 차이의 방향이 반대이고, (B) 시험을 무효라 하지 않으며 (D) 시멘트가 바뀌었다는 증거도 없습니다. mix design은 ‘배합 설계’입니다."
+            "explain": "(C) “18 megapascals. The mix design assumed 21 by this age”에서 7일 강도가 18MPa로 예상치 21MPa보다 낮습니다. (A)는 강도 차이의 방향이 반대이고, (B) 시험을 무효라 하지 않으며 (D) 시멘트가 바뀌었다는 증거도 없습니다. mix design은 ‘배합 설계’입니다."
           },
           {
             "type": "intention",
@@ -5525,7 +5525,7 @@
                 "연료 카드가 거절되었다."
               ]
             },
-            "explain": "(B) “A van with a failing alternator was flagged”라 전기 발전기가 고장 나기 전에 시스템이 차량을 표시했습니다. (A) 정비 기한 초과가 아니고, (C) 과속이나 (D) 결제 거절이 아니라 부품의 상태를 알렸습니다. alternator는 ‘차량용 발전기’입니다."
+            "explain": "(B) “A van with a failing alternator was flagged”라 시스템은 발전기에 이상이 있는 밴을 배터리 방전 이틀 전에 경고 대상으로 표시했습니다. (A) 정비 기한 초과가 아니고, (C) 과속이나 (D) 결제 거절이 아니라 부품의 상태를 알렸습니다. alternator는 ‘차량용 발전기’입니다."
           },
           {
             "type": "detail",
