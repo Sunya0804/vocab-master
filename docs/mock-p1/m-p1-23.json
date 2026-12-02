@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "store",
+    "alt": "한 사람이 카운터 뒤에 서 있고, 상판에는 꽃이 담긴 통이 놓여 있다.",
+    "choices": [
+      "She's watering the flowers in a vase.",
+      "She's wrapping a bouquet in paper.",
+      "A person is standing behind a counter.",
+      "A bucket is beneath the counter."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "여자가 꽃병의 꽃에 물을 주고 있다.",
+        "여자가 꽃다발을 포장지로 싸고 있다.",
+        "한 사람이 카운터 뒤에 서 있다.",
+        "카운터 아래에 양동이가 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "position"
+    ],
+    "explain": "(C) 'standing behind a counter'는 ‘카운터 뒤에 서 있다’라는 뜻으로, 꽃이 담긴 통보다 뒤쪽에 서 있는 사람이 보여 정답이다. (A)는 물을 붓지 않고, (B)는 종이로 꽃을 감싸고 있지 않으며, (D)는 통은 카운터 위에 있다.",
+    "id": "m-p1-23-01",
+    "test": 23,
+    "image": "images/mock/m1-23-1-v3.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "single",
+    "place": "transport",
+    "alt": "남자가 난간 앞에서 기둥에 여러 번 감긴 줄의 끝부분을 양손으로 잡고 있다.",
+    "choices": [
+      "He's tying a rope around a mooring post.",
+      "He's coiling a hose on the deck.",
+      "He's leaning on the railing.",
+      "Passengers are boarding the ferry."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "남자가 계선 기둥에 밧줄을 감아 매고 있다.",
+        "남자가 갑판에서 호스를 감고 있다.",
+        "남자가 난간에 기대어 있다.",
+        "승객들이 여객선에 타고 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "position",
+      "absent"
+    ],
+    "explain": "(A) 'rope around a mooring post'는 ‘계류 기둥에 둘러 감은 줄’이라는 뜻으로, 기둥에 여러 겹의 줄이 감겨 있고 남자가 줄 끝을 잡고 있어 정답이다. (B)는 줄은 기둥에 감겨 있고 호스가 아니며, (C)는 남자는 난간에 기대지 않았고, (D)는 배에 올라타는 승객이 보이지 않는다.",
+    "id": "m-p1-23-02",
+    "test": 23,
+    "image": "images/mock/m1-23-2-v3.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "warehouse",
+    "alt": "작업대에 뚜껑이 열린 상자가 있다. 남자가 상자 안쪽으로 두 손을 내밀고 옆에는 작은 흰색 완충재가 놓여 있다.",
+    "choices": [
+      "He's sealing a box with tape.",
+      "An open box is on the worktable in front of the man.",
+      "He's folding a large cardboard sheet.",
+      "He's loading boxes onto a truck."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "남자가 상자를 테이프로 봉하고 있다.",
+        "남자 앞 작업대에 열린 상자가 놓여 있다.",
+        "남자가 큰 판지를 접고 있다.",
+        "남자가 트럭에 상자를 싣고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "absent"
+    ],
+    "explain": "(B) 'an open box'는 ‘열린 상자’라는 뜻으로, 작업대 위 상자 뚜껑이 벌어져 있고 남자 앞에서 내부가 보여 정답이다. (A)는 상자는 열린 채이고 테이프로 막혀 있지 않으며, (C)는 남자의 손은 상자 안쪽에 있고, (D)는 작업대 앞뒤에 트럭이 없다.",
+    "id": "m-p1-23-03",
+    "test": 23,
+    "image": "images/mock/m1-23-3-v3.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "office",
+    "alt": "두 사람이 탁자 뒤에 서 있다. 오른쪽 사람은 탁자 위 닫힌 상자 쪽으로 손을 내밀었다.",
+    "choices": [
+      "They're shredding old documents.",
+      "The woman is carrying a ladder.",
+      "They're sitting at a long table.",
+      "Two people are standing behind a table."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "두 사람이 오래된 문서를 파쇄하고 있다.",
+        "여자가 사다리를 나르고 있다.",
+        "두 사람이 긴 탁자에 앉아 있다.",
+        "두 사람이 탁자 뒤에 서 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "absent",
+      "position"
+    ],
+    "explain": "(D) 'standing behind a table'는 ‘탁자 뒤에 서 있다’라는 뜻으로, 상자가 놓인 탁자가 앞에 있고 두 사람은 그 너머에서 몸을 세우고 있어 정답이다. (A)는 문서를 파쇄할 기계가 없고, (B)는 여자 양손에 사다리가 없으며, (C)는 두 사람은 앉지 않고 서 있다.",
+    "id": "m-p1-23-04",
+    "test": 23,
+    "image": "images/mock/m1-23-4-v3.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "street",
+    "alt": "격자 모양 벽에 음수대 두 개가 같은 높이로 나란히 설치되어 있다.",
+    "choices": [
+      "A bench has been placed beside the fountain.",
+      "One drinking fountain is above the other.",
+      "Two drinking fountains stand side by side.",
+      "A person is filling a bottle."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "음수대 옆에 벤치가 놓여 있다.",
+        "음수대 하나가 다른 음수대 위에 있다.",
+        "음수대 두 개가 나란히 서 있다.",
+        "한 사람이 물병을 채우고 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "being",
+      "absent"
+    ],
+    "explain": "(C) 'two drinking fountains stand side by side'는 ‘음수대 두 개가 나란히 있다’라는 뜻으로, 두 음수대가 같은 높이에서 좌우로 떨어져 있어 정답이다. (A)는 음수대 옆에 벤치가 없고, (B)는 두 음수대는 같은 높이에 있으며, (D)는 물을 받는 사람도 없다.",
+    "id": "m-p1-23-05",
+    "test": 23,
+    "image": "images/mock/m1-23-5-v3.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "lab",
+    "alt": "선반 앞에 세워 둔 금속 원통형 용기들 앞으로 사슬이 가로질러 걸려 있다.",
+    "choices": [
+      "Gas cylinders are secured with a chain.",
+      "The cylinders are lying on the floor.",
+      "A technician is opening a valve.",
+      "A technician is standing beside the shelf."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "가스 실린더가 사슬로 고정되어 있다.",
+        "실린더들이 바닥에 누워 있다.",
+        "기사가 밸브를 열고 있다.",
+        "기술자가 선반 옆에 서 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "absent",
+      "being"
+    ],
+    "explain": "(A) 'secured with a chain'는 ‘사슬로 고정되어 있다’라는 뜻이다. 사슬이 똑바로 선 원통형 용기 앞을 가로지르고 있어 정답이다. (B)는 용기들은 똑바로 서 있고, (C)는 밸브에 손을 대는 사람이 없으며, (D)는 선반 가까이에 기술자가 보이지 않는다.",
+    "id": "m-p1-23-06",
+    "test": 23,
+    "image": "images/mock/m1-23-6-v3.webp"
+  }
+]
