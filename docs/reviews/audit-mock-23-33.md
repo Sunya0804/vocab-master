@@ -159,39 +159,39 @@
 | m-p7-26-14 3번 | high | 40개 단위로 계산한 B는 용량 기준 최소 상자 수다. 샘플 무게가 없어 상자당 4kg까지 함께 충족한다고 확정할 수 없다. | `Based on the number of tubes each box can hold, what is the minimum number of boxes the clinic needs?` / `상자당 시험관 수를 기준으로, 적어도 몇 상자가 필요한가?`로 고친다. **반영** |
 | m-p7-26-14 4번 | high | 11시에 준비되는 시료를 오전에 이미 병원에 가는 기사에게 맡길 수 있는지가 불명확하고, 실제 운송 승인 여부도 확정되지 않았다. | 메일을 `Our own driver leaves for the hospital at 11:30 A.M. on Friday. We plan to send the urgent samples with him.`로 쓰고 질문의 `will`을 `does the clinic plan to`로 고친다. **반영** |
 | m-p7-26-15 3번 | high | 의원은 ‘다음 날 오전’이라고만 했지만 야간 요금제는 ‘다음 근무일 오전’에 반환한다. 금요일 오후 제출도 토요일 오전에 필요한지 지문에 없다. | 의원의 메일을 `The reports must be ready by 8:00 A.M. on the next working day.` / `보고서는 다음 근무일 오전 8시까지 준비되어야 합니다.`로 고친다. **반영** |
-| 27회 Part 1 | medium | 1~6번의 회색 3D 사진에서 소품의 재질과 작업 동작을 판별하기 어렵다. | 안경점, 버스, 개수대, 의자, 화분, 수거함 장면을 실제 사진으로 교체한다. |
-| m-p1-27-01 | critical | 여자가 둥근 물체를 들고 있지만 안경테·렌즈나 닦는 천이 보이지 않는다. alt의 안경테 진열판도 없다. | D를 `A woman is holding a round object behind a table.` / `여자가 탁자 뒤에서 둥근 물체를 들고 있다.`로 바꾸고 alt·해설에는 탁자 뒤 인물과 손의 물체를 묘사한다. |
-| m-p1-27-03 | critical | 개수대에 사람과 작은 용기는 있지만 물줄기나 플라스크 헹굼이 확인되지 않는다. 옆 선반은 비어 있다. | A를 `A woman is standing at a sink.` / `여자가 개수대 앞에 서 있다.`로, D를 `Several flasks are on the shelves.` / `선반에 플라스크 여러 개가 놓여 있다.`로 바꾸고 빈 선반을 alt에 적는다. |
-| m-p1-27-04 | high | 의자와 서 있는 두 사람은 보이지만 접이식 구조, 접는 동작, 무대 커튼이 확인되지 않는다. | C를 `Chairs are set out in two rows.` / `의자들이 두 줄로 놓여 있다.`로, D를 `All the chairs are stacked in a corner.` / `의자가 모두 구석에 쌓여 있다.`로 바꾼다. alt는 의자 양쪽에 선 두 사람을 묘사한다. |
-| m-p1-27-05 | critical | 높은 선반의 화분에 왼쪽 인물의 손이 닿아 있어 B의 ‘여자가 들어 올린다’를 배제하기 어렵다. D의 싣는 방향도 확인되지 않는다. | D를 `Two planters are resting on the lower shelf of a cart.` / `화분 두 개가 수레 아래 선반에 놓여 있다.`로, B를 `The woman is sitting on the cart.` / `여자가 수레에 앉아 있다.`로 고친다. |
-| m-p1-27-06 | high | 열린 뚜껑은 사진 중앙의 함에 있다. alt와 해설은 왼쪽이라고 하고 바닥에 보이지 않는 봉투를 묘사한다. | `세 수거함이 나란히 있고 가운데 함만 뚜껑이 열려 있다.`로 고친다. |
-| m-p2-27-17 | critical | 연기 요청(A) 외에 `It's in room 204`(B)도 강연이 여전히 열린다는 뜻으로 취소 여부에 답한다. | B를 `Room 204 has a microphone.` / `204호에는 마이크가 있어요.`로 바꾼다. |
-| m-p2-27-21 | critical | 라벨이 붙어 있다는 A는 `Yes`로 요청을 수락하는 자연스러운 응답이다. 4시까지 회의 중이라는 표시 정답 C도 타당하다. | A를 `The labels are printed in blue.` / `라벨은 파란색으로 인쇄돼 있어요.`로 바꾼다. |
-| m-p3-27-01 2번 | high | 첫 발화의 `at the upper limit`는 3,200과 정확히 같다는 뜻인데 측정치는 3,180이다. | `The viscosity results for batch 4471 came back close to the upper limit.` / `4471 배치의 점도 결과가 상한에 가까웠어요.`로 고친다. |
-| m-p3-27-02 2번 | high | `initials`를 전부 정식 ‘서명’으로 옮겼다. 두 번째 페이지의 이니셜 칸을 지칭한다. | 대본과 질문, 해설에서 해당 표현을 `이니셜`이나 `이니셜 기입란`으로 고친다. |
-| m-p3-27-02 3번 | high | B `Record his calls`는 통화 녹음으로 읽힐 수 있다. 대본은 통화 사실과 날짜·시각을 문서에 남기라고 한다. | B를 `Document his calls with the participants.` / `참가자에게 전화한 사실을 문서에 남긴다.`로 고친다. |
-| m-p3-27-05 3번 | critical | 남성이 두 명이다. 첫 번째 남자는 효소 키트를 검사하고, 두 번째 남자는 밀봉 부위 얼음을 녹인다고 해 A와 B가 성립한다. | `What will the first man do next?` / `첫 번째 남자는 다음에 무엇을 할 것인가?`로 고친다. |
-| m-p3-27-06 2번 | high | 영어 질문은 `I don't want him to think`에서 인용을 끊어 무엇을 생각할까 걱정하는지 빠졌다. 한국어는 전체를 인용한다. | 영문에 `I don't want him to think we're ignoring the problem` 전체를 인용한다. |
-| m-p3-27-10 2번 | high | 영어 대본은 90정과 80정을 비교하지만 번역은 9정과 8정이다. 부서진 정제를 계수한다면 충전량이 오히려 부족할 수 있는데 다음 발화는 과다 충전이라고 단정한다. | 번역을 `90정 … 80정`으로 맞춘다. 영문과 번역의 `could be overfilled`를 `could contain the wrong number of whole tablets` / `온전한 정제의 수량이 잘못됐을 수 있어요`로 고친다. |
-| m-p3-27-12 3번 | high | 대본은 지하가 현재 보관실보다 습하다고 하나 표는 58% 대 62%다. 해설도 대본에 없는 50% 기준을 쓴다. | `The basement store is still more humid than the east store.` / `지하 창고는 동쪽 창고보다 습해요.`로 바꾸고, 해설은 동쪽의 45%가 표에서 가장 낮다고 쓴다. |
-| m-p4-27-03 3번 | critical | 방문객이 나간 뒤 공기를 정화하는 시간 때문에 들어가지 않는다. D는 방문객을 맞을 사전 준비가 오래 걸린다고 한다. | D를 `Cleaning the air after the visit would take too long.` / `방문이 끝난 뒤 공기를 정화하는 데 시간이 오래 걸린다.`로 고친다. |
-| m-p4-27-04 1번 | medium | 대본은 한 사람이 발표하지만 질문은 복수 화자를 가리킨다. | `What is the speaker discussing?` / `화자는 무엇을 이야기하는가?`로 고친다. |
-| m-p4-27-10 1번 | medium | 대본은 한 사람이 종이 견적을 설명한다. 1번과 3번 질문에 복수 화자가 등장한다. | 1번을 `What is the speaker discussing?`, 3번을 `Which supplier will the speaker probably use?`로 바꾸고 한국어도 단수로 맞춘다. |
-| m-p5-27-05 | high | 해설은 재귀대명사가 전치사의 목적어로 쓰이지 않는다고 한다. `She kept it to herself`처럼 전치사 뒤에 올 수 있다. | `채점표를 받는 교수는 submit의 행위자인 조교들과 다른 사람이다. 전치사 to 뒤에는 목적격 him이 적절하다.`로 고친다. |
-| m-p5-27-16 | critical | `between them`과 `between themselves`는 두 사람이 일을 나눠 맡는 뜻으로 둘 다 가능하다. | B `them`을 `theirs`로 바꾸고 해설에서 두 조교 자신을 받는 재귀형을 설명한다. |
-| m-p5-27-24 | critical | 승인 여부가 아직 확인되지 않은 문맥이라면 `If the grant has been approved, … will begin`도 성립한다. | C를 `be`, D를 `have been`으로 바꾸고 해설에서는 단수 주어와 아직 결정되지 않은 조건을 근거로 든다. |
-| m-p5-27-28 | critical | 2주 동안 열람한다는 말만으로 그 기간 내 횟수·기능이 제한되는지 알 수 없다. C `unlimited`와 D `limited` 모두 가능하다. | `with no cap on how many times they can replay a recording`을 덧붙이고 한국어에는 `재생 횟수에 제한 없이`라고 옮긴다. |
-| m-p5-27-30 | critical | 첫 수업 전에 채점 방침에 감명받았다는 A도 문법과 문맥에 맞는다. | A `impressed`를 `selected`로 바꾸고 `during a briefing to explain the policy`를 문장에 덧붙인다. |
-| m-p6-27-01 2번 | high | 삽입문의 `The current version`은 새 시제품을 가리키지만 뒤에서는 `the current label`을 시험 결과의 비교 대상인 기존 라벨로 부른다. | 정답 첫머리를 `The prototype also places …` / `이 시제품은 …에도 돌출 기호를 넣습니다.`로 고친다. |
-| m-p6-27-02 2번 | high | 원문과 번역은 수정할 곳이 두 군데라고 하는데 해설은 하나만 남았다고 한다. | 해설을 `교정은 지난달 이후 완료되었고 지금 수정할 곳이 두 군데 남아 있으므로 현재완료 have checked가 적절하다.`로 바꾼다. |
-| m-p7-27-04 2번 | high | 편지는 `the credit line below`라고 하지만 지문 어디에도 해당 출처 표기가 없다. | 편지의 서명 전에 `Required credit line: Reproduced with permission from Junara Press.` / `필수 출처 표기: 주나라 프레스의 허가를 받아 복제함.`을 추가한다. |
-| m-p7-27-05 3번 | critical | 2시간 제한은 모든 예약에 적용돼 야간에도 A가 참이고, 야간을 사전 요청해야 한다는 C도 참이다. | 질문을 `What extra step is required when booking the suite after 7 P.M.?` / `오후 7시 이후 시뮬레이션실을 예약할 때 추가로 무엇을 해야 하는가?`로 고친다. |
-| m-p7-27-09 1번 | high | 120명에게 공지를 보냈다는 발화는 120명이 등록했다는 정답을 뒷받침하지 않는다. | `One hundred and twenty nurses registered for the wound-care webinar, but our licence allows only 100 per live session.` / `간호사 120명이 등록했지만 라이선스상 실시간 세션 한 회에 100명만 입장할 수 있어요.`로 고친다. |
-| m-p7-27-09 4번 | high | 금요일까지 하라는 것은 등록자에게 요구한 일이다. 할러웨이가 연사에게 브리핑을 내일 보낸다는 C도 시간에 따라 해당할 수 있고 해설의 인용 시각은 2시 14분이 아니라 2시 15분이다. | `What will Ms. Holloway ask registrants to do by Friday?` / `할러웨이는 등록자에게 금요일까지 무엇을 해 달라고 할 것인가?`로 묻고 해설의 시각을 2시 15분으로 고친다. |
-| m-p7-27-12 2번 | high | `limited`는 3문단이 아니라 2문단에 있다. | 질문과 번역을 `paragraph 2` / `둘째 문단`으로 고친다. |
-| m-p7-27-12 4번 | critical | 15근무일은 권장 처리 기간이고 10근무일 미만은 개강 전 처리를 보장하지 않는 기준이다. 무엇을 기준으로 한 ‘가장 늦은 날짜’인지 문항에 없다. | `Using the publisher's recommended 15-working-day processing period, what is the latest date to submit the form? Count Monday through Friday and assume no public holidays.`로 고치고 학기 시작일을 `Monday, September 22`로 적는다. |
-| m-p7-27-14 3번 | high | 기존 견적은 직장 응급처치와 재교육 두 과정을 포함하지만 자체 가격표의 과정당 예약비를 한 번만 부과한다. | 기존 견적의 예약비를 `Booking fee (two courses) / 2 / $120 / $240`으로, 총액을 `$1,530`으로 바꾸고 수정 견적 해설의 비교 금액도 맞춘다. |
-| m-p7-27-14 5번 | high | `figures`는 편지 첫째 본문 문단에 있는데 질문이 둘째 문단을 지목한다. | `paragraph 1` / `첫째 문단`으로 고친다. |
+| 27회 Part 1 | medium | 1~6번의 회색 3D 사진에서 소품의 재질과 작업 동작을 판별하기 어렵다. | 안경점, 버스, 개수대, 의자, 화분, 수거함 장면을 실제 사진으로 교체한다. **사진 워커 담당** |
+| m-p1-27-01 | critical | 여자가 둥근 물체를 들고 있지만 안경테·렌즈나 닦는 천이 보이지 않는다. alt의 안경테 진열판도 없다. | D를 `A woman is holding a round object behind a table.` / `여자가 탁자 뒤에서 둥근 물체를 들고 있다.`로 바꾸고 alt·해설에는 탁자 뒤 인물과 손의 물체를 묘사한다. **사진 워커 담당** |
+| m-p1-27-03 | critical | 개수대에 사람과 작은 용기는 있지만 물줄기나 플라스크 헹굼이 확인되지 않는다. 옆 선반은 비어 있다. | A를 `A woman is standing at a sink.` / `여자가 개수대 앞에 서 있다.`로, D를 `Several flasks are on the shelves.` / `선반에 플라스크 여러 개가 놓여 있다.`로 바꾸고 빈 선반을 alt에 적는다. **사진 워커 담당** |
+| m-p1-27-04 | high | 의자와 서 있는 두 사람은 보이지만 접이식 구조, 접는 동작, 무대 커튼이 확인되지 않는다. | C를 `Chairs are set out in two rows.` / `의자들이 두 줄로 놓여 있다.`로, D를 `All the chairs are stacked in a corner.` / `의자가 모두 구석에 쌓여 있다.`로 바꾼다. alt는 의자 양쪽에 선 두 사람을 묘사한다. **사진 워커 담당** |
+| m-p1-27-05 | critical | 높은 선반의 화분에 왼쪽 인물의 손이 닿아 있어 B의 ‘여자가 들어 올린다’를 배제하기 어렵다. D의 싣는 방향도 확인되지 않는다. | D를 `Two planters are resting on the lower shelf of a cart.` / `화분 두 개가 수레 아래 선반에 놓여 있다.`로, B를 `The woman is sitting on the cart.` / `여자가 수레에 앉아 있다.`로 고친다. **사진 워커 담당** |
+| m-p1-27-06 | high | 열린 뚜껑은 사진 중앙의 함에 있다. alt와 해설은 왼쪽이라고 하고 바닥에 보이지 않는 봉투를 묘사한다. | `세 수거함이 나란히 있고 가운데 함만 뚜껑이 열려 있다.`로 고친다. **사진 워커 담당** |
+| m-p2-27-17 | critical | 연기 요청(A) 외에 `It's in room 204`(B)도 강연이 여전히 열린다는 뜻으로 취소 여부에 답한다. | B를 `Room 204 has a microphone.` / `204호에는 마이크가 있어요.`로 바꾼다. **반영** |
+| m-p2-27-21 | critical | 라벨이 붙어 있다는 A는 `Yes`로 요청을 수락하는 자연스러운 응답이다. 4시까지 회의 중이라는 표시 정답 C도 타당하다. | A를 `The labels are printed in blue.` / `라벨은 파란색으로 인쇄돼 있어요.`로 바꾼다. **반영** |
+| m-p3-27-01 2번 | high | 첫 발화의 `at the upper limit`는 3,200과 정확히 같다는 뜻인데 측정치는 3,180이다. | `The viscosity results for batch 4471 came back close to the upper limit.` / `4471 배치의 점도 결과가 상한에 가까웠어요.`로 고친다. **반영** |
+| m-p3-27-02 2번 | high | `initials`를 전부 정식 ‘서명’으로 옮겼다. 두 번째 페이지의 이니셜 칸을 지칭한다. | 대본과 질문, 해설에서 해당 표현을 `이니셜`이나 `이니셜 기입란`으로 고친다. **반영** |
+| m-p3-27-02 3번 | high | B `Record his calls`는 통화 녹음으로 읽힐 수 있다. 대본은 통화 사실과 날짜·시각을 문서에 남기라고 한다. | B를 `Document his calls with the participants.` / `참가자에게 전화한 사실을 문서에 남긴다.`로 고친다. **반영** |
+| m-p3-27-05 3번 | critical | 남성이 두 명이다. 첫 번째 남자는 효소 키트를 검사하고, 두 번째 남자는 밀봉 부위 얼음을 녹인다고 해 A와 B가 성립한다. | `What will the first man do next?` / `첫 번째 남자는 다음에 무엇을 할 것인가?`로 고친다. **반영** |
+| m-p3-27-06 2번 | high | 영어 질문은 `I don't want him to think`에서 인용을 끊어 무엇을 생각할까 걱정하는지 빠졌다. 한국어는 전체를 인용한다. | 영문에 `I don't want him to think we're ignoring the problem` 전체를 인용한다. **반영** |
+| m-p3-27-10 2번 | high | 영어 대본은 90정과 80정을 비교하지만 번역은 9정과 8정이다. 부서진 정제를 계수한다면 충전량이 오히려 부족할 수 있는데 다음 발화는 과다 충전이라고 단정한다. | 번역을 `90정 … 80정`으로 맞춘다. 영문과 번역의 `could be overfilled`를 `could contain the wrong number of whole tablets` / `온전한 정제의 수량이 잘못됐을 수 있어요`로 고친다. **반영** |
+| m-p3-27-12 3번 | high | 대본은 지하가 현재 보관실보다 습하다고 하나 표는 58% 대 62%다. 해설도 대본에 없는 50% 기준을 쓴다. | `The basement store is still more humid than the east store.` / `지하 창고는 동쪽 창고보다 습해요.`로 바꾸고, 해설은 동쪽의 45%가 표에서 가장 낮다고 쓴다. **반영** |
+| m-p4-27-03 3번 | critical | 방문객이 나간 뒤 공기를 정화하는 시간 때문에 들어가지 않는다. D는 방문객을 맞을 사전 준비가 오래 걸린다고 한다. | D를 `Cleaning the air after the visit would take too long.` / `방문이 끝난 뒤 공기를 정화하는 데 시간이 오래 걸린다.`로 고친다. **반영** |
+| m-p4-27-04 1번 | medium | 대본은 한 사람이 발표하지만 질문은 복수 화자를 가리킨다. | `What is the speaker discussing?` / `화자는 무엇을 이야기하는가?`로 고친다. **반영** |
+| m-p4-27-10 1번 | medium | 대본은 한 사람이 종이 견적을 설명한다. 1번과 3번 질문에 복수 화자가 등장한다. | 1번을 `What is the speaker discussing?`, 3번을 `Which supplier will the speaker probably use?`로 바꾸고 한국어도 단수로 맞춘다. **반영** |
+| m-p5-27-05 | high | 해설은 재귀대명사가 전치사의 목적어로 쓰이지 않는다고 한다. `She kept it to herself`처럼 전치사 뒤에 올 수 있다. | `채점표를 받는 교수는 submit의 행위자인 조교들과 다른 사람이다. 전치사 to 뒤에는 목적격 him이 적절하다.`로 고친다. **반영** |
+| m-p5-27-16 | critical | `between them`과 `between themselves`는 두 사람이 일을 나눠 맡는 뜻으로 둘 다 가능하다. | B `them`을 `theirs`로 바꾸고 해설에서 두 조교 자신을 받는 재귀형을 설명한다. **반영** |
+| m-p5-27-24 | critical | 승인 여부가 아직 확인되지 않은 문맥이라면 `If the grant has been approved, … will begin`도 성립한다. | C를 `be`, D를 `have been`으로 바꾸고 해설에서는 단수 주어와 아직 결정되지 않은 조건을 근거로 든다. **반영** |
+| m-p5-27-28 | critical | 2주 동안 열람한다는 말만으로 그 기간 내 횟수·기능이 제한되는지 알 수 없다. C `unlimited`와 D `limited` 모두 가능하다. | `with no cap on how many times they can replay a recording`을 덧붙이고 한국어에는 `재생 횟수에 제한 없이`라고 옮긴다. **반영** |
+| m-p5-27-30 | critical | 첫 수업 전에 채점 방침에 감명받았다는 A도 문법과 문맥에 맞는다. | A `impressed`를 `selected`로 바꾸고 `during a briefing to explain the policy`를 문장에 덧붙인다. **반영** |
+| m-p6-27-01 2번 | high | 삽입문의 `The current version`은 새 시제품을 가리키지만 뒤에서는 `the current label`을 시험 결과의 비교 대상인 기존 라벨로 부른다. | 정답 첫머리를 `The prototype also places …` / `이 시제품은 …에도 돌출 기호를 넣습니다.`로 고친다. **반영** |
+| m-p6-27-02 2번 | high | 원문과 번역은 수정할 곳이 두 군데라고 하는데 해설은 하나만 남았다고 한다. | 해설을 `교정은 지난달 이후 완료되었고 지금 수정할 곳이 두 군데 남아 있으므로 현재완료 have checked가 적절하다.`로 바꾼다. **반영** |
+| m-p7-27-04 2번 | high | 편지는 `the credit line below`라고 하지만 지문 어디에도 해당 출처 표기가 없다. | 편지의 서명 전에 `Required credit line: Reproduced with permission from Junara Press.` / `필수 출처 표기: 주나라 프레스의 허가를 받아 복제함.`을 추가한다. **반영** |
+| m-p7-27-05 3번 | critical | 2시간 제한은 모든 예약에 적용돼 야간에도 A가 참이고, 야간을 사전 요청해야 한다는 C도 참이다. | 질문을 `What extra step is required when booking the suite after 7 P.M.?` / `오후 7시 이후 시뮬레이션실을 예약할 때 추가로 무엇을 해야 하는가?`로 고친다. **반영** |
+| m-p7-27-09 1번 | high | 120명에게 공지를 보냈다는 발화는 120명이 등록했다는 정답을 뒷받침하지 않는다. | `One hundred and twenty nurses registered for the wound-care webinar, but our licence allows only 100 per live session.` / `간호사 120명이 등록했지만 라이선스상 실시간 세션 한 회에 100명만 입장할 수 있어요.`로 고친다. **반영** |
+| m-p7-27-09 4번 | high | 금요일까지 하라는 것은 등록자에게 요구한 일이다. 할러웨이가 연사에게 브리핑을 내일 보낸다는 C도 시간에 따라 해당할 수 있고 해설의 인용 시각은 2시 14분이 아니라 2시 15분이다. | `What will Ms. Holloway ask registrants to do by Friday?` / `할러웨이는 등록자에게 금요일까지 무엇을 해 달라고 할 것인가?`로 묻고 해설의 시각을 2시 15분으로 고친다. **반영** |
+| m-p7-27-12 2번 | high | `limited`는 3문단이 아니라 2문단에 있다. | 질문과 번역을 `paragraph 2` / `둘째 문단`으로 고친다. **다르게 반영: 인사말 포함 여부에 관계없이 허가 범위를 설명하는 문단을 특정함** |
+| m-p7-27-12 4번 | critical | 15근무일은 권장 처리 기간이고 10근무일 미만은 개강 전 처리를 보장하지 않는 기준이다. 무엇을 기준으로 한 ‘가장 늦은 날짜’인지 문항에 없다. | `Using the publisher's recommended 15-working-day processing period, what is the latest date to submit the form? Count Monday through Friday and assume no public holidays.`로 고치고 학기 시작일을 `Monday, September 22`로 적는다. **반영** |
+| m-p7-27-14 3번 | high | 기존 견적은 직장 응급처치와 재교육 두 과정을 포함하지만 자체 가격표의 과정당 예약비를 한 번만 부과한다. | 기존 견적의 예약비를 `Booking fee (two courses) / 2 / $120 / $240`으로, 총액을 `$1,530`으로 바꾸고 수정 견적 해설의 비교 금액도 맞춘다. **반영** |
+| m-p7-27-14 5번 | high | `figures`는 편지 첫째 본문 문단에 있는데 질문이 둘째 문단을 지목한다. | `paragraph 1` / `첫째 문단`으로 고친다. **다르게 반영: 인사말 포함 여부와 무관하게 해당 문단의 주제로 특정함** |
 | 28회 Part 1 | medium | 1~6번의 단색 3D 모형에서 동작과 유리·고무·비닐 등의 재질 단서가 희미하다. | 실제 사진으로 교체하고 정답과 세 오답의 관찰 근거를 다시 맞춘다. |
 | m-p1-28-01 | high | alt·해설에는 종이컵과 커피 기계가 등장하지만 사진에는 손잡이 달린 컵과 뚜껑 같은 원형 물체가 보인다. | B를 `Several cups are lined up on the table.` / `컵 여러 개가 탁자 위에 줄지어 있다.`로, alt·해설을 `한 사람이 컵들이 놓인 탁자 뒤에 서 있다.`로 고친다. |
 | m-p1-28-02 | critical | 정지 화면에서 전구의 탈착이나 전원 조작 여부를 확인할 수 없다. alt의 소파·새 전구 상자도 보이지 않는다. | C를 `A man is standing behind a table lamp.` / `남자가 탁상 조명 뒤에 서 있다.`로 바꾸고 A는 `The lamp is lying on the floor.` / `조명이 바닥에 눕혀져 있다.`로 바꾼다. |
