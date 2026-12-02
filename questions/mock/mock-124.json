@@ -80,7 +80,7 @@
       "두 사람이 탁자에 앉아 있다.",
       "여자가 커튼을 한쪽으로 당기고 있다.",
       "남자가 헬멧에 글을 쓰고 있다.",
-      "한 사람이 양손으로 헬멧을 들고 있다."
+      "한 사람이 양손으로 헬멧을 잡고 있다."
      ]
     },
     "explain": "(D) 여자가 선반의 헬멧 하나를 양손으로 잡고 있다. (A) 탁자 앞 두 사람은 서 있다. (C) 남자는 클립보드를 들 뿐 헬멧에 쓰지 않고, (B) 여자는 커튼에서 떨어져 있다. helmet은 머리를 보호하는 헬멧이다.",
@@ -539,7 +539,7 @@
       "카운터는 정문 옆에 있어요.",
       "일요일에만 운영을 안 해요."
      ],
-     "q": "무인 창구는 어느 요일에 반납을 받나요?"
+     "q": "키오스크는 어느 요일에 반납을 받나요?"
     },
     "explain": "(C)의 “It's shut only on Sundays”는 일요일에만 키오스크가 닫혀 그 외 요일에 반품을 받는다는 뜻이다. (A)는 아침에 열쇠를 반납했다는 말이고, (B)는 카운터 위치라 반품 가능한 요일을 알려 주지 않는다. shut은 여기서 ‘문을 닫은’이다.",
     "trap": [
@@ -749,7 +749,7 @@
      ],
      "q": "리허설 홀이 주 사무실에서 얼마나 멀어요?"
     },
-    "explain": "본사에서 리허설장까지의 거리는 (B)의 “About two blocks away”대로 약 두 블록이다. (A)는 사무실을 열었던 과거 시점이고, (C)는 홀을 네 시간 예약했다는 말로 두 곳 사이 거리가 아니다. block은 여기서 ‘교차로 사이의 한 구간’이다.",
+    "explain": "주 사무실에서 리허설장까지의 거리는 (B)의 “About two blocks away”대로 약 두 블록이다. (A)는 사무실을 열었던 과거 시점이고, (C)는 홀을 네 시간 예약했다는 말로 두 곳 사이 거리가 아니다. block은 여기서 ‘교차로 사이의 한 구간’이다.",
     "trap": [
      "wh-mismatch",
      "repeat-word"
@@ -880,7 +880,7 @@
       "type": "reason",
       "q": "Why will some employees start work earlier?",
       "choices": [
-       "To accept deliveries before the center opens",
+       "To accept deliveries before visitors arrive",
        "To guide visitors through a new entrance",
        "To fix the sign at the reception desk",
        "To count the cars in the parking lot"
@@ -888,7 +888,7 @@
       "answer": 0,
       "ko": {
        "choices": [
-        "센터가 열리기 전에 배송품을 받으려고",
+        "방문객이 오기 전에 배송품을 받으려고",
         "새 입구를 이용하도록 관람객을 안내하려고",
         "접수대의 안내판을 고치려고",
         "주차장에서 차량을 세려고"
@@ -923,7 +923,7 @@
       "q": "What will the woman check?",
       "choices": [
        "Whether a reception sign is ready",
-       "When an exterior light comes on",
+       "Whether an outside light can come on before six",
        "Whether the visitor parking lot is full",
        "How many deliveries to expect"
       ],
@@ -931,7 +931,7 @@
       "ko": {
        "choices": [
         "접수 안내판이 준비됐는지",
-        "외부 조명이 언제 켜지는지",
+        "외부 조명을 여섯 시 전에 켤 수 있는지",
         "관람객 주차장이 가득 찼는지",
         "배송이 몇 건 올 예정인지"
        ],
@@ -1059,7 +1059,7 @@
      },
      {
       "s": "M",
-      "t": "The shortest path is through the side yard. It would be fine if the wooden fence could be opened wide enough."
+      "t": "The shortest path is through the side yard. It would be fine if the gate in the wooden fence could be opened wide enough."
      },
      {
       "s": "M2",
@@ -1084,7 +1084,7 @@
     ],
     "scriptKo": [
      "포런 승마 학교 새 헛간의 첫 작업일은 금요일이에요. 자원봉사자 한 분이 옛 지붕 판을 가져가기로 했는데 트레일러까지 빈 경로가 필요해요.",
-     "가장 짧은 길은 옆마당을 지나가는 거예요. 나무 울타리를 충분히 넓게 열 수 있다면 괜찮겠어요.",
+     "가장 짧은 길은 옆마당을 지나가는 거예요. 나무 울타리의 문을 충분히 넓게 열 수 있다면 괜찮겠어요.",
      "울타리에 달린 문을 도색하려고 떼어 놨어요. 오늘은 열린 곳으로 지나갈 수 있지만 도색팀이 내일 복구할 계획이에요.",
      "토요일까지 기다려 달라고 하겠습니다. 길에 긴 사다리가 있어요. 먼저 그걸 옮길까요?",
      "새 지붕을 다 재면 사다리를 보관실로 옮길게요.",
@@ -1166,7 +1166,7 @@
     "script": [
      {
       "s": "M",
-      "t": "A customer bought the mixed herb box at Rannell Pantry and found two packets of the same herb inside. We set out the boxes as gifts, so I worry there could be more like that."
+      "t": "A customer bought the mixed herb box at Rannell Pantry and found two packets of the same herb inside. We packed the gift boxes in one batch, so I worry there could be more like that."
      },
      {
       "s": "W",
@@ -1190,7 +1190,7 @@
      }
     ],
     "scriptKo": [
-     "고객이 래널 팬트리에서 허브 모음 상자를 샀는데 같은 허브가 두 봉지 들어 있었어요. 선물용으로 진열한 제품이라 그런 상자가 더 있을까 걱정돼요.",
+     "고객이 래널 팬트리에서 허브 모음 상자를 샀는데 같은 허브가 두 봉지 들어 있었어요. 선물용 상자를 한꺼번에 포장해서 같은 문제가 있는 상자가 더 있을까 걱정돼요.",
      "외부 표찰의 날짜로 포장한 직원이 누구인지 알 수 있나요?",
      "상자에는 월요일 도장이 있는데 그날 세 사람이 포장했어요. 월요일 상자는 아직 모두 선반 한 구역에 있어요.",
      "다시 판매하기 전에 몇 개 확인해 봐요. 고객에게 빠진 봉지는 오늘 드릴 수 있겠어요.",
@@ -1720,11 +1720,11 @@
      }
     ],
     "scriptKo": [
-     "렐롬 신발 수리 워크숍은 이번 토요일 여섯 명을 예약했어요. 네 명 더 오고 싶어 하는데 작업 장갑이 충분하지 않은 것 같아요.",
+     "이번 토요일 렐롬 신발 수리 워크숍에는 여섯 명이 예약했어요. 네 명 더 오고 싶어 하는데 작업 장갑이 충분하지 않은 것 같아요.",
      "앞 수납장에 여섯 켤레 있고 도마 밑 수납장에 몇 켤레 더 있어요.",
      "어제 봤어요. 그건 버클을 분류할 때 쓰는 얇은 장갑이라 시범 때 손가락을 보호하지 못해요.",
      "그럼 강사에게 자기 작업실의 여분 네 켤레를 가져오라고 할게요.",
-     "그가 아침 방문 일을 나가기 전에 부탁할 수 있어요?",
+     "그가 아침 순회 업무를 나가기 전에 부탁할 수 있어요?",
      "지금 전화할게요. 벌써 떠났으면 작업실 열쇠 옆에 메모를 둘게요."
     ],
     "graphic": null,
@@ -1858,7 +1858,7 @@
      },
      {
       "type": "intention",
-      "q": "What does the woman mean by “stretch it to the horizon”?",
+      "q": "What does the woman mean when she says, “We don't need to stretch it to the horizon”?",
       "choices": [
        "The photograph should be taken from farther away.",
        "The directions should be printed in larger type.",
@@ -1873,7 +1873,7 @@
         "이미지가 슬라이드 일부만 차지해도 된다.",
         "화면을 수리하러 보내야 한다."
        ],
-       "q": "여자는 “화면 끝까지 늘이다”라는 말로 무엇을 뜻하는가?"
+       "q": "여자가 “사진을 화면 끝까지 늘일 필요는 없어요”라고 한 뜻은 무엇인가?"
       },
       "explain": "“Put it on the left and leave room”으로 (C) 사진을 왼쪽에 두고 나머지에 글을 넣는다. (D) 수리, (B) 안내 글자 크기, (A) 재촬영 거리와는 다르다. stretch는 원래보다 길거나 넓게 늘이다라는 뜻이다."
      },
@@ -1968,7 +1968,7 @@
     "questions": [
      {
       "type": "graphic",
-      "q": "Look at the graphic. Which lamp is available for the demonstration?",
+      "q": "Look at the graphic. Which lamp meets the requirements for the demonstration?",
       "choices": [
        "Lamp P",
        "Lamp S",
@@ -1983,7 +1983,7 @@
         "R 조명",
         "Q 조명"
        ],
-       "q": "도표를 보시오. 시연에 사용할 수 있는 조명은 어느 것인가?"
+       "q": "도표를 보시오. 어느 조명이 시연 조건을 충족하는가?"
       },
       "explain": "“Forty minutes” 이상 필요하고 최다 잔량은 저녁용이다. (C) R이 50분이라 적합하다. (A) P의 20분과 (D) Q의 35분은 부족하고, (B) S의 60분은 이미 확보한 조명이다. remaining charge는 충전 잔량이다."
      },
@@ -2066,7 +2066,7 @@
      "디자인 모임에서 내일 패린 센터에 모여요. 네 명일 줄 알았는데 오전 모임에서 한 명 합류해요.",
      "여전히 인쇄한 도안 세 개를 비교해야 하나요, 아니면 모델 작업으로 넘어갔나요?",
      "둘 다요. 고객이 더 큰 모형 수정 두 건을 보냈고 그걸 고치면서 원래 도안을 봐야 해요.",
-     "모형을 들여올 수 있는 곳을 예약할게요. 고객이 수정한 사진을 요구했나요?",
+     "모형을 들여올 수 있는 곳을 예약할게요. 고객이 수정 사항을 사진으로 보여 달라고 했나요?",
      "아직은요. 일단 끝나면 수정한 모형을 잠긴 사무실에 두세요. 금요일에는 고객이 가지러 올 수 있어야 합니다.",
      "시작하기 전에 열쇠를 받을게요."
     ],
@@ -2199,7 +2199,7 @@
      }
     ],
     "scriptKo": [
-     "내일 르넬 디자인 사무소에서 시청 검토 데스크로 수정한 계획을 보내야 해요. 고객이 네 시보다 충분히 일찍 도착하도록 우선 배송으로 보내 달래요.",
+     "내일 르넬 디자인 사무소에서 시청 검토 데스크로 수정 도면을 보내야 해요. 고객이 우선 배송으로 보내 시청에 오후 네 시보다 훨씬 일찍 도착하게 해 달래요.",
      "운송업체 일반 요금이 지난주에 바뀌었어요. 전에 어느 경로가 가장 저렴했나요?",
      "P 경로였어요. 이제 일반 요금만 보지 말고 우선 요금까지 포함한 총액을 비교해야 해요.",
      "기한을 맞추는 가장 싼 옵션을 고릅시다. 운송업체가 우선 배송은 모두 세 시 전에 도착한다고 약속해요.",
@@ -2535,7 +2535,7 @@
      }
     ],
     "scriptKo": [
-     "퀴스텔 시계 공장의 왼쪽 낮은 받침 위에 목재 블록 여러 개가 있습니다. 수납장 제작자는 안의 작은 바퀴를 시험하는 동안 그것으로 시계 케이스를 들어 올렸습니다.",
+     "퀴스텔 시계 공장의 왼쪽 낮은 받침 위에 목재 블록 여러 개가 있습니다. 시계 외함을 만든 목공들은 내부의 작은 바퀴를 시험하는 동안 그 블록으로 외함을 들어 올렸습니다.",
      "블록 옆마다 글자 하나를 파 놓았습니다. 케이스 높이가 여러 가지여서 어느 모델에 맞는지 그 글자가 나타냅니다.",
      "유리 진열장에 있는 케이스 밑면을 보세요. 블록이 나무에 자국을 남긴 곳을 볼 수 있습니다.",
      "오늘은 진열장을 열지 않습니다. 대신 볼 수 있는 실물 크기 사진이 있습니다.",
@@ -2737,10 +2737,10 @@
      }
     ],
     "scriptKo": [
-     "펠런 운하 행사 사무소에서 내일 배 행렬의 수정 계획을 발표했습니다. 학교 단체는 줄 설 자리가 더 많은 북쪽 강변에서 관람하도록 초청됩니다.",
+     "펠런 운하 행사 사무소에서 내일 배 행렬의 수정 계획을 발표했습니다. 학교 단체는 줄 설 자리가 더 많은 운하 북쪽 둑에서 관람하도록 초청됩니다.",
      "행렬 전에는 인도교를 열어 둡니다. 첫 배가 보이면 혼잡을 막기 위해 안내 직원이 다리에서 벗어난 쪽으로 안내합니다.",
      "다리를 관람 장소로 삼지 마세요. 방문자 센터 옆 포장 구역에서도 배는 잘 보입니다.",
-     "높낮이가 평평한 길이 필요한 분은 센터 뒤 길로 오세요. 열 시 전부터 모퉁이에 직원이 있겠습니다.",
+     "높이 차가 없는 길이 필요한 분은 센터 뒤 길로 오세요. 열 시 전부터 모퉁이에 직원이 있겠습니다.",
      "내일 아침 프로그램 중에 또 안내하겠습니다."
     ],
     "graphic": null,
@@ -2759,12 +2759,12 @@
        "choices": [
         "방문자 센터 뒤에서",
         "행사 사무실 안에서",
-        "운하 북쪽 강변에서",
+        "운하 북쪽 둑에서",
         "인도교에 서서"
        ],
        "q": "학교 단체가 어디에서 행렬을 보도록 권하는가?"
       },
-      "explain": "“watch from the north bank”라서 (C)다. (A) 센터 뒤는 접근 경로이고, (D)는 복잡해져 관람하지 말라고 한다. (B) 행사 사무소는 수정 계획을 낸 곳이다. bank는 여기서 강이나 운하의 둑이다."
+      "explain": "“watch from the north bank”라서 (C)다. (A) 센터 뒤는 접근 경로이고, (D) 인도교에서는 인파가 몰릴 수 있어 관람하지 말라고 한다. (B) 행사 사무소는 수정 계획을 낸 곳이다. bank는 여기서 강이나 운하의 둑이다."
      },
      {
       "type": "intention",
@@ -3088,7 +3088,7 @@
        ],
        "q": "무엇을 선반에 남겨야 하는가?"
       },
-      "explain": "“The dark blue bottle belongs to the catering team and should stay”라 (C)다. (D)와 (A)의 용기 및 (B)의 뚜껑은 본인 것인지 확인해 가져갈 수 있다. belong to는 ~의 소유다라는 뜻이다."
+      "explain": "“The dark blue bottle belongs to the catering team and should stay”라 (C)다. (A)의 컵, (B)의 뚜껑, (D)의 젖은 도시락통은 본인 물건이면 가져갈 수 있다. belong to는 ~의 소유다라는 뜻이다."
      },
      {
       "type": "detail",
@@ -3141,7 +3141,7 @@
      }
     ],
     "scriptKo": [
-     "패너 섬유 박물관 위층 방에 오신 것을 환영합니다. 진열장 네 개에 이 지역 공장의 작업복을 전시합니다. 판에 있는 날짜는 작품별 제작 연도입니다.",
+     "패너 섬유 박물관 위층 방에 오신 것을 환영합니다. 진열장 네 개에 이 지역 공장의 작업복을 전시합니다. 판에 있는 날짜는 작업복마다 제작된 연도입니다.",
      "제가 안내할 일행은 1965년 다음 10년을 공부하고 있습니다. 해당 기간 중 원래 옷과 직접 만져 볼 별도 천이 모두 있는 진열장부터 가겠습니다.",
      "작은 받침 위의 견본만 만져 주세요. 유리 안의 재킷은 너무 약해서 옮길 수 없습니다.",
      "다음 방에는 직원이 근무 뒤 이 옷을 어떻게 세탁했는지 설명하는 녹음이 있습니다.",
@@ -3274,7 +3274,7 @@
     "scriptKo": [
      "이동 도서관이 내일 학교에 새 동물 이야기책을 가져갑니다. 적어도 40부가 필요하지만 카트에는 상자 네 개만 들어갑니다.",
      "표에서 묶음 크기 하나를 고르세요. 작은 상자가 큰 것 위에서 미끄러지므로 크기를 섞지 마세요.",
-     "상자 네 개를 실었을 때 40부가 넘는 여분이 가장 적은 크기를 써 보세요. 주말 방문객이 볼 책도 충분히 선반에 남겨야 합니다.",
+     "상자 네 개를 실었을 때 40부를 초과하는 책의 수가 가장 적은 규격를 써 보세요. 주말 방문객이 볼 책도 충분히 선반에 남겨야 합니다.",
      "배송 전표에 수량을 적어 기사를 위해 앞 데스크에 두세요.",
      "카트는 8시 반에 외투 걸이 근처에 있을 겁니다."
     ],
@@ -3606,7 +3606,7 @@
    {
     "type": "prep-conj",
     "difficulty": 2,
-    "q": "The facilities team places mats ------- both entrance doors whenever it expects a heavy shower.",
+    "q": "The facilities team places mats ------- both entrance doors whenever it expects a heavy shower, so visitors can wipe their shoes as they enter.",
     "choices": [
      "during",
      "among",
@@ -3614,8 +3614,8 @@
      "beside"
     ],
     "answer": 3,
-    "ko": "시설팀은 소나기가 세차게 올 것으로 예상될 때마다 입구의 문 두 곳 옆에 매트를 둔다.",
-    "explain": "실제로 매트를 두는 위치가 두 입구 문 근처 바닥이다. (D) beside가 맞다. (B)는 여럿 사이, (A)는 기간, (C)는 머리 위의 높은 위치라 출입문 바닥에 매트를 두는 용도와 맞지 않는다. shower는 여기서 짧고 강한 비다.",
+    "ko": "시설팀은 소나기가 세차게 올 것으로 예상될 때마다 방문객이 들어오면서 신발을 닦을 수 있게 출입문 두 곳 옆에 매트를 둔다.",
+    "explain": "“wipe their shoes as they enter” 하려면 문 옆 바닥에 매트가 있어야 하므로 (D) beside가 알맞다. (A) during 뒤에는 기간을 나타내는 말이 와야 한다. (B) among은 여럿 사이를 가리키므로 both entrance doors와 어울리지 않는다. (C) above는 문 위쪽이라 신발을 닦을 수 없다. shower는 ‘소나기’다.",
     "id": "m-p5-124-15",
     "test": 124
    },
@@ -3830,7 +3830,7 @@
    {
     "type": "vocab",
     "difficulty": 3,
-    "q": "The restaurant asked its suppliers to ------- the delivery time shown on the first e-mail because the kitchen will be closed until eleven.",
+    "q": "The restaurant asked its suppliers to ------- the delivery time shown in the first e-mail from ten to eleven thirty, after the kitchen opens.",
     "choices": [
      "amend",
      "install",
@@ -3838,8 +3838,8 @@
      "borrow"
     ],
     "answer": 0,
-    "ko": "식당은 주방이 열한 시까지 닫혀 있어 공급업체에 첫 이메일의 배송 시각을 수정해 달라고 요청했다.",
-    "explain": "“the kitchen will be closed until eleven”이므로 첫 이메일의 배달 시간을 고치는 (A) amend가 맞다. (C) 정보 생략, (D) 대여, (B) 설치는 주방이 비어 있는 시간대를 피하도록 기존 일정을 바꾸는 조치와 다르다. amend는 ‘이미 정한 내용을 고치다’라는 뜻이다.",
+    "ko": "식당은 공급업체에 첫 이메일의 배송 시각을 열 시에서 주방이 문을 연 뒤인 열한 시 반으로 수정해 달라고 요청했다.",
+    "explain": "“from ten to eleven thirty”는 첫 이메일의 배송 시각을 다른 시각으로 변경해 달라는 뜻이므로 (A) amend가 맞다. (B) install은 장비나 소프트웨어를 설치하는 말이다. (C) omit은 기존 시각을 빼는 동작만 뜻해 새 일정으로 바꾸라는 요청에 부족하다. (D) borrow를 쓰면 배송 시각을 빌린다는 뜻이 된다. amend는 ‘이미 정한 내용을 수정하다’라는 뜻이다.",
     "id": "m-p5-124-29",
     "test": 124
    },
@@ -3870,7 +3870,7 @@
     ],
     "paragraphs": [
      "Please use the smaller maps for Tuesday's tours. An extra film will be shown in the room beside the staircase, so visitors will not be able to walk through it to the upper displays. {1} We will keep that route open all day to avoid sending a group back through the lobby.",
-     "Check that the new route is {2} marked on each map. Guides should refer to the display numbers at every stop {3} giving directions using the names of rooms. Several numbers are missing from the large wall sign. If a visitor asks about an item that was moved from its case into a crate for a future exhibition, note its name in the box labeled {4} items."
+     "Check that the new route is {2} marked on each map. Guides should refer to the display numbers at every stop {3} giving directions using the names of rooms. Several numbers are missing from the large wall sign. If a visitor asks about an item that was moved from its case into a crate for a future exhibition, note its name in the box labeled {4} items. This box tracks every item being held for later display, regardless of its condition or any number on the crate."
     ],
     "headingKo": [
      "수신: 켄윅 시계 박물관 안내 데스크",
@@ -3878,7 +3878,7 @@
     ],
     "paragraphsKo": [
      "화요일 투어에는 더 작은 지도를 써 주세요. 계단 옆 방에서 영화를 추가로 틀어 관람객이 그 방을 지나 위쪽 전시로 갈 수 없습니다. {1} 단체가 로비를 돌아가지 않게 그 경로는 하루 종일 열어 두겠습니다.",
-     "모든 지도에 새 경로가 {2} 표시됐는지 확인하세요. 안내자는 방 이름으로 길을 {3} 정차 위치마다 전시 번호를 말하세요. 큰 벽 표지판에는 번호가 몇 개 빠졌습니다. 나중에 다시 전시하려고 진열장에서 꺼내 상자에 담아 둔 물건을 방문객이 묻는다면 {4} 물품 칸에 이름을 적으세요."
+     "모든 지도에 새 경로가 {2} 표시됐는지 확인하세요. 안내자는 방 이름으로 길을 {3} 정차 위치마다 전시 번호를 말하세요. 큰 벽 표지판에는 번호가 몇 개 빠졌습니다. 나중에 다시 전시하려고 진열장에서 꺼내 상자에 담아 둔 물건을 방문객이 묻는다면 {4} 물품 칸에 이름을 적으세요. 이 칸에는 보관 상자의 번호나 물품 상태와 관계없이 추후 전시를 위해 맡겨 둔 모든 물품을 기록합니다."
     ],
     "questions": [
      {
@@ -3939,7 +3939,7 @@
         "안내하자마자"
        ]
       },
-      "explain": "방 이름을 쓰는 대신 전시 번호로 설명하라는 말이다. (B) instead of 뒤에 동명사 giving이 붙는다. (D)·(A)·(C)는 보통 절을 이끌고 각각 시점, 이유, 시작점을 나타내어 대체 방식을 표시하지 않는다. refer to는 어떤 정보를 가리키거나 언급하다라는 뜻이다."
+      "explain": "방 이름을 쓰는 대신 전시 번호로 설명하라는 말이다. (B) instead of 뒤에 동명사 giving이 붙는다. (A) because는 이유를 나타내며 바로 뒤의 giving을 이유절로 이끌 수 없다. (C) since는 시간이나 이유를 이끌어 전시 번호를 쓰라는 대체 지시를 전달하지 못한다. (D) as soon as는 한 행동 다음에 곧바로 일어나는 행동을 나타낸다. refer to는 어떤 정보를 가리키거나 언급하다라는 뜻이다."
      },
      {
       "blank": 4,
@@ -3959,7 +3959,7 @@
         "보관 중인"
        ]
       },
-      "explain": "앞에 “an item that was moved from its case into a crate for a future exhibition”라 하므로 그 상태인 (D) stored가 맞다. (A)는 깨지기 쉬운, (C)는 자리를 잘못 둔, (B)는 번호가 붙은 품목이라 보관 상태 자체를 뜻하지 않는다. in storage는 창고 등에 보관 중인이다."
+      "explain": "“every item being held for later display”에 따라 나중에 전시할 물품을 보관 중이라고 기록하는 칸이므로 (D) stored가 맞다. (A) fragile은 깨지기 쉬운 품목만 가리킨다. (B) numbered는 번호를 붙인 품목을 가리키며, 벽 표지판의 번호 누락은 앞 문장의 별도 문제다. (C) misplaced는 잘못된 곳에 놓인 상태인데 물품은 향후 전시를 위해 옮겼다. in storage는 ‘보관 중인’이라는 뜻이다."
      }
     ],
     "id": "m-p6-124-01",
@@ -4032,7 +4032,7 @@
       "ko": {
        "choices": [
         "한 것처럼",
-        "하지 않더라도",
+        "하더라도",
         "한 반면",
         "한 경우에"
        ]
@@ -4468,7 +4468,7 @@
        "오후 2시 52분, 리타 폰: 기사가 그 문이 잠겼대요. 창고에 열어 줄 사람이 있나요?",
        "오후 2시 53분, 파벨 퀸: 네 시까지는 없어요. 기사에게 정문으로 가서 계산원에게 수거 메시지를 보여 달라고 해요.",
        "오후 2시 55분, 리타 폰: 전할게요. 계산원은 어느 상자에 액자에 든 인화본이 있는지 알아요?",
-       "인화물은 수평을 유지해야 해요. 오후 2시 56분, 파벨 퀸: 은색 라벨이 붙은 좁은 것에 있어요. 그건 평평하게 들어 달라고 말해 주세요.",
+       "오후 2시 56분, 파벨 퀸: 인화물은 수평을 유지해야 해요. 은색 라벨이 붙은 좁은 것에 있어요. 그건 평평하게 들어 달라고 말해 주세요.",
        "오후 2시 58분, 리타 폰: 알겠어요. 모든 상자를 승합차에 실으면 전화하게 할게요."
       ]
      }
@@ -4591,7 +4591,7 @@
        ],
        "q": "언제 장비를 원래 장비 구역에 돌려놓을 수 있는가?"
       },
-      "explain": "“once the night supervisor checks the work at noon”라 (C)다. (B) 일요일은 짐을 옮기고 (D) 청소를 시작할 때가 아니다. (A) 두 시 회의는 별도로 평소처럼 진행한다. once는 ~하는 즉시 또는 ~한 뒤에라는 뜻이다."
+      "explain": "“once the night supervisor checks the work at noon”라 (C)다. (A) 회의는 평소처럼 두 시에 열리며 재배치의 전제 조건이 아니다. (B) 일요일 근무가 시작되기 전에는 월요일 청소가 아직 이루어지지 않았다. (D) 청소 직원이 들어와도 관리자의 확인까지 기다려야 한다. once는 ~하는 즉시 또는 ~한 뒤에라는 뜻이다."
      }
     ],
     "id": "m-p7-124-04",
@@ -5067,7 +5067,7 @@
        "오전 10시 8분, 리사 페너: 고마워요. 기사용으로 그 문을 사진으로 찍어 줄래요? 공원 그쪽으로 물건을 배달한 적이 없대요.",
        "오전 10시 9분, 폴라 러스크: 네. 잠깐 멈출 수 있는 하역 구역이 어디인지 사진에 화살표도 표시할게요.",
        "오전 10시 11분, 퀸 펠러: 기부 페이지도 고쳐야 해요. 벤치 가격만 포함된 옛 합계를 아직 쓰고 있어요.",
-       "그 금액은 당장은 확정하지 말아요. 오전 10시 12분, 리사 페너: 그러기 전에 배송비가 나올 때까지 기다려 주세요. 사무실 직원이 점심에서 돌아오면 잔액을 확인할게요.",
+       "오전 10시 12분, 리사 페너: 그 금액은 당장은 확정하지 말아요. 그러기 전에 배송비가 나올 때까지 기다려 주세요. 사무실 직원이 점심에서 돌아오면 잔액을 확인할게요.",
        "오전 10시 13분, 퀸 펠러: 알겠어요. 그동안 공급업체에 명판을 볼 수 있는 때를 물어볼게요. 두 가지 배치 중 고르기 어렵다면 각인하기 전에 공급업체에서 사진을 보내 줄 수 있어요."
       ]
      }
@@ -5119,7 +5119,7 @@
       "type": "intention",
       "q": "At 10:12 A.M., what does Ms. Penner mean by “Leave that figure in pencil for now”?",
       "choices": [
-       "The amount on the donation page should wait for the delivery cost.",
+       "They should wait for the delivery cost before updating the amount on the donation page.",
        "The plaque should be designed in pencil before it is engraved.",
        "The supplier should keep the bench price the same as before.",
        "The driver should mark a parking bay on the delivery receipt."
@@ -5155,7 +5155,7 @@
        ],
        "q": "펠러 씨는 기다리는 동안 무엇을 하겠다고 하는가?"
       },
-      "explain": "“ask the supplier when the plaque will be ready for us to inspect”이므로 (D)다. (C) 기사가 별도 가격을 계산하며 (A) 잔액은 페너가 확인한다. (B) 우유 시간 자체를 바꾸려는 게 아니다. in the meantime은 그동안이라는 뜻이다."
+      "explain": "“ask the supplier when the plaque will be ready for us to inspect”이므로 (D)다. (C) 공급업체가 별도로 배송 견적을 내고 있으며 (A) 잔액은 페너가 확인한다. (B) 우유 시간 자체를 바꾸려는 게 아니다. in the meantime은 그동안이라는 뜻이다."
      }
     ],
     "id": "m-p7-124-09",
@@ -6387,7 +6387,7 @@
       "body": [
        "During today's inspection of the courtyard display, I found a hairline crack at the top of the panel beside the drinking fountain. The frame is sound. The crack stops at an outer corner and none of the lettering is affected, but it could spread when we lift the panel during next month's repairs. I've marked the back with a pencil so the maintenance crew can find it.",
        "Please issue a temporary panel from stock. I'd like visitors to be able to read the same information while ours is away. The original is 38 centimeters wide, and our frame can hold a replacement up to 40 centimeters wide. This frame slides over the panel from the front, so the edges need to be smooth. The courtyard is open to the rain.",
-       "One member of my staff can collect the replacement on the morning of May 12. I'll leave the original in place until that person arrives with the temporary one."
+       "One member of my staff can collect the replacement on the morning of May 12. If it is unavailable that morning, I can send someone after lunch. I'll leave the original in place until that person arrives with the temporary one."
       ]
      },
      {
@@ -6459,7 +6459,7 @@
       "body": [
        "오늘 안뜰 안내판을 점검하다가 식수대 옆 패널 상단에서 실금이 난 것을 발견했습니다. 프레임은 멀쩡합니다. 실금이 바깥쪽 모서리에서 끝나 글자에는 영향이 없지만 다음 달 보수 때 패널을 들어 올리면 더 번질 수 있습니다. 유지보수팀이 위치를 찾도록 뒷면에 연필로 표시했습니다.",
        "창고 재고 가운데 임시 패널을 내어 주세요. 기존 패널을 맡긴 동안에도 방문객이 같은 안내를 읽을 수 있으면 합니다. 원본은 폭이 38센티미터이며 프레임에는 최대 40센티미터 폭의 교체품을 끼울 수 있습니다. 프레임을 패널 앞에서 밀어 끼우는 방식이라 가장자리가 매끄러워야 합니다. 안뜰은 비를 맞는 곳입니다.",
-       "직원 한 명이 5월 12일 오전에 교체품을 수령할 수 있습니다. 그 직원이 임시 패널을 가지고 도착할 때까지 원본은 그대로 두겠습니다."
+       "직원 한 명이 5월 12일 오전에 교체품을 수령할 수 있습니다. 오전에 준비되지 않으면 점심 이후에 직원을 보낼 수 있습니다. 그 직원이 임시 패널을 가지고 도착할 때까지 원본은 그대로 두겠습니다."
       ]
      },
      {
@@ -6604,7 +6604,7 @@
        ],
        "q": "교체 패널을 어디에서 수령할 가능성이 가장 높은가?"
       },
-      "explain": "프레임과 비 노출 조건을 재고표에 대조하면 PF39만 맞는다. 답장의 “due back just after lunch”와 “the handover moves to the south gate”를 연결하면 (D)다. (C)는 오전 수령처, (A)는 두 문의 위치를 보여 주는 곳, (B)는 원래 안내판 위치다. handover는 ‘인계’다.",
+      "explain": "조건에 맞는 PF39는 “due back just after lunch”이고, 센 씨도 “I can send someone after lunch”라고 한다. 점심 이후 인계 장소는 남문이므로 (D)다. (A) 입구 지도는 수령 장소를 안내하기 위한 것이다. (B) 식수대 옆에는 원래 패널이 있다. (C) 서문은 PF39가 돌아오기 전인 오전에만 수령 장소로 쓰인다. handover는 ‘인계’다.",
       "crossRef": true
      },
      {
