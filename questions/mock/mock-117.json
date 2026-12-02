@@ -346,20 +346,20 @@
         "difficulty": 3,
         "q": "You haven't copied the signed page yet, have you?",
         "choices": [
-          "Yes, the signature belongs to me.",
+          "That signature is easy to read.",
           "I bought a copy of the latest guide.",
           "I haven't even taken it out of the envelope."
         ],
         "answer": 2,
         "ko": {
           "choices": [
-            "네, 제 서명이에요.",
+            "그 서명은 알아보기 쉬워요.",
             "최신 안내서 한 권을 샀어요.",
             "아직 봉투에서 꺼내지도 않았어요."
           ],
           "q": "서명한 쪽은 아직 복사하지 않았죠?"
         },
-        "explain": "서명된 쪽을 아직 복사하지 않았는지에 (C)는 “I haven't even taken it out of the envelope”라며 봉투에서 꺼내지도 않았다고 답한다. (A)는 서명자가 자신임을 확인할 뿐이며, (B)는 최신 안내서 한 부를 구매한 일이다. even은 여기서 ‘~조차’라는 뜻이다.",
+        "explain": "서명된 쪽을 아직 복사하지 않았는지에 (C)는 “I haven't even taken it out of the envelope”라며 봉투에서 꺼내지도 않았다고 답한다. (A)는 서명을 읽기 쉽다는 말로 복사 여부를 알려 주지 않으며, (B)는 최신 안내서 한 부를 구매한 일이다. even은 여기서 ‘~조차’라는 뜻이다.",
         "trap": [
           "related-word",
           "repeat-word"
@@ -870,7 +870,7 @@
           "대기실 의자의 금속 발 받침대가 오늘 아침 도착했어요. 두 개씩 포장돼 왔지만, 수량을 세려고 보관실 테이블에 하나씩 놓았어요.",
           "두 줄에 쓸 만큼 있었나요? 앞줄에는 열두 개, 벽 쪽 줄에는 열 개가 필요해요.",
           "총 스물네 개예요. 의자에 달고 남은 두 개는 비품실에 둘게요.",
-          "좋아요. 설치 기사가 10분 안에 오는데 정문이 아직 잠겨 있네요.",
+          "좋아요. 설치 기사가 10분 후에 오는데 정문이 아직 잠겨 있네요.",
           "제가 들여보낼게요. 어느 초인종이 연결돼 있죠?",
           "접수 창구 옆에 있는 거요."
         ],
@@ -1557,7 +1557,7 @@
               ],
               "q": "장비 사용 업체에 별도로 청구하는 것은 무엇인가?"
             },
-            "explain": "“The machine room has its own account”라 장비 운영자에게 기계실 전력비를 따로 청구해 (D)다. (A) 이웃 작업실 임대료는 나누는 항목이 아니고 (B)의 난방과 (C)의 조명은 공용 공간 임대 조건에 포함된다. account는 여기서 ‘별도 청구 계정’이다."
+            "explain": "“The machine room has its own account”라 장비 운영자에게 기계실 전력비를 따로 청구해 (D)다. (A) 이웃 작업실 임대료는 나누는 항목이 아니고 (B)의 난방과 (C)의 조명은 고객 이용 구역에서 임대료에 포함된 항목이다. account는 여기서 ‘별도 청구 계정’이다."
           },
           {
             "type": "next",
@@ -1827,7 +1827,7 @@
         ],
         "scriptKo": [
           "휴대용 기기 가방 열쇠가 도착했나요? 입고 담당자가 작은 봉투를 보라는데, 봉투 두 개에 같은 번호가 적혀 있어요.",
-          "열쇠가 똑같나요? 공급업체에서 가방마다 여분 열쇠를 넣을 때가 있어요.",
+          "열쇠가 똑같나요? 공급업체에서 가방마다 같은 열쇠의 복제본를 넣을 때가 있어요.",
           "길이가 달라요. 긴 건 제 자물쇠에 맞지만 짧은 걸 다른 가방에 써 보지는 않았어요.",
           "공급업체에 연락하기 전에 써 보세요. 두 열쇠가 각각 맞으면 봉투는 우리가 표시할 수 있어요.",
           "지금 확인할게요. 그 유성펜 좀 빌려도 될까요?",
@@ -2168,7 +2168,7 @@
               ],
               "q": "시각 자료를 보라. 여자는 어느 시간대를 골라야 하는가?"
             },
-            "explain": "“I can get here by nine forty”이고 12분 녹음을 10시 45분 전에 마쳐야 하므로 가능한 가장 이른 회차는 (A) Quartz다. (B)는 도착 전이고 (C)는 약속 전 끝나지만 더 늦게 시작하며, (D)는 약속 뒤다. slot은 ‘예약 시간대’다."
+            "explain": "“I can get here by nine forty”이고 12분 녹음을 10시 45분 전에 마쳐야 하므로 가능한 가장 이른 회차인 (A) Quartz는 10시에 시작해 10시 12분에 끝난다. (B)는 도착 전이고 (C)는 약속 전 끝나지만 더 늦게 시작하며, (D)는 약속 뒤다. slot은 ‘예약 시간대’다."
           }
         ],
         "id": "m-p3-117-12",
@@ -2588,7 +2588,7 @@
               ],
               "q": "고객은 어떤 견본을 빌릴 수 있는가?"
             },
-            "explain": "“only one of each is mounted on the wall”이고 “borrow a loose sample”이라 하므로 (C) 벽에 붙이지 않은 낱개 견본이다. (A) 번호 없는 견본을 빌리게 하거나, (B) 설계용 책상 배치와 (D) 마감 필요 여부로 대여품을 정하지 않는다. loose는 ‘붙어 있지 않은’이다."
+            "explain": "“only one of each is mounted on the wall”이고 “borrow a loose sample”이라 하므로 (C) 벽에 붙이지 않은 낱개 견본이다. (A) 번호 없는 견본을 빌리게 하거나, (B) 설계 데스크는 빌린 견본을 가져갈 수 있는 곳이고, (D) 견본을 새로 마감해야 빌릴 수 있다는 조건은 없다. loose는 ‘붙어 있지 않은’이다."
           },
           {
             "type": "intention",
@@ -3013,7 +3013,7 @@
               ],
               "q": "청취자들은 오늘 무엇을 할 것인가?"
             },
-            "explain": "“we'll choose the parts that should be taught in the first practice session”이라 (A)다. (B) 숙련자의 지식을 시험하거나 (C) 사무실 파일을 촬영하지 않는다. (D) 사진 묶음도 사무실에 남긴다. practice session은 ‘실습 회차’다."
+            "explain": "“we'll choose the parts that should be taught in the first practice session”이라 (A)다. (B) 숙련자의 지식을 시험하거나 (C) 사무실 파일을 촬영하지 않는다. (D) 오늘은 실습에서 다룰 부품을 정하며, 부품을 집에 가져가도록 빌린다는 안내는 없다. practice session은 ‘실습 회차’다."
           }
         ],
         "id": "m-p4-117-07",
@@ -3245,7 +3245,7 @@
               ],
               "q": "시각 자료를 보라. 견습 직원은 내일 어디에서 배지를 받는가?"
             },
-            "explain": "“directly opposite the area where visitors pay”였던 창구가 표의 R이다. From Tuesday에 (D) 시험장 옆으로 이동하며, (A)는 P, (B)는 S, (C)는 Q의 새 위치다. directly opposite는 ‘바로 맞은편’이다."
+            "explain": "“directly opposite the area where visitors pay”였던 창구가 표의 R이다. From Tuesday에 (D) 검사실 옆으로 이동하며, (A)는 P, (B)는 S, (C)는 Q의 새 위치다. directly opposite는 ‘바로 맞은편’이다."
           }
         ],
         "id": "m-p4-117-09",
@@ -3531,7 +3531,7 @@
       {
         "type": "vocab",
         "difficulty": 2,
-        "q": "Perrinda Tools will ------- all three estimates in a single spreadsheet to make the differences in labor costs easier to see.",
+        "q": "Perrinda Tools will ------- all three estimates into one table so the team no longer has to open a different file for each vendor.",
         "choices": [
           "negotiate",
           "consolidate",
@@ -3539,8 +3539,8 @@
           "insure"
         ],
         "answer": 1,
-        "ko": "페린다 툴스는 인건비 차이를 쉽게 보려고 견적 세 장을 스프레드시트 하나로 통합한다.",
-        "explain": "“all three estimates in a single spreadsheet”로 자료를 한 문서에 합치는 (B)가 맞다. (A)는 협상하다, (C)는 분리하다, (D)는 보험에 가입시키다라 세 견적을 한곳에 모으지 않는다. consolidate는 ‘통합하다’다.",
+        "ko": "페린다 툴스는 업체마다 다른 파일을 열지 않아도 되도록 견적 세 건을 표 하나로 통합할 예정이다.",
+        "explain": "“into one table”은 업체별로 다른 파일에 있던 견적 세 건을 표 하나로 합치는 것이므로 (B)가 맞다. (A)는 협상하다, (C)는 분리하다, (D)는 보험에 가입시키다라 세 견적을 한곳에 모으지 않는다. consolidate는 ‘통합하다’다.",
         "id": "m-p5-117-10",
         "test": 117
       },
@@ -3679,12 +3679,12 @@
         "choices": [
           "to be replaced",
           "replace",
-          "was replaced",
+          "has replaced",
           "replacing"
         ],
         "answer": 0,
         "ko": "시설팀은 첫 교육이 시작되기 전에 금이 간 감지 장치 덮개가 교체될 것으로 예상한다.",
-        "explain": "“expects the cracked sensor cover” 뒤 목적어가 교체를 받으므로 (A) to be replaced가 맞다. (B)는 목적어 다음 필요한 to가 없고 (C)는 과거 정동사, (D)는 능동 분사다. cracked는 ‘금이 간’이다.",
+        "explain": "“expects the cracked sensor cover” 뒤 목적어가 교체를 받으므로 (A) to be replaced가 맞다. (B)는 목적어 다음 필요한 to가 없고 (C)는 덮개가 무언가를 교체하는 현재완료 능동형인데 그 대상이 빠져 있고, (D)는 능동 분사다. cracked는 ‘금이 간’이다.",
         "id": "m-p5-117-19",
         "test": 117
       },
@@ -3763,7 +3763,7 @@
           "collectively"
         ],
         "answer": 1,
-        "ko": "운송업체는 소액을 받고 정문 로비 대신 후문 출입구에서 물품을 수거한다.",
+        "ko": "운송업체는 소액을 받고 정문 로비 대신 뒤쪽 출입구에서 물품을 수거한다.",
         "explain": "“offers ------- from the rear entrance”에서는 제공하는 수거 서비스를 뜻하는 (B) 명사가 필요하다. (A)는 집단의라는 형용사, (C)는 수거하다라는 동사, (D)는 공동으로라는 부사다. nominal fee는 ‘소액의 요금’이다.",
         "id": "m-p5-117-24",
         "test": 117
@@ -4101,7 +4101,7 @@
               "but",
               "provided that",
               "so",
-              "for"
+              "in spite of"
             ],
             "answer": 0,
             "ko": {
@@ -4109,10 +4109,10 @@
                 "다만",
                 "…라는 조건으로",
                 "따라서",
-                "그 이유는"
+                "~에도 불구하고"
               ]
             },
-            "explain": "“chairs near the work area”가 있지만 직원용으로 필요하므로 대조하는 (A)가 맞다. (B)는 조건, (C)는 결과, (D)는 이유를 표현한다. 의자가 있기 때문에 직원이 쓴다거나 조건부로 있다는 의미가 아니다. work area는 ‘작업 구역’이다."
+            "explain": "“chairs near the work area”가 있지만 직원용으로 필요하므로 대조하는 (A)가 맞다. (B)는 조건, (C)는 결과를 나타내므로 작업 구역의 의자가 직원용이라는 제한을 전달하지 않는다. (D) in spite of 뒤에는 명사구가 와야 하므로 those are로 시작하는 절을 이끌 수 없다. work area는 ‘작업 구역’이다."
           },
           {
             "blank": 2,
@@ -4246,7 +4246,7 @@
             "choices": [
               "discard",
               "unfold",
-              "relabel",
+              "detach",
               "reuse"
             ],
             "answer": 3,
@@ -4254,11 +4254,11 @@
               "choices": [
                 "버리세요",
                 "펼치세요",
-                "라벨을 다시 붙이세요",
+                "떼어 내세요",
                 "다시 사용하세요"
               ]
             },
-            "explain": "“still have our original padded bag”이면 기존 완충 봉투를 다시 쓰라는 (D)가 맞다. (A)는 버리다, (B)는 펼치다, (C)는 다시 라벨을 붙이다라 남은 봉투를 반송품에 쓰라는 핵심 지시가 아니다. padded bag은 ‘완충재를 덧댄 봉투’다."
+            "explain": "“still have our original padded bag”이면 기존 완충 봉투를 다시 쓰라는 (D)가 맞다. (A)는 버리다, (B)는 펼치다, (C)는 부착된 것을 떼어 내다라 남은 봉투를 반송품에 쓰라는 핵심 지시가 아니다. padded bag은 ‘완충재를 덧댄 봉투’다."
           },
           {
             "blank": 4,
@@ -4725,7 +4725,7 @@
             "ko": {
               "choices": [
                 "방문객 옷걸이 안내 표지를 교체했다.",
-                "직원이 외투를 놓을 별도 자리를 마련했다.",
+                "직원들이 외투를 둘 별도 자리를 마련했다.",
                 "시연실을 아래층으로 옮겼다.",
                 "입구 근처에 큰 우산 받침을 설치했다."
               ],
@@ -4816,7 +4816,7 @@
           },
           {
             "type": "synonym",
-            "q": "In the email, the word “credited” in paragraph 2 is closest in meaning to",
+            "q": "In the email, the word “credited” is closest in meaning to",
             "choices": [
               "recorded",
               "verified",
@@ -4831,7 +4831,7 @@
                 "따로 뒀다",
                 "환불했다"
               ],
-              "q": "이메일 2문단의 “credited”와 뜻이 가장 가까운 것은 무엇인가?"
+              "q": "이메일에서 “credited”와 뜻이 가장 가까운 것은 무엇인가?"
             },
             "explain": "“I have credited the missing lunches to the card”는 미배송 식사값을 결제 카드에 돌려줬다는 (D)다. (A) 기록, (B) 확인, (C) 별도 보관은 돈을 반환한다는 뜻이 아니다. refund는 ‘납부한 돈을 돌려주다’다.",
             "ref": {
@@ -5085,7 +5085,7 @@
         "passages": [
           {
             "type": "chat",
-            "title": "One speaker available for both sessions",
+            "title": "A substitute for the morning session",
             "lines": [
               {
                 "time": "10:03 A.M.",
@@ -5137,13 +5137,13 @@
         ],
         "passagesKo": [
           {
-            "title": "두 시연에 참석할 연사",
+            "title": "오전 회차의 대체 진행자",
             "lines": [
               "오전 10시 3분, 퀸 펠러드: 새 진열 서랍을 소개하기로 한 초청 연사가 기차를 놓쳤어요. 두 시 회차에는 올 수 있지만 오전 회차에는 못 온대요.",
               "오전 10시 5분, 로사 페린: 아침 회차는 제가 맡을 수 있어요. 지난주 전시장에 서랍 하나를 설치했으니 조절 방법을 보여 드릴 수 있어요.",
               "오전 10시 6분, 파벨 퀀: 안내 책자에는 회사에서 서로 다른 세 가지 마감을 고른 이유를 초청 연사가 이야기한다고 돼 있어요. 그 부분도 맡을 수 있나요?",
               "오전 10시 8분, 로사 페린: 마감 옵션에 대한 연사의 자료는 없어요. 표면 견본을 여러 세트 갖고 있으면 참석자가 직접 비교해 볼 수 있어요.",
-              "오전 10시 9분, 파벨 퀀: 견본 네 세트가 잠긴 캐비닛에 있어요. 열쇠로 캐비닛을 열고, 관람객을 들이기 전에 테이블에 견본을 두겠습니다.",
+              "오전 10시 9분, 파벨 퀀: 견본 네 세트가 잠긴 캐비닛에 있어요. 캐비닛 열쇠를 가져가고, 관람객을 들이기 전에 테이블에 견본을 두겠습니다.",
               "오전 10시 10분, 로사 페린: 첫 집단이 설치법을 물으면 제가 답할 수 있어요. 영업팀에서 마감 관련 질문을 서면으로 받아 연사에게 전달해 주실 수 있나요?",
               "오전 10시 11분, 퀸 펠러드: 후반 일정은 그대로 둡시다. 오늘 오후 연사가 도착하면 자리나 견본을 옮길 필요는 없어요.",
               "오전 10시 12분, 로사 페린: 알겠습니다. 첫 참석자 집단에는 서랍을 실제로 조절하는 법을 보여 주고 소그룹으로 나뉘어 마감을 비교하게 할게요.",
@@ -5305,7 +5305,7 @@
               ],
               "q": "이제는 어떤 기준으로 배달용 쟁반을 고르는가?"
             },
-            "explain": "“one for each delivery stop on that route”라 새 쟁반은 경로상의 목적지별로 나뉘어 (A)다. (B) 작업자 이름, (C) 봉투 무게, (D) 도착 요일이 목적지를 기준으로 바꾼 이유와 맞지 않는다. delivery stop은 ‘물건을 내려 주는 곳’이다."
+            "explain": "“one for each delivery stop on that route”라 새 쟁반은 경로상의 목적지별로 나뉘어 (A)다. (B) 작업자 이름, (C) 봉투 무게, (D) 도착 요일은 어느 배달 지점의 쟁반에 넣을지 결정하는 기준이 아니다. delivery stop은 ‘물건을 내려 주는 곳’이다."
           },
           {
             "type": "detail",
@@ -5401,7 +5401,7 @@
               "발신: 서비스 사무실의 퀸 파랄"
             ],
             "body": [
-              "다음 달 신입 직원을 맡을 실습 안내 담당자 네 명을 알려 드립니다. 로사 프레너는 지난겨울 집단을 맡았고 월요일에 올 수 있습니다. 피아 케림은 3월 담당자였고 이번에는 주중 내내 가능합니다. 퀘이드 페런은 목요일 담당자 준비 과정을 마쳤고 지금까지 신입을 배정받은 적은 없습니다. 르네 퀼런은 가장 최근에 가을 신입과 일했고 오후 근무조에 들어갈 예정입니다. 네 명 모두 수리 사무실에서 1년 이상 일했습니다.",
+              "다음 달 신입 직원을 맡을 실습 안내 담당자 네 명을 알려 드립니다. 로사 프레너는 지난겨울 집단을 맡았고 월요일에 올 수 있습니다. 피아 케림은 3월 담당자였고 이번에는 주중 내내 가능합니다. 퀘이드 페런은 목요일 담당자 준비 과정을 마쳤고 지금까지 신입을 배정받은 적은 없습니다. 르네 퀼런은 가장 최근에 가을 신입과 일했고 늦은 시간대 근무조에 들어갈 예정입니다. 네 명 모두 수리 사무실에서 1년 이상 일했습니다.",
               "작업대 예약이 확정되면 알려 주세요. 정문에서 각 작업대까지 가는 길을 담은 신입 직원용 소형 일정표를 인쇄하겠습니다."
             ]
           }
@@ -5440,14 +5440,14 @@
             "answer": 3,
             "ko": {
               "choices": [
-                "담당자가 오후 근무조에서 일한다.",
+                "담당자가 늦은 시간대 근무조에서 일한다.",
                 "수리 작업대에 네 명이 들어갈 수 있다.",
                 "교육생이 서로 다른 세 날짜에 입사한다.",
                 "교육생들이 같은 기술 과정을 이수했다."
               ],
               "q": "경험 있는 담당자는 어떤 경우에 교육생 세 명을 맡을 수 있는가?"
             },
-            "explain": "“only if they have all completed the same technical course”라 (D)가 조건이다. (A) 야간 근무, (B) 작업대 공간, (C) 서로 다른 입사일은 세 명을 허용하는 기준이 아니다. experienced는 ‘경험이 있는’이다."
+            "explain": "“only if they have all completed the same technical course”라 (D)가 조건이다. (A) 늦은 시간대 근무, (B) 작업대 공간, (C) 서로 다른 입사일은 세 명을 허용하는 기준이 아니다. experienced는 ‘경험이 있는’이다."
           },
           {
             "type": "detail",
@@ -6497,7 +6497,7 @@
               "An assistant to arrange display samples",
               "A cart to move their own goods",
               "A new door for the storage area",
-              "A shelf next to a particular other shelf"
+              "A shelf reservation without providing any item dimensions"
             ],
             "answer": 1,
             "ko": {
@@ -6505,11 +6505,11 @@
                 "전시 견본을 정리해 주는 보조 직원",
                 "직접 물품을 옮길 수 있는 카트",
                 "보관 구역의 새 문",
-                "특정 선반 바로 옆 선반"
+                "물품 치수를 알리지 않고 선반을 예약하는 것"
               ],
               "q": "방문객은 접수 창구에서 무엇을 요청할 수 있는가?"
             },
-            "explain": "“borrow an empty one from reception”의 one은 trolley이므로 (B) 카트다. (A) 직원은 고객 대신 물건을 옮기지 않고, (C) 새 문을 제공하지 않는다. (D) 다른 선반 옆 자리는 보장하지 않는다. trolley는 ‘물건을 미는 카트’다."
+            "explain": "“borrow an empty one from reception”의 one은 trolley이므로 (B) 카트다. (A) 직원은 고객 대신 물건을 옮기지 않고, (C) 새 문을 제공하지 않는다. (D) 선반을 예약하려면 가장 큰 물품의 치수를 알려 줘야 한다. trolley는 ‘물건을 미는 카트’다."
           },
           {
             "type": "synonym",
