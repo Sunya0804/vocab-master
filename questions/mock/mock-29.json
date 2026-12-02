@@ -1222,7 +1222,7 @@
               "He doubts the connection will improve.",
               "He wants to shorten the appointment.",
               "He wants to avoid wasting the appointment time.",
-              "He thinks the patient cannot hear well."
+              "He thinks the patient has a hearing problem."
             ],
             "answer": 2,
             "ko": {
@@ -1231,14 +1231,14 @@
                 "연결이 나아질지 의심한다.",
                 "진료 시간을 줄이고 싶어 한다.",
                 "진료 시간을 낭비하지 않으려는 것이다.",
-                "환자가 잘 듣지 못한다고 생각한다."
+                "환자에게 청력 문제가 있다고 생각한다."
               ]
             },
             "explain": "(C) “I'll reserve it and test the audio … ten minutes before the call”에 남자가 동의해 같은 질문을 반복하느라 시간을 쓰지 않으려 합니다. (A) 개선을 기대하지 않는 말, (B) 진료 단축, (D) 환자의 청력 진단이 아닙니다. cut out은 ‘음성이 끊기다’입니다."
           },
           {
             "type": "reason",
-            "q": "Why is the doctor's voice cutting out?",
+            "q": "What does the doctor think is causing his voice to cut out?",
             "choices": [
               "He is in a room with a weak signal.",
               "The patient's camera is broken.",
@@ -1247,7 +1247,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "의사의 목소리가 끊기는 이유는 무엇인가?",
+              "q": "의사는 자신의 음성이 끊기는 이유가 무엇이라고 보는가?",
               "choices": [
                 "신호가 약한 방에 있기 때문이다.",
                 "환자의 카메라가 고장 났기 때문이다.",
@@ -1721,7 +1721,7 @@
                 "너무 작아서 읽을 수 없다.",
                 "색상이 잘못되었다.",
                 "이미지로 내보내야 한다.",
-                "다른 프로그램으로 만들어졌다."
+                "잘못된 프로그램으로 만들었다."
               ]
             },
             "explain": "(C) “export them as high-resolution images first”라 이 인쇄소에 보낼 도표를 먼저 고해상도 이미지로 내보냅니다. (A) 원래 크기나 (B) 색상 문제는 아니며, (D) 새 프로그램보다 출력 형식을 바꿉니다. export as an image는 ‘이미지로 내보내다’입니다."
