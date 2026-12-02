@@ -30,7 +30,7 @@
           "association",
           "position"
         ],
-        "explain": "(B) ‘pressing a cutter into some dough’는 틀을 반죽에 눌러 넣는 동작이다. (A)의 유리는 손이 닿지 않는 곳에 있다. (C)의 그릇과 (D)의 밀대는 작업대에 내려놓았고, 여자는 둘 중 어느 것도 잡지 않았다. press a cutter into 자르는 틀을 ~에 눌러 넣다.",
+        "explain": "(B) ‘pressing a cutter into some dough’는 틀을 반죽에 눌러 넣는 동작이다. (A)의 유리에는 손을 대지 않는다. (C)의 그릇과 (D)의 밀대는 작업대에 내려놓았고, 여자는 둘 중 어느 것도 잡지 않았다. press a cutter into 자르는 틀을 ~에 눌러 넣다.",
         "image": "images/mock/m1-81-1.webp"
       },
       {
@@ -431,7 +431,7 @@
         ],
         "answer": 2,
         "ko": {
-          "q": "옻칠이 마르는 데 얼마나 걸렸나요?",
+          "q": "래커칠이 마르는 데 얼마나 걸렸나요?",
           "choices": [
             "틀 안쪽 가장자리를 따라서요.",
             "그 칠 작업은 넓은 붓으로 했어요.",
@@ -845,7 +845,7 @@
         "script": [
           {
             "s": "W",
-            "t": "I'm collecting the hotel exercise mat I reserved. Could I bring it back after the pool closes? My meeting may run late this evening, so I might miss the last collection time."
+            "t": "I'm collecting the hotel exercise mat I reserved. Could I bring it back after the pool closes? My meeting may run late this evening, so I might not be able to return the mat before the equipment counter closes."
           },
           {
             "s": "M",
@@ -869,7 +869,7 @@
           }
         ],
         "scriptKo": [
-          "예약한 호텔 운동 매트를 받으러 왔습니다. 수영장이 문을 닫은 뒤 반납해도 될까요? 오늘 저녁 회의가 늦게 끝나면 마지막 수거 시간을 놓칠 수도 있어요.",
+          "예약한 호텔 운동 매트를 받으러 왔습니다. 수영장이 문을 닫은 뒤 반납해도 될까요? 오늘 저녁 회의가 늦게 끝나면 장비 창구가 닫히기 전에 매트를 반납하지 못할 수도 있어요.",
           "됩니다. 장비 창구는 여덟 시에 닫지만 탈의실 옆에 높은 반납함이 있습니다.",
           "느슨하게 말아서 두어도 들어가나요?",
           "먼저 이 짧은 운반 끈으로 고정하십시오. 입구가 아주 넓지는 않습니다.",
@@ -889,7 +889,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "여자는 왜 매트를 늦게 반납할 수 있는가?",
+              "q": "여자가 매트를 늦게 반납할 가능성이 있는 이유는 무엇인가?",
               "choices": [
                 "매트를 탈의실 밖에서 말려야 한다.",
                 "수영장이 평소보다 늦게 연다.",
@@ -1563,7 +1563,7 @@
           },
           {
             "type": "suggest",
-            "q": "What should be returned if further alteration is needed?",
+            "q": "What should be returned if the sleeve needs to be shortened?",
             "choices": [
               "A written request from the manager",
               "The receipt for the jacket",
@@ -1572,7 +1572,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "추가 수선이 필요하면 무엇을 가지고 와야 하는가?",
+              "q": "소매를 줄여야 하면 무엇을 가지고 와야 하는가?",
               "choices": [
                 "책임자의 서면 요청",
                 "재킷 영수증",
@@ -1698,7 +1698,7 @@
         "script": [
           {
             "s": "W",
-            "t": "We moved the illustration booklets to the new kiosk, but the visitor count hasn't increased. The manager wants a second display near the hotel entrance."
+            "t": "We moved the illustration booklets to the new kiosk, but the visitor count has stayed the same. The manager wants a second display near the hotel entrance."
           },
           {
             "s": "M",
@@ -1722,7 +1722,7 @@
           }
         ],
         "scriptKo": [
-          "그림 안내 책자를 새 단말기 쪽으로 옮겼는데 방문객 수는 늘지 않았어요. 책임자는 호텔 입구 근처에 두 번째 진열을 원해요.",
+          "그림 안내 책자를 새 단말기 쪽으로 옮겼는데 방문객 수는 그대로예요. 책임자는 호텔 입구 근처에 두 번째 진열을 원해요.",
           "거기서 책자를 판매하고 싶은 건가요, 아니면 사람들을 단말기 쪽으로 안내하려는 건가요?",
           "결제는 여전히 단말기에서 해요. 입구에 책자를 한 부 펼쳐 놓으면 사람들이 무엇을 사는지 볼 수 있어요.",
           "입구를 미리 보기 장소처럼 써요. 방문객이 어디로 갈지 알도록 열린 책자 옆에 방향 카드를 놓겠습니다.",
@@ -1750,7 +1750,7 @@
                 "입구 옆 방향 카드"
               ]
             },
-            "explain": "(B) “the visitor count hasn't increased”는 책자를 옮겨도 방문자가 늘지 않았다는 뜻이다. (A)의 회의 일정과 (C)의 가격을 전후 비교한 것이 아니다. (D)의 입구 카드는 이제 만들 안내다. visitor count 방문객 수."
+            "explain": "(B) “the visitor count has stayed the same”은 책자를 옮긴 뒤에도 방문객 수가 그대로라는 뜻이다. (A)의 회의 일정과 (C)의 가격을 전후 비교한 것이 아니다. (D)의 입구 카드는 이제 만들 안내다. visitor count 방문객 수."
           },
           {
             "type": "intention",
@@ -1792,7 +1792,7 @@
                 "호텔의 문 잠금 장치"
               ]
             },
-            "explain": "(A) “I'll check the stand clamp first”에서 clamp는 견본 책자가 빠져 나가지 않게 잡는 고정쇠다. (B)의 결제는 단말기에서 하고 (C)의 가격이나 (D)의 문 잠금장치를 먼저 점검하겠다는 말이 아니다. stand clamp 받침대를 고정하는 고정쇠."
+            "explain": "(A) “I'll check the stand clamp first”에서 clamp는 견본 책자가 빠져 나가지 않게 잡는 고정쇠다. (B)의 결제는 단말기에서 하고 (C)의 가격이나 (D)의 문 잠금장치를 먼저 점검하겠다는 말이 아니다. stand clamp 진열 받침에 달린 고정쇠."
           }
         ]
       },
@@ -2055,7 +2055,7 @@
           },
           {
             "s": "W",
-            "t": "What's the length of its table? I know the usual booths have their own smaller tables."
+            "t": "How much usable booth width does the table need? I know the usual booths have their own smaller tables."
           },
           {
             "s": "M",
@@ -2076,7 +2076,7 @@
         ],
         "scriptKo": [
           "교육 부스 목록을 봐 주겠어요? 헤드셋 업체는 가장 긴 시연 탁자를 둘 수 있는 벽 쪽 부스가 필요합니다.",
-          "그 탁자 길이가 얼마예요? 일반 부스에는 작은 탁자가 따로 있는 걸 알아요.",
+          "그 탁자를 놓으려면 부스의 가용 폭이 얼마나 필요해요? 일반 부스에는 작은 탁자가 따로 있는 걸 알아요.",
           "가로로 2미터 이상이 필요해요. 가장자리에 장비가 붙어서 전시 전에 분해할 수는 없고요.",
           "두 조건을 모두 맞추는 부스를 고를게요.",
           "예약한 뒤 팀에 옆 통로 출입증을 주세요.",
@@ -2850,7 +2850,7 @@
           }
         ],
         "scriptKo": [
-          "오늘 방송의 음악은 도번 호텔 아카데미 여름 과정 마지막 날 아침에 녹음했습니다. 복도에 있는 빈 객실에서 연습하던 소규모 그룹의 연주였습니다.",
+          "오늘 방송의 음악은 도번 호텔 아카데미 여름 과정 마지막 날 아침에 녹음했습니다. 복도 저편에 있는 빈 객실에서 연습하던 소규모 그룹의 연주였습니다.",
           "객실 관리 교사를 인터뷰하려고 녹음기를 가져갔는데, 교사가 인터뷰를 조용한 사무실로 옮겨 달라고 했습니다.",
           "복도가 가장 좋은 자리였습니다. 기다리는 동안 학생들이 곡을 처음부터 끝까지 연주하는 것을 들었습니다.",
           "세탁 절차에 관한 인터뷰는 더 짧은 회차에서 별도로 들을 수 있습니다.",
@@ -3264,11 +3264,11 @@
         "script": [
           {
             "s": "M",
-            "t": "This is the evening recording from Eldren Ferry Stores. The dispatch counter will lend an insulated box for the seal-watching trips whenever the requested shelf is staffed."
+            "t": "This is the evening recording from Eldren Ferry Stores. The dispatch counter will lend an insulated box for the seal-watching trips whenever a pickup counter is staffed."
           },
           {
             "s": "M",
-            "t": "Before choosing a shelf, check the pickup list to see which counter can issue a replacement seal as well as the box itself."
+            "t": "Before choosing a counter, check the pickup list to see which counter can issue a replacement seal as well as the box itself."
           },
           {
             "s": "M",
@@ -3284,8 +3284,8 @@
           }
         ],
         "scriptKo": [
-          "엘드렌 페리 스토어의 저녁 녹음 안내입니다. 물개 관찰 여행에 쓸 보냉 상자는 지정 선반에 직원이 있는 동안 발송 창구에서 대여합니다.",
-          "선반을 선택하기 전에 상자와 교체용 봉인 장치를 함께 받을 수 있는 창구를 수령 목록에서 확인하십시오.",
+          "엘드렌 페리 스토어의 저녁 녹음 안내입니다. 물개 관찰 여행에 쓸 보냉 상자는 직원이 근무 중인 수령 창구에서 대여합니다.",
+          "창구를 선택하기 전에 상자와 교체용 봉인 장치를 함께 받을 수 있는 창구를 수령 목록에서 확인하십시오.",
           "배가 여섯 시에 도착한 직후 오신다면 여섯 시 십오 분에도 직원이 있는 창구로 가십시오.",
           "상자 안에 있는 여분의 라벨을 떼지 마십시오. 여행 후에 안내원이 내용물에 붙일 때 쓸 것입니다.",
           "여행 다음 날 상자를 반납해 담당 직원이 봉인 장치를 점검할 수 있게 하십시오."
@@ -3707,7 +3707,7 @@
         ],
         "answer": 0,
         "ko": "우리는 지구 사무실을 방문했고, 그 밖에서는 자원봉사자가 산책로 안내원을 위한 나머지 지도를 분류하고 있었다.",
-        "explain": "(A) outside which는 구청 ‘바깥에서’라는 위치를 이미 나온 장소와 연결한다. (B) where에는 장소가 포함돼 outside와 중복되고 (C) whom은 사람을 받는다. (D) that은 콤마 뒤에서 전치사 바로 다음에 쓸 수 없다. outside which 그 장소의 바깥에서."
+        "explain": "(A) outside which는 구청 ‘바깥에서’라는 위치를 이미 나온 장소와 연결한다. (B) where는 이 구조에서 outside의 목적어가 되는 관계대명사가 아니다. (C) whom은 사람을 받는다. (D) that은 콤마 뒤에서 전치사 바로 다음에 쓸 수 없다. outside which 그 장소의 바깥에서."
       },
       {
         "id": "m-p5-81-21",
@@ -3975,7 +3975,7 @@
                 "당장은"
               ]
             },
-            "explain": "(D) For now는 ‘당분간’이라는 뜻이다. 배송 담당자가 수정본을 보기 전까지 원본 수치를 유지한다. (A)의 정반대, (B)의 대체 지시, (C)의 예시를 잇는 자리가 아니라 보존해야 할 기간을 표시한다. revised copy 수정한 사본."
+            "explain": "(D) For now는 ‘당분간’이라는 뜻이다. 배차팀가 수정본을 보기 전까지 원본 수치를 유지한다. (A)의 정반대, (B)의 대체 지시, (C)의 예시를 잇는 자리가 아니라 보존해야 할 기간을 표시한다. revised copy 수정한 사본."
           }
         ]
       },
@@ -4394,7 +4394,7 @@
             "type": "notice",
             "title": "Closing a meeting-room partition",
             "body": [
-              "The partition between the two meeting rooms at Elnow Parkway Hotel must be closed from the smaller room after an evening session. This puts the handle on the side where employees begin their morning checks. Before pulling the handle, release the flat brake at the edge of the large room. The brake cannot be reached once the last section is folded against the wall. The new partition has no lock. Let the night receptionist know when you have finished, since the morning checklist must show that the divider is already in place."
+              "The partition between the two meeting rooms at Elnow Parkway Hotel must be closed from the smaller room after an evening session. This puts the handle on the side where employees begin their morning checks. Before pulling the handle, release the flat brake at the edge of the large room. The brake cannot be reached once the last section has been pulled into its closed position. The new partition has no lock. Let the night receptionist know when you have finished, since the morning checklist must show that the divider is already in place."
             ]
           }
         ],
@@ -4402,7 +4402,7 @@
           {
             "title": "회의실 칸막이 닫기",
             "body": [
-              "엘노 파크웨이 호텔에 있는 회의실 두 곳 사이 칸막이는 저녁 일정이 끝나면 작은 방에서 닫아야 합니다. 그래야 아침 점검을 시작하는 쪽에 손잡이가 위치합니다. 손잡이를 당기기 전에 큰 방 가장자리의 납작한 브레이크를 푸십시오. 마지막 부분을 벽에 붙여 접은 뒤에는 브레이크에 손이 닿지 않습니다. 새 칸막이에는 잠금 장치가 없습니다. 아침 점검표에 칸막이를 이미 설치했다고 표시할 수 있도록 마친 뒤 야간 접수 직원에게 알리십시오."
+              "엘노 파크웨이 호텔에 있는 회의실 두 곳 사이 칸막이는 저녁 일정이 끝나면 작은 방에서 닫아야 합니다. 그래야 아침 점검을 시작하는 쪽에 손잡이가 위치합니다. 손잡이를 당기기 전에 큰 방 가장자리의 납작한 브레이크를 푸십시오. 마지막 칸을 닫힌 위치까지 당긴 뒤에는 브레이크에 손이 닿지 않습니다. 새 칸막이에는 잠금 장치가 없습니다. 아침 점검표에 칸막이를 이미 설치했다고 표시할 수 있도록 마친 뒤 야간 접수 직원에게 알리십시오."
             ]
           }
         ],
@@ -4435,7 +4435,7 @@
               "Notify the receptionist.",
               "Complete the morning checklist.",
               "Release the brake.",
-              "Fold back the last section."
+              "Pull the last section into its closed position."
             ],
             "answer": 2,
             "ko": {
@@ -4444,10 +4444,10 @@
                 "접수 직원에게 알린다.",
                 "아침 점검표를 작성한다.",
                 "브레이크를 푼다.",
-                "마지막 부분을 접어 넣는다."
+                "마지막 칸을 닫힌 위치로 당긴다."
               ]
             },
-            "explain": "(C) “Before pulling the handle, release the flat brake”에서 release는 브레이크를 푼다는 뜻이다. (A)의 접수 직원에게는 작업을 마친 뒤 말한다. (B)의 아침 점검표보다 먼저 닫아 두며 (D) 마지막 접힘 뒤에는 브레이크에 손이 닿지 않는다. release the brake 브레이크를 풀다."
+            "explain": "(C) “Before pulling the handle, release the flat brake”에서 release는 브레이크를 푼다는 뜻이다. (A)의 접수 직원에게는 작업을 마친 뒤 말한다. (B)의 아침 점검표보다 먼저 닫아 두며 (D)처럼 마지막 칸을 닫은 뒤에는 브레이크에 손이 닿지 않는다. release the brake 브레이크를 풀다."
           }
         ]
       },
@@ -4570,7 +4570,7 @@
                 "청구서와 함께 담요를 반납한다."
               ]
             },
-            "explain": "(B) “using two thin sheets would leave the metal corners exposed”는 종이 두 장으로도 금속 모서리가 노출된다는 뜻이다. (A)의 수령표는 별도 서명 문서이고 (C)의 작업대는 길이가 문제다. (D)의 청구서는 묶음 속에 넣는다. packing blanket 운송 중 물품을 보호하는 담요."
+            "explain": "(B) “using two thin sheets would leave the metal corners exposed”는 종이 두 장으로도 금속 모서리가 노출된다는 뜻이다. (A)의 수령표는 별도 서명 문서이고 (C)의 상차 구역에 있는 작업대에 페인트를 칠했다는 말은 없다. 길이가 문제인 것은 주 창구의 작업대다. (D)의 청구서는 묶음 속에 넣는다. packing blanket 운송 중 물품을 보호하는 담요."
           },
           {
             "type": "detail",
@@ -5289,7 +5289,7 @@
             "title": "안뜰 피아노 덮개 시험",
             "body": [
               "엔들리 뮤즈의 행사 담당자가 지난달 시연용 피아노를 돌 아치 아래에 놓았습니다. 정규 음악 시즌이 시작될 때까지 그대로 둡니다. 표준 펠트 덮개가 있지만 한 사람이 악기에 씌우면 조각이 있는 모서리에 걸립니다. 견본 덮개 세 장이 지금 분장실에 있습니다. 밝을 때 시험을 마칠 때까지 기존 덮개를 가까이에 두십시오. 덮개를 씌우고 벗기는 데 걸리는 시간을 다른 직원이 기록해야 합니다.",
-              "아치가 마르고 피아노 표면에 별다른 마감 처리가 없다면 ES를 쓰십시오. 아치가 말랐으나 피아노 표면에 광택 처리를 했다면 FV를 고르십시오. 돌에서 물이 떨어지면 DJ를 쓰십시오. 뒤쪽이 길어 악기에서 떨어져 늘어지므로 물이 나무를 비켜 떨어집니다. 분장실 새 선반에 각 코드 라벨이 있습니다."
+              "아치가 마르고 피아노 표면이 일반 마감이라면 ES를 쓰십시오. 아치가 말랐으나 피아노 표면에 광택 처리를 했다면 FV를 고르십시오. 돌에서 물이 떨어지면 DJ를 쓰십시오. 뒤쪽이 길어 악기에서 떨어져 늘어지므로 물이 나무를 비켜 떨어집니다. 분장실 새 선반에 각 코드 라벨이 있습니다."
             ]
           },
           {
@@ -5299,7 +5299,7 @@
             ],
             "body": [
               "엘라 씨,",
-              "점심 손님이 오기 전에 안뜰을 확인했습니다. 아침 일찍 보았던 낙수가 멈췄습니다. 아치 아래에 마른 종이를 30분 놓았는데 계속 말라 있었습니다. 현장의 피아노는 앞쪽에 가는 홈이 있는 광택 모델입니다. 마감이 없는 연습용 악기는 어제 수리 전문가에게 돌아갔습니다. 덮개를 고르기 전에 페이에게 시계를 들고 포장실에서 와 시험 시간을 재 달라고 하십시오.",
+              "점심 손님이 오기 전에 안뜰을 확인했습니다. 아침 일찍 보았던 낙수가 멈췄습니다. 아치 아래에 마른 종이를 30분 놓았는데 계속 말라 있었습니다. 현장의 피아노는 앞쪽에 가는 홈이 있는 광택 모델입니다. 일반 마감인 연습용 악기는 어제 수리 전문가에게 돌아갔습니다. 덮개를 고르기 전에 페이에게 시계를 들고 포장실에서 와 시험 시간을 재 달라고 하십시오.",
               "점심 줄이 사라지면 시작할 수 있습니다. 기존 덮개는 쓰지 않는 피아노 의자 위에 접어 두었습니다. 삼단으로 접은 채 두면 운반하기가 가장 쉽습니다. 방문 음악가가 저녁까지 의자를 구석에 두고 싶어 하므로 덮개를 집은 뒤 의자를 제자리로 돌려놓으십시오.",
               "댄 파우리크"
             ]
@@ -5367,7 +5367,7 @@
                 "FV 표시 덮개"
               ]
             },
-            "explain": "“it stayed dry”인 아치 아래에 “the polished one”이 있으므로 마르고 광택이 있는 (D) FV다. (A)는 무광 일반 마감, (B)는 물이 떨어질 때 쓰는 덮개다. (C)의 옛 펠트는 비교를 위해 남겨 둔다. polished surface 광택을 낸 표면.",
+            "explain": "“it stayed dry”인 아치 아래에 “the polished one”이 있으므로 마르고 광택이 있는 (D) FV다. (A)는 일반 마감, (B)는 물이 떨어질 때 쓰는 덮개다. (C)의 옛 펠트는 비교를 위해 남겨 둔다. polished surface 광택을 낸 표면.",
             "crossRef": true
           },
           {
@@ -6008,7 +6008,7 @@
                 "22번 견본"
               ]
             },
-            "explain": "“Only tray H has been given a green clip”이라 H를 잠그고 먼저 검사한다. H는 고무 패킹과 뜨거운 물을 쓴 (B) 21번이다. (A)는 쓰지 않았고 (C)는 차가운 음료에 패킹, (D)는 차가운 음료에 패킹이 없다. green clip 초록색 고정 클립.",
+            "explain": "“Only tray H has been given a green clip”이라 H를 잠그고 먼저 검사한다. H는 고무 패킹과 뜨거운 물을 쓴 (B) 21번이다. (A)는 쓰지 않았고 (C)는 가열하지 않은 음료에 쓴 패킹 있는 견본, (D)는 같은 조건의 패킹 없는 견본이다. green clip 초록색 고정 클립.",
             "crossRef": true
           },
           {
