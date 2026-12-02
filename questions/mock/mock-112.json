@@ -3982,7 +3982,7 @@
         "paragraphs": [
           "Several people asked for a second entry card for the laundry room. We provide one card per unit, but an additional card is {1} for a refundable deposit. Please bring the original card with you so the clerk can verify the account.",
           "You will have to sign a receipt at the desk. {2} We will ask for a copy of that receipt when you return the extra card and request the deposit back. The desk does not keep printed receipts after the end of each month.",
-          "The clerk will test your new card before handing it over on Monday. After you take it home, tell us immediately if either card {3} working. We can {4} it against the reader at the desk without changing its access settings."
+          "The clerk will test your new card before handing it over on Monday. After you take it home, tell us immediately if either card {3} on a laundry room door it used to open. There is no need to contact us when the door opens normally. We can {4} the affected card against the reader at the desk without changing its access settings."
         ],
         "headingKo": [
           "수신: 새 입주자",
@@ -3992,7 +3992,7 @@
         "paragraphsKo": [
           "여러 분이 세탁실 출입 카드 한 장을 더 요청했습니다. 호실당 카드 한 장을 제공하지만 환불되는 보증금을 내면 추가 카드도 {1}. 담당자가 계정을 확인할 수 있게 기존 카드를 가져오세요.",
           "데스크에서 영수증에 서명해야 합니다. {2} 추가 카드를 반환하고 보증금 환급을 요청할 때 그 영수증 사본을 확인합니다. 데스크는 매월 말 이후 인쇄 영수증을 보관하지 않습니다.",
-          "담당자가 월요일에 새 카드를 건네기 전에 시험해 봅니다. 집으로 가져간 뒤 카드 중 하나라도 작동을 {3} 즉시 알려 주세요. 출입 설정을 바꾸지 않고 데스크 카드 판독기에 대어 카드를 {4} 수 있습니다."
+          "담당자가 월요일에 새 카드를 건네기 전에 시험해 봅니다. 집으로 가져간 뒤 카드 중 하나라도 기존에 열 수 있었던 세탁실 문에서 {3} 즉시 알려 주세요. 문이 정상적으로 열리면 연락할 필요가 없습니다. 출입 설정을 바꾸지 않고 데스크 카드 판독기에 대어 해당 카드를 {4} 수 있습니다."
         ],
         "questions": [
           {
@@ -4039,21 +4039,21 @@
             "blank": 3,
             "type": "verb",
             "choices": [
-              "will have stopped",
-              "stops",
-              "had stopped",
-              "stopped"
+              "will have stopped working",
+              "stops working",
+              "had stopped working",
+              "continues working"
             ],
             "answer": 1,
             "ko": {
               "choices": [
-                "멈췄을 것이라면",
-                "멈추면",
-                "멈춘 일이 있었다면",
-                "멈췄다면"
+                "작동을 멈췄을 것이라면",
+                "작동을 멈추면",
+                "작동을 멈춘 일이 있었다면",
+                "계속 작동하면"
               ]
             },
-            "explain": "월요일에 카드를 받을 때 시험하고, 집에 가져간 뒤 문제가 생기면 알리라고 한다. 미래에 일어날 조건을 나타내는 if절에는 단순 현재 stops를 쓴다. stopped와 had stopped는 과거를 가리키며 will have stopped는 이 조건절에 맞지 않는다."
+            "explain": "월요일 수령 뒤 사용 중 고장이 생기는 경우를 알리라는 안내다. 미래의 가능 조건을 현재형 stops working으로 표현한다. continues working은 현재형이지만 정상 작동 때는 연락이 불필요하다고 한다. 미래완료와 과거완료는 이 일반 조건에 맞지 않는다."
           },
           {
             "blank": 4,

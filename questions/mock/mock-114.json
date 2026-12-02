@@ -4195,7 +4195,7 @@
         "paragraphs": [
           "The contractor called this morning to ask why the invoice for the boiler inspection was returned. She sent it on Monday using the {1} name from last year's order, but that account was closed in May. All new inspection work should go to the building account.",
           "We were in the middle of setting up the building account when she requested a number for the new order last week. {2} We have now assigned a number and can send it to her today.",
-          "Please confirm that the desk {3} the replacement invoice once the correct number is there. We should be able to pay within ten days of {4}."
+          "The contractor will send the replacement only after we give her the new account number. Please confirm that once she sends it tomorrow, the desk {3} the invoice under that account. We should be able to pay within ten days of {4}."
         ],
         "headingKo": [
           "수신: 건물 회계팀 노라 네슬",
@@ -4205,7 +4205,7 @@
         "paragraphsKo": [
           "시공업체가 오늘 아침 보일러 점검 송장이 왜 반송됐는지 전화로 물었습니다. 월요일에 작년 주문서의 {1} 이름을 써서 제출했으나 그 계정은 5월에 닫혔습니다. 모든 새 점검 건은 건물 계정으로 가야 합니다.",
           "지난주 시공업체가 새 주문 번호를 요청했을 때 건물 계정을 개설하는 중이었습니다. {2} 이제 번호를 배정해 오늘 보낼 수 있습니다.",
-          "올바른 번호가 기재된 뒤 데스크에서 대체 송장을 {3} 확인해 주세요. {4} 후 10일 이내에 지급할 수 있을 것입니다."
+          "시공업체는 새 계정 번호를 받은 뒤에만 대체 송장을 보냅니다. 내일 송장을 보내면 데스크에서 해당 계정으로 이를 {3} 확인해 주세요. {4} 후 10일 이내에 지급할 수 있을 것입니다."
         ],
         "questions": [
           {
@@ -4253,20 +4253,20 @@
             "type": "verb",
             "choices": [
               "will accept",
-              "had accepted",
+              "will already have approved",
               "has been accepting",
               "was accepting"
             ],
             "answer": 0,
             "ko": {
               "choices": [
-                "받을 것인지",
-                "받았는지",
-                "받고 있었는지",
-                "받고 있었는지"
+                "접수할 것인지",
+                "이미 승인했을지",
+                "접수해 왔는지",
+                "접수하고 있었는지"
               ]
             },
-            "explain": "오늘 새 번호를 보내고 올바른 번호가 들어간 대체 송장을 앞으로 받으므로 will accept가 맞다. 과거, 과거완료, 현재완료 진행은 앞으로 처리할 특정 송장에 맞지 않는다."
+            "explain": "새 계정 번호를 오늘 보내고 그 번호를 받은 시공업체가 내일 수정 송장을 보낸다. 이후의 접수는 will accept로 나타낸다. will already have approved는 송장을 보내기 전에 승인했음을 뜻하고 has been accepting과 was accepting은 과거부터의 접수 활동을 가리킨다."
           },
           {
             "blank": 4,
