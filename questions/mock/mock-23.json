@@ -39,7 +39,7 @@
         "place": "transport",
         "alt": "남자가 난간 앞에서 기둥에 여러 번 감긴 줄의 끝부분을 양손으로 잡고 있다.",
         "choices": [
-          "He's tying a rope around a mooring post.",
+          "He's holding a rope that is wrapped around a post.",
           "He's coiling a hose on the deck.",
           "He's leaning on the railing.",
           "Passengers are boarding the ferry."
@@ -47,7 +47,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "남자가 계선 기둥에 밧줄을 감아 매고 있다.",
+            "남자가 기둥에 감긴 줄을 잡고 있다.",
             "남자가 갑판에서 호스를 감고 있다.",
             "남자가 난간에 기대어 있다.",
             "승객들이 여객선에 타고 있다."
@@ -58,7 +58,7 @@
           "position",
           "absent"
         ],
-        "explain": "(A) 'rope around a mooring post'는 ‘계류 기둥에 둘러 감은 줄’이라는 뜻으로, 기둥에 여러 겹의 줄이 감겨 있고 남자가 줄 끝을 잡고 있어 정답이다. (B)는 줄은 기둥에 감겨 있고 호스가 아니며, (C)는 남자는 난간에 기대지 않았고, (D)는 배에 올라타는 승객이 보이지 않는다.",
+        "explain": "(A) ‘a rope that is wrapped around a post’는 ‘기둥에 감긴 줄’이라는 뜻이다. 남자는 난간 앞에서 기둥에 감긴 줄을 두 손으로 잡고 있다. (B)는 줄은 기둥에 감겨 있고 호스가 아니며, (C)는 남자는 난간에 기대지 않았고, (D)는 배에 올라타는 승객이 보이지 않는다.",
         "id": "m-p1-23-02",
         "test": 23,
         "image": "images/mock/m1-23-2-v3.webp"
@@ -159,7 +159,7 @@
         "place": "lab",
         "alt": "선반 앞에 세워 둔 금속 원통형 용기들 앞으로 사슬이 가로질러 걸려 있다.",
         "choices": [
-          "Gas cylinders are secured with a chain.",
+          "A chain runs across the front of several cylinders.",
           "The cylinders are lying on the floor.",
           "A technician is opening a valve.",
           "A technician is standing beside the shelf."
@@ -167,7 +167,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "가스 실린더가 사슬로 고정되어 있다.",
+            "사슬이 원통형 용기 여러 개의 앞을 가로지른다.",
             "실린더들이 바닥에 누워 있다.",
             "기사가 밸브를 열고 있다.",
             "기술자가 선반 옆에 서 있다."
@@ -178,7 +178,7 @@
           "absent",
           "being"
         ],
-        "explain": "(A) 'secured with a chain'는 ‘사슬로 고정되어 있다’라는 뜻이다. 사슬이 똑바로 선 원통형 용기 앞을 가로지르고 있어 정답이다. (B)는 용기들은 똑바로 서 있고, (C)는 밸브에 손을 대는 사람이 없으며, (D)는 선반 가까이에 기술자가 보이지 않는다.",
+        "explain": "(A) ‘runs across the front of’는 ‘~의 앞을 가로지른다’라는 뜻이다. 사슬이 똑바로 선 원통형 용기 여러 개 앞을 가로지른다. (B)는 용기들은 똑바로 서 있고, (C)는 밸브에 손을 대는 사람이 없으며, (D)는 선반 가까이에 기술자가 보이지 않는다.",
         "id": "m-p1-23-06",
         "test": 23,
         "image": "images/mock/m1-23-6-v3.webp"
@@ -389,7 +389,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "(C) “Ten tons, according to the sign”은 표지에 적힌 다리의 중량 제한을 알려 줍니다. (A)는 교차로에서 건너라는 안내이고, (B)는 다리를 지은 달을 말합니다. according to the sign은 ‘표지판에 따르면’입니다.",
+        "explain": "(C) “Ten tons, according to the sign”은 표지에 적힌 다리의 중량 제한을 알려 줍니다. (A)는 신호등이 있는 곳에서 건너라는 안내이고, (B)는 다리를 지은 달을 말합니다. according to the sign은 ‘표지판에 따르면’입니다.",
         "test": 23,
         "id": "m-p2-23-08"
       },
@@ -441,7 +441,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "(B) “Visitors from the safety board are touring”에서 현장을 둘러보는 안전위원회 방문객이 조끼를 입은 까닭입니다. (A)는 조끼 보관 위치, (C)는 작업 종료 시간입니다. tour는 ‘현장을 둘러보다’입니다.",
+        "explain": "(B) “Visitors from the safety board are touring”는 안전위원회 방문단이 현장을 시찰 중이라는 뜻입니다. 작업자들이 그 시찰에 맞춰 주황색 조끼를 입었다고 이해할 수 있습니다. (A)는 조끼 보관 위치, (C)는 작업 종료 시간입니다. tour는 ‘현장을 둘러보다’입니다.",
         "test": 23,
         "id": "m-p2-23-10"
       },
@@ -502,24 +502,24 @@
         "difficulty": 3,
         "q": "Did the building inspector approve the electrical work?",
         "choices": [
-          "Yes, the building is tall.",
+          "The building is twelve stories tall.",
           "The work took three days.",
-          "He's scheduled to come back Monday."
+          "Not yet. He's scheduled to come back Monday."
         ],
         "answer": 2,
         "ko": {
           "q": "건축 감독관이 전기 공사를 승인했나요?",
           "choices": [
-            "네, 건물이 높아요.",
+            "건물은 12층이에요.",
             "공사는 사흘 걸렸어요.",
-            "월요일에 다시 오기로 했어요."
+            "아직요. 월요일에 다시 오기로 했어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(C) “He's scheduled to come back Monday”에서 검사관의 다음 방문이 잡혀 있어 승인 결과를 아직 기다리는 상황입니다. (A)는 건물 높이로 말을 돌리고, (B)는 전기 공사 기간만 말합니다. be scheduled to는 ‘~할 예정이다’입니다.",
+        "explain": "(C)의 “Not yet”은 전기 공사를 아직 승인하지 않았다는 말입니다. 검사관은 월요일에 다시 방문할 예정입니다. (A)는 건물 층수, (B)는 공사 기간을 말해 승인 여부에 답하지 않습니다. be scheduled to는 ‘~할 예정이다’입니다.",
         "test": 23,
         "id": "m-p2-23-13"
       },
@@ -582,22 +582,22 @@
         "choices": [
           "A permit to park.",
           "Yes, I have the receipt here.",
-          "The file is missing."
+          "The filing cabinet has three drawers."
         ],
         "answer": 1,
         "ko": {
           "q": "허가 신청서는 지난주에 접수됐죠?",
           "choices": [
             "주차 허가증이요.",
-            "네, 영수증이 여기 있어요.",
-            "파일이 없어졌어요."
+            "네, 접수증이 여기 있어요.",
+            "서류함에는 서랍이 세 개 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "(B) “I have the receipt here”는 지난주에 허가 신청서를 냈음을 확인하는 접수증을 제시합니다. (A)는 주차 허가 쪽으로 화제를 바꾸고, (C)의 파일 분실로는 접수 여부를 확인할 수 없습니다. file an application은 ‘신청서를 제출하다’입니다.",
+        "explain": "(B) “I have the receipt here”는 지난주에 허가 신청서를 냈음을 확인하는 접수증을 제시합니다. (A)는 주차 허가 쪽으로 화제를 바꾸고, (C)는 서류함의 서랍 수를 말해 접수 여부와 관계없습니다. file an application은 ‘신청서를 제출하다’입니다.",
         "test": 23,
         "id": "m-p2-23-16"
       },
@@ -1554,10 +1554,10 @@
           }
         ],
         "scriptKo": [
-          "기계 작업장 보관 구역에 폐냉각수가 400리터 있고, 드럼이 거의 가득 찼어요.",
+          "기계 작업장 보관 구역에 폐냉각액이 400리터 있고, 드럼이 거의 가득 찼어요.",
           "그건 일반 폐기물로 버릴 수 없어요. 허가받은 수거업체가 필요해요.",
           "지난번 업체는 오는 데 3주나 걸렸어요. 더 빠른 방법이 있을까요?",
-          "우리 용제 폐기물을 처리하는 회사가 냉각수도 받아요. 보통 닷새 안에 와요.",
+          "우리 용제 폐기물을 처리하는 회사가 냉각액도 받아요. 보통 닷새 안에 와요.",
           "그럼 드럼이 넘치기 전에 예약해요. 처리량을 미리 알려 줘야 하나요?",
           "네, 리터당 요금을 받으니 드럼을 정확히 재야 해요.",
           "오후에 깊이를 재서 수치를 보낼게요."
@@ -1580,10 +1580,10 @@
                 "새 절삭 기계",
                 "직원 교육일",
                 "고객 주문",
-                "폐냉각수 처리"
+                "폐냉각액 처리"
               ]
             },
-            "explain": "(D) “It needs a licensed collector”는 폐절삭유를 허가받은 수거업체가 처리해야 한다는 말입니다. (A)는 절삭유를 쓰는 기계 구매, (B)는 교육인데 대화는 수거 예약으로 이어집니다. (C)의 고객 주문도 이 재고의 성격과 다릅니다. licensed collector는 ‘허가받은 수거업체’입니다."
+            "explain": "(D) “It needs a licensed collector”는 폐냉각액을 허가받은 수거업체가 처리해야 한다는 말입니다. (A)는 새 절삭 기계 구매, (B)는 교육인데 대화는 수거 예약으로 이어집니다. (C)의 고객 주문도 수거할 폐기물과 관계없습니다. licensed collector는 ‘허가받은 수거업체’입니다."
           },
           {
             "type": "detail",
@@ -1596,7 +1596,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "현장에 보관된 냉각수는 얼마인가?",
+              "q": "현장에 보관된 냉각액는 얼마인가?",
               "choices": [
                 "200리터",
                 "400리터",
@@ -1604,7 +1604,7 @@
                 "800리터"
               ]
             },
-            "explain": "(B) “four hundred liters of used coolant”는 작업장에 폐냉각제가 400리터 있다는 말입니다. (A)는 실제의 절반이고, (C)는 200리터, (D)는 400리터를 더한 수량입니다. used coolant는 ‘사용한 냉각제’입니다."
+            "explain": "(B) “four hundred liters of used coolant”는 작업장에 폐냉각액이 400리터 있다는 말입니다. (A)는 실제의 절반이고, (C)는 200리터, (D)는 400리터를 더한 수량입니다. used coolant는 ‘사용한 냉각액’입니다."
           },
           {
             "type": "next",
@@ -1937,7 +1937,7 @@
                 "바닥 하중 등급이 예상보다 낮다."
               ]
             },
-            "explain": "(D) “Three hundred kilograms per square meter, not five hundred”는 설계 가정 500kg보다 실제 등급이 낮다는 뜻입니다. (A) 가벼운 화물은 그대로 둘 수 있고, (B) 하중에는 상한이 있습니다. (C) 계단 수리는 바닥 등급과 다른 문제입니다. floor rating은 ‘바닥 하중 등급’입니다."
+            "explain": "(D) “Three hundred kilograms per square meter, not five hundred”는 제곱미터당 500kg으로 예상했으나 실제 허용 하중은 제곱미터당 300kg이라는 뜻입니다. (A) 가벼운 화물은 그대로 둘 수 있고, (B) 하중에는 상한이 있습니다. (C) 계단 수리는 바닥 등급과 다른 문제입니다. floor rating은 ‘바닥 하중 등급’입니다."
           },
           {
             "type": "inference",
@@ -2706,7 +2706,7 @@
                 "즉시 서비스 센터에 전화한다"
               ]
             },
-            "explain": "(C) “avoid filling large containers until one o'clock”은 큰 용기는 1시 이후에 채우라는 뜻입니다. (A) 휴업과 (B) 두 번 끓이기는 권하지 않았고, (D) 서비스 전화는 저녁까지 맑아지지 않을 때 합니다. until은 ‘~까지’입니다."
+            "explain": "(C) “avoid filling large containers until one o'clock”은 큰 용기는 1시부터 채우라는 뜻입니다. (A) 휴업과 (B) 두 번 끓이기는 권하지 않았고, (D) 서비스 전화는 저녁까지 맑아지지 않을 때 합니다. until은 ‘~까지’입니다."
           }
         ]
       },
@@ -3688,7 +3688,7 @@
         ],
         "answer": 1,
         "ko": "공급업체는 전액이 입금되기를 기다렸고, 입금 직후에 발송했다.",
-        "explain": "(B) 대금을 받고 바로 출고했다는 순서를 나타내는 after를 써서 immediately after receiving it을 만듭니다. (A) although는 양보, (C) because는 이유, (D) unless는 예외입니다. release a shipment는 ‘출고하다’입니다."
+        "explain": "(B) 대금을 받고 바로 출고했다는 순서를 나타내는 after를 써서 immediately after receiving it을 만듭니다. (A) although receiving it은 수령을 양보로 세워 문맥에 맞지 않고, (C) because receiving it에는 완전한 이유절이 없습니다. (D) unless는 수령을 출고의 예외로 만들어 순서를 설명하지 못합니다. release a shipment는 ‘출고하다’입니다."
       },
       {
         "id": "m-p5-23-12",
@@ -3791,7 +3791,7 @@
         "test": 23,
         "type": "prep-conj",
         "difficulty": 2,
-        "q": "------- the foundation is still curing, the crew has moved on to the framing.",
+        "q": "------- the foundation is still curing, the crew has started assembling the frames off-site.",
         "choices": [
           "Despite",
           "During",
@@ -3799,8 +3799,8 @@
           "Because"
         ],
         "answer": 3,
-        "ko": "기초가 아직 양생 중이기 때문에 작업팀은 골조 작업으로 넘어갔다.",
-        "explain": "(D) 기초 양생이 이어져 작업반이 골조 작업으로 넘어갔다는 원인을 Because로 나타냅니다. (A) Despite는 명사구와 결합해 양보하고, (B) During은 기간을, (C) Unlike는 대조할 대상을 받습니다. be still curing은 ‘아직 양생 중이다’입니다."
+        "ko": "기초가 아직 양생 중이기 때문에 작업팀은 현장 밖에서 골조를 조립하기 시작했다.",
+        "explain": "(D) 기초가 아직 굳는 중이어서 작업반은 현장 밖에서 골조를 먼저 조립합니다. Because가 이 작업 순서의 이유를 표시합니다. (A) Despite는 명사구와 결합해 양보하고, (B) During은 기간을, (C) Unlike는 대조할 대상을 받습니다. be still curing은 ‘아직 양생 중이다’입니다."
       },
       {
         "id": "m-p5-23-19",
@@ -4995,7 +4995,7 @@
                 "강하게 내리는",
                 "갑작스러운",
                 "드문",
-                "빈번한"
+                "흔한"
               ]
             },
             "explain": "(D) “rain was frequent”는 봄에 비가 자주 왔다는 뜻이므로 common으로 바꿀 수 있습니다. (A) heavy는 강도, (B) sudden은 갑작스러움, (C) rare는 드물다는 반대 의미입니다. frequent는 ‘자주 일어나는’입니다."
@@ -5207,7 +5207,7 @@
               "q": "초음파 검사에서 무엇이 발견되었는가?",
               "choices": [
                 "탱크 바닥의 누출",
-                "두 곳의 작은 지시값",
+                "두 곳에서 나타난 작은 이상 신호",
                 "마감 피팅의 균열",
                 "시험 장비의 문제"
               ]
@@ -5254,7 +5254,7 @@
                 "고객사 검사관에게 알린다"
               ]
             },
-            "explain": "(D) “I'll tell the customer's inspector today”에서 던모어는 검사관에 일정 변경을 알리고 수정된 계획을 보냅니다. (A) 새 이음매 발주와 (B) 수리 연기는 정하지 않았고, (C) 목요일 재시험은 여유가 없어 피합니다. revised는 ‘수정된’입니다."
+            "explain": "(D) “I'll tell the customer's inspector today”에서 던모어는 검사관에게 일정 변경을 알리고 수정된 계획을 보냅니다. (A) 새 이음매 발주와 (B) 수리 연기는 정하지 않았고, (C) 목요일 재시험은 여유가 없어 피합니다. revised는 ‘수정된’입니다."
           },
           {
             "type": "intention",
@@ -5655,7 +5655,7 @@
             ],
             "body": [
               "Hello,",
-              "We would like to send one crate of sample panels to a customer's home in Elmbury. The crate weighs 310 kilograms and measures 100 by 80 by 140 centimetres. The customer is installing a display in her showroom on Thursday, so please book the express service.",
+              "We would like to send one crate of sample panels to a customer's home in Elmbury. The crate weighs 310 kilograms and measures 100 centimetres long, 80 centimetres wide, and 140 centimetres high. The customer is installing a display in her showroom on Thursday, so please book the express service.",
               "The crate is already wrapped and labelled, and the panels are dry, not liquid. Could you confirm the transport charge before our driver brings the crate to your depot? We have used the standard service before, but this customer cannot wait three days."
             ]
           }
@@ -5683,7 +5683,7 @@
             ],
             "body": [
               "안녕하세요.",
-              "엘름버리에 있는 고객 자택으로 견본 패널이 든 상자 한 개를 보내려 합니다. 상자 무게는 310킬로그램이고 크기는 100 × 80 × 140센티미터입니다. 고객이 목요일에 매장에 진열대를 설치하므로 특급 서비스로 예약해 주십시오.",
+              "엘름버리에 있는 고객 자택으로 견본 패널이 든 상자 한 개를 보내려 합니다. 상자 무게는 310킬로그램이고 길이는 100센티미터, 폭은 80센티미터, 높이는 140센티미터입니다. 고객이 목요일에 매장에 진열대를 설치하므로 특급 서비스로 예약해 주십시오.",
               "상자는 이미 포장과 라벨 부착을 마쳤고 패널은 액체가 아닌 건조 상태입니다. 기사가 상자를 차고로 가져가기 전에 운송 요금을 확인해 주시겠습니까? 전에는 일반 서비스를 이용했지만 이 고객은 사흘을 기다릴 수 없습니다."
             ]
           }
@@ -5957,7 +5957,7 @@
           },
           {
             "type": "detail",
-            "q": "What happens if a tool is still out at 4:30 P.M.?",
+            "q": "What happens if a tool without an overnight permit is still out at 4:30 P.M.?",
             "choices": [
               "The crib attendant collects it.",
               "The borrower pays a fine.",
@@ -5966,7 +5966,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "오후 4시 30분까지 공구가 나가 있으면 어떻게 되는가?",
+              "q": "야간 대여 허가 없이 오후 4시 30분에도 공구를 반납하지 않으면 어떻게 되는가?",
               "choices": [
                 "공구실 관리원이 회수한다.",
                 "대여자가 벌금을 낸다.",
@@ -5974,7 +5974,7 @@
                 "대여자의 상사에게 통보된다."
               ]
             },
-            "explain": "(D) “the borrower's supervisor is informed”에 따라 4시 반에도 반납되지 않으면 상사에게 알립니다. (A) 담당자가 직접 회수하거나 (C) 공구를 교체하는 것이 아닙니다. (B) 벌금 규정도 제시되지 않습니다. overdue는 ‘반납 기한이 지난’입니다."
+            "explain": "(D) “the borrower's supervisor is informed”에 따라 야간 대여 허가가 없는 공구가 4시 반에도 반납되지 않으면 대여자의 상사에게 알립니다. (A) 담당자가 직접 회수하거나 (C) 공구를 교체하는 것이 아닙니다. (B) 벌금 규정도 제시되지 않습니다. overdue는 ‘반납 기한이 지난’입니다."
           },
           {
             "type": "inference",
