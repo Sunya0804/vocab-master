@@ -10,6 +10,7 @@
 | 61 | 200 | 8 | 10 | 3 |
 | 62 | 200 | 12 | 9 | 2 |
 | 63 | 200 | 10 | 9 | 1 |
+| 64 | 200 | 11 | 7 | 2 |
 
 ## 지적 사항
 
@@ -222,3 +223,23 @@
 | m-p7-63-11 3번 | critical | 9일 전에 접수돼 14일 사전 예약 요건을 어겼다. 보증금 448.50달러는 기본 패키지의 25%일 뿐이며, 커피와 디저트를 포함한 주문액 2,158달러의 25%는 539.50달러다. | 안내문을 `A deposit of 25 percent of the base package price, excluding extras, is required to hold the date.`로 고친다. 해설에 추가 항목을 제외한 기본 금액 1,794달러의 25%라는 계산을 넣는다. |
 | m-p7-63-11 4번 | high | `China`는 식기 문맥에서 도자기 식기라는 뜻이다. 번역 보기와 해설의 `중국기`는 해당 물품을 설명하지 못한다. | 한국어 보기는 `모든 패키지에 도자기 식기와 서빙 인력이 포함된다.`로, 해설은 `도자기 식기와 2시간의 서빙 인력은 그랜드 하스에만 포함된다.`로 바꾼다. |
 | m-p7-63-13 4번 | high | 9달러는 특별식 추가 요금이다. 질문은 두 특별식의 전체 요금을 물어 기본 저녁 식사 2인분 92달러를 포함하는 해석도 생긴다. | 질문을 `What is the total surcharge for the two special dietary meals?` / `특별식 두 인분의 추가 요금 합계는 얼마인가?`로 고친다. |
+| m-p1-64-01 | critical | 여자가 흰 종이처럼 보이는 물체를 들고 있지만 글자와 목록을 확인할 수 없고 재고 대조 중인지 알 수 없다. alt의 바닥 상자와 셔츠 더미도 없다. | 정답을 `A woman is holding a sheet beside a shelving unit.` / `여자가 선반 옆에서 종이 한 장을 들고 있다.`로 교체한다. alt는 사람, 선반, 선반 위 상자만 묘사한다. |
+| m-p1-64-02 | critical | 인물 한 명과 머리·몸통이 단순한 마네킹이 보인다. 드레스를 입은 손님, 직원이 무릎을 꿇은 자세와 핀이 보이지 않는다. | 정답을 `A woman is standing next to a dress form.` / `여자가 의류용 마네킹 옆에 서 있다.`로 바꾸고 alt와 해설에 빈 공간과 인물 자세를 적는다. |
+| m-p1-64-03 | critical | 스캐너처럼 보이는 장치와 카운터는 있지만 여러 상품을 장치 위로 통과시키는 동작은 확인되지 않는다. | 정답을 `Several devices are on the counter in front of the woman.` / `여자 앞 카운터에 기기가 몇 대 놓여 있다.`로 바꾼다. alt에 접힌 쇼핑백과 영수증 롤을 단정한 서술을 지운다. |
+| m-p1-64-04 | high | alt의 마네킹 두 개, 긴 코트, 쇼윈도 유리가 사진에 보이지 않는다. 좌석 위 접힌 직물만 확인된다. | alt를 `등받이가 있는 좌석 한가운데에 접힌 천이 놓여 있다.`로 바꾸고 해설에 같은 근거를 든다. |
+| m-p1-64-05 | high | 사진에는 선반의 상자와 손에 든 장치가 보인다. alt와 해설은 지게차가 세워져 있다고 하나 사진에는 없다. | alt를 `여자가 선반 위 상자 앞에 작은 장치를 대고 있다.`로 고친다. 해설의 지게차는 `지게차를 운전하는 사람은 보이지 않는다.`로 정리한다. |
+| m-p1-64-06 | critical | 두 바퀴가 있는 손수레가 왼쪽에 서 있지만 접히거나 탁자에 기댄 상태는 보이지 않는다. 탁자 아래 상자도 세 개가 아니라 한 개다. | 정답을 `A hand truck is standing beside the table.` / `손수레가 탁자 옆에 세워져 있다.`로 바꾸고 alt에서 접힘·기댐·노점 차양을 지운다. |
+| m-p1-64-01~06 | medium | Part 1 6장이 무채색 3D 렌더이며 펜이나 핀, 바코드 스캔처럼 작은 동작을 판별하기 어렵다. | 매장과 창고에서 실제 사진을 촬영한다. 2번의 원래 보기를 유지할 경우 옷감을 잡은 손과 핀이 보이는 측면 구도를 쓴다. |
+| m-p2-64-03 | critical | 온라인 별도 프로모션(A)과 매장 가격에 세금이 포함된다(C)는 둘 다 가격 표시 차이를 설명할 수 있다. | (C)를 `The store opens at ten on weekdays.` / `매장은 평일에 오전 10시에 열어요.`로 교체한다. |
+| m-p2-64-10 | high | 금요일까지 가능한지 묻는데 `We can`이라고 답한 뒤 수선 기사가 월요일까지 없다고 한다. 금요일 마감은 맞출 수 없다. | 정답을 `Not by Friday, I'm afraid. The tailor won't be back until Monday.` / `금요일까지는 어렵습니다. 수선 기사는 월요일에 돌아옵니다.`로 바꾼다. |
+| m-p3-64-02 2번 | critical | 11월 18일에 잡힌 것은 대본에 명시된 `A training session`이다. 앱은 (D) `A store inspection`을 정답으로 채점한다. | `answer`를 0부터 세는 원본 보기 인덱스 `1`로 변경한다. 현재 `choiceOrder`에서 화면 정답은 (B)다. |
+| m-p3-64-07 2번 | high | 다른 지점에서 도매가로 수건을 받아 오고 지점 간 이전을 확인한다고 한다. 표시 정답 `Borrowing`은 빌렸다가 반환한다는 뜻을 추가한다. | 정답을 `Transferring stock from another branch` / `다른 지점에서 재고를 옮겨 온다`로 고친다. |
+| m-p5-64-10 | critical | 재고 시스템이 스캔 때 스스로 갱신된다는 `updates automatically`와 자동으로 갱신을 받는 `is updated automatically`가 모두 자연스럽다. | `updates`를 `are updated`로 바꾸고 해설을 `주어가 단수인 The inventory system이며 갱신되는 대상이므로 is updated를 쓴다.`로 고친다. |
+| m-p5-64-11 | critical | `supplier that delivers`와 `supplier who delivers` 모두 공급업체 또는 공급 담당자를 받는 제한적 관계절로 가능하다. | `who`를 `whom`으로 바꾸고, 관계절에서 `delivers`의 주어로 `that`이 쓰인다고 설명한다. |
+| m-p5-64-25 | critical | `Under the policy`는 적용 근거, `Through the policy`는 환불을 청구할 수 있게 해 준 수단이다. 둘 다 지문과 어울린다. | `Through`를 `Among`으로 교체하고, 해설은 `Under는 정책에 근거하여 행동할 수 있음을 나타낸다.`로 고친다. |
+| m-p7-64-02 1번 | medium | 질문은 홍보하는 대상을 묻지만 네 보기 모두 목적을 나타내는 `To …` 형태다. | 질문을 `What is the main purpose of the advertisement?` / `이 광고의 주된 목적은 무엇인가?`로 바꾼다. |
+| m-p7-64-05 3번 | critical | 8개 차이는 5개 초과 기준에 해당하므로 다시 세어야 한다. 해설은 이를 맞게 설명하지만 (C) `It will be reported to the supplier`를 채점 정답으로 둔다. | `answer`를 원본 인덱스 `1`로 변경해 (B) `It will be counted again`을 정답으로 지정한다. |
+| m-p7-64-08 1번 | high | 할인 머그잔 여섯 개가 시스템에서 빠지지 않은 것 자체가 오류라는 해설과 보기가 최종 집계가 정상이라는 마지막 대화와 충돌한다. 처음 셀 때 계산대 바구니를 빠뜨린 것이 차이의 주원인이다. | 정답을 `Six discounted mugs in a basket had been left out of the initial count.` / `바구니 속 할인 머그잔 여섯 개가 처음 집계에서 빠졌다.`로 바꾼다. |
+| m-p7-64-12 5번 | high | 약관은 파손된 상품을 교환하거나 크레딧을 발행한다고 한다. 이 고객에게 크레딧을 주기로 정해졌다는 근거는 없다. | 질문을 `If Ferro & Fold issues a full credit for the three damaged shelves, how much will it be?` / `파손 선반 세 개에 대해 전액을 크레딧으로 처리한다면 얼마인가?`로 고친다. |
+| m-p7-64-13 4번 | critical | 규정은 불량품에 수리·교체·환불이 모두 가능하다고 한다. 고객이 환불을 선호한다는 사실만으로 수리(C)와 환불(B) 중 하나를 확정할 수 없다. | 질문을 `Why is the lamp eligible to be returned?`로 고치고 정답을 `The switch is faulty, and Ms. Beck is within the 90-day return period.`로 한다. 보기는 `It was unused.`, `The switch is faulty, and Ms. Beck is within the 90-day return period.`, `It was bought with a gift card.`, `Ms. Beck kept the original box.`로 맞춘다. |
+| m-p7-64-15 2번 | high | 해설은 생일인 달에 적립률이 두 배가 된다고 한다. 지문은 생일 포인트가 자동 지급된다고만 한다. | 해설의 마지막 부분을 `생일인 달에는 생일 포인트가 자동 지급되지만, 이 보너스는 친구가 첫 구매를 했을 때 받는다.`로 바꾼다. |
