@@ -251,47 +251,47 @@
 | m-p7-38-15 1번 | medium | “What does the webpage explain ...?”에 보기들은 설명 내용 대신 모두 “To ...”로 목적을 답한다. | “What is the main purpose of the webpage?” 및 “이 웹페이지의 주된 목적은 무엇인가?”로 고친다. <br>**반영** |
 | m-p7-38-15 4번 | high | 소매업체의 8주 개선 프로젝트가 9월에 시작해 9월 30일에 끝난다는 직원 채팅은 서비스 기간과 충돌한다. | “The retailer's project starts in early August and finishes on 30 September. The bank and a manufacturer take the two September start slots.”로 채팅을 고친다. <br>**다르게 반영: 8월 시작과 9월 시작 두 건을 구분하고 10월에 배정할 분석가를 명시함** |
 | m-p7-38-15 5번 | high | 웹페이지는 범위 확인 통화 후 제안서를 보낸다고 하지만 채팅 마지막과 A는 통화를 예약하면서 제안서를 먼저 보낸다고 한다. | 마지막 채팅을 “I'll book the scoping call for Thursday and send the proposal after the call.”로 고치고 A를 “Book the scoping call.”과 “범위 확인 통화를 예약한다.”로 바꾼다. <br>**반영** |
-| 39회 Part 1 | medium | 1~6번의 회색 3D 모형에서 붓, 포장하는 옷, 게시판에 붙이는 쪽지의 형태와 동작을 판별하기 어렵다. | 실사로 교체하고 2번은 붓이 판재와 닿는 곳, 3번은 가방에 넣는 셔츠, 4번은 손의 쪽지가 판에 닿는 부분을 가리지 않게 촬영한다. |
-| m-p1-39-01 | high | alt의 닫힌 문 두 개와 화분이 보이지 않는다. | alt와 해설에 “남자가 실내에 서서 가슴 앞에 납작한 서류 묶음을 두 팔로 들고 있다. 뒤에 문과 벽에 붙은 안내표가 보인다.”를 쓴다. |
-| m-p1-39-02 | critical | A는 나무 울타리에 페인트를 칠한다고 하지만 도구가 판재에 닿는 장면과 나무 판재가 보이지 않는다. 페인트 통은 왼손이 아닌 바닥에 있다. | A를 “A woman is standing beside a bucket in front of a panel.” 및 “여자가 판 앞에서 양동이 옆에 서 있다.”로 고치고, alt와 해설에서 붓질·신문지·채색 상태를 삭제한다. |
-| m-p1-39-03 | high | alt는 여행 가방이 침대 위라고 하지만 이미지의 가방은 네 다리 모두 보이는 탁자 위에 있다. 옷걸이와 커튼도 확인되지 않는다. | “여자가 탁자 위 열린 가방 뒤에 서 있다. 가방 왼쪽에는 접힌 물건이 놓여 있다.”로 고친다. |
-| m-p1-39-04 | critical | D는 쪽지를 붙인다고 하지만 여자의 손과 판 사이에 쪽지가 분명히 보이지 않는다. alt와 해설의 남자는 이미지에 없다. | D를 “A woman is gesturing toward a board.” 및 “여자가 게시판 쪽으로 손짓하고 있다.”로 바꾸고, alt와 해설에 게시판과 서랍장, 인물 한 명만 적는다. |
-| m-p1-39-05 | high | C의 열린 서류 가방은 보이지만 alt의 가방 속 서류철·필통, 가방 옆 계산기가 확인되지 않는다. | alt와 해설에 “탁자 가운데 열린 가방이 있고, 왼쪽에는 종이 묶음, 오른쪽에는 스탠드가 있다. 가방 안에는 물건이 보이지 않는다.”를 쓴다. |
-| m-p2-39-01 | critical | 개인 정보가 들어 있다는 C 외에도 사건이 지난봄에 끝났다는 A는 보관 기간이 지나 파쇄해야 한다는 이유로 성립한다. | A를 “The filing cabinet is near the stairs.”와 “서류장은 계단 옆에 있어요.”로 교체한다. |
-| m-p2-39-07 | high | 매수자가 요구한 것은 가구를 매매에 포함하는 일인데 A는 중개 매물 계약인 “listing agreement”에 추가한다고 한다. | A를 “Let's include the furniture in the purchase agreement.”와 “그 가구를 매매 계약서에 포함합시다.”로 고친다. |
-| m-p2-39-17 | critical | 주차 공간이 두 개라는 말에는 A의 임대 제안뿐 아니라 B의 “I don't own a car.”도 추가 공간이 필요 없음을 알려 주는 자연스러운 응답이다. | B를 “The parking garage was painted last month.”와 “주차장은 지난달에 도색했어요.”로 고친다. |
-| m-p2-39-23 | critical | 복사기가 또 걸렸다는 말에 C의 수리 요청과 A의 보증 기간 안내가 모두 대응으로 성립한다. | A를 “We ordered copier paper last week.”와 “지난주에 복사용지를 주문했어요.”로 바꾼다. |
-| m-p3-39-04 2번 | high | 현재 빠진 것을 물었는데 연금 수치는 도착했지만 여자가 그 페이지를 아직 채울 수 있다고만 한다. A와 C를 가르려면 해당 페이지가 채워져야 한다. | “I filled in the pension page as soon as the figures arrived this morning.” 및 “오늘 아침 연금 수치가 들어오자마자 그 페이지를 채웠어요.”로 고친다. |
-| m-p3-39-06 2번 | high | 대본의 “may have restarted”는 원인 추정이다. 질문과 D는 번호 매기기가 재시작됐다고 확정한다. | “What does the man think may have caused the duplicate invoice number?”와 “남자는 청구서 번호가 중복된 원인이 무엇일 수 있다고 보는가?”로 바꾼다. |
-| m-p3-39-10 1번 | high | “we asked for”의 주체는 두 화자 측이다. 번역 문장 맨 앞의 “고객사가 2주 전에 요청한”은 고객이 요청했다는 뜻으로 읽힌다. | “저희가 2주 전에 요청한 지역별 매출 자료를 고객사가 아직 보내지 않았어요.”로 어순을 고친다. |
-| m-p3-39-13 1번 | critical | 15년 옵션은 월 납입액이 커서 A도 참이고 처음부터 30년을 요구했으므로 D의 기간이 짧다는 이유도 참이다. | “What does the man say about the monthly payments on the 15-year option?”으로 묻고 A를 “They would be too high.” 및 “월 상환액이 너무 높을 것이다.”로 고친다. |
-| m-p4-39-02 1번 | high | “not simply a matter of translating”은 번역만으로 충분하지 않다는 뜻인데 해설은 번역이 필요 없다고 한다. | “번역만으로는 새 지역 시장에 진출하기 어렵다. 광고하는 서비스는 현지 시장 조사다.”로 쓴다. |
-| m-p4-39-05 3번 | medium | 세 프로젝트 모두 월요일에 시작한다고 한 뒤 가격 조사 담당은 은행 프로젝트가 끝난 뒤 배정한다고 한다. | “I'd ask a junior consultant to start the pricing study on Monday, then have Ms. Grafton review it after the bank work ends.”로 변경 대사를 구체화한다. |
-| m-p4-39-09 3번 | high | 선택 업체가 18명을 수용하고 자료비가 포함되는지 표에서 확인할 수 없어 “예산 외 모든 조건”이 성립하지 않는다. | 표의 Fee를 “Fee including materials”로 바꾸고 “Maximum participants” 열에 Hillingdon Skills의 수용 인원을 “18”로 명시한다. |
-| m-p4-39-10 3번 | high | 해설이 변경 장소가 진행표에 있고 참가비를 이미 처리했다고 하지만 표는 2조 장소 변경을 반영하지 않았고 참가비는 대본에 없다. | “진행표에는 각 조의 시작 장소가 적혀 있다. 2조의 10시 장소 변경은 별도 안내 방송으로 알려 준다.”로 고친다. |
-| m-p5-39-10 | high | after 해설에서 먼저 일어난 사건을 앞 절로 가리켜 실제 문장과 순서를 뒤집었다. | “after절의 이견 해결이 먼저 일어났고, 주절의 계약 체결이 그 뒤에 일어났다.”로 고친다. |
-| m-p5-39-13 | high | “responded directly to the tenant's complaint”는 중간 사람을 거치지 않고 직접 답했다는 뜻이다. 번역 “곧바로”는 시간 지체가 없었다는 뜻을 더한다. | “집주인은 난방에 관한 세입자의 항의에 직접 답했다.”로 고친다. |
-| m-p5-39-14 | critical | A “depending on”은 상태에 따라 반환, D “regardless of”는 상태에 상관없이 반환이라는 규정이라 둘 다 성립한다. | “The amount returned may vary ------- the condition of the unit at the end of the lease.”로 고치고, 한국어를 “돌려받는 금액은 임대차 종료 시점의 주택 상태에 따라 달라질 수 있다.”로 쓴다. |
-| m-p5-39-20 | critical | D “ordered the company to pay” 외에 B “requested the company to pay”도 문법적으로 가능하다. 해설은 request가 that절만 취하는 것처럼 설명한다. | B를 “recommended”로 교체하고 해설에서 “법원은 회사에 지급을 명령했으므로 order + 목적어 + to부정사를 쓴다.”로 쓴다. |
-| m-p5-39-25 | critical | B “form a joint venture”와 D “found a joint venture” 모두 합작 사업체를 설립한다는 뜻이다. | D를 “funded”로 교체하고 해설의 오답 설명을 “funded는 과거형이므로 decided to 뒤에 올 수 없다.”로 고친다. |
-| m-p5-39-28 | critical | B “its”는 건물의 세입자, C “their”는 소유주의 세입자라는 뜻이고 이 문장에서 둘은 같은 집단을 가리킬 수 있다. | “The landlords and all of ------- tenants attended the meeting.”로 고치고 정답을 C “their”로 바꾸며 해설에서도 복수 선행사 landlords를 설명한다. |
-| m-p6-39-02 4번 | critical | “in the past two years”와 “none ... was refused”는 단순과거 A “filed”에도 자연스럽게 이어진다. | A “filed”를 “have been filed”로 바꿔 능동 주어 We와 맞는 C만 남기고 해설에 태의 차이를 설명한다. |
-| m-p6-39-04 1번 | critical | 소유주가 요소의 가치를 “overestimate”할 수도 “overlook”할 수도 있으며, 추측으로 가격이 잘못됐다고만 써 방향을 정할 수 없다. | “Owners often {1} these features and set an asking price higher than buyers are willing to pay.”로 고쳐 과대평가의 결과를 명시한다. |
-| m-p7-39-03 1번 | high | 4월 8일자 편지에서 신고 기한은 5월 31일인데 자료 요청은 “by the 20th”라고만 해 4월과 5월 중 어느 날인지 모호하다. | “Please send the information by 20 May.”와 “자료는 5월 20일까지 보내 주십시오.”로 고친다. |
-| m-p7-39-05 1번 | high | 영문 수신인은 Ms. Acheson인데 한국어 인사말에는 “애슈퍼드 씨께”라고 되어 있다. | “애치슨 씨께,”로 고친다. |
-| m-p7-39-08 1번 | high | 이전 중개인은 작업장이 추가되지 않은 것을 알아차리지 못했다. A는 추가 의무와 누락 행위가 이전 중개인에게 있었다고 단정한다. | “The previous broker had overlooked that a new workshop was missing from the policy.” 및 “이전 중개인이 새 작업장이 증권에서 빠진 사실을 알아채지 못했다.”로 고친다. |
-| m-p7-39-09 2번 | high | 2·3번에서 Ms. Acheson을 “애슈퍼드 씨”로 옮겨 채팅의 인물 이름과 다르다. | 두 질문의 이름을 “애치슨 씨”로 고친다. |
-| m-p7-39-10 2번 | medium | 총 380,000달러를 11건으로 나누면 평균 약 34,545달러다. 34,000달러를 정확한 평균처럼 적었다. | “The average fraudulent invoice was about $34,500.”와 “사기 청구서의 평균 금액은 약 3만 4,500달러였습니다.”로 숫자를 맞춘다. |
-| m-p7-39-11 1번 | medium | “What is the review mainly about?”에 보기들이 대상 대신 “To ...”로 작성 목적을 답한다. | “What is the main purpose of the review?” 및 “이 후기의 주된 목적은 무엇인가?”로 고친다. |
-| m-p7-39-11 4번 | high | 이메일은 두 시스템을 대체할 수 있다면 절약한다고 했지만, 두 시스템의 역할과 전환 가능 여부가 확인되지 않는다. B는 전액 70달러가 줄어든다고 가정한다. | “If the $49 Team plan replaces both existing systems costing $70 total per month, how much will the company save each month?”로 전제를 질문에 밝힌다. |
-| m-p7-39-12 1번 | medium | “What information ...?”에는 전달 정보가 답이어야 하지만 보기들이 “To ...”로 목적을 제시한다. | “What is the purpose of the advertisement?” 및 “이 광고의 목적은 무엇인가?”로 고친다. |
-| m-p7-39-12 2번 | high | C는 필기 평가를 언급하지만 지문은 응시뿐 아니라 통과가 조건이라고 한다. 해설의 넷째 문단은 중급이고, 고급 조건은 다섯째 문단에 있다. | C를 “Completion of Intermediate and a passing score on a written assessment.”와 “중급 과정 이수와 필기 평가 통과”로 고치고 해설을 “고급 과정 안내에서”로 시작한다. |
-| m-p7-39-13 1번 | medium | “What does the webpage mainly describe?” 뒤에 내용을 담은 명사구 대신 보기들이 모두 “To ...”로 목적을 답한다. | “What is the main purpose of this webpage?”로 바꾸고 한국어도 “이 웹페이지의 주된 목적은 무엇인가?”로 맞춘다. |
-| m-p7-39-13 3번 | high | 해설은 회사가 심리 대리를 반드시 신청한다고 하나 이메일은 심리 일정만 밝힌다. 스탠더드에서 별도 심리 대리를 구조적으로 금지한다는 정보도 없다. | 이메일에 “We need the November hearing covered by the retainer itself.”를 추가해 프리미엄만 조건을 만족하게 한다. |
-| m-p7-39-14 4번 | high | “evidence that the name was used before the applicant filed”는 의뢰인의 선사용 증거인데 한국어는 출원인 자신이 먼저 사용했다는 증거가 필요하다고 옮겼다. | “이의를 뒷받침하려면 귀사가 출원일 전에 해당 상표를 사용했다는 증거가 필요합니다.”로 고친다. |
-| m-p7-39-14 3번 | high | 편지가 마감일이 첨부 발췌본에 있다고 하지만 발췌본에는 “Open”만 있다. | 해당 행을 “Opposition deadline \| 12 August”의 두 열로 표시하고 번역을 “이의 신청 마감일 / 8월 12일”로 맞춘다. |
-| m-p7-39-15 1번 | medium | “What does the article discuss?”는 주제를 묻지만 보기들은 “To ...”로 작성 목적을 제시한다. | “What is the main purpose of the article?” 및 “이 기사의 주된 목적은 무엇인가?”로 고친다. |
-| m-p7-39-15 4번 | critical | C는 은행이 감사 자료를 요구한다는 이유로 등록소에도 미감사 자료를 제출할 수 없다고 한다. 지문의 법정 감사 면제와 은행 대출 약정을 구분하면 두 곳에 서로 다른 자료를 낼 수 있다. | “Will Pinnworth Trading need audited accounts to comply with its bank loan agreement?”로 대상을 은행으로 한정하고, 정답 C를 “Yes, because the bank requires audited accounts.”로 고친다. |
+| 39회 Part 1 | medium | 1~6번의 회색 3D 모형에서 붓, 포장하는 옷, 게시판에 붙이는 쪽지의 형태와 동작을 판별하기 어렵다. | 실사로 교체하고 2번은 붓이 판재와 닿는 곳, 3번은 가방에 넣는 셔츠, 4번은 손의 쪽지가 판에 닿는 부분을 가리지 않게 촬영한다. <br>**사진 워커 담당** |
+| m-p1-39-01 | high | alt의 닫힌 문 두 개와 화분이 보이지 않는다. | alt와 해설에 “남자가 실내에 서서 가슴 앞에 납작한 서류 묶음을 두 팔로 들고 있다. 뒤에 문과 벽에 붙은 안내표가 보인다.”를 쓴다. <br>**사진 워커 담당** |
+| m-p1-39-02 | critical | A는 나무 울타리에 페인트를 칠한다고 하지만 도구가 판재에 닿는 장면과 나무 판재가 보이지 않는다. 페인트 통은 왼손이 아닌 바닥에 있다. | A를 “A woman is standing beside a bucket in front of a panel.” 및 “여자가 판 앞에서 양동이 옆에 서 있다.”로 고치고, alt와 해설에서 붓질·신문지·채색 상태를 삭제한다. <br>**사진 워커 담당** |
+| m-p1-39-03 | high | alt는 여행 가방이 침대 위라고 하지만 이미지의 가방은 네 다리 모두 보이는 탁자 위에 있다. 옷걸이와 커튼도 확인되지 않는다. | “여자가 탁자 위 열린 가방 뒤에 서 있다. 가방 왼쪽에는 접힌 물건이 놓여 있다.”로 고친다. <br>**사진 워커 담당** |
+| m-p1-39-04 | critical | D는 쪽지를 붙인다고 하지만 여자의 손과 판 사이에 쪽지가 분명히 보이지 않는다. alt와 해설의 남자는 이미지에 없다. | D를 “A woman is gesturing toward a board.” 및 “여자가 게시판 쪽으로 손짓하고 있다.”로 바꾸고, alt와 해설에 게시판과 서랍장, 인물 한 명만 적는다. <br>**사진 워커 담당** |
+| m-p1-39-05 | high | C의 열린 서류 가방은 보이지만 alt의 가방 속 서류철·필통, 가방 옆 계산기가 확인되지 않는다. | alt와 해설에 “탁자 가운데 열린 가방이 있고, 왼쪽에는 종이 묶음, 오른쪽에는 스탠드가 있다. 가방 안에는 물건이 보이지 않는다.”를 쓴다. <br>**사진 워커 담당** |
+| m-p2-39-01 | critical | 개인 정보가 들어 있다는 C 외에도 사건이 지난봄에 끝났다는 A는 보관 기간이 지나 파쇄해야 한다는 이유로 성립한다. | A를 “The filing cabinet is near the stairs.”와 “서류장은 계단 옆에 있어요.”로 교체한다. <br>**반영** |
+| m-p2-39-07 | high | 매수자가 요구한 것은 가구를 매매에 포함하는 일인데 A는 중개 매물 계약인 “listing agreement”에 추가한다고 한다. | A를 “Let's include the furniture in the purchase agreement.”와 “그 가구를 매매 계약서에 포함합시다.”로 고친다. <br>**반영** |
+| m-p2-39-17 | critical | 주차 공간이 두 개라는 말에는 A의 임대 제안뿐 아니라 B의 “I don't own a car.”도 추가 공간이 필요 없음을 알려 주는 자연스러운 응답이다. | B를 “The parking garage was painted last month.”와 “주차장은 지난달에 도색했어요.”로 고친다. <br>**반영** |
+| m-p2-39-23 | critical | 복사기가 또 걸렸다는 말에 C의 수리 요청과 A의 보증 기간 안내가 모두 대응으로 성립한다. | A를 “We ordered copier paper last week.”와 “지난주에 복사용지를 주문했어요.”로 바꾼다. <br>**반영** |
+| m-p3-39-04 2번 | high | 현재 빠진 것을 물었는데 연금 수치는 도착했지만 여자가 그 페이지를 아직 채울 수 있다고만 한다. A와 C를 가르려면 해당 페이지가 채워져야 한다. | “I filled in the pension page as soon as the figures arrived this morning.” 및 “오늘 아침 연금 수치가 들어오자마자 그 페이지를 채웠어요.”로 고친다. <br>**반영** |
+| m-p3-39-06 2번 | high | 대본의 “may have restarted”는 원인 추정이다. 질문과 D는 번호 매기기가 재시작됐다고 확정한다. | “What does the man think may have caused the duplicate invoice number?”와 “남자는 청구서 번호가 중복된 원인이 무엇일 수 있다고 보는가?”로 바꾼다. <br>**반영** |
+| m-p3-39-10 1번 | high | “we asked for”의 주체는 두 화자 측이다. 번역 문장 맨 앞의 “고객사가 2주 전에 요청한”은 고객이 요청했다는 뜻으로 읽힌다. | “저희가 2주 전에 요청한 지역별 매출 자료를 고객사가 아직 보내지 않았어요.”로 어순을 고친다. <br>**반영** |
+| m-p3-39-13 1번 | critical | 15년 옵션은 월 납입액이 커서 A도 참이고 처음부터 30년을 요구했으므로 D의 기간이 짧다는 이유도 참이다. | “What does the man say about the monthly payments on the 15-year option?”으로 묻고 A를 “They would be too high.” 및 “월 상환액이 너무 높을 것이다.”로 고친다. <br>**반영** |
+| m-p4-39-02 1번 | high | “not simply a matter of translating”은 번역만으로 충분하지 않다는 뜻인데 해설은 번역이 필요 없다고 한다. | “번역만으로는 새 지역 시장에 진출하기 어렵다. 광고하는 서비스는 현지 시장 조사다.”로 쓴다. <br>**반영** |
+| m-p4-39-05 3번 | medium | 세 프로젝트 모두 월요일에 시작한다고 한 뒤 가격 조사 담당은 은행 프로젝트가 끝난 뒤 배정한다고 한다. | “I'd ask a junior consultant to start the pricing study on Monday, then have Ms. Grafton review it after the bank work ends.”로 변경 대사를 구체화한다. <br>**반영** |
+| m-p4-39-09 3번 | high | 선택 업체가 18명을 수용하고 자료비가 포함되는지 표에서 확인할 수 없어 “예산 외 모든 조건”이 성립하지 않는다. | 표의 Fee를 “Fee including materials”로 바꾸고 “Maximum participants” 열에 Hillingdon Skills의 수용 인원을 “18”로 명시한다. <br>**반영** |
+| m-p4-39-10 3번 | high | 해설이 변경 장소가 진행표에 있고 참가비를 이미 처리했다고 하지만 표는 2조 장소 변경을 반영하지 않았고 참가비는 대본에 없다. | “진행표에는 각 조의 시작 장소가 적혀 있다. 2조의 10시 장소 변경은 별도 안내 방송으로 알려 준다.”로 고친다. <br>**반영** |
+| m-p5-39-10 | high | after 해설에서 먼저 일어난 사건을 앞 절로 가리켜 실제 문장과 순서를 뒤집었다. | “after절의 이견 해결이 먼저 일어났고, 주절의 계약 체결이 그 뒤에 일어났다.”로 고친다. <br>**반영** |
+| m-p5-39-13 | high | “responded directly to the tenant's complaint”는 중간 사람을 거치지 않고 직접 답했다는 뜻이다. 번역 “곧바로”는 시간 지체가 없었다는 뜻을 더한다. | “집주인은 난방에 관한 세입자의 항의에 직접 답했다.”로 고친다. <br>**반영** |
+| m-p5-39-14 | critical | A “depending on”은 상태에 따라 반환, D “regardless of”는 상태에 상관없이 반환이라는 규정이라 둘 다 성립한다. | “The amount returned may vary ------- the condition of the unit at the end of the lease.”로 고치고, 한국어를 “돌려받는 금액은 임대차 종료 시점의 주택 상태에 따라 달라질 수 있다.”로 쓴다. <br>**반영** |
+| m-p5-39-20 | critical | D “ordered the company to pay” 외에 B “requested the company to pay”도 문법적으로 가능하다. 해설은 request가 that절만 취하는 것처럼 설명한다. | B를 “recommended”로 교체하고 해설에서 “법원은 회사에 지급을 명령했으므로 order + 목적어 + to부정사를 쓴다.”로 쓴다. <br>**다르게 반영: A와 B를 각각 discussed 및 reviewed로 교체해 다른 지시 동사도 성립하는 여지를 없앴다.** |
+| m-p5-39-25 | critical | B “form a joint venture”와 D “found a joint venture” 모두 합작 사업체를 설립한다는 뜻이다. | D를 “funded”로 교체하고 해설의 오답 설명을 “funded는 과거형이므로 decided to 뒤에 올 수 없다.”로 고친다. <br>**다르게 반영: 합작 사업을 구상한다는 해석을 피하도록 C도 교체했다.** |
+| m-p5-39-28 | critical | B “its”는 건물의 세입자, C “their”는 소유주의 세입자라는 뜻이고 이 문장에서 둘은 같은 집단을 가리킬 수 있다. | “The landlords and all of ------- tenants attended the meeting.”로 고치고 정답을 C “their”로 바꾸며 해설에서도 복수 선행사 landlords를 설명한다. <br>**다르게 반영: 복수 선행사로 바꾸고 채점 위치를 유지하도록 기존 정답 자리에 their를 넣었다.** |
+| m-p6-39-02 4번 | critical | “in the past two years”와 “none ... was refused”는 단순과거 A “filed”에도 자연스럽게 이어진다. | A “filed”를 “have been filed”로 바꿔 능동 주어 We와 맞는 C만 남기고 해설에 태의 차이를 설명한다. <br>**반영** |
+| m-p6-39-04 1번 | critical | 소유주가 요소의 가치를 “overestimate”할 수도 “overlook”할 수도 있으며, 추측으로 가격이 잘못됐다고만 써 방향을 정할 수 없다. | “Owners often {1} these features and set an asking price higher than buyers are willing to pay.”로 고쳐 과대평가의 결과를 명시한다. <br>**반영** |
+| m-p7-39-03 1번 | high | 4월 8일자 편지에서 신고 기한은 5월 31일인데 자료 요청은 “by the 20th”라고만 해 4월과 5월 중 어느 날인지 모호하다. | “Please send the information by 20 May.”와 “자료는 5월 20일까지 보내 주십시오.”로 고친다. <br>**반영** |
+| m-p7-39-05 1번 | high | 영문 수신인은 Ms. Acheson인데 한국어 인사말에는 “애슈퍼드 씨께”라고 되어 있다. | “애치슨 씨께,”로 고친다. <br>**반영** |
+| m-p7-39-08 1번 | high | 이전 중개인은 작업장이 추가되지 않은 것을 알아차리지 못했다. A는 추가 의무와 누락 행위가 이전 중개인에게 있었다고 단정한다. | “The previous broker had overlooked that a new workshop was missing from the policy.” 및 “이전 중개인이 새 작업장이 증권에서 빠진 사실을 알아채지 못했다.”로 고친다. <br>**반영** |
+| m-p7-39-09 2번 | high | 2·3번에서 Ms. Acheson을 “애슈퍼드 씨”로 옮겨 채팅의 인물 이름과 다르다. | 두 질문의 이름을 “애치슨 씨”로 고친다. <br>**반영** |
+| m-p7-39-10 2번 | medium | 총 380,000달러를 11건으로 나누면 평균 약 34,545달러다. 34,000달러를 정확한 평균처럼 적었다. | “The average fraudulent invoice was about $34,500.”와 “사기 청구서의 평균 금액은 약 3만 4,500달러였습니다.”로 숫자를 맞춘다. <br>**반영** |
+| m-p7-39-11 1번 | medium | “What is the review mainly about?”에 보기들이 대상 대신 “To ...”로 작성 목적을 답한다. | “What is the main purpose of the review?” 및 “이 후기의 주된 목적은 무엇인가?”로 고친다. <br>**반영** |
+| m-p7-39-11 4번 | high | 이메일은 두 시스템을 대체할 수 있다면 절약한다고 했지만, 두 시스템의 역할과 전환 가능 여부가 확인되지 않는다. B는 전액 70달러가 줄어든다고 가정한다. | “If the $49 Team plan replaces both existing systems costing $70 total per month, how much will the company save each month?”로 전제를 질문에 밝힌다. <br>**반영** |
+| m-p7-39-12 1번 | medium | “What information ...?”에는 전달 정보가 답이어야 하지만 보기들이 “To ...”로 목적을 제시한다. | “What is the purpose of the advertisement?” 및 “이 광고의 목적은 무엇인가?”로 고친다. <br>**반영** |
+| m-p7-39-12 2번 | high | C는 필기 평가를 언급하지만 지문은 응시뿐 아니라 통과가 조건이라고 한다. 해설의 넷째 문단은 중급이고, 고급 조건은 다섯째 문단에 있다. | C를 “Completion of Intermediate and a passing score on a written assessment.”와 “중급 과정 이수와 필기 평가 통과”로 고치고 해설을 “고급 과정 안내에서”로 시작한다. <br>**반영** |
+| m-p7-39-13 1번 | medium | “What does the webpage mainly describe?” 뒤에 내용을 담은 명사구 대신 보기들이 모두 “To ...”로 목적을 답한다. | “What is the main purpose of this webpage?”로 바꾸고 한국어도 “이 웹페이지의 주된 목적은 무엇인가?”로 맞춘다. <br>**반영** |
+| m-p7-39-13 3번 | high | 해설은 회사가 심리 대리를 반드시 신청한다고 하나 이메일은 심리 일정만 밝힌다. 스탠더드에서 별도 심리 대리를 구조적으로 금지한다는 정보도 없다. | 이메일에 “We need the November hearing covered by the retainer itself.”를 추가해 프리미엄만 조건을 만족하게 한다. <br>**반영** |
+| m-p7-39-14 4번 | high | “evidence that the name was used before the applicant filed”는 의뢰인의 선사용 증거인데 한국어는 출원인 자신이 먼저 사용했다는 증거가 필요하다고 옮겼다. | “이의를 뒷받침하려면 귀사가 출원일 전에 해당 상표를 사용했다는 증거가 필요합니다.”로 고친다. <br>**반영** |
+| m-p7-39-14 3번 | high | 편지가 마감일이 첨부 발췌본에 있다고 하지만 발췌본에는 “Open”만 있다. | 해당 행을 “Opposition deadline \| 12 August”의 두 열로 표시하고 번역을 “이의 신청 마감일 / 8월 12일”로 맞춘다. <br>**반영** |
+| m-p7-39-15 1번 | medium | “What does the article discuss?”는 주제를 묻지만 보기들은 “To ...”로 작성 목적을 제시한다. | “What is the main purpose of the article?” 및 “이 기사의 주된 목적은 무엇인가?”로 고친다. <br>**반영** |
+| m-p7-39-15 4번 | critical | C는 은행이 감사 자료를 요구한다는 이유로 등록소에도 미감사 자료를 제출할 수 없다고 한다. 지문의 법정 감사 면제와 은행 대출 약정을 구분하면 두 곳에 서로 다른 자료를 낼 수 있다. | “Will Pinnworth Trading need audited accounts to comply with its bank loan agreement?”로 대상을 은행으로 한정하고, 정답 C를 “Yes, because the bank requires audited accounts.”로 고친다. <br>**반영** |
 | 40회 Part 1 | medium | 1~6번의 회색 3D 모형은 카드 투입, 사이드미러 조작, 입간판 설치와 서류 정리 등 세부 동작을 파악하기 어렵다. | 실제 사진으로 교체하고 카드가 슬롯에 닿는 부분, 미러와 손의 접촉, 간판의 받침대를 설치하는 동작이 선명하게 보이도록 촬영한다. |
 | m-p1-40-02 | high | 카드 투입 장면은 보이지만 alt·해설과 달리 기계가 은행 외벽에 붙어 있지 않고 남자에게 어깨 가방이 보이지 않는다. | “남자가 독립형 기계 옆에 서서 앞면의 슬롯에 카드를 대고 있다. 주변에 다른 사람은 보이지 않는다.”로 고친다. |
 | m-p1-40-03 | critical | C의 미러 조정 동작을 확인하기 어렵고, 해설·alt와 달리 남자는 운전석에 앉지 않고 차량 바깥에 서 있다. | C를 “A man is reaching toward the side of a vehicle.”와 “남자가 차량 옆면으로 팔을 뻗고 있다.”로 바꾸고, alt·해설에서 운전석과 핸들을 삭제한다. |
