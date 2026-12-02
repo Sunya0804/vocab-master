@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "transport",
+    "alt": "기차 객실 통로에 남자 한 명이 서서 두 팔을 위로 뻗어 여행 가방을 좌석 위 짐 선반에 올려놓고 있다. 남자의 얼굴은 선반 쪽을 향한다. 아래 창가 좌석 두 개는 비어 있고, 창가 테이블에 종이컵 하나가 놓여 있다. 창밖으로 들판이 보인다.",
+    "choices": [
+      "He's sitting by the window.",
+      "He's lifting a bag onto an overhead rack.",
+      "He's drinking from a cup.",
+      "He's looking out the window."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "남자가 창가에 앉아 있다.",
+        "남자가 머리 위 선반에 가방을 올리고 있다.",
+        "남자가 컵으로 음료를 마시고 있다.",
+        "남자가 창밖을 내다보고 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "association",
+      "action"
+    ],
+    "explain": "남자가 서서 가방을 머리 위 선반에 올리고 있다. 좌석은 비어 있고 컵은 테이블에 놓여 있으며 얼굴은 선반을 향한다.",
+    "id": "m-p1-20-01",
+    "test": 20,
+    "image": "images/mock/m1-20-1.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "outdoor-work",
+    "alt": "상점 앞 보도에서 남자 한 명이 긴 막대 끝에 달린 고무 밀대로 큰 유리 진열창을 위에서 아래로 닦고 있다. 발치에 물이 담긴 양동이 하나가 바로 서 있다. 진열창 안은 비어 있고, 근처에 사다리는 없다. 보도 가장자리에 자전거 한 대가 세워져 있다.",
+    "choices": [
+      "He's cleaning a window with a long tool.",
+      "He's emptying a bucket onto the sidewalk.",
+      "He's climbing a ladder.",
+      "He's arranging items in a display window."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "남자가 긴 도구로 창문을 닦고 있다.",
+        "남자가 보도에 양동이 물을 쏟고 있다.",
+        "남자가 사다리를 오르고 있다.",
+        "남자가 진열창에 물건을 배열하고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "absent",
+      "association"
+    ],
+    "explain": "남자가 긴 막대에 달린 밀대로 유리창을 닦고 있다. 양동이는 바로 서 있고 사다리는 없으며 진열창 안은 비어 있다.",
+    "id": "m-p1-20-02",
+    "test": 20,
+    "image": "images/mock/m1-20-2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "home",
+    "alt": "여자가 허리를 숙여 문이 아래로 열린 식기세척기 옆에서 접시 한 장을 들고 있다. 조리대에는 접시 더미와 과일이 담긴 그릇이 놓여 있다.",
+    "choices": [
+      "She's washing dishes in the sink.",
+      "She's closing a dishwasher.",
+      "She's putting fruit in a bowl.",
+      "She's holding a plate next to the open dishwasher."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "여자가 개수대에서 설거지를 하고 있다.",
+        "여자가 식기세척기를 닫고 있다.",
+        "여자가 그릇에 과일을 담고 있다.",
+        "여자가 열린 식기세척기 옆에서 접시를 들고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "association"
+    ],
+    "explain": "(D) ‘next to the open dishwasher’는 열린 식기세척기 옆이라는 뜻이다. 여자의 손에는 접시가 들려 있고, (A)의 개수대와 (C)의 과일 그릇에는 손이 닿지 않는다. 식기세척기 문은 아래로 내려와 있고 (B)처럼 문을 닫는 손동작은 보이지 않는다.",
+    "id": "m-p1-20-03",
+    "test": 20,
+    "image": "images/mock/m1-20-3.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "store",
+    "alt": "식료품점 과일 코너에서 앞치마를 두른 직원 두 명이 상자에서 사과를 꺼내 경사진 진열대 칸에 담고 있다. 진열대 위쪽에 접시형 저울 하나가 사슬로 매달려 있고 저울 접시는 비어 있다. 진열대 앞 바닥에 빈 플라스틱 상자 세 개가 포개져 있다. 손님은 없다.",
+    "choices": [
+      "Some customers are selecting fruit.",
+      "They're weighing apples on a scale.",
+      "A scale is suspended above a produce display.",
+      "Some crates are being carried out of the store."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "손님 몇 명이 과일을 고르고 있다.",
+        "두 사람이 저울에 사과 무게를 달고 있다.",
+        "농산물 진열대 위에 저울이 매달려 있다.",
+        "상자 몇 개가 가게 밖으로 운반되고 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "association",
+      "being"
+    ],
+    "explain": "배경의 진열대 위에 저울이 매달려(suspended) 있다. 손님은 없고 저울 접시는 비어 있으며 빈 상자는 바닥에 포개져 있다.",
+    "id": "m-p1-20-04",
+    "test": 20,
+    "image": "images/mock/m1-20-4.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "street",
+    "alt": "보도 카페 앞에 둥근 야외 테이블 세 개가 있고, 각 테이블 가운데 파라솔이 모두 접혀 끈으로 묶여 있다. 의자들은 테이블 주위 바닥에 놓여 있고 테이블 위에는 아무것도 없다. 카페 유리문은 닫혀 있고 문 옆에 화분 두 개가 있다. 사람은 없다.",
+    "choices": [
+      "Some umbrellas have been opened over the tables.",
+      "The umbrellas have been folded up.",
+      "Chairs have been stacked on top of the tables.",
+      "Some diners are seated outdoors."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "테이블 위로 파라솔 몇 개가 펼쳐져 있다.",
+        "파라솔들이 접혀 있다.",
+        "의자들이 테이블 위에 쌓여 있다.",
+        "손님 몇 명이 야외에 앉아 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "position",
+      "absent"
+    ],
+    "explain": "파라솔이 모두 접혀 묶여 있다. 의자는 바닥에 놓여 있고 사람은 없다.",
+    "id": "m-p1-20-05",
+    "test": 20,
+    "image": "images/mock/m1-20-5.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "store",
+    "alt": "조명 가게 천장에 모양이 서로 다른 펜던트 조명 다섯 개가 서로 다른 높이로 매달려 있고 모두 켜져 있다. 그 아래 진열대 위에 탁상 스탠드 세 개가 나란히 서 있다. 바닥에 빈 종이 상자 하나가 뚜껑이 열린 채 있다. 사람은 없다.",
+    "choices": [
+      "Some lamps are being installed on the ceiling.",
+      "All of the lights have been switched off.",
+      "Some lamps have been packed in a box.",
+      "Light fixtures are hanging at varying heights."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "조명 몇 개가 천장에 설치되고 있다.",
+        "모든 조명이 꺼져 있다.",
+        "조명 몇 개가 상자에 포장되어 있다.",
+        "조명 기구들이 서로 다른 높이로 매달려 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "position"
+    ],
+    "explain": "펜던트 조명들이 높이를 달리해 매달려 있다. 설치하는 사람은 없고 조명은 모두 켜져 있으며 상자는 비어 있다.",
+    "id": "m-p1-20-06",
+    "test": 20,
+    "image": "images/mock/m1-20-6.webp"
+  }
+]
