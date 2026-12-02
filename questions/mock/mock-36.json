@@ -218,7 +218,7 @@
         "choices": [
           "The records go back five years.",
           "Not yet—she's still waiting on the bank statements.",
-          "Yes, the auditor's office is on the fourth floor."
+          "The auditor's office is on the fourth floor."
         ],
         "answer": 1,
         "ko": {
@@ -226,7 +226,7 @@
           "choices": [
             "기록이 5년치나 돼요.",
             "아직이요. 은행 거래 내역서를 기다리는 중이에요.",
-            "네, 감사관 사무실은 4층에 있어요."
+            "감사관 사무실은 4층에 있어요."
           ]
         },
         "trap": [
@@ -757,7 +757,7 @@
         "ko": {
           "q": "이 위임장에 공증인이 필요한가요?",
           "choices": [
-            "서류는 서랍 맨 위에 있어요.",
+            "서류는 맨 위 서랍에 있어요.",
             "네, 증인 두 명도 필요해요.",
             "변호사 이름이 서류에 적혀 있어요."
           ]
@@ -896,15 +896,15 @@
         "choices": [
           "They should be there by tomorrow.",
           "The tax rate changed this year.",
-          "Yes, I filed mine online."
+          "I filed my taxes online."
         ],
         "answer": 0,
         "ko": {
           "q": "새 세금 서식지가 안내 데스크에 있나요?",
           "choices": [
-            "내일쯤이면 거기 있을 거예요.",
+            "늦어도 내일이면 거기에 있을 거예요.",
             "세율이 올해 바뀌었어요.",
-            "네, 저는 온라인으로 신고했어요."
+            "저는 온라인으로 세금을 신고했어요."
           ]
         },
         "trap": [
@@ -1162,7 +1162,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Good morning, this is apartment 4B. I'm calling about the noise complaint I filed last week."
+            "t": "Good morning, I rent apartment 4B. I'm calling about the noise complaint I filed last week."
           },
           {
             "s": "M",
@@ -1190,7 +1190,7 @@
           },
           {
             "s": "M",
-            "t": "I'll arrange a technician visit tomorrow at ten. Will you be home?"
+            "t": "I'll arrange a technician visit tomorrow at ten in the morning. Will you be home?"
           },
           {
             "s": "W",
@@ -1198,14 +1198,14 @@
           }
         ],
         "scriptKo": [
-          "안녕하세요, 4B호예요. 지난주에 접수한 소음 민원 때문에 전화드렸어요.",
+          "안녕하세요, 4B호 세입자입니다. 지난주에 접수한 소음 민원 때문에 전화드렸어요.",
           "다시 연락 주셔서 고마워요. 윗집 세입자들은 소리가 이쪽 집에서 난다고 해요.",
           "그럴 리가 없어요. 저는 밤에 일하고 낮에 자요.",
           "그럼 원인을 찾아야겠네요. 소리가 규칙적인 시간에 시작되나요?",
           "네, 매일 저녁 7시쯤이요. 기계가 돌아가는 소리 같아요.",
           "바로 아래에 세탁실이 있고, 환풍기가 7시에 가동돼요.",
           "그 환풍기가 원인인지 누가 확인해 줄 수 있나요?",
-          "내일 10시에 기술자를 보내 점검하게 할게요. 집에 계실 건가요?",
+          "내일 오전 10시에 기술자를 보내 점검하게 할게요. 집에 계실 건가요?",
           "네, 그때 있을게요."
         ],
         "graphic": null,
@@ -1217,7 +1217,7 @@
               "A tenant",
               "A property manager",
               "A technician",
-              "A neighbour"
+              "A building inspector"
             ],
             "answer": 0,
             "ko": {
@@ -1226,10 +1226,10 @@
                 "세입자",
                 "건물 관리인",
                 "기술자",
-                "이웃"
+                "건물 점검관"
               ]
             },
-            "explain": "“This is apartment 4B. I'm calling about the noise complaint I filed”라며 해당 호실 거주자로서 연락해 (A)다. (B) 방문을 주선하는 쪽은 남자이고, (C) 여자는 기사를 기다리고, (D) 윗집 이웃이 아닌 4B 당사자다. file a noise complaint는 소음 민원을 접수하는 것이다."
+            "explain": "“I rent apartment 4B”라고 밝히므로 여자는 (A)의 세입자다. (B)의 관리 업무에 해당하는 기술자 방문은 남자가 주선한다. (C)의 기술자는 여자가 내일 집에서 기다릴 사람이다. (D)의 건물 점검관처럼 검사를 수행하는 것이 아니라 자신이 사는 집에서 들리는 소음을 신고한다."
           },
           {
             "type": "detail",
@@ -1250,7 +1250,7 @@
                 "자정 직전"
               ]
             },
-            "explain": "“Every evening around seven”이라고 하므로 (C)다. (A) 정오에는 잔다고 했고, (B) 이른 아침이 아니라 저녁이며, (D) 자정이 가까운 시각이 아닌 7시 무렵이다. around seven은 일곱 시쯤이다."
+            "explain": "“Every evening around seven”이라고 하므로 (C)다. (A) 정오라고 하지 않았고, (B) 이른 아침이 아니라 저녁이며, (D) 자정이 가까운 시각이 아닌 7시 무렵이다. around seven은 일곱 시쯤이다."
           },
           {
             "type": "next",
@@ -2877,7 +2877,7 @@
           },
           {
             "s": "M",
-            "t": "Rates remain unchanged at five point two percent for secured loans, though unsecured borrowing now costs half a point more."
+            "t": "Rates remain unchanged at five point two percent for secured loans, though unsecured borrowing now costs half a percentage point more than it did last year."
           },
           {
             "s": "M",
@@ -2889,7 +2889,7 @@
           "증가분의 대부분은 직원이 열 명 미만인 업체, 특히 빵집과 수리점, 디자인 스튜디오에서 나왔습니다.",
           "조합 이사는 신청서를 여전히 손으로 심사한다고 말했습니다. 절차는 느리지만 결정을 지역 안에서 내릴 수 있기 때문입니다.",
           "늘어난 물량을 감당하려고 조합은 올가을 모르벤에 두 번째 사무소를 열고 대출 담당자 여섯 명을 추가로 채용합니다.",
-          "담보 대출 금리는 연 5.2퍼센트로 그대로지만, 무담보 대출은 0.5퍼센트 포인트 올랐습니다.",
+          "담보 대출 금리는 5.2퍼센트로 그대로지만, 무담보 대출 금리는 지난해보다 0.5퍼센트 포인트 올랐습니다.",
           "조합은 다음 달부터 현금 흐름 계획에 관한 무료 저녁 강좌도 열 예정입니다."
         ],
         "graphic": null,
@@ -2999,7 +2999,7 @@
           "하지만 놓친 청구서와 기록되지 않은 비용은 손님과 함께 쓸 수 있었던 시간을 잡아먹습니다.",
           "머튼 부기에서는 지역의 상점, 의원, 기술자들의 월간 회계를 대신 처리해 드려요.",
           "서류를 모아 장부를 맞추고, 매달 10일 전에 한 장짜리 요약본을 보내 드립니다.",
-          "항상 같은 공인 회계사와 상담하시게 되고, 전화할 때마다 다른 목소리를 듣지 않으셔도 됩니다.",
+          "항상 자격을 갖춘 같은 회계 담당자와 상담하시게 되고, 전화할 때마다 다른 목소리를 듣지 않으셔도 됩니다.",
           "요금은 월 90달러부터이고 첫 상담은 무료예요.",
           "이번 주에 킹스포트 사무소로 전화하면서 이 프로그램을 언급하시면 첫 달을 반값에 이용하실 수 있습니다."
         ],
@@ -3312,7 +3312,7 @@
           },
           {
             "s": "M",
-            "t": "We must keep enough ready cash to cover payroll and the supplier run on the fifteenth."
+            "t": "Both payroll and the next supplier payments are due on the fifteenth, so we must keep enough cash to cover them."
           },
           {
             "s": "M",
@@ -3330,8 +3330,8 @@
         "scriptKo": [
           "다들 나가시기 전에 현금 문제로 마무리하죠.",
           "운영 계좌에 40만 달러가 있는데 이자가 거의 붙지 않습니다.",
-          "재무팀 제안은 20만 달러를 연 4.1퍼센트의 6개월 정기예금으로 옮기는 것입니다.",
-          "15일에 있는 급여와 공급업체 지급을 처리할 현금은 충분히 남겨 둬야 합니다.",
+          "재무팀 제안은 20만 달러를 4.1퍼센트의 6개월 정기예금으로 옮기는 것입니다.",
+          "급여와 다음 공급업체 대금은 모두 15일에 지급해야 하므로 그만큼의 현금을 남겨 둬야 합니다.",
           "배포한 자료의 전망치에 따르면 7월 전 최저 잔액은 9만 달러입니다.",
           "다만 분기 세금 납부액이 예상대로 유지될 때만 여유가 충분합니다.",
           "오늘 예금을 승인하고, 세금 납부가 끝난 뒤 잔액을 다시 확인하는 것을 제안합니다."
@@ -3378,7 +3378,7 @@
                 "예산 수정"
               ]
             },
-            "explain": "“Payroll and the supplier run on the fifteenth”에서 15일 일정은 급여와 공급업체 대금 지급이라 (A)다. (B) 예금 기간은 6개월이고, (C) 세금은 환급이 아니라 납부 예정이며, (D) 예산을 고치는 일은 15일의 일정이 아니다. supplier run은 정해진 날 공급업체 대금을 일괄 지급하는 처리다."
+            "explain": "“Both payroll and the next supplier payments are due on the fifteenth”에서 15일에는 급여와 공급업체 대금을 모두 지급해야 하므로 (A)다. (B)의 예금은 6개월 만기이며 만기일을 15일이라고 하지 않았다. (C) 세금은 분기 납부액을 말하며, (D) 예산 수정 일정은 제시되지 않았다. be due는 지급 기한이 돌아온다는 뜻이다."
           },
           {
             "type": "suggest",
@@ -3737,23 +3737,23 @@
         ],
         "answer": 3,
         "ko": "보험이 만료일 전에 갱신되기만 하면 보험료는 그대로 유지된다.",
-        "explain": "“the policy is renewed before the expiration date”는 보험료 동결을 적용할 조건이라 (D) provided다. (A) despite는 불리한 사정을 명사구로 받고, (B) during은 동작이 일어나는 기간에 붙는다. (C) whereas는 두 사실을 대조할 때 쓰인다. renew a policy는 만료 전에 보험 계약을 갱신하다라는 뜻이다."
+        "explain": "“the policy is renewed before the expiration date”는 보험료 동결을 적용할 조건이라 (D) provided다. (A) despite는 불리한 사정을 명사구로 받고, (B) during은 동작이 일어나는 기간에 붙는다. (C) whereas는 두 사실을 대조할 때 쓰인다. renew a policy는 보험 계약을 새 기간까지 잇는다는 뜻이다."
       },
       {
         "id": "m-p5-36-04",
         "test": 36,
         "type": "verb",
         "difficulty": 2,
-        "q": "The witnesses told the court that they ------- the documents before the deadline.",
+        "q": "At the hearing last May, the witnesses confirmed that they ------- all the documents before the filing deadline.",
         "choices": [
           "sign",
           "had signed",
-          "have signed",
-          "were signing"
+          "has signed",
+          "were signed"
         ],
         "answer": 1,
-        "ko": "증인들은 마감일 전에 그 서류에 서명했다고 법정에서 진술했다.",
-        "explain": "법정에서 말했다는 “told the court”보다 먼저 서명을 마쳤으므로 (B) had signed가 맞다. (A) sign은 현재의 동작이고, (C) have signed는 지금보다 앞서 완료했다는 뜻이다. (D) were signing은 과거의 어느 때 진행 중인 모습이다. sign before the deadline은 기한을 넘기기 전에 서명하다라는 뜻이다."
+        "ko": "지난 5월 심리에서 증인들은 제출 기한 전에 모든 서류에 서명을 마쳤다고 확인했다.",
+        "explain": "“At the hearing last May”가 과거 기준이고, 그 심리보다 앞선 제출 기한까지 모든 서류에 서명했으므로 (B) had signed다. (A) sign은 일반적인 현재 행동을 뜻한다. (C) has signed는 복수 주어 they와 수 일치가 맞지 않는다. (D) were signed를 쓰면 증인들이 서명되는 대상이 되어 뒤의 all the documents를 서명 대상으로 둘 수 없다."
       },
       {
         "id": "m-p5-36-05",
@@ -3808,7 +3808,7 @@
         "test": 36,
         "type": "vocab",
         "difficulty": 1,
-        "q": "Please ------- the attached form and return it to our office by March 3.",
+        "q": "Please ------- the blank form with your current address and signature, and return it to our office by March 3.",
         "choices": [
           "capture",
           "conduct",
@@ -3816,8 +3816,8 @@
           "complete"
         ],
         "answer": 3,
-        "ko": "첨부된 양식을 작성해서 3월 3일까지 저희 사무실로 보내라.",
-        "explain": "(D) 서류의 빈칸을 채워 작성을 끝낸다는 뜻의 complete가 맞다. (A) capture는 포착하다, (B) conduct는 수행하다, (C) confirm은 확인하다는 뜻이라 form과 어울리지 않는다. complete a form은 양식의 필요한 항목을 모두 작성하다라는 뜻이다."
+        "ko": "빈 양식에 현재 주소를 적고 서명하신 뒤 3월 3일까지 저희 사무실로 보내 주세요.",
+        "explain": "(D) “the blank form with your current address and signature”는 아직 기재하지 않은 양식에 주소를 적고 서명해 작성을 마치라는 뜻이므로 complete가 맞다. (A) capture는 포착하거나 기록하는 동작이다. (B) conduct는 업무나 조사를 수행한다는 뜻이고, (C) confirm은 이미 적힌 내용이 맞는지 확인하는 일이라 빈 양식에 주소와 서명을 넣으라는 요청에 맞지 않는다."
       },
       {
         "id": "m-p5-36-09",
@@ -3849,7 +3849,7 @@
         ],
         "answer": 1,
         "ko": "실사가 아직 진행 중이었기 때문에 매수자는 최종 계약서에 서명하기를 거부했다.",
-        "explain": "“the due diligence was still under way”가 서명 거부의 이유라 (B) Because다. (A) Although는 확인이 계속되는데도 서명했다는 식의 양보 관계를 만든다. (C) Despite는 불리한 상황을 명사로 받으며, (D) During은 기간을 뜻하는 명사구를 받는다. due diligence는 거래 전 자산과 계약 등을 확인하는 실사다."
+        "explain": "“the due diligence was still under way”가 서명 거부의 이유라 (B) Because다. (A) Although를 넣으면 실사가 끝나지 않았는데도 서명을 거부했다는 양보 관계가 된다. 이 문장에서는 미완료 상태가 거부의 이유다. (C) Despite는 불리한 상황을 명사로 받으며, (D) During은 기간을 뜻하는 명사구를 받는다. due diligence는 거래 전 자산과 계약 등을 확인하는 실사다."
       },
       {
         "id": "m-p5-36-11",
@@ -3952,7 +3952,7 @@
         "test": 36,
         "type": "verb",
         "difficulty": 2,
-        "q": "As of next Monday, the funds ------- from the escrow account.",
+        "q": "From next Monday, the funds ------- from the escrow account by the trustee.",
         "choices": [
           "will be released",
           "will release",
@@ -3960,8 +3960,8 @@
           "release"
         ],
         "answer": 0,
-        "ko": "다음 주 월요일부터 그 자금은 에스크로 계좌에서 지급될 것이다.",
-        "explain": "“As of next Monday”에 예치 자금이 풀릴 예정이므로 (A) will be released가 맞다. (B) will release는 자금이 다른 것을 풀어 준다는 능동이고, (C) are releasing은 현재 진행형이다. (D) release는 지금의 일반 동작을 나타낸다. escrow account는 조건이 충족될 때까지 거래 자금을 보관하는 계좌다."
+        "ko": "다음 주 월요일부터 수탁자가 에스크로 계좌의 자금을 지급할 예정이다.",
+        "explain": "“by the trustee”가 자금을 지급하는 행위자를 나타내며, 주어 the funds는 지급되는 대상이므로 (A) will be released다. (B) will release와 (C) are releasing은 모두 능동형으로, 수탁자를 by 구의 지급 주체로 받을 수 없다. (D) release도 능동형이며 다음 월요일부터 예정된 지급을 나타내지 않는다. escrow account는 조건을 충족할 때까지 자금을 맡아 두는 계좌다."
       },
       {
         "id": "m-p5-36-18",
@@ -4037,11 +4037,11 @@
           "renew",
           "renewed",
           "renews",
-          "is renewing"
+          "being renewed"
         ],
         "answer": 2,
         "ko": "어느 쪽도 통지하지 않으면 그 임대차 계약은 자동으로 1년 더 갱신된다.",
-        "explain": "(C) 주어 The lease가 3인칭 단수이고 반복되는 사실을 나타내므로 renews가 맞다. (A) renew는 복수 주어에, (B) renewed는 과거, (D) is renewing은 진행형이라 어울리지 않는다. renew automatically는 별도 신청 없이 계약이 자동 갱신되다라는 뜻이다."
+        "explain": "(C) “The lease renews automatically for another year”에서 단수 주어 The lease에 renews를 써 통지가 없는 경우마다 적용되는 규칙을 말한다. (A) renew는 단수 주어에 맞지 않는다. (B) renewed는 과거 갱신을 말하지만 본문은 갱신 조건을 일반적으로 설명한다. (D) being renewed에는 주절의 시제를 나타낼 정형 동사가 없다."
       },
       {
         "id": "m-p5-36-23",
@@ -4196,8 +4196,8 @@
           "The renewal takes effect on July 1, and the premium will depend on the final repair figure. Please send an updated equipment list by June 10 so that the schedule can be completed before then. {4}"
         ],
         "paragraphsKo": [
-          "모번 창고에 대한 귀사의 상업용 재산 보험은 6월 30일에 만료됩니다. 5월 14일 점검에서 지붕 단열재와 주 배전반이 현행 소방 규정을 충족하지 못한다는 사실이 확인되었습니다. 건물을 그 기준에 맞추려면 작년에 추산했던 것보다 비용이 더 들기 때문에 보험 가액을 {1} 조정할 필요가 있습니다.",
-          "감정사의 보수 필요 목록을 첨부합니다. 월요일에 우리 인수 심사역이 견적을 {2} 동안 지붕 업체가 전화로 가격 제시를 철회했습니다. 현재 두 번째 입찰가를 기다리고 있으며 이번 주에 도착할 예정입니다. 그것이 오기 전까지 총보수 비용은 {3} 상태입니다.",
+          "모번 창고에 대한 귀사의 상업용 재산 보험은 6월 30일에 만료됩니다. 5월 14일 점검에서 지붕 단열재와 주 배전반이 현행 소방 규정을 충족하지 못한다는 사실이 확인되었습니다. 건물을 그 기준에 맞추려면 작년에 추산했던 것보다 비용이 더 들기 때문에 보험 가액에 {1} 조정이 필요합니다.",
+          "감정사의 보수 필요 목록을 첨부합니다. 월요일에 우리 인수 심사역이 견적을 {2} 때 지붕 업체가 전화로 가격 제시를 철회했습니다. 현재 두 번째 입찰가를 기다리고 있으며 이번 주에 도착할 예정입니다. 그것이 오기 전까지 총보수 비용은 {3} 상태입니다.",
           "갱신은 7월 1일에 효력이 발생하며, 보험료는 최종 보수 금액에 따라 달라집니다. 그때까지 보험 명세서를 완성할 수 있도록 6월 10일까지 갱신된 장비 목록을 보내 주십시오. {4}"
         ],
         "questions": [
@@ -4231,10 +4231,10 @@
             ],
             "ko": {
               "choices": [
-                "검토하고 있었다",
-                "검토를 마쳐 있을 것이다",
-                "검토해 왔다",
-                "검토한다"
+                "검토하고 있던",
+                "검토를 마쳐 있을",
+                "검토해 온",
+                "검토하는"
               ]
             },
             "explain": "“while our underwriter … on Monday”는 시공자가 전화를 걸던 때 담당자가 진행하던 일을 나타내므로 과거진행형 (A) was reviewing이 맞다. (B) will have reviewed는 미래에 검토를 마칠 일을, (C) has reviewed는 현재와 연결되는 검토 완료를, (D) reviews는 현재의 반복 행동을 나타낸다. withdraw a price는 먼저 제시한 가격을 철회한다는 뜻이다.",
@@ -4300,7 +4300,7 @@
         ],
         "paragraphsKo": [
           "오크리지 지점의 야간 예금함을 이용하는 기업 고객께서는 이번 달에 새 예금 봉투를 받게 됩니다. 새 봉투는 조금 더 크고, 어두운 곳에서도 잠그기 쉬운 {1} 밀봉 띠가 있습니다. {2} 8월 31일 이후 야간 예금함에 투입된 구형 봉투는 개봉하지 않고 돌려드립니다.",
-          "새 봉투는 무료이며 고객당 최대 20장까지 받을 수 있습니다. 계좌 번호는 유성 매직으로 앞면에 적어 주십시오. 볼펜 잉크는 천을 통해 스며들 수 있습니다. {3} 그 결과 계좌 번호를 읽을 수 없게 되어 입금이 지연될 수 있습니다. 20장이 넘게 필요한 고객은 지점장에게 서면 요청을 {4} 합니다."
+          "새 봉투는 무료이며 고객당 최대 20장까지 받을 수 있습니다. 계좌 번호는 유성 매직으로 앞면에 적어 주십시오. 볼펜 잉크는 천을 통해 스며들 수 있습니다. {3} 계좌 번호를 읽을 수 없게 되어 입금이 지연될 수 있습니다. 20장이 넘게 필요한 고객은 지점장에게 서면 요청을 {4} 합니다."
         ],
         "questions": [
           {
@@ -4353,10 +4353,10 @@
             ],
             "ko": {
               "choices": [
-                "그럼에도 불구하고",
-                "그 결과",
-                "예를 들어",
-                "이와 대조적으로"
+                "그럼에도 불구하고,",
+                "그 결과,",
+                "예를 들어,",
+                "이와 대조적으로,"
               ]
             },
             "explain": "잉크가 천에 스며들어 계좌 번호가 읽히지 않을 수 있으므로 결과를 잇는 (B)가 맞다. (A) Nevertheless는 예상과 다른 일, (C) For instance는 사례, (D) In contrast는 대조되는 일을 이끈다. soak through는 액체가 재질을 뚫고 스며드는 것이다.",
@@ -4404,12 +4404,12 @@
         ],
         "paragraphs": [
           "Thank you for hosting our team at the Northcliff plant last week. The walk through the packing lines gave us a much clearer picture of where delays occur. Before we prepare the workshop agenda, we would like to {1} two points with your production supervisors.",
-          "The workshop is scheduled for July 8 in the Oakridge training room. {2} The first hour will be used to agree on which losses matter most, and the second to draft a short action list.",
+          "The workshop is scheduled for July 8 in the Oakridge training room. {2} The first hour will be used to rank those categories by their impact on production, and the second to draft a short action list.",
           "Two of your supervisors {3} the downtime figures since our visit, and the rest should arrive by June 30. The numbers from the shipping dock are less complete; {4}, they are detailed enough to show where the largest delays occur."
         ],
         "paragraphsKo": [
           "지난주 노스클리프 공장에서 저희 팀을 맞아 주셔서 감사합니다. 포장 라인을 함께 둘러본 덕분에 지연이 어디서 생기는지 훨씬 분명해졌습니다. 워크숍 안건을 준비하기 전에 생산 관리자분들과 두 가지 사항을 {1} 싶습니다.",
-          "워크숍은 7월 8일 오크리지 교육실에서 열립니다. {2} 첫 한 시간은 어떤 손실이 가장 중요한지 합의하는 데 쓰고, 두 번째 한 시간은 짧은 실행 목록을 작성하는 데 쓰겠습니다.",
+          "워크숍은 7월 8일 오크리지 교육실에서 열립니다. {2} 첫 한 시간은 그 범주들을 생산에 미치는 영향 순으로 정리하는 데 쓰고, 두 번째 한 시간은 짧은 실행 목록을 작성하는 데 쓰겠습니다.",
           "귀사 관리자 두 분은 저희 방문 이후 가동 중단 수치를 {3}, 나머지는 6월 30일까지 도착할 예정입니다. 출하장 수치는 덜 완전하지만 {4} 가장 큰 지연이 어디서 발생하는지 보여 주기에는 충분히 상세합니다."
         ],
         "questions": [
@@ -4449,27 +4449,27 @@
                 "귀사 재무팀이 최종 실행 목록 사본을 요청했습니다."
               ]
             },
-            "explain": "“The first hour will be used to agree on which losses matter most” 앞에 이미 지연을 네 범주로 묶었다는 (B)가 이어진다. (A) 방의 층수는 우선순위 자료가 아니고, (C) 청구서 발송은 수업 안건과 다르며, (D) 재무팀 요청은 최종 목록을 만든 뒤의 일과 맞물린다. broad categories는 큰 범주다.",
+            "explain": "“rank those categories by their impact on production”에서 those categories가 가리킬 지연 범주를 앞에 소개해야 한다. 그래서 지연을 네 범주로 묶었다는 (B)가 맞다. (A)의 교육실 층수는 장소 정보이고, (C)의 청구서 발송은 이미 끝난 업무이다. (D)의 실행 목록 사본 요청 역시 지연 범주가 무엇인지 알려 주지 않는다.",
             "blank": 2,
             "answer": 1
           },
           {
             "type": "tense",
             "choices": [
-              "compiled",
+              "compiling",
               "had compiled",
               "have compiled",
               "compile"
             ],
             "ko": {
               "choices": [
-                "취합했다",
+                "취합하는 중이고",
                 "취합해 두었었다",
                 "취합해 왔다",
                 "취합한다"
               ]
             },
-            "explain": "“Since our visit” 이후 지금까지 이미 두 사람이 자료를 모았고 나머지는 올 예정이다. (C) have compiled가 맞고, (A) compiled는 이미 끝난 과거 시각의 행동, (B) had compiled는 다른 과거를 기준으로 한 선행 동작, (D) compile은 반복 행동이다. compile figures는 수치를 모아 정리하는 것이다.",
+            "explain": "“since our visit”부터 지금까지 두 관리자가 가동 중단 수치를 취합했고 나머지 자료는 앞으로 올 예정이므로 현재완료 (C) have compiled가 맞다. (A) compiling만으로는 절의 서술어를 이루지 못한다. (B) had compiled는 다른 과거 시점을 기준으로 보는 형태이고, (D) compile은 평소 반복하는 업무를 나타낸다.",
             "blank": 3,
             "answer": 2
           },
@@ -4509,12 +4509,12 @@
         "paragraphs": [
           "A bakery that needs a new oven cannot wait six weeks to learn whether its bank will approve a loan. Oakhaven Trust heard that complaint repeatedly from customers in Kingsport. Last year the bank began testing a shorter review process for requests under $50,000, and the results have been {1}.",
           "Under the old system, a loan officer gathered tax returns, inventory records, and three years of statements before sending the file to a central committee. The committee met twice a month, and a simple request could wait weeks before anyone read it. Applicants often {2} the process and went to another bank.",
-          "The new process puts a single analyst in charge of each file. As a rule, that analyst {3} the decision within ten working days, and the committee now reviews only the largest requests. Since the change, the bank has approved 40 percent more small loans while keeping its default rate steady. {4}"
+          "The new process puts a single analyst in charge of each file. As a rule, that analyst {3} the decision within ten working days, and the committee now reviews only the largest requests. Since the change, the bank has approved 40 percent more small loans while keeping its default rate steady. The bank now wants to use the shorter review for a different kind of financing. {4}"
         ],
         "paragraphsKo": [
           "새 오븐이 필요한 빵집은 은행이 대출을 승인할지 알아보는 데 6주를 기다릴 수 없습니다. 오크헤이븐 트러스트는 킹스포트 고객들에게서 그런 불만을 거듭 들었습니다. 작년에 이 은행은 5만 달러 미만 신청을 위한 더 짧은 심사 절차를 시험하기 시작했고, 결과는 {1}.",
           "예전 제도에서는 대출 담당자가 세금 신고서, 재고 기록, 3년치 명세서를 모아 중앙 위원회로 보냈습니다. 위원회는 한 달에 두 번 열렸고, 단순한 신청도 누군가 읽기까지 몇 주를 기다릴 수 있었습니다. 신청자들은 자주 그 절차를 {2} 다른 은행으로 갔습니다.",
-          "새 제도에서는 파일마다 분석가 한 명이 담당합니다. 원칙적으로 그 분석가는 10영업일 안에 결정을 {3}, 위원회는 이제 가장 큰 신청만 검토합니다. 제도가 바뀐 뒤 은행은 부도율을 그대로 유지하면서 소액 대출 승인을 40퍼센트 더 많이 했습니다. {4}"
+          "새 제도에서는 파일마다 분석가 한 명이 담당합니다. 원칙적으로 그 분석가는 10영업일 안에 결정을 {3}, 위원회는 이제 가장 큰 신청만 검토합니다. 제도가 바뀐 뒤 은행은 부도율을 그대로 유지하면서 소액 대출 승인을 40퍼센트 더 많이 했습니다. 은행은 이제 이 짧은 심사를 다른 금융 업무에도 적용하려 합니다. {4}"
         ],
         "questions": [
           {
@@ -4560,20 +4560,20 @@
           {
             "type": "tense",
             "choices": [
-              "made",
+              "make",
               "makes",
-              "has made",
+              "to make",
               "making"
             ],
             "ko": {
               "choices": [
-                "내렸다",
+                "내린다(원형)",
                 "내린다",
-                "내려 왔다",
+                "내리다(to부정사)",
                 "내리는"
               ]
             },
-            "explain": "“As a rule”은 새 제도에서 담당 분석가가 각 신청을 처리하는 규칙을 소개한다. 반복해서 적용되는 절차이므로 현재형 (B) makes가 맞다. (A) made와 (C) has made는 각각 과거에 내린 결정이나 지금까지 완료한 결정을 나타내 이 규칙과 맞지 않는다. (D) making은 문장의 정형동사 자리를 채울 수 없다. make the decision은 해당 건에 대해 결정을 내린다는 뜻이다.",
+            "explain": "“As a rule” 뒤에서 한 건마다 담당 분석가가 10영업일 내에 결정하는 일반 절차를 설명하므로 (B) makes가 맞다. (A) make는 단수 주어 that analyst와 수가 맞지 않는다. (C) to make는 부정사, (D) making은 분사라 둘 다 혼자서는 이 절의 서술어가 될 수 없다.",
             "blank": 3,
             "answer": 1
           },
@@ -4593,7 +4593,7 @@
                 "은행은 내년에 같은 방식을 장비 리스에도 적용할 계획이다."
               ]
             },
-            "explain": "“Approved 40 percent more small loans while keeping its default rate steady”라는 성과 다음에는 같은 방식을 장비 임대에 확대한다는 (D)가 맞다. (A) 월 두 번 회의는 예전 병목이고, (B) 타 은행 거절 이력은 성과 설명에 없으며, (C) 봄 교육은 이 시험과 관계없다. default rate는 돈을 갚지 못한 대출의 비율이다.",
+            "explain": "“use the shorter review for a different kind of financing”에 이어 어떤 금융 분야에 적용할지 밝히는 (D)가 맞다. (A)의 위원회 회의 주기는 새 적용 분야가 아니다. (B)는 대출 신청자들의 과거 이력을 말하고, (C)는 담당자 교육 기간이라 장비 리스처럼 새로 적용할 금융 상품을 제시하지 않는다.",
             "blank": 4,
             "answer": 3
           }
@@ -4766,7 +4766,7 @@
                 "신청서를 접수한 지점"
               ]
             },
-            "explain": "“The copy she sent is dated March, and her contract started in April”이라며 제출 날짜가 계약 시작보다 앞선 점을 문제 삼아 (B)다. (A) 예약금 액수는 논의하지 않고, (C) 고정 금리 만료일은 처리 기한이며, (D) 지점은 원본을 받을 장소다. dated March는 3월 날짜를 붙인 것이다."
+            "explain": "“The copy she sent is dated March, and her contract started in April”이라며 증명서에 찍힌 날짜가 계약 시작보다 앞선 점을 문제 삼아 (B)다. (A) 보증금 액수는 논의하지 않고, (C) 제시한 금리가 유효한 기간은 신청 처리를 서두르는 이유이며, (D) 지점은 원본을 받을 장소다. dated March는 3월 날짜를 붙인 것이다."
           },
           {
             "type": "intention",
@@ -5176,7 +5176,7 @@
                 "전기 인입함에 보관해야 한다."
               ]
             },
-            "explain": "“Must declare them by 10 April using the form at reception”이라서 (B)다. (A) 뒤뜰은 조사원이 볼 장소 중 하나이고, (C) 물질을 없애지 않고 보유 사실을 알리며, (D) 전기 설비함 문은 열어 두되 액체를 거기에 두지 않는다. declare는 규칙에 따라 보유 사실을 신고하는 것이다."
+            "explain": "“Must declare them by 10 April using the form at reception”이라서 (B)다. (A) 뒤뜰은 조사원이 볼 장소 중 하나이고, (C) 물질을 없애지 않고 보유 사실을 알리며, (D) 방문 중 전기 설비함을 잠그지 않지만 액체를 거기에 두지 않는다. declare는 규칙에 따라 보유 사실을 신고하는 것이다."
           },
           {
             "type": "synonym",
@@ -5238,7 +5238,7 @@
               "제목: 고정 요금 업무의 시간 기록"
             ],
             "body": [
-              "6월부터 고정 요금 과업에 배정된 모든 직원은 시간제 과업과 같은 방식으로 시간을 기록합니다. 고객에게 이 시간이 청구되지는 않으며, 기록이 과업 시작 시 합의한 요금을 바꾸지도 않습니다.",
+              "6월부터 고정 요금 과업에 배정된 모든 직원은 시간당 청구 업무와 같은 방식으로 시간을 기록합니다. 고객에게 이 시간이 청구되지는 않으며, 기록이 과업 시작 시 합의한 요금을 바꾸지도 않습니다.",
               "목적은 제안서에서 가정한 것보다 더 많은 노력이 드는 단계가 어디인지 파악하는 것입니다. 과업 책임자는 1년에 두 번 기록된 시간을 원래 추정치와 비교합니다. 특정 단계가 계속 초과하면 가격팀이 유사 업무에 쓰인 추정치를 검토합니다. 이 비교는 개인의 성과를 평가하는 데 쓰이지 않습니다.",
               "시간은 과업 계획에 나온 분류, 즉 조사, 면담, 분석, 보고로 기록해 주십시오. 고객 회의에 일반 행정 코드를 쓰지 마십시오. 그 때문에 여러 과업이 면담 시간이 부족한 것처럼 보였습니다.",
               "첫 검토는 7월부터 12월까지를 대상으로 합니다. 분류에 관한 질문은 과업 책임자에게 하십시오."
@@ -5260,7 +5260,7 @@
               "q": "이 메모의 주된 목적은 무엇인가?",
               "choices": [
                 "고정 요금 업무의 새 시간 기록 방식을 도입하려고",
-                "시간제 고객의 요금 인상을 알리려고",
+                "시간당 요금을 내는 고객의 요금 인상을 알리려고",
                 "성과 평가 점수 산정 방식을 설명하려고",
                 "과업에 필요한 추가 인력을 요청하려고"
               ]
@@ -5697,7 +5697,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Two features, however, still need work.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"One shortcoming affects managers comparing their offices, and the other affects anyone working late.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5706,7 +5706,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 알맞은 위치는 [1], [2], [3], [4] 중 어디인가? \"그러나 두 가지 기능은 아직 개선이 필요하다.\"",
+              "q": "다음 문장이 들어가기에 가장 알맞은 위치는 [1], [2], [3], [4] 중 어디인가? “한 가지는 사무실별 실적을 비교하는 관리자에게, 다른 한 가지는 늦게까지 일하는 사람에게 불편을 준다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5714,7 +5714,7 @@
                 "[4]"
               ]
             },
-            "explain": "“There are limits”라는 소개 바로 뒤의 [3]에 넣으면 다음의 유료 보고 기능과 상담 시간 제한을 예고해 (C)다. (A) [1]에는 초기 등록 문제, (B) [2]에는 제대로 작동하는 기능, (D) [4]에는 이미 두 한계를 설명한 뒤의 종합 평가가 들어 있다. need work는 개선할 부분이 있다는 뜻이다."
+            "explain": "(C) [3]의 바로 앞에서 “There are limits”라고 한 뒤 삽입문이 두 가지 불편을 예고한다. 다음 문장의 사무실별 이익 보고 제한과 근무 시간 중에만 운영하는 전화 지원이 각각 그에 해당한다. (A) [1]은 초기에 자료를 옮기던 어려움이고, (B) [2]는 잘 작동하는 기능과 감사 추적의 장점 사이에 있다. (D) [4] 뒤에는 개별 기능이 아니라 구독료에 대한 총평이 이어진다."
           }
         ]
       },
@@ -5784,9 +5784,9 @@
             ],
             "body": [
               "안녕하세요.",
-              "저와 제 여동생은 핀워스 제본소를 운영하고 있으며, 저희 운영 관리자도 함께 참석하기를 원합니다. 세 사람이 12월에 한 번의 상담을 함께 받고 싶고, 가능하면 목요일 오후가 좋습니다. 제본소에는 직원이 여섯 명이고, 관리자가 공급업체 대금을 모두 처리합니다.",
+              "저와 제 자매는 핀워스 제본소를 공동 소유하고 있으며, 저희 운영 관리자도 함께 참석하기를 원합니다. 세 사람이 12월에 한 번의 상담을 함께 받고 싶고, 가능하면 목요일 오후가 좋습니다. 제본소에는 직원이 여섯 명이고, 관리자가 공급업체 대금을 모두 처리합니다.",
               "회계사가 작년 말에 기록을 새 시스템으로 옮겼는데, 저희가 출력할 수 있는 명세서에는 아직 예전 날짜가 찍혀 있습니다. 숫자 자체는 정확하고, 다만 출력된 종이가 오래된 것뿐입니다.",
-              "여동생이 12월 9일까지 출장 중이라 그 이후 날짜가 더 좋습니다. 또한 은행에서 매년 재무 점검을 한다는 증빙을 요구했기 때문에, 회사 파일에 넣을 서면 요약도 받고 싶습니다.",
+              "자매가 12월 9일까지 여행 중이라 그 이후 날짜가 더 좋습니다. 또한 은행에서 매년 재무 점검을 한다는 증빙을 요구했기 때문에, 회사 파일에 넣을 서면 요약도 받고 싶습니다.",
               "가능한 날짜와 준비해 가야 할 것을 알려 주십시오.",
               "감사합니다.",
               "델핀 댄포스"
@@ -6685,7 +6685,7 @@
             ],
             "body": [
               "Hello,",
-              "I would like to list a former joinery workshop in Northcliff from 1 June. The unit has been empty since 20 May. I took all six photographs after the equipment was removed.",
+              "I would like to list a former joinery workshop in Northcliff from 1 June. The unit has been empty since 20 May and will be available to rent from 1 June. I took all six photographs after the equipment was removed.",
               "I also have a floor plan drawn by our architect and an energy certificate issued on 4 March. I would like the unit to appear on the home page and to carry the verified badge. My budget for the listing is $300.",
               "One question: the unit has a small office at the back that we may remove later. If we do, will the listing have to be checked again?",
               "Regards,",
@@ -6730,7 +6730,7 @@
             ],
             "body": [
               "안녕하세요.",
-              "6월 1일부터 노스클리프의 이전 목공 작업장을 등록하고 싶습니다. 공간은 5월 20일부터 비어 있었고, 장비를 모두 뺀 뒤 사진 여섯 장을 찍었습니다.",
+              "6월 1일부터 노스클리프의 이전 목공 작업장을 등록하고 싶습니다. 공간은 5월 20일부터 비어 있으며 6월 1일부터 임대할 수 있습니다. 장비를 모두 뺀 뒤 사진 여섯 장을 찍었습니다.",
               "건축사가 그린 평면도와 3월 4일에 발급된 에너지 성적서도 있습니다. 홈페이지에 노출되고 인증 표시도 붙기를 원합니다. 등록 예산은 300달러입니다.",
               "질문이 하나 있습니다. 뒤쪽에 작은 사무실이 있는데 나중에 철거할 수도 있습니다. 그렇게 하면 등록 내용을 다시 확인해야 합니까?",
               "감사합니다.",
@@ -6832,7 +6832,7 @@
               "She had no floor plan for the unit.",
               "The price was higher than she expected.",
               "The unit was too small for a verified badge.",
-              "The inspection would have delayed the listing."
+              "The inspection could not be arranged soon enough."
             ],
             "answer": 3,
             "ko": {
@@ -6841,7 +6841,7 @@
                 "공간의 평면도가 없었다",
                 "가격이 예상보다 비쌌다",
                 "공간이 인증 표시를 받기에는 너무 작았다",
-                "점검 때문에 등록이 늦어졌을 것이다"
+                "점검을 원하는 시기에 예약할 수 없었다."
               ]
             },
             "explain": "“The inspection could not be booked for a fortnight and I wanted the unit occupied before the end of the quarter”이므로 (D)다. (A) 평면도 부족이 아니라 방문 일정의 문제이고, (B) 비용이 예상보다 높다고 하지 않으며, (C) 조건은 면적보다 게시 내용의 일치 여부다. a fortnight는 2주다."
