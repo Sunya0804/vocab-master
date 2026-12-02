@@ -3920,13 +3920,13 @@
         "q": "------- booking online, travelers can save up to twenty percent on rail tickets.",
         "choices": [
           "Between",
-          "For",
-          "With",
-          "Among"
+          "Toward",
+          "Among",
+          "By"
         ],
         "answer": 3,
-        "ko": "온라인으로 예약하면 여행자들은 기차표를 최대 20퍼센트까지 아낄 수 있다.",
-        "explain": "(C) “By booking online”은 기차표를 절약하는 수단이 온라인 예약임을 나타냅니다. (A) Between은 두 기준 사이의 관계를, (D) Among은 여러 대상 가운데에 속하는 관계를 나타냅니다. (B) For는 이유나 목적을 나타낼 수 있지만 여기서는 예약이라는 행동을 절약 방법으로 제시하는 By가 맞습니다. up to는 ‘최대 ~까지’입니다.",
+        "ko": "온라인으로 예약하면 여행자들은 열차 운임을 최대 20퍼센트까지 아낄 수 있다.",
+        "explain": "‘booking online’이 철도 요금을 아끼는 수단이므로 (D) By가 맞습니다. (A) Between은 둘 이상의 대상 사이를, (B) Toward는 방향이나 목표를, (C) Among은 여러 대상 가운데에 속함을 나타냅니다. by booking online은 ‘온라인으로 예약함으로써’, up to는 ‘최대 ~까지’라는 뜻입니다.",
         "choiceOrder": [
           0,
           1,
@@ -5296,7 +5296,7 @@
             "type": "detail",
             "q": "Where are dishes prepared earlier in the day kept?",
             "choices": [
-              "On a separate labeled shelf",
+              "On a separate shelf",
               "Beside the grill",
               "In the guest's booth",
               "In the dining room"
@@ -5305,13 +5305,13 @@
             "ko": {
               "q": "미리 준비한 요리는 어디에 보관하는가?",
               "choices": [
-                "라벨을 붙인 별도 선반에",
+                "별도 선반에",
                 "그릴 옆에",
-                "손님 좌석 옆에",
+                "손님이 앉는 칸막이 좌석에",
                 "홀 안에"
               ]
             },
-            "explain": "(A) “kept on a separate shelf and labeled with the date and the allergen they avoid”로 미리 만든 음식은 날짜와 피한 알레르기 유발 성분을 표시한 별도 선반에 둡니다. (B)의 그릴 옆과 (C)의 손님 좌석, (D)의 식당 홀에 보관한다는 지시는 없습니다."
+            "explain": "(A) “kept on a separate shelf and labeled with the date and the allergen they avoid”로 미리 만든 음식에 날짜와 제외한 알레르기 유발 재료를 표시하고 그 음식은 별도 선반에 둡니다. (B)의 그릴 옆은 조리 공간이고, (C)의 칸막이 좌석과 (D)의 식당 홀은 손님이 이용하는 공간입니다. separate shelf는 ‘별도 선반’입니다."
           },
           {
             "type": "synonym",
@@ -5523,7 +5523,7 @@
         "questions": [
           {
             "type": "detail",
-            "q": "Why were the crates sent to Hall 2?",
+            "q": "Why were the crates most likely sent to Hall 2?",
             "choices": [
               "The stand was booked for both halls.",
               "The forwarder used an old label.",
@@ -5532,15 +5532,15 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "상자가 2홀로 보내진 이유는 무엇인가?",
+              "q": "상자가 2홀로 보내진 가장 가능성 높은 이유는 무엇인가?",
               "choices": [
-                "전시대가 두 홀 모두로 예약되었다.",
+                "두 홀에 모두 전시 공간을 예약했다.",
                 "운송업체가 예전 라벨을 사용했다.",
                 "4홀이 수리로 닫혀 있었다.",
                 "기사가 입구 번호를 잘못 읽었다."
               ]
             },
-            "explain": "(B) “Hall 2 is where we exhibited last year. The forwarder must have used the old label”에서 작년 표지를 써 이번 4관 대신 2관으로 보냈음을 알 수 있습니다. (A)의 두 전시장 예약, (C)의 4관 수리, (D)의 기사 출입구 번호 착오는 나오지 않습니다."
+            "explain": "(B) “Hall 2 is where we exhibited last year. The forwarder must have used the old label”에서 폰테인은 운송업체가 작년 라벨을 사용했을 가능성이 가장 높다고 추정합니다. forwarder는 ‘화물 운송 대행업체’입니다. (A)의 두 전시장 예약, (C)의 4관 수리, (D)의 기사 출입구 번호 착오는 나오지 않습니다."
           },
           {
             "type": "detail",
@@ -5810,7 +5810,7 @@
             "q": "What does the reviewer imply about using the room for a celebration?",
             "choices": [
               "It would be too small for a large party.",
-              "The upstairs noise would be more noticeable.",
+              "The upstairs noise would be more bothersome.",
               "The minimum spend would be higher.",
               "The staff would clear the plates too early."
             ],
@@ -5819,7 +5819,7 @@
               "q": "리뷰 작성자는 이 방을 축하 자리에 쓰는 것에 관해 무엇을 암시하는가?",
               "choices": [
                 "큰 모임에는 너무 좁을 것이다.",
-                "위층 소음이 더 두드러질 것이다.",
+                "위층 소음이 더 거슬릴 것이다.",
                 "최소 지출이 더 높아질 것이다.",
                 "직원이 접시를 너무 일찍 치울 것이다."
               ]
