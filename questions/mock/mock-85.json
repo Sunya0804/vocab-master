@@ -461,7 +461,7 @@
           "choices": [
             "네, 문 옆의 맨 아래 서랍이에요.",
             "교실에는 문이 두 개 있어요.",
-            "강사가 양식을 한 장씩 읽어요."
+            "강사가 각 양식을 소리 내어 읽어요."
           ]
         },
         "explain": "교육용 양식을 두는 서랍이 따로 있느냐는 질문에 (A) ‘Yes, the lowest drawer beside the door’가 위치까지 확인한다. (B)는 교실 문의 수, (C)는 강사가 양식을 읽는 방법이다. a separate drawer 별도 서랍.",
@@ -1775,7 +1775,7 @@
           },
           {
             "type": "suggest",
-            "q": "What should the man move before the trial?",
+            "q": "What should the man put away before the trial?",
             "choices": [
               "The window frame",
               "The spare batteries",
@@ -1784,7 +1784,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "남자는 시험 전에 무엇을 옮겨야 하는가?",
+              "q": "남자는 시험 전에 무엇을 치워야 하는가?",
               "choices": [
                 "창틀",
                 "여분 배터리",
@@ -2757,7 +2757,7 @@
           "펀윅 레터 스튜디오의 저녁 표지 만들기 수업을 신청할 수 있습니다. 초보자에게 나무 조각에 얕은 스텐실을 쓰는 법을 보여 드립니다. 각 참가자는 문 옆 견본에서 디자인을 하나 고릅니다.",
           "종이 지침서를 평평하게 가지고 가려면 빈 폴더를 가져오십시오. 페인트와 작은 붓은 저희가 제공합니다.",
           "일반 탁자 대신 조절식 받침이 필요하면 수업 전에 강사에게 알려 주십시오.",
-          "완성한 표지는 페인트가 마른 이틀 뒤에 찾을 수 있습니다.",
+          "완성한 표지는 수업 이틀 뒤, 페인트가 마르면 찾을 수 있습니다.",
           "완성 표지마다 학생 이름이 적힌 구역에 두겠습니다."
         ],
         "graphic": null,
@@ -3574,12 +3574,12 @@
         "choices": [
           "quickly",
           "quicken",
-          "quick",
+          "quickened",
           "quickness"
         ],
         "answer": 0,
         "ko": "수리팀은 저녁 항공편 전에 환영 창구를 다시 열 수 있도록 빠르게 작업했다.",
-        "explain": "저녁 항공편 전에 데스크를 다시 열 수 있게 공사팀이 빨리 일했으므로 ‘worked’를 꾸미는 quickly(A)가 온다. (B) quicken은 속도를 내다라는 동사, (C) quick은 형용사, (D) quickness는 빠르기라는 명사다. work quickly 빨리 작업하다."
+        "explain": "저녁 항공편 전에 데스크를 다시 열 수 있게 공사팀이 빨리 일했으므로 ‘worked’를 꾸미는 quickly(A)가 온다. (B) quicken은 속도를 내다라는 동사, (C) quickened는 과거형 또는 과거분사, (D) quickness는 빠르기라는 명사다. work quickly 빨리 작업하다."
       },
       {
         "id": "m-p5-85-13",
@@ -3706,7 +3706,7 @@
           "whose"
         ],
         "answer": 0,
-        "ko": "창고 담당자는 아침 물량을 건네받은 기사에게 감사했다.",
+        "ko": "창고 담당자는 아침 배송품을 건네준 기사에게 감사했다.",
         "explain": "배송품을 받은 상대가 사람인 ‘the driver’이며 전치사 ‘from’ 뒤 목적격이 필요하므로 whom(A)을 쓴다. (B) that은 전치사 바로 뒤에 쓰지 않고, (C) which는 사람을 받지 않으며, (D) whose는 소유할 대상을 나타내는 명사가 필요하다. the driver from whom she received the shipment 그녀에게 발송품을 건넨 기사."
       },
       {
@@ -3770,7 +3770,7 @@
           "reserve"
         ],
         "answer": 1,
-        "ko": "담당 직원은 쓰지 않은 표 두 장의 비용을 더해 지급액을 계산할 것이다.",
+        "ko": "담당 직원은 쓰지 않은 표 두 장의 비용을 더해 내야 할 금액을 계산할 것이다.",
         "explain": "‘by adding the cost of the two unused tickets’로 청구 액수를 더해서 구하므로 calculate(B)가 답이다. (A) carry는 운반, (C) replace는 교체, (D) reserve는 예약으로 합계를 내는 동작을 뜻하지 않는다. calculate the amount due 내야 할 금액을 계산하다."
       },
       {
@@ -3903,7 +3903,7 @@
             "choices": [
               "instead",
               "again",
-              "meanwhile",
+              "elsewhere",
               "nonetheless"
             ],
             "answer": 0,
@@ -3911,11 +3911,11 @@
               "choices": [
                 "대신",
                 "다시",
-                "그동안",
+                "다른 곳으로",
                 "그럼에도"
               ]
             },
-            "explain": "음료 판매대는 계속 쓰되 식사권을 가진 손님은 ‘They should not wait in the drinks line’이므로 대신 새 창구로 보낸다(A). (B) again은 반복, (C) meanwhile은 동시, (D) nonetheless는 양보여서 대체 장소로 안내하는 의미를 주지 않는다. send guests to the new window instead 손님을 대신 새 창구로 보내다."
+            "explain": "음료 판매대는 계속 쓰되 식사권을 가진 손님은 ‘They should not wait in the drinks line’이므로 대신 새 창구로 보낸다(A). (B) again은 반복, (C) elsewhere는 ‘to the new window’로 장소를 이미 지정한 문장과 맞지 않고, (D) nonetheless는 양보여서 대체 장소에 대한 안내와 연결되지 않는다. send guests to the new window instead 손님을 대신 새 창구로 보내다."
           },
           {
             "blank": 2,
@@ -3996,7 +3996,7 @@
           "The new shelter will remain {3} after the evening class. Staff cannot open it without a completed signout. A staff member must sign out any seat {4} putting it on the paved path."
         ],
         "paragraphsKo": [
-          "델더 에어 트레이닝은 이제 서쪽 연습 출입구 옆에 작은 쉼터가 있습니다. 지난해 여름 수업 때는 학생들이 차고지 반대편 공구실에 접은 의자를 {1}. 시연을 밖으로 옮길 때마다 의자를 가져오는 데 몇 분 걸렸습니다. 마지막 주에만 직원이 지연을 두 건 기록했습니다.",
+          "델더 에어 트레이닝은 이제 서쪽 연습 출입구 옆에 작은 쉼터가 있습니다. 지난해 여름 수업 때는 학생들이 마당 반대편 공구실에 접은 의자를 {1}. 시연을 밖으로 옮길 때마다 의자를 가져오는 데 몇 분 걸렸습니다. 마지막 주에만 직원이 지연을 두 건 기록했습니다.",
           "{2} 그 선반은 발판에 오르지 않고 수강생이 손을 뻗을 수 있도록 충분히 낮습니다. 쉼터 금속 지붕 아래에 가끔 물방울이 맺혀 강사가 의자에 쓸 투명 덮개를 주문했습니다.",
           "저녁 수업이 끝나면 새 쉼터는 {3} 있을 것입니다. 반출 기록을 작성하지 않으면 직원이 열 수 없습니다. 포장 통로에 의자를 놓{4} 직원이 반출 기록에 서명해야 합니다."
         ],
@@ -5575,7 +5575,7 @@
             "type": "web",
             "title": "Equipment hire for walking groups",
             "body": [
-              "The hire desk at Edral Shore Hotel charges separately for poles and waterproof bags. Guests taking their own bags may rent poles without paying for the usual equipment bundle. A group booking four or more pairs of poles receives a fixed reduction per pair. This price applies only when every member uses the equipment on the same day. Reserve a set of spare rubber tips for trips that involve the long hill path. Clip pouches are reserved for groups walking down to the quarry. Padded handgrips are loaned for the short practice trail. There is no fee for the tips if they are returned along with the poles. Guests cannot buy those tips from the hire desk.",
+              "The hire desk at Edral Shore Hotel charges separately for poles and waterproof bags. Guests taking their own bags may rent poles without paying for the usual equipment bundle. A group booking four or more pairs of poles receives a fixed reduction per pair. This price applies only when all the pairs in the booking are used on the same day. Reserve a set of spare rubber tips for trips that involve the long hill path. Clip pouches are reserved for groups walking down to the quarry. Padded handgrips are loaned for the short practice trail. There is no fee for the tips if they are returned along with the poles. Guests cannot buy those tips from the hire desk.",
               "Put the return slip in the wooden box by the lobby stairs if no clerk is at the desk. The rental record stays open until an attendant has counted the returned equipment. A late return may be arranged in advance with the evening manager. Leave a contact number with that manager so the equipment can be checked even if the group comes back after dark. Groups cannot extend their booking by leaving the items on a bench outside."
             ]
           },
@@ -5602,7 +5602,7 @@
           {
             "title": "도보 단체 장비 대여",
             "body": [
-              "에드럴 쇼어 호텔 대여 창구는 스틱과 방수 가방에 각각 요금을 받습니다. 가방을 가져온 손님은 일반 장비 묶음비를 내지 않고 스틱만 대여할 수 있습니다. 네 쌍 이상을 예약하는 단체는 쌍마다 고정액을 할인받습니다. 모든 구성원이 같은 날 장비를 쓸 때만 적용합니다. 긴 언덕길을 지나는 여행에는 여분 고무 끝 한 세트를 예약하십시오. 채석장까지 걸어 내려가는 단체는 집게 주머니를 예약합니다. 짧은 연습로에서는 완충 손잡이를 대여합니다. 스틱과 같이 돌려주면 고무 끝 요금은 없습니다. 대여 창구에서는 고무 끝을 살 수 없습니다.",
+              "에드럴 쇼어 호텔 대여 창구는 스틱과 방수 가방에 각각 요금을 받습니다. 가방을 가져온 손님은 일반 장비 묶음비를 내지 않고 스틱만 대여할 수 있습니다. 네 쌍 이상을 예약하는 단체는 쌍마다 고정액을 할인받습니다. 한 예약으로 대여하는 스틱을 모두 같은 날 사용할 때만 적용합니다. 긴 언덕길을 지나는 여행에는 여분 고무 끝 한 세트를 예약하십시오. 채석장까지 걸어 내려가는 단체는 집게 주머니를 예약합니다. 짧은 연습로에서는 완충 손잡이를 대여합니다. 스틱과 같이 돌려주면 고무 끝 요금은 없습니다. 대여 창구에서는 고무 끝을 살 수 없습니다.",
               "창구에 직원이 없으면 로비 계단 옆 나무 상자에 반납표를 넣으십시오. 담당자가 반납 장비를 셀 때까지 대여 기록을 닫지 않습니다. 늦은 반납은 저녁 책임자와 미리 정할 수 있습니다. 단체가 해가 진 뒤 돌아와도 장비를 확인할 수 있게 책임자에게 연락처를 남기십시오. 장비를 바깥 벤치에 올려 둔다고 대여가 연장되지는 않습니다."
             ]
           },
@@ -5752,7 +5752,7 @@
             "title": "E-mail",
             "body": [
               "Dear Faye,",
-              "The new practice group will check the runway markings and then measure how far the baggage truck rolls during a brake test. Both activities are scheduled under the same afternoon lesson. Please get a board suited to the whole class. I will be at the visitor entrance until four twenty, so take your papers to the equipment office after that. Do not bring the demonstration truck to the entrance; the garden group will be crossing the road there.",
+              "The new practice group will check the runway markings and then measure how far the baggage truck rolls during a brake test. Both activities are scheduled under the same afternoon lesson. Please get a board suited to the whole class. I will be at the visitor entrance until four twenty, so submit your loan request after that. Do not bring the demonstration truck to the entrance; the garden group will be crossing the road there.",
               "I have placed a fresh pencil in the folder with the exercise notes. You can leave the old test slips in the classroom. The instructor plans to compare the measurements aloud after the final run.",
               "Eda Darnley"
             ]
@@ -5778,7 +5778,7 @@
             "title": "이메일",
             "body": [
               "페이 씨께,",
-              "새 실습 단체는 활주로 표시를 점검한 다음 브레이크 시험 중 수하물 트럭이 얼마나 굴러가는지 잴 것입니다. 두 활동 모두 같은 오후 수업에 잡혔습니다. 수업 전체에 맞는 판을 가져오십시오. 저는 4시 20분까지 방문객 입구에 있을 테니 그 뒤에 장비 사무소로 서류를 가져가십시오. 실습 트럭은 입구로 가져오지 마십시오. 정원 단체가 거기서 도로를 건넙니다.",
+              "새 실습 단체는 활주로 표시를 점검한 다음 브레이크 시험 중 수하물 트럭이 얼마나 굴러가는지 잴 것입니다. 두 활동 모두 같은 오후 수업에 잡혔습니다. 수업 전체에 맞는 판을 가져오십시오. 저는 4시 20분까지 방문객 입구에 있을 테니 그 뒤에 대여를 신청하십시오. 실습 트럭은 입구로 가져오지 마십시오. 정원 단체가 거기서 도로를 건넙니다.",
               "실습 메모가 있는 폴더에 새 연필을 넣었습니다. 기존 시험지는 교실에 두어도 됩니다. 강사는 마지막 운행 뒤 측정치를 소리 내 비교하려고 합니다.",
               "에다 다늘리"
             ]
@@ -5939,7 +5939,7 @@
             "title": "이른 출발 조식 용기 준비",
             "body": [
               "파니 워터 로지 주방은 식당 개점 전에 나가는 조식 주문에 용기 세 종류를 씁니다. 식기 없이 먹을 수 있는 마른 음식은 무지 종이 슬리브에 넣으십시오. 차게 보관한 음식은 낮은 보냉통을 씁니다. 따뜻한 음식이 하나라도 있으면 나머지가 차가워도 높은 보온통에 넣어야 합니다. 바깥 라벨에는 탁자 번호나 버스 번호를 적되 손님 이름을 넣으면 안 됩니다. 직원은 주문 목록을 확인한 뒤 라벨을 다시 인쇄할 수 있습니다.",
-              "용기 하나는 수령용 홀 창구로 가져가십시오. 주문에 용기 두 개 이상이 들어가면 전부 옆문 쪽 낮은 카트에 놓으십시오. 버스용 주문표 사본은 함께 묶어 기사에게 맡기십시오. 차량이 떠난 뒤 주방 직원이 빈 카트를 가져옵니다."
+              "용기 한 개짜리 주문은 수령용 홀 창구로 가져가십시오. 주문에 용기 두 개 이상이 들어가면 전부 옆문 쪽 낮은 카트에 놓으십시오. 버스용 주문표 사본은 함께 묶어 기사에게 맡기십시오. 차량이 떠난 뒤 주방 직원이 빈 카트를 가져옵니다."
             ]
           },
           {
