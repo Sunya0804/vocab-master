@@ -264,41 +264,41 @@
 | m-p7-29-14 3번 | critical | F-04 140상자는 재고 기록이 없어 어느 곳도 받지 않는다. 정답 300에는 이 상자가 포함되지만 기록 문제가 해결됐다는 지문이 없다. | `Assuming the inventory entries for F-04 are corrected before April 8, how many boxes will go to the storage supplier?` / `4월 8일 전에 F-04의 재고 기록을 보완하면, 보관 업체에 몇 상자를 보내게 되는가?`로 고친다. **반영** |
 | m-p7-29-14 4번 | critical | 외부 보관에 바로 보낼 수 있는 160상자는 주 $1,280이다. 기록 보완 후 300상자를 보낼 때만 $2,400이며, 보완 조건이 질문에 없다. | `If all 300 boxes requiring −80°C are accepted, what will the supplier charge per week?` / `영하 80도가 필요한 상자 300개를 모두 받으면 주당 얼마가 청구되는가?`로 고친다. **반영** |
 | m-p7-29-15 2번 | high | `a named contact`는 광고에서 임상 코드 문의 담당자를 뜻하고, 보안 문서는 별도로 접근 승인 담당자를 요구한다. 해설은 둘을 같은 역할로 처리한다. | D를 `A signed data-processing agreement and the name of an access approver.` / `서명한 데이터 처리 계약서와 접근 승인 담당자의 이름.`으로 고친다. **반영** |
-| 30회 Part 1 | medium | 1~6번 회색 3D 모형에서 사물 윤곽과 손동작의 단서가 흐리다. | 같은 구도의 실사 사진으로 교체하고 보이는 요소만 대체 텍스트에 적는다. |
-| m-p1-30-01 | high | 손 아래 물체가 작아 D의 도장인지 알아보기 어렵고, 대체 텍스트의 재킷과 도장 받침도 뚜렷하지 않다. | D를 `A stack of documents is on the table in front of the man.`(남자 앞 탁자에 서류 더미가 있다)로 바꾸고 불분명한 세부 묘사를 삭제한다. |
-| m-p1-30-02 | high | 사진에는 슬롯 여러 개가 있는 기기가 보이나 A의 열쇠 복제 동작, 대체 텍스트의 복제 열쇠와 벽의 열쇠 고리는 확인하기 어렵다. | 가공 중인 원본과 완성 열쇠 두 개가 뚜렷한 실사로 교체한다. |
-| m-p1-30-04 | high | 대체 텍스트는 남자가 큰 상자를 안고 문턱을 넘는다고 하나 사진 속 남자는 상자를 안고 있지 않다. 여자가 남자를 위해 문을 잡아 준다는 목적도 불명확하다. | B를 `Two people are standing on either side of a door.`(두 사람이 문 양쪽에 서 있다)로 바꾸고 대체 텍스트를 실제 배치에 맞춘다. |
-| m-p1-30-05 | critical | 키와 해설은 세운 통을 굴린다고 하나 사진의 통은 옆으로 누웠으므로 C가 확실히 참이다. 자세만으로는 A의 굴리는 동작을 배제할 수도 없다. | C를 정답으로 바꾸고 A를 `The drum is standing upright.`(드럼통이 똑바로 서 있다)로 바꾼다. 해설과 대체 텍스트에 눕혀진 통을 명시한다. |
-| m-p1-30-06 | high | 대체 텍스트와 해설은 용기가 네 개이고 오른쪽 두 개가 닫혔다고 하나 사진에는 용기 세 개와 닫힌 뚜껑 하나가 보인다. | ‘용기 세 개 중 왼쪽 두 개가 열려 있고 오른쪽 한 개가 닫혀 있다’로 수정한다. |
-| m-p2-30-16 | high | 기록이 문 옆에 있다는 A로는 냉동고의 매일 아침 점검 여부를 알 수 없다. | A를 `Yes, we record the temperature before the first shift.`(네, 첫 교대 전에 온도를 기록해요)로 교체한다. |
-| m-p3-30-03 1~2번 | high | 두 화자가 여성인데 질문의 `the woman`이 한 사람을 특정하지 않는다. 1번 해설은 사진관에 전화하겠다는 세 번째 화자를 사진관 직원이라고 단정한다. | 1~2번 모두 `the first woman`으로 특정하고 세 번째 화자의 직업 추정을 삭제한다. |
-| m-p3-30-04 3번 | high | 여자는 냉장고도 확인하라고 하고 그곳부터 시작하겠다는 순서는 남자가 정한다. B의 `first`는 여자 요청에 없다. | B를 `Check the refrigerator as well.`(냉장고도 확인한다)로 바꾼다. |
-| m-p3-30-05 2번 | medium | 심장 환자의 성별은 나오지 않는데 A가 `She`로 지칭한다. | A를 `The patient speaks only Tagalog.`로 고친다. |
-| m-p3-30-05 3번 | critical | B의 동료 확인은 남자가 스스로 하겠다고 한다. 여자가 실제로 요청한 행동이 보기에 없다. | B를 `Make sure both interpreters arrive fifteen minutes before the briefing.`(두 통역사 모두 브리핑 15분 전에 도착하게 한다)로 바꾸고 해당 발언을 해설에 적는다. |
-| m-p3-30-06 1~3번 공통 | high | `walk-in appointments we've already booked`는 무예약 방문과 이미 잡힌 예약을 혼용한다. 한국어도 ‘이미 예약된 당일 접종’으로 옮겼다. | `That won't cover next week's scheduled appointments and expected walk-ins.`(다음 주 예약 접종과 예상 방문 접수 인원에는 부족해요)로 고친다. |
-| m-p3-30-08 1~3번 공통 | high | 용어집 상호 참조에 합의했는데 남자는 색인 항목을 수정하겠다고 답한다. | `I'll add a cross-reference under the older term in the glossary.`(용어집의 예전 용어 항목에 상호 참조를 넣을게요)로 고친다. |
-| m-p3-30-09 1~3번 공통 | medium | 모든 병동에 한꺼번에 배포한다는 발언과 중환자실에 먼저 배포하고 일반 병동으로 넘어간다는 설명이 충돌한다. | `I can push the new profile to all wards remotely.`(모든 병동에 원격으로 새 프로필을 배포할 수 있어요)로 고친다. |
-| m-p3-30-11 1번 | high | 오전에 시험을 치른다는 Hall A를 표의 Available 열에서 9:00–12:00로 표시한다. 오후 빈방이 두 개라는 대사와 표의 `Free` 세 개도 충돌한다. | Hall A를 `Unavailable`로 표시하고 대사를 `Two rooms with projectors are free in the afternoon.`(오후에 프로젝터가 있는 방 두 개가 비어 있어요)로 수정한다. |
-| m-p3-30-12 3번 | high | 기사가 11시까지 깁스실을 쓴다는 대본과 9시·9시 30분의 같은 방 진료가 충돌한다. 해설은 점검 종료를 10시라 적는다. 지연 시 오후로 옮기자는 대사는 오전만 가능하다는 환자 조건을 어긴다. | 표의 8:00~11:00을 장비 점검으로 묶고 두 진료는 다른 방으로 옮겼다고 표시한다. 지연 시 다른 오전에 잡자고 대사를 수정하고 해설의 종료를 11시로 고친다. |
-| m-p3-30-13 1번 | critical | 월요일 수거를 언급한 사람은 남자다. 여자가 밝힌 현장 방문 추가 요금은 보기에 없다. | 문항을 `What does the man say about the calibration service?`(남자는 검교정 업체에 대해 무엇이라고 말하는가?)로 고친다. |
-| m-p3-30-13 2~3번 | high | 첫 대사가 피펫 세 개가 모두 기한을 넘겼다고 한 뒤 두 개는 올해 뒤에 만료된다고 바꾼다. 보관 대상의 단복수도 섞인다. | `I checked three pipettes in the cell lab. Only the 50-mL pipette is overdue.`(세포 실험실 피펫 세 개를 확인했는데 50mL 한 개만 기한이 지났어요)로 바꾸고, 보관 대상을 그 한 개로 통일한다. |
-| m-p4-30-05 1번 | medium | 독백인데 질문은 `speakers` 복수형이다. | `What is the speaker discussing?`(화자는 무엇을 논의하는가?)로 수정한다. |
-| m-p4-30-06 1번 | medium | 한국어 공통 대본에 `시내 중심가를 찾는 shopper`라는 미번역 표현이 있다. | `시내 중심가를 찾는 쇼핑객`으로 수정한다. |
-| m-p4-30-10 1번 | medium | 한 사람이 업체 제안을 설명하지만 질문은 `speakers` 복수형이다. | `What is the speaker discussing?`(화자는 무엇을 논의하는가?)로 수정한다. |
-| m-p5-30-02 | critical | B `operating instructions` 외에 A `operation instructions`와 D `operational instructions`도 장치 작동 지침으로 성립한다. | A와 D를 `operates`, `operationally`로 교체한다. |
-| m-p5-30-09 | high | `greater conveniences and comfort`도 ‘더 많은 편의 시설과 쾌적함’으로 성립한다. 복수라서 안 된다는 해설은 근거가 없다. | `conveniences`를 `more conveniently`로 교체한다. |
-| m-p5-30-24 | critical | `be approved`와 `are approved`는 요구를 나타내는 that절에서 모두 쓰인다. | `are approved`를 `approves`로 교체한다. |
-| m-p5-30-27 | critical | 예시로 답을 뒷받침하라는 `support`뿐 아니라 예시를 포함해 제출하라는 `submit`도 성립한다. | `submit`을 `store`로 교체한다. |
-| m-p6-30-02 2번 | high | 주간반과 저녁반이 작업장을 공유하는데 학교가 주간반과 공유한다고 썼다. | `Since the evening class began, it {2} the workshop with the daytime class`(저녁반은 개설 이후 주간반과 작업장을 {2})로 고친다. |
-| m-p6-30-03 3번 | critical | 요양원 두 곳이 전반부에 있다는 사실에서 다른 곳을 임의 순서로 돌아도 된다는 결론은 나오지 않는다. `However`와 `In contrast`로 순서 제약을 대비할 수 있다. | `The two retirement homes must be served first to meet their 2 P.M. deadline. There are no time restrictions for any other stop. {3}, the remaining stops can be completed in any order.`로 고치고 대조 오답을 `Otherwise`와 `For example`로 교체한다. 기존 `For instance`도 `Meanwhile`로 바꿔 중복을 피한다. |
-| m-p6-30-04 1번 | critical | `have returned … already`와 `returned … already`는 현재 진행 상황을 말할 때 모두 쓰인다. | B `returned`를 `has returned`로 교체해 복수 주어에 맞는 A만 남긴다. |
-| m-p7-30-09 4번 | critical | 퀸비는 9:26에 내일 수치를 넣겠다고 하나 9:31에는 오늘 밤에 수치가 확정되고 초안을 보낼 것이라고 한다. 해설은 이전 일정만 인용한다. | 9:31을 `I'll send the full draft tomorrow evening after adding the final numbers.`(내일 최종 수치를 넣고 저녁에 초안을 보낼게요)로 고친다. |
-| m-p7-30-10 3~4번 | high | 3번은 가능성 `may redraw`를 확정 행동으로 묻는다. 4번 삽입문은 내부 학습 시스템에 게시하지만 지문은 온라인 게시를 하지 않는다고 한다. | 3번을 `What might the team do if the fee is too high?`로, 본문을 `It will not be sold or posted on any public website.`(판매하거나 공개 웹사이트에 게시하지 않습니다)로 수정한다. |
-| m-p7-30-11 3번 | critical | 증명서를 요청한 사실만으로 공인 업체의 서류를 임대인에게 제출했다고 볼 수 없어 $4,060과 $3,760이 모두 가능하다. | `How much of the deposit will be returned if the clinic submits a certificate from a recognized cleaner?`(공인 청소 업체의 증명서를 제출하면 얼마를 돌려받는가?)로 고친다. |
-| m-p7-30-12 1~4번 | critical | 종일 6회와 반나절 3회를 합친 방문 두 번도 210명을 수용하고 이동비 없이 $1,180이다. 키 $1,520은 근거 없이 둘 다 종일로 계산했다. 1번의 서비스 질문에 목적형 보기가 붙고 2번 B는 설치 공간 크기를 생략한다. | 1번을 `What is the purpose of the advertisement?`, 2번 B를 `A hall at least 8 m by 6 m with a doorway at least 1.2 m wide`로 고친다. 3~4번은 최소 방문 횟수·최저 요금을 묻고 4번 C를 $1,180으로 바꾼다. |
-| m-p7-30-13 3번 | high | 3월 14일이 금요일인 윤년이면 열 근무일 전은 2월 29일, 평년이면 2월 28일이다. 지문에 연도가 없다. | 회의일을 `Friday, March 14, 2025`로 밝히고 근무일을 월~금으로 정의한다. |
-| m-p7-30-14 4번 | high | 해설은 5월 5일이 첫 월요일이라고 단정하지만 편지에 연도나 요일이 없다. | 편지에 `The placement begins on Monday, May 5.`(실습은 5월 5일 월요일에 시작합니다)라고 쓴다. |
-| m-p7-30-15 1번 | high | 무엇을 설명하는지 묻고 목적을 나타내는 `To ...` 보기만 제공한다. | `What is the purpose of the memo?`(이 메모의 목적은 무엇인가?)로 수정한다. |
+| 30회 Part 1 | medium | 1~6번 회색 3D 모형에서 사물 윤곽과 손동작의 단서가 흐리다. | 같은 구도의 실사 사진으로 교체하고 보이는 요소만 대체 텍스트에 적는다. **사진 워커 담당** |
+| m-p1-30-01 | high | 손 아래 물체가 작아 D의 도장인지 알아보기 어렵고, 대체 텍스트의 재킷과 도장 받침도 뚜렷하지 않다. | D를 `A stack of documents is on the table in front of the man.`(남자 앞 탁자에 서류 더미가 있다)로 바꾸고 불분명한 세부 묘사를 삭제한다. **사진 워커 담당** |
+| m-p1-30-02 | high | 사진에는 슬롯 여러 개가 있는 기기가 보이나 A의 열쇠 복제 동작, 대체 텍스트의 복제 열쇠와 벽의 열쇠 고리는 확인하기 어렵다. | 가공 중인 원본과 완성 열쇠 두 개가 뚜렷한 실사로 교체한다. **사진 워커 담당** |
+| m-p1-30-04 | high | 대체 텍스트는 남자가 큰 상자를 안고 문턱을 넘는다고 하나 사진 속 남자는 상자를 안고 있지 않다. 여자가 남자를 위해 문을 잡아 준다는 목적도 불명확하다. | B를 `Two people are standing on either side of a door.`(두 사람이 문 양쪽에 서 있다)로 바꾸고 대체 텍스트를 실제 배치에 맞춘다. **사진 워커 담당** |
+| m-p1-30-05 | critical | 키와 해설은 세운 통을 굴린다고 하나 사진의 통은 옆으로 누웠으므로 C가 확실히 참이다. 자세만으로는 A의 굴리는 동작을 배제할 수도 없다. | C를 정답으로 바꾸고 A를 `The drum is standing upright.`(드럼통이 똑바로 서 있다)로 바꾼다. 해설과 대체 텍스트에 눕혀진 통을 명시한다. **사진 워커 담당** |
+| m-p1-30-06 | high | 대체 텍스트와 해설은 용기가 네 개이고 오른쪽 두 개가 닫혔다고 하나 사진에는 용기 세 개와 닫힌 뚜껑 하나가 보인다. | ‘용기 세 개 중 왼쪽 두 개가 열려 있고 오른쪽 한 개가 닫혀 있다’로 수정한다. **사진 워커 담당** |
+| m-p2-30-16 | high | 기록이 문 옆에 있다는 A로는 냉동고의 매일 아침 점검 여부를 알 수 없다. | A를 `Yes, we record the temperature before the first shift.`(네, 첫 교대 전에 온도를 기록해요)로 교체한다. **반영** |
+| m-p3-30-03 1~2번 | high | 두 화자가 여성인데 질문의 `the woman`이 한 사람을 특정하지 않는다. 1번 해설은 사진관에 전화하겠다는 세 번째 화자를 사진관 직원이라고 단정한다. | 1~2번 모두 `the first woman`으로 특정하고 세 번째 화자의 직업 추정을 삭제한다. **반영** |
+| m-p3-30-04 3번 | high | 여자는 냉장고도 확인하라고 하고 그곳부터 시작하겠다는 순서는 남자가 정한다. B의 `first`는 여자 요청에 없다. | B를 `Check the refrigerator as well.`(냉장고도 확인한다)로 바꾼다. **반영** |
+| m-p3-30-05 2번 | medium | 심장 환자의 성별은 나오지 않는데 A가 `She`로 지칭한다. | A를 `The patient speaks only Tagalog.`로 고친다. **반영** |
+| m-p3-30-05 3번 | critical | B의 동료 확인은 남자가 스스로 하겠다고 한다. 여자가 실제로 요청한 행동이 보기에 없다. | B를 `Make sure both interpreters arrive fifteen minutes before the briefing.`(두 통역사 모두 브리핑 15분 전에 도착하게 한다)로 바꾸고 해당 발언을 해설에 적는다. **반영** |
+| m-p3-30-06 1~3번 공통 | high | `walk-in appointments we've already booked`는 무예약 방문과 이미 잡힌 예약을 혼용한다. 한국어도 ‘이미 예약된 당일 접종’으로 옮겼다. | `That won't cover next week's scheduled appointments and expected walk-ins.`(다음 주 예약 접종과 예상 방문 접수 인원에는 부족해요)로 고친다. **반영** |
+| m-p3-30-08 1~3번 공통 | high | 용어집 상호 참조에 합의했는데 남자는 색인 항목을 수정하겠다고 답한다. | `I'll add a cross-reference under the older term in the glossary.`(용어집의 예전 용어 항목에 상호 참조를 넣을게요)로 고친다. **반영** |
+| m-p3-30-09 1~3번 공통 | medium | 모든 병동에 한꺼번에 배포한다는 발언과 중환자실에 먼저 배포하고 일반 병동으로 넘어간다는 설명이 충돌한다. | `I can push the new profile to all wards remotely.`(모든 병동에 원격으로 새 프로필을 배포할 수 있어요)로 고친다. **반영** |
+| m-p3-30-11 1번 | high | 오전에 시험을 치른다는 Hall A를 표의 Available 열에서 9:00–12:00로 표시한다. 오후 빈방이 두 개라는 대사와 표의 `Free` 세 개도 충돌한다. | Hall A를 `Unavailable`로 표시하고 대사를 `Two rooms with projectors are free in the afternoon.`(오후에 프로젝터가 있는 방 두 개가 비어 있어요)로 수정한다. **반영** |
+| m-p3-30-12 3번 | high | 기사가 11시까지 깁스실을 쓴다는 대본과 9시·9시 30분의 같은 방 진료가 충돌한다. 해설은 점검 종료를 10시라 적는다. 지연 시 오후로 옮기자는 대사는 오전만 가능하다는 환자 조건을 어긴다. | 표의 8:00~11:00을 장비 점검으로 묶고 두 진료는 다른 방으로 옮겼다고 표시한다. 지연 시 다른 오전에 잡자고 대사를 수정하고 해설의 종료를 11시로 고친다. **반영** |
+| m-p3-30-13 1번 | critical | 월요일 수거를 언급한 사람은 남자다. 여자가 밝힌 현장 방문 추가 요금은 보기에 없다. | 문항을 `What does the man say about the calibration service?`(남자는 검교정 업체에 대해 무엇이라고 말하는가?)로 고친다. **반영** |
+| m-p3-30-13 2~3번 | high | 첫 대사가 피펫 세 개가 모두 기한을 넘겼다고 한 뒤 두 개는 올해 뒤에 만료된다고 바꾼다. 보관 대상의 단복수도 섞인다. | `I checked three pipettes in the cell lab. Only the 50-mL pipette is overdue.`(세포 실험실 피펫 세 개를 확인했는데 50mL 한 개만 기한이 지났어요)로 바꾸고, 보관 대상을 그 한 개로 통일한다. **반영** |
+| m-p4-30-05 1번 | medium | 독백인데 질문은 `speakers` 복수형이다. | `What is the speaker discussing?`(화자는 무엇을 논의하는가?)로 수정한다. **반영** |
+| m-p4-30-06 1번 | medium | 한국어 공통 대본에 `시내 중심가를 찾는 shopper`라는 미번역 표현이 있다. | `시내 중심가를 찾는 쇼핑객`으로 수정한다. **반영** |
+| m-p4-30-10 1번 | medium | 한 사람이 업체 제안을 설명하지만 질문은 `speakers` 복수형이다. | `What is the speaker discussing?`(화자는 무엇을 논의하는가?)로 수정한다. **반영** |
+| m-p5-30-02 | critical | B `operating instructions` 외에 A `operation instructions`와 D `operational instructions`도 장치 작동 지침으로 성립한다. | A와 D를 `operates`, `operationally`로 교체한다. **반영** |
+| m-p5-30-09 | high | `greater conveniences and comfort`도 ‘더 많은 편의 시설과 쾌적함’으로 성립한다. 복수라서 안 된다는 해설은 근거가 없다. | `conveniences`를 `more conveniently`로 교체한다. **반영** |
+| m-p5-30-24 | critical | `be approved`와 `are approved`는 요구를 나타내는 that절에서 모두 쓰인다. | `are approved`를 `approves`로 교체한다. **반영** |
+| m-p5-30-27 | critical | 예시로 답을 뒷받침하라는 `support`뿐 아니라 예시를 포함해 제출하라는 `submit`도 성립한다. | `submit`을 `store`로 교체한다. **반영** |
+| m-p6-30-02 2번 | high | 주간반과 저녁반이 작업장을 공유하는데 학교가 주간반과 공유한다고 썼다. | `Since the evening class began, it {2} the workshop with the daytime class`(저녁반은 개설 이후 주간반과 작업장을 {2})로 고친다. **반영** |
+| m-p6-30-03 3번 | critical | 요양원 두 곳이 전반부에 있다는 사실에서 다른 곳을 임의 순서로 돌아도 된다는 결론은 나오지 않는다. `However`와 `In contrast`로 순서 제약을 대비할 수 있다. | `The two retirement homes must be served first to meet their 2 P.M. deadline. There are no time restrictions for any other stop. {3}, the remaining stops can be completed in any order.`로 고치고 대조 오답을 `Otherwise`와 `For example`로 교체한다. 기존 `For instance`도 `Meanwhile`로 바꿔 중복을 피한다. **반영** |
+| m-p6-30-04 1번 | critical | `have returned … already`와 `returned … already`는 현재 진행 상황을 말할 때 모두 쓰인다. | B `returned`를 `has returned`로 교체해 복수 주어에 맞는 A만 남긴다. **반영** |
+| m-p7-30-09 4번 | critical | 퀸비는 9:26에 내일 수치를 넣겠다고 하나 9:31에는 오늘 밤에 수치가 확정되고 초안을 보낼 것이라고 한다. 해설은 이전 일정만 인용한다. | 9:31을 `I'll send the full draft tomorrow evening after adding the final numbers.`(내일 최종 수치를 넣고 저녁에 초안을 보낼게요)로 고친다. **반영** |
+| m-p7-30-10 3~4번 | high | 3번은 가능성 `may redraw`를 확정 행동으로 묻는다. 4번 삽입문은 내부 학습 시스템에 게시하지만 지문은 온라인 게시를 하지 않는다고 한다. | 3번을 `What might the team do if the fee is too high?`로, 본문을 `It will not be sold or posted on any public website.`(판매하거나 공개 웹사이트에 게시하지 않습니다)로 수정한다. **반영** |
+| m-p7-30-11 3번 | critical | 증명서를 요청한 사실만으로 공인 업체의 서류를 임대인에게 제출했다고 볼 수 없어 $4,060과 $3,760이 모두 가능하다. | `How much of the deposit will be returned if the clinic submits a certificate from a recognized cleaner?`(공인 청소 업체의 증명서를 제출하면 얼마를 돌려받는가?)로 고친다. **반영** |
+| m-p7-30-12 1~4번 | critical | 종일 6회와 반나절 3회를 합친 방문 두 번도 210명을 수용하고 이동비 없이 $1,180이다. 키 $1,520은 근거 없이 둘 다 종일로 계산했다. 1번의 서비스 질문에 목적형 보기가 붙고 2번 B는 설치 공간 크기를 생략한다. | 1번을 `What is the purpose of the advertisement?`, 2번 B를 `A hall at least 8 m by 6 m with a doorway at least 1.2 m wide`로 고친다. 3~4번은 최소 방문 횟수·최저 요금을 묻고 4번 C를 $1,180으로 바꾼다. **반영** |
+| m-p7-30-13 3번 | high | 3월 14일이 금요일인 윤년이면 열 근무일 전은 2월 29일, 평년이면 2월 28일이다. 지문에 연도가 없다. | 회의일을 `Friday, March 14, 2025`로 밝히고 근무일을 월~금으로 정의한다. **반영** |
+| m-p7-30-14 4번 | high | 해설은 5월 5일이 첫 월요일이라고 단정하지만 편지에 연도나 요일이 없다. | 편지에 `The placement begins on Monday, May 5.`(실습은 5월 5일 월요일에 시작합니다)라고 쓴다. **반영** |
+| m-p7-30-15 1번 | high | 무엇을 설명하는지 묻고 목적을 나타내는 `To ...` 보기만 제공한다. | `What is the purpose of the memo?`(이 메모의 목적은 무엇인가?)로 수정한다. **반영** |
 | 31회 Part 1 | medium | 1~6번 회색 3D 모형에서 옷·천·기계의 재질과 손동작이 뚜렷하지 않다. | 현재의 정답 구도를 실사로 재촬영하고 실제 사진에 보이는 요소로 대체 텍스트를 쓴다. |
 | m-p1-31-01 | high | 대체 텍스트와 해설에는 식탁에 접시가 없다고 하나 오른쪽에 작은 접시 모양 물체가 보인다. 테이블 모서리 밖으로 식탁보가 내려와 있다는 묘사도 사진과 다르다. | 대체 텍스트를 ‘여자가 탁자 뒤에서 양손을 천 가장자리에 대고 있다. 오른쪽에 작은 원형 물체가 있다’로 바꾸고 접시가 없다는 해설을 뺀다. |
 | m-p1-31-02 | high | 보이는 것은 평평한 받침과 그 가장자리에 놓인 손이다. 카드 키를 칸에 넣는 동작과 카드가 찬 칸의 수, 나무함·장부를 확인할 수 없다. | 카드 키와 칸을 구별할 수 있는 실사로 교체하고 키를 넣는 손을 보여 준다. |
