@@ -10,6 +10,7 @@
 | 50 | 200 | 14 | 14 | 5 |
 | 51 | 200 | 15 | 22 | 3 |
 | 52 | 200 | 13 | 30 | 4 |
+| 53 | 200 | 21 | 27 | 3 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -319,3 +320,54 @@
 | m-p7-52-15 1번 | critical | 화면 정답 A는 ‘매주’이지만 안내문과 해설은 ‘매분기’를 명시한다. | 화면 C ‘Every quarter’를 정답으로 지정한다. |
 | m-p7-52-15 2번 | critical | 재무팀은 작은 상품권 두 장보다 한 장을 선호한다고만 한다. 5,000포인트로 60달러 한 장과 25달러 한 장 모두 교환 가능하다. | ‘What is the highest-value single certificate the company can obtain?’으로 바꾼다. |
 | m-p7-52-15 2번 | high | 영어 안내의 ‘in that year’는 어느 해를 가리키는지 모호하고 번역은 적립한 해로 읽힌다. 한국어 요약서에만 기존 상품권을 사용했다는 내용도 들어갔다. | ‘a purchase between January 1 and March 31 of the following year’로 기간을 특정해 번역하고, 영어에 없는 사용 내역은 한국어 요약서에서 삭제한다. |
+| 53회 Part 1 사진 | medium | 여섯 장 모두 단색의 각진 3D 장면으로 스캐너, 라벨과 표시 동작을 구별하기 어렵다. | 바로 보이는 수량·배치 문항 외에 손과 도구가 핵심인 장면은 동작이 선명한 사진으로 교체한다. |
+| m-p1-53-01 | high | 스탬프 동작은 보이지만 대체 텍스트의 앉아 있는 자세, 안경과 닫힌 노트북은 사진과 맞지 않는다. | ‘서 있는 사람이 탁자 위 서류에 스탬프를 찍고 있다’로 바꾼다. |
+| m-p1-53-02 | critical | 화면 A는 시료관 바코드 스캔이라고 하나 스캐너와 코드가 식별되지 않는다. 보안경과 별도 홀더도 보이지 않고 랙의 관은 여덟 개가 아니다. | A를 ‘A person is holding a tube next to a rack of samples.’로 바꾸고 대체 텍스트에는 관을 들고 있는 모습만 적는다. |
+| m-p1-53-03 | high | 사진의 의자는 탁자 옆에 세워져 있다. 해설과 대체 텍스트의 탁자 위에 뒤집힌 의자와 앞치마는 보이지 않는다. | 해설을 ‘한 사람이 탁자를 닦고 있고 의자는 탁자 옆에 있다’로 바꾼다. |
+| m-p1-53-04 | critical | 정답 B는 검사원이 상자에 표시한다고 하나 팔이 상자에 닿지 않고 표시 도구도 보이지 않는다. 해설의 줄자, 상자 세 개와 벽의 조끼도 없다. | B를 ‘Two people are standing beside a conveyor with a carton on it.’로 바꾸고 해설과 대체 텍스트를 맞춘다. |
+| m-p1-53-05 | high | 대체 텍스트의 파랑·노랑·초록 뚜껑과 오른쪽 종이봉투는 단색 사진에서 확인되지 않는다. | 닫힌 뚜껑의 재활용통 세 개가 일렬로 놓였다고만 쓴다. |
+| m-p2-53-06 | critical | 6명이 필요하다는 조건이 선택지 B에만 있어 A의 ‘교육실에는 20석이 있어요’도 교육실을 추천하는 답변으로 읽힌다. | A를 ‘The training room was painted last week.’로 바꿔 예약을 고르는 근거가 되지 않게 한다. |
+| m-p2-53-13 | critical | 고객사 회의실에 노트를 두고 왔다는 말에 ‘고객사 회의실은 3층이에요’도 회수할 위치를 알려 주는 적절한 응답이다. | C를 ‘The client usually calls on Thursdays.’로 바꾼다. |
+| m-p2-53-20 | high | 카메라가 감시 대상이라는 수동의 뜻이 ‘카메라는 야간에 감시하지 않죠’로 바뀌어 카메라가 감시의 주체처럼 읽힌다. | ‘야간에는 새 보안 카메라 화면을 지켜보는 사람이 없죠?’로 바꾼다. |
+| m-p3-53-01 1번 | high | 3시까지 온라인으로만 접수할 수 있는 것처럼 말한 뒤 종이 양식과 카드·신분증으로 지점 접수를 진행한다. | ‘I can still submit it from this branch before three. The receiving bank will see it tomorrow morning.’으로 대사와 한국어를 고친다. |
+| m-p3-53-02 1번 | high | 첫 대사는 재킷 자체가 길다고 해서 밑단으로 읽히지만 수선과 정답 D는 소매만 다룬다. | 첫 대사를 ‘the sleeves on three jackets are too long’과 ‘재킷 세 벌의 소매가 너무 길다’로 고친다. |
+| m-p3-53-03 1번 | high | 해설은 모양을 유지한다고 단정한다. 질문은 테두리를 이미 단순하게 한 개정안에 관한 것이고, 모양 유지 제안은 그 이후의 작업이다. | 해설에 ‘현재 시안에서는 글자를 작게 하고 테두리를 단순화했다. 모양을 유지하는 다음 시안은 이후 요청이다’라고 쓴다. |
+| m-p3-53-04 3번 | high | ‘가장 먼저’를 묻지만 남성은 송장을 준비한 뒤 이사에게 간다. 번역에서도 ‘as soon as she’s free’를 ‘준비하자마자’로 바꿨다. | ‘What will the man do after preparing the invoice?’로 바꾸고 대사는 ‘이사님 회의가 끝나는 대로 사무실로 가져가겠어요’로 맞춘다. |
+| m-p3-53-08 2번 | high | 한국어 대사는 남성이 원하는 ‘signed price card’에서 서명 조건을 빠뜨리고 인쇄만 강조한다. | ‘손글씨 카드 대신 서명된 가격 카드가 필요해요’로 복원하고 본사 요청에도 서명 요건을 남긴다. |
+| m-p3-53-12 1번 | high | 일반 객실의 평일 요금은 110달러다. 해설에서 일반 객실 두 박을 260달러라고 쓴 값은 주말 요금 두 박이다. | ‘같은 평일 이틀이라면 일반 객실은 220달러이며, 정원 객실은 270달러다’로 고친다. |
+| m-p3-53-12 3번 | high | 화요일 저녁 도착을 명시했는데 지점은 오후 5시까지만 객실을 보류하고 손님은 늦으면 전화한다고 한다. | 보류 시각을 ‘until eight on Tuesday evening’으로 바꾸고 ‘화요일 오후 8시’로 번역한다. |
+| m-p4-53-03 3번 | high | 발문은 수요일까지라고 묻고 실제 답변 마감은 수요일 저녁 전이다. | 영어 발문의 ‘by Wednesday’를 ‘before Wednesday evening’으로 바꾸고 한국어도 ‘수요일 저녁 전까지’로 표시한다. |
+| m-p4-53-04 2번 | high | ‘What can … do?’에는 C 로비 기계 외에도 A 창구 직원을 기다린다는 답이 가능하다. 창구 두 곳의 업무를 중단했으며 전부 닫는다는 안내는 없다. | ‘Which alternative to waiting for a teller does the announcement offer?’로 바꾼다. |
+| m-p4-53-04 3번 | high | 5분 전 도착 요청을 받는 대상은 기업 계좌 예약자이며 기업 고객 전체가 아니다. | ‘What are customers with business-account appointments asked to do?’로 바꾸고 한국어도 대상을 맞춘다. |
+| m-p4-53-05 2번 | high | 인용된 발화는 과거 상사에게 한 말이고 C는 현재 교육에서 그 이야기를 꺼낸 목적이다. 발문은 둘 중 어느 발화를 묻는지 특정하지 않는다. | ‘Why does the speaker repeat her earlier comment to the trainees?’와 ‘화자는 왜 예전에 했던 말을 교육에서 다시 인용하는가?’로 바꾼다. |
+| m-p4-53-06 1번 | medium | ‘within two rings’가 ‘두 번 안에’로 번역되어 전화벨의 횟수라는 뜻이 불명확하다. | ‘벨이 두 번 울리기 전에 받습니다’로 바꾼다. |
+| m-p4-53-09 3번 | high | 표의 3주 리드타임은 주문 후 시작되는데 약속한 납품 기한은 지금부터 3주다. 현재는 견적을 받기 전이라 페로우도 시한을 보장하지 못한다. | ‘We need delivery within three weeks of placing the order.’로 기한의 기준점을 맞춘다. |
+| m-p5-53-01 | critical | ‘Following’ 외에 ‘Regardless of’도 저녁 근무조 부활과 관계없이 고용했다는 문장으로 성립한다. | D를 ‘Next to’로 바꾸어 근무조 부활 이후를 나타내는 선택지를 하나로 만든다. |
+| m-p5-53-10 | high | 해설은 ‘its’를 소유격·목적격이라고 한다. ‘it’이 목적격이고 ‘its’는 소유형이다. | ‘its는 단수 사물의 소유형, them은 복수 목적격’으로 바꾼다. |
+| m-p5-53-11 | critical | ‘attract the number of visitors’는 방문객 수를 유치한다는 결합으로 성립하지 않는다. 한국어 정답처럼 방문객 수를 늘리려면 다른 동사가 필요하다. | A를 ‘increase’로 교체하고 해설도 ‘increase the number of visitors’로 바꾼다. |
+| m-p5-53-13 | critical | ‘upon’ 외에도 ‘without’과 ‘despite’가 각각 요청 없이 또는 요청에도 불구하고 연장한다는 규정으로 성립한다. | ‘written requests …’ 뒤에 ‘as required by the extension policy’를 붙여 요청이 필요 조건임을 밝히고 B는 ‘against the instructions of’ 등 요청을 목적어로 하지 않는 구조로 고친다. |
+| m-p5-53-15 | critical | A 현재완료 외에도 과거의 특정 선례를 올해와 비교하는 D ‘did the firm receive’가 도치와 의미를 충족한다. | D를 도치가 없는 ‘the firm did receive’로 교체한다. |
+| m-p5-53-17 | critical | 음료 보온 시간을 고급형과 비교하는 C ‘premium models’도 이전 모델과 비교하는 B처럼 자연스럽다. | ‘The redesigned mug outlasts all the models it replaced’라는 앞 문장을 추가하거나 C를 ‘premiumly’처럼 명사를 수식할 수 없는 형태로 교체한다. |
+| m-p5-53-23 | critical | ‘rejected neither’도 두 제안을 모두 거절한 것은 아니지만 이후 수정했다는 문장으로 성립한다. | 뒤에 ‘having refused to accept either version’ 또는 독립문 ‘It accepted neither version.’을 추가해 두 건 모두 거절했음을 명시한다. |
+| m-p5-53-26 | critical | 제출 전에 보고서를 검토할 수도 있고 증거로 뒷받침할 수도 있어 D ‘scrutinize’와 C ‘substantiate’가 모두 가능한 직무다. | 목적어를 ‘each report for inconsistencies’로 바꿔 scrutinize만 맞게 한다. |
+| m-p5-53-28 | critical | 불만이 많아도 소매업체들은 회수 시점이나 방식에 따라 결정을 환영하거나 비판하거나 의문을 제기할 수 있다. | ‘Retailers had been calling for a recall all month.’를 추가해 사전 요구를 명시하고 B의 동사를 결정과 결합하지 않는 선택지로 바꾼다. |
+| m-p6-53-01 1번 | high | 주문한 두 개 중 하나만 왔다는데 두 번째 것을 ‘replacement’라 부르며, 충전기 점검도 가능한 상황이라 1번의 ‘charger’를 배제하기 어렵다. | ‘the second microphone’과 ‘check the remaining battery {1} in each microphone’으로 바꾼다. |
+| m-p6-53-01 2번 | high | 한국어 본문이 이미 ‘배터리 팩이 부족하면’이라고 조건을 보여 주고 {2}에 ‘만약 ~라면’을 넣을 수 없다. | ‘배터리 잔량이 {2} 예비 케이블에 의지하지 말고 팩을 교체하십시오’에 D ‘부족하면’을 넣도록 바꾼다. |
+| m-p6-53-01 3번 | critical | ‘The sound technician was operating it without any problems’도 지난해 행사가 진행되는 배경을 설명하는 영어로 성립한다. | A를 ‘was operated’로 바꿔 사람이 마이크를 작동했다는 문장 구조로 답을 제한한다. |
+| m-p6-53-02 3번 | high | 한국어 본문에 동사 ‘요구했다’가 이미 들어 있으며 보기 ‘요구해 왔었다’를 끼워 넣을 수 없다. | ‘업체는 승인되기 전 거의 1년 동안 그 변경을 {3}’으로 바꾸고 B를 ‘요청해 왔다’로 쓴다. |
+| m-p6-53-03 2번 | high | 확정 전 한국어 본문에 ‘책상을 옮길 때’가 미리 나와 정답 D가 노출된다. | ‘책상을 {2} 선이 뒤로 늘어지지 않고 제자리에 유지됩니다’로 쓰고 D를 ‘옮길 때마다’로 맞춘다. |
+| m-p6-53-03 3번 | critical | 표준 사무용품 광고에 색상 A와 길이 조절 B를 모두 넣을 수 있다. 앞뒤 문장은 B의 절단 기능을 요구하지 않는다. | 앞 문장에 ‘If your desk edge is shorter than a strip, adjust the length before you peel the backing.’을 추가해 B로 받게 한다. |
+| m-p6-53-04 2번 | high | 한국어 본문에 ‘열쇠를 분실하면’이 있어 조건 표현이 노출되고 {2}가 남는다. | ‘열쇠를 {2} 코디네이터가 해당 사실을 그날 바로 신고해야 합니다’로 쓰고 B를 ‘잃어버리면’으로 바꾼다. |
+| m-p6-53-04 3번 | high | 열쇠 수령 시 자신의 이름을 확인할 대상은 서명할 열쇠 대장의 항목이어야 하는데 원문과 번역은 ‘사본의 이름’이라 한다. | ‘please check the name next to your entry in the register before signing’으로 바꾼다. |
+| m-p7-53-01 1번 | medium | 한국어 채팅에 발화자와 시각이 없이 문장만 나열되어 원문 채팅의 대화 구조가 사라졌다. | 한국어 네 발화에도 8:02·8:04·8:05·8:07과 마라 엘리스·이보 한의 이름을 표시한다. |
+| m-p7-53-02 2번 | high | ‘altered’는 이메일 본문 첫 문단에 있는데 양쪽 발문은 둘째 문단을 지정한다. | ‘in the first paragraph’와 ‘첫 문단에 있는’으로 고친다. |
+| m-p7-53-05 1번 | high | 지문은 견본을 요청한 지점이라고 했으나 정답 C는 발송한 지점이라고 바꾼다. 번역은 ‘return freight’를 왕복 운송비로 늘렸다. | C를 ‘The branch that requested the samples’로 고치고 본문을 ‘반송 운송비’로 바꾼다. |
+| m-p7-53-08 4번 | critical | [1] 앞에는 기존 공책의 존재가 아직 소개되지 않아 ‘the old notes’가 먼저 나오고, 해설이 [1] 직전이라고 지목한 교체 설명은 실제로 [1] 다음에 있다. [2]는 옛 기록을 비교할 수 없어서 정지 이유를 표준화했다는 흐름을 이룬다. | 삽입문을 ‘Operators used to make these entries in a notebook at the end of the shift.’로 바꾸고 다음 문장을 ‘The wall board replaced that notebook.’으로 고쳐 [1]에만 이어지게 한다. |
+| m-p7-53-09 4번 | critical | ‘This does not mean the customer has lost cover’는 어느 처리 절차를 가리키는지 불명확하다. 정답 [3]은 이미 보증한다고 밝힌 문장을 반복하며 해설 자체가 영수증 요청과 비공인 경로 판매를 혼용한다. | 삽입문을 ‘That extra receipt may take time to locate, so the desk keeps the claim open while the customer looks for it.’으로 바꿔 [3] 직전 영수증 요청을 받는다. |
+| m-p7-53-10 2번 | high | 서명 이름이 주문서와 일치해야 한다는 공급업체 조건과 오웬이 자기 이름으로 서명한다는 해결책이 충돌한다. | 2:07 발화에 ‘A substitute may sign in their own name if the order holder’s name is added.’를 추가해 대리 조건을 명시한다. |
+| m-p7-53-11 3번 | critical | 기사 발화는 사용 가능한 칸 가운데 가장 큰 칸이며 실제 큰 규격 칸이 비어 있었는지 제시하지 않는다. 중간 칸도 가능하다. | 기사 설명을 ‘he used a large locker from the 70-centimeter column’으로 바꾼다. |
+| m-p7-53-12 3번 | critical | 이사 5일 전 주소 변경 신고가 의무이나 4월 5일 이사에 대해 4월 2일에야 신고했다. 위반에도 프린터 보상 여부가 달라지지 않는다는 예외가 없다. 서명자와 포장자가 같은지도 확인되지 않는다. | 신고일을 3월 30일로 바꾸고 ‘our studio coordinator packed the printer and signed the inventory’로 두 역할을 명시한다. |
+| m-p7-53-12 4번 | critical | 보상은 수리 청구서 금액 기준인데 2,400달러는 아직 수리 중인 물품의 견적이다. 확정 지급액을 계산할 수 없다. | 이메일을 ‘The repair is complete, and I have attached the repair invoice for $2,400.’로 바꾼다. |
+| m-p7-53-14 2번 | critical | 베이직의 기내 수하물 한도는 8kg이고 노트북 가방은 9kg이다. 규정에 기내 중량 초과 허용 여부가 없어 C를 확정할 수 없고, 기록에는 가방도 위탁품으로 적혀 있다. | ‘Basic passengers may buy up to two additional kilograms for their cabin bag online.’을 규정에 넣고 노트북을 예약의 ‘Cabin bag’ 행에 옮긴다. |
+| m-p7-53-14 4번 | critical | 해설은 베이직에서 상자 두 개를 각각 20kg 기준으로 위탁하고 9kg 가방을 기내에 실으며 출발 24시간 전 온라인 사전 결제한다고 전제한다. 추가 가방 조건과 실제 결제 계획이 없어 45달러 및 70달러 중 하나로 확정할 수 없다. | 베이직 제2 위탁품에 적용할 20kg 기준과 별도 개수 요금 여부, 기내 중량 허용 범위를 명시하고 이메일에 ‘I will prepay online today, September 9.’를 추가한다. |
+| m-p7-53-15 4번 | high | 11월 1일 갱신 청구서는 한 달 전 발송한다는 규칙인데 10월 8일 문서는 ‘갱신 청구서’이면서 현재 기간만 확인한다. | 문서 제목을 ‘Current-term payment receipt’로 바꾸고 별도 갱신 청구서 발송 조건은 ‘월 초’ 또는 변경 후 갱신일 전에 발행한다고 맞춘다. |
