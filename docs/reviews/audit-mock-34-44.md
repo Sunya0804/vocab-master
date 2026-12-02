@@ -12,6 +12,7 @@
 | 41 | 200 | 16 | 22 | 3 |
 | 42 | 200 | 13 | 28 | 3 |
 | 43 | 200 | 21 | 20 | 4 |
+| 44 | 200 | 19 | 28 | 4 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -458,3 +459,54 @@
 | m-p7-43-12 5번 | high | 정답 보기는 보관 후 무조건 폐기된다고 적었고 원문에는 서면 반환 요청 예외가 있다. 해설의 해당 위치도 마지막 문단이 아니라 넷째 문단이다. | A를 “It is stored for six months and then destroyed unless its return is requested in writing.”로 바꾸고 해설을 넷째 문단으로 고친다. |
 | m-p7-43-14 3번 | critical | 해설은 이중 바닥이 없으면 덕트가 필요하다는 근거를 댔지만 키 C는 이중 바닥 자체다. 기술 노트에 따르면 전동 댐퍼도 반드시 필요하며 기존 설치 여부는 모른다. | 질문을 “Which air-distribution feature is needed if Mr. Eriksson's building keeps its existing floor?”로 좁히고 C를 “Ducting” / “공기 분배 덕트”로 교체한다. |
 | m-p7-43-15 4번 | high | ‘이동비를 포함한 총액’만으로는 선택 장비를 제외하는지 모호하다. 채팅은 모니터 후드 네 개 견적도 요청하고 구매 여부는 확정하지 않았다. | 질문을 “How much will the Production suite and the travel fees for its three scheduled visits cost?”로 바꿔 $1,720의 범위를 명확히 한다. |
+| 44회 Part 1 | medium | 6장 모두 단순 회색 3D 렌더다. 특히 색 견본과 회색 벽, 완충재와 상자, 카메라와 음향 장비의 세부가 구분되기 어렵다. | 소품 색상과 표면, 손의 접촉 위치가 명확한 실사 6장으로 교체한다. |
+| m-p1-44-01 | high | 인물은 한 손을 벽 옆의 직사각형 색 견본에 대고 있고, 사진에 창과 사다리가 있다. 대체텍스트의 두 손·부채처럼 펼침·탁자·말린 도면은 보이지 않는다. | “남자가 벽에 나란히 댄 색 견본을 한 손으로 비교하고 있다. 왼쪽에 창이 있고 오른쪽에 사다리가 세워져 있다.”로 수정한다. |
+| m-p1-44-02 | critical | 완충재처럼 보이는 판이 상자 위에 얹혀 있지만 상자 옆면을 감싸거나 롤에서 당기는 동작이 보이지 않는다. 해설은 칼이 없다고 하는데 작업대에 칼처럼 보이는 물체도 있다. | 완충재가 한 손에 잡혀 상자 옆면을 둘러싸는 실사 사진으로 교체하고 칼과 빗자루는 배치하지 않는다. |
+| m-p1-44-03 | high | 카메라는 삼각대에 있고 오른쪽 인물은 헤드폰을 쓴 채 바닥형 스탠드 옆에 서 있다. 대체텍스트와 해설의 어깨 카메라·들고 있는 붐대·케이블 릴·접이식 의자는 보이지 않는다. | 실제 장면에 맞춰 “한 사람이 삼각대에 설치된 카메라를 조작하고, 다른 사람이 헤드폰을 쓰고 마이크 스탠드 옆에 서 있다.”로 대체텍스트와 해설을 고친다. |
+| m-p1-44-04 | high | 사진에서 남자는 소파가 아닌 의자에 앉아 헤드셋을 쓴 상태이고 여자는 한쪽 손을 헤드셋에 댄다. 대체텍스트와 해설이 묘사한 거실 소파, 두 손, 탁자와 리모컨은 보이지 않는다. | C를 “A woman is adjusting the headset of a seated man.” / “여자가 앉아 있는 남자의 헤드셋을 조정하고 있다.”로 고치고 해설은 여자의 손이 헤드셋에 닿아 있는 점을 근거로 쓴다. |
+| m-p1-44-05 | high | 카메라와 패널이 기둥 주변에 있지만, 교차로와 켜진 신호등·도로·기둥을 따라 내려가는 케이블은 보이지 않는다. 해설은 신호등이 다른 팔에 남아 있다고 한다. | “카메라와 태양광 패널이 높은 기둥의 상부에 고정되어 있다. 사진에 설치 작업을 하는 사람은 보이지 않는다.”로 대체텍스트와 해설을 고친다. |
+| m-p1-44-06 | high | 큰 화면은 벽에 직접 고정된 것이 아니라 카운터 쪽 중앙 기둥에 달려 있고, 오른쪽 소품은 겹친 빈 쟁반으로 확인되지 않는다. | “기둥형 받침대의 가로 화면이 카운터 위쪽에 있다. 카운터에는 소형 프린터와 여러 작은 물건이 놓여 있다.”로 대체텍스트를 고치고 해설에 벽 고정을 근거로 들지 않는다. |
+| m-p2-44-11 | high | 부서 예산 소진만으로는 프린터가 코드를 요구하는 이유가 명확하지 않다. 해설은 두 사실 사이의 설명을 생략했다. | B를 “It needs a department code to charge for the print job.” / “인쇄 비용을 청구할 부서 코드가 필요해서요.”로 바꾼다. |
+| m-p2-44-16 | high | 해설은 A가 질문의 type을 비튼 함정이라고 하지만 질문에 type은 나오지 않는다. | “(A)는 직접 타이핑했다는 말이라 키보드를 교체했는지 답하지 않아요.”로 고친다. |
+| m-p2-44-24 | high | “The desktop is by the window”의 desktop은 창가에 둔 데스크톱 컴퓨터인데, 한국어 ‘바탕화면은 창가 쪽에 있어요’는 운영체제 화면을 창가에 둔다는 뜻이 된다. | A를 “데스크톱 컴퓨터는 창가에 있어요.”로 고치고 해설은 desktop의 두 뜻을 설명한다. |
+| m-p2-44-25 | high | archive에 압축한다는 조건은 없다. 한국어 B에 저장 공간을 줄이는 별도의 동작이 추가되었다. | “작년 파일은 별도 보관소로 옮기는 게 좋겠어요.”로 수정한다. |
+| m-p3-44-01 3번 | critical | 배너는 이번 주 빌드에 들어가고 양식 수정은 금요일까지 준비된다고 한다. 질문은 ‘금요일까지’이므로 그 전에 끝나는 배너 수정도 정답으로 읽힌다. | 질문을 “Which fix does the man specifically expect to finish by Friday?” / “남자가 금요일을 완료 목표로 제시한 수정 사항은 무엇인가?”로 바꾼다. |
+| m-p3-44-02 3번 | high | 수정된 발주서가 화면 C인데 해설은 B라고 안내한다. | “수정된 발주서가 필요하다고 했으므로 (C)이다.”로 수정한다. |
+| m-p3-44-04 1번 | high | 해설은 재단 오차가 제목 위치와 부제 굵기를 모두 바꿨다고 하나 대본에서 재단은 제목이 상단에 가까워진 이유로만 제시된다. | “제목이 상단에 너무 가깝고 부제가 승인본보다 옅게 보이는 표지 시안을 수정하는 대화다.”로 고친다. |
+| m-p3-44-04 3번 | high | 수정 방법을 제안한 M2가 조판 담당자라는 직무를 대본에서 확인할 수 없다. | 질문을 “What does the second man suggest changing?” / “두 번째 남자는 무엇을 바꾸자고 하는가?”로 수정한다. |
+| m-p3-44-09 2번 | high | 인증서가 다른 서명 방식을 쓸 수 있다는 가능성만 제시됐는데 질문과 해설은 이를 확정 원인으로 설명한다. | “What is the likely cause of the sign-in error?” / “로그인 오류의 가장 가능성 높은 원인은 무엇인가?”로 바꾸고 해설에도 ‘가능성이 있다’를 쓴다. |
+| m-p3-44-10 3번 | medium | 영어 질문의 화자는 여자지만 오답 A가 “his reading”이라고 해서 화자 정보만으로 오답이 드러난다. | A를 “Slow down her reading.”으로 수정한다. |
+| m-p3-44-11 2번 | high | 표는 용지 평량 gsm을 제시하는데 한국어는 낱장의 무게 ‘그램’으로 번역했다. | 대사와 해설의 “80그램”, “100그램”, “120그램”을 “80g/㎡”, “100g/㎡”, “120g/㎡”로 바꾼다. |
+| m-p3-44-12 2번 | high | 여자는 편집 소프트웨어를 함께 시험하겠다고 해서 사내 담당자 또는 영상 편집자로도 읽힌다. 해설은 남자가 예산을 승인했다고 하지만 승인한 주체는 재무팀이다. | 여자의 대사에 “I can send your company a sales quote for the trial unit.”를 넣고 해설은 “여자는 시험 기기 견적을 보낼 수 있다고 한다. 재무팀이 예산을 승인했고 남자가 주문한다.”로 고친다. |
+| m-p3-44-13 1번 | critical | 조건과 가격은 Prime 85를 가리키지만, 35mm 렌즈의 단점을 확인한 직후 여자가 “Let's reserve that one”이라고 해서 바로 앞의 Prime 35를 예약하는 것으로도 읽힌다. | “Let's reserve the 85-millimeter lens for Friday and Saturday.” / “85mm 렌즈를 금요일과 토요일로 예약해요.”로 바꾼다. |
+| m-p3-44-13 2번 | high | 여자는 사진작가의 요청을 전달하고 렌즈를 대여하지만 영상 제작을 한다는 단서가 없다. 해설의 촬영은 인물 사진에도 해당한다. | 질문을 “What is the woman arranging?” / “여자는 무엇을 준비하고 있는가?”로 바꾸고 B를 “Equipment for a portrait session.” / “인물 촬영에 쓸 장비”로 수정한다. |
+| m-p4-44-01 2번 | high | 해설의 ‘두 시간을 쓸 수 없게 됐다’는 광고 두 편의 편성 슬롯을 두 시간으로 오해하게 한다. | “스포츠 프로그램이 연장되어 목요일 저녁 광고 슬롯 네 개 중 두 개를 쓸 수 없게 되었다.”로 고친다. |
+| m-p4-44-05 3번 | high | 원문은 한 장면을 음악이 있는 버전과 없는 버전으로 본다고 하나 번역과 해설은 서로 다른 장면처럼 들린다. | “마지막으로 상영실에서 같은 장면을 음악을 넣은 버전과 음악을 뺀 버전으로 보실 거예요.”로 바꾼다. |
+| m-p4-44-07 2번 | high | 문항은 실습 전체를 물으나 대본은 먼저 키보드만 쓰고 이후 스크린 리더도 켜는 두 단계다. | “What will the listeners use at the start of the exercise?” / “청자들은 실습의 첫 단계에서 무엇을 사용하는가?”로 바꾼다. |
+| m-p4-44-09 1번 | high | 대본은 가장 저렴한 플랫폼이 40분 한도라고 하지만 최저가 Loopline은 무제한이며, 40분으로 제한하는 Vantage Meet는 두 번째로 저렴하다. | “The cheapest option shows only six participants, and Vantage Meet limits calls to forty minutes.”로 고치고 한국어 대본도 두 사유를 나눠 명시한다. |
+| m-p5-44-03 | critical | 5월 12일 오전에 개최한다는 on뿐 아니라 그때까지 개최한다는 마감 의미의 by도 문장에 들어갈 수 있다. | D의 by를 under로 교체하고 “일정의 특정 날짜를 나타내므로 on을 쓴다.”로 해설한다. |
+| m-p5-44-04 | critical | 매일 자정에 백업을 만들었다는 과거 습관을 표현하면 created도 문법적으로 맞다. 현재를 강제하는 시점이 없다. | “The current system now automatically ------- a backup at midnight every night.”로 바꾸고 D의 created를 “have created”로 교체한다. |
+| m-p5-44-11 | critical | 폭우에도 불구하고 예정대로 진행했다는 Despite와, 폭우가 내리는 동안 예정대로 진행했다는 During 모두 성립한다. | C의 During을 “When”으로 교체하고 뒤에 명사구가 오므로 C가 맞지 않는다고 설명한다. |
+| m-p5-44-13 | critical | 두 부서가 상충하는 설명을 할 수도 있고, 기밀 설명을 제출할 수도 있다. 상반된 내용을 밝혀 주는 문맥이 없다. | “The two departments gave ------- accounts of what caused the outage: one blamed hardware, and the other blamed a software update.”로 고친다. |
+| m-p5-44-15 | high | 청구서도 모로 씨 앞으로 갔고 소포도 모로 씨에게 갔으므로 but의 대조가 성립하지 않는다. 번역도 addressed를 ‘발송되었다’로 바꿨다. | “The package was intended for Ms. Dahlia Moreau, and the courier delivered it to ------- in person.” / “소포는 달리아 모로 씨 앞으로 온 것이었고 배달원이 그녀에게 직접 건넸다.”로 수정한다. |
+| m-p5-44-18 | critical | 요청을 나타내는 that절에서 be issued 외에 직설법 형태도 쓰인다. 해설은 원형만 가능하다고 단정한다. | B를 “be issuing”, C를 “were issuing”으로 교체하고 A는 청구서를 발행하는 것이 아니라 발행되는 문맥에 맞는 수동태라고 해설한다. |
+| m-p5-44-24 | critical | closes는 현재 습관, closed는 과거 습관을 나타내며 문장에 시점을 가를 단서가 없다. | “Under the current schedule, the office ------- at six o'clock every evening.”으로 수정하고 D를 “have closed”로 바꾼다. |
+| m-p5-44-27 | critical | 다른 주어가 오는 would rather 뒤에 과거형 postponed가 적합하지만, 동사원형 postpone을 쓰는 영어도 가능하다. | B를 “postponing”으로 교체하고 해설은 “다른 주어 the team에 대한 현재·미래 선호를 나타내는 형태로 postponed가 맞다.”로 수정한다. |
+| m-p5-44-29 | critical | 주민 우려를 대수롭지 않게 다룬 dismissive of와 우려를 서술한 descriptive of가 모두 문법과 문맥에 맞는다. | 끝에 “, calling them too minor to investigate.”를 붙여 주민 우려를 가볍게 본다는 단서를 준다. |
+| m-p5-44-30 | critical | 소프트웨어의 일반 동작을 설명하면 even if와 even though 모두 가능하다. 후자는 연결이 실제로 끊어진 상황에서도 실행이 유지된다는 뜻이다. | A의 even though를 “even during”으로 교체해 뒤의 완전한 절과 맞지 않게 한다. |
+| m-p6-44-03 4번 | medium | 영국식 철자라는 직전 문장만 보면 B도 자연스러운 부연이며 C는 별도 텍스트 파일 배송으로 주제를 돌린다. | 빈칸을 “We would also like a separate file with the caption text...” 바로 뒤로 옮기고 그 뒤에 영국식 철자 문장을 배치한다. |
+| m-p6-44-04 2번 | critical | 하역 구역을 비운 뒤 남쪽 차고에 주차하라는 A와 화물을 홀까지 옮기는 동선 안내 B 모두 같은 안내 문단에 자연스럽다. | 빈칸 뒤에 “On that route, carts are available at the desk, and the freight lift takes exhibitors to the upper hall.”을 넣어 바로 앞에 나온 동선을 가리키게 한다. |
+| m-p7-44-02 2번 | medium | 가변 화면에서 durable의 줄 번호가 고정되지 않는다. 06 세트 3번 reinstate는 편지 인사말을 문단으로 세는지에 따라 문단 번호도 달라지며, 09 세트 3번 refurbishes도 지정 줄이 고정되지 않는다. | 세 문항에서 줄 번호를 삭제한다. reinstate는 “In the sentence about the furniture, the word ‘reinstate’ is closest in meaning to”로 위치를 특정한다. |
+| m-p7-44-06 1번 | high | 사용 장소는 동쪽 회의실과 복도인데 보험 문장은 ‘두 개의 방’에 적용된다고 해 복도가 포함되는지 불명확하다. | “The certificate will name your building and cover both filming areas, the east meeting room and the corridor.”로 수정한다. |
+| m-p7-44-08 4번 | high | 1시 12분의 button은 랜딩 페이지에서 전체 시연을 여는 버튼이다. 해설은 1시 13분의 다른 화자가 제안한 짧은 영상 끝 안내 화면과 섞었다. | B를 “Viewers can open the full demonstration using a button on the landing page.” / “시청자는 랜딩 페이지의 버튼으로 전체 시연을 열 수 있다.”로 고친다. |
+| m-p7-44-09 4번 | critical | 한국어 지문에서 [3]·[4]와 해당 문맥이 모두 누락되어 키 [3]을 선택할 수 없다. | 셋째 문단 맨 앞에 “직원은 수거 전에 데이터를 지울 필요가 없습니다. [3] 분류가 늦어지지 않도록 충전기와 케이스만 제거해 주십시오. [4] 한 곳에 기기를 모으려는 부서에는 수거 상자를 미리 드릴 수 있습니다. 각 상자는 밀봉하고 회사 이름을 표시합니다. 자산 태그별 기기 요약 보고서를 영업일 기준 5일 안에 보내 드립니다.”를 복구한다. |
+| m-p7-44-10 2번 | high | 영어의 “without repairing”은 수리하지 않고라는 뜻이며, 한국어는 문맥에 맞게 ‘다시 페어링하지 않고’라고 했다. | 영어를 “without having to pair them again”으로 바꾼다. |
+| m-p7-44-10 4번 | critical | 해설은 이어패드 문장 직후를 [1]이라고 하지만 [1]은 앞 문단의 기차 엔진 소음 설명 뒤에 있다. 실제 이어패드 문장 뒤에는 삽입 표시가 없다. | 영어와 한국어에서 [1]을 이어패드와 마이크를 설명한 문장 직후로 옮겨 A가 해설과 일치하게 한다. |
+| m-p7-44-11 4번 | critical | 학생 20명이 동시에 각자 기기를 쓴다는 전제가 없고, 태블릿의 무선 접속이 끊겨도 오프라인 드로잉이 불가능한지는 설명하지 않는다. | 이메일에 “The workshop uses an online drawing tool, and all 20 students need a compatible device at the same time.”를 추가하고 번역한다. |
+| m-p7-44-12 2번 | high | 균열 화면을 정액 교체하는 조건은 기기의 다른 부분이 정상일 때다. 질문과 정답 B에서 조건을 빼 일반 규칙처럼 보인다. | 질문을 “What is done with a cracked screen on an otherwise sound device?” / “다른 부분이 정상인 기기의 화면에 균열이 있으면 어떻게 하는가?”로 고친다. |
+| m-p7-44-13 3번 | high | 후기는 큰 파일을 직접 내려받은 뒤 내보내기 도구가 그 파일을 포함했다고 하나 공지는 도구가 10MB 이하만 복사한다고 한다. | 후기 문장을 “About 600 large drawing files had to be downloaded separately because the export tool could not include them.”로 수정한다. |
+| m-p7-44-13 4번 | high | 클리닉은 6월 이후 이전을 선호한다. 날짜에 연도가 없어 3월 1일 이전팀 요청 및 3월 31일 내보내기 마감이 그 6월보다 앞인지 뒤인지 불명확하다. | 공지의 두 마감과 이메일의 2월·6월에 같은 연도를 넣고, “You can request copying before 1 March even if staff training continues into June.”처럼 선호 일정과 복사 가능 범위를 답할 수 있도록 명시한다. |
+| m-p7-44-14 2번 | critical | Institution 전용 혜택인 C 외에 모든 요금제가 제공하는 프로젝트 무제한 B 역시 Institution에 포함된다. 해설도 B가 모든 요금제에 포함된다고 인정한다. | 질문을 “What does the Institution plan offer that the other plans do not?” / “기관 요금제만 제공하는 것은 무엇인가?”로 바꾼다. |
+| m-p7-44-14 5번 | high | 신청서 제출일은 새 절차 시행일 9월 1일 이전이다. 주문일이 없어서 이번 신청에 새 승인 절차를 적용할지 단정하기 어렵고, 연 정확히 $500도 두 구간에서 빠졌다. | 요청서에 “The purchase order will be placed on September 5.”를 추가하고 메모의 “above that amount”를 “$500 or more”로 바꾼다. |
+| m-p7-44-15 3번 | critical | 일괄 요청은 100레코드 한도다. 한 상품의 가격과 재고를 한 레코드로 묶을 수 있다는 규칙이 없어 400건 또는 각각을 포함한 800건, 즉 총 40,400건과 40,800건이 모두 가능하다. | “A single product record can contain both price and stock.” / “상품 레코드 하나에 가격과 재고를 함께 넣을 수 있다.”를 문서에 추가한다. |
+| m-p7-44-15 4번 | critical | 문서는 분당 600건 외에 10초간 최대 1,200건을 허용한다. 순간 허용량이 언제 얼마나 자주 적용되는지 제시되지 않아 최단 시간을 200분으로 확정할 수 없다. | 질문을 “How many minutes would 120,000 requests take at a constant rate of 600 per minute, with no bursts?”로 바꾸고 200분으로 해설한다. |
