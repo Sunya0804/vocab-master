@@ -694,7 +694,7 @@
         "choices": [
           "The guide is free.",
           "A poster would be easier to read.",
-          "The staff lounge has new lights."
+          "The guide was written by a pharmacist."
         ],
         "answer": 1,
         "ko": {
@@ -702,14 +702,14 @@
           "choices": [
             "안내문은 무료예요.",
             "포스터가 읽기 더 편할 거예요.",
-            "직원 휴게실에 새 조명이 달렸어요."
+            "안내문은 약사가 작성했어요."
           ]
         },
         "trap": [
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(B) “A poster would be easier to read”라 팸플릿보다 읽기 쉬운 포스터를 택합니다. (A)는 안내문 비용, (C)는 직원 휴게실 조명에 관한 말입니다. 두 보기 모두 인쇄 형식을 정하는 데 도움이 되지 않습니다. pamphlet은 ‘안내 소책자’입니다.",
+        "explain": "(B) “A poster would be easier to read”라 팸플릿보다 읽기 쉬운 포스터를 택합니다. (A)는 안내문 비용, (C)는 작성자를 말합니다. 두 응답 모두 포스터와 소책자 중 한 형식을 고르지 않습니다. pamphlet은 ‘안내 소책자’입니다.",
         "test": 30,
         "id": "m-p2-30-18",
         "choiceOrder": [
@@ -725,7 +725,7 @@
         "choices": [
           "A weekday works better for our team.",
           "The workshop is three hours.",
-          "The bus stop is across from the library."
+          "Yes, I prefer mornings."
         ],
         "answer": 0,
         "ko": {
@@ -733,14 +733,14 @@
           "choices": [
             "우리 팀에는 평일이 더 좋아요.",
             "워크숍은 세 시간짜리예요.",
-            "버스 정류장은 도서관 맞은편에 있어요."
+            "네, 저는 아침을 선호해요."
           ]
         },
         "trap": [
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(A) “A weekday works better for our team”에서 주말보다 평일에 연수를 여는 게 낫다고 답합니다. (B)는 수업 길이, (C)는 버스 정류장의 위치로 워크숍 요일과 무관합니다. works better는 ‘일정에 더 잘 맞다’입니다.",
+        "explain": "(A) “A weekday works better for our team”에서 주말보다 평일에 연수를 여는 게 낫다고 답합니다. (B)는 수업 길이, (C)는 하루 중 아침을 선호한다는 말입니다. works better는 ‘일정에 더 잘 맞다’입니다.",
         "test": 30,
         "id": "m-p2-30-19",
         "choiceOrder": [
@@ -754,7 +754,7 @@
         "difficulty": 1,
         "q": "Could you email the lab results to the referring doctor?",
         "choices": [
-          "The garage door was painted last week.",
+          "The results are in the folder.",
           "The email system is new.",
           "Sure, I'll send them right away."
         ],
@@ -762,7 +762,7 @@
         "ko": {
           "q": "검사 결과를 의뢰한 의사에게 이메일로 보내 주시겠어요?",
           "choices": [
-            "지난주에 차고 문을 칠했어요.",
+            "결과는 폴더에 있어요.",
             "이메일 시스템은 새것이에요.",
             "네, 바로 보낼게요."
           ]
@@ -771,7 +771,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "(C) “Sure, I'll send them right away”는 검사를 의뢰한 의사에게 결과를 바로 이메일로 보내겠다는 뜻입니다. (A)는 차고 문 도색이고, (B)는 이메일 시스템이 새로 도입됐다는 말입니다. 둘 다 결과를 보내겠다는 응답은 아닙니다. referring doctor는 ‘검사를 의뢰한 의사’입니다.",
+        "explain": "(C) “Sure, I'll send them right away”는 검사를 의뢰한 의사에게 결과를 바로 이메일로 보내겠다는 뜻입니다. (A)는 자료 위치이고, (B)는 이메일 장비가 새것이라는 말입니다. referring doctor는 ‘검사를 의뢰한 의사’입니다.",
         "test": 30,
         "id": "m-p2-30-20",
         "choiceOrder": [
@@ -787,7 +787,7 @@
         "choices": [
           "The inventory was large.",
           "I'll do it after lunch.",
-          "They replaced the clock in the lobby."
+          "Yes, we ordered supplies."
         ],
         "answer": 1,
         "ko": {
@@ -795,14 +795,14 @@
           "choices": [
             "재고가 많았어요.",
             "점심 먹고 확인할게요.",
-            "로비 시계를 바꿨어요."
+            "네, 비품을 주문했어요."
           ]
         },
         "trap": [
           "related-word",
           "repeat-word"
         ],
-        "explain": "(B) “I'll do it after lunch”는 비품실 재고 확인을 맡아서 점심 뒤에 하겠다는 답입니다. (A)는 재고 규모, (C)는 로비 시계 교체로 비품실 재고 확인과 관계없습니다. check inventory는 ‘재고를 확인하다’입니다.",
+        "explain": "(B) “I'll do it after lunch”는 비품실 재고 확인을 맡아서 점심 뒤에 하겠다는 답입니다. (A)는 재고 규모, (C)는 비품을 주문했다는 사실이라 남은 수량을 확인하는 부탁과 다릅니다. check inventory는 ‘재고를 확인하다’입니다.",
         "test": 30,
         "id": "m-p2-30-21"
       },
@@ -843,7 +843,7 @@
         "q": "The new interns don't know how to use the phone system.",
         "choices": [
           "The interns start Monday.",
-          "The building has a brick exterior.",
+          "The reception phone is black.",
           "I'll run a short training session."
         ],
         "answer": 2,
@@ -851,7 +851,7 @@
           "q": "새 인턴들은 전화 시스템 사용법을 몰라요.",
           "choices": [
             "인턴들은 월요일에 시작해요.",
-            "그 건물의 외벽은 벽돌로 되어 있어요.",
+            "접수대 전화기는 검은색이에요.",
             "제가 짧게 교육을 진행할게요."
           ]
         },
@@ -859,7 +859,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "(C) “I'll run a short training session”은 전화 시스템을 모르는 인턴에게 간단한 교육을 하겠다는 조치입니다. (A)는 근무 시작일이고 (B)는 건물 외벽을 묘사한 말입니다. run a training session은 ‘교육을 진행하다’입니다.",
+        "explain": "(C) “I'll run a short training session”은 전화 시스템을 모르는 인턴에게 간단한 교육을 하겠다는 조치입니다. (A)는 근무 시작일이고 (B)는 접수대 전화기의 색을 말합니다. run a training session은 ‘교육을 진행하다’입니다.",
         "test": 30,
         "id": "m-p2-30-23",
         "choiceOrder": [
@@ -875,7 +875,7 @@
         "choices": [
           "The journal is monthly.",
           "Let's try a different publication.",
-          "The vending machine is on the first floor."
+          "The manuscript includes two charts."
         ],
         "answer": 1,
         "ko": {
@@ -883,14 +883,14 @@
           "choices": [
             "그 저널은 월간이에요.",
             "다른 학술지에 내 보죠.",
-            "자판기는 1층에 있어요."
+            "원고에는 도표가 두 개 들어 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “Let's try a different publication”은 원고를 거절당한 뒤 다른 학술지에 내자는 제안입니다. (A)는 발행 주기, (C)는 자판기 위치에 관한 말입니다. 두 답 모두 원고 반려에 반응하지 않습니다. reject a manuscript는 ‘원고를 거절하다’입니다.",
+        "explain": "(B) “Let's try a different publication”은 원고를 거절당한 뒤 다른 학술지에 내자는 제안입니다. (A)는 발행 주기, (C)는 원고에 포함된 도표 수로, 반려 이유나 그에 대한 조치를 알려 주지 않습니다. reject a manuscript는 ‘원고를 거절하다’입니다.",
         "test": 30,
         "id": "m-p2-30-24",
         "choiceOrder": [
@@ -906,7 +906,7 @@
         "choices": [
           "Patients can reach us by email.",
           "The pharmacy is on the corner.",
-          "The cafeteria has new chairs."
+          "Yes, it's been a long day."
         ],
         "answer": 0,
         "ko": {
@@ -914,14 +914,14 @@
           "choices": [
             "환자들은 이메일로 연락할 수 있어요.",
             "약국은 모퉁이에 있어요.",
-            "구내식당에 새 의자가 들어왔어요."
+            "네, 긴 하루였어요."
           ]
         },
         "trap": [
           "related-word",
           "repeat-word"
         ],
-        "explain": "(A) “Patients can reach us by email”은 전화 장애 중 환자가 이메일로 연락할 수 있다는 대안입니다. (B)는 약국 위치, (C)는 구내식당의 새 의자에 관한 말로 전화 장애와 무관합니다. be down은 여기서 ‘통신이 작동하지 않다’입니다.",
+        "explain": "(A) “Patients can reach us by email”은 전화 장애 중 환자가 이메일로 연락할 수 있다는 대안입니다. (B)는 약국 위치, (C)는 하루가 길었다는 감상입니다. be down은 여기서 ‘통신이 작동하지 않다’입니다.",
         "test": 30,
         "id": "m-p2-30-25",
         "choiceOrder": [
