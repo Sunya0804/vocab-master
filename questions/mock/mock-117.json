@@ -587,7 +587,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "피아 씨가 접수대에 있을 수 있도록 점심시간을 바꿨어요.",
+            "피아 씨가 접수대에 있으려고 자신의 점심시간을 옮겼어요.",
             "검사관들은 보통 정오까지 마쳐요.",
             "검사 일정을 인쇄했어요."
           ],
@@ -775,7 +775,7 @@
           ],
           "q": "가방에 여분의 핀이 있는지 확인해 주실래요?"
         },
-        "explain": "예비 핀이 있는지 상자를 봐 달라는 요청에 (C)는 “Of course, I'll open it now”라며 바로 열어서 보겠다고 한다. (A)는 검사원이 방문한 결과이고, (B)는 상자의 보증 상태라 안에 핀이 있는지 확인해 줄 약속이 아니다. of course는 여기서 ‘물론이죠’라는 수락이다.",
+        "explain": "예비 핀이 있는지 케이스를 봐 달라는 요청에 (C)는 “Of course, I'll open it now”라며 바로 열어서 보겠다고 한다. (A)는 검사원이 방문한 결과이고, (B)는 케이스의 보증 상태라 안에 핀이 있는지 확인해 줄 약속이 아니다. of course는 여기서 ‘물론이죠’라는 수락이다.",
         "trap": [
           "repeat-word",
           "related-word"
@@ -891,7 +891,7 @@
                 "대기실 의자 부품",
                 "접수 창구 비품",
                 "교체용 문 손잡이",
-                "작업화 두 켤레"
+                "작업화 여러 켤레"
               ],
               "q": "어떤 물품이 두 개씩 포장돼 왔는가?"
             },
@@ -1241,7 +1241,7 @@
             "q": "What will the woman use to investigate?",
             "choices": [
               "A copy of the shipping charges",
-              "A photograph taken when the carrier received the parcel",
+              "A photograph the carrier sent upon receiving the parcel",
               "A list of drivers' addresses",
               "A replacement strip of tape"
             ],
@@ -1249,7 +1249,7 @@
             "ko": {
               "choices": [
                 "운송료 목록 사본",
-                "운송업체가 소포를 인수했을 때 찍은 사진",
+                "운송업체가 소포를 인수했을 때 보낸 사진",
                 "운전기사들의 주소 목록",
                 "교체 테이프 한 줄"
               ],
@@ -1510,7 +1510,7 @@
         "scriptKo": [
           "매장의 전기 요금을 확인 중이에요. 전체 계량기와 기계실 계량기 양쪽에 사용량이 나오지만 어느 수치가 임대료에 포함되는지 모르겠어요.",
           "계약에는 고객 구역의 조명과 난방이 포함돼요. 기계실 장비를 쓰는 업체에는 따로 청구하므로 그 방에는 별도의 계정이 있어요.",
-          "그래서 다른 명의로 적혀 있었군요. 이전 임차인 건줄 알았어요.",
+          "그래서 다른 명의로 적혀 있었군요. 이전 임차인 것인 줄 알았어요.",
           "명의는 현재 사용 업체인 퀘르빈 워크숍이에요. 그 업체 계정 폴더에 서명된 요율표가 있어요.",
           "요율표와 금액을 대조하고 다르면 전화할게요.",
           "좋아요. 원본 청구서는 제 서류함에 넣어 주세요."
@@ -3220,7 +3220,7 @@
                 "내일 접수 직원 명단",
                 "계산대에서 받은 영수증",
                 "출구에서 지급하는 겉옷",
-                "강사가 보낸 안내문의 종이 사본"
+                "강사가 보내 준 확인서를 인쇄한 것"
               ],
               "q": "견습 직원은 무엇을 가져가야 하는가?"
             },
@@ -3261,11 +3261,11 @@
           },
           {
             "s": "M",
-            "t": "That was true of three vendors. The remaining vendor also removed a handling fee, so it cut its total by more dollars than any of the others."
+            "t": "That was true of three vendors. The fourth removed an incorrect handling fee instead, so it cut its total by more dollars than any of the others."
           },
           {
             "s": "M",
-            "t": "I want to send a short thank-you note to that vendor's billing clerk for spotting the second issue."
+            "t": "I want to send a short thank-you note to that vendor's billing clerk for spotting the incorrect fee."
           },
           {
             "s": "M",
@@ -3278,8 +3278,8 @@
         ],
         "scriptKo": [
           "예산 회의를 마치기 전에 송장을 정정한 공급업체 네 곳의 금액을 봐 주십시오. 처음에는 모두 보관함 비용을 두 번 넣은 줄 알았습니다.",
-          "세 업체는 그랬습니다. 나머지 한 업체는 취급 수수료도 뺐으므로 총액을 다른 업체보다 더 많이 줄였습니다.",
-          "두 번째 문제까지 발견한 그 공급업체의 청구 담당자에게 간단한 감사 메모를 보내고 싶습니다.",
+          "세 업체는 그랬습니다. 네 번째 업체는 대신 잘못 청구한 취급 수수료를 빼서 총액을 다른 업체보다 더 많이 줄였습니다.",
+          "잘못된 수수료를 발견한 그 공급업체의 청구 담당자에게 간단한 감사 메모를 보내고 싶습니다.",
           "문서 보관실에 네 업체의 기존 송장과 수정본을 모두 종이 사본으로 보관하라고 해 주세요.",
           "오늘 오후 공유 드라이브에서 예산을 업데이트해 모두 새 총액을 볼 수 있게 하겠습니다."
         ],
@@ -3508,7 +3508,7 @@
         ],
         "answer": 3,
         "ko": "영업 보조 직원 두 명은 자신의 주문을 이중 집계하지 않도록 스스로 입력한 내역 대신 서로의 내역을 검토하기로 했다.",
-        "explain": "“each other's entries”를 검토하기로 했으므로 대신하지 않기로 한 것은 두 사람 자신의 입력 내역이다. (D) their own이 맞다. (A) their는 명사가 필요하고, (B)는 주격, (C)는 여성 한 명만 가리킨다. entry는 ‘입력 항목’이다.",
+        "explain": "‘each other's entries’를 검토하기로 했으므로 instead of 뒤에는 검토 대상에서 제외한 각자의 입력 내역이 와야 한다. (D) their own이 맞다. (A) their는 명사가 필요하고, (B)는 주격, (C)는 여성 한 명만 가리킨다. entry는 ‘입력 항목’이다.",
         "id": "m-p5-117-08",
         "test": 117
       },
@@ -4107,7 +4107,7 @@
             "ko": {
               "choices": [
                 "다만",
-                "단",
+                "…라는 조건으로",
                 "따라서",
                 "그 이유는"
               ]
@@ -4737,7 +4737,7 @@
             "type": "inference",
             "q": "What benefit has been observed since the change?",
             "choices": [
-              "People spend less time waiting near the entrance.",
+              "The line near the entrance is shorter.",
               "Customers can go upstairs without using the stairway.",
               "Employees are able to use larger umbrellas.",
               "Morning demonstrations have become less frequent."
@@ -4745,14 +4745,14 @@
             "answer": 0,
             "ko": {
               "choices": [
-                "사람들이 입구 근처에서 기다리는 시간이 짧아졌다.",
+                "입구 근처의 대기 줄이 짧아졌다.",
                 "고객이 계단을 이용하지 않고 위층으로 갈 수 있다.",
                 "직원들이 더 큰 우산을 쓸 수 있다.",
                 "오전 시연 횟수가 줄었다."
               ],
               "q": "변경 뒤 어떤 이점이 관찰됐는가?"
             },
-            "explain": "“queues by the entrance have become much shorter”라 (A)의 대기 시간이 줄었다. (B) 위층 동선이 달라지거나 (C) 더 큰 우산을 쓰는 혜택은 아니다. (D) 아침 시연 빈도도 바꾸지 않았다. queue는 ‘기다리는 줄’이다."
+            "explain": "“queues by the entrance have become much shorter”이므로 (A)처럼 입구 쪽 줄이 짧아졌다. (B) 위층 동선이 달라지거나 (C) 더 큰 우산을 쓰는 혜택은 아니다. (D) 아침 시연 빈도도 바꾸지 않았다. queue는 ‘기다리는 줄’이다."
           }
         ],
         "id": "m-p7-117-05",
@@ -5071,7 +5071,7 @@
                 "[3]",
                 "[4]"
               ],
-              "q": "“비품 창구는 직원이 퇴근할 때 통과 기록을 남기는 출입문 옆에 있다.”가 들어갈 위치로 가장 알맞은 곳은 어디인가?"
+              "q": "“비품 창구는 직원이 퇴근 시각을 기록하는 출입문 옆에 있다.”가 들어갈 위치로 가장 알맞은 곳은 어디인가?"
             },
             "explain": "(C) [3]은 “Leave signed checklists at the supply window” 바로 뒤여서 창구 위치를 자연스럽게 보충한다. (A) [1]은 집계 오류, (B) [2]는 롤 집계 중이다. (D) [4]는 “last column”과 “That is where”를 끊는다. clock out은 ‘퇴근 시간을 기록하다’다."
           }
@@ -5143,7 +5143,7 @@
               "오전 10시 5분, 로사 페린: 아침 회차는 제가 맡을 수 있어요. 지난주 전시장에 서랍 하나를 설치했으니 조절 방법을 보여 드릴 수 있어요.",
               "오전 10시 6분, 파벨 퀀: 안내 책자에는 회사에서 서로 다른 세 가지 마감을 고른 이유를 초청 연사가 이야기한다고 돼 있어요. 그 부분도 맡을 수 있나요?",
               "오전 10시 8분, 로사 페린: 마감 옵션에 대한 연사의 자료는 없어요. 표면 견본을 여러 세트 갖고 있으면 참석자가 직접 비교해 볼 수 있어요.",
-              "오전 10시 9분, 파벨 퀀: 견본 네 세트가 잠긴 캐비닛에 있어요. 열쇠를 가져와 문을 열기 전에 테이블에 견본을 두겠습니다.",
+              "오전 10시 9분, 파벨 퀀: 견본 네 세트가 잠긴 캐비닛에 있어요. 열쇠로 캐비닛을 열고, 관람객을 들이기 전에 테이블에 견본을 두겠습니다.",
               "오전 10시 10분, 로사 페린: 첫 집단이 설치법을 물으면 제가 답할 수 있어요. 영업팀에서 마감 관련 질문을 서면으로 받아 연사에게 전달해 주실 수 있나요?",
               "오전 10시 11분, 퀸 펠러드: 후반 일정은 그대로 둡시다. 오늘 오후 연사가 도착하면 자리나 견본을 옮길 필요는 없어요.",
               "오전 10시 12분, 로사 페린: 알겠습니다. 첫 참석자 집단에는 서랍을 실제로 조절하는 법을 보여 주고 소그룹으로 나뉘어 마감을 비교하게 할게요.",
@@ -5451,24 +5451,24 @@
           },
           {
             "type": "detail",
-            "q": "What does Mr. Parral want to know?",
+            "q": "When does Mr. Parral ask to be notified?",
             "choices": [
-              "What day the previous training was held",
-              "How long the host preparation takes",
-              "Which entrance the repair workers prefer",
-              "When the work areas have been reserved"
+              "After the next training session has ended",
+              "After the hosts complete their preparation",
+              "After the employees choose an entrance",
+              "After the work-area reservations are confirmed"
             ],
             "answer": 3,
             "ko": {
               "choices": [
-                "이전 교육이 열렸던 날",
-                "담당자 준비 과정에 드는 시간",
-                "수리 작업자들이 선호하는 출입구",
-                "작업대 예약이 확정되는 때"
+                "다음 교육이 끝난 뒤",
+                "담당자가 준비 과정을 마친 뒤",
+                "직원들이 이용할 출입구를 고른 뒤",
+                "작업대 예약이 확정된 뒤"
               ],
-              "q": "파랄 씨는 무엇을 알고 싶어 하는가?"
+              "q": "파랄 씨는 언제 알려 달라고 하는가?"
             },
-            "explain": "“Let me know when the bench bookings are final”이라 (D) 작업대 예약의 확정을 알려 달라는 요청이다. (A) 이전 교육일, (B) 담당자 준비 기간, (C) 직원이 선호하는 입구를 묻지 않는다. final은 여기서 ‘확정된’이다."
+            "explain": "‘Let me know when the bench bookings are final’은 (D) 작업대 예약이 확정되면 알려 달라는 뜻이다. (A)의 다음 교육은 예약 후 진행하고, (B)의 준비 과정은 일부 담당자가 이미 마쳤다. (C)의 출입구는 파랄 씨가 일정표에서 안내할 내용이다. ‘final’은 여기서 확정됐다는 뜻이다."
           },
           {
             "type": "detail",
@@ -6363,7 +6363,7 @@
             ],
             "body": [
               "Photographers and sales teams use our storage room for demonstration items that cannot be kept by an open loading door. We keep the room at an even temperature throughout the year, and every shelf sits above the floor. Staff do not carry items to the shelves on a customer's behalf. Visitors may bring their own trolley or borrow an empty one from reception. A floor plan on the wall shows the trolley route. If you need to leave a case open while measuring the contents, use the table in the center of the room so the route remains clear.",
-              "The standard monthly price includes two visits that begin after five in the afternoon. Further visits at that time are charged separately, even if the same person comes twice on one day. A visit that begins before five is covered by the standard price. Each visit should be entered using the month in which it begins.",
+              "The standard monthly price includes the first two visits that begin after five in the afternoon. Further visits at that time are charged separately, even if the same person comes twice on one day. A visit that begins before five is covered by the standard price. Each visit should be entered using the month in which it begins.",
               "To reserve a shelf, bring the dimensions of your largest item. If you later need a second shelf, we cannot promise that it will be beside the first one."
             ]
           },
@@ -6431,7 +6431,7 @@
             ],
             "body": [
               "사진작가와 영업팀은 열린 하역 문 근처에 둘 수 없는 시연 물품을 저희 보관실에 맡깁니다. 연중 일정한 실내 온도를 유지하며 모든 선반은 바닥에서 떨어져 있습니다. 직원이 고객 대신 선반으로 물품을 옮겨 드리지는 않습니다. 방문객은 직접 운반 카트를 가져오거나 접수에서 빈 카트를 빌릴 수 있습니다. 벽의 도면에 카트 이동 경로가 표시돼 있습니다. 내용물 치수를 재느라 가방을 열어 둘 때는 통로를 막지 않게 방 가운데의 탁자를 쓰십시오.",
-              "기본 월 요금에는 오후 다섯 시가 지나 시작하는 방문 두 건이 포함됩니다. 같은 사람이 하루에 두 번 오더라도 그 시간대에 두 건을 넘게 방문하면 추가 건에는 별도 요금이 붙습니다. 다섯 시 전에 시작하는 방문은 기본 요금에 포함됩니다. 방문은 시작한 달의 기록에 입력합니다.",
+              "기본 월 요금에는 오후 다섯 시가 지나 시작하는 방문 중 처음 두 건이 포함됩니다. 같은 사람이 하루에 두 번 오더라도 그 시간대에 두 건을 넘게 방문하면 추가 건에는 별도 요금이 붙습니다. 다섯 시 전에 시작하는 방문은 기본 요금에 포함됩니다. 방문은 시작한 달의 기록에 입력합니다.",
               "선반을 예약하려면 가장 큰 물품의 치수를 가져오세요. 나중에 두 번째 선반을 원할 경우 처음 선반 바로 옆 자리를 마련해 드릴 수 있는지는 보장하지 않습니다."
             ]
           },
@@ -6555,7 +6555,7 @@
               ],
               "q": "어느 방문에 별도 요금이 붙는가?"
             },
-            "explain": "기본 월정액은 “two visits that begin after five”까지이고 네 팀이 한 계정을 쓴다. 표의 (D) R14는 세 번째 저녁 방문이다. (A) P16은 5시 전이고 (B) Q28과 (C) P21은 첫 두 저녁 방문이다. charged separately는 ‘별도로 청구되는’이다.",
+            "explain": "기본 월정액은 ‘the first two visits that begin after five’까지이고 네 팀이 한 계정을 쓴다. 표의 (D) R14는 세 번째 저녁 방문이다. (A) P16은 5시 전이고 (B) Q28과 (C) P21은 첫 두 저녁 방문이다. charged separately는 ‘별도로 청구되는’이다.",
             "crossRef": true
           },
           {
