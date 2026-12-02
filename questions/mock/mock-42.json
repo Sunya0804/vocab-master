@@ -10,12 +10,12 @@
         "photoType": "single",
         "place": "office",
         "image": "images/mock/m1-42-1-v2.webp",
-        "alt": "여자가 작업대 앞에서 한 손의 스타일러스를 태블릿에 대고 있다. 작업대 왼쪽에 납작한 물건 몇 개가 쌓여 있다.",
+        "alt": "여자가 작업대 뒤에 서서 태블릿에 스타일러스 끝을 대고 있다. 탁자 왼쪽에 납작한 물건이 쌓여 있다.",
         "choices": [
-          "She's drawing on a digital tablet with a stylus.",
+          "A woman is holding a stylus against a tablet.",
           "She's typing on a keyboard with both hands.",
           "She's printing a document from a computer.",
-          "She's framing a picture on the wall."
+          "She's hanging a framed picture on the wall."
         ],
         "answer": 0,
         "ko": {
@@ -24,14 +24,16 @@
             "여자가 두 손으로 키보드를 두드리고 있다.",
             "여자가 컴퓨터에서 문서를 출력하고 있다.",
             "여자가 벽에 걸 그림의 액자를 끼우고 있다."
-          ]
+          ],
+          "0": "여자가 스타일러스 끝을 태블릿에 대고 있다.",
+          "3": "여자가 액자에 넣은 그림을 벽에 걸고 있다."
         },
         "trap": [
           "action",
           "absent",
           "action"
         ],
-        "explain": "(A) ‘drawing on a digital tablet with a stylus’는 디지털 태블릿에 전용 펜으로 그리는 동작이다. 여자의 한 손에서 길고 가는 펜 끝이 평판 화면에 닿아 있다. (B)는 양손으로 키보드에 입력하지 않는다, (C)는 종이를 뽑는 프린터가 보이지 않는다, (D)는 벽의 액자를 다루고 있지 않다."
+        "explain": "(A) ‘holding a stylus against a tablet’은 스타일러스를 태블릿에 대고 있다는 뜻이다. 여자가 들고 있는 펜 끝이 태블릿 화면에 닿아 있다. (B) 탁자 위에 두드릴 키보드가 없고, (C) 인쇄하는 기기가 보이지 않으며, (D) 여자는 벽의 액자를 다루고 있지 않다."
       },
       {
         "id": "m-p1-42-02",
@@ -40,9 +42,9 @@
         "photoType": "single",
         "place": "home",
         "image": "images/mock/m1-42-2-v2.webp",
-        "alt": "여자가 작업대에 놓인 공유기 뒤쪽의 단자에 케이블을 대고 있다. 공유기 위에 안테나 두 개가 있다.",
+        "alt": "여자 앞 탁자에 안테나 두 개가 달린 공유기가 있다. 케이블 하나가 단자에 꽂혀 있고 여자의 손은 케이블 위에 있다.",
         "choices": [
-          "She's connecting a cable to a router.",
+          "A cable is plugged into the router in front of the woman.",
           "She's watching television on a sofa.",
           "She's opening a window in the room.",
           "She's plugging a lamp into a wall outlet."
@@ -54,14 +56,15 @@
             "여자가 소파에서 텔레비전을 보고 있다.",
             "여자가 방의 창문을 열고 있다.",
             "여자가 스탠드 조명을 벽 콘센트에 꽂고 있다."
-          ]
+          ],
+          "0": "여자 앞에 있는 공유기에 케이블이 꽂혀 있다."
         },
         "trap": [
           "association",
           "absent",
           "action"
         ],
-        "explain": "(A) ‘connecting a cable to a router’는 공유기에 케이블을 연결하는 동작이다. 안테나가 있는 장치의 포트 쪽에 케이블 끝이 닿아 있다. (B)는 여자는 소파에 앉아 있지 않다, (C)는 손이 닿는 것은 창문이 아닌 장치다, (D)는 케이블 끝이 벽 콘센트로 가지 않는다."
+        "explain": "(A) ‘a cable is plugged into the router’는 케이블이 공유기에 꽂혀 있다는 뜻이다. 안테나가 달린 장치의 단자에 검은 케이블 하나가 연결되어 있다. (B) 여자는 소파에 앉아 있지 않고, (C) 창문을 여는 모습이 없으며, (D) 케이블은 공유기에 연결되어 있다."
       },
       {
         "id": "m-p1-42-03",
@@ -70,10 +73,10 @@
         "photoType": "group",
         "place": "office",
         "image": "images/mock/m1-42-3-v2.webp",
-        "alt": "두 사람이 서로 다른 삼각대 옆에 서 있다. 왼쪽 삼각대에는 가로로 놓인 휴대전화, 오른쪽에는 둥근 조명이 달려 있다.",
+        "alt": "남자 쪽 삼각대에는 직사각형 장치가, 여자 쪽 삼각대에는 둥근 장치가 놓여 있다.",
         "choices": [
           "They're repairing a broken camera lens.",
-          "A phone and a light are mounted on separate stands.",
+          "A rectangular device and a round device are on separate stands.",
           "They're watching a video on a large screen.",
           "One of them is taking a picture of the other."
         ],
@@ -84,14 +87,15 @@
             "휴대전화와 조명이 각각의 받침대에 달려 있다.",
             "두 사람이 큰 화면으로 영상을 보고 있다.",
             "한 사람이 다른 사람의 사진을 찍고 있다."
-          ]
+          ],
+          "1": "직사각형 장치와 둥근 장치가 각각 다른 받침대에 놓여 있다."
         },
         "trap": [
           "association",
           "absent",
           "action"
         ],
-        "explain": "(B) ‘mounted on separate stands’는 각각의 받침대에 달려 있다는 뜻이다. 삼각대 하나에 전화기가 고정됐고 다른 삼각대에 조명이 달려 있다. (A)는 렌즈를 빼내 수리하는 모습이 없다, (C)는 함께 들여다보는 대형 화면이 없다, (D)는 전화기는 다른 사람 쪽이 아닌 앞쪽을 향한다."
+        "explain": "(B) ‘on separate stands’는 각각 다른 받침대에 있다는 뜻이다. 직사각형 장치와 둥근 장치가 삼각대 하나씩에 놓여 있다. (A) 렌즈를 분리하거나 수리하지 않고, (C) 둘이 보는 큰 화면이 없으며, (D) 직사각형 장치는 다른 사람 쪽을 향하지 않는다."
       },
       {
         "id": "m-p1-42-04",
@@ -100,12 +104,12 @@
         "photoType": "group",
         "place": "store",
         "image": "images/mock/m1-42-4-v2.webp",
-        "alt": "두 사람이 받침대 위 큰 텔레비전 양옆에서 화면 테두리에 손을 대고 있다.",
+        "alt": "큰 직사각형 화면이 기둥형 받침대 위에 있고 두 사람이 그 양옆에 서 있다.",
         "choices": [
           "Some customers are comparing two televisions.",
           "They're carrying a sofa through the aisle.",
           "A television is being repaired on a workbench.",
-          "Two people are holding the sides of a television on a stand."
+          "Two people are standing on either side of a screen on a stand."
         ],
         "answer": 3,
         "ko": {
@@ -114,14 +118,15 @@
             "두 사람이 소파를 통로로 나르고 있다.",
             "작업대에서 텔레비전이 수리되고 있다.",
             "두 사람이 받침대 위 텔레비전 양쪽을 잡고 있다."
-          ]
+          ],
+          "3": "두 사람이 받침대 위 화면의 양옆에 서 있다."
         },
         "trap": [
           "absent",
           "association",
           "being"
         ],
-        "explain": "(D) ‘holding the sides of a television’는 텔레비전 양쪽을 잡고 있다는 뜻이다. 큰 화면의 양쪽에 있는 두 사람의 한 손씩이 테두리에 닿아 있다. (A)는 화면은 한 대뿐이다, (B)는 두 사람의 손에 소파가 들려 있지 않다, (C)는 작업대에 공구를 놓고 수리하는 모습이 없다."
+        "explain": "(D) ‘on either side of a screen’은 화면 양옆에 있다는 뜻이다. 화면 가운데 밑에는 받침대가 있고 양옆에 한 사람씩 서 있다. (A) 화면이 한 대뿐이고, (B) 두 사람이 소파를 나르지 않으며, (C) 화면은 작업대가 아닌 받침대에 있고 수리하는 모습이 없다."
       },
       {
         "id": "m-p1-42-05",
@@ -130,11 +135,11 @@
         "photoType": "object",
         "place": "warehouse",
         "image": "images/mock/m1-42-5-v2.webp",
-        "alt": "바퀴 달린 카트의 세로 칸 몇 곳에 태블릿이 꽂혀 있고 가운데는 비어 있다. 카트 아래에 검은 연결선이 늘어져 있다.",
+        "alt": "바퀴 달린 카트의 세로 칸 몇 곳에 납작한 기기가 꽂혀 있고 가운데 칸은 비어 있다. 기기 아래로 연결선이 늘어져 있다.",
         "choices": [
           "All of the slots in the cart are full.",
           "A cart is being pushed down a hallway.",
-          "Several tablets are stored upright in a wheeled cart.",
+          "Several flat devices are stored upright in a wheeled cart.",
           "The cart has been folded and stored in a corner."
         ],
         "answer": 2,
@@ -144,14 +149,15 @@
             "카트 한 대가 복도로 밀려가고 있다.",
             "태블릿 여러 대가 바퀴 달린 카트에 세로로 꽂혀 있다.",
             "카트가 접힌 채 구석에 보관되어 있다."
-          ]
+          ],
+          "2": "납작한 기기 여러 대가 바퀴 달린 카트에 세로로 꽂혀 있다."
         },
         "trap": [
           "position",
           "being",
           "position"
         ],
-        "explain": "(C) ‘stored upright in a wheeled cart’는 바퀴 달린 카트에 세로로 꽂혀 있다는 뜻이다. 여러 태블릿이 칸에 세워졌고 아래쪽에 케이블이 보인다. (A)는 가운데에 빈 칸이 있다, (B)는 카트를 복도에서 미는 사람이 없다, (D)는 카트 기둥과 선반은 펼쳐져 세워져 있다."
+        "explain": "(C) ‘stored upright in a wheeled cart’는 바퀴 달린 카트에 세로로 보관되어 있다는 뜻이다. 검은 기기 여러 대가 칸 사이에 세워져 있고 아래쪽에 케이블이 보인다. (A) 가운데 칸이 비어 있고, (B) 카트를 복도에서 미는 사람이 없으며, (D) 카트의 기둥과 선반은 펼쳐져 있다."
       },
       {
         "id": "m-p1-42-06",
@@ -160,12 +166,12 @@
         "photoType": "object",
         "place": "restaurant",
         "image": "images/mock/m1-42-6-v2.webp",
-        "alt": "카운터에 놓인 기둥형 받침대에 가로 화면이 고정되어 있다. 카운터 왼쪽에 작은 단말기가 놓여 있다.",
+        "alt": "카운터 위 기둥형 받침대에 가로 화면이 고정되어 있다. 카운터 왼쪽에 작은 단말기가 놓여 있다.",
         "choices": [
           "A cook is preparing food in the kitchen.",
           "Some menus are being printed at the counter.",
           "The receipt roll has been placed on the floor.",
-          "A tablet has been mounted on a stand at a counter."
+          "A screen is mounted on a stand on the counter."
         ],
         "answer": 3,
         "ko": {
@@ -174,14 +180,15 @@
             "카운터에서 메뉴가 인쇄되고 있다.",
             "영수증 롤이 바닥에 놓여 있다.",
             "태블릿이 카운터의 받침대에 끼워져 있다."
-          ]
+          ],
+          "3": "카운터 위 받침대에 화면이 고정되어 있다."
         },
         "trap": [
           "absent",
           "being",
           "position"
         ],
-        "explain": "(D) ‘mounted on a stand’는 받침대에 고정되어 있다는 뜻이다. 가로형 태블릿이 카운터에서 올라온 기둥에 부착돼 있다. (A)는 음식을 조리하는 사람이 없다, (B)는 카운터에서 메뉴를 뽑는 기계가 작동하지 않는다, (C)는 바닥에 영수증 두루마리가 놓여 있지 않다."
+        "explain": "(D) ‘mounted on a stand’는 받침대에 고정되어 있다는 뜻이다. 직사각형 화면이 카운터 위의 기둥형 받침대에 고정되어 있다. (A) 음식을 조리하는 사람이 없고, (B) 메뉴가 인쇄되는 모습이 없으며, (C) 바닥에 영수증 두루마리가 보이지 않는다."
       }
     ],
     "2": [
@@ -909,7 +916,7 @@
         "difficulty": 2,
         "q": "Our phone bill doubled this month.",
         "choices": [
-          "The bill is due on Friday.",
+          "The meeting ends at noon.",
           "The phone is in the meeting room.",
           "Let's ask for an itemized statement."
         ],
@@ -917,7 +924,7 @@
         "ko": {
           "q": "이번 달 전화 요금이 두 배가 됐어요.",
           "choices": [
-            "청구서는 금요일이 마감이에요.",
+            "회의는 정오에 끝나요.",
             "전화기는 회의실에 있어요.",
             "항목별 명세서를 요청해 보죠."
           ]
@@ -926,7 +933,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“Let's ask for an itemized statement”는 요금이 왜 올랐는지 확인하도록 항목별 내역을 요청하는 (C)다. (A)는 이미 청구된 금액의 납기일이고, (B)는 전화기가 있는 장소다. itemized statement는 개별 청구 항목과 금액을 나눠 적은 명세서다.",
+        "explain": "“Let's ask for an itemized statement”는 요금이 왜 올랐는지 확인하도록 항목별 내역을 요청하는 (C)다. (A)는 전화 요금과 무관한 회의 종료 시각이고, (B)는 전화기가 있는 장소다. itemized statement는 개별 청구 항목과 금액을 나눠 적은 명세서다.",
         "test": 42,
         "id": "m-p2-42-25",
         "choiceOrder": [
@@ -949,7 +956,7 @@
           },
           {
             "s": "M",
-            "t": "German compounds are longer than English. The button has a fixed width in the current layout."
+            "t": "The German label uses two words where the English button just says 'Checkout.' The button has a fixed width in the current layout."
           },
           {
             "s": "W",
@@ -978,7 +985,7 @@
         ],
         "scriptKo": [
           "독일어 버전은 거의 준비됐는데, 결제 버튼이 이제 \"Zur Kasse\"로 표시되면서 상자 밖으로 넘쳐요.",
-          "독일어 복합어는 영어보다 길어요. 지금 화면에서는 버튼 너비가 고정되어 있거든요.",
+          "영어 버튼에는 'Checkout' 한 단어만 나오는데, 독일어는 두 단어를 써요. 지금 화면 구성에서 버튼 너비가 고정되어 있거든요.",
           "번역을 줄이는 대신 글자에 맞춰 버튼이 늘어나게 할 수 있을까요?",
           "그렇게 할 수는 있지만 옆에 있는 버튼 두 개가 다음 줄로 넘어갈 수 있어요.",
           "모바일에서는 괜찮아요. 데스크톱에는 공간이 충분하니까요.",
@@ -1092,7 +1099,7 @@
           "하나 씨, 인쇄소에서 수정된 페이지를 정오까지 받아야 해요. 12쪽 사진에 대한 메모를 봤어요?",
           "네, 인물 사진 두 장이 서로 바뀌었어요. 엔지니어 사진 밑에 있는 설명은 건축가 설명이에요.",
           "그러면 각 설명은 맞는데 그 위의 사진이 바뀐 거네요?",
-          "맞아요. 이미 파일 이름표를 다시 붙여서 편집팀에 보냈어요.",
+          "맞아요. 이미 파일 이름을 바로잡아 편집팀에 보냈어요.",
           "좋아요. 14쪽 단체 사진도 확인해 주세요. 전임 이사가 아직 거기 있다는 얘기가 있었어요.",
           "오늘 오전에 현재 이사 명단과 비교해 볼게요.",
           "고마워요. 이름을 잘못 인쇄하느니 한 페이지를 늦추는 편이 낫죠."
@@ -1134,8 +1141,8 @@
               "q": "여자는 이미 무엇을 했는가?",
               "choices": [
                 "인쇄소에 전화했다",
-                "사진 파일 이름표를 다시 붙였다",
-                "이사를 해임했다",
+                "사진 파일 이름을 바로잡았다",
+                "이사 한 명을 사진에서 뺐다",
                 "설명 문구를 다시 썼다"
               ]
             },
@@ -1536,7 +1543,7 @@
           },
           {
             "s": "M",
-            "t": "Yes, by a fixed number of seconds. But I'd check the last scene, because the recap was cut from there too."
+            "t": "Yes, by a fixed number of seconds. But I'd check the last scene, because another segment was cut before the last scene as well."
           },
           {
             "s": "W",
@@ -1556,7 +1563,7 @@
           "이반 씨, 그건 번역 스튜디오에서 받은 버전이에요. 최종 편집본으로 작업했나요?",
           "도입 요약이 더 길었던 예전 편집본에 맞춰서 시간을 잡았더라고요.",
           "그러면 첫 장면부터 파일 전체가 어긋난 거네요. 편집 도구로 한꺼번에 옮길 수 있나요?",
-          "네, 정해진 초만큼 한 번에 옮길 수 있어요. 다만 마지막 장면도 요약이 잘려 나갔으니 확인해 보세요.",
+          "네, 일정한 초만큼 한꺼번에 옮길 수 있어요. 다만 마지막 장면 앞에서도 다른 부분을 잘라 냈으니 그 장면은 따로 확인해 보세요.",
           "첫 장면과 마지막 장면을 비교하고, 필요하면 중간도 조정할게요.",
           "목요일까지 끝내 주세요. 에피소드는 금요일 아침에 공개돼요.",
           "수정한 파일을 내일 저녁에 보내 드릴게요."
@@ -2112,7 +2119,7 @@
           },
           {
             "s": "M",
-            "t": "A plan with five terabytes and twenty-five users would fit both."
+            "t": "A plan with five terabytes and room for twenty-five users would meet those needs, and it costs less than your budget allows."
           },
           {
             "s": "W",
@@ -2135,7 +2142,7 @@
           "이제 디자인 파일이 4테라바이트 정도라서 공유 드라이브가 거의 꽉 찼어요.",
           "팀 요금제는 1TB라 지금 있는 파일도 다 담을 수 없어요.",
           "계정이 필요한 사람도 스무 명이고, 재무팀 한도는 월 150달러예요.",
-          "5테라바이트에 25명까지 되는 요금제라면 두 조건을 모두 충족해요.",
+          "5테라바이트에 25명까지 쓸 수 있는 요금제가 그 조건에 맞고 예산보다도 저렴해요.",
           "지금 쓰는 자동 백업도 포함되나요?",
           "네, 스타터 요금제를 빼고 모든 요금제에 백업이 포함돼요.",
           "그럼 이달 말에 스튜디오를 그 요금제로 옮겨요.",
@@ -2637,7 +2644,7 @@
               "Pay the installation fee",
               "Move the routers",
               "Test the new line",
-              "Confirm the appointment time"
+              "Reply about the installation appointment"
             ],
             "answer": 3,
             "ko": {
@@ -2646,7 +2653,7 @@
                 "설치비를 지불한다",
                 "라우터를 옮긴다",
                 "새 회선을 시험한다",
-                "방문 시간을 확인해 준다"
+                "설치 방문 일정에 대해 답한다"
               ]
             },
             "explain": "“or suggest another morning this week”라고 덧붙이는 것으로 보아 오늘 원하는 방문 시각을 회신하는 (D)다. (A) 납부를 요구하지 않고, (B) 라우터 두 대는 견적에 포함된다. (C) 새 회선은 설치한 다음에 시험한다. suit는 시간이나 조건이 상대방에게 맞다라는 뜻이다."
@@ -3109,8 +3116,8 @@
           }
         ],
         "scriptKo": [
-          "데스크톱에서 멋져 보이는 웹사이트가 휴대전화에서는 무너지기 마련입니다. 방문자의 대부분이 휴대전화를 쓰니까요.",
-          "넥사라 웹 스튜디오는 일반적인 모바일 연결에서 모든 페이지가 2초 안에 열리도록 사이트를 다시 만듭니다.",
+          "데스크톱에서 멋져 보이는 웹사이트도 휴대전화에서는 화면 배치가 깨질 수 있습니다. 방문자의 대부분은 휴대전화를 씁니다.",
+          "넥사라 웹 스튜디오는 일반적인 모바일 연결에서 모든 페이지가 2초 미만에 열리도록 사이트를 다시 만듭니다.",
           "고객들은 기존 디자인을 그냥 바꾸는 건지 자주 물으십니다. 저희는 이미 잘 작동하는 것은 그대로 둡니다.",
           "로고와 사진, 제품 설명은 그대로 유지하고, 그 아래 구조만 바꿉니다.",
           "정액 요금은 1,500달러부터이고, 첫 시안은 영업일 기준 열흘 안에 도착합니다.",
@@ -3879,12 +3886,12 @@
         "choices": [
           "application",
           "apply",
-          "applicant",
+          "applicants",
           "applies"
         ],
         "answer": 0,
         "ko": "디자인 과정의 지원 마감일은 3월 15일이다.",
-        "explain": "(A) 명사 deadline 앞에서 '지원'이라는 뜻을 만드는 application이 맞다. (B) apply는 지원하다는 동사원형이다 / (C) applicant는 지원하는 사람을 뜻한다 / (D) applies는 3인칭 단수 동사로 여기서 마감일을 수식하지 못한다. application deadline은 지원서를 제출할 수 있는 마지막 날짜다."
+        "explain": "(A) 명사 deadline 앞에서 '지원'이라는 뜻을 만드는 application이 맞다. (B) apply는 지원하다는 동사원형이다 / (C) applicants는 지원자들이라는 복수 명사여서 이 자리에서 지원 마감일을 나타내는 수식어가 되지 않는다 / (D) applies는 3인칭 단수 동사로 여기서 마감일을 수식하지 못한다. application deadline은 지원서를 제출할 수 있는 마지막 날짜다."
       },
       {
         "id": "m-p5-42-13",
@@ -4189,12 +4196,12 @@
         ],
         "paragraphs": [
           "Engineers will replace two cooling units in server hall B over the weekend of June 14 and 15. The hall will stay open, but the temperature will be kept slightly higher than usual. Customers with equipment in rows 12 to 20 should {1} their alert thresholds for temperature before that Friday.",
-          "The replacement units arrived in Rivermont on May 30 and are still stored on the loading dock. Our crew {2} the roof chillers last month, and the indoor work is scheduled for June 14 and 15.",
+          "The replacement units arrived in Rivermont on May 30 and are still stored on the loading dock. Our crew {2} the roof chillers in a single shift last month, and the indoor work is scheduled for June 14 and 15.",
           "The new units use a different refrigerant, so the pipework must be changed as well. Please test your monitoring before the weekend. {3}, send any questions to the facilities desk by June 10. {4}"
         ],
         "paragraphsKo": [
           "6월 14일과 15일 주말에 엔지니어들이 서버 홀 B의 냉각 장치 두 대를 교체합니다. 홀은 계속 운영되지만 온도는 평소보다 약간 높게 유지됩니다. 12번에서 20번 줄에 장비를 둔 고객은 그 금요일 전에 온도 경보 기준을 {1} 주십시오.",
-          "교체 장치는 5월 30일에 리버몬트에 도착했고 아직 하역장에 보관되어 있습니다. 저희 작업반은 지난달 옥상 냉각기를 {2}, 실내 작업은 6월 14일과 15일로 예정되어 있습니다.",
+          "교체 장치는 5월 30일에 리버몬트에 도착했고 아직 하역장에 보관되어 있습니다. 저희 작업반은 지난달 한 차례 근무 시간 안에 옥상 냉각기를 {2}. 실내 작업은 6월 14일과 15일로 예정되어 있습니다.",
           "새 장치는 다른 냉매를 사용하므로 배관도 함께 교체해야 합니다. 주말 전에 모니터링을 시험해 주십시오. {3} 6월 10일까지 시설 데스크로 문의를 보내 주십시오. {4}"
         ],
         "questions": [
@@ -4234,7 +4241,7 @@
                 "교체할 것이다"
               ]
             },
-            "explain": "“last month”라는 특정 과거 시점에 지붕 냉각기를 이미 교체했으므로 (B) replaced가 맞다. (A) have replaced는 끝난 지난달의 시점과 쓰기 어렵다. (C) were replacing은 교체가 진행 중이던 상황을 그리며, (D) will replace는 완료된 작업을 앞으로 할 일로 바꾼다. chiller는 건물이나 기기의 온도를 낮추는 냉각 장치다.",
+            "explain": "“in a single shift last month”라는 특정 과거 시점에 지붕 냉각기를 이미 교체했으므로 (B) replaced가 맞다. (A) have replaced는 끝난 지난달의 시점과 쓰기 어렵다. (C) were replacing은 교체가 진행 중인 배경을 나타내며, 한 교대 안에 완료된 작업을 설명하는 데 맞지 않고, (D) will replace는 완료된 작업을 앞으로 할 일로 바꾼다. chiller는 건물이나 기기의 온도를 낮추는 냉각 장치다.",
             "blank": 2,
             "answer": 1
           },
@@ -4403,12 +4410,12 @@
         ],
         "paragraphs": [
           "A carton that looks right on a flat drawing can still fail on the shelf. Orbitalis Studio builds three-dimensional models of your packaging from the same dielines your printer will use, so you can check how a box folds, opens, and stands. Our clients {1} costly reprints by catching problems at this stage rather than after production.",
-          "Send us a dieline file and the artwork for each panel, and we will return a model within four working days. We have built models for food, cosmetics, and hardware brands. Since 2019, our studio {2} more than 3,000 cartons for clients in twelve countries. {3} The model opens in a free viewer, and a short video shows the carton being folded.",
+          "Send us a dieline file and the artwork for each panel, and we will return a model within four working days. We have built models for food, cosmetics, and hardware brands. Since 2019, our studio {2} more than 3,000 cartons for clients in twelve countries. {3} Use that link to open the model in a free viewer. A short video shows the carton being folded.",
           "Changes are easy at this stage: a wider panel or a different closure can be tested before any plates are made. Rush service is available for an additional fee. {4}, send your files through our project form."
         ],
         "paragraphsKo": [
           "평면 도면에서 좋아 보이는 상자도 매장에서는 실패할 수 있습니다. 오비탈리스 스튜디오는 인쇄소가 실제로 사용할 전개도로 포장의 입체 모형을 만들어, 상자가 어떻게 접히고 열리고 서는지 확인할 수 있게 합니다. 저희 고객은 생산 후가 아니라 이 단계에서 문제를 찾아 값비싼 재인쇄를 {1}.",
-          "전개도 파일과 각 면의 인쇄 데이터를 보내 주시면 영업일 기준 나흘 안에 모형을 보내 드립니다. 저희는 식품·화장품·철물 브랜드의 모형을 만들어 왔습니다. 2019년 이후 저희 스튜디오는 열두 개국 고객을 위해 3,000개 이상의 상자를 {2}. {3} 모형은 무료 뷰어에서 열리며, 짧은 영상이 상자가 접히는 모습을 보여 줍니다.",
+          "전개도 파일과 각 면의 인쇄 데이터를 보내 주시면 영업일 기준 나흘 안에 모형을 보내 드립니다. 저희는 식품·화장품·철물 브랜드의 모형을 만들어 왔습니다. 2019년 이후 저희 스튜디오는 열두 개국 고객을 위해 3,000개 이상의 상자를 {2}. {3} 해당 링크로 무료 뷰어에서 모형을 열 수 있습니다. 짧은 영상으로 상자를 접는 모습을 볼 수 있습니다.",
           "이 단계에서는 변경이 쉽습니다. 더 넓은 면이나 다른 잠금 방식도 인쇄판을 만들기 전에 시험할 수 있습니다. 추가 요금을 내면 급행 서비스도 이용할 수 있습니다. {4} 프로젝트 양식으로 파일을 보내 주십시오."
         ],
         "questions": [
@@ -4468,7 +4475,7 @@
                 "모형이 준비되면 이메일로 링크를 받게 된다."
               ]
             },
-            "explain": "다음 문장 “The model opens in a free viewer”는 고객이 완성된 모형을 여는 방식이므로 먼저 링크를 이메일로 받는다는 (D)가 맞다. (A) 판 교체 비용, (B) 수정 횟수, (C) 고객 업종은 완성 모형에 접근하는 순서를 설명하지 않는다. viewer는 파일을 열어 결과를 확인하는 프로그램이다.",
+            "explain": "다음 문장 “Use that link to open the model”에서 that link의 대상을 그 앞에서 소개해야 하므로 링크를 이메일로 받는다는 (D)가 맞다. (A) 판 교체 비용, (B) 수정 횟수, (C) 고객 업종은 완성 모형에 접근하는 순서를 설명하지 않는다. viewer는 파일을 열어 결과를 확인하는 프로그램이다.",
             "blank": 3,
             "answer": 3
           },
@@ -4514,12 +4521,12 @@
         "paragraphs": [
           "We can move the twelve numbers used by your three clinics to the new account without changing what patients dial. The transfer is scheduled for the night of July 8, when call volume is lowest. Before then, please {1} us of any restrictions on access to the clinics.",
           "Your current provider has confirmed that it will release the numbers. Their engineers {2} the routing table twice since the request was approved, and the final check is planned for July 5.",
-          "We will send a test call to each clinic on the morning of July 9. If a line does not ring, our engineers can reroute it within an hour. Please keep the old handsets {3} until every line has been confirmed. Before the transfer, please also tell us which numbers must stay active on the old system for another month. {4}"
+          "We will send a test call to each clinic on the morning of July 9. If a line does not ring, our engineers can reroute it within an hour. Please keep the old handsets {3} until every line has been confirmed. Before the transfer, please also tell us if any numbers outside those twelve must stay active on the old system for another month. {4}"
         ],
         "paragraphsKo": [
           "세 진료소에서 사용하는 전화번호 12개를 환자가 누르는 번호를 바꾸지 않고 새 계정으로 옮길 수 있습니다. 통화량이 가장 적은 7월 8일 밤에 이전할 예정입니다. 그 전에 진료소 출입에 제한이 있으면 저희에게 {1} 주십시오.",
           "현재 통신사가 번호를 넘겨주기로 확인했습니다. 그쪽 엔지니어들은 요청이 승인된 뒤 라우팅 표를 두 차례 {2}, 최종 점검은 7월 5일로 예정되어 있습니다.",
-          "7월 9일 아침에 각 진료소에 시험 전화를 걸겠습니다. 전화벨이 울리지 않는 회선은 저희 기술자가 한 시간 안에 다른 경로로 연결할 수 있습니다. 모든 회선을 확인할 때까지 기존 수화기를 {3} 상태로 두십시오. 이전 전에 기존 시스템에서 한 달 더 유지해야 할 번호를 알려 주십시오. {4}"
+          "7월 9일 아침에 각 진료소에 시험 전화를 걸겠습니다. 전화벨이 울리지 않는 회선은 저희 기술자가 한 시간 안에 다른 경로로 연결할 수 있습니다. 모든 회선을 확인할 때까지 기존 수화기를 {3} 상태로 두십시오. 이전 전에 열두 개 외에 기존 시스템에서 한 달 더 유지해야 할 번호가 있는지 알려 주십시오. {4}"
         ],
         "questions": [
           {
@@ -4598,7 +4605,7 @@
                 "새 수화기는 두 가지 색상으로 출시됩니다."
               ]
             },
-            "explain": "“which numbers must stay active on the old system”을 알려 달라고 했으므로 이전 전날 최종 번호 목록을 함께 확인하는 (B)가 자연스럽다. (A) 청구서 발행일은 번호 선별과 다르며, (C) 전화기 사용 방식이나 (D) 색은 회선 목록 확인에 도움을 주지 않는다. stay active는 기존 회선이 계속 작동한다는 뜻이다.",
+            "explain": "“if any numbers outside those twelve must stay active on the old system”을 알려 달라고 했으므로 이전 전날 최종 번호 목록을 함께 확인하는 (B)가 자연스럽다. (A) 청구서 발행일은 번호 선별과 다르며, (C) 전화기 사용 방식이나 (D) 색은 회선 목록 확인에 도움을 주지 않는다. stay active는 기존 회선이 계속 작동한다는 뜻이다.",
             "blank": 4,
             "answer": 1
           }
@@ -4653,12 +4660,12 @@
           {
             "title": "3번 밴에 있는 공유기",
             "lines": [
-              "실버데일 진료소에 설치할 교체 공유기가 3번 밴에 있어요. 10시 약속 전에 설치할 수 있나요?",
-              "설치할 수는 있지만, 3번 밴에 있는 공유기는 쿼리 베이 작업 이후 설정을 지우지 않았어요. 아직 그 현장의 네트워크 설정이 남아 있어요.",
-              "금요일에 작업장에서 초기화했다고 생각했는데요.",
-              "관리자 비밀번호만 재설정하고 설정은 그대로 뒀어요. 깨끗한 장비가 필요하거나, 이걸 지우는 데 30분이 필요해요.",
-              "창고에 깨끗한 장비가 두 대 있어요. 9시 15분에 진료소에서 만나도록 부탁할게요.",
-              "좋아요. 그러면 진료소 직원들이 도착하기 전에 끝낼 수 있겠네요."
+              "오전 8시 5분, 파라 하다드: 실버데일 진료소에 설치할 교체 공유기가 3번 밴에 있어요. 10시 약속 전에 설치할 수 있나요?",
+              "오전 8시 7분, 에밀 드보르작: 설치할 수는 있지만, 3번 밴에 있는 공유기는 쿼리 베이 작업 이후 설정을 지우지 않았어요. 아직 그 현장의 네트워크 설정이 남아 있어요.",
+              "오전 8시 9분, 파라 하다드: 금요일에 작업장에서 초기화했다고 생각했는데요.",
+              "오전 8시 11분, 에밀 드보르작: 관리자 비밀번호만 재설정하고 설정은 그대로 뒀어요. 깨끗한 장비가 필요하거나, 이걸 지우는 데 30분이 필요해요.",
+              "오전 8시 13분, 파라 하다드: 창고에 깨끗한 장비가 두 대 있어요. 9시 15분에 진료소에서 만나도록 부탁할게요.",
+              "오전 8시 14분, 에밀 드보르작: 좋아요. 그러면 진료소 직원들이 도착하기 전에 끝낼 수 있겠네요."
             ]
           }
         ],
@@ -5399,18 +5406,18 @@
           {
             "title": "캠페인 이미지의 배지",
             "lines": [
-              "광고 플랫폼이 여름 캠페인 이미지를 거절했어요. 모서리 수상 배지가 공개하지 않은 고객 추천을 받은 것처럼 보인다고 하네요.",
-              "심사자의 관심은 우리가 수상했는지가 아니라, 보는 사람이 고객이 우리에게 평가를 준 것으로 생각할지 여부예요.",
-              "그 배지는 작년 디자인 공모전에서 받은 거예요. 우리가 수상한 게 사실이니 이미지는 정확해요.",
-              "정확하든 아니든 플랫폼 규정은 광고에서 그 배지가 어떻게 해석되는지를 봐요. 고객 평가처럼 보인다는 거죠.",
-              "같은 사진을 배지 없이 게시하고, 대신 수상 문구를 랜딩 페이지에 넣을 수 있어요.",
-              "수상 사실은 독립적인 심사위원단이 작품을 좋게 봤다는 걸 알려 주기 때문에 유용해요.",
-              "배지가 없어도 이미지가 여전히 신뢰감 있어 보일까요?",
-              "랜딩 페이지에서 수상 사실을 맥락과 함께 설명할 수 있어요. 복잡한 사진 위의 작은 표시보다 분명하죠.",
-              "수상 문구 옆에 심사위원단 이름을 넣어 출처가 분명해지게 할 수도 있어요.",
-              "오늘 오후에 수정 파일을 보낼게요. 캠페인은 월요일 시작이에요.",
-              "좋아요. 금요일 전에 플랫폼에 검토를 요청해서 다시 바꿀 시간을 확보해요. 도움말 페이지도 업데이트해야 해요.",
-              "캡션에도 공모전 이름을 추가할게요."
+              "오전 11시 2분, 시에나 코왈스키: 광고 플랫폼이 여름 캠페인 이미지를 거절했어요. 모서리 수상 배지가 공개하지 않은 고객 추천을 받은 것처럼 보인다고 하네요.",
+              "오전 11시 3분, 유키 와타나베: 심사자의 관심은 우리가 수상했는지가 아니라, 보는 사람이 고객이 우리에게 평가를 준 것으로 생각할지 여부예요.",
+              "오전 11시 4분, 라파엘 갈로: 그 배지는 작년 디자인 공모전에서 받은 거예요. 우리가 수상한 게 사실이니 이미지는 정확해요.",
+              "오전 11시 6분, 유키 와타나베: 정확하든 아니든 플랫폼 규정은 광고에서 그 배지가 어떻게 해석되는지를 봐요. 고객 평가처럼 보인다는 거죠.",
+              "오전 11시 8분, 시에나 코왈스키: 같은 사진을 배지 없이 게시하고, 대신 수상 문구를 랜딩 페이지에 넣을 수 있어요.",
+              "오전 11시 9분, 라파엘 갈로: 수상 사실은 독립적인 심사위원단이 작품을 좋게 봤다는 걸 알려 주기 때문에 유용해요.",
+              "오전 11시 10분, 라파엘 갈로: 배지가 없어도 이미지가 여전히 신뢰감 있어 보일까요?",
+              "오전 11시 12분, 유키 와타나베: 랜딩 페이지에서 수상 사실을 맥락과 함께 설명할 수 있어요. 복잡한 사진 위의 작은 표시보다 분명하죠.",
+              "오전 11시 13분, 시에나 코왈스키: 수상 문구 옆에 심사위원단 이름을 넣어 출처가 분명해지게 할 수도 있어요.",
+              "오전 11시 14분, 시에나 코왈스키: 오늘 오후에 수정 파일을 보낼게요. 캠페인은 월요일 시작이에요.",
+              "오전 11시 15분, 라파엘 갈로: 좋아요. 금요일 전에 플랫폼에 검토를 요청해서 다시 바꿀 시간을 확보해요. 도움말 페이지도 업데이트해야 해요.",
+              "오전 11시 16분, 시에나 코왈스키: 캡션에도 공모전 이름을 추가할게요."
             ]
           }
         ],
@@ -5509,7 +5516,7 @@
         "passages": [
           {
             "type": "article",
-            "title": "A paywall that waits for the second visit",
+            "title": "A paywall with three free articles a month",
             "heading": [
               "Media Business Report"
             ],
@@ -5522,7 +5529,7 @@
         ],
         "passagesKo": [
           {
-            "title": "두 번째 방문을 기다리는 유료 장벽",
+            "title": "한 달에 기사 세 편까지 무료로 읽을 수 있는 구독 방식",
             "heading": [
               "미디어 비즈니스 리포트"
             ],
@@ -5722,7 +5729,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"After that date, any integration still using the old version will fail.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Once those keys expire, any integration still using them will fail.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5731,7 +5738,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “그 날짜 이후에는 예전 버전을 사용하는 모든 연동이 작동하지 않을 것입니다.”",
+              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “그 키가 만료되면 키를 계속 쓰는 연동 시스템은 작동하지 않을 것입니다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5739,7 +5746,7 @@
                 "[4]"
               ]
             },
-            "explain": "“Keys created for version 1 will stop working on the retirement date” 뒤 [4]에 넣으면 that date가 기존 버전 종료일을 받아 (D)다. (A) [1]의 앞 문장은 개선된 오류 메시지이고, (B) [2]는 주문 묶음의 크기다. (C) [3]의 3월 1일에는 읽기 요청은 작동한다. integration fails는 연동을 통해 수행하던 요청이 실패한다는 뜻이다."
+            "explain": "“Keys created for version 1 will stop working on the retirement date” 뒤 [4]에 넣으면 those keys가 만료되는 1버전용 키를 받아 (D)다. (A) [1]의 앞 문장은 개선된 오류 메시지에 관한 내용이고, (B) [2]는 주문 묶음의 크기다. (C) [3]은 3월 1일 읽기 전용 전환이며 키 만료는 아직 언급되지 않았다. integration fails는 연동을 통해 수행하던 요청이 실패한다는 뜻이다."
           }
         ]
       },
@@ -5765,7 +5772,7 @@
           },
           {
             "type": "chat",
-            "title": "Staff chat",
+            "title": "Rivermont City Museum — Staff chat",
             "lines": [
               {
                 "time": "9:02 A.M.",
@@ -5825,7 +5832,7 @@
             ]
           },
           {
-            "title": "직원 채팅",
+            "title": "리버몬트 시립 박물관 직원 채팅",
             "lines": [
               "오전 9:02, 달리아 베리스트룀: 전시 파일이 벌써 8TB이고 편집은 아직 3주나 남았어.",
               "오전 9:04, 엘리아스 나카무라: 예전 타이틀 시퀀스는 로컬 백업에 있어. 앞으로는 삭제한 파일을 휴지통에 최소 45일간 보관할 수 있어야 해.",
@@ -6075,7 +6082,7 @@
               ]
             ],
             "body": [
-              "저희 모바일 앱은 주로 60세 이상 고객이 쓰며, 팀은 그분들이 송금 과정에서 어디에서 망설이는지 보고 싶어 합니다. 5월 30일 디자인 검토에서 올해 송금 화면을 다시 만들지 결정하므로 보고서는 그 회의 전에 도착해야 합니다. 접근성 전문가 두 명이 세션을 온라인으로 보고 싶어 합니다. 청구서는 지점이 아니라 디지털 뱅킹팀 앞으로 보내 주십시오."
+              "저희 모바일 앱은 주로 60세가 넘는 고객이 쓰며, 팀은 그분들이 송금 과정에서 어디에서 망설이는지 보고 싶어 합니다. 5월 30일 디자인 검토에서 올해 송금 화면을 다시 만들지 결정하므로 보고서는 그 회의 전에 도착해야 합니다. 접근성 전문가 두 명이 세션을 온라인으로 보고 싶어 합니다. 청구서는 지점이 아니라 디지털 뱅킹팀 앞으로 보내 주십시오."
             ]
           }
         ],
