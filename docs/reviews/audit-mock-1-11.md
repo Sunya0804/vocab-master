@@ -7,6 +7,7 @@
 | 3 | 200 | 2 | 9 | 2 |
 | 4 | 200 | 1 | 8 | 3 |
 | 5 | 200 | 2 | 9 | 3 |
+| 6 | 200 | 1 | 4 | 4 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -70,3 +71,12 @@
 | m-p7-5-07 2번 | high | 해설이 설비선을 `건물 전체 아래로` 보내지 않아도 된다고 한다. 지문은 수정안의 설비 경로가 더 짧고 유지보수 접근이 쉬워진다고만 밝힌다. | 해설을 `둘째 문단은 설비실을 인입 지점 근처에 두면 복도가 조금 길어지는 대신 설비선이 더 짧게 이어지고 유지보수할 때 접근도 쉬워진다고 설명한다.`로 고친다. |
 | m-p7-5-08 3번 | medium | B의 `them` 앞에 `Different buyers`가 있어 소량 묶음이 전문 구매자에게 적합하지 않다는 뜻으로도 읽힌다. 지문은 도매상이 소량 묶음을 다른 구매자에게 맡기고 대량에 집중할 수 있었다고 설명한다. | B를 `Specialist buyers could bid on smaller lots, letting wholesalers focus on larger ones.`로 바꾸고, 번역을 `전문 구매자가 소량 묶음에 입찰해 도매상은 대량 묶음에 집중할 수 있었다.`로 맞춘다. |
 | m-p7-5-10 1번 | high | 해설은 첫 문단이 빈 구간을 강수량 0으로 해석하지 말라고 명시했다고 한다. 실제로는 관측값이 도착하지 않았다고 정의할 뿐이다. | 해설을 `첫 문단은 빈 구간을 이용할 수 있는 관측값이 도착하지 않은 경우로 정의한다. 따라서 비가 오지 않았음을 확인한 값과는 다르다.`로 고친다. |
+| m-p3-6-07 3번 | high | 해설은 워크숍 후 회계 처리를 `마지막에` 말한다고 한다. 여섯째 발언에 나오며 이후 두 차례 발언은 보고서 배치에 관한 것이다. | 해설을 `여섯째 발언에서 워크숍을 마친 뒤 금액을 선수금에서 매출로 옮긴다고 한다.`로 바꾼다. |
+| m-p3-6-09 3번 | medium | 여자가 `One opportunity is listed twice`라고 해 동일 건임을 먼저 단정한다. 남자는 아직 동일 프로젝트인지 확인하라고 한다. | 여자의 발언을 `Two entries look like the same opportunity, but the customer names are slightly different. Should I remove one before calculating the outlook?`로, 번역을 `두 항목이 같은 영업 기회처럼 보이는데 고객명이 조금 달라요. 전망을 계산하기 전에 하나를 지울까요?`로 맞춘다. |
+| m-p4-6-01 3번 | medium | B의 `Assemble the delivery vehicle`은 수취인이 배송 서명 전에 차량을 조립한다는 뜻이어서 대본을 듣지 않고도 지울 수 있다. | B를 `Check the conductor's stand for damage`로, 번역을 `지휘자용 보면대에 손상이 없는지 확인한다`로 고친다. |
+| m-p5-6-02 | medium | 정답은 결제 수단인 `card`이고 오답 셋은 손잡이·선반·사다리다. 모두 주차 요금을 낼 수 없는 물건이라 문장 앞부분을 해석하지 않아도 답이 보인다. | 보기를 `card`, `coin`, `voucher`, `banknote`로 바꾸고 문장을 `The parking meter's cash slot was out of order, and it did not accept vouchers, so the driver tapped a ------- on the reader.`로 수정한다. 번역은 `주차 요금기의 현금 투입구가 고장 났고 바우처도 받지 않아 운전자는 단말기에 카드를 댔다.`로 맞춘다. |
+| m-p5-6-30 | critical | D `be`는 가정법 현재로 맞지만 영국 영어에서는 요구를 나타내는 that절에 직설법도 쓸 수 있어 B `was`를 일률적으로 오답 처리하기 어렵다. [영국 영어 코퍼스 연구](https://etheses.whiterose.ac.uk/id/eprint/32196/1/Giulio%20Bajona_PhD%20Thesis.pdf#page=19) | A와 B를 `are`, `were`로 교체한다. 해설은 `demanded의 요구를 나타내는 that절에 가정법 현재 be를 쓸 수 있다. 복수형 are와 were는 단수 주어 the robot's operating area와 맞지 않는다.`로 고친다. |
+| m-p7-6-02 1번 | high | 표에는 `Color guide`라고만 나와 있는데 영어 A의 `booklet`과 한국어 수량 `1권`은 책자 형태를 단정한다. | A를 `The color guide`(`색상표`)로, 한국어 표의 수량을 `1개`로 고친다. |
+| m-p7-6-10 4번 | medium | 삽입 문장의 `that inspection interval`에 앞서 명시된 구간이 없다. [3]을 골라도 어떤 구간인지 뒤 문장을 읽어야 알 수 있다. | 삽입 문장을 `The following booking rule applies when a team needs a scale before its returned unit is cleared.`로, 번역을 `반납한 저울이 사용 승인을 받기 전에 저울이 필요한 팀에는 다음 예약 규칙이 적용됩니다.`로 고친다. |
+| m-p7-6-11 3번 | high | 질문은 광고가 어느 호에 실릴지 확정적으로 묻는다. 이메일은 해당 호의 반면 광고 자리 예약을 요청하는 단계이며 아직 게재 확정은 없다. | 질문을 `Which issue is Ms. Delven asking to advertise in?`으로, 번역을 `델벤 씨가 광고를 게재해 달라고 요청한 호는 어느 것인가?`로 바꾼다. |
+| m-p7-6-14 4번 | high | 한국어 질문의 `돌발 정지가 가장 짧은`은 개별 정지 중 최단을 가리킬 수 있다. 영어와 해설은 기계별 비계획 정지 시간의 합계를 비교한다. | 한국어 질문을 `예정된 청소 시간을 제외한 비계획 정지 시간의 합계가 가장 적은 프레스에는 어떤 문제가 있었는가?`로 고친다. |
