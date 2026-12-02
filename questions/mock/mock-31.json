@@ -37,11 +37,11 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "office",
-        "alt": "여자가 카운터 위 여러 칸으로 나뉜 정리함의 가운데 칸에 작은 카드 키 한 장을 넣고 있다.",
+        "alt": "여자가 카운터 위 여러 칸으로 나뉜 정리함의 가운데 카드에 손을 뻗고 있다.",
         "choices": [
           "She's wiping the front desk with a cloth.",
           "She's handing a key to a guest.",
-          "She's sorting key cards into a box.",
+          "She's reaching for a card in a holder.",
           "The card slots are all filled."
         ],
         "answer": 2,
@@ -49,7 +49,7 @@
           "choices": [
             "여자가 천으로 프런트 데스크를 닦고 있다.",
             "여자가 손님에게 열쇠를 건네고 있다.",
-            "여자가 카드 키를 상자에 정리해 꽂고 있다.",
+            "여자가 카드 꽂이의 카드에 손을 뻗고 있다.",
             "카드 꽂이의 칸이 모두 채워져 있다."
           ]
         },
@@ -58,7 +58,7 @@
           "absent",
           "position"
         ],
-        "explain": "(C) 'sorting key cards into a box'는 카드 키를 칸이 있는 상자에 정리한다는 뜻이다. 여자의 손이 얇은 카드를 빈 칸 안으로 넣고 있다. (A)는 카운터를 닦는 천을 들고 있지 않다, (B)는 카드를 받아 가는 손님이 없다, (D)는 카드가 들어가지 않은 칸도 보인다.",
+        "explain": "(C) 'reaching for a card'는 카드를 향해 손을 뻗는다는 뜻이다. 여자의 손이 카운터 위 카드 꽂이의 가운데 카드에 닿아 있다. (A)는 카운터를 닦는 천을 들고 있지 않다, (B)는 카드를 받아 가는 손님이 없다, (D)는 카드가 들어가지 않은 칸도 보인다.",
         "id": "m-p1-31-02",
         "test": 31,
         "image": "images/mock/m1-31-2-v2.webp"
@@ -88,7 +88,7 @@
           "action",
           "position"
         ],
-        "explain": "(B) 'standing next to a machine'는 기계 옆에 서 있다는 뜻이다. 여자의 한쪽에 몸통과 조작부가 있는 세로형 장비가 있다. (A)는 여자의 손에 카드가 없다, (C)는 문에서 표를 꺼내는 동작이 없다, (D)는 열린 여행 가방이 바닥에 없다.",
+        "explain": "(B) 'standing next to a machine'는 기계 옆에 서 있다는 뜻이다. 여자의 한쪽에 몸통과 조작부가 있는 세로형 장비가 있다. (A)는 여자의 손에 카드가 없다, (C)는 배출구에서 표를 꺼내는 동작이 없다, (D)는 열린 여행 가방이 바닥에 없다.",
         "id": "m-p1-31-03",
         "test": 31,
         "image": "images/mock/m1-31-3-v2.webp"
@@ -1466,7 +1466,7 @@
           },
           {
             "type": "suggest",
-            "q": "What does the man ask for today?",
+            "q": "What payment will the group make today?",
             "choices": [
               "The full fare",
               "A passport copy",
@@ -1475,7 +1475,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "남자는 오늘 무엇을 요구하는가?",
+              "q": "단체는 오늘 어떤 대금을 지불하는가?",
               "choices": [
                 "전액 운임",
                 "여권 사본",
@@ -2472,7 +2472,7 @@
             "q": "Why is the Cellar rejected?",
             "choices": [
               "It is too small",
-              "It has no windows",
+              "It gets no daylight",
               "It is too expensive",
               "It is already reserved"
             ],
@@ -2481,7 +2481,7 @@
               "q": "셀러가 제외된 이유는 무엇인가?",
               "choices": [
                 "너무 좁다",
-                "창문이 없다",
+                "자연광이 들지 않는다",
                 "너무 비싸다",
                 "이미 예약되어 있다"
               ]
@@ -3004,7 +3004,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "카스텔란 씨가 \"정오에 빵이 다 떨어졌다\"고 말한 의도는 무엇인가?",
+              "q": "카스텔란 씨가 \"정오까지 빵이 다 떨어졌다\"고 말한 의도는 무엇인가?",
               "choices": [
                 "빵을 잘못 구웠다.",
                 "예상보다 수요가 많았다.",
@@ -3012,7 +3012,7 @@
                 "배송물이 잘못된 주소로 갔다."
               ]
             },
-            "explain": "(B) “visitors lined up … several vendors sold out within hours”라 손님이 몰려 정오 전에 빵이 동났다는 뜻입니다. (A) 제빵 품질, (C) 가게 개장 시각, (D) 배송지 오류가 원인이라고 하지 않습니다. run out of는 ‘~이 다 떨어지다’입니다."
+            "explain": "(B) “visitors lined up … several vendors sold out within hours”라 손님이 몰려 정오까지 빵이 동났다는 뜻입니다. (A) 제빵 품질, (C) 가게 개장 시각, (D) 배송지 오류가 원인이라고 하지 않습니다. run out of는 ‘~이 다 떨어지다’입니다."
           },
           {
             "type": "detail",
@@ -3367,7 +3367,7 @@
             "type": "next",
             "q": "What will the speaker do if the tables are ready by ten on Saturday?",
             "choices": [
-              "Deliver vases to the hotel",
+              "Collect the empty vases from the hotel",
               "Set up the centerpieces at ten",
               "Meet the client at noon",
               "Bring extra roses on Sunday"
@@ -3376,13 +3376,13 @@
             "ko": {
               "q": "토요일 10시까지 탁자가 준비되면 화자는 어떻게 할 것인가?",
               "choices": [
-                "호텔로 화병을 배달한다",
+                "호텔에서 빈 화병을 수거한다",
                 "10시에 센터피스를 세팅한다",
                 "정오에 고객을 만난다",
                 "일요일에 장미를 더 가져온다"
               ]
             },
-            "explain": "(B) “We need an hour to arrange everything”이라 탁자가 준비되면 두 사람이 10시에 와 꽃을 배치합니다. (A) 꽃병 배송만 하는 게 아니고, (C) 정오 약속 대신 10시에 오며 (D) 행사는 토요일입니다. arrange flowers는 ‘꽃을 배치하다’입니다."
+            "explain": "(B) “We need an hour to arrange everything”이라 탁자가 준비되면 두 사람이 10시에 와 꽃을 배치합니다. (A) 토요일 아침 방문은 빈 화병을 수거하러 가는 것이 아니고, (C) 정오 약속 대신 10시에 오며 (D) 행사는 토요일입니다. arrange flowers는 ‘꽃을 배치하다’입니다."
           }
         ]
       },
@@ -3754,11 +3754,11 @@
           "have wiped",
           "had wiped",
           "wipe",
-          "were wiping"
+          "will have wiped"
         ],
         "answer": 1,
         "ko": "점검관들이 도착했을 때, 주방 직원들은 식당의 모든 표면을 이미 닦아 둔 상태였다.",
-        "explain": "(B) 검사관이 도착한 과거보다 먼저 모든 표면을 닦았으므로 had wiped입니다. (A)는 현재까지의 완료, (C)는 현재 반복, (D)는 그때 닦는 중으로 작업이 끝났는지 드러나지 않습니다. wipe는 ‘표면을 닦다’입니다.",
+        "explain": "(B) 검사관이 도착한 과거보다 먼저 모든 표면을 닦았으므로 had wiped입니다. (A)는 현재까지의 완료, (C)는 현재 반복, (D)는 미래의 기준 시점까지 완료됨을 나타내므로 검사관이 도착한 과거와 맞지 않습니다. wipe는 ‘표면을 닦다’입니다.",
         "choiceOrder": [
           1,
           0,
@@ -4532,7 +4532,7 @@
         ],
         "paragraphsKo": [
           "10월 4일 호숫가 일정에 참가할 승객 스물여덟 명의 최종 명단을 보내 주셔서 감사합니다. 저희는 웨스트헤이븐 롯지에 2인실 열두 개와 종일 사용할 40인승 버스를 확보해 두었습니다. 나머지 네 명은 현지에 살아 숙소가 필요 없습니다. {1}, 롯지에서 9월 20일까지 저녁 식사 인원을 확정해 달라고 요청해 왔습니다.",
-          "승객 두 명이 차고지가 아니라 할로브룩에서 버스에 합류하겠다고 했습니다. 첫 정원 도착이 늦어지지 않는다면 기사가 오전 7시 40분에 그곳에서 이들을 {2} 수 있습니다. 버스 회사는 당일 추가 안내원 한 명의 {3}도 확정했습니다. 이 안내원은 버스에 타고 각 정류지에서 표를 처리합니다. {4}",
+          "승객 두 명이 차고지가 아니라 할로브룩에서 버스에 합류하겠다고 했습니다. 첫 정원 도착이 늦어지지 않는다면 기사가 오전 7시 40분에 그곳에서 이들을 {2} 수 있습니다. 버스 회사는 당일 추가 안내원 한 명의 {3}도 확인했습니다. 이 안내원은 버스에 타고 각 정류지에서 표를 처리합니다. {4}",
           "요금은 180달러이며, 귀사가 승인하는 경우에만 최종 청구서에 더하겠습니다."
         ],
         "questions": [
@@ -4579,20 +4579,20 @@
           {
             "type": "pos",
             "choices": [
-              "assign",
-              "assigned",
-              "assignable",
-              "assignment"
+              "avail",
+              "available",
+              "availably",
+              "availability"
             ],
             "ko": {
               "choices": [
-                "배정하다",
-                "배정된",
-                "배정할 수 있는",
-                "배정"
+                "도움이 되다",
+                "이용 가능한",
+                "이용 가능하게",
+                "이용 가능 여부"
               ]
             },
-            "explain": "(D) 추가 안내원의 배정을 확인했다는 뜻으로 the와 of 사이에 명사 assignment를 씁니다. (A)는 동사, (B)는 과거형·분사, (C)는 배정할 수 있다는 형용사입니다. extra guide는 ‘추가 안내원’입니다.",
+            "explain": "(D) 추가 안내원을 이용할 수 있는지 확인했다는 뜻으로 the와 of 사이에 명사 availability를 씁니다. (A) avail은 동사, (B) available은 형용사, (C) availably는 부사입니다. extra guide는 ‘추가 안내원’입니다.",
             "blank": 3,
             "answer": 3
           },
@@ -4630,14 +4630,14 @@
           "아이보리데일 시장 — 등불 축제 기간 배송 차량 출입"
         ],
         "paragraphs": [
-          "On October 18 and 19, the streets around Ivorydale Market will close for the annual Lantern Festival. Delivery vehicles may enter the market area only between 6 and 9 A.M., before the barriers are placed. The festival office will {1} a pass to each tenant's regular supplier.",
+          "On October 18 and 19, the streets around Ivorydale Market will close for the annual Lantern Festival. Delivery vehicles may enter the market area only between 6 and 9 A.M., when gate staff can lift the barriers for deliveries. The festival office will {1} a pass to each tenant's regular supplier.",
           "Drivers must enter from Bay Street and leave by the north gate; the south gate is reserved for pedestrians. {2} Gate staff will check each vehicle against the tenant delivery list before lifting the barrier.",
           "By the morning of October 18, the market office {3} every approved vehicle, so drivers will only need to show the sticker at the gate. Drivers without a sticker will be asked to {4} in the holding area by the Bay Street entrance until a member of staff confirms their booking."
         ],
         "paragraphsKo": [
-          "10월 18일과 19일에는 연례 등불 축제 때문에 아이보리데일 시장 주변 도로가 폐쇄됩니다. 배송 차량은 차단기가 설치되기 전인 오전 6시부터 9시 사이에만 시장 구역에 들어갈 수 있습니다. 축제 사무소가 입주사 단골 공급업체마다 출입증을 {1} 예정입니다.",
+          "10월 18일과 19일에는 연례 등불 축제 때문에 아이보리데일 시장 주변 도로가 폐쇄됩니다. 배송 차량은 검문 직원이 차단기를 올려 주는 오전 6시부터 9시 사이에만 시장 구역에 들어갈 수 있습니다. 축제 사무소가 입주사 단골 공급업체마다 출입증을 {1} 예정입니다.",
           "기사는 베이 스트리트로 들어와 북문으로 나가야 하며, 남문은 보행자 전용입니다. {2} 검문 직원은 차단기를 올리기 전에 각 차량을 입주사 배송 명단과 대조합니다.",
-          "10월 18일 아침이면 시장 사무소가 승인된 모든 차량을 {3} 예정이므로, 기사는 게이트에서 스티커만 보이면 됩니다. 스티커가 없는 기사는 직원이 예약을 확인할 때까지 베이 스트리트 입구 옆 대기 구역에서 지시를 따라야 합니다. 안내받을 행동: {4}."
+          "10월 18일 아침이면 시장 사무소가 승인된 모든 차량을 {3}. 따라서 기사는 게이트에서 스티커만 보이면 됩니다. 스티커가 없는 기사는 직원이 예약을 확인할 때까지 베이 스트리트 입구 옆 대기 구역에서 지시를 따라야 합니다. 안내받을 행동: {4}."
         ],
         "questions": [
           {
@@ -5253,7 +5253,7 @@
               ]
             ],
             "body": [
-              "Rates cover delivery within fifteen kilometers and collection on the next working day. A deposit of 25 percent is due when the order is signed, and the balance is charged after collection.",
+              "Rates cover delivery within fifteen kilometers and collection on the next working day. Deliveries beyond that distance incur a surcharge. A deposit of 25 percent is due when the order is signed, and the balance is charged after collection.",
               "Orders cancelled less than 72 hours before delivery are charged half the total. Technicians for the stage are billed separately at 30 dollars an hour, with a minimum of two hours.",
               "Prices are held for orders confirmed at least ten days before the event. Later orders can usually be filled from stock, but the rate may rise by ten percent."
             ]
@@ -5312,7 +5312,7 @@
               ]
             ],
             "body": [
-              "요율에는 15킬로미터 이내 배송과 다음 근무일 수거가 포함됩니다. 주문서에 서명할 때 25퍼센트의 예약금을 내고, 잔금은 수거 후에 청구됩니다.",
+              "요율에는 15킬로미터 이내 배송과 다음 근무일 수거가 포함됩니다. 해당 거리보다 먼 곳으로 배송할 경우 추가 요금이 붙습니다. 주문서에 서명할 때 25퍼센트의 예약금을 내고, 잔금은 수거 후에 청구됩니다.",
               "배송까지 72시간이 채 남지 않은 시점에 취소하면 총액의 절반이 청구됩니다. 무대 기사는 시간당 30달러로 별도 청구되며 최소 두 시간이 적용됩니다.",
               "행사 최소 열흘 전에 확정한 주문은 가격이 유지됩니다. 그보다 늦은 주문도 보유 재고로 대개 채울 수 있지만, 요율이 10퍼센트 오를 수 있습니다."
             ]
@@ -5380,7 +5380,7 @@
                 "고객이 직접 물품을 가져와야 한다."
               ]
             },
-            "explain": "(C) “Rates cover delivery within fifteen kilometers”에 20km는 포함되지 않으므로 배송료가 별도로 붙는다고 추론합니다. (A) 기술자 동행, (B) 이틀 소요, (D) 직접 수령은 거리 초과 조건으로 나오지 않습니다. cover는 ‘요금에 포함하다’입니다."
+            "explain": "(C) “Deliveries beyond that distance incur a surcharge”이므로 포함 거리인 15km를 넘는 20km 배송에는 추가 요금이 붙습니다. (A) 기술자 동행, (B) 이틀 소요, (D) 직접 수령은 거리 초과 조건으로 나오지 않습니다. cover는 ‘요금에 포함하다’입니다."
           }
         ]
       },
@@ -5701,7 +5701,7 @@
                 "결혼식 하객 수보다 수용 인원이 적다."
               ]
             },
-            "explain": "(D) “current Cedar Room layout seats only 100”인데 결혼식 하객은 112명으로 늘어 현 배치에서 12석이 부족합니다. (A)의 주방 개조나 (B)의 댄스 플로어 문제는 언급되지 않습니다. (C)처럼 다른 행사가 예약된 곳은 Cedar Room이 아니라 테라스입니다."
+            "explain": "(D) “current Cedar Room layout seats only 100”인데 결혼식 하객은 112명으로 늘어 현 배치에서 12석이 부족합니다. (A)의 주방 개조나 (B)의 댄스 플로어 문제는 언급되지 않습니다. (C)처럼 다른 행사가 예약된 곳은 Cedar Room이 아니라 테라스입니다. seat는 ‘좌석을 제공하다’입니다."
           },
           {
             "type": "detail",
@@ -5722,7 +5722,7 @@
                 "텐트 대여를 확정해야 한다."
               ]
             },
-            "explain": "(D) “if we confirm by noon tomorrow”는 대여 업체가 목요일에 정원 천막을 설치하려면 내일 정오까지 예약을 확정해야 한다는 뜻입니다. (A)의 케이크 이동은 실내 공간 확보 방안이고, (B)의 어린이 메뉴는 논의하지 않았습니다. (C)의 배치도는 오늘 밤 부부에게 보낼 예정입니다."
+            "explain": "(D) “if we confirm by noon tomorrow”는 대여 업체가 목요일에 정원 천막을 설치하려면 내일 정오까지 예약을 확정해야 한다는 뜻입니다. (A)의 케이크 이동은 실내 공간 확보 방안이고, (B)의 어린이 메뉴는 논의하지 않았습니다. (C)의 배치도는 오늘 밤 부부에게 보낼 예정입니다. confirm a rental은 ‘대여를 확정하다’입니다."
           },
           {
             "type": "intention",
@@ -5743,7 +5743,7 @@
                 "두 사람이 예식을 실내로 옮기길 원한다는 뜻이다."
               ]
             },
-            "explain": "(A) “They chose us for the garden”은 두 사람이 정원에서의 예식을 중요하게 여겨 이 장소를 예약했다는 뜻입니다. (B)처럼 정원을 아직 보지 못했다는 말은 없으며, (C)의 다른 행사 예약은 테라스에 해당합니다. (D)의 실내 이동 계획은 날씨가 나쁠 때의 저녁 식사에 관한 것입니다."
+            "explain": "(A) “They chose us for the garden”은 두 사람이 정원에서의 예식을 중요하게 여겨 이 장소를 예약했다는 뜻입니다. (B)처럼 정원을 아직 보지 못했다는 말은 없으며, (C)의 다른 행사 예약은 테라스에 해당합니다. (D)의 실내 이동 계획은 날씨가 나쁠 때의 저녁 식사에 관한 것입니다. choose a venue는 ‘행사 장소를 선택하다’입니다."
           },
           {
             "type": "inference",
@@ -5751,7 +5751,7 @@
             "choices": [
               "It needs to be cleaned before five.",
               "It is included in the couple's package.",
-              "It is not available during the reception.",
+              "It is unavailable when the reception starts.",
               "It is larger than the garden tent."
             ],
             "answer": 2,
@@ -5760,11 +5760,11 @@
               "choices": [
                 "5시 전에 청소해야 한다.",
                 "신랑 신부의 패키지에 포함되어 있다.",
-                "피로연 시간에는 이용할 수 없다.",
+                "피로연이 시작할 때는 이용할 수 없다.",
                 "가든 텐트보다 넓다."
               ]
             },
-            "explain": "(C) 테라스는 “booked for another party until seven”인데 피로연은 다섯 시에 시작하므로 시작 시간에 사용할 수 없습니다. (A)의 청소나 (B)의 패키지 포함 여부는 언급되지 않았습니다. (D)처럼 테라스의 크기를 천막과 비교하지도 않았습니다."
+            "explain": "(C) 테라스는 “booked for another party until seven”인데 피로연은 다섯 시에 시작하므로 시작 시간에 사용할 수 없습니다. (A)의 청소나 (B)의 패키지 포함 여부는 언급되지 않았습니다. (D)처럼 테라스의 크기를 천막과 비교하지도 않았습니다. be booked until은 ‘~까지 예약되어 있다’입니다."
           }
         ]
       },
@@ -5803,7 +5803,7 @@
             "type": "detail",
             "q": "Why did the reviewer choose the overnight train?",
             "choices": [
-              "His flight had been cancelled.",
+              "Their flight had been cancelled.",
               "The flight was fully booked.",
               "It avoided losing a working day.",
               "It was cheaper than flying."
@@ -5818,7 +5818,7 @@
                 "항공편보다 저렴했기 때문이다."
               ]
             },
-            "explain": "(C) 낮 비행편을 탔다면 “would have cost me a full working day”라고 했으므로 하루치 업무 시간을 아끼기 위해 야간 열차를 탔습니다. (A)의 결항이나 (B)의 매진은 언급되지 않았습니다. (D)와 달리 열차 요금은 저가 항공편의 약 두 배입니다."
+            "explain": "(C) 낮 비행편을 탔다면 “would have cost me a full working day”라고 했으므로 하루치 업무 시간을 아끼기 위해 야간 열차를 탔습니다. (A)의 결항이나 (B)의 매진은 언급되지 않았습니다. (D)와 달리 열차 요금은 저가 항공편의 약 두 배입니다. a full working day는 ‘온종일 일할 시간’입니다."
           },
           {
             "type": "detail",
@@ -5836,10 +5836,10 @@
                 "출발 전 역에서",
                 "아침 식사 중에",
                 "객실 책상에서",
-                "라운지 차에서"
+                "라운지 객차에서"
               ]
             },
-            "explain": "(D) “I sent the documents that mattered from the lounge car”에서 중요한 문서를 보낸 곳은 신호 증폭기가 있는 라운지 칸입니다. (A)의 출발 전 역에서는 전송했다는 말이 없고, (B)의 아침 식사는 도착 직전 객실에서 제공되었습니다. (C)의 객실에서는 산간 구간에 와이파이가 끊겼습니다."
+            "explain": "(D) “I sent the documents that mattered from the lounge car”에서 중요한 문서를 보낸 곳은 신호 증폭기가 있는 라운지 칸입니다. (A)의 출발 전 역에서는 전송했다는 말이 없고, (B)의 아침 식사는 도착 직전 객실에서 제공되었습니다. (C)의 객실에서는 산간 구간에 와이파이가 끊겼습니다. lounge car는 ‘공용 휴게실이 있는 객차’입니다."
           },
           {
             "type": "inference",
@@ -5860,7 +5860,7 @@
                 "시간을 중시하는 여행자에게는 합리적이다."
               ]
             },
-            "explain": "(D) 요금은 저가 항공편의 약 두 배지만 “the arithmetic works”는 이동 중 업무 시간을 활용할 수 있어 비용을 지불할 만하다는 평입니다. (A)처럼 아침값이 별도라는 말은 없고, (B)의 변경 가능한 항공권이나 (C)의 내년 할인 일정은 언급되지 않았습니다."
+            "explain": "(D) 요금은 저가 항공편의 약 두 배지만 “the arithmetic works”는 이동 중 업무 시간을 활용할 수 있어 비용을 지불할 만하다는 평입니다. (A)처럼 아침값이 별도라는 말은 없고, (B)의 변경 가능한 항공권이나 (C)의 내년 할인 일정은 언급되지 않았습니다. fare는 ‘운임’입니다."
           },
           {
             "type": "insertion",
@@ -5881,7 +5881,7 @@
                 "[4]"
               ]
             },
-            "explain": "(B) “That gap”은 바로 앞에서 “disappeared for most of the mountain section”이라고 한 와이파이 공백을 가리키며, 이어 라운지에서 문서를 보낸 대처가 나옵니다. (A)는 연결이 끊기는 설명 앞이고, (C)는 저녁 식사, (D)는 요금과 객실 폭을 다루는 위치입니다."
+            "explain": "(B) “That gap”은 바로 앞에서 “disappeared for most of the mountain section”이라고 한 와이파이 공백을 가리키며, 이어 라운지에서 문서를 보낸 대처가 나옵니다. (A)는 연결이 끊기는 설명 앞이고, (C)는 저녁 식사, (D)는 요금과 객실 폭을 다루는 위치입니다. plan around는 ‘제약을 감안해 계획하다’입니다."
           }
         ]
       },
@@ -6010,7 +6010,7 @@
                 "11명"
               ]
             },
-            "explain": "(B) 정원은 “limited to fourteen people”이고 후기에서 팀원은 열한 명이었다고 했으므로 세 명 더 참여할 수 있었습니다. (A)의 두 명과 (C)의 네 명은 정원과 참가자 수의 차이와 다르고, (D)의 열한 명은 이미 참석한 사람 수입니다.",
+            "explain": "(B) 정원은 “limited to fourteen people”이고 후기에서 팀원은 열한 명이었다고 했으므로 세 명 더 참여할 수 있었습니다. (A)의 두 명과 (C)의 네 명은 정원과 참가자 수의 차이와 다르고, (D)의 열한 명은 이미 참석한 사람 수입니다. be limited to는 ‘~로 제한되다’입니다.",
             "crossRef": true
           },
           {
@@ -6032,7 +6032,7 @@
                 "1,080달러"
               ]
             },
-            "explain": "(A) 후기의 두 종류 속을 채운 파스타와 긴 면은 1인당 $92인 Pasta Evening과 일치하고, “one free place”를 적용하면 열한 명 중 열 명이 내어 $920입니다. (B)는 아홉 명분, (C)는 무료 혜택을 빼지 않은 열한 명분입니다. (D)는 해산물 수업 열 명분입니다.",
+            "explain": "(A) 후기의 두 종류 속을 채운 파스타와 긴 면은 1인당 $92인 Pasta Evening과 일치하고, “one free place”를 적용하면 열한 명 중 열 명이 내어 $920입니다. (B)는 아홉 명분, (C)는 무료 혜택을 빼지 않은 열한 명분입니다. (D)는 해산물 수업 열 명분입니다. free place는 ‘무료 참가 자리’입니다.",
             "crossRef": true
           },
           {
@@ -6201,7 +6201,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "페어뱅크스 씨는 왜 본 대표에게 편지를 썼는가?",
+              "q": "페어뱅크스 씨는 왜 본 씨에게 편지를 썼는가?",
               "choices": [
                 "날짜가 예약되었음을 확인하기 위해",
                 "행사 개최 조건을 설명하기 위해",
@@ -6209,7 +6209,7 @@
                 "메뉴 변경을 알리기 위해"
               ]
             },
-            "explain": "(B) “set out the arrangements below”에 이어 홀 수용 인원, 요금과 예약금 조건을 안내하므로 연례 만찬을 열 때 적용되는 조건을 설명하려는 편지입니다. (A)의 예약 확정 통보나 (C)의 하객 명단 요청은 없고, (D)처럼 메뉴 변경도 알리지 않습니다."
+            "explain": "(B) “set out the arrangements below”에 이어 홀 수용 인원, 요금과 예약금 조건을 안내하므로 연례 만찬을 열 때 적용되는 조건을 설명하려는 편지입니다. (A)의 예약 확정 통보나 (C)의 하객 명단 요청은 없고, (D)처럼 메뉴 변경도 알리지 않습니다. set out the arrangements는 ‘준비 사항을 설명하다’입니다."
           },
           {
             "type": "detail",
@@ -6273,7 +6273,7 @@
                 "1,008달러"
               ]
             },
-            "explain": "(D) 54명에게 음료 없는 $50 코스를 제공하면 $2,700으로 대관료 기준을 넘습니다. 12%를 더한 뒤 “one third of the estimated total”을 적용해 $1,008입니다. (A)는 Library 대관료 기준, (B)는 다른 금액이며, (C)는 서비스료를 포함한 만찬 전체 금액입니다.",
+            "explain": "(D) 54명에게 음료 없는 $50 코스를 제공하면 $2,700으로 대관료 기준을 넘습니다. 12%를 더한 뒤 “one third of the estimated total”을 적용해 $1,008입니다. (A)는 Library 대관료 기준, (B)는 음료 포함 요금 64달러에 54명을 적용한 뒤 서비스료 없이 3분의 1만 취한 금액이며, (C)는 서비스료를 포함한 만찬 전체 금액입니다. deposit은 ‘예약금’입니다.",
             "crossRef": true
           },
           {
@@ -6289,13 +6289,13 @@
             "ko": {
               "q": "회사는 언제까지 최종 인원을 알려야 하는가?",
               "choices": [
-                "만찬 열흘 전",
+                "만찬 10영업일 전",
                 "만찬 후 14일",
                 "만찬 5영업일 전",
                 "만찬 당일 저녁"
               ]
             },
-            "explain": "(C) “Final numbers are required five working days beforehand”에 따라 확정 인원은 만찬 5영업일 전까지 알려야 합니다. (A)의 열흘은 무료로 날짜를 잡아 주는 기간, (B)의 14일은 잔금 납부 기한입니다. (D)처럼 만찬 당일에 제출하는 조건은 아닙니다."
+            "explain": "(C) “Final numbers are required five working days beforehand”에 따라 확정 인원은 만찬 5영업일 전까지 알려야 합니다. (A)의 10영업일은 무료로 날짜를 잡아 주는 기간, (B)의 14일은 잔금 납부 기한입니다. (D)처럼 만찬 당일에 제출하는 조건은 아닙니다. final numbers는 ‘확정 인원 수’입니다."
           }
         ]
       },
@@ -6329,7 +6329,7 @@
             ],
             "body": [
               "Dear Ms. Sinclair,",
-              "We are arranging a two-day visit for 46 members of the Fairhaven Businesswomen's Association on 12 and 13 June, and we would like to include two of your sailings.",
+              "We are arranging a two-day visit for 46 members of the Fairhaven Businesswomen's Association on 12 and 13 June, and we would like to include two of your sailings. Two organizers from our agency will accompany the 46 members.",
               "On the first day we need a cruise that goes ashore, because several members have asked to walk in the gardens. On the second evening we hope to offer dinner on the water as the closing event of the visit.",
               "Could you confirm that the group reduction applies to both sailings, and tell us what the dinner includes? Four members do not eat meat. We would also like to know how many of our two organizers may board without paying.",
               "Yours sincerely,",
@@ -6379,7 +6379,7 @@
             ],
             "body": [
               "신클레어 대표님께,",
-              "6월 12일과 13일 이틀 동안 페어헤이븐 여성경영인협회 회원 46명의 방문을 준비하고 있으며, 귀사의 운항 중 두 편을 넣고자 합니다.",
+              "6월 12일과 13일 이틀 동안 페어헤이븐 여성경영인협회 회원 46명의 방문을 준비하고 있으며, 귀사의 운항 중 두 편을 넣고자 합니다. 저희 여행사 인솔자 두 명이 회원 46명과 동행합니다.",
               "첫날에는 하선하는 코스가 필요합니다. 회원 여러 명이 정원을 걷고 싶어 하기 때문입니다. 둘째 날 저녁에는 방문의 마지막 행사로 물 위에서 저녁 식사를 제공하고 싶습니다.",
               "단체 할인이 두 운항 모두에 적용되는지 확인해 주시고, 저녁 식사에 무엇이 나오는지 알려 주십시오. 회원 네 명은 고기를 먹지 않습니다. 또한 함께 가는 인솔자 두 명 중 몇 명이 무료로 승선할 수 있는지도 알고 싶습니다.",
               "드림,",
@@ -6489,7 +6489,7 @@
                 "6,900달러"
               ]
             },
-            "explain": "(A) “Both organisers may travel free of charge”이고 유료 회원은 46명입니다. $60과 $90의 합에 10% 할인을 적용하면 46명분은 $6,210입니다. (B)는 저녁편 정가만, (C)는 $30를 빼고 계산한 금액에 해당하며, (D)는 두 편의 할인 전 합계입니다.",
+            "explain": "(A) “Both organisers may travel free of charge”이고 유료 회원은 46명입니다. $60과 $90의 합에 10% 할인을 적용하면 46명분은 $6,210입니다. (B)는 저녁편 정가만, (C)는 60달러짜리 낮 운항을 정가로 두 번 계산한 46명분이며, (D)는 두 편의 할인 전 합계입니다. free of charge는 ‘무료로’입니다.",
             "crossRef": true
           },
           {
@@ -6511,7 +6511,7 @@
                 "차와 커피, 작은 케이크"
               ]
             },
-            "explain": "(B) 금요일 저녁편 메뉴의 “roast chicken with new potatoes or a mushroom and barley pie”는 토마토 수프와 레몬 타르트 사이에 제공되는 두 가지 주 요리입니다. (A)의 채식 플래터를 곁들인 찬 뷔페는 목요일 점심입니다. (C)의 생선과 (D)의 작은 케이크는 저녁 메뉴에 없습니다."
+            "explain": "(B) 금요일 저녁편 메뉴의 “roast chicken with new potatoes or a mushroom and barley pie”는 토마토 수프와 레몬 타르트 사이에 제공되는 두 가지 주 요리입니다. (A)의 채식 플래터를 곁들인 찬 뷔페는 목요일 점심입니다. (C)의 생선과 (D)의 작은 케이크는 저녁 메뉴에 없습니다. on board는 ‘선상에서’입니다."
           }
         ]
       },
@@ -6709,7 +6709,7 @@
                 "투숙객에게 예약 변경을 요청하기 위해"
               ]
             },
-            "explain": "(B) “will be closed from Monday 3 March to Friday 28 March”와 함께 공사 중 수영장 대체 이용과 셔틀 승차장 변경을 안내합니다. (A)의 새 운동 시설 홍보와 (C)의 객실료 인상 공지는 없고, (D)처럼 기존 숙박 예약을 변경해 달라고 하지 않습니다."
+            "explain": "(B) “will be closed from Monday 3 March to Friday 28 March”와 함께 공사 중 수영장 대체 이용과 셔틀 승차장 변경을 안내합니다. (A)의 새 운동 시설 홍보와 (C)의 객실료 인상 공지는 없고, (D)처럼 기존 숙박 예약을 변경해 달라고 하지 않습니다. be out of use는 ‘사용할 수 없다’입니다."
           },
           {
             "type": "detail",
@@ -6773,7 +6773,7 @@
                 "셔틀이 정문에서 출발한다"
               ]
             },
-            "explain": "(C) “The gym on the first floor stays open”이지만 샤워실은 3월 10~15일에 사용할 수 없어 Ives의 체류 기간과 겹칩니다. (A)의 수영장 조기 재개장이나 (B)의 헬스장 휴장은 없으며, (D)와 달리 공사 중 셔틀은 Mill Street 옆문에서 출발합니다.",
+            "explain": "(C) “The gym on the first floor stays open”이지만 샤워실은 3월 10~15일에 사용할 수 없어 Ives의 체류 기간과 겹칩니다. (A)의 수영장 조기 재개장이나 (B)의 헬스장 휴장은 없으며, (D)와 달리 공사 중 셔틀은 Mill Street 옆문에서 출발합니다. stay open은 ‘계속 운영하다’입니다.",
             "crossRef": true
           },
           {
@@ -6953,7 +6953,7 @@
                 "85.83달러"
               ]
             },
-            "explain": "(D) 시식 메뉴 22명분 $1,650과 와인 두 병의 “corkage fee of $18 per bottle” $36에 서비스료 12%를 더해 22로 나누면 $85.83입니다. (A)는 메뉴의 세전 단가이고, (B)의 $87과 (C)의 $93은 동일 분담액을 센트 단위로 반올림한 결과와 다릅니다.",
+            "explain": "(D) 시식 메뉴 22명분 $1,650과 와인 두 병의 “corkage fee of $18 per bottle” $36에 서비스료 12%를 더해 22로 나누면 $85.83입니다. (A)는 와인 반입료와 서비스료 전의 메뉴 단가입니다. (B) 87달러와 (C) 93달러는 (1,650+36)×1.12÷22의 반올림 결과가 아닙니다. corkage는 ‘와인 반입료’입니다.",
             "crossRef": true
           },
           {
@@ -6970,12 +6970,12 @@
               "q": "엠벌린 그릴은 무엇을 제안할 것 같은가?",
               "choices": [
                 "4월 26일 점심 예약",
-                "4월 27일 이후 메인 홀의 계단 없는 22인석",
+                "4월 28일부터 메인 홀의 계단 없는 22인석",
                 "4월 26일 개인실의 22인석",
                 "시식 메뉴가 없는 코스"
               ]
             },
-            "explain": "(B) “close for its annual break from 20 to 27 April” 때문에 26일에는 열지 않으며, 계단 없는 메인 홀은 테이블을 붙여 22명을 앉힐 수 있습니다. (A)와 (C)는 휴무일이고 (C)의 별실에는 계단도 있습니다. (D)의 메뉴 변경으로는 날짜와 접근성 문제가 해결되지 않습니다.",
+            "explain": "(B) “close for its annual break from 20 to 27 April” 때문에 26일에는 열지 않으며, 계단 없는 메인 홀은 테이블을 붙여 22명을 앉힐 수 있습니다. (A)와 (C)는 휴무일이고 (C)의 별실에는 계단도 있습니다. (D)의 메뉴 변경으로는 날짜와 접근성 문제가 해결되지 않습니다. step-free access는 ‘계단 없는 출입로’입니다.",
             "crossRef": true
           },
           {
