@@ -39,7 +39,7 @@
         "place": "store",
         "alt": "남자 앞 작업대의 복제 가공기에 열쇠 두 개가 나란히 물려 있으며 그 옆에 금속 절삭 바퀴가 있다.",
         "choices": [
-          "He's cutting a key on a machine.",
+          "A man is reaching toward a machine on a table.",
           "He's unlocking the shop door.",
           "He's hanging keys on a board.",
           "He's repairing a bicycle lock."
@@ -47,7 +47,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "남자가 기계로 열쇠를 복제하고 있다.",
+            "남자가 탁자 위 기계 쪽으로 손을 뻗고 있다.",
             "남자가 가게 문의 잠금을 풀고 있다.",
             "남자가 열쇠를 판에 걸고 있다.",
             "남자가 자전거 자물쇠를 고치고 있다."
@@ -58,7 +58,7 @@
           "action",
           "association"
         ],
-        "explain": "(A) 'cutting a key on a machine'는 기계에 열쇠를 물려 깎는 동작이다. 두 열쇠가 금속 죔쇠에 물려 절삭 바퀴 쪽을 향한다. (B)는 열쇠가 가게 문 자물쇠에 닿아 있지 않다, (C)는 열쇠를 거는 판이 보이지 않는다, (D)는 작업대의 물건은 자전거 잠금 장치가 아니다.",
+        "explain": "(A) 'reaching toward a machine'은 기계 쪽으로 손을 뻗는 모습이다. 남자는 탁자 뒤에 서서 장치 앞부분에 손을 뻗고 있다. (B)는 열쇠가 가게 문 자물쇠에 닿아 있지 않다, (C)는 열쇠를 거는 판이 보이지 않는다, (D)는 작업대의 물건은 자전거 잠금 장치가 아니다.",
         "id": "m-p1-30-02",
         "test": 30,
         "image": "images/mock/m1-30-2-v2.webp"
@@ -694,7 +694,7 @@
         "choices": [
           "The guide is free.",
           "A poster would be easier to read.",
-          "Yes, we printed it."
+          "The staff lounge has new lights."
         ],
         "answer": 1,
         "ko": {
@@ -702,14 +702,14 @@
           "choices": [
             "안내문은 무료예요.",
             "포스터가 읽기 더 편할 거예요.",
-            "네, 우리가 인쇄했어요."
+            "직원 휴게실에 새 조명이 달렸어요."
           ]
         },
         "trap": [
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(B) “A poster would be easier to read”라 팸플릿보다 읽기 쉬운 포스터를 택합니다. (A)는 비용, (C)는 인쇄를 했다는 대답일 뿐 두 형식 중 하나를 고르지 않습니다. pamphlet은 ‘안내 소책자’입니다.",
+        "explain": "(B) “A poster would be easier to read”라 팸플릿보다 읽기 쉬운 포스터를 택합니다. (A)는 안내문 비용, (C)는 직원 휴게실 조명에 관한 말입니다. 두 보기 모두 인쇄 형식을 정하는 데 도움이 되지 않습니다. pamphlet은 ‘안내 소책자’입니다.",
         "test": 30,
         "id": "m-p2-30-18",
         "choiceOrder": [
@@ -725,7 +725,7 @@
         "choices": [
           "A weekday works better for our team.",
           "The workshop is three hours.",
-          "Yes, I prefer mornings."
+          "The bus stop is across from the library."
         ],
         "answer": 0,
         "ko": {
@@ -733,14 +733,14 @@
           "choices": [
             "우리 팀에는 평일이 더 좋아요.",
             "워크숍은 세 시간짜리예요.",
-            "네, 저는 아침을 선호해요."
+            "버스 정류장은 도서관 맞은편에 있어요."
           ]
         },
         "trap": [
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(A) “A weekday works better for our team”에서 주말보다 평일에 연수를 여는 게 낫다고 답합니다. (B)는 수업 길이, (C)는 하루 중 아침을 선호한다는 말입니다. works better는 ‘일정에 더 잘 맞다’입니다.",
+        "explain": "(A) “A weekday works better for our team”에서 주말보다 평일에 연수를 여는 게 낫다고 답합니다. (B)는 수업 길이, (C)는 버스 정류장의 위치로 워크숍 요일과 무관합니다. works better는 ‘일정에 더 잘 맞다’입니다.",
         "test": 30,
         "id": "m-p2-30-19",
         "choiceOrder": [
@@ -754,7 +754,7 @@
         "difficulty": 1,
         "q": "Could you email the lab results to the referring doctor?",
         "choices": [
-          "The results are in the folder.",
+          "The garage door was painted last week.",
           "The email system is new.",
           "Sure, I'll send them right away."
         ],
@@ -762,7 +762,7 @@
         "ko": {
           "q": "검사 결과를 의뢰한 의사에게 이메일로 보내 주시겠어요?",
           "choices": [
-            "결과는 폴더에 있어요.",
+            "지난주에 차고 문을 칠했어요.",
             "이메일 시스템은 새것이에요.",
             "네, 바로 보낼게요."
           ]
@@ -771,7 +771,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "(C) “Sure, I'll send them right away”는 검사를 의뢰한 의사에게 결과를 바로 이메일로 보내겠다는 뜻입니다. (A)는 자료 위치이고, (B)는 이메일 장비가 새것이라는 말입니다. referring doctor는 ‘검사를 의뢰한 의사’입니다.",
+        "explain": "(C) “Sure, I'll send them right away”는 검사를 의뢰한 의사에게 결과를 바로 이메일로 보내겠다는 뜻입니다. (A)는 차고 문 도색이고, (B)는 이메일 시스템이 새로 도입됐다는 말입니다. 둘 다 결과를 보내겠다는 응답은 아닙니다. referring doctor는 ‘검사를 의뢰한 의사’입니다.",
         "test": 30,
         "id": "m-p2-30-20",
         "choiceOrder": [
@@ -787,7 +787,7 @@
         "choices": [
           "The inventory was large.",
           "I'll do it after lunch.",
-          "Yes, we ordered supplies."
+          "They replaced the clock in the lobby."
         ],
         "answer": 1,
         "ko": {
@@ -795,14 +795,14 @@
           "choices": [
             "재고가 많았어요.",
             "점심 먹고 확인할게요.",
-            "네, 비품을 주문했어요."
+            "로비 시계를 바꿨어요."
           ]
         },
         "trap": [
           "related-word",
           "repeat-word"
         ],
-        "explain": "(B) “I'll do it after lunch”는 비품실 재고 확인을 맡아서 점심 뒤에 하겠다는 답입니다. (A)는 재고 규모, (C)는 비품을 주문했다는 사실이라 남은 수량을 확인하는 부탁과 다릅니다. check inventory는 ‘재고를 확인하다’입니다.",
+        "explain": "(B) “I'll do it after lunch”는 비품실 재고 확인을 맡아서 점심 뒤에 하겠다는 답입니다. (A)는 재고 규모, (C)는 로비 시계 교체로 비품실 재고 확인과 관계없습니다. check inventory는 ‘재고를 확인하다’입니다.",
         "test": 30,
         "id": "m-p2-30-21"
       },
@@ -843,7 +843,7 @@
         "q": "The new interns don't know how to use the phone system.",
         "choices": [
           "The interns start Monday.",
-          "Yes, the system is new.",
+          "The building has a brick exterior.",
           "I'll run a short training session."
         ],
         "answer": 2,
@@ -851,7 +851,7 @@
           "q": "새 인턴들은 전화 시스템 사용법을 몰라요.",
           "choices": [
             "인턴들은 월요일에 시작해요.",
-            "네, 시스템이 새것이에요.",
+            "그 건물의 외벽은 벽돌로 되어 있어요.",
             "제가 짧게 교육을 진행할게요."
           ]
         },
@@ -859,7 +859,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "(C) “I'll run a short training session”은 전화 시스템을 모르는 인턴에게 간단한 교육을 하겠다는 조치입니다. (A)는 근무 시작일이고 (B)는 시스템이 새것이라는 말입니다. run a training session은 ‘교육을 진행하다’입니다.",
+        "explain": "(C) “I'll run a short training session”은 전화 시스템을 모르는 인턴에게 간단한 교육을 하겠다는 조치입니다. (A)는 근무 시작일이고 (B)는 건물 외벽을 묘사한 말입니다. run a training session은 ‘교육을 진행하다’입니다.",
         "test": 30,
         "id": "m-p2-30-23",
         "choiceOrder": [
@@ -875,7 +875,7 @@
         "choices": [
           "The journal is monthly.",
           "Let's try a different publication.",
-          "Yes, the manuscript was long."
+          "The vending machine is on the first floor."
         ],
         "answer": 1,
         "ko": {
@@ -883,14 +883,14 @@
           "choices": [
             "그 저널은 월간이에요.",
             "다른 학술지에 내 보죠.",
-            "네, 원고가 길었어요."
+            "자판기는 1층에 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “Let's try a different publication”은 원고를 거절당한 뒤 다른 학술지에 내자는 제안입니다. (A)는 발행 주기, (C)는 원고 길이여서 다음 조치를 정하지 않습니다. reject a manuscript는 ‘원고를 거절하다’입니다.",
+        "explain": "(B) “Let's try a different publication”은 원고를 거절당한 뒤 다른 학술지에 내자는 제안입니다. (A)는 발행 주기, (C)는 자판기 위치에 관한 말입니다. 두 답 모두 원고 반려에 반응하지 않습니다. reject a manuscript는 ‘원고를 거절하다’입니다.",
         "test": 30,
         "id": "m-p2-30-24",
         "choiceOrder": [
@@ -906,7 +906,7 @@
         "choices": [
           "Patients can reach us by email.",
           "The pharmacy is on the corner.",
-          "Yes, it's been a long day."
+          "The cafeteria has new chairs."
         ],
         "answer": 0,
         "ko": {
@@ -914,14 +914,14 @@
           "choices": [
             "환자들은 이메일로 연락할 수 있어요.",
             "약국은 모퉁이에 있어요.",
-            "네, 긴 하루였어요."
+            "구내식당에 새 의자가 들어왔어요."
           ]
         },
         "trap": [
           "related-word",
           "repeat-word"
         ],
-        "explain": "(A) “Patients can reach us by email”은 전화 장애 중 환자가 이메일로 연락할 수 있다는 대안입니다. (B)는 약국 위치, (C)는 하루가 길었다는 감상입니다. be down은 여기서 ‘통신이 작동하지 않다’입니다.",
+        "explain": "(A) “Patients can reach us by email”은 전화 장애 중 환자가 이메일로 연락할 수 있다는 대안입니다. (B)는 약국 위치, (C)는 구내식당의 새 의자에 관한 말로 전화 장애와 무관합니다. be down은 여기서 ‘통신이 작동하지 않다’입니다.",
         "test": 30,
         "id": "m-p2-30-25",
         "choiceOrder": [
@@ -1950,7 +1950,7 @@
           },
           {
             "type": "next",
-            "q": "What will the man do after updating the scanners?",
+            "q": "What will the man do to help staff recognize a successful update?",
             "choices": [
               "Print new wristbands",
               "Call the evening shift",
@@ -1959,7 +1959,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "남자는 스캐너를 업데이트한 뒤 무엇을 할 것인가?",
+              "q": "남자는 직원들이 업데이트 완료 여부를 알아볼 수 있도록 무엇을 할 것인가?",
               "choices": [
                 "새 손목 밴드를 인쇄한다",
                 "저녁 교대조에 전화한다",
@@ -2218,7 +2218,7 @@
                 "뒤쪽 주방"
               ]
             },
-            "explain": "(C) “space at the front for a demonstration table”라 앞에 시연용 탁자를 놓을 공간이 필요합니다. (A) 붙박이 좌석은 피하고, (B) 영사기 두 대가 아니라 한 대면 되며, (D) 주방은 요구하지 않습니다. demonstration은 ‘시연’입니다."
+            "explain": "(C) “space at the front for a demonstration table”라 앞에 시연용 탁자를 놓을 공간이 필요합니다. (A) 붙박이 좌석은 피하고, (B) 프로젝터는 필요하지만 스크린을 두 개 설치하라는 요구는 없으며, (D) 주방은 요구하지 않습니다. demonstration은 ‘시연’입니다."
           },
           {
             "type": "next",
@@ -2489,7 +2489,7 @@
                 "당일에 돌려준다."
               ]
             },
-            "explain": "(C) “They collect on Mondays and return them within five days”라 업체는 월요일에 장비를 수거합니다. (A) 무료가 아니고, (B) 기본 서비스는 외부로 보내며, (D) 반환 기한은 닷새 이내로, 당일 반환을 보장하지 않습니다. collect equipment는 ‘장비를 수거하다’입니다."
+            "explain": "(C) “They collect on Mondays and return them within five days”라 업체는 월요일에 장비를 수거합니다. (A) 현장 방문의 추가 비용만 언급하고 일반 수거 서비스가 무료인지는 말하지 않았고, (B) 기본 서비스는 외부로 보내며, (D) 반환 기한은 닷새 이내로, 당일 반환을 보장하지 않습니다. collect equipment는 ‘장비를 수거하다’입니다."
           },
           {
             "type": "graphic",
@@ -3381,7 +3381,7 @@
             "type": "intention",
             "q": "What does the speaker mean when she says, \"I cannot hold the space beyond tomorrow\"?",
             "choices": [
-              "Another presenter will take the place",
+              "Another presenter has already accepted the place",
               "The conference is canceled",
               "The poster is not suitable",
               "The decision must be made quickly"
@@ -3390,13 +3390,13 @@
             "ko": {
               "q": "화자가 \"내일 이후로는 자리를 잡아 둘 수 없습니다\"라고 말한 의도는 무엇인가?",
               "choices": [
-                "다른 발표자가 자리를 대신한다",
+                "다른 발표자가 이미 그 자리를 수락했다",
                 "학회가 취소되었다",
                 "포스터가 적합하지 않다",
                 "빨리 결정해야 한다"
               ]
             },
-            "explain": "(D) “I need the final title … by tomorrow noon”이라는 조건 때문에 참가 여부를 빨리 결정해야 합니다. (A) 이미 다른 사람이 가져갔다는 뜻이 아니고, (B) 행사는 열리며, (C) 포스터가 부적합해서도 아닙니다. hold the space는 ‘자리를 잡아 두다’입니다."
+            "explain": "(D) “I need the final title … by tomorrow noon”이라는 조건 때문에 참가 여부를 빨리 결정해야 합니다. (A) 화자는 지금 청자에게 그 자리를 제안하고 있고, (B) 행사는 열리며, (C) 포스터가 부적합해서도 아닙니다. hold the space는 ‘자리를 잡아 두다’입니다."
           }
         ]
       },
@@ -3512,7 +3512,7 @@
             "type": "detail",
             "q": "What happens to candidates who bring a phone to the desk?",
             "choices": [
-              "They will be asked to leave",
+              "They will be moved to a later exam session",
               "They will be disqualified",
               "They will lose ten minutes",
               "They will be given a warning"
@@ -3521,13 +3521,13 @@
             "ko": {
               "q": "책상에 휴대전화를 가져온 응시자는 어떻게 되는가?",
               "choices": [
-                "퇴실을 요청받는다",
+                "나중 시간대 시험으로 옮겨진다",
                 "실격된다",
                 "10분을 잃는다",
                 "경고를 받는다"
               ]
             },
-            "explain": "(B) “Anyone found with a phone at the desk will be disqualified”라 휴대전화를 책상으로 가져가면 실격입니다. (A) 퇴실만 요청하는 것보다 강한 조치이며, (C) 시간 차감이나 (D) 경고로 끝나지 않습니다. disqualify는 ‘실격 처리하다’입니다."
+            "explain": "(B) “Anyone found with a phone at the desk will be disqualified”라 휴대전화를 책상으로 가져가면 실격입니다. (A) 다른 시간대로 재배정한다는 말은 없으며, (C) 시간 차감이나 (D) 경고로 끝나지 않습니다. disqualify는 ‘실격 처리하다’입니다."
           }
         ]
       },
@@ -4011,14 +4011,14 @@
         "difficulty": 2,
         "q": "The committee had to choose ------- the two candidates, both of whom were well qualified.",
         "choices": [
-          "among",
+          "through",
           "despite",
           "during",
           "between"
         ],
         "answer": 3,
         "ko": "위원회는 두 후보 중에서 한 명을 선택해야 했는데, 둘 다 충분한 자격을 갖추고 있었다.",
-        "explain": "(D) 자격을 갖춘 두 후보 중 선택하므로 choose between이 맞습니다. (A) among은 여럿 가운데서, (B) despite는 양보, (C) during은 기간을 나타냅니다. well qualified는 ‘충분한 자격이 있는’입니다.",
+        "explain": "(D) 자격을 갖춘 두 후보 중 선택하므로 choose between이 맞습니다. (A) through는 수단이나 경로, (B) despite는 양보, (C) during은 기간을 나타내며 두 후보를 선택지로 연결하지 않습니다. well qualified는 ‘충분한 자격이 있는’입니다.",
         "choiceOrder": [
           3,
           1,
@@ -5764,7 +5764,7 @@
               "Bellcrest Family Practice — patient notice"
             ],
             "body": [
-              "On 24 April we will close our doors at 8 Market Row and reopen on 28 April at Bellcrest Health Centre, 40 Fennimore Road, on the first floor. The telephone number and e-mail address do not change.",
+              "On 24 April we will close our doors at 8 Market Row and reopen on 28 April at Bellcrest Health Centre, 40 Fennimore Road, on the first floor (one level above street level). The telephone number and e-mail address do not change.",
               "Repeat prescriptions ordered before 20 April can be collected from Market Row until 24 April. They can be collected at the new site from April 28, when it opens, and the pharmacy opposite the health centre will also accept orders for collection.",
               "The car park at the health centre has 30 spaces, including two for disabled patients, and is free for the first two hours. Patients who use our Corran branch are unaffected; that branch remains open as usual.",
               "Our cleaning contractor will finish at Market Row on 25 April, and the managing partner has asked for a certificate confirming that the premises have been cleaned."
@@ -5855,7 +5855,7 @@
                 "마켓 로 주차장 옆"
               ]
             },
-            "explain": "(B) “on the first floor”가 보건센터 내 새 의원의 층입니다. (A) ground floor는 한 층 아래이고, (C) 코란 지점은 영향 없으며, (D) 마켓 로는 이전 전 주소입니다. first floor는 여기서 ‘지상층 위층’입니다."
+            "explain": "(B) “one level above street level”이라 새 의원은 벨크레스트 보건 센터의 지상층 바로 위에 있습니다. (A) ground floor는 한 층 아래이고, (C) 코란 지점은 영향 없으며, (D) 마켓 로는 이전 전 주소입니다. first floor는 여기서 ‘지상층 위층’입니다."
           },
           {
             "type": "inference",
