@@ -331,7 +331,7 @@
           "yes-no-to-wh",
           "related-word"
         ],
-        "explain": "(C) “More students signed up than expected”에서 예상보다 많은 학생이 신청해 강의를 강당으로 옮깁니다. (A)는 “Yes”라고 하고 열 시에 시작한다고 답해 Why로 물은 장소 변경 사유를 설명하지 않습니다. (B)의 출신지는 강사에 관한 정보입니다.",
+        "explain": "(C) “More students signed up than expected”에서 예상보다 많은 학생이 신청해 강의를 강당으로 옮깁니다. (A)는 “Yes”라고 하고 열 시에 시작한다고 답해 Why로 물은 장소 변경 사유를 설명하지 않습니다. (B)의 출신지는 강사에 관한 정보입니다. sign up은 ‘신청하다’입니다.",
         "test": 27,
         "id": "m-p2-27-05"
       },
@@ -414,7 +414,7 @@
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(B) “A gown, gloves, and a hair cover”는 새 보조원이 청정실에서 착용할 가운, 장갑, 머리 덮개입니다. (A)는 보조원들의 근무 시작일입니다. (C)는 “Yes”로 청정실이 깨끗하다는 말을 확인할 뿐 요구되는 복장을 안내하지 않습니다.",
+        "explain": "(B) “A gown, gloves, and a hair cover”는 새 보조원이 청정실에서 착용할 가운, 장갑, 머리 덮개입니다. (A)는 보조원들의 근무 시작일입니다. (C)는 “Yes”로 청정실이 깨끗하다는 말을 확인할 뿐 What이 묻는 복장을 안내하지 않습니다. hair cover는 ‘머리카락을 덮는 위생 모자’입니다.",
         "test": 27,
         "id": "m-p2-27-08",
         "choiceOrder": [
@@ -544,7 +544,7 @@
         "choices": [
           "The shipment is stuck at customs.",
           "They're quite expensive.",
-          "Yes, the store opens at eight."
+          "The campus store opens at eight."
         ],
         "answer": 0,
         "ko": {
@@ -552,7 +552,7 @@
           "choices": [
             "배송분이 세관에 묶여 있어요.",
             "값이 꽤 비싸요.",
-            "네, 서점은 8시에 열어요."
+            "캠퍼스 서점은 8시에 열어요."
           ]
         },
         "trap": [
@@ -663,7 +663,7 @@
         "choices": [
           "The lecture was interesting.",
           "Room 204 has a microphone.",
-          "The speaker asked to postpone it."
+          "No, we moved it to next week at the speaker's request."
         ],
         "answer": 2,
         "ko": {
@@ -671,14 +671,14 @@
           "choices": [
             "그 강연은 재미있었어요.",
             "204호에는 마이크가 있어요.",
-            "연사가 연기를 요청했어요."
+            "아니요, 연사의 요청으로 다음 주로 미뤘어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(C) “The speaker asked to postpone it”이라 연사가 요청해 초청 강연을 뒤로 미룹니다. (A)는 강연 감상이고, (B)는 204호의 장비라 기존 일정이 어떻게 됐는지 설명하지 않습니다. postpone은 ‘일정을 미루다’입니다.",
+        "explain": "(C) “we moved it to next week”에서 초청 강연을 취소하지 않고 연사의 요청으로 다음 주로 옮겼음을 알 수 있습니다. (A)는 강연 감상이고, (B)는 204호의 장비라 기존 일정이 어떻게 됐는지 설명하지 않습니다. at someone's request는 ‘누군가의 요청으로’입니다.",
         "test": 27,
         "id": "m-p2-27-17",
         "choiceOrder": [
@@ -818,7 +818,7 @@
         "choices": [
           "The conference is in May.",
           "I could look at it over the weekend.",
-          "Yes, the abstract is short."
+          "The abstract is two paragraphs long."
         ],
         "answer": 1,
         "ko": {
@@ -826,7 +826,7 @@
           "choices": [
             "학회는 5월에 열려요.",
             "주말에 시간을 내서 볼 수는 있어요.",
-            "네, 초록은 짧아요."
+            "초록은 두 문단 분량이에요."
           ]
         },
         "trap": [
@@ -1006,7 +1006,7 @@
           },
           {
             "type": "detail",
-            "q": "What does the man say about the test result?",
+            "q": "What do the figures given by the man show about the test result?",
             "choices": [
               "It is within the allowed range.",
               "It is far above the limit.",
@@ -1015,7 +1015,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "남자는 시험 결과에 대해 무엇이라고 말하는가?",
+              "q": "남자가 제시한 수치로 시험 결과에 대해 무엇을 알 수 있는가?",
               "choices": [
                 "허용 범위 안에 있다.",
                 "한도보다 훨씬 높다.",
@@ -1133,13 +1133,13 @@
             "ko": {
               "q": "여자는 누락된 이니셜에 대해 무엇이라고 말하는가?",
               "choices": [
-                "모니터가 대신 넣을 수 있다.",
+                "연구 점검 담당자가 대신 적을 수 있다.",
                 "이 연구에는 필요하지 않다.",
                 "참가자가 직접 적어야 한다.",
                 "화요일에 이미 넣었다."
               ]
             },
-            "explain": "(C) “Participants have to initial the page themselves”는 참가자가 직접 이니셜을 적어야 한다는 뜻입니다. (A) 모니터가 대신 적을 수 없고, (B) 없어도 된다는 말도 아닙니다. (D) 화요일에 작성한 사람들의 양식에 오히려 누락됐습니다. initial은 ‘이니셜을 적다’입니다."
+            "explain": "(C) “Participants have to initial the page themselves”는 참가자가 직접 이니셜을 적어야 한다는 뜻입니다. (A) 연구 점검 담당자가 대신 적을 수 없고, (B) 없어도 된다는 말도 아닙니다. (D) 화요일에 작성한 사람들의 양식에 오히려 누락됐습니다. initial은 ‘이니셜을 적다’입니다."
           },
           {
             "type": "suggest",
@@ -1172,7 +1172,7 @@
         "script": [
           {
             "s": "M",
-            "t": "The scanning company picked up nine boxes on Monday, but they've only returned two. We're running out of shelf space in the record room."
+            "t": "The scanning company picked up nine boxes on Monday, but they've only returned two. We still have more boxes awaiting pickup, and we're running out of shelf space in the record room."
           },
           {
             "s": "W",
@@ -1204,7 +1204,7 @@
           }
         ],
         "scriptKo": [
-          "스캔 업체가 월요일에 상자 아홉 개를 가져갔는데 두 개만 돌려줬어요. 기록실 선반 공간이 거의 없습니다.",
+          "스캔 업체가 월요일에 상자 아홉 개를 가져갔는데 두 개만 돌려줬어요. 아직 수거를 기다리는 상자가 더 있어서 기록실 선반 공간이 부족해요.",
           "지연 원인을 밝혔나요?",
           "주 기계 부품을 기다리는 중이라 느린 기계로 작업한다고 하더군요. 금요일까지 고친다고 합니다.",
           "복도에 상자를 둘 수는 없어요. 우리 스캐너로 여기서 작업하게 할 수 있을까요?",
@@ -1694,7 +1694,7 @@
               "choices": [
                 "면허 시험 불합격",
                 "갱신 수수료 변경",
-                "발급되지 않은 수료증",
+                "아직 받지 못한 수료증",
                 "온라인 퀴즈 일정"
               ]
             },
@@ -3040,7 +3040,7 @@
               "Textbooks are too expensive",
               "Hospitals hire too few coders",
               "The exam is very difficult",
-              "Real claims are essential for learning"
+              "Practicing with real claims is important"
             ],
             "answer": 3,
             "ko": {
@@ -3049,10 +3049,10 @@
                 "교재가 너무 비싸다",
                 "병원이 코더를 너무 적게 뽑는다",
                 "시험이 매우 어렵다",
-                "실제 청구서로 배워야 한다"
+                "실제 청구 사례를 연습하는 것이 중요하다"
               ]
             },
-            "explain": "(D) “certified coders who review real, anonymized claims”라는 실습 방식이 책만으로 부족하다는 근거입니다. (A) 책값이나 (B) 인력 수, (C) 시험 난도가 아니라 실제 청구를 다뤄야 한다는 말입니다. anonymized는 ‘신원을 가린’입니다."
+            "explain": "(D) “certified coders who review real, anonymized claims”라는 실습 방식이 책만으로 부족하다는 근거입니다. (A) 책값이나 (B) 인력 수, (C) 시험 난도가 아니라 실제 청구 사례를 다뤄 보는 연습이 중요하다는 말입니다. anonymized는 ‘신원을 가린’입니다."
           },
           {
             "type": "detail",
@@ -4028,7 +4028,7 @@
           "while"
         ],
         "answer": 2,
-        "ko": "강의실이 정원까지 찼기 때문에 많은 학생이 넘침실에서 발표를 봐야 했다.",
+        "ko": "강의실이 만석이어서 많은 학생이 초과 인원을 위한 별도 강의실에서 발표를 봐야 했다.",
         "explain": "(C) 강당이 꽉 차 다른 방에서 봐야 했다는 결과를 이끄는 so가 맞습니다. (A) because는 원인, (B) unless는 예외, (D) while은 동시에 일어난 일이나 대조를 이끕니다. overflow room은 ‘초과 인원을 받는 별실’입니다."
       },
       {
@@ -4482,12 +4482,12 @@
         ],
         "paragraphs": [
           "Enrollment in EC 210 has risen from 48 to 91 students since the course moved to the autumn term. The lecture is currently assigned to Hall 3, which seats 60. I would like to {1} the class to the Auden Lecture Theatre, which holds 140 and has better ventilation.",
-          "Since the enrollment figures were posted in July, the department {2} three possible rooms, and the Auden Theatre is the only one that fits ninety students. The registrar's system still lists Hall 3, so the online timetable will send students to the wrong building on the first day.",
+          "Since the enrollment figures were posted in July, the department {2} three possible rooms, and the Auden Theatre is the only one that fits all ninety-one students. The registrar's system still lists Hall 3, so the online timetable will send students to the wrong building on the first day.",
           "Moving the class also means a change of time, because the Auden Theatre is booked at 10 A.M. on Tuesdays and Thursdays. {3} I have asked the timetabling office to look at the 2 P.M. slot instead. {4}"
         ],
         "paragraphsKo": [
           "EC 210의 수강 인원은 과목이 가을 학기로 옮겨진 뒤 48명에서 91명으로 늘었습니다. 현재 강의는 60석 규모의 3강당에 배정되어 있습니다. 저는 수업을 140석 규모이고 환기도 더 좋은 오든 대강당으로 {1} 싶습니다.",
-          "7월에 수강 인원이 공지된 뒤로 학과는 가능한 강의실 세 곳을 {2}, 90명을 수용할 수 있는 곳은 오든 대강당뿐입니다. 교무 시스템에는 아직 3강당이 등록되어 있어, 첫날 온라인 시간표가 학생들을 엉뚱한 건물로 보낼 것입니다.",
+          "7월에 수강 인원이 공지된 뒤로 학과는 가능한 강의실 세 곳을 {2}, 91명 전원을 수용할 수 있는 곳은 오든 대강당뿐입니다. 교무 시스템에는 아직 3강당이 등록되어 있어, 첫날 온라인 시간표가 학생들을 엉뚱한 건물로 보낼 것입니다.",
           "수업을 옮기면 시간도 바꿔야 합니다. 오든 대강당은 화요일과 목요일 오전 10시에 예약이 잡혀 있기 때문입니다. {3} 저는 시간표 담당 부서에 오후 2시 시간대를 검토해 달라고 요청했습니다. {4}"
         ],
         "questions": [
@@ -5000,20 +5000,20 @@
           },
           {
             "type": "inference",
-            "q": "What extra step is required when booking the suite after 7 P.M.?",
+            "q": "What extra step is required when booking the suite for use after 7 P.M.?",
             "choices": [
               "It is limited to two hours.",
               "It requires a faculty member to attend.",
-              "It must be requested in advance.",
+              "Evening access must be requested when the booking is submitted.",
               "It is unavailable during the summer."
             ],
             "answer": 2,
             "ko": {
-              "q": "오후 7시 이후 시뮬레이션실을 예약할 때 추가로 무엇을 해야 하는가?",
+              "q": "오후 7시 이후에 시뮬레이션실을 사용하려고 예약할 때 추가로 무엇을 해야 하는가?",
               "choices": [
                 "두 시간으로 제한된다",
                 "교수진이 참석해야 한다",
-                "미리 요청해야 한다",
+                "예약을 제출할 때 저녁 출입을 함께 신청해야 한다",
                 "여름에는 이용할 수 없다"
               ]
             },
@@ -6404,7 +6404,7 @@
                 "수요일 오전 7시"
               ]
             },
-            "explain": "(C) “within 24 hours of discovering the problem”이고 월요일 오전 7시에 발견해 화요일 7시까지입니다. (A) 8시 반은 관리자 보고, (B) 당일 5시는 24시간 전, (D)는 48시간 뒤입니다. discover는 ‘발견하다’입니다.",
+            "explain": "(C) “within 24 hours of discovering the problem”이고 월요일 오전 7시에 발견해 화요일 7시까지입니다. (A) 8시 반은 관리자 보고, (B) 당일 5시는 발견 10시간 뒤라 마감보다 이르고, (D)는 48시간 뒤입니다. discover는 ‘발견하다’입니다.",
             "crossRef": true
           },
           {
@@ -6626,12 +6626,12 @@
                 "1,820달러"
               ]
             },
-            "explain": "(D) 정원 12명을 넘는 14명은 2회에 나누고, 재교육 6명은 1회입니다. “$120 per course”를 적용하면 14×85+6×45+3×120=1,820달러입니다. (A)와 (B)는 이전 인원 기준이고 (C)는 변경 후 합계와 다릅니다. booking fee는 ‘예약비’입니다.",
+            "explain": "(D) 정원 12명을 넘는 14명은 2회에 나누고, 재교육 6명은 1회입니다. “$120 per course”를 적용하면 14×85+6×45+3×120=1,820달러입니다. (A)는 기존 인원에 예약비를 한 번만 더한 값, (B)는 기존 견적입니다. (C)는 변경 후 금액보다 30달러가 적습니다. booking fee는 ‘예약비’입니다.",
             "crossRef": true
           },
           {
             "type": "inference",
-            "q": "How many courses will the home need in total?",
+            "q": "How many separate training sessions will the home need to book in total?",
             "choices": [
               "Two",
               "Four",
@@ -6640,7 +6640,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "이 시설에 모두 몇 회의 과정이 필요한가?",
+              "q": "이 시설은 교육을 모두 몇 회 예약해야 하는가?",
               "choices": [
                 "2회",
                 "4회",
@@ -6655,7 +6655,7 @@
             "type": "synonym",
             "q": "In the letter, the word \"figures\" in the paragraph about changed staffing numbers is closest in meaning to",
             "choices": [
-              "amounts",
+              "prices",
               "drawings",
               "numbers",
               "results"
@@ -6664,13 +6664,13 @@
             "ko": {
               "q": "편지에서 변경된 교육 인원을 설명하는 문단의 “figures”와 뜻이 가장 가까운 것은 무엇인가?",
               "choices": [
-                "금액",
+                "가격",
                 "그림",
                 "수치",
                 "결과"
               ]
             },
-            "explain": "(C) “14 care assistants now need … not 12”라 figures는 바뀐 참가 인원수를 말합니다. (A) 지출 금액, (B) 도면, (D) 시험 결과가 바뀐 내용이 아닙니다. staffing figures는 ‘인력 수치’입니다.",
+            "explain": "(C) “14 care assistants now need … not 12”라 figures는 바뀐 참가 인원수를 말합니다. (A) 교육 단가, (B) 도면, (D) 시험 결과가 바뀐 내용이 아닙니다. staffing figures는 ‘인력 수치’입니다.",
             "ref": {
               "passage": 2,
               "paragraph": 1
