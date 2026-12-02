@@ -4297,7 +4297,7 @@
         ],
         "paragraphsKo": [
           "최근 프로젝트 파일 몇 개에 상업적 배포를 라이선스가 허용하지 않는 서체가 들어 있습니다. 데스크톱 라이선스는 보통 그 서체로 디자인하는 것은 허용하지만, 완성된 고객 결과물과 함께 서체 파일을 {1} 것까지 항상 허용하지는 않습니다. 패키지를 내보내기 전에 공유 라이브러리에서 각 서체 옆의 라이선스 설명을 확인해 주십시오.",
-          "라이브러리는 겨울 동안 재정리되었습니다. 그 이후로 많은 서체의 이름표가 {2}, 그래서 예전 즐겨찾기로는 올바른 페이지가 열리지 않습니다. 폴더 트리 대신 검색창을 사용해 주십시오. {3} 라이선스 열은 해당 서체를 인쇄소에 보낼 수 있는지도 보여 줍니다.",
+          "라이브러리는 겨울 동안 재정리되었습니다. 그 이후로 많은 서체의 이름표가 {2}. 그래서 예전 즐겨찾기로는 올바른 페이지가 열리지 않습니다. 폴더 트리 대신 검색창을 사용해 주십시오. {3} 라이선스 열은 해당 서체를 인쇄소에 보낼 수 있는지도 보여 줍니다.",
           "고객이 저희가 제공할 수 없는 서체를 요청하면 승인 목록에 있는 비슷한 오픈 라이선스 서체를 제안해 주십시오. {4} 예외는 파일이 저희 시스템을 떠나기 전에 스튜디오 매니저의 승인을 받아야 합니다."
         ],
         "questions": [
@@ -4324,20 +4324,20 @@
           {
             "type": "tense",
             "choices": [
-              "changed",
+              "changing",
               "were changing",
               "will change",
               "have changed"
             ],
             "ko": {
               "choices": [
-                "바뀌었다",
-                "바뀌고 있었다",
-                "바뀔 것이다",
-                "바뀌어 왔다"
+                "바뀌는 중입니다",
+                "바뀌고 있었습니다",
+                "바뀔 것입니다",
+                "바뀌었습니다"
               ]
             },
-            "explain": "“Since then”을 기준으로 겨울 정리 이후 달라진 레이블이 지금 북마크에 영향을 주므로 (D) have changed다. (A) changed는 현재까지 생긴 변화를 나타내지 않고, (B) were changing은 과거에 진행 중이던 동작이다. (C) will change는 아직 바뀌지 않았지만 앞으로 바뀐다고 한다. bookmark는 페이지를 다시 열기 위해 저장한 주소다.",
+            "explain": "“Since then”을 기준으로 겨울 정리 이후 달라진 레이블이 지금 북마크에 영향을 주므로 (D) have changed다. (A) changing만으로는 이 문장에 필요한 정형 서술어를 만들 수 없고, (B) were changing은 과거에 진행 중이던 동작이다. (C) will change는 아직 바뀌지 않았지만 앞으로 바뀐다고 한다. bookmark는 페이지를 다시 열기 위해 저장한 주소다.",
             "blank": 2,
             "answer": 3
           },
@@ -4345,19 +4345,19 @@
             "type": "connector",
             "choices": [
               "Otherwise",
-              "Nevertheless",
+              "At the time",
               "In addition",
-              "Meanwhile"
+              "Consequently"
             ],
             "ko": {
               "choices": [
                 "그렇지 않으면",
-                "그럼에도 불구하고",
+                "당시",
                 "또한",
-                "한편"
+                "따라서"
               ]
             },
-            "explain": "“the licensing column shows whether a family may be sent to a printer”는 검색창 사용에 더해 살펴볼 안내라 (C) In addition이다. (A) Otherwise는 검색을 하지 않을 경우처럼 읽히고, (B) Nevertheless는 앞 문장과 대조한다. (D) Meanwhile은 보통 동시에 진행되는 다른 일을 소개한다. family는 굵기 등이 달라도 기본 모양이 같은 글꼴 계열이다.",
+            "explain": "“the licensing column shows whether a family may be sent to a printer”는 검색창 사용에 더해 살펴볼 안내라 (C) In addition이다. (A) Otherwise는 검색을 하지 않을 경우처럼 읽히고, (B) At the time은 이미 지나간 정리 시점을 가리킨다. (D) Consequently는 결과를 이끄는 표현이지만 검색창을 사용한다고 라이선스 열의 용도가 생기지는 않는다. family는 굵기 등이 달라도 기본 모양이 같은 글꼴 계열이다.",
             "blank": 3,
             "answer": 2
           },
