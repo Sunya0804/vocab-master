@@ -503,7 +503,7 @@
         "q": "Is the new hire certified to run the overhead crane?",
         "choices": [
           "He hired a crane for the day.",
-          "Yes, the crane is new.",
+          "The crane was painted yellow.",
           "Her training finishes next week."
         ],
         "answer": 2,
@@ -511,7 +511,7 @@
           "q": "신입 직원이 천장 크레인 운전 자격이 있나요?",
           "choices": [
             "그는 하루 동안 크레인을 빌렸어요.",
-            "네, 크레인이 새것이에요.",
+            "크레인은 노란색으로 칠했어요.",
             "교육이 다음 주에 끝나요."
           ]
         },
@@ -519,7 +519,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "“Her training finishes next week”는 신입의 크레인 교육이 다음 주에 끝나 아직 자격이 없음을 암시하므로 (C)다. (A)는 hire를 크레인을 빌린다는 뜻으로 사용했고, (B)의 새 장비 여부는 조작 자격과 무관하다.",
+        "explain": "(C) “Her training finishes next week”는 신입 직원의 교육이 아직 끝나지 않아 자격도 갖추지 못했다는 간접 답변이다. (A)는 크레인을 빌리는 일, (B)는 크레인의 색을 말한다. be certified to는 ‘~할 자격을 인증받다’이다.",
         "test": 21,
         "id": "m-p2-21-13"
       },
@@ -556,7 +556,7 @@
         "choices": [
           "The bridge reopened last spring.",
           "I'll check the archive room.",
-          "Yes, it's a long bridge."
+          "The bridge is nearly a kilometer long."
         ],
         "answer": 1,
         "ko": {
@@ -564,14 +564,14 @@
           "choices": [
             "그 다리는 지난봄에 다시 열었어요.",
             "기록 보관실을 확인해 볼게요.",
-            "네, 긴 다리예요."
+            "그 다리는 길이가 거의 1킬로미터예요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“I'll check the archive room”은 도면이 남아 있는지 기록 보관실에서 찾아보겠다는 말이라 (B)다. (A)는 다리를 다시 개통한 계절이고, (C)는 다리 자체의 길이를 설명한다. 둘 다 도면 보유 여부와는 관계가 없다.",
+        "explain": "(B) “I'll check the archive room”은 교량 도면이 남아 있는지 기록 보관실을 확인하겠다는 답이다. (A)는 교량이 재개통한 시기, (C)는 교량의 길이를 말한다. blueprint는 ‘설계 도면’이다.",
         "test": 21,
         "id": "m-p2-21-15"
       },
