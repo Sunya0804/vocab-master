@@ -321,7 +321,7 @@
         "q": "Could you set up two more chairs at the head table?",
         "choices": [
           "I'll bring them over in a minute.",
-          "The copier was repaired this morning.",
+          "The table is set for dinner.",
           "Yes, the chair was comfortable."
         ],
         "answer": 0,
@@ -329,7 +329,7 @@
           "q": "상석에 의자를 두 개 더 놓아 주시겠어요?",
           "choices": [
             "곧 갖다 드릴게요.",
-            "복사기는 오늘 아침에 수리했어요.",
+            "테이블은 만찬용으로 세팅했어요.",
             "네, 의자가 편했어요."
           ]
         },
@@ -337,7 +337,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "“I'll bring them over in a minute”라며 의자 두 개를 가져오겠다고 해 (A)다. (B)는 복사기를 수리한 시점을 말하고, (C) 이미 앉아 본 의자의 편안함을 말한다. bring over는 물건을 이쪽으로 가져오다라는 뜻이다.",
+        "explain": "“I'll bring them over in a minute”라며 의자 두 개를 가져오겠다고 해 (A)다. (B) 식사 준비가 됐다는 말은 주빈석의 의자 추가와 다르고, (C) 이미 앉아 본 의자의 편안함을 말한다. bring over는 물건을 이쪽으로 가져오다라는 뜻이다.",
         "test": 35,
         "id": "m-p2-35-06"
       },
@@ -347,7 +347,7 @@
         "q": "How should we arrange the seats for the panel discussion?",
         "choices": [
           "The panel starts at two.",
-          "The spare badges are in the drawer.",
+          "Four speakers are confirmed.",
           "The moderator usually decides that."
         ],
         "answer": 2,
@@ -355,7 +355,7 @@
           "q": "패널 토론 좌석은 어떻게 배치할까요?",
           "choices": [
             "패널은 2시에 시작해요.",
-            "여분 명찰은 서랍에 있어요.",
+            "연사 네 분이 확정됐어요.",
             "진행자가 보통 정해요."
           ]
         },
@@ -363,7 +363,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“The moderator usually decides that”에서 토론 좌석 배치 결정권자가 사회자라고 알려 줘 (C)다. (A) 오후 2시는 시작 시각이고, (B)는 여분 명찰을 보관한 위치를 알려 준다. moderator는 토론 진행을 맡는 사회자다.",
+        "explain": "“The moderator usually decides that”에서 토론 좌석 배치 결정권자가 사회자라고 알려 줘 (C)다. (A) 오후 2시는 시작 시각이고, (B) 발표자 네 명이 확정됐다는 말만으로는 좌석 배치가 정해지지 않는다. moderator는 토론 진행을 맡는 사회자다.",
         "test": 35,
         "id": "m-p2-35-07"
       },
@@ -556,7 +556,7 @@
         "choices": [
           "They're reviewing the floor plan.",
           "The dinner starts at seven.",
-          "The catalogue has a blue cover."
+          "They sponsored two tables."
         ],
         "answer": 0,
         "ko": {
@@ -564,14 +564,14 @@
           "choices": [
             "배치도를 검토 중이래요.",
             "만찬은 7시에 시작해요.",
-            "카탈로그 표지는 파란색이에요."
+            "테이블 두 개를 후원했어요."
           ]
         },
         "trap": [
           "wh-mismatch",
           "repeat-word"
         ],
-        "explain": "“They're reviewing the floor plan”에서 후원사가 아직 연회장 배치도를 검토 중이라 (A)다. (B) 저녁의 시작 시각은 좌석 평이 아니고, (C)는 카탈로그 표지의 색을 설명한다. floor plan은 공간 구성과 배치를 보여 주는 평면도다.",
+        "explain": "“They're reviewing the floor plan”에서 후원사가 아직 연회장 배치도를 검토 중이라 (A)다. (B) 저녁의 시작 시각은 좌석 평이 아니고, (C) 후원한 테이블 수는 자리 배치에 대해 밝힌 의견이 아니다. floor plan은 공간 구성과 배치를 보여 주는 평면도다.",
         "test": 35,
         "id": "m-p2-35-15"
       },
@@ -580,7 +580,7 @@
         "difficulty": 3,
         "q": "How do we handle guests who arrive without a ticket?",
         "choices": [
-          "The clock in the office is new.",
+          "The ticket window opened at noon.",
           "The organizers are still working that out.",
           "Two hundred tickets were sold."
         ],
@@ -588,7 +588,7 @@
         "ko": {
           "q": "티켓 없이 오는 손님은 어떻게 처리하나요?",
           "choices": [
-            "사무실 시계는 새것이에요.",
+            "매표소는 정오에 문을 열었어요.",
             "주최 측이 아직 방법을 정하는 중이에요.",
             "티켓 200장이 팔렸어요."
           ]
@@ -597,7 +597,7 @@
           "wh-mismatch",
           "repeat-word"
         ],
-        "explain": "“The organizers are still working that out”은 표 없는 손님을 어떻게 응대할지 아직 정하는 중이라는 말이라 (B)다. (A)는 사무실 시계가 새것이라는 말이고, (C) 판매량을 알아도 표 없는 손님을 들일지는 정해지지 않는다. work something out은 해결 방법을 찾는 것이다.",
+        "explain": "“The organizers are still working that out”은 표 없는 손님을 어떻게 응대할지 아직 정하는 중이라는 말이라 (B)다. (A) 매표소가 열린 시각으로 대응을 알 수 없고, (C) 판매량을 알아도 표 없는 손님을 들일지는 정해지지 않는다. work something out은 해결 방법을 찾는 것이다.",
         "test": 35,
         "id": "m-p2-35-16"
       },
@@ -789,7 +789,7 @@
         "q": "Should we serve the cake at the table or at the buffet?",
         "choices": [
           "Twenty cakes would be too many.",
-          "Who took that photo by the coat check?",
+          "Who cleaned the buffet counter yesterday?",
           "Let's ask the bride which she prefers."
         ],
         "answer": 2,
@@ -797,7 +797,7 @@
           "q": "케이크는 테이블에서 나눠 드릴까요, 뷔페에 둘까요?",
           "choices": [
             "케이크 스무 개는 너무 많아요.",
-            "코트 보관소 옆에서 저 사진을 찍은 건 누구예요?",
+            "어제 뷔페대를 누가 닦았어요?",
             "신부님께 어느 쪽이 좋은지 물어봐요."
           ]
         },
@@ -805,7 +805,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "“Let's ask the bride which she prefers”에서 신부가 선호하는 제공 방식을 확인하려 하므로 (C)다. (A) 케이크 수량을 묻지 않았고, (B)는 코트 보관소 옆에서 사진을 찍은 사람을 묻는다. which she prefers는 둘 중 어느 쪽을 더 원하는지다.",
+        "explain": "“Let's ask the bride which she prefers”에서 신부가 선호하는 제공 방식을 확인하려 하므로 (C)다. (A) 케이크 수량을 묻지 않았고, (B) 뷔페대를 어제 누가 닦았는지 묻고 있어 이번 행사에서 케이크를 내는 방식을 정하지 않는다. which she prefers는 둘 중 어느 쪽을 더 원하는지다.",
         "test": 35,
         "id": "m-p2-35-24"
       },
