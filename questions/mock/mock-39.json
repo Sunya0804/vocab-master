@@ -10,20 +10,20 @@
         "photoType": "single",
         "place": "office",
         "image": "images/mock/m1-39-1-v2.webp",
-        "alt": "실내에서 남자가 가슴 앞에 납작한 서류 묶음을 두 손으로 들고 있다. 뒤쪽에 문과 벽에 붙은 안내표가 보인다.",
+        "alt": "남자가 몸 앞에 납작한 직사각형 물체를 두 손으로 들고 서 있다. 뒤쪽에는 문과 벽에 붙은 종이가 보인다.",
         "choices": [
           "He's opening the door of an office.",
           "He's sitting at a desk with a laptop.",
-          "A man is holding a bundle of files in front of him.",
-          "The files have been left on the floor."
+          "A man is holding a flat rectangular object in front of him.",
+          "The man is picking something up from the floor."
         ],
         "answer": 2,
         "ko": {
           "choices": [
             "남자가 사무실 문을 열고 있다.",
             "남자가 노트북이 있는 책상에 앉아 있다.",
-            "남자가 몸 앞에 서류 묶음을 들고 있다.",
-            "서류철이 바닥에 놓여 있다."
+            "남자가 몸 앞에 납작한 직사각형 물체를 들고 있다.",
+            "남자가 바닥에서 물건을 집어 들고 있다."
           ]
         },
         "trap": [
@@ -31,7 +31,7 @@
           "absent",
           "position"
         ],
-        "explain": "(C) 'a bundle of files'는 한데 모은 서류 묶음이다. 남자는 두 팔을 앞으로 내밀어 납작한 묶음을 든 채 서 있다. (A)는 문 손잡이에 손을 대지 않는다, (B)는 남자는 의자에 앉아 있지 않다, (D)는 서류 묶음은 바닥에 내려놓지 않았다."
+        "explain": "(C) 남자는 납작한 직사각형 물체를 두 손으로 몸 앞에 들고 있다. in front of him은 남자의 몸 앞쪽이라는 뜻이다. (A) 문 손잡이에 손을 대지 않고, (B) 노트북이 있는 책상에 앉아 있지 않으며, (D) 몸을 숙여 바닥에서 물건을 집지 않고 서 있다."
       },
       {
         "id": "m-p1-39-02",
@@ -45,7 +45,7 @@
           "A woman is standing beside a bucket in front of a panel.",
           "She's scraping paint off a door.",
           "She's washing a window with a bucket.",
-          "The whole fence has already been painted."
+          "The bucket is resting on a bench."
         ],
         "answer": 0,
         "ko": {
@@ -53,7 +53,7 @@
             "여자가 판 앞에서 양동이 옆에 서 있다.",
             "여자가 문에서 페인트를 긁어내고 있다.",
             "여자가 양동이로 창문을 씻고 있다.",
-            "울타리 전체가 이미 칠해져 있다."
+            "양동이가 벤치 위에 놓여 있다."
           ]
         },
         "trap": [
@@ -61,7 +61,7 @@
           "association",
           "position"
         ],
-        "explain": "(A) 'beside a bucket'는 양동이 옆이라는 뜻이다. 여자는 큰 판 앞에서 손잡이가 있는 통 가까이에 서 있다. (B)는 여자의 손에 긁개가 없다, (C)는 양동이 옆에 있지만 창을 씻지 않는다, (D)는 판에 페인트를 칠하는 모습이 없다."
+        "explain": "(A) 여자는 큰 판 앞에 서 있고, 가까운 쪽 바닥에 손잡이 달린 양동이가 있다. beside a bucket은 양동이 옆에 있다는 뜻이다. (B) 여자의 손에 페인트를 긁어낼 도구가 없고, (C) 여자는 창문을 닦고 있지 않으며, (D) 양동이는 벤치 위가 아닌 바닥에 있다."
       },
       {
         "id": "m-p1-39-03",
@@ -70,10 +70,10 @@
         "photoType": "single",
         "place": "home",
         "image": "images/mock/m1-39-3-v2.webp",
-        "alt": "여자가 탁자 위 열린 여행 가방 뒤에 서 있다. 왼쪽에는 접힌 천이 놓여 있다.",
+        "alt": "여자가 탁자 위 열린 가방 뒤에 서 있다. 가방 왼쪽에는 납작한 흰 물체가 놓여 있다.",
         "choices": [
           "She's unpacking a suitcase on a bed.",
-          "A woman is standing behind an open suitcase on a table.",
+          "A woman is standing behind an open case on a table.",
           "She's hanging clothes in a closet.",
           "The suitcase is closed on the bed."
         ],
@@ -81,7 +81,7 @@
         "ko": {
           "choices": [
             "여자가 침대 위 가방에서 짐을 꺼내고 있다.",
-            "여자가 탁자 위 열린 여행 가방 뒤에 서 있다.",
+            "여자가 탁자 위 열린 가방 뒤에 서 있다.",
             "여자가 옷장에 옷을 걸고 있다.",
             "가방이 침대 위에서 닫혀 있다."
           ]
@@ -91,7 +91,7 @@
           "action",
           "position"
         ],
-        "explain": "(B) 'an open suitcase on a table'는 탁자에 놓인 열린 여행 가방이다. 여자는 가방 뚜껑 뒤에 서 있고 접힌 천은 가방 왼쪽에 놓여 있다. (A)는 가방은 침대 위에 있지 않다, (C)는 옷을 옷장에 걸지 않는다, (D)는 가방의 안쪽이 보여 뚜껑이 닫힌 상태가 아니다."
+        "explain": "(B) 여자는 탁자 위 열린 가방 뒤에 서 있다. an open case는 뚜껑이 열려 안이 보이는 가방이다. (A) 여자는 침대 위에서 짐을 꺼내지 않고, (C) 옷을 거는 동작이나 옷장이 보이지 않으며, (D) 가방은 닫히지 않았고 탁자 위에 놓여 있다."
       },
       {
         "id": "m-p1-39-04",
@@ -160,18 +160,18 @@
         "photoType": "object",
         "place": "transport",
         "image": "images/mock/m1-39-6-v2.webp",
-        "alt": "주차된 차량의 열린 화물칸 안에 종이 상자 여러 개가 놓여 있다.",
+        "alt": "차량의 열린 화물칸 안에 상자 여러 개가 나란히 놓여 있다.",
         "choices": [
-          "Cartons are visible inside a parked van.",
-          "The van's rear doors are closed.",
+          "Several boxes can be seen inside a vehicle.",
+          "The doors to the cargo area are closed.",
           "A driver is unloading a box.",
           "A hand truck is standing on top of the boxes."
         ],
         "answer": 0,
         "ko": {
           "choices": [
-            "주차된 밴 안에 상자들이 보인다.",
-            "밴의 뒷문이 닫혀 있다.",
+            "차량 안에 상자가 여러 개 보인다.",
+            "화물칸 문이 닫혀 있다.",
             "기사가 상자를 내리고 있다.",
             "손수레가 상자 위에 올라가 있다."
           ]
@@ -181,7 +181,7 @@
           "absent",
           "position"
         ],
-        "explain": "(A) 'cartons are visible'는 종이 상자들이 눈에 보인다는 뜻이다. 열린 차량의 화물칸 바닥에 테이프가 붙은 상자 여러 개가 있다. (B)는 화물칸 문 두 쪽은 열려 있다, (C)는 상자를 꺼내는 운전자가 없다, (D)는 상자 위에 손수레가 없다."
+        "explain": "(A) 열린 차량 내부에 상자가 여러 개 보인다. can be seen은 눈으로 확인할 수 있다는 뜻이다. (B) 상자 앞쪽의 화물칸 문이 열려 있고, (C) 상자를 내리는 사람이 없으며, (D) 상자 위에 손수레가 놓여 있지 않다."
       }
     ],
     "2": [
@@ -668,7 +668,7 @@
         "choices": [
           "The lease is for three years.",
           "The parking garage was painted last month.",
-          "Then we can rent one out to a neighbor."
+          "Good, then we can both park here."
         ],
         "answer": 2,
         "ko": {
@@ -676,14 +676,14 @@
           "choices": [
             "계약 기간은 3년이에요.",
             "주차장은 지난달에 도색했어요.",
-            "그럼 하나를 이웃에게 빌려줘도 되겠네요."
+            "좋네요, 그럼 우리 둘 다 여기에 주차할 수 있겠어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“Then we can rent one out to a neighbor”는 주차면 두 개 중 하나를 이웃에게 빌려주자는 답이라 (C)다. (A) 3년은 임대차 기간이고, (B) 지난달 도색은 추가 주차면을 어떻게 쓸지와 다르다. rent out은 남에게 사용료를 받고 빌려주는 것이다.",
+        "explain": "“Good, then we can both park here”는 주차면 두 개를 두 사람이 하나씩 쓸 수 있다는 뜻이므로 (C)다. (A) 3년은 다른 계약 조건인 임대 기간이고, (B) 지난달에 주차장을 칠한 일은 확보한 주차면에 관한 반응이 아니다. parking space는 차 한 대를 댈 수 있는 자리다.",
         "test": 39,
         "id": "m-p2-39-17",
         "choiceOrder": [
@@ -1291,7 +1291,7 @@
           },
           {
             "s": "M2",
-            "t": "What about the currency exposure? We won't have the bank's report until Wednesday."
+            "t": "What about the currency exposure? We'll get preliminary figures on Wednesday, but we won't have the bank's final report until next week."
           },
           {
             "s": "W",
@@ -1317,7 +1317,7 @@
         "scriptKo": [
           "이사회가 목요일에 열려요. 어제 재무 자료를 보니 두 항목이 비어 있었어요.",
           "오늘 아침 연금 수치가 들어오자마자 그 페이지를 채웠어요.",
-          "환율 노출은 어떡하죠? 은행 보고서는 수요일까지 안 나와요.",
+          "환위험은 어떻게 하죠? 수요일에 잠정 수치가 들어오지만, 은행의 최종 보고서는 다음 주에야 나와요.",
           "그럼 최종 수치 대신 추세를 보여 줍시다.",
           "그 정도면 받아들일 만해요. 이사회는 주로 한도 안에 있는지 알고 싶어 하니까요.",
           "최종 보고서는 다음 주에 이어진다고 설명을 붙일게요.",
@@ -1362,11 +1362,11 @@
               "choices": [
                 "연금 수치",
                 "이사회 안건",
-                "은행의 환율 보고서",
+                "은행의 환위험 보고서",
                 "감사 요약"
               ]
             },
-            "explain": "“We won't have the bank's report until Wednesday”에서 환위험 보고서가 아직 없어 (C)다. (A) 연금 수치는 오늘 받아 써 넣었고, (B) 회의 안건이 빠졌다는 말이 없고, (D) 기다리는 것은 감사 요약이 아닌 은행 보고서다. currency exposure는 환율 변동에 따른 위험이다."
+            "explain": "“We won't have the bank's final report until next week”라서 아직 빠져 있는 자료는 (C) 은행의 환위험 보고서다. (A) 연금 수치는 아침에 받아 자료집에 넣었고, (B) 이사회 안건이 빠졌다는 말은 없으며, (D) 감사 요약을 기다리는 것도 아니다. currency exposure는 환율 변동으로 손실을 볼 수 있는 위험이다."
           },
           {
             "type": "intention",
@@ -2430,7 +2430,7 @@
         "scriptKo": [
           "30년 고정 금리 대출이 필요하고, 금리는 최소 45일 동안 고정되어야 해요.",
           "거래 완료가 7주 뒤니까 그 정도는 필요하겠네요. 취급 수수료는 어떻게 할까요?",
-          "1천 달러 아래여야 해요. 보증금 때문에 예산을 이미 늘렸거든요.",
+          "1천 달러 미만이어야 해요. 집을 살 때 낼 계약금으로 이미 예산이 빠듯해요.",
           "그럼 15년 옵션은 금리가 좋아 보여도 제외예요.",
           "네, 월 상환액이 너무 높아질 거예요. 나머지 조건에 맞는 30년 옵션은 어느 건가요?",
           "60일 고정이면서 수수료가 1천 달러 미만인 건 하나뿐이에요.",
@@ -3052,24 +3052,24 @@
           },
           {
             "type": "intention",
-            "q": "What does the speaker mean by \"with someone who has done the work\"?",
+            "q": "Why does the speaker suggest moving Mr. Jarvis to retail and assigning a junior consultant to the pricing study?",
             "choices": [
               "The clients have cancelled the projects",
               "The schedule is already perfect",
-              "A compromise keeps experienced staff on each project",
+              "All three projects can start, and an experienced consultant can review the pricing study.",
               "Ms. Grafton is leaving the firm"
             ],
             "answer": 2,
             "ko": {
-              "q": "화자가 \"그 일을 해 본 사람과 함께하게 된다\"고 말한 의도는 무엇인가?",
+              "q": "화자는 왜 자비스 씨를 소매 프로젝트로 옮기고 주니어 컨설턴트에게 가격 조사를 맡기자고 하는가?",
               "choices": [
                 "고객들이 프로젝트를 취소했다",
                 "일정이 이미 완벽하다",
-                "타협안으로 각 프로젝트에 경험자를 붙일 수 있다",
+                "세 프로젝트를 모두 시작할 수 있고 경험 있는 컨설턴트가 가격 조사를 검토할 수 있다.",
                 "그래프턴 씨가 회사를 떠난다"
               ]
             },
-            "explain": "“An experienced consultant can review the pricing study”라며 주니어가 시작한 일도 뒤에 숙련자가 검토할 수 있어 (C)다. (A) 세 사업은 월요일에 시작하고, (B) 기존 배치가 부족해 바꾸는 중이며, (D) 그래프턴은 은행 업무 후 검토를 한다. review the study는 조사 결과를 검토하는 것이다."
+            "explain": "“All three projects can start on Monday, and an experienced consultant can review the pricing study”라고 하므로 (C)다. (A) 프로젝트를 취소할 필요가 없고, (B) 소매 현장 경험자가 부족해서 기존 배치를 조정하며, (D) 그래프턴 씨는 은행 업무를 마친 뒤 가격 조사를 검토할 수 있다. review the pricing study는 가격 조사 결과를 검토한다는 뜻이다."
           },
           {
             "type": "next",
@@ -3760,7 +3760,7 @@
         "test": 39,
         "type": "prep-conj",
         "difficulty": 3,
-        "q": "The tenant may keep a pet ------- the landlord gives written approval.",
+        "q": "The lease requires written approval for pets. The tenant may keep a pet ------- the landlord gives that approval.",
         "choices": [
           "as if",
           "even if",
@@ -3768,8 +3768,8 @@
           "in case"
         ],
         "answer": 2,
-        "ko": "집주인이 서면으로 승인하는 경우에만 세입자는 반려동물을 기를 수 있다.",
-        "explain": "서면 허가가 있어야만 세입자가 반려동물을 기를 수 있으므로 (C) only if다. (A) as if는 마치 그런 상황인 것처럼 비교하고, (B) even if는 조건과 관계없이 허용한다는 말이 된다. (D) in case는 어떤 일에 대비하는 목적을 이끈다. written approval은 글로 받은 승인이다."
+        "ko": "임대차 계약에 따라 반려동물을 기르려면 서면 허가가 필요하다. 세입자는 집주인이 서면으로 허가한 경우에만 반려동물을 기를 수 있다.",
+        "explain": "“The lease requires written approval for pets”라는 조건이 있으므로 집주인의 허가가 있어야만 된다는 (C) only if가 맞다. (A) as if는 어떤 상황처럼 보인다는 비교를, (B) even if는 조건과 관계없이 성립한다는 양보를, (D) in case는 어떤 일에 대비한다는 목적을 이끈다. written approval은 글로 받은 허가다."
       },
       {
         "id": "m-p5-39-04",
@@ -3922,14 +3922,14 @@
         "difficulty": 2,
         "q": "The landlord responded ------- to the tenant's complaint about the heating.",
         "choices": [
-          "direct",
+          "directness",
           "direction",
           "directly",
           "directed"
         ],
         "answer": 2,
         "ko": "집주인은 난방에 관한 세입자의 항의에 직접 답했다.",
-        "explain": "집주인이 어떻게 답했는지 “responded … to the tenant's complaint”의 동사를 수식하는 (C) directly가 맞다. (A) direct는 직접적이라는 형용사나 지시하는 동사로 흔히 쓰며, (B) direction은 방향이라는 명사다. (D) directed는 지시되었다는 형태라 여기서 응답 방식을 꾸미지 않는다. respond directly는 중간에 다른 사람을 거치지 않고 직접 응답하다라는 뜻이다."
+        "explain": "“Responded … to the tenant's complaint”에서 집주인의 응답 방식을 나타내는 부사 (C) directly가 맞다. (A) directness는 솔직하거나 직접적인 성격을 가리키는 명사이고, (B) direction은 방향이나 지시를 뜻하는 명사다. (D) directed는 지시하다라는 동사의 과거형 또는 과거분사다. respond directly는 중간에 다른 사람을 거치지 않고 직접 답한다는 뜻이다."
       },
       {
         "id": "m-p5-39-14",
@@ -4144,7 +4144,7 @@
         "test": 39,
         "type": "vocab",
         "difficulty": 3,
-        "q": "The insurer will ------- the policyholder for the full cost of the repairs.",
+        "q": "The policyholder has already paid for the covered repairs and submitted the receipts. The insurer will ------- the policyholder for the full cost of the repairs.",
         "choices": [
           "charge",
           "bill",
@@ -4152,8 +4152,8 @@
           "reimburse"
         ],
         "answer": 3,
-        "ko": "보험사는 수리비 전액을 보험 계약자에게 상환할 것이다.",
-        "explain": "“for the full cost of the repairs”의 대상은 보험사가 보상할 지출이므로 (D) reimburse다. (A) charge는 보험 가입자에게 요금을 매기고, (B) bill은 지불을 요청한다. (C) invoice는 청구서를 발행해 가입자에게 비용을 요구하는 뜻이다. reimburse someone for는 상대가 이미 쓴 돈을 돌려주다라는 뜻이다."
+        "ko": "보험 가입자는 보장되는 수리비를 이미 내고 영수증을 제출했다. 보험사는 보험 가입자에게 수리비 전액을 돌려줄 것이다.",
+        "explain": "“The policyholder has already paid for the covered repairs”라고 했으므로 가입자가 먼저 낸 비용을 보험사가 돌려주는 (D) reimburse가 맞다. (A) charge는 요금을 부과하고, (B) bill은 대금을 청구하며, (C) invoice는 청구서를 발행해 대금을 요구한다. reimburse someone for는 상대가 이미 지출한 비용을 돌려준다는 뜻이다."
       },
       {
         "id": "m-p5-39-28",
@@ -5019,7 +5019,7 @@
             "q": "Why was the property claim declined?",
             "choices": [
               "The stock was stored in the wrong unit.",
-              "The damage was caused by rain entering an unrepaired roof.",
+              "Rain entered through a gap in an unrepaired section of the roof.",
               "The policy had expired before the storm.",
               "The surveyor could not visit the property."
             ],
@@ -5028,12 +5028,12 @@
               "q": "재산 손해 청구가 거절된 이유는 무엇인가?",
               "choices": [
                 "재고가 잘못된 호실에 보관되었다.",
-                "수리되지 않은 지붕으로 비가 들어와 손해가 발생했다.",
+                "지붕에서 수리하지 않은 부분의 틈으로 비가 들어왔다.",
                 "폭풍 전에 보험이 만료되었다.",
                 "사정인이 부동산을 방문하지 못했다."
               ]
             },
-            "explain": "“Rain entering through a roof that has not been maintained is excluded”인데 조사 결과 그 경우여서 (B)다. (A) 재고를 어느 구역에 뒀는지는 배제 근거가 아니고, (C) 보험 만료가 아니라 보장 범위 문제이며, (D) 사정인은 누수 위치를 확인했다. be excluded under는 조항에 따라 보장에서 빠진다는 뜻이다."
+            "explain": "“The repair was limited to the area around the skylight”이고 빗물이 들어온 틈은 반대편이었다. 관리되지 않은 지붕을 통해 들어온 빗물은 제4조에서 보장하지 않아 (B)다. (A) 6호에 재고를 보관한 일이 거절 사유가 아니고, (C) 폭풍 전에 보험이 만료됐다는 말이 없으며, (D) 사정인이 물이 들어온 경로를 확인했다. be excluded under는 해당 조항에 따라 보장에서 제외된다는 뜻이다."
           },
           {
             "type": "detail",
@@ -6578,7 +6578,7 @@
                 "8월 3일"
               ]
             },
-            "explain": "등록부의 “Opposition deadline / 12 August”가 (A)를 명시한다. (B) 7월 3일은 등록부의 5월 3일에 두 달을 더해도 나오지 않으며, (C) 9월 12일은 6월 12일 공개 후 석 달이다. (D) 8월 3일은 출원일의 날짜 숫자를 따르고 있지만 기준은 공개일이다. filed는 출원 접수, published는 공개를 뜻한다.",
+            "explain": "“The application was published on 12 June”에 이어 공고일부터 두 달 안에 이의 신청서를 내라고 하고, 등록부에도 마감일이 8월 12일이라고 나와 (A)다. (B) 7월 3일은 출원일인 5월 3일에 두 달을 더한 날짜라 기준일이 다르다. (C) 9월 12일은 공고일부터 석 달 뒤이고, (D) 8월 3일은 출원일부터 석 달 뒤다. notice of opposition은 상표 등록에 이의를 제기하는 신청서다.",
             "crossRef": true
           },
           {
