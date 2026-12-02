@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "restaurant",
+    "alt": "여자가 탁자 뒤에 서서 줄무늬 천의 가장자리에 양손을 대고 있다. 오른쪽에 작은 둥근 그릇이 있다.",
+    "choices": [
+      "She's spreading a cloth over a table.",
+      "She's folding the tablecloth into a drawer.",
+      "She's wiping the table with a sponge.",
+      "Some plates have been set on the table."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "여자가 테이블 위로 식탁보를 펼쳐 덮고 있다.",
+        "여자가 식탁보를 개어 서랍에 넣고 있다.",
+        "여자가 스펀지로 테이블을 닦고 있다.",
+        "테이블 위에 접시들이 놓여 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "absent"
+    ],
+    "explain": "(A) 'spreading a cloth over a table'는 탁자 위로 천을 펼치는 동작이다. 여자의 양손이 펼쳐진 천의 먼 쪽 두 지점을 잡고 있다. (B)는 천은 서랍이 아니라 펼쳐진 탁자 위에 있다, (C)는 여자가 손에 스펀지를 들지 않았다, (D)는 오른쪽의 둥근 물건은 작은 그릇 하나다.",
+    "id": "m-p1-31-01",
+    "test": 31,
+    "image": "images/mock/m1-31-1-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "office",
+    "alt": "여자가 카운터 위 여러 칸으로 나뉜 정리함의 가운데 칸에 작은 카드 키 한 장을 넣고 있다.",
+    "choices": [
+      "She's wiping the front desk with a cloth.",
+      "She's handing a key to a guest.",
+      "She's sorting key cards into a box.",
+      "The card slots are all filled."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "여자가 천으로 프런트 데스크를 닦고 있다.",
+        "여자가 손님에게 열쇠를 건네고 있다.",
+        "여자가 카드 키를 상자에 정리해 꽂고 있다.",
+        "카드 꽂이의 칸이 모두 채워져 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "absent",
+      "position"
+    ],
+    "explain": "(C) 'sorting key cards into a box'는 카드 키를 칸이 있는 상자에 정리한다는 뜻이다. 여자의 손이 얇은 카드를 빈 칸 안으로 넣고 있다. (A)는 카운터를 닦는 천을 들고 있지 않다, (B)는 카드를 받아 가는 손님이 없다, (D)는 카드가 들어가지 않은 칸도 보인다.",
+    "id": "m-p1-31-02",
+    "test": 31,
+    "image": "images/mock/m1-31-2-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "transport",
+    "alt": "여자가 독립형 기계 옆 바닥에 서 있다.",
+    "choices": [
+      "She's inserting a card into a machine.",
+      "A woman is standing next to a machine.",
+      "She's pulling a ticket from a slot.",
+      "A suitcase is lying open on the floor."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "여자가 기계에 카드를 넣고 있다.",
+        "여자가 기계 옆에 서 있다.",
+        "여자가 배출구에서 표를 뽑고 있다.",
+        "여행 가방이 바닥에 열린 채 놓여 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "position"
+    ],
+    "explain": "(B) 'standing next to a machine'는 기계 옆에 서 있다는 뜻이다. 여자의 한쪽에 몸통과 조작부가 있는 세로형 장비가 있다. (A)는 여자의 손에 카드가 없다, (C)는 문에서 표를 꺼내는 동작이 없다, (D)는 열린 여행 가방이 바닥에 없다.",
+    "id": "m-p1-31-03",
+    "test": 31,
+    "image": "images/mock/m1-31-3-v2.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "store",
+    "alt": "받침대에 설치된 재단용 마네킹 양쪽에 한 사람씩 서 있다.",
+    "choices": [
+      "Two people are standing beside a mannequin.",
+      "They're folding jackets into boxes.",
+      "The mannequin is wearing a pair of pants.",
+      "A customer is trying on a jacket."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "두 사람이 마네킹 옆에 서 있다.",
+        "두 사람이 재킷을 개어 상자에 넣고 있다.",
+        "마네킹이 바지를 입고 있다.",
+        "손님이 재킷을 입어 보고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "wearing",
+      "absent"
+    ],
+    "explain": "(A) 'beside a mannequin'는 마네킹 옆이라는 뜻이다. 몸통만 있는 재단 모형이 받침대 위에 있고 양옆에 한 명씩 서 있다. (B)는 재킷을 담는 상자가 없다, (C)는 마네킹은 바지 차림이 아니다, (D)는 재킷을 입어 보는 사람이 없다.",
+    "id": "m-p1-31-04",
+    "test": 31,
+    "image": "images/mock/m1-31-4-v2.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "object",
+    "place": "restaurant",
+    "alt": "실내 탁자 두 개에 각각 흰 접시와 컵이 놓여 있다.",
+    "choices": [
+      "Some dishes are being cleared from the tables.",
+      "The chairs have been placed on top of the tables.",
+      "Place settings have been laid out on the tables.",
+      "A vase has been knocked over on the floor."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "테이블에서 접시들이 치워지고 있다.",
+        "의자들이 테이블 위에 올려져 있다.",
+        "테이블마다 자리 세팅이 놓여 있다.",
+        "꽃병이 바닥에 넘어져 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "position"
+    ],
+    "explain": "(C) 'place settings have been laid out'는 각 자리의 식기가 미리 놓여 있다는 뜻이다. 두 탁자에 접시와 컵이 여러 자리로 나뉘어 있다. (A)는 식기를 치우는 사람이 없다, (B)는 탁자 위에 의자가 올라가 있지 않다, (D)는 꽃병이 바닥에 넘어져 있지 않다.",
+    "id": "m-p1-31-05",
+    "test": 31,
+    "image": "images/mock/m1-31-5-v2.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "warehouse",
+    "alt": "선반의 위쪽 두 단에 접힌 리넨이 포개져 있고 아래 칸은 비어 있다.",
+    "choices": [
+      "The cart is filled with dirty towels.",
+      "A worker is folding a sheet on a table.",
+      "The lowest shelf is full of pillows.",
+      "Folded linens are stacked on the shelves."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "운반차가 더러운 수건으로 가득 차 있다.",
+        "작업자가 테이블에서 시트를 개고 있다.",
+        "맨 아래 선반이 베개로 가득 차 있다.",
+        "접힌 리넨이 선반에 쌓여 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "absent",
+      "position"
+    ],
+    "explain": "(D) 'folded linens are stacked'는 접은 천류가 쌓여 있다는 뜻이다. 위쪽 두 선반에 접힌 천들의 겹이 보인다. (A)는 더러운 수건이 든 카트가 없다, (B)는 천을 접고 있는 사람이 없다, (C)는 가장 아래 선반은 비어 있다.",
+    "id": "m-p1-31-06",
+    "test": 31,
+    "image": "images/mock/m1-31-6-v2.webp"
+  }
+]
