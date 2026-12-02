@@ -8,6 +8,7 @@
 | 26회 | 200 | 15 | 19 | 3 |
 | 27회 | 200 | 13 | 17 | 3 |
 | 28회 | 200 | 14 | 19 | 5 |
+| 29회 | 200 | 14 | 16 | 4 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -225,3 +226,37 @@
 | m-p7-28-14 3번 | high | 11월 기탁에 할증이 붙지만 공지는 할증이 연간 보관료에 적용되는지 별도 수수료인지 설명하지 않는다. | `Deposits in other months incur a one-time surcharge of 10 percent of the first year's storage fee.` / `다른 달에 기탁하면 첫해 보관료의 10%를 한 번 추가 청구합니다.`로 명시한다. |
 | m-p7-28-14 5번 | critical | 정답 B는 일부를 4월까지 보류할 수 있는지 묻지만 보낸 사람은 전량을 한꺼번에 맡기고 4월까지 기다리지 않겠다고 한다. | 질문을 `What does Mr. Carmichael say about the deposit date?`로, B를 `He prefers to deposit all the samples in November rather than wait until April.` / `4월까지 기다리기보다 11월에 전량 기탁하고 싶어 한다.`로 바꾼다. |
 | m-p7-28-15 1번 | medium | `What information does … provide?`는 정보의 내용을 묻는데 보기 전부가 목적을 나타내는 `To …` 구조다. | `What is the purpose of the webpage?` / `웹페이지의 목적은 무엇인가?`로 고친다. |
+| 29회 Part 1 | medium | 1~6번 모두 회색 3D 모형으로 사물의 용도와 작업 동작이 구분되기 어렵다. | 실제 작업과 장소가 명확한 사진으로 바꾸고 보기와 alt를 사진에 맞춘다. |
+| m-p1-29-01 | high | 남자는 병을 눈높이로 들고 검사하는 모습이 아니다. alt의 투명 액체·셔터 문·포장 테이프도 보이지 않는다. | A를 `A man is holding a bottle next to an open box.` / `남자가 열린 상자 옆에서 병을 들고 있다.`로 바꾸고 같은 사실을 alt와 해설에 쓴다. |
+| m-p1-29-02 | critical | 사람은 바닥에 서 있고 아래는 화분과 돌이 놓여 있다. 무릎을 꿇고 구덩이에 어린 나무를 심는 정답 C의 동작은 확인되지 않는다. | C를 `A woman is standing beside a potted plant.` / `여자가 화분 옆에 서 있다.`로 하고 alt에서 `식물이 든 화분과 막대 모양 도구 옆에 여자가 서 있다.`라고 묘사한다. |
+| m-p1-29-03 | critical | 사진의 바퀴 달린 받침에서 유모차의 좌석·접이 구조를 확인하기 어렵고, 접는 A와 펴는 B의 진행 방향도 구분할 수 없다. | B를 `Two people are standing beside a wheeled cart.` / `두 사람이 바퀴 달린 수레 옆에 서 있다.`로, A를 `They are both seated.` / `두 사람 모두 앉아 있다.`로 바꾼다. C는 `The man is standing behind a bus.` / `남자가 버스 뒤에 서 있다.`로 바꾼다. |
+| m-p1-29-05 | high | 병은 위 두 선반에 나란히 놓여 있지만 모두 단색이고, alt·해설의 색깔별 배열과 바닥 상자는 확인되지 않는다. | alt와 해설을 `작은 병들이 위쪽 두 선반에 놓여 있고 맨 아래 선반은 비어 있다.`로 고친다. |
+| m-p1-29-06 | high | 사진은 사슬이 늘어진 낮은 울타리와 기둥을 보여 준다. 네 개의 개찰구, 세 개의 열린 투입구, 바닥 노란 선은 없다. | A를 `A chain hangs across a low gate.` / `낮은 출입문에 사슬이 걸려 있다.`로 바꾸고 alt와 해설에는 출입문, 사슬, 옆 기둥을 적는다. |
+| m-p2-29-22 | critical | `I'm off this weekend`만으로는 부탁을 거절하는지 시간이 가능하다는 뜻인지 구분할 수 없다. C는 `Yes`로 수락하며 오전 근무 여건도 말한다. | B를 `I can't. I'll be out of town this weekend.` / `어려워요. 이번 주말에는 다른 지역에 가요.`로, C를 `The weekday shift ends at noon.` / `평일 근무는 정오에 끝나요.`로 바꾼다. |
+| m-p3-29-01 2번 | high | 후원기관의 서면 승인은 예산을 옮기기 위한 요건이다. 질문은 승인 요청서에 그런 승인을 넣어야 한다고 전제한다. | `What is needed before the funds can be moved?` / `예산 항목 간에 자금을 옮기기 전에 무엇이 필요한가?`로 고친다. |
+| m-p3-29-05 2번 | high | 기록 없이 네 상자를 나눠 주었으면 실제 재고가 시스템보다 적어야 한다. 대본의 실제 40, 시스템 36은 반대다. | `I have thirty-six boxes of the new allergy tablets, but the system shows forty.` / `새 알레르기 약이 실제로는 36상자 있는데 시스템에는 40상자로 나옵니다.`로 고친다. |
+| m-p3-29-06 3번 | medium | 두 여성이 차례로 할 일을 말하지만 질문은 어느 여성인지 지정하지 않는다. | `What will the first woman do next?` / `첫 번째 여자는 다음에 무엇을 할 것인가?`로 고친다. |
+| m-p3-29-09 3번 | high | 복도만 석고 벽이라고 한 뒤 콘크리트용 드릴을 빌리는 화요일에 복도 작업을 하고, 석고 벽은 수요일에 한다고 하여 작업 구역이 뒤섞였다. | `Tuesday for the concrete walls, then Wednesday for the plaster corridor.` / `화요일은 콘크리트 벽, 수요일은 석고 벽인 복도를 작업하죠.`로 고친다. |
+| m-p3-29-12 1번 | high | 대본은 견적 세 건에 화요일 보장 업체 한 곳이라고 하나 표는 업체 네 곳에 화요일 표시 두 건이다. 해설은 두 업체 모두 상자가 포함된다고 한 뒤 칼리오페는 별도라고 한다. | 대본을 `There are four quotes. Only one guarantees Tuesday delivery and includes the cold boxes.`로, 해설을 `던스미어는 화요일 배송과 냉장 상자를 함께 제공한다. 칼리오페의 상자는 별도다.`로 고친다. |
+| m-p3-29-13 1번 | high | 대본은 오전 뒤 셔틀이 소형 밴이라고 일반화한다. 오후 표에는 16시 15분과 17시 15분 대형 버스가 있다. | `The morning shuttles use the large bus. Some afternoon runs use smaller vans.` / `오전 셔틀은 대형 버스를 쓰고 오후 일부 편은 소형 밴을 써요.`로 고친다. |
+| m-p4-29-03 1번 | medium | 한 사람이 발표하지만 질문은 `speakers`라고 한다. | `What is the speaker discussing?` / `화자는 무엇을 이야기하는가?`로 고친다. |
+| m-p4-29-03 3번 | high | `the right journal`을 ‘제 학회지’로 옮겼다. 소유가 아니라 목표 독자에게 닿는 매체인지가 핵심이다. | 대본과 질문의 인용을 `적합한 학술지의 반 페이지 광고`로 고친다. |
+| m-p4-29-04 1번 | high | 재개관일이 영어는 21일, 한국어는 20일이다. | 한국어를 `21일에 다시 문을 열 예정입니다.`로 바꾼다. |
+| m-p4-29-06 2번 | critical | 의료 보조 과정이 전년보다 3주 일찍 마감됐다는 말로 다른 과정과 비교한 올해 최초 마감 순서를 알 수 없다. | `Which courses filled three weeks earlier than last year?` / `작년보다 3주 일찍 마감된 과정은 무엇인가?`로 고친다. |
+| m-p4-29-07 3번 | high | 보험 승인뿐 아니라 상대에게 임상 요약도 보내 달라고 요청한다. 단순히 무엇을 기다리느냐는 질문은 B와 D를 구분하기 어렵다. | `What does the speaker want to receive before sending an ambulance?` / `화자는 구급차를 보내기 전에 무엇을 받고 싶어 하는가?`로 고친다. |
+| m-p4-29-08 1번 | medium | 한 사람이 표지 시안을 비교한다. 1번과 3번 질문은 복수 화자를 가리킨다. | 1번을 `What is the speaker discussing?`, 3번을 `Which cover will the group most likely choose?`로 고치고 번역도 맞춘다. |
+| m-p5-29-09 | critical | 도서관의 `history collection`도 역사 관련 자료 모음을 뜻한다. 명사는 다른 명사를 수식할 수 있어 `historical collection`과 함께 성립한다. | B `history`를 `historicize`로 바꾼다. 해설은 `historical은 역사 관련 자료라는 의미를 더한다`로 고친다. |
+| m-p5-29-25 | critical | 운영비가 발생하는 빈도나 범위를 정하는 문맥이 없다. 지속 운영비 외에 일회성·초기·간헐적 운영비를 지원하지 않는다는 문장도 성립한다. | `The grant covers equipment purchases but does not pay the laboratory's ------- monthly operating expenses.`로 고치고 D `occasional`을 `occasionally`로 바꾼다. |
+| m-p6-29-02 4번 | critical | 공사에도 불구하고 평상시 영업을 한다는 `Nevertheless`와 동시에 평상시 영업을 한다는 `Meanwhile`가 모두 자연스럽다. | A `Nevertheless`를 `In other words` / `다시 말해`로 바꾼다. |
+| m-p6-29-03 1번 | critical | 새 공급처를 검증하는 맥락에서 시험 생산분을 자체 생산하거나 공급사에 주문하는 B와 D가 모두 가능하다. | `On our own pilot line next week, we will {1} the finished capsules using shells from the new supplier.`로 쓰고 D를 `return`으로 바꾼다. |
+| m-p6-29-03 2번 | high | `blister format`을 의약품 포장 용어가 아닌 ‘물집 포장 형식’으로 옮겼다. | `상용 주문품과 같은 블리스터 포장 방식으로 포장합니다.`로 고친다. |
+| m-p7-29-01 1번 | critical | 아침 9시부터 이미 상의 중인 시료는 채취 후 2시간 이내에 처리해야 한다. 오후 1시 슬롯으로는 배치 손실을 피할 수 없다. | `The hospital laboratory across the road has a free slot at nine thirty, before the two-hour deadline.` / `길 건너 병원 실험실에 2시간 시한 전인 9시 30분에 빈 시간이 있어요.`로 고친다. |
+| m-p7-29-01 2번 | high | 내일 아침은 기술자가 올 수 있는 시간이다. 그때 수리를 완료할 수 있다고 지문은 말하지 않는다. | `When can the technician come to inspect the centrifuge?` / `기술자는 원심분리기를 점검하러 언제 올 수 있는가?`로 고친다. |
+| m-p7-29-06 2번 | high | 본문은 사진이 `at least 300 dpi`여야 한다고 한다. 질문이 최솟값을 명시하지 않아 600dpi와 1,200dpi도 기준을 충족한다. | `What is the minimum resolution required for photographs at their printed size?` / `인쇄 크기에서 사진에 요구되는 최소 해상도는 얼마인가?`로 고친다. |
+| m-p7-29-09 4번 | critical | 12명 중 2명이 빠졌지만 대안도 2개 방에 각 6명으로 12명을 필요로 한다. 일정 조정이 확정됐다는 질문도 조건부 논의와 다르다. | `With ten patients, we can put five in each room if we shorten the lunch break.`를 대본에 넣고, `What is the backup plan if no replacements are available?` / `대체 인력을 구하지 못하면 어떤 방안을 쓰려 하는가?`로 묻는다. |
+| m-p7-29-13 1번 | high | `refused`는 편지의 셋째 문단에 있다. 문항은 넷째 문단을 가리킨다. | 질문을 `paragraph 3` / `셋째 문단`으로 고친다. |
+| m-p7-29-13 3번 | critical | 840L는 새 신장과에서 발생하는 양이다. 현재 720L 용량도 목요일이면 가득 찬다고 했으므로 총수요에 4개(960L)는 부족하다. | 메일에 `The renal unit requires a separate collection contract, and the 120 litres per day is the only waste covered by the new quote.`를 넣고 Q3은 `How many bins does the new renal unit need for its own waste?`로 고친다. |
+| m-p7-29-13 4번 | critical | 월 $380은 현재 사용 중인 용기 세 개의 기존 수요를 빼고 계산한 값이다. 전체 재단의 월 요금을 이 금액으로 산정할 근거가 없다. | `How much will the bins for the renal unit alone cost per month under the new quote?` / `새 견적에서 신장과 전용 용기의 월 요금은 얼마인가?`로 고친다. |
+| m-p7-29-14 3번 | critical | F-04 140상자는 재고 기록이 없어 어느 곳도 받지 않는다. 정답 300에는 이 상자가 포함되지만 기록 문제가 해결됐다는 지문이 없다. | `Assuming the inventory entries for F-04 are corrected before April 8, how many boxes will go to the storage supplier?` / `4월 8일 전에 F-04의 재고 기록을 보완하면, 보관 업체에 몇 상자를 보내게 되는가?`로 고친다. |
+| m-p7-29-14 4번 | critical | 외부 보관에 바로 보낼 수 있는 160상자는 주 $1,280이다. 기록 보완 후 300상자를 보낼 때만 $2,400이며, 보완 조건이 질문에 없다. | `If all 300 boxes requiring −80°C are accepted, what will the supplier charge per week?` / `영하 80도가 필요한 상자 300개를 모두 받으면 주당 얼마가 청구되는가?`로 고친다. |
+| m-p7-29-15 2번 | high | `a named contact`는 광고에서 임상 코드 문의 담당자를 뜻하고, 보안 문서는 별도로 접근 승인 담당자를 요구한다. 해설은 둘을 같은 역할로 처리한다. | D를 `A signed data-processing agreement and the name of an access approver.` / `서명한 데이터 처리 계약서와 접근 승인 담당자의 이름.`으로 고친다. |
