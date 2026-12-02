@@ -9,12 +9,12 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "warehouse",
-        "alt": "앞치마를 입은 여자가 양쪽 문이 열린 장의 아래 선반에 큰 두루마리를 내려놓고 있다.",
+        "alt": "앞치마를 입은 여자가 양쪽 문이 열린 장의 맨 아래 선반 앞에서 큰 두루마리를 양손으로 잡고 있다.",
         "choices": [
           "The woman is locking both cabinet doors.",
           "The woman is reaching for a roll above her head.",
           "The woman is unrolling paper across the floor.",
-          "The woman is putting a roll on a lower shelf."
+          "The woman is holding a roll at the bottom shelf."
         ],
         "answer": 3,
         "ko": {
@@ -22,7 +22,7 @@
             "여자가 장의 양쪽 문을 잠그고 있다.",
             "여자가 머리 위의 두루마리를 잡으려고 손을 뻗고 있다.",
             "여자가 바닥에 종이를 길게 펼치고 있다.",
-            "여자가 아래 선반에 두루마리를 놓고 있다."
+            "여자가 맨 아래 선반 앞에서 두루마리를 잡고 있다."
           ]
         },
         "trap": [
@@ -30,7 +30,7 @@
           "position",
           "action"
         ],
-        "explain": "(D) ‘putting a roll on a lower shelf’처럼 여성은 큰 두루마리를 장의 아래 선반에 내려놓는다. (A)는 양쪽 문은 잠기지 않고 열렸다, (B)는 두루마리는 낮은 곳에 있고 머리 위로 손을 뻗지 않는다, (C)는 종이를 길게 펴지 않고 말린 채 잡았다. ‘roll’은 종이 등을 둥글게 만 두루마리다.",
+        "explain": "“holding a roll at the bottom shelf”라는 (D)처럼 여성은 열린 장의 맨 아래 선반 앞에서 두루마리를 양손으로 잡고 있다. (A) 문은 모두 열려 있고, (B) 두루마리는 머리보다 아래에 있으며, (C) 바닥에 풀려 있지 않다. bottom shelf는 ‘맨 아래 선반’이다.",
         "image": "images/mock/m1-131-1.webp"
       },
       {
@@ -257,7 +257,7 @@
           ],
           "q": "대체 발표자는 어디서 대기하나요?"
         },
-        "explain": "(B) ‘In the room across from the main studio’는 대체 진행자가 주 스튜디오 맞은편 방에서 기다린다는 뜻이다. (A)는 진행자가 맡을 순서를 알려 준다, (C)는 기다린 시간의 길이를 말한다. ‘substitute presenter’는 다른 진행자를 대신하는 사람이다.",
+        "explain": "대체 발표자의 대기 장소는 (B)의 “In the room across from the main studio”대로 주 스튜디오 맞은편 방이다. (A)는 그가 개회 발표를 맡았다는 말이고, (C)는 발표자가 기다린 시간이다. across from은 ‘~의 맞은편에’라는 뜻이다.",
         "trap": [
           "repeat-word",
           "wh-mismatch"
@@ -3449,7 +3449,7 @@
         ],
         "answer": 2,
         "ko": "각 호를 인쇄하기 전에 교정팀은 사진 출처에 붙이는 날짜를 사진작가의 촬영 기록에 있는 날짜와 대조해 일치시켜야 한다.",
-        "explain": "(C) 사진 크레디트와 사진가 기록의 날짜를 인쇄 전에 일치시키라는 맥락이다. (A)는 divide는 값을 나누거나 분리한다, (B)는 count는 날짜를 비교하지 않고 개수를 센다, (D)는 transpose는 위치나 순서를 서로 바꾼다. ‘reconcile A with B’는 서로 다른 기록을 대조해 일치시키다라는 뜻이다."
+        "explain": "“the date recorded in the photographer's log”와 사진 출처란의 날짜를 대조해 맞춰야 하므로 (C) reconcile이 맞다. (A)는 나누기, (B)는 개수 세기, (D)는 순서를 바꾸기라 두 날짜의 불일치를 해소하는 작업이 아니다. reconcile ... with는 ‘~을 대조해 일치시키다’라는 표현이다."
       },
       {
         "id": "m-p5-131-04",
@@ -3561,7 +3561,7 @@
         ],
         "answer": 3,
         "ko": "승인 뒤 검토 위원회는 기존 열람자들이 부록을 다시 볼 수 있도록 접근 권한을 복구한다.",
-        "explain": "(D) 승인 뒤 같은 사람들이 다시 부록을 볼 수 있도록 닫혔던 접근 권한을 되돌려 준다. (A)는 construct는 구조를 만든다, (B)는 deliver는 물품이나 메시지를 보낸다, (C)는 require는 조건을 요구한다. ‘restore access’는 이전에 있던 접근 권한을 되살리다라는 뜻이다."
+        "explain": "“the same people can view it again”은 같은 열람자가 부록을 다시 볼 수 있다는 뜻이므로 (D) restore가 맞다. (A)는 구조를 만들고, (B)는 물건이나 메시지를 전달하고, (C)는 조건으로 요구한다는 뜻이다. restore access는 ‘이전의 접근 권한을 되돌리다’다."
       },
       {
         "id": "m-p5-131-11",
@@ -3609,7 +3609,7 @@
         ],
         "answer": 3,
         "ko": "주 파일에는 제한된 수치가 들어 있으므로 승인된 요약만 메일링 리스트에 배포해 주세요.",
-        "explain": "(D) 원본에는 공개 제한 수치가 있어 승인된 요약만 메일링 목록에 돌린다는 의미다. (A)는 erase는 삭제한다, (B)는 assemble은 내용을 모으거나 부품을 조립한다, (C)는 rehearse는 본행사 전에 연습한다. ‘distribute’는 정보를 여러 수신자에게 배포하다라는 뜻이다."
+        "explain": "“the main file contains restricted figures”라는 이유로 원본은 보내지 않고 승인된 요약만 메일 목록에 배포하므로 (D)가 맞다. (A) 삭제, (B) 모으거나 조립하기, (C) 사전 연습은 다수의 수신자에게 문서를 보내는 동작이 아니다. distribute는 ‘배포하다’다."
       },
       {
         "id": "m-p5-131-14",
@@ -3689,7 +3689,7 @@
         ],
         "answer": 1,
         "ko": "임시 안내판 모서리가 유리에 흠을 내지 않게 양쪽에 천을 대 주세요.",
-        "explain": "(B) 임시 표지의 모서리가 유리를 긁지 않게 천으로 감싸 완충하라는 문맥이다. (A)는 wash는 물로 씻는다, (C)는 wipe는 표면을 닦는다, (D)는 measure는 규격을 잰다. ‘pad’는 부드러운 재료를 대 충격이나 마찰을 줄이다라는 뜻이다."
+        "explain": "“so that they do not scratch the glass”라는 목적에 맞게 모서리에 부드러운 천을 대는 (B) pad가 맞다. (A) 물로 씻기, (C) 표면 닦기, (D) 치수 측정은 모서리가 유리에 직접 닿지 않게 보호하는 행동이 아니다. pad는 ‘완충재를 대다’라는 뜻이다."
       },
       {
         "id": "m-p5-131-19",
@@ -3737,7 +3737,7 @@
         ],
         "answer": 0,
         "ko": "교정쇄를 스캐너에 넣기 전에 헐거운 철심을 모두 제거해 주세요.",
-        "explain": "(A) 스캐너에 넣기 전에 느슨한 철심을 빼려는 문장이므로 ‘remove ... from’이 알맞다. (B)는 borrow는 다른 사람에게 빌린다, (C)는 replace는 다른 철심으로 바꾼다, (D)는 count는 철심 개수를 센다. ‘loose staple’은 종이에 단단히 박혀 있지 않은 철심이다."
+        "explain": "“before sending the pages through the scanner”라 했으므로 교정쇄를 스캔하기 전에 느슨한 철심을 빼는 (A) remove가 맞다. (B)는 빌리기, (C)는 다른 철심으로 바꾸기, (D)는 개수 세기로 철심이 빠진 상태를 만들지 않는다. loose staple은 ‘헐거운 철심’이다."
       },
       {
         "id": "m-p5-131-22",
@@ -3785,7 +3785,7 @@
         ],
         "answer": 3,
         "ko": "유통업체는 새 요금과 지난달에 청구한 금액 사이의 차액을 환불하기로 했다.",
-        "explain": "(D) 새 요율과 지난달 청구액 차이를 고객에게 돌려주기로 했다는 맥락이다. (A)는 reserve는 따로 남긴다, (B)는 withdraw는 계좌 등에서 인출한다, (C)는 submit은 심사나 처리에 낸다. ‘refund the difference’는 두 금액의 차액을 돌려주다라는 뜻이다."
+        "explain": "“the difference between the new rate and the amount charged last month”는 새 요율과 지난달 청구액의 차액이고 이를 돌려주는 (D) refund가 맞다. (A) 따로 남기기, (B) 계좌에서 인출하기, (C) 심사를 위해 제출하기는 고객에게 반환하는 동작이 아니다. refund the difference는 ‘차액을 돌려주다’다."
       },
       {
         "id": "m-p5-131-25",
@@ -3817,7 +3817,7 @@
         ],
         "answer": 1,
         "ko": "시연을 짧게 끝내도록 첫 쪽에 있는 설정 두 가지로 발언 범위를 제한해 주세요.",
-        "explain": "(B) 시연을 짧게 하기 위해 첫 페이지의 설정 두 가지만 이야기하라는 뜻이므로 ‘limit ... to’가 맞다. (A)는 advise는 조언한다, (C)는 prefer는 더 좋아한다, (D)는 depend는 어떤 것에 의존하다라는 뜻으로 보통 on이 따른다. ‘limit remarks to’는 발언 범위를 특정 내용까지로 제한하다라는 뜻이다."
+        "explain": "“To keep the demonstration short”라는 목적대로 발언 범위를 첫 페이지의 설정 두 가지에 한정하려 하므로 (B) limit이 맞다. (A)는 조언, (C)는 선호, (D)는 의존을 뜻한다. limit ... to는 ‘~을 특정 범위로 제한하다’라는 표현이다."
       },
       {
         "id": "m-p5-131-27",
@@ -4237,7 +4237,7 @@
                 "덮으세요"
               ]
             },
-            "explain": "(A) 두 카드의 가장자리 표시가 일치하면 같은 세트이므로 일반 카드와 무늬 카드를 표시대로 짝짓는다. (B)는 replace는 기존 카드를 다른 것으로 바꾼다, (C)는 reprint는 다시 찍는다, (D)는 cover는 겉을 덮는다. ‘pair A with B’는 A를 대응하는 B와 한 쌍으로 만들다라는 뜻이다."
+            "explain": "“their edges have matching marks”라고 했으므로 가장자리 표시가 같은 두 카드를 한 쌍으로 묶는 (A) pair가 맞다. (B) 대체, (C) 재인쇄, (D) 겉을 덮기는 표시를 대조해 원래 짝을 찾는 작업이 아니다. pair ... with는 ‘~와 짝을 이루게 하다’라는 표현이다."
           },
           {
             "blank": 2,
