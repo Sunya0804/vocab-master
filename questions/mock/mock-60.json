@@ -67,11 +67,11 @@
         "difficulty": 2,
         "photoType": "group",
         "place": "restaurant",
-        "alt": "두 여자가 탁자 뒤에 서서 가운데 놓인 큰 컵 쪽으로 손을 내밀고 있다. 탁자 오른쪽에는 작은 컵 세 개가 있다.",
+        "alt": "두 여자가 탁자 뒤에 서 있다. 가운데에 큰 컵 하나가 있고 오른쪽에 작은 컵 세 개가 놓여 있다.",
         "choices": [
           "They're placing an order at the counter.",
           "They're putting on their coats.",
-          "Two women are reaching toward a cup on a table.",
+          "There are several cups on the table in front of the two women.",
           "Both women are typing on laptops."
         ],
         "answer": 2,
@@ -79,7 +79,7 @@
           "choices": [
             "두 사람이 카운터에서 주문하고 있다.",
             "두 사람이 외투를 입는 중이다.",
-            "두 여자가 탁자 위 컵 쪽으로 손을 뻗고 있다.",
+            "두 여자 앞 탁자 위에 컵 여러 개가 놓여 있다.",
             "두 여자가 모두 노트북으로 타이핑하고 있다."
           ]
         },
@@ -88,7 +88,7 @@
           "wearing",
           "position"
         ],
-        "explain": "(C) ‘reaching toward a cup’는 컵을 향해 손을 뻗고 있다는 뜻이다. 두 여자의 손은 둘 사이 탁자에 놓인 큰 컵 쪽을 향해 있다. (A)는 별도로 주문을 받는 직원이 없다, (B)는 두 사람이 외투를 손에 들지 않았다, (D)는 탁자 위에 노트북이 없다.",
+        "explain": "(C)의 “several cups”는 컵 여러 개를 뜻한다. 두 여자 앞 탁자에 큰 컵 하나와 작은 컵 세 개가 놓여 있다. (A)의 주문을 받는 직원, (B)의 외투, (D)의 노트북은 보이지 않는다.",
         "id": "m-p1-60-03",
         "test": 60,
         "image": "images/mock/m1-60-3-v2.webp"
@@ -100,7 +100,7 @@
         "alt": "두 사람이 탁자 뒤에 서 있고 앞의 큰 작업대 위에 다리를 위로 향하게 놓은 작은 탁자가 있다.",
         "choices": [
           "They're carrying the table to a truck.",
-          "Two people are standing at a table with its legs facing up.",
+          "Two people are standing behind a table with an upside-down table on it.",
           "They're putting on hard hats.",
           "They're digging post holes."
         ],
@@ -108,7 +108,7 @@
         "ko": {
           "choices": [
             "두 사람이 테이블을 트럭으로 옮기고 있다.",
-            "두 사람이 다리를 위로 향하게 놓은 탁자 앞에 서 있다.",
+            "두 사람이 작은 탁자가 뒤집혀 놓인 작업대 뒤에 서 있다.",
             "두 사람이 안전모를 쓰는 중이다.",
             "두 사람이 기둥 구멍을 파고 있다."
           ]
@@ -118,7 +118,7 @@
           "wearing",
           "association"
         ],
-        "explain": "(B) ‘with its legs facing up’는 다리가 위쪽을 향한 상태다. 작업대에 닿은 것은 작은 탁자의 상판이며 다리는 위로 뻗어 있다. (A)는 두 사람이 탁자를 들어 트럭으로 옮기고 있지 않다, (C)는 안전모를 착용하고 있지 않다, (D)는 땅을 파는 도구나 구멍이 없다.",
+        "explain": "(B) ‘an upside-down table’은 상판이 아래로 가도록 뒤집은 탁자다. 작업대에 닿은 것은 작은 탁자의 상판이며 다리는 위로 뻗어 있다. (A)는 두 사람이 탁자를 들어 트럭으로 옮기고 있지 않다, (C)는 안전모를 착용하고 있지 않다, (D)는 땅을 파는 도구나 구멍이 없다.",
         "id": "m-p1-60-04",
         "test": 60,
         "image": "images/mock/m1-60-4-v2.webp"
@@ -190,24 +190,24 @@
         "difficulty": 3,
         "q": "Should we courier the contract or upload it?",
         "choices": [
-          "Uploading saves paper.",
+          "The buyer signed the contract last week.",
           "I'll wait for the buyer's instruction.",
-          "Yes, ship them today."
+          "Yes, the buyer received the invoice today."
         ],
         "answer": 1,
         "ko": {
           "q": "계약서를 택배로 보낼까요, 업로드할까요?",
           "choices": [
-            "업로드하면 종이를 아껴요.",
+            "구매자가 지난주에 계약서에 서명했어요.",
             "구매 측 지시를 기다릴게요.",
-            "네, 오늘 보내세요."
+            "네, 구매자는 오늘 청구서를 받았어요."
           ]
         },
         "trap": [
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "“I’ll wait for the buyer’s instruction”(구매자의 지시를 기다리겠다)는 (B)가 두 발송 방법을 정하기 전의 대응이다. (A)는 종이를 절약한다는 이점만 말한다. (C)는 Yes로 시작하며 계약서는 하나인데 them이라고 받는다. courier a contract는 계약서를 특송하다이다.",
+        "explain": "“I’ll wait for the buyer’s instruction”(구매자의 지시를 기다리겠다)라는 (B)는 발송 방법 결정을 미루자는 답이다. (A)는 이미 서명한 날짜이고, (C)는 청구서 수신 여부를 확인해 계약서 발송 방식에 답하지 않는다. courier a contract는 계약서를 특송하다이다.",
         "test": 60,
         "id": "m-p2-60-01"
       },
@@ -1723,7 +1723,7 @@
           },
           {
             "type": "detail",
-            "q": "What is free?",
+            "q": "What does the woman specifically say is free of charge?",
             "choices": [
               "The new suitcase",
               "The repair",
@@ -1732,7 +1732,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "무료인 것은 무엇인가?",
+              "q": "여자는 무엇에 비용이 들지 않는다고 명시하는가?",
               "choices": [
                 "새 캐리어",
                 "수리",
@@ -3748,14 +3748,14 @@
         "difficulty": 2,
         "q": "The missing parts had not arrived when the manager called on Monday. She asked whether the supplier ------- them by the coming Friday.",
         "choices": [
-          "delivers",
+          "delivering",
           "has delivered",
           "could deliver",
           "has been delivered"
         ],
         "answer": 2,
         "ko": "월요일에 관리자가 전화했을 때 빠진 부품은 아직 도착하지 않았다. 관리자는 공급업체가 다가오는 금요일까지 부품을 납품할 수 있는지 물었다.",
-        "explain": "월요일에도 물건이 안 왔고 그다음 금요일까지 납품할 수 있는지 물었으므로 (C)다. (A)는 공급자의 평소 행동이고, (B)는 이미 공급했는지를 묻는다. (D)는 공급자가 납품되는 대상으로 바뀐다. by the coming Friday는 다가오는 금요일까지이다."
+        "explain": "월요일에도 물건이 안 왔고 그다음 금요일까지 납품할 수 있는지 물었으므로 (C)다. (A)는 분사만으로는 whether 뒤의 절이 완성되지 않고, (B)는 이미 공급했는지를 묻는다. (D)는 공급자가 납품되는 대상으로 바뀐다. by the coming Friday는 다가오는 금요일까지이다."
       },
       {
         "id": "m-p5-60-11",
@@ -3926,12 +3926,12 @@
         "choices": [
           "collects",
           "collect",
-          "is collecting",
-          "has collected"
+          "is collected",
+          "have collected"
         ],
         "answer": 0,
         "ko": "현재 절차에 따라 실험실 기사는 매일 아침 8시 전에 시료를 채취한다.",
-        "explain": "현행 절차상 아침마다 시료를 채취하고 technician이 단수라 (A)다. (B)는 단수 주어에 맞는 어미가 없다. (C)는 진행 중, (D)는 지금까지의 완료다. collect samples는 시료를 채취하다이다."
+        "explain": "현행 절차상 아침마다 시료를 채취하고 technician이 단수라 (A)다. (B)는 단수 주어에 맞는 어미가 없다. (C)는 기사가 채취되는 대상이 되는 수동태다. (D)의 have는 단수 주어와 일치하지 않는다. collect samples는 시료를 채취하다이다."
       },
       {
         "id": "m-p5-60-22",
@@ -4104,7 +4104,7 @@
         "paragraphsKo": [
           "프론트 데스크의 방문자 기록부가 거의 가득 찼습니다. 화요일에 같은 양식의 새 기록부가 도착했습니다. {1} 기록부는 목요일부터 사용하십시오. 기존 기록부는 버리지 마십시오.",
           "헌 기록부는 앞으로 일주일 더 데스크에 두십시오. 이전 기록이 보안 확인에 필요할 때가 있어 당분간 두 기록부를 함께 참고하겠습니다. {2}",
-          "접수팀은 어제 오전 9시에 양식을 {3}. 접수 담당자는 각 줄에 회사명과 도착 시간을 적어야 합니다. 빈 줄은 지워 주십시오. 근무 시간 외에 방문자가 오{4} 같은 양식을 사용하십시오."
+          "접수팀은 어제 오전 9시에 양식을 {3}. 접수 담당자는 각 줄에 회사명과 도착 시간을 적어야 합니다. 빈 줄에는 줄을 그어 주십시오. 근무 시간 외에 방문자가 오{4} 같은 양식을 사용하십시오."
         ],
         "questions": [
           {
@@ -4114,17 +4114,17 @@
               "new",
               "old",
               "missing",
-              "spare"
+              "damaged"
             ],
             "ko": {
               "choices": [
                 "새",
                 "헌",
                 "사라진",
-                "여분의"
+                "손상된"
               ]
             },
-            "explain": "방문 기록부가 거의 다 찼고 교체품이 화요일에 도착했다. 목요일부터 쓸 것은 (A)의 새 기록부다. (B)는 이전 기록 열람용이고, (C)는 분실된, (D)는 일반적으로 예비로 남겨 둔이라는 뜻이다. replacement는 기존 물건을 대신하는 교체품이다.",
+            "explain": "방문 기록부가 거의 다 찼고 교체품이 화요일에 도착했다. 목요일부터 쓸 것은 (A)의 새 기록부다. (B)는 이전 기록 열람용이고, (C)는 분실된, (D)는 손상된이라는 뜻이라 막 도착한 교체 기록부를 가리키지 않는다. replacement는 기존 물건을 대신하는 교체품이다.",
             "answer": 0
           },
           {
@@ -4310,13 +4310,13 @@
           "Vantrel Support used to handle shift swaps by e-mail. Coordinators often replied after the request had already been filled. Some requests were answered twice.",
           "A shared board {1} in March. Staff now post an open shift and wait for a colleague to accept it. The board is visible to everyone on the floor.",
           "The board shows which shifts are still {2}, and the coordinator checks it each morning. Requests made by phone are entered by the coordinator.",
-          "The system has reduced duplicate replies. {3} a shift is taken, the board updates automatically. Staff say the change is easy to follow. {4}"
+          "The system has reduced duplicate replies. {3} a shift is taken, the board updates automatically. Staff say the change is easy to follow. {4} Rolling it out to new teams would require training more coordinators."
         ],
         "paragraphsKo": [
           "반트렐 지원팀은 예전에 이메일로 교대를 조정했습니다. 담당자가 답장을 보낼 때쯤에는 이미 변경이 끝나 있는 경우가 많았습니다. 어떤 요청은 두 번 답변되기도 했습니다.",
           "3월에 공유 게시판이 {1}. 직원들은 비어 있는 근무 시간을 올리고 동료가 받기를 기다립니다. 그 게시판은 층의 모든 사람이 볼 수 있습니다.",
           "게시판에는 아직 {2} 근무가 표시되고, 담당자가 매일 아침 확인합니다. 전화로 들어온 요청은 담당자가 직접 등록합니다.",
-          "이 시스템은 중복 답변을 줄였습니다. 근무가 정해지는 대로 {3} 게시판이 자동으로 갱신됩니다. 직원들은 이번 변경을 따라 하기 쉽다고 말합니다. {4}"
+          "이 시스템은 중복 답변을 줄였습니다. 근무를 맡을 사람이 {3}, 게시판이 자동으로 갱신됩니다. 직원들은 이번 변경을 따라 하기 쉽다고 말합니다. {4} 새 팀에서 이 시스템을 쓰려면 교대 담당자를 더 교육해야 합니다."
         ],
         "questions": [
           {
@@ -4366,17 +4366,17 @@
               "Once",
               "Although",
               "Unless",
-              "While"
+              "During"
             ],
             "ko": {
               "choices": [
-                "~하자마자",
-                "임에도 불구하고",
-                "하지 않는다면",
-                "하는 동안"
+                "정해지면 곧바로",
+                "정해졌는데도",
+                "정해지지 않으면",
+                "정해지는 기간에"
               ]
             },
-            "explain": "교대가 받아들여진 시점에 즉시 게시판을 갱신해 (A)다. (B)는 양보, (C)는 교대가 수락되지 않는 경우로 조건을 뒤집는다. (D)는 수락 중에 계속 갱신하는 뜻이 된다. be taken은 근무가 다른 직원에게 배정되다이다.",
+            "explain": "“The board updates automatically”가 교대 근무 담당자가 정해졌을 때 일어나므로 (A)의 Once가 맞다. (B)는 양보, (C)는 담당자가 정해지지 않았을 때로 조건을 뒤집는다. (D)는 기간을 나타내는 명사구를 받는다. take a shift는 한 차례 근무를 맡다이다.",
             "answer": 0
           },
           {
@@ -4396,7 +4396,7 @@
                 "각 근무 시간이 전보다 한 시간 길어졌다."
               ]
             },
-            "explain": "중복 응답이 줄고 사용하기 쉽다는 평가 뒤에 다른 팀으로 확대할 수 있다는 (B)가 이어진다. (A)는 예전 메일의 예외를 말하고, (C)는 아침에 확인한다는 설명과 어긋난다. (D)의 근무 시간 연장은 교대 신청 방법과 다르다. extend the system은 적용 대상을 확대하다이다.",
+            "explain": "중복 응답이 줄고 사용하기 쉽다는 평가 뒤에 (B)의 확대 가능성이 이어져야 다음 문장의 신규 팀 담당자 교육 조건이 자연스럽다. (A)는 예전 메일의 예외를 말하고, (C)는 아침에 확인한다는 설명과 어긋난다. (D)의 근무 시간 연장은 교대 신청 방법과 다르다. extend the system은 적용 대상을 확대하다이다.",
             "answer": 1
           }
         ]
@@ -4938,7 +4938,7 @@
           },
           {
             "type": "inference",
-            "q": "What is implied about the attached quotation?",
+            "q": "What does the letter say about the attached quotation?",
             "choices": [
               "It includes an extra charge for the lounge",
               "It assumes a room without a fixed table",
@@ -4947,7 +4947,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "첨부된 견적에 대해 추론할 수 있는 것은 무엇인가?",
+              "q": "편지에는 첨부된 견적에 대해 무엇이라고 나와 있는가?",
               "choices": [
                 "라운지 사용료가 추가되어 있다.",
                 "고정 테이블이 없는 방을 기준으로 했다.",
@@ -5406,7 +5406,7 @@
               "Yelwin Books accepts returns of unsold copies for sixty days after the invoice date. The number on the return form must match the number printed on the invoice; a customer who has lost the invoice can ask our accounts team for a copy, but the form cannot be completed from memory.",
               "Returns are checked by title rather than by the order in which they were packed. This lets the warehouse confirm the quantity of each book at once, though it means a customer who packed several titles in one box will see them listed separately. A returned copy with a broken spine is counted as unsold if the damage happened in transit.",
               "Credit appears on the next statement, not on the original invoice. The statement shows the return date beside each title, and the date used is the day the box arrives at the warehouse, not the day it was sent. A customer can see the status in the account portal after the check is complete.",
-              "Copies returned after sixty days are offered back to the customer at a reduced price. The warehouse writes to the customer before sending them, so a return can still be refused at that stage."
+              "Copies returned after sixty days are offered back to the customer at a reduced price. The warehouse writes to the customer before sending them, so the customer can still decline the offer."
             ]
           }
         ],
@@ -5418,7 +5418,7 @@
               "옐윈 도서는 청구서 날짜로부터 60일 동안 팔리지 않은 도서의 반품을 받습니다. 반품 양식의 번호는 청구서에 인쇄된 번호와 같아야 합니다. 청구서를 분실한 고객은 회계팀에 사본을 요청할 수 있지만 기억에 의존해 양식을 작성할 수는 없습니다.",
               "반품은 포장 순서가 아니라 제목별로 확인합니다. 이렇게 하면 창고에서 각 도서의 수량을 한 번에 확인할 수 있지만, 여러 제목을 한 상자에 넣은 고객은 품목이 따로 목록에 오르게 됩니다. 운송 중 등이 부러진 반품 도서는 팔리지 않은 것으로 처리합니다.",
               "대금은 원래 청구서가 아니라 다음 명세서에 표시됩니다. 명세서에는 각 제목 옆에 반품일이 적히는데, 그 날짜는 보낸 날이 아니라 상자가 창고에 도착한 날입니다. 확인이 끝나면 고객은 계정 포털에서 상태를 볼 수 있습니다.",
-              "60일이 지난 뒤에 반품된 도서는 할인된 가격으로 고객에게 다시 제안됩니다. 창고는 보내기 전에 고객에게 편지를 보내므로 그 단계에서 반품을 거절할 수도 있습니다."
+              "60일이 지난 뒤에 반품된 도서는 할인된 가격으로 고객에게 다시 제안됩니다. 창고는 보내기 전에 고객에게 편지를 보내므로 고객은 그 단계에서 되돌려 받겠다는 제안을 거절할 수도 있습니다."
             ]
           }
         ],
@@ -5492,7 +5492,7 @@
           },
           {
             "type": "detail",
-            "q": "What does the warehouse do before offering a late return back?",
+            "q": "What does the warehouse do before sending late returns back?",
             "choices": [
               "It destroys the copy",
               "It writes to the customer",
@@ -5501,7 +5501,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "기한이 지난 반품 도서를 되돌려 주기 전에 창고는 무엇을 하는가?",
+              "q": "창고는 기한이 지난 반품 도서를 고객에게 다시 보내기 전에 무엇을 하는가?",
               "choices": [
                 "해당 도서를 폐기한다.",
                 "고객에게 편지를 보낸다.",
@@ -6154,7 +6154,7 @@
             "q": "Under what circumstances can a tasting fee be applied to a later order?",
             "choices": [
               "When the customer books a second tasting",
-              "When the customer shows the receipt from the tasting",
+              "When the customer shows the original tasting receipt",
               "When the customer has ordered from the kitchen before",
               "When an administrator returns a blank order form"
             ],
@@ -6163,7 +6163,7 @@
               "q": "어떤 경우에 시식료를 이후 주문 금액에서 차감받을 수 있는가?",
               "choices": [
                 "고객이 두 번째 시식을 예약할 때",
-                "고객이 시식 영수증을 제시할 때",
+                "고객이 시식 영수증 원본을 제시할 때",
                 "고객이 그 주방에서 주문한 적이 있을 때",
                 "총무 담당자가 빈 주문서를 반납할 때"
               ]
@@ -6527,7 +6527,7 @@
                 "작업 단말기로 가져가 폐기한다."
               ]
             },
-            "explain": "고장품은 검사 여부를 “until the equipment office decides”로 기다리며 아래 선반에 두므로 (C)다. (A)처럼 즉시 보내지 않는다. (B)의 incoming은 신품이며, (D)의 폐기는 결정하기 전 하지 않는다. while a decision is pending은 결정을 기다리는 동안이다."
+            "explain": "장비에서 뺀 부품은 검사 여부를 “until the equipment office decides”로 기다리며 아래 선반에 두므로 (C)다. (A)처럼 즉시 보내지 않는다. (B)의 incoming은 신품이며, (D)의 폐기는 결정하기 전 하지 않는다. while a decision is pending은 결정을 기다리는 동안이다."
           },
           {
             "type": "inference",
