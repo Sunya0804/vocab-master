@@ -999,11 +999,11 @@
                 "쟁반을 싣기에는 크기가 작다.",
                 "주차장 입구 근처에 있어야 한다.",
                 "다른 고객에게 이미 판매됐다.",
-                "주중 뒤에야 돌아올 예정이다."
+                "오늘 이후 이번 주 안에 돌아올 예정이다."
               ],
               "q": "여자는 왜 오늘 밴을 이용할 수 없는가?"
             },
-            "explain": "(D) “isn't due back until Wednesday”라 빌릴 밴이 이번 주 후반에 돌아온다. (A)처럼 쟁반 크기 때문에 못 쓰지 않고 (B)의 주차장 입구나 (C)의 차량 판매는 사용하지 못하는 이유가 아니다. due back 돌아올 예정인."
+            "explain": "(D) “isn't due back until Wednesday”라 빌릴 밴이 수요일에야 돌아온다. (A)처럼 쟁반 크기 때문에 못 쓰지 않고 (B)의 주차장 입구나 (C)의 차량 판매는 사용하지 못하는 이유가 아니다. due back 돌아올 예정인."
           },
           {
             "type": "detail",
@@ -1094,7 +1094,7 @@
             "type": "reason",
             "q": "Why does the supplier want the forms back?",
             "choices": [
-              "To check how a new shoe fits at the front",
+              "To check whether the toe of a new shoe stretches too much",
               "To remove marks from the wooden heels",
               "To identify a cloth used for packaging",
               "To compare the prices of new cabinets"
@@ -1102,7 +1102,7 @@
             "answer": 0,
             "ko": {
               "choices": [
-                "새 구두 앞부분의 맞음새를 확인하려고",
+                "새 구두의 앞코가 너무 늘어나는지 확인하려고",
                 "나무 뒤꿈치 부분의 자국을 없애려고",
                 "포장에 쓰인 천을 식별하려고",
                 "새 견본장 가격을 비교하려고"
@@ -3884,8 +3884,8 @@
           "had sat"
         ],
         "answer": 0,
-        "ko": "구매 담당자는 뒤판의 윗부분이 돌출되지 않고 진열장과 같은 높이로 맞춰져야 한다고 요구했다.",
-        "explain": "(A) sit은 요청을 나타내는 requested that절에서 쓰는 동사 원형이다. (B)의 현재분사나 (C)의 to부정사는 절의 동사가 될 수 없고, (D)의 과거완료는 이미 마친 상태를 서술해 맞춰 달라는 요청에 맞지 않는다. sit flush 표면이 평평하게 맞닿다."
+        "ko": "구매 담당자는 뒤판의 윗부분이 돌출되지 않고 진열장 표면과 같은 면으로 맞춰져야 한다고 요구했다.",
+        "explain": "(A) sit은 요청을 나타내는 requested that절에서 쓰는 동사 원형이다. (B)의 현재분사나 (C)의 to부정사는 절의 동사가 될 수 없고, (D)의 과거완료는 이미 마친 상태를 서술해 맞춰 달라는 요청에 맞지 않는다. sit flush 인접한 표면과 높낮이 차이 없이 같은 면에 놓이다."
       },
       {
         "id": "m-p5-88-24",
@@ -3959,13 +3959,13 @@
         "q": "With a faster binding machine available locally, the company can ------- the time needed to produce a final copy.",
         "choices": [
           "exceed",
-          "track",
-          "allocate",
+          "misplace",
+          "cancel",
           "shorten"
         ],
         "answer": 3,
         "ko": "인근에서 더 빠른 제본 장비를 사용할 수 있어 회사는 최종본 제작에 드는 시간을 줄일 수 있다.",
-        "explain": "(D) shorten은 빠른 제본기로 완성본 제작의 소요 시간을 줄인다는 뜻이다. (A)의 초과, (B)의 기록 추적, (C)의 시간 배정은 제작 시간이 짧아지는 효과를 나타내지 않는다. binding 제본."
+        "explain": "(D) shorten은 빠른 제본기로 완성본 제작의 소요 시간을 줄인다는 뜻이다. (A)의 초과, (B)의 물건을 잘못 두기, (C)의 취소은 제작 시간이 짧아지는 효과를 나타내지 않는다. binding 제본."
       },
       {
         "id": "m-p5-88-29",
@@ -4380,7 +4380,7 @@
             "ko": {
               "choices": [
                 "안내는 매장마다 교대 근무가 끝날 때 납품 카트를 비우라고 할 것이다.",
-                "안내는 매장 직원들에게 사용할 수 없는 포장지를 표시된 선반에 올리라고 할 것이다.",
+                "안내문은 매장 직원들에게 쓸 수 없는 포장지를 표시된 선반 한곳에 쌓으라고 할 것이다.",
                 "매장은 가장 매끄러운 포장지를 다음 배송을 위해 매장에 두어도 된다.",
                 "일부 매장은 자체 카트로 상품을 운반했다."
               ]
@@ -4798,7 +4798,7 @@
             "choices": [
               "The shop has to supply another tool.",
               "The exterior is made of a different material.",
-              "A component has been taken out.",
+              "Some components have been removed.",
               "The positions were set up in reverse order."
             ],
             "answer": 2,
@@ -4806,7 +4806,7 @@
               "choices": [
                 "매장이 다른 공구를 제공해야 한다.",
                 "외관을 다른 소재로 만들었다.",
-                "부품 하나를 빼 두었다.",
+                "내부 부품 일부를 제거했다.",
                 "위치를 역순으로 설정했다."
               ],
               "q": "시연용 손잡이는 왜 잠기지 않는가?"
@@ -5350,7 +5350,7 @@
               ],
               "q": "보조 직원은 카드마다 무엇을 적어야 하는가?"
             },
-            "explain": "(B) “write the order number on the blank side”대로 주문 번호를 카드 뒤에 쓴다. (A)의 콘센트 위치, (C)의 개장 시각, (D)의 묶음 가격은 카드를 주문에 맞추는 식별값이 아니다. blank side 빈 면."
+            "explain": "(B) “write the order number on the blank side”대로 주문 번호를 카드의 빈 면에 쓴다. (A)의 콘센트 위치, (C)의 개장 시각, (D)의 묶음 가격은 카드를 주문에 맞추는 식별값이 아니다. blank side 빈 면."
           },
           {
             "type": "detail",
@@ -5567,7 +5567,7 @@
               "A stand for the mirror",
               "The frame already attached to it",
               "The glass from the showroom model",
-              "The published dimensions of the frame"
+              "The original mounting hardware still attached to a wall mirror"
             ],
             "answer": 0,
             "ko": {
@@ -5575,11 +5575,11 @@
                 "거울 받침대",
                 "이미 부착된 거울 틀",
                 "전시장 제품에 들어 있는 유리",
-                "공개된 거울 틀 치수"
+                "벽걸이 거울에 그대로 달려 있는 기존 설치 부품"
               ],
               "q": "중고 거울 가격에 무엇이 포함되지 않는가?"
             },
-            "explain": "(A) “includes the attached frame but not a stand”라 가격에 거치대가 빠졌다. (B)의 프레임은 포함되고 (C)의 유리는 거울 본체다. (D)의 치수는 사이트에 게시할 정보이며 구매 물품이 아니다. attached 부착된."
+            "explain": "(A) “includes the attached frame but not a stand”라 가격에 거치대가 빠졌다. (B)의 프레임은 포함되고 (C)의 유리는 거울 본체다. (D)의 설치 부품은 벽걸이 거울에 달려 있으면 함께 판매한다. attached 부착된."
           },
           {
             "type": "detail",
@@ -5665,7 +5665,7 @@
               ],
               "q": "글레인 씨는 언제 직접 거울을 받을 수 있는가?"
             },
-            "explain": "(C) “once I return from another shoot at four”라 홀로 수령할 수 있는 것은 또 다른 촬영을 마친 뒤다. (A)의 전시장 출발 전이 아니고 (B)의 문은 두 시 뒤 열린다. (D)의 통화는 기사에게 제안한 일이다. shoot 촬영 작업."
+            "explain": "(C) “once I return from another shoot at four”라 직접 수령할 수 있는 때는 다른 촬영을 마치고 돌아온 뒤다. (A)의 전시장 출발 전이 아니고 (B)의 문은 두 시 뒤 열린다. (D)의 통화는 기사에게 제안한 일이다. shoot 촬영 작업."
           }
         ]
       },
@@ -6393,7 +6393,7 @@
             "body": [
               "당사 작업장은 두꺼운 종이에 인쇄하는 카드용으로 선으로만 그린 도안과 단색으로 면을 채운 도안을 만들 수 있다. 윤곽만 있는 그림에는 얇은 판을 사용한다. 채워진 도형에는 모양이 작더라도 넓은 판을 사용한다. 직원은 이미지 전체 크기가 아니라 종이 두께에 맞춰 압력을 조절한다.",
               "반복 도안은 띠 하나에 교정쇄를 만들어 양쪽 끝이 맞닿는지 확인한다. 교정쇄는 도안이 어떻게 이어지는지를 보여 줄 수 있지만 완성 카드는 아니다. 단일 도안은 평평한 일반 교정쇄를 요청한다. 수정을 요청하는 고객은 바꿀 부분만 표시한다. 수정이 경미하면 원래 주석이 보이는 스케치면 충분하다.",
-              "고객은 평일 오전 중 편한 날 카운터에서 첫 시험 인쇄물을 확인할 수 있다. 보조 직원이 승인한 배치와 판이 맞는지 확인할 수 있도록 제출한 도안을 인쇄해 가져온다. 용지의 색조 차이가 보이면 실제 도안 변경과 별도로 적는다. 종이 구매 담당자가 색조 메모를 확인하며, 작업장은 도안 메모를 판을 준비한 보조 직원에게 전달한다. 교정쇄를 접지 않고 가져가려면 봉투를 지참한다."
+              "고객은 두 평일 중 어느 날이든 오전에 카운터에서 첫 시험 인쇄물을 확인할 수 있다. 보조 직원이 승인한 배치와 판이 맞는지 확인할 수 있도록 제출한 도안을 인쇄해 가져온다. 용지의 색조 차이가 보이면 실제 도안 변경과 별도로 적는다. 종이 구매 담당자가 색조 메모를 확인하며, 작업장은 도안 메모를 판을 준비한 보조 직원에게 전달한다. 교정쇄를 접지 않고 가져가려면 봉투를 지참한다."
             ]
           },
           {
