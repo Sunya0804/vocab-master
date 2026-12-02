@@ -129,12 +129,12 @@
         "difficulty": 2,
         "photoType": "object",
         "place": "store",
-        "alt": "금속 테이블 모서리 아래에 등받이 없는 나무 의자가 놓여 있다. 테이블 위에는 접은 직물 샘플이 있다.",
+        "alt": "금속 탁자의 앞쪽 다리 옆에 등받이 없는 나무 의자가 놓여 있다. 테이블 위에는 접은 직물 샘플이 있다.",
         "choices": [
           "A fabric sample has been spread over the floor.",
           "A metal table has been set against a couch.",
           "A wooden stool has been turned upside down.",
-          "A wooden stool has been placed beneath a table."
+          "A wooden stool is standing beside a table leg."
         ],
         "answer": 3,
         "ko": {
@@ -142,7 +142,7 @@
             "직물 견본 하나가 바닥에 펼쳐져 있다.",
             "금속 테이블 하나가 소파에 바싹 붙어 있다.",
             "나무 의자 하나가 뒤집혀 있다.",
-            "나무 의자 하나가 테이블 아래에 놓여 있다."
+            "등받이 없는 나무 의자 하나가 탁자 다리 옆에 서 있다."
           ]
         },
         "trap": [
@@ -150,7 +150,7 @@
           "position",
           "position"
         ],
-        "explain": "(D) “A wooden stool has been placed beneath a table”가 근거다. 테이블 상판 아래에 등받이 없는 나무 의자가 바로 세워져 있다. (A)의 직물은 탁자 위에 접혀 있고 (C)와 달리 의자 다리가 바닥에 닿아 있으며, (B)와 달리 소파와 탁자 사이에 간격이 있다. beneath 아래에.",
+        "explain": "(D) “A wooden stool is standing beside a table leg”가 근거다. 탁자 앞쪽 다리 바로 옆에 등받이 없는 나무 의자가 바로 세워져 있다. (A)의 직물은 탁자 위에 접혀 있고 (C)와 달리 의자 다리가 바닥에 닿아 있으며, (B)와 달리 소파와 탁자 사이에 간격이 있다. beside 옆에.",
         "image": "images/mock/m1-91-5.webp"
       },
       {
@@ -220,14 +220,14 @@
         "choices": [
           "The goods came back on Friday.",
           "Please sign the parcel slip as well.",
-          "The quality desk assigns an inspector each morning."
+          "The inspector assigned by the quality desk signs off on them."
         ],
         "answer": 2,
         "ko": {
           "choices": [
             "상품은 금요일에 돌아왔어요.",
             "소포 전표에도 서명해 주세요.",
-            "품질 관리 데스크에서 매일 아침 검사원 한 명을 지정해요."
+            "품질 관리 데스크에서 지정한 검사원이 사진을 승인해요."
           ],
           "q": "하자 상품 사진은 누가 승인하나요?"
         },
@@ -235,7 +235,7 @@
           "related-word",
           "similar-sound"
         ],
-        "explain": "(C) “The quality desk assigns an inspector each morning”이라 불량 상품의 사진은 당일 배정된 검사원이 승인한다. (A)의 금요일은 상품이 돌아온 날이고 (B)는 소포 전표에 서명해 달라는 요청이다. sign off on 승인하다."
+        "explain": "(C) “The inspector assigned by the quality desk signs off on them”이라 불량 상품의 사진은 품질 관리 데스크가 배정한 검사원이 승인한다. (A)의 금요일은 상품이 돌아온 날이고 (B)는 소포 전표에 서명해 달라는 요청이다. sign off on 승인하다."
       },
       {
         "id": "m-p2-91-03",
@@ -3758,7 +3758,7 @@
         "test": 91,
         "type": "vocab",
         "difficulty": 3,
-        "q": "The dated photograph will ------- the employee's account of how the display looked before the rail was bent.",
+        "q": "The dated photograph shows the rail still straight and will ------- the employee's account that it had not yet bent.",
         "choices": [
           "summarize",
           "corroborate",
@@ -3766,7 +3766,7 @@
           "precede"
         ],
         "answer": 1,
-        "ko": "날짜가 있는 사진은 난간이 휘기 전 진열 모습에 관한 직원의 설명을 뒷받침할 것이다.",
+        "ko": "날짜가 찍힌 사진에는 난간이 곧게 보이므로 당시에는 아직 휘지 않았다는 직원의 설명을 뒷받침한다.",
         "explain": "(B) corroborate는 사진 등 독립된 자료로 설명을 뒷받침한다는 뜻이다. (C)는 설명을 대체하고 (D)는 설명보다 먼저이며 (A)는 설명을 요약한다는 뜻이라 날짜가 있는 사진의 입증 기능과 다르다. account 설명."
       },
       {
@@ -4263,7 +4263,7 @@
                 "예약"
               ]
             },
-            "explain": "(C)의 inspection은 덮개를 살펴보며 기록한 실측과 연결된다. (D)의 예약, (A)의 알림, (B)의 약속는 치수를 얻은 점검의 기록을 뜻하지 않는다. full width 전체 너비."
+            "explain": "(C)의 inspection은 덮개를 살펴보며 기록한 실측과 연결된다. (D)의 예약, (A)의 알림, (B)의 약속은 치수를 얻은 점검의 기록을 뜻하지 않는다. full width 전체 너비."
           },
           {
             "blank": 2,
@@ -4747,7 +4747,7 @@
               ],
               "q": "봉사자는 왜 방문 시각을 기록해야 하는가?"
             },
-            "explain": "(C) 다음 봉사자가 앞쪽만 물을 줄지 전부 줄지 판단하는 데 기록을 쓴다. (D)의 공사 시각, (B)의 방문객 체류 시간, (A)의 자전거 자리 예약은 기록 목적이 아니다. tray 모종 트레이."
+            "explain": "(C) 지문의 “decide whether to water only the front trays or all of them”처럼 다음 봉사자가 어느 트레이에 물을 줄지 판단하는 데 기록을 쓴다. (D)의 공사 시각, (B)의 방문객 체류 시간, (A)의 자전거 자리 예약은 기록 목적이 아니다. tray 모종 트레이."
           }
         ]
       },
@@ -4834,7 +4834,7 @@
               ],
               "q": "인사말 뒤 두 번째 문단에서 ‘disregard’와 뜻이 가장 가까운 것은?"
             },
-            "explain": "(A) 이미 발송 준비가 끝나 금요일 전에 올 수 있는 요약본을 처리할 필요가 없다는 문맥이므로 ignore다. (D)와 (B)의 재발송이나 수정은 할 일이 아니고 (C)의 준비는 발송 서비스가 이미 끝냈다. digest 요약본.",
+            "explain": "(A) “If the message arrives, please disregard it”은 발송 준비가 끝난 요약본을 한 번 더 받더라도 무시하라는 뜻이므로 ignore와 같다. (D)와 (B)의 재발송이나 수정은 할 일이 아니고 (C)의 준비는 발송 서비스가 이미 끝냈다. digest 요약본.",
             "ref": {
               "passage": 0,
               "paragraph": 2
@@ -5117,7 +5117,7 @@
               ],
               "q": "프로그램 확대 결정에는 무엇이 영향을 미치는가?"
             },
-            "explain": "(D) 배송 때문에 수리 시간이 하루를 초과해 늘어나지 않아야 다른 지역에도 열 수 있다. (A)의 문자는 선택 서비스, (C)의 번호 기록은 접수 절차이며, (B)의 판매 지점 수를 평가 기준으로 삼지 않는다. arrangement 방식."
+            "explain": "(D) “do not add more than one day to the repair time”에 따라 배송으로 수리 기간이 하루 넘게 길어지지 않아야 시범 사업을 확대할 수 있다. (A)의 문자는 선택 서비스, (C)의 번호 기록은 접수 절차이며, (B)의 판매 지점 수를 평가 기준으로 삼지 않는다. arrangement 방식."
           }
         ]
       },
@@ -5236,7 +5236,7 @@
               ],
               "q": "오후 3시 8분에 힐 씨가 “광택을 보여 주기 전에 이음새를 보여 주세요”라고 쓴 뜻은 무엇인가?"
             },
-            "explain": "(B) 기사 주제가 페인트로 가리는 부분이고 이어 옆에서 이음새를 찍자고 한다. (C)는 미완성 상태를 보여 주려는 목적과 반대이고, (D)의 기사 배치와 (A)의 광택 내는 방법은 논의하지 않는다. seam 이음새."
+            "explain": "(B) “The story is about what the paint covers up”이라 기사에 페인트 전 이음새가 선명하게 보여야 한다. (C)는 미완성 상태를 보여 주려는 목적과 반대이고, (D)의 기사 배치와 (A)의 광택 내는 방법은 논의하지 않는다. seam 이음새."
           },
           {
             "type": "detail",
@@ -5391,7 +5391,7 @@
               ],
               "q": "다음 문장이 들어갈 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “봉사자들이 상자를 납작하게 펴지 않기로 한 주된 이유는 그 받침대였다.”"
             },
-            "explain": "(B) 바로 앞에 folded supports가 처음 나오므로 “Those supports”가 자연스럽게 받는다. (A)에는 받침대가 아직 없고 (C)는 정기 수거, (D)는 비용과 공간 검토 이야기라 받침대를 이어 설명하기에 멀리 있다. flatten 납작하게 펴다."
+            "explain": "(B) 바로 앞에서 “a pair of folded supports”를 처음 언급하므로 삽입 문장의 받침대가 그 두 개를 가리킨다. (A)에는 받침대가 아직 없고 (C)는 정기 수거, (D)는 비용과 공간 검토 이야기라 받침대를 이어 설명하기에 멀리 있다. flatten 납작하게 펴다."
           }
         ]
       },
@@ -5518,7 +5518,7 @@
               ],
               "q": "다음 문장이 들어갈 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “그 약속 덕분에 아이들이 치기 전에 피아노 소리를 확인할 수 있습니다.”"
             },
-            "explain": "(C) 직전의 조율사 방문이 “That appointment”의 선행 내용이고, 뒤에 아이들의 첫 연습이 이어진다. (A)에는 조율 일정이 없고 (B)는 수거 경로, (D)는 이미 연습 초대가 나온 뒤여서 조율을 도입하기 부적절하다. appointment 약속."
+            "explain": "(C) 직전의 “A local tuner will work on the piano”가 조율 약속을 가리키고 뒤에는 아이들의 첫 연습이 나온다. (A)에는 조율 일정이 없고 (B)는 수거 경로, (D)는 이미 연습 초대가 나온 뒤여서 조율을 도입하기 부적절하다. appointment 약속."
           }
         ]
       },
@@ -5639,7 +5639,7 @@
               ],
               "q": "시연자 중 두 사람은 누가 오전 시간대를 받아야 하는가?"
             },
-            "explain": "(B) 안내문에 뜨거운 물을 쓸 수 있는 시간은 정오 전뿐이고, 이메일에서 기디언과 아일라가 뜨거운 물을 쓴다. (C)와 (A)의 개런은 차가운 소스를 만들고 (A)와 (D)의 지젤은 카드를 세우려고 한다. hot water 뜨거운 물.",
+            "explain": "(B) 안내문은 “the slots from ten to noon for demonstrations involving hot water”라 정하고 기디언과 아일라가 뜨거운 물을 쓴다. (C)와 (A)의 개런은 차가운 소스를 만들고 (A)와 (D)의 지젤은 카드를 세우려고 한다. hot water 뜨거운 물.",
             "crossRef": true
           },
           {
@@ -5661,7 +5661,7 @@
               ],
               "q": "시연자 중 누구에게 오후 시간이 꼭 필요한가?"
             },
-            "explain": "(B) 이메일에서 지젤은 조리법 카드를 세워 두려 하고 안내문에 그 진열장은 오후에만 쓸 수 있다. (A)는 카드를 눕혀 두며 (C)와 (D)는 뜨거운 물 때문에 오히려 오전이 필요하다. upright 똑바로 세운.",
+            "explain": "(B) 이메일에서 지젤은 조리법 카드를 세워 두려 하고 “only the afternoon slots include access to the tall display case”에 따라 오후 자리가 필요하다. (A)는 카드를 눕혀 두며 (C)와 (D)는 뜨거운 물 때문에 오히려 오전이 필요하다. upright 똑바로 세운.",
             "crossRef": true
           },
           {
@@ -5804,7 +5804,7 @@
               ],
               "q": "어느 모임이 첫 번째로 고른 램프를 받아야 하는가?"
             },
-            "explain": "(D) 웹페이지는 빠른 장비 점검이 우선이라고 하고 이메일은 호손이 목요일, 아이비가 금요일이라고 한다. (B)의 토요일 공연은 우선 기준이 아니며, (A)와 (C)는 장비 점검 시각을 비교해 한 팀을 정하는 방식과 맞지 않는다. priority 우선권.",
+            "explain": "(D) “the group whose equipment check comes first”가 우선이며 이메일에는 호손이 목요일, 아이비가 금요일이라고 한다. (B)의 토요일 공연은 우선 기준이 아니며, (A)와 (C)는 장비 점검 시각을 비교해 한 팀을 정하는 방식과 맞지 않는다. priority 우선권.",
             "crossRef": true
           },
           {
@@ -5826,7 +5826,7 @@
               ],
               "q": "어느 램프를 빌리기 전에 기술자의 작업이 필요한가?"
             },
-            "explain": "(A) 이메일에서 초록 램프에만 갓이 없고 페이지에서는 기술자가 여분 갓을 달아야 그런 제품을 대여한다고 한다. (B)와 (C)에는 이미 갓이 있고 (D)처럼 모두 손볼 필요는 없다. fit a shade 갓을 장착하다.",
+            "explain": "(A) 이메일에서 초록 램프에만 갓이 없고 대여 규정의 “only if a shop technician has fitted a spare shade”에 해당한다. (B)와 (C)에는 이미 갓이 있고 (D)처럼 모두 손볼 필요는 없다. fit a shade 갓을 장착하다.",
             "crossRef": true
           },
           {
@@ -6052,7 +6052,7 @@
               ],
               "q": "어느 요청에 화요일 임시 카드가 필요한가?"
             },
-            "explain": "(B) 이메일상 화요일 대상 중 요청 목록에서 양동이 H74만 두 열이 필요하고 안내문상 최종 두 열은 화요일 아침에 준비할 수 없다. (C)는 한 열, (D)는 수요일 대상, (A)는 수요일에 쓰는 한 열이다. temporary 임시의.",
+            "explain": "(B) 이메일상 화요일 대상 중 요청 목록에서 양동이 H74만 두 열이 필요하고 화요일 아침에는 “we can only offer a temporary single-column card”라는 안내가 적용된다. (C)는 한 열, (D)는 수요일 대상, (A)는 수요일에 쓰는 한 열이다. temporary 임시의.",
             "crossRef": true
           },
           {
@@ -6074,7 +6074,7 @@
               ],
               "q": "어느 최종 카드는 임시본 없이 교정 담당자에게 보낼 수 있는가?"
             },
-            "explain": "(D) 비누 받침 G22는 두 열이라 교정이 필요하지만 이메일에서 수요일까지 기다릴 수 있다. (B)와 (C)는 한 열이라 별도 교정이 필요 없고 (A)는 화요일에 임시본을 먼저 써야 한다. reviser 교정 담당자.",
+            "explain": "(D) 비누 받침 G22는 두 열이라 교정이 필요하지만 이메일의 “wait until Wednesday to put the soap dishes and cloth pegs there”에서 수요일 일정에 해당한다. (B)와 (C)는 한 열이라 별도 교정이 필요 없고 (A)는 화요일에 임시본을 먼저 써야 한다. reviser 교정 담당자.",
             "crossRef": true
           },
           {
@@ -6300,12 +6300,12 @@
               ],
               "q": "현재 오후 네 시 수거에 준비된 상자는 어느 것인가?"
             },
-            "explain": "(B) 형식상 8kg 미만과 스티커가 필요하다. 목록에서 7kg인 여행 안내서 H15와 역사책 G24 중 이메일에서 (D) 역사책은 아직 스티커가 없다. (A)는 9kg이고 (C)는 정확히 8kg이라 기준을 충족하지 못한다. priority 우선.",
+            "explain": "(B) 우선 수거의 요건은 기부 스티커와 “less than eight kilograms”라는 무게 표시다. 목록에서 7kg인 여행 안내서 H15와 역사책 G24 중 이메일에서 (D) 역사책은 아직 스티커가 없다. (A)는 9kg이고 (C)는 정확히 8kg이라 기준을 충족하지 못한다. priority 우선.",
             "crossRef": true
           },
           {
             "type": "detail",
-            "q": "Which unmarked carton would qualify for priority pickup if a donation sticker were added?",
+            "q": "Which carton without a donation sticker would qualify for priority pickup if one were added?",
             "choices": [
               "H15",
               "H22",
@@ -6322,7 +6322,7 @@
               ],
               "q": "스티커가 없는 상자 중 어느 것에 기부 스티커를 붙이면 우선 수거 자격을 얻는가?"
             },
-            "explain": "(C) 이메일에서 스티커를 아직 붙이지 않은 상자는 역사책과 어린이 이야기책이다. 목록에서 역사책 G24는 7kg이므로 스티커가 있으면 웹페이지의 조건에 맞는다. (A)와 (D)는 스티커가 있고, (B)는 어린이 이야기책으로 8kg이라 너무 무겁다. unmarked 표시가 없는.",
+            "explain": "(C) 이메일에서 스티커를 아직 붙이지 않은 상자는 역사책과 어린이 이야기책이다. 목록에서 역사책 G24는 7kg이므로 스티커가 있으면 웹페이지의 “less than eight kilograms” 조건에 맞는다. (A)와 (D)는 스티커가 있고, (B)는 어린이 이야기책으로 8kg이라 너무 무겁다. donation sticker 기부 스티커.",
             "crossRef": true
           },
           {
@@ -6554,7 +6554,7 @@
               ],
               "q": "어느 주문은 요청한 결제 수단을 아직 이용할 수 없는가?"
             },
-            "explain": "(C) 목록에서 G16과 H83이 송장 결제를 요청했고, 이메일상 G16의 도서관은 신규 계정으로 신용 승인 양식이 없다. (B)와 (A)의 이체에는 등록 정보면 충분하며 (D)는 승인된 기존 계정이다. credit approval 신용 승인.",
+            "explain": "(C) 목록에서 G16과 H83이 송장 결제를 요청했고, G16의 신규 계정은 “must first complete a separate credit approval form” 요건을 갖추지 않았다. (B)와 (A)의 이체에는 등록 정보면 충분하며 (D)는 승인된 기존 계정이다. credit approval 신용 승인.",
             "crossRef": true
           },
           {
@@ -6576,7 +6576,7 @@
               ],
               "q": "어느 주문은 원래 운송 경로 대신 밴이 필요한가?"
             },
-            "explain": "(C) 목록에서 I23은 자전거 배송인데 이메일에 방수 슬리브 필요와 자체 기사 부재가 나오므로 웹 안내에 따라 밴을 쓴다. (D)는 원래 밴, (B)는 직접 수거 가능, (A)는 처음부터 자체 기사다. rainproof 비를 막는.",
+            "explain": "(C) 목록에서 I23은 자전거 배송인데 이메일에 방수 슬리브 필요와 자체 기사 부재가 나오므로 “Paper in sleeves cannot be carried on the bicycle route”에 따라 밴을 쓴다. (D)는 원래 밴, (B)는 직접 수거 가능, (A)는 처음부터 자체 기사다. rainproof 비를 막는.",
             "crossRef": true
           },
           {
