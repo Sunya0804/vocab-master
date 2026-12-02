@@ -270,7 +270,7 @@
         "choices": [
           "Sometime in early spring.",
           "Behind the loading bays.",
-          "The break room is upstairs."
+          "The warehouse stores spare parts."
         ],
         "answer": 0,
         "ko": {
@@ -278,14 +278,14 @@
           "choices": [
             "이른 봄쯤이요.",
             "하역장 뒤쪽에서요.",
-            "휴게실은 위층에 있어요."
+            "그 창고에는 예비 부품을 보관해요."
           ]
         },
         "trap": [
           "wh-mismatch",
           "repeat-word"
         ],
-        "explain": "(A) “Sometime in early spring”은 창고 증축 착공 시점이 이른 봄쯤이라는 답입니다. (B)는 하역장 뒤라는 장소이고 (C)는 휴게실의 위치입니다. 둘 다 착공 시기를 알려 주지 않습니다. break ground는 ‘공사를 착공하다’입니다.",
+        "explain": "(A) “Sometime in early spring”은 창고 증축 착공 시점이 이른 봄쯤이라는 답입니다. (B)는 하역장 뒤라는 장소이고, (C)는 창고에 보관하는 물품입니다. 둘 다 착공 시기를 알려 주지 않습니다. break ground는 ‘공사를 착공하다’입니다.",
         "test": 24,
         "id": "m-p2-24-04"
       },
@@ -503,7 +503,7 @@
         "q": "Did the power outage affect the cold storage room?",
         "choices": [
           "The power bill is due.",
-          "The room has two windows.",
+          "Yes, the room is cold.",
           "The backup kicked in right away."
         ],
         "answer": 2,
@@ -511,7 +511,7 @@
           "q": "정전이 냉장 보관실에 영향을 줬나요?",
           "choices": [
             "전기 요금 납부일이에요.",
-            "그 방에는 창문이 두 개 있어요.",
+            "네, 그 방은 추워요.",
             "예비 전원이 바로 들어왔어요."
           ]
         },
@@ -519,7 +519,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "(C) “The backup kicked in right away”는 비상 전원이 즉시 켜져 냉장실을 지켰다는 뜻입니다. (A)는 요금 납부 기한, (B)는 창문 수라 정전의 영향을 알려 주지 않습니다. kick in은 ‘작동하기 시작하다’입니다.",
+        "explain": "(C) “The backup kicked in right away”는 비상 전원이 즉시 켜져 냉장실을 지켰다는 뜻입니다. (A)의 납부 기한과 (B)의 추운 실내라는 말로는 정전의 영향을 판단할 수 없습니다. kick in은 ‘작동하기 시작하다’입니다.",
         "test": 24,
         "id": "m-p2-24-13"
       },
@@ -686,7 +686,7 @@
         "choices": [
           "The labels are red.",
           "Sure, hand them over.",
-          "The shipping desk has a new chair."
+          "I shipped them yesterday."
         ],
         "answer": 1,
         "ko": {
@@ -694,14 +694,14 @@
           "choices": [
             "라벨은 빨간색이에요.",
             "물론이죠, 이리 주세요.",
-            "발송 데스크에 새 의자가 있어요."
+            "어제 발송했어요."
           ]
         },
         "trap": [
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "(B) “Sure, hand them over”는 배송 라벨 스캔을 수락하며 라벨을 건네 달라는 말입니다. (A)는 라벨 색을 말하고 (C)는 발송 데스크의 새 의자를 말할 뿐, 두 답 모두 스캔 부탁에 응하지 않습니다. hand over는 ‘건네주다’입니다.",
+        "explain": "(B) “Sure, hand them over”는 배송 라벨 스캔을 수락하며 라벨을 건네 달라는 말입니다. (A)는 라벨 색으로 답하고, (C)는 물건을 어제 발송했다는 말입니다. hand over는 ‘건네주다’입니다.",
         "test": 24,
         "id": "m-p2-24-20"
       },
@@ -738,7 +738,7 @@
         "choices": [
           "Count to ten.",
           "I'll ask, but the night crew keeps changing.",
-          "The packing tape is in the top drawer."
+          "The pallets are made of wood."
         ],
         "answer": 1,
         "ko": {
@@ -746,14 +746,14 @@
           "choices": [
             "열까지 세어 보세요.",
             "물어보긴 할 건데, 야간조가 자꾸 바뀌어요.",
-            "포장 테이프는 맨 위 서랍에 있어요."
+            "팔레트는 나무로 만들었어요."
           ]
         },
         "trap": [
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "(B) “I'll ask, but the night crew keeps changing”에서 수량이 어긋난 이유를 야간조에 물어보겠다고 합니다. (A)는 열까지 숫자를 세라는 말이고, (C)는 포장 테이프 위치만 알려 줘 수량 오차에 답하지 않습니다. the count is off는 ‘집계가 맞지 않다’입니다.",
+        "explain": "(B) “I'll ask, but the night crew keeps changing”에서 수량이 어긋난 이유를 야간조에 물어보겠다고 합니다. (A)는 열까지 숫자를 세라는 말이고, (C)는 팔레트의 재질을 말하며 수량 차이의 원인을 알아봐 달라는 부탁에 답하지 않습니다. the count is off는 ‘집계가 맞지 않다’입니다.",
         "test": 24,
         "id": "m-p2-24-22"
       },
