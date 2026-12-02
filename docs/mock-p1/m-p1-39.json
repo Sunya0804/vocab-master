@@ -1,0 +1,182 @@
+[
+  {
+    "id": "m-p1-39-01",
+    "test": 39,
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "office",
+    "image": "images/mock/m1-39-1-v2.webp",
+    "alt": "실내에서 남자가 가슴 앞에 납작한 서류 묶음을 두 손으로 들고 있다. 뒤쪽에 문과 벽에 붙은 안내표가 보인다.",
+    "choices": [
+      "He's opening the door of an office.",
+      "He's sitting at a desk with a laptop.",
+      "A man is holding a bundle of files in front of him.",
+      "The files have been left on the floor."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "남자가 사무실 문을 열고 있다.",
+        "남자가 노트북이 있는 책상에 앉아 있다.",
+        "남자가 몸 앞에 서류 묶음을 들고 있다.",
+        "서류철이 바닥에 놓여 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "absent",
+      "position"
+    ],
+    "explain": "(C) 'a bundle of files'는 한데 모은 서류 묶음이다. 남자는 두 팔을 앞으로 내밀어 납작한 묶음을 든 채 서 있다. (A)는 문 손잡이에 손을 대지 않는다, (B)는 남자는 의자에 앉아 있지 않다, (D)는 서류 묶음은 바닥에 내려놓지 않았다."
+  },
+  {
+    "id": "m-p1-39-02",
+    "test": 39,
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "outdoor-work",
+    "image": "images/mock/m1-39-2-v2.webp",
+    "alt": "여자가 큰 나무 판 앞에 서 있고 옆 바닥에 손잡이가 있는 양동이 하나가 놓여 있다.",
+    "choices": [
+      "A woman is standing beside a bucket in front of a panel.",
+      "She's scraping paint off a door.",
+      "She's washing a window with a bucket.",
+      "The whole fence has already been painted."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "여자가 판 앞에서 양동이 옆에 서 있다.",
+        "여자가 문에서 페인트를 긁어내고 있다.",
+        "여자가 양동이로 창문을 씻고 있다.",
+        "울타리 전체가 이미 칠해져 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "association",
+      "position"
+    ],
+    "explain": "(A) 'beside a bucket'는 양동이 옆이라는 뜻이다. 여자는 큰 판 앞에서 손잡이가 있는 통 가까이에 서 있다. (B)는 여자의 손에 긁개가 없다, (C)는 양동이 옆에 있지만 창을 씻지 않는다, (D)는 판에 페인트를 칠하는 모습이 없다."
+  },
+  {
+    "id": "m-p1-39-03",
+    "test": 39,
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "home",
+    "image": "images/mock/m1-39-3-v2.webp",
+    "alt": "여자가 탁자 위 열린 여행 가방 뒤에 서 있다. 왼쪽에는 접힌 천이 놓여 있다.",
+    "choices": [
+      "She's unpacking a suitcase on a bed.",
+      "A woman is standing behind an open suitcase on a table.",
+      "She's hanging clothes in a closet.",
+      "The suitcase is closed on the bed."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "여자가 침대 위 가방에서 짐을 꺼내고 있다.",
+        "여자가 탁자 위 열린 여행 가방 뒤에 서 있다.",
+        "여자가 옷장에 옷을 걸고 있다.",
+        "가방이 침대 위에서 닫혀 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "position"
+    ],
+    "explain": "(B) 'an open suitcase on a table'는 탁자에 놓인 열린 여행 가방이다. 여자는 가방 뚜껑 뒤에 서 있고 접힌 천은 가방 왼쪽에 놓여 있다. (A)는 가방은 침대 위에 있지 않다, (C)는 옷을 옷장에 걸지 않는다, (D)는 가방의 안쪽이 보여 뚜껑이 닫힌 상태가 아니다."
+  },
+  {
+    "id": "m-p1-39-04",
+    "test": 39,
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "office",
+    "image": "images/mock/m1-39-4-v2.webp",
+    "alt": "여자가 손을 뻗어 큰 게시판 쪽을 가리키고 있다. 게시판 아래에 서랍장이 있다.",
+    "choices": [
+      "They're taking notes off a board.",
+      "Some notes are being written on a whiteboard.",
+      "The man is erasing a board.",
+      "A woman is gesturing toward a board."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "두 사람이 판에서 쪽지를 떼어 내고 있다.",
+        "화이트보드에 메모가 쓰이고 있다.",
+        "남자가 판을 지우고 있다.",
+        "여자가 게시판 쪽으로 손짓하고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "being",
+      "absent"
+    ],
+    "explain": "(D) 'gesturing toward a board'는 게시판을 향해 손짓한다는 뜻이다. 여자 한 명의 손이 서랍장 위 게시판 쪽으로 뻗어 있다. (A)는 게시물을 떼는 사람이 없다, (B)는 여자의 손에 쓰는 도구가 없다, (C)는 게시판을 지우는 남자가 없다."
+  },
+  {
+    "id": "m-p1-39-05",
+    "test": 39,
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "office",
+    "image": "images/mock/m1-39-5-v2.webp",
+    "alt": "탁자 가운데 열린 서류 가방이 있고 왼쪽에는 종이 묶음, 오른쪽에는 스탠드 조명이 있다. 가방 안은 비어 있다.",
+    "choices": [
+      "A briefcase is being packed for a trip.",
+      "The calculator is inside the briefcase.",
+      "A briefcase has been left open on a desk.",
+      "The briefcase lid is closed."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "여행을 위해 서류 가방이 싸이고 있다.",
+        "계산기가 서류 가방 안에 있다.",
+        "서류 가방이 책상 위에 열린 채 놓여 있다.",
+        "서류 가방 뚜껑이 닫혀 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "position"
+    ],
+    "explain": "(C) 'a briefcase has been left open'는 서류 가방이 열린 채로 있다는 뜻이다. 세워진 뚜껑 아래 빈 내부가 보인다. (A)는 물건을 가방 안으로 넣는 사람이 없다, (B)는 가방 안에 계산기가 보이지 않는다, (D)는 가방 뚜껑은 올라가 있다."
+  },
+  {
+    "id": "m-p1-39-06",
+    "test": 39,
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "transport",
+    "image": "images/mock/m1-39-6-v2.webp",
+    "alt": "주차된 차량의 열린 화물칸 안에 종이 상자 여러 개가 놓여 있다.",
+    "choices": [
+      "Cartons are visible inside a parked van.",
+      "The van's rear doors are closed.",
+      "A driver is unloading a box.",
+      "A hand truck is standing on top of the boxes."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "주차된 밴 안에 상자들이 보인다.",
+        "밴의 뒷문이 닫혀 있다.",
+        "기사가 상자를 내리고 있다.",
+        "손수레가 상자 위에 올라가 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "absent",
+      "position"
+    ],
+    "explain": "(A) 'cartons are visible'는 종이 상자들이 눈에 보인다는 뜻이다. 열린 차량의 화물칸 바닥에 테이프가 붙은 상자 여러 개가 있다. (B)는 화물칸 문 두 쪽은 열려 있다, (C)는 상자를 꺼내는 운전자가 없다, (D)는 상자 위에 손수레가 없다."
+  }
+]
