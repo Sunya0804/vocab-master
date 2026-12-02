@@ -336,7 +336,7 @@
         "q": "How do I sign up for the continuing-education seminar?",
         "choices": [
           "It's in the Bellcrest auditorium.",
-          "I signed the form last week.",
+          "The lecture hall has new seats.",
           "The registrar handles all of that."
         ],
         "answer": 2,
@@ -344,7 +344,7 @@
           "q": "보수 교육 세미나는 어떻게 신청하나요?",
           "choices": [
             "벨크레스트 강당에서 열려요.",
-            "저는 지난주에 신청서에 서명했어요.",
+            "강당에 새 좌석이 설치됐어요.",
             "등록 담당자가 그건 다 처리해요."
           ]
         },
@@ -352,7 +352,7 @@
           "wh-mismatch",
           "repeat-word"
         ],
-        "explain": "(C) “The registrar handles all of that”은 연수 세미나에 등록하려면 등록 업무 담당자에게 가야 한다는 뜻입니다. (A)는 강당 위치, (B)는 지난주 서명 경험입니다. sign up for는 ‘~에 등록하다’입니다.",
+        "explain": "(C) “The registrar handles all of that”은 연수 세미나에 등록하려면 등록 업무 담당자에게 가야 한다는 뜻입니다. (A)의 행사 위치와 (B)의 강당 좌석 정보만으로는 어떻게 등록하는지 알 수 없습니다. sign up for는 ‘~에 등록하다’입니다.",
         "test": 26,
         "id": "m-p2-26-06"
       },
@@ -544,7 +544,7 @@
         "choices": [
           "No, not without a software update.",
           "The imaging room is upstairs.",
-          "We scanned three patients with it."
+          "The printer beside reception is out of paper."
         ],
         "answer": 0,
         "ko": {
@@ -552,14 +552,14 @@
           "choices": [
             "아니요, 소프트웨어를 업데이트해야 해요.",
             "영상 촬영실은 위층에 있어요.",
-            "그걸로 환자 세 명을 촬영했어요."
+            "접수처 옆 프린터에 종이가 떨어졌어요."
           ]
         },
         "trap": [
           "related-word",
           "repeat-word"
         ],
-        "explain": "(A) “not without a software update”는 기존 소프트웨어를 업데이트해야 새 초음파기와 호환된다는 뜻입니다. (B)는 영상실 위치, (C)는 검사 건수일 뿐 두 장비가 연동됨을 확인하지 않습니다. compatible with는 ‘~와 호환되는’입니다.",
+        "explain": "(A) “not without a software update”는 기존 소프트웨어를 업데이트해야 새 초음파기와 호환된다는 뜻입니다. (B)의 영상실 위치와 (C)의 프린터 용지 상태는 장비와 소프트웨어의 호환 여부와 관계없습니다. compatible with는 ‘~와 호환되는’입니다.",
         "test": 26,
         "id": "m-p2-26-13",
         "choiceOrder": [
@@ -605,7 +605,7 @@
         "q": "Do we have room for twenty more trainees in the March session?",
         "choices": [
           "The March session was excellent.",
-          "Yes, the trainer is very experienced.",
+          "The trainer is very experienced.",
           "I'd have to check the waiting list."
         ],
         "answer": 2,
@@ -613,7 +613,7 @@
           "q": "3월 교육 과정에 교육생 스무 명이 더 들어갈 자리가 있나요?",
           "choices": [
             "3월 교육은 아주 좋았어요.",
-            "네, 강사가 경력이 많아요.",
+            "강사는 경험이 많아요.",
             "대기 명단을 확인해 봐야 해요."
           ]
         },
@@ -621,7 +621,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "(C) “I'd have to check the waiting list”는 추가 교육생 20명을 받을 수 있는지 대기 명단부터 확인해야 한다는 말입니다. (A)는 지난 수업 평가, (B)는 강사의 경력입니다. waiting list는 ‘대기 명단’입니다.",
+        "explain": "(C) “I'd have to check the waiting list”는 추가 교육생 20명을 받을 수 있는지 대기 명단부터 확인해야 한다는 말입니다. (A)는 지난 수업 평가만, (B)는 강사의 경력만 말해 추가 수용 인원을 알려 주지 않습니다. waiting list는 ‘대기 명단’입니다.",
         "test": 26,
         "id": "m-p2-26-15",
         "choiceOrder": [
@@ -725,7 +725,7 @@
         "choices": [
           "The print shop closes at six.",
           "Black and white is fine. The charts are legible without color.",
-          "Yes, I picked them up."
+          "I picked up the name badges."
         ],
         "answer": 1,
         "ko": {
@@ -733,14 +733,14 @@
           "choices": [
             "인쇄소는 6시에 닫아요.",
             "흑백으로 해 주세요. 색이 없어도 도표는 잘 읽혀요.",
-            "네, 제가 찾아왔어요."
+            "제가 이름표를 찾아왔어요."
           ]
         },
         "trap": [
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(B) “Black and white is fine”으로 배포 자료의 흑백 인쇄를 선택합니다. 색이 없어도 도표를 읽을 수 있다고 덧붙입니다. (A)는 인쇄점 폐장 시각, (C)는 자료를 이미 찾아왔다고 해 색상 선택에 답하지 않습니다. handout은 ‘배포 자료’입니다.",
+        "explain": "(B) “Black and white is fine”으로 배포 자료의 흑백 인쇄를 선택합니다. 색이 없어도 도표를 읽을 수 있다고 덧붙입니다. (A)는 인쇄점 폐장 시각이고 (C)는 이름표 수령에 관한 말이어서 유인물 인쇄 방식을 선택하지 않습니다. handout은 ‘배포 자료’입니다.",
         "test": 26,
         "id": "m-p2-26-19",
         "choiceOrder": [
@@ -785,7 +785,7 @@
         "difficulty": 2,
         "q": "Would you mind restocking the exam rooms before noon?",
         "choices": [
-          "No, the exams are next week.",
+          "The lockers are beside the staff entrance.",
           "They were examined carefully.",
           "I'll get to it after this call."
         ],
@@ -793,7 +793,7 @@
         "ko": {
           "q": "정오 전까지 진료실 물품 좀 채워 주시겠어요?",
           "choices": [
-            "아니요, 시험은 다음 주예요.",
+            "보관함은 직원 출입구 옆에 있어요.",
             "그건 꼼꼼히 검사됐어요.",
             "이 통화 끝나고 채울게요."
           ]
@@ -802,7 +802,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "(A) “I'll get to it after this call”은 통화가 끝나면 진료실의 물품을 채우겠다는 응답입니다. (B)는 비슷하게 들리는 examined를 써서 꼼꼼히 검사됐다고 답합니다. (C)의 exams는 다음 주 시험을 가리키며 진료실 물품의 보충과는 관계없습니다. restock은 ‘물품을 다시 채우다’입니다.",
+        "explain": "(C) “I'll get to it after this call”은 통화가 끝나면 진료실 물품을 채우겠다는 응답입니다. (A)의 보관함 위치와 (B)의 검사 여부는 물품을 보충할 수 있는지와 관계없습니다. restock은 ‘물품을 다시 채우다’입니다.",
         "test": 26,
         "id": "m-p2-26-21",
         "choiceOrder": [
@@ -818,7 +818,7 @@
         "choices": [
           "The counter opens at nine.",
           "I'm already scheduled at the other clinic.",
-          "Yes, the pharmacy is well stocked."
+          "The pharmacy has a new sign."
         ],
         "answer": 1,
         "ko": {
@@ -826,14 +826,14 @@
           "choices": [
             "카운터는 9시에 열어요.",
             "저는 그날 다른 의원에 근무가 잡혀 있어요.",
-            "네, 약국 재고는 충분해요."
+            "약국에 새 간판이 달렸어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “I'm already scheduled at the other clinic”은 다른 의원에서 근무가 잡혀 토요일 약국 창구를 대신 맡기 어렵다는 뜻입니다. (A)는 개점 시각이고, (C)는 재고만 확인합니다. cover the counter는 ‘창구 근무를 대신하다’입니다.",
+        "explain": "(B) “I'm already scheduled at the other clinic”은 다른 의원에서 근무가 잡혀 토요일 약국 창구를 대신 맡기 어렵다는 뜻입니다. (A)의 창구 개점 시각과 (C)의 새 간판은 토요일에 대신 근무할 수 있는지 알려 주지 않습니다. cover the counter는 ‘창구 근무를 대신하다’입니다.",
         "test": 26,
         "id": "m-p2-26-22"
       },
@@ -844,7 +844,7 @@
         "choices": [
           "I'll ask security to print them today.",
           "The badges are blue.",
-          "Yes, the residents work long hours."
+          "The nurses' lounge has a new sofa."
         ],
         "answer": 0,
         "ko": {
@@ -852,14 +852,14 @@
           "choices": [
             "오늘 경비팀에 출력해 달라고 할게요.",
             "배지는 파란색이에요.",
-            "네, 전공의들은 오래 일해요."
+            "간호사 휴게실에 새 소파가 놓였어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(A) “I'll ask security to print them today”는 아직 출입증을 못 받은 전공의들을 위해 오늘 경비팀에 제작을 부탁하겠다는 조치입니다. (B)는 출입증 색, (C)는 전공의 근무 시간입니다. access badge는 ‘출입증’입니다.",
+        "explain": "(A) “I'll ask security to print them today”는 아직 출입증을 못 받은 전공의들을 위해 오늘 경비팀에 제작을 부탁하겠다는 조치입니다. (B)의 출입증 색과 (C)의 휴게실 가구는 아직 출입증을 받지 못한 상황에 답하지 않습니다. access badge는 ‘출입증’입니다.",
         "test": 26,
         "id": "m-p2-26-23",
         "choiceOrder": [
@@ -906,7 +906,7 @@
         "choices": [
           "The conference is next Tuesday.",
           "I'll let facilities know about it.",
-          "Yes, it was a long morning."
+          "The lobby clock is ten minutes fast."
         ],
         "answer": 1,
         "ko": {
@@ -914,14 +914,14 @@
           "choices": [
             "회의는 다음 주 화요일이에요.",
             "시설팀에 알려 줄게요.",
-            "네, 긴 아침이었어요."
+            "로비 시계가 10분 빨라요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “I'll let facilities know about it”에서 프로젝터가 깜박이는 증상을 시설팀에 알리겠다고 합니다. (A)는 회의 날짜, (C)는 오전이 길었다는 감상으로 고장을 조치하지 않습니다. flicker는 ‘깜박이다’입니다.",
+        "explain": "(B) “I'll let facilities know about it”에서 프로젝터가 깜박이는 증상을 시설팀에 알리겠다고 합니다. (A)는 회의 날짜, (C)는 로비 시계의 오차를 말하므로 프로젝터 문제에 답하지 않습니다. flicker는 ‘깜박이다’입니다.",
         "test": 26,
         "id": "m-p2-26-25",
         "choiceOrder": [
@@ -982,7 +982,7 @@
             "type": "topic",
             "q": "What are the speakers mainly discussing?",
             "choices": [
-              "How to handle canceled imaging appointments",
+              "How to reschedule imaging appointments",
               "A new cooling system for the building",
               "A training day for radiology staff",
               "A delivery of scanning supplies"
@@ -991,13 +991,13 @@
             "ko": {
               "q": "화자들은 주로 무엇에 대해 이야기하는가?",
               "choices": [
-                "취소된 영상 촬영 예약을 처리하는 방법",
+                "영상 촬영 예약을 다시 잡는 방법",
                 "건물의 새 냉각 시스템",
                 "영상의학 직원 교육일",
                 "촬영 소모품 배송"
               ]
             },
-            "explain": "(A) “move the eight earliest appointments to the van”은 MRI 고장으로 밀린 환자 여덟 명을 이동 검진차에 배정하자는 말입니다. (B) 냉각기 고장은 배경이고, (C) 직원 교육이나 (D) 검사 물품 배송이 아닙니다. mobile scanner는 ‘이동식 검사 장비’입니다."
+            "explain": "(A) “move the eight earliest appointments to the van”은 MRI 고장으로 예약 여덟 건을 이동 검사 차량으로 옮기자는 말입니다. (B) 냉각기 고장은 배경이고, (C) 직원 교육이나 (D) 검사 물품 배송이 아닙니다. mobile scanner는 ‘이동식 검사 장비’입니다."
           },
           {
             "type": "detail",
@@ -2649,7 +2649,7 @@
                 "정오 전에 클리닉에 전화한다"
               ]
             },
-            "explain": "(C) “reply to the text message we sent this morning”은 아침에 받은 문자에 답해 새 시간을 확인하라는 부탁입니다. (A) 이전 결과 지참과 (B) 예약금 결제는 요청하지 않고, (D) 정오는 의원의 휴진 시간입니다. reply to는 ‘~에 답하다’입니다."
+            "explain": "(C) “reply to the text message we sent this morning”은 아침에 받은 문자에 답해 새 시간을 확인하라는 부탁입니다. (A) 이전 결과 지참과 (B) 예약금 결제는 요청하지 않고, (D) 정오는 오전 휴진이 끝나는 시각이고, 확인 방법으로 안내한 것은 문자 답장입니다. reply to는 ‘~에 답하다’입니다."
           }
         ]
       },
@@ -3052,7 +3052,7 @@
                 "간호사 교육이 더 필요하다"
               ]
             },
-            "explain": "(C) “the receiving nurse needs those numbers in one place”라 환자 이동 때 vital signs가 한눈에 보여야 하므로 안전과 연결됩니다. (A) 전산 속도, (B) 서식 분량, (D) 교육 시간 부족을 직접 지적한 말이 아닙니다. vital signs는 ‘활력 징후’입니다."
+            "explain": "(C) “the receiving nurse needs those numbers in one place”라 환자 이동 때 vital signs가 한눈에 보여야 하므로 안전과 연결됩니다. (A) 전산 속도, (B) 서식 분량, (D) 추가 교육의 필요성을 직접 지적한 말이 아닙니다. vital signs는 ‘활력 징후’입니다."
           },
           {
             "type": "next",
@@ -3251,7 +3251,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "차량에는 누가 탑승하는가?",
+              "q": "차량에서 근무하는 사람은 누구인가?",
               "choices": [
                 "의사 한 명과 운전기사",
                 "약사 세 명",
@@ -3692,7 +3692,7 @@
           "completely"
         ],
         "answer": 2,
-        "ko": "공사 관리자에 따르면 병원의 새 별관은 3월 말까지 완공될 것이다.",
+        "ko": "공사 관리자에 따르면 병원의 새 병동은 3월 말까지 완공될 것이다.",
         "explain": "(C) 새 병동은 3월 말까지 완공되는 대상이므로 will be completed의 과거분사가 필요합니다. (A) completion은 명사, (B) completes는 능동 현재형, (D) completely는 부사입니다. by the end of March는 ‘3월 말까지’입니다."
       },
       {
@@ -3724,7 +3724,7 @@
           "had been kept"
         ],
         "answer": 3,
-        "ko": "진료소 기록을 확인한 결과, 백신 배송분은 목요일에 다른 냉장고로 옮기기 전에 거의 6시간 동안 잘못된 온도에서 보관되었다.",
+        "ko": "진료소 기록을 확인한 결과, 배송 물량은 목요일에 다른 냉장고로 옮기기 전에 거의 6시간 동안 잘못된 온도에서 보관되었다.",
         "explain": "(D) “before the shipment was moved”가 기준이 되는 과거 시점입니다. 잘못된 온도에서 보관한 일은 옮기기 전에 일어났고, 배송분은 보관되는 대상이므로 had been kept를 씁니다. (A) has been kept는 현재를 기준으로 삼고 (B) is kept는 현재의 보관 상태를 나타냅니다. (C) keeps는 배송분이 직접 무언가를 보관하는 능동형입니다. shipment는 ‘배송 물량’입니다."
       },
       {
@@ -3798,14 +3798,14 @@
         "difficulty": 1,
         "q": "The research team's findings were published only after a ------- review by two independent statisticians.",
         "choices": [
-          "rigor",
+          "revise",
           "rigorously",
           "rigorous",
           "rigorousness"
         ],
         "answer": 2,
         "ko": "그 연구팀의 결과는 두 명의 독립 통계학자의 엄격한 검토를 거친 뒤에야 발표되었다.",
-        "explain": "(C) a와 review 사이에서 엄격한 검토라는 뜻의 형용사 rigorous가 맞습니다. (A) rigor와 (D) rigorousness는 엄밀함을 뜻하는 명사, (B) rigorously는 부사라 review를 이 자리에서 직접 꾸미지 않습니다. rigorous review는 ‘엄밀한 검토’입니다."
+        "explain": "(C) a와 review 사이에서 엄격한 검토라는 뜻의 형용사 rigorous가 맞습니다. (A) revise는 수정하다는 동사이고, (B) rigorously는 부사입니다. (D) rigorousness는 엄밀함이라는 성질을 나타내지만 검토가 엄격했다는 뜻을 만들지 않습니다. rigorous review는 ‘엄밀한 검토’입니다."
       },
       {
         "id": "m-p5-26-10",
@@ -3900,7 +3900,7 @@
           "To review"
         ],
         "answer": 1,
-        "ko": "2차 임상시험 결과를 검토한 후, 그 제조사는 규제 승인을 신청하기로 결정했다.",
+        "ko": "두 번째 시험 결과를 검토한 후, 그 제조사는 규제 승인을 신청하기로 결정했다.",
         "explain": "(B) 두 번째 시험 결과를 검토한 뒤 제조사가 승인 신청을 결정했으므로 Having reviewed가 맞습니다. (A)는 동사원형, (C)는 검토를 받는 과거분사, (D)는 검토하려는 목적입니다. regulatory approval은 ‘규제기관 승인’입니다."
       },
       {
@@ -3990,14 +3990,14 @@
         "difficulty": 3,
         "q": "The consultant's report was criticized for being too -------, offering general observations instead of specific recommendations.",
         "choices": [
-          "concise",
+          "readable",
           "detailed",
           "vague",
           "accurate"
         ],
         "answer": 2,
         "ko": "그 컨설턴트의 보고서는 구체적인 권고 대신 일반적인 관찰만 제시한다는 이유로 지나치게 모호하다는 비판을 받았다.",
-        "explain": "(C) 구체적 권고 대신 포괄적 관찰만 있어 보고서가 모호했다는 뜻입니다. (A) concise는 간결한, (B) detailed는 자세한, (D) accurate는 정확한이라 구체성이 없다는 비판을 담지 못합니다. vague는 ‘모호한’입니다."
+        "explain": "(C) 구체적 권고 대신 포괄적 관찰만 있어 보고서가 모호했다는 뜻입니다. (A) readable은 읽기 쉬운, (B) detailed는 자세한, (D) accurate는 정확한이라 구체성이 없다는 비판을 담지 못합니다. vague는 ‘모호한’입니다."
       },
       {
         "id": "m-p5-26-22",
@@ -4343,17 +4343,17 @@
               "The loading dock was built in 2003.",
               "Please report any spill near the dock to the safety office without delay.",
               "The safety office is on the second floor of the north wing.",
-              "Waste from the south wing is handled under a separate agreement."
+              "The staff dining room has new furniture."
             ],
             "ko": {
               "choices": [
                 "하역장은 2003년에 지어졌습니다.",
                 "하역장 근처에서 유출이 생기면 지체 없이 안전관리실에 알려 주십시오.",
                 "안전관리실은 북쪽 별관 2층에 있습니다.",
-                "남쪽 별관의 폐기물은 별도 계약에 따라 처리됩니다."
+                "직원 식당에 새 가구가 들어왔습니다."
               ]
             },
-            "explain": "(B) 빈 용기를 하역장 옆에 두라는 지시에 이어 “report any spill near the dock”으로 그 구역에서 유출을 발견했을 때 할 일까지 알려 줍니다. (A) 하역장 건립 연도는 작업 안내와 무관합니다. (C)는 안전관리실의 위치만 말하고 (D)는 이 안내의 대상이 아닌 남쪽 별관의 계약을 다룹니다. without delay는 ‘지체 없이’입니다.",
+            "explain": "(B) 빈 용기를 하역장 옆에 두라는 지시에 이어 “report any spill near the dock”으로 그 구역에서 유출을 발견했을 때 할 일까지 알려 줍니다. (A) 하역장 건립 연도는 작업 안내와 무관합니다. (C)는 안전관리실의 위치만 말하고 (D)는 직원 식당 가구를 알려 주는 문장입니다. without delay는 ‘지체 없이’입니다.",
             "blank": 4,
             "answer": 1
           }
@@ -4403,7 +4403,7 @@
                 "세다"
               ]
             },
-            "explain": "(C) 접수 카트를 3시 반까지 적재 구역으로 가져가야 하므로 move가 맞습니다. (A) weigh는 무게 재기, (B) rinse는 헹구기, (D) count는 세기라 지정 장소에 물건을 보내지 않습니다. loading area는 ‘적재 구역’입니다.",
+            "explain": "(C) 준비된 검체 랙을 3시 반까지 적재 구역으로 가져가야 하므로 move가 맞습니다. (A) weigh는 무게 재기, (B) rinse는 헹구기, (D) count는 세기라 지정 장소에 물건을 보내지 않습니다. loading area는 ‘적재 구역’입니다.",
             "blank": 1,
             "answer": 2
           },
@@ -4813,7 +4813,7 @@
                 "가독성 보고서"
               ]
             },
-            "explain": "(D) “a readability report are included in the standard fee”라 읽기 쉬운 정도를 평가한 보고서가 기본 요금에 포함됩니다. (A) 번역은 제공한다고 하지 않았고, (B) 긴급 편집은 추가 비용, (C) 인쇄 전에는 수정본을 받습니다. readability는 ‘읽기 쉬운 정도’입니다."
+            "explain": "(D) “Two rounds of editing and a readability report are included in the standard fee”라 읽기 쉬운 정도를 평가한 보고서가 기본 요금에 포함됩니다. (A) 번역은 제공한다고 하지 않았고, (B) 긴급 편집은 추가 비용, (C) 인쇄 전에는 수정본을 받습니다. readability는 ‘읽기 쉬운 정도’입니다."
           },
           {
             "type": "detail",
