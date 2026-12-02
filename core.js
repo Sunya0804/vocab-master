@@ -899,7 +899,7 @@
   }
 
   // {attempts:[{test, at, answers, lc, rc}], progress:{"1":{answers, section, unit, rcEndsAt}}}
-  var mockTestCount = 65;
+  var mockTestCount = 145;
 
   function validMockState(value) {
     return isRecord(value) && Array.isArray(value.attempts) && isRecord(value.progress)
