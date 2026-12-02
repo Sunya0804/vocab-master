@@ -199,7 +199,7 @@
           "q": "교대가 끝날 때 흡입 밸브는 누가 점검하나요?",
           "choices": [
             "일곱 시에 정비 창구를 닫았어요.",
-            "마감조를 맡은 정비사요.",
+            "마감조에 배정된 정비사요.",
             "밸브는 압력계 위에 있어요."
           ]
         },
@@ -1186,7 +1186,7 @@
         ],
         "scriptKo": [
           "계량대의 수리 요청을 보셨어요? 짐을 뺀 뒤에도 작은 눈금판의 지침이 영점 바로 위에 남는다고 했대요.",
-          "아침 먹기 전에 봤어요. 작은 눈금판은 주 적재 발판의 무게를 재지 않아요. 바로 아래 고리에 걸린 물건의 무게예요.",
+          "아침 먹기 전에 봤어요. 작은 눈금판은 주 발판에 실린 짐의 무게를 재지 않아요. 바로 아래 고리에 걸린 물건의 무게예요.",
           "고리에 빈 케이블 고리 하나가 걸려 있었어요. 상자를 치운 뒤 아무도 못 봤나 봐요.",
           "고리를 빼고 지침이 영점으로 돌아가는지 보세요. 그래도 안 되면 요청서를 작업대에 남겨 주세요.",
           "좋아요. 끝나면 케이블 고리를 걸이 장비 수납장에 가져갈게요.",
@@ -1234,7 +1234,7 @@
               ]
             },
             "answer": 3,
-            "explain": "남자가 “It shows the weight on the hook below it”이라고 했으므로 (D)다. (A) 주 플랫폼 무게는 다른 계기가 재며, (B) 수리팀이 운반하는 짐이나 (C) 빈 수납장의 무게를 보여 주지 않는다. dial은 ‘눈금이 있는 계기판’이다."
+            "explain": "남자가 “It shows the weight on the hook below it”이라고 했으므로 (D)다. (A) 주 발판에 실린 짐의 무게는 다른 계기가 재며, (B) 수리팀이 운반하는 짐이나 (C) 빈 수납장의 무게를 보여 주지 않는다. dial은 ‘눈금이 있는 계기판’이다."
           },
           {
             "type": "suggest",
@@ -2069,7 +2069,7 @@
         ],
         "scriptKo": [
           "우리 일행은 오전 강연 뒤 공구 디자인 박람회의 한 구역에 갈 수 있어요. 작은 손 동작으로 작동하는 공구에 주로 관심이 있어요.",
-          "시연에는 구역 코드 옆에 별도 번호가 있어요. 그 주제라면 반 바퀴라는 시연을 찾으세요.",
+          "시연에는 구역 코드 옆에 별도 번호가 있어요. 그 주제라면 Half Turn(반 바퀴)이라는 시연을 찾으세요.",
           "제목을 적었어요. 계단 옆 표지에서 찾으려면 구역 코드가 필요하겠네요.",
           "가기 전에 창구에서 안내도를 챙기세요. 복도 표지는 해당 공간 입구 맞은편 벽에 있어요.",
           "고마워요. 다음 일행이 오기 전에 시연자에게 질문 두어 가지를 할 수 있도록 일찍 가야겠어요.",
@@ -2204,7 +2204,7 @@
           }
         ],
         "scriptKo": [
-          "오늘 사용한 손잡이를 수거해 갈 업체가 필요해요. 교체팀이 내일 오니 오늘 밤까지 보관대를 비워야 해요.",
+          "사용한 손잡이를 오늘 수거해 갈 업체가 필요해요. 교체팀이 내일 오니 오늘 밤까지 보관대를 비워야 해요.",
           "거래처 목록에 저녁에 수거하는 곳과 시내 업체만 이용할 수 있는 곳이 나와요. 저희는 도심 구역 밖이에요.",
           "끝이 온전한 좁은 손잡이는 보관해요. 나머지 스무 개는 붙었던 레일을 빼고 수거해야 해요.",
           "한 곳은 운반 레일이 있을 때만 부품을 가져가요. 나머지는 가방에 넣으면 분리한 부품을 받아요.",
@@ -2952,7 +2952,7 @@
           "산업 소식 방송은 브래닉 밸브 웍스에 와 있습니다. 첫 교육조가 시험 원통의 내부를 보지 않고 씰을 끼우는 연습을 할 예정입니다.",
           "교육생은 좁은 구멍을 통해 손가락 두 개로 링을 홈에 안내합니다. 그다음 휠을 돌려 링이 고르게 놓였는지 확인합니다.",
           "강사는 반쯤 열린 실습 장비를 “기다려 주는 원통”이라고 불렀습니다. 시도할 때마다 들어 올릴 수 있는 분리형 덮개가 달려 있습니다.",
-          "완제품 기계를 정비사가 다시 열 필요 없이 잘못된 점을 바로 볼 수 있습니다.",
+          "정비사가 실제 생산용 장비를 다시 열어 줄 필요 없이 잘못된 점을 바로 볼 수 있습니다.",
           "다음 교육생들은 이후 수업의 안내문을 쓰는 일을 도울 예정입니다."
         ],
         "graphic": null,
@@ -3319,7 +3319,7 @@
             "type": "detail",
             "q": "Who will use the machine after lunch?",
             "choices": [
-              "Recently trained operators",
+              "New machine operators",
               "The cooling system mechanics",
               "The staff checking the control switches",
               "A visiting equipment supplier"
@@ -3327,14 +3327,14 @@
             "ko": {
               "q": "점심 뒤 누가 기계를 쓰는가?",
               "choices": [
-                "새로 교육받는 작업자",
+                "신입 장비 조작자",
                 "냉각 시스템 정비사",
                 "조작 스위치를 확인하는 직원",
                 "방문한 장비 공급업체"
               ]
             },
             "answer": 0,
-            "explain": "점심 직후에는 “the new operators get their second turn”이라 (A) 새로 교육받는 조작자들이 작업한다. (B) 냉각 장치 정비사나 (D) 방문 업체가 다루러 오는 게 아니다. (C) 발표자가 조작 장치 옆에서 질문을 받는다. turn은 여기서 ‘차례’다."
+            "explain": "점심 직후에는 “the new operators get their second turn”이라 (A) 신입 조작자들이 작업한다. (B) 냉각 장치 정비사나 (D) 방문 업체가 다루러 오는 게 아니다. (C) 발표자가 조작 장치 옆에서 질문을 받는다. turn은 여기서 ‘차례’다."
           },
           {
             "type": "graphic",
@@ -3395,7 +3395,7 @@
           "move"
         ],
         "answer": 2,
-        "ko": "바닥 광택제가 마른 뒤 칸막이를 제자리로 옮겨야 한다.",
+        "ko": "누군가 칸막이를 제자리로 옮기기 전에 새 바닥 광택제가 말라야 한다.",
         "explain": "“before anyone … the divider”에서 before 뒤는 절이고 anyone은 문법상 단수라 (C) moves가 맞다. (A) moving은 be동사가 있어야 하고, (B) to move는 절의 동사가 될 수 없다. (D) move는 현재 단수 주어와 일치하지 않는다. into position은 ‘제자리로’다.",
         "id": "m-p5-69-01",
         "test": 69
@@ -3790,13 +3790,13 @@
         "q": "The padding will keep the two finished surfaces ------- during transport.",
         "choices": [
           "separation",
-          "separatingly",
+          "separates",
           "separate",
-          "separately"
+          "separateness"
         ],
         "answer": 2,
         "ko": "완충재는 운반 중 마감면 두 개를 서로 떨어져 있게 한다.",
-        "explain": "완충재가 표면 두 개를 운송 중 맞닿지 않게 유지하므로 ‘keep the two finished surfaces’ 뒤에 형용사 (C) separate를 쓴다. (A) separation은 분리라는 명사, (B) separatingly와 (D) separately는 부사라 표면의 상태를 서술하지 않는다. padding은 ‘완충재’다.",
+        "explain": "완충재가 표면 두 개를 운송 중 맞닿지 않게 유지하므로 ‘keep the two finished surfaces’ 뒤에 형용사 (C) separate를 쓴다. (A) separation은 ‘분리’, (D) separateness는 ‘분리된 상태’를 뜻하는 명사다. (B) separates는 주어에 맞춰 쓰는 동사 형태라 keep의 목적격 보어 자리에 올 수 없다. padding은 ‘완충재’다.",
         "id": "m-p5-69-26",
         "test": 69
       },
@@ -3811,7 +3811,7 @@
           "empty"
         ],
         "answer": 2,
-        "ko": "케이블 고정구의 고무 덮개를 누르지 않고 끼울 수 있게 개구부를 조금 더 넓게 뚫으세요.",
+        "ko": "고무 덮개가 눌리지 않게 케이블 고정구를 끼우려면 구멍을 조금 더 넓게 뚫으세요.",
         "explain": "“without compressing its rubber sleeve”가 되게 구멍을 넓혀 케이블 고정구가 들어갈 자리를 만드는 (C) accommodate가 맞다. (A) shorten은 짧게 하다, (B) label은 표시하다, (D) empty는 비우다라 넓어진 공간에 부품을 맞춘다는 뜻과 다르다. compress는 ‘압축하다’다.",
         "id": "m-p5-69-27",
         "test": 69
@@ -4204,7 +4204,7 @@
         ],
         "paragraphsKo": [
           "새 가림막은 판이 세 개입니다. 한쪽은 두꺼운 펠트로 댔고 다른 쪽은 닦을 수 있게 매끈합니다. 금요일에 일반 관람객 통로 쪽에 두겠습니다. 시연 소음을 일부 흡수할 수 있게 펠트 면을 주조 작업대 쪽으로 {1}.",
-          "교환실은 여전히 노란 발이 달린 짧은 가림막을 씁니다. 오후 검사에 판 두 장을 써야 {2} 그 가림막은 옮기지 마세요. 금요일 가림막은 벽과 가장 가까운 가장자리에 떼어 낼 수 있는 작은 {3}로 표시하세요.",
+          "교환실은 여전히 노란 발이 달린 짧은 가림막을 씁니다. 오후 검사에 판 두 장이 필요{2} 그 가림막은 옮기지 마세요. 금요일 가림막은 벽과 가장 가까운 가장자리에 떼어 낼 수 있는 작은 {3}로 표시하세요.",
           "{4} 그러면 가림막을 접어 돌려서 보관한 뒤에도 그 라벨을 쓸 수 있습니다."
         ],
         "questions": [
@@ -4240,9 +4240,9 @@
             "ko": {
               "choices": [
                 "하지만",
-                "하기 전에",
+                "해지기 전에",
                 "하므로",
-                "하지 않는다면"
+                "하지 않다면"
               ]
             },
             "answer": 2,
@@ -5003,12 +5003,12 @@
               {
                 "time": "11:02 A.M.",
                 "name": "Caryl Bentel",
-                "t": "The flat pattern sheets are here. Only two people can hold the longest one without letting its middle touch the floor. Where do we put it?"
+                "t": "The flat pattern sheets are here. We need two people to carry the longest one without letting its middle touch the floor. Where do we put it?"
               },
               {
                 "time": "11:04 A.M.",
                 "name": "Ari Colwick",
-                "t": "The drafting table is ready, but don't place the long sheet on it until the edge stops are lowered. The last shipment left a crease where it touched one."
+                "t": "The drafting table is ready, but don't place the long sheet on it until the edge stops are lowered. A sheet in the last shipment was creased where it touched one of the stops."
               },
               {
                 "time": "11:06 A.M.",
@@ -5047,8 +5047,8 @@
           {
             "title": "큰 본 도면 반입",
             "lines": [
-              "오전 11시 2분, 캐릴 벤텔: 납작한 본 도면이 도착했어요. 가장 긴 것은 가운데가 바닥에 닿지 않게 하려면 두 사람은 잡아야 해요. 어디에 둘까요?",
-              "오전 11시 4분, 아리 콜윅: 제도대는 준비했는데 가장자리 멈춤쇠를 내리기 전에는 긴 도면을 올리지 마세요. 지난 화물이 멈춤쇠에 닿아서 접힌 자국이 났어요.",
+              "오전 11시 2분, 캐릴 벤텔: 납작한 본 도면이 도착했어요. 가장 긴 도면은 가운데가 바닥에 닿지 않도록 두 사람이 들어 옮겨야 해요. 어디에 둘까요?",
+              "오전 11시 4분, 아리 콜윅: 제도대는 준비했는데 가장자리 멈춤쇠를 내리기 전에는 긴 도면을 올리지 마세요. 지난번에 받은 도면 한 장이 멈춤쇠에 닿아 접힌 자국이 났어요.",
               "오전 11시 6분, 비아 크레설: 멈춤쇠는 빼 뒀어요. 천은 탁자 위에 있는데 멀리 있는 끝에 핀 통이 있어요. 우리가 도착하기 전에 누가 치워 주실래요?",
               "오전 11시 7분, 아리 콜윅: 핀은 우리보다 짧게 걸어가면 돼요.",
               "오전 11시 9분, 캐릴 벤텔: 탁자 밑 빈 선반이 보여요. 폭이 좁은 도면을 문 옆 작업대에 놓은 다음 핀 통을 그 선반에 둘게요.",
@@ -5078,7 +5078,7 @@
               ]
             },
             "answer": 3,
-            "explain": "이전 물량에는 “left a crease where it touched one”이라고 했고 ‘one’은 제도대 가장자리 멈춤쇠다. 그래서 (D)다. (A) 마르기 전에 말았거나 (C) 천에 물을 쏟았다는 얘기가 없고, (B) 갈색 클립은 이번에 어느 끝을 들지 고르는 표시다. crease는 ‘접힌 자국’이다."
+            "explain": "이전 배송분 도면 한 장이 “was creased where it touched one of the stops”라고 했다. 그래서 (D)다. (A) 마르기 전에 말았거나 (C) 천에 물을 쏟았다는 얘기가 없고, (B) 갈색 클립은 이번에 어느 끝을 들지 고르는 표시다. crease는 ‘접힌 자국’이다."
           },
           {
             "type": "intention",
@@ -5197,7 +5197,7 @@
               ]
             },
             "answer": 3,
-            "explain": "“During the exterior repairs, the museum moved them to a low display inside”라 외벽 수리 때문에 옮겼으므로 (D)다. (A) 절단기는 원래 가장자리가 거친 이유이고, (B) 글자를 다시 도색할 목적은 아니다. (C) 아크릴 받침은 검토 후 채택하지 않았다. facade는 ‘건물 정면’이다."
+            "explain": "“During the exterior repairs, the museum moved them to a low display inside”라 외벽 수리 때문에 옮겼으므로 (D)다. (A) 절단기는 원래 가장자리가 거친 이유이고, (B) 글자를 다시 도색할 목적은 아니다. (C) 투명 플라스틱 받침은 검토 후 채택하지 않았다. facade는 ‘건물 정면’이다."
           },
           {
             "type": "detail",
@@ -6587,7 +6587,7 @@
             ],
             "body": [
               "Customers can return our loan molds to any staffed counter. To receive the cleaning credit, the mold must be returned with both metal halves and the original removable guide plate. A substitute plate cannot be accepted for this purpose, even if its holes line up. Staff identify the guide from the mark stamped on its narrow edge.",
-              "Credit is also limited to molds that can be wiped without removing hardened material. Leave any scratched mold on the inspection mat rather than putting it directly into the return cupboard. A scratch alone will not affect a credit as long as it is dry and the halves still line up.",
+              "Credit is also limited to molds that can be wiped without removing hardened material. Leave any scratched mold on the inspection mat rather than putting it directly into the return cupboard. A scratch alone will not affect a credit as long as the mold is dry and the halves still line up.",
               "A customer may request store credit or return of the payment to the original card. Store credit can be used immediately. A card reversal normally appears on the balance within five working days. Please retain the stamped receipt until the refund is visible."
             ]
           },
@@ -6796,7 +6796,7 @@
           },
           {
             "type": "inference",
-            "q": "How much should be refunded on the customer's card today?",
+            "q": "What card refund is due for the molds returned today?",
             "choices": [
               "$16",
               "$25",
@@ -6804,7 +6804,7 @@
               "$22"
             ],
             "ko": {
-              "q": "오늘 고객 카드로 얼마를 돌려줘야 하는가?",
+              "q": "오늘 반납하는 금형에 대해 카드로 돌려받을 금액은 얼마인가?",
               "choices": [
                 "16달러",
                 "25달러",
@@ -6813,7 +6813,7 @@
               ]
             },
             "answer": 0,
-            "explain": "BR-1은 원래 판이 있고 “as long as it is dry and the halves still line up”에 들어맞아 (A) $16이다. (B)(X) BL-4는 손님이 다시 가져가며, (C)(X) AR-3에는 굳은 재료가 붙어 있다. (D)(X) CL-2에는 대체 판이 달렸으며, cleaning credit는 ‘세척 상태에 따른 환급금’이다.",
+            "explain": "BR-1은 원래 판이 있고 “as long as the mold is dry and the halves still line up”에 들어맞아 (A) $16이다. (B)(X) BL-4는 손님이 다시 가져가며, (C)(X) AR-3에는 굳은 재료가 붙어 있다. (D)(X) CL-2에는 대체 판이 달렸으며, cleaning credit는 ‘세척 상태에 따른 환급금’이다.",
             "crossRef": true
           },
           {
