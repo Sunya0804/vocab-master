@@ -25,9 +25,9 @@
         "place": "training-kitchen",
         "alt": "앞치마를 한 남성이 금속 그릇 위에서 손잡이 달린 체로 하얀 가루를 내리고 있다",
         "trap": [
-          "wrong-action",
-          "wrong-state",
-          "wrong-object"
+          "action",
+          "action",
+          "association"
         ],
         "image": "images/mock/m1-145-1.webp",
         "id": "m-p1-145-01",
@@ -55,9 +55,9 @@
         "place": "cloakroom",
         "alt": "뒤쪽에 빈 옷걸이들이 있으며 여성이 카운터 위 천 가방 끈에 빈 표찰을 달고 있다",
         "trap": [
-          "wrong-action",
-          "wrong-position",
-          "wrong-object"
+          "action",
+          "position",
+          "association"
         ],
         "image": "images/mock/m1-145-2.webp",
         "id": "m-p1-145-02",
@@ -85,9 +85,9 @@
         "place": "greenhouse",
         "alt": "온실 통로에서 두 사람이 둥근 빈 바구니를 양쪽에서 동시에 잡고 있다",
         "trap": [
-          "wrong-object",
-          "wrong-state",
-          "wrong-action"
+          "association",
+          "action",
+          "action"
         ],
         "image": "images/mock/m1-145-3.webp",
         "id": "m-p1-145-03",
@@ -115,9 +115,9 @@
         "place": "woodwork-shop",
         "alt": "한 여성이 나무 스툴 상판을 누르고 있고 한 남성이 쪼그려 앉아 스툴 다리에 드라이버를 대고 있다",
         "trap": [
-          "wrong-action",
-          "wrong-position",
-          "wrong-object"
+          "action",
+          "position",
+          "association"
         ],
         "image": "images/mock/m1-145-4.webp",
         "id": "m-p1-145-04",
@@ -145,9 +145,9 @@
         "place": "serving-counter",
         "alt": "타일 벽 앞 금속 작업대에 타원형 쟁반이 포개져 있고 그 옆에 접힌 천이 있다",
         "trap": [
-          "wrong-position",
-          "wrong-state",
-          "wrong-object"
+          "position",
+          "action",
+          "association"
         ],
         "image": "images/mock/m1-145-5.webp",
         "id": "m-p1-145-05",
@@ -175,9 +175,9 @@
         "place": "pastry-bench",
         "alt": "밀방망이 옆에 네모난 나무 반죽 도장 네 개가 줄지어 서 있고 앞쪽 매트에 가루가 흩어져 있다",
         "trap": [
-          "wrong-state",
-          "wrong-position",
-          "wrong-object"
+          "action",
+          "position",
+          "association"
         ],
         "image": "images/mock/m1-145-6.webp",
         "id": "m-p1-145-06",
@@ -205,7 +205,7 @@
         "explain": "“Just before the panel comes downstairs”가 케이스를 비우는 시점이다. (B)는 장소, (C)는 도구이므로 when에 답하지 않는다. panel은 심사를 맡은 위원단이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-01",
@@ -257,7 +257,7 @@
         "explain": "“On the shelf behind the coat desk”가 재킷 보관 위치다. (C)는 옷을 접는 방식, (B)는 걸리는 시간이다. coat desk는 외투를 맡기는 곳이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-03",
@@ -335,7 +335,7 @@
         "explain": "“the stage supervisor”가 결정한 사람이다. (B)는 가림막 위치, (C)는 철거 시점을 말한다. divider는 한 공간을 나누는 가림막이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-06",
@@ -362,7 +362,7 @@
         "difficulty": 2,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-145-07",
         "test": 145
@@ -388,7 +388,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-145-08",
         "test": 145
@@ -439,7 +439,7 @@
         "explain": "“A fabric strip”이 달린 물건이고 매대 번호가 적혀 있다. (B)는 종료 시점, (C)는 높이다. underside는 물건의 밑면이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-10",
@@ -491,7 +491,7 @@
         "explain": "“with blue tape around the center”로 사용할 두루마리를 구분한다. (C)는 조명 장비 안전, (A)는 다른 곳에 쓴 종이의 수량이다. roll은 말아 놓은 한 두루마리다.",
         "difficulty": 3,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-12",
@@ -544,7 +544,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-145-14",
         "test": 145
@@ -595,7 +595,7 @@
         "explain": "“every other demonstration”은 시연을 한 번 건너 한 번이라는 주기다. (A)는 채우는 장소, (B)는 채우는 물건의 출처를 말한다. refill은 다 쓴 양을 보충하다이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-16",
@@ -647,7 +647,7 @@
         "explain": "“until the talk is over”이므로 발표 전을 배제하고 휴식 시간에 모은다. (A)는 용지 구성, (B)는 발표 장소다. ballot은 투표에 쓰는 용지다.",
         "difficulty": 3,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-18",
@@ -673,7 +673,7 @@
         "explain": "“To catch the drops”가 매트를 깐 목적이다. (C)는 물레 회전 방향, (A)는 매트 규격이므로 배치 이유가 아니다. beneath는 바로 아래에이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-19",
@@ -725,7 +725,7 @@
         "explain": "“Zella, who has the key”가 잠금장치를 열 사람을 알려 준다. (C)는 설비함 위치, (A)는 내부 구성이다. unlock은 잠금을 해제하다이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-21",
@@ -777,7 +777,7 @@
         "explain": "“A spare cable”이 연단 근처에 둔 물건이다. (A)는 시점, (B)는 위치를 답한다. wound into a loop는 고리 모양으로 감았다는 뜻이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-145-23",
@@ -1053,7 +1053,7 @@
         "difficulty": 3,
         "questions": [
           {
-            "type": "problem",
+            "type": "reason",
             "q": "What is wrong with the sign-up card?",
             "choices": [
               "It omits the printer's address.",
@@ -1265,7 +1265,7 @@
         "difficulty": 2,
         "questions": [
           {
-            "type": "problem",
+            "type": "reason",
             "q": "Why has the class moved to a different room?",
             "choices": [
               "The class has grown too large.",
@@ -1689,7 +1689,7 @@
         "difficulty": 2,
         "questions": [
           {
-            "type": "problem",
+            "type": "reason",
             "q": "What is wrong with the top box's label?",
             "choices": [
               "The printed date is smudged.",
@@ -1795,7 +1795,7 @@
         "difficulty": 3,
         "questions": [
           {
-            "type": "problem",
+            "type": "reason",
             "q": "What makes the cases difficult to identify?",
             "choices": [
               "They look alike from the outside.",
@@ -2306,7 +2306,7 @@
         "difficulty": 2,
         "questions": [
           {
-            "type": "purpose",
+            "type": "topic",
             "q": "Why is the speaker calling?",
             "choices": [
               "To ask for a delivery refund",
@@ -2407,7 +2407,7 @@
         "difficulty": 2,
         "questions": [
           {
-            "type": "purpose",
+            "type": "topic",
             "q": "What is the speaker explaining?",
             "choices": [
               "How to reserve festival tickets",
@@ -2912,7 +2912,7 @@
         "difficulty": 3,
         "questions": [
           {
-            "type": "purpose",
+            "type": "topic",
             "q": "What is being offered to schools?",
             "choices": [
               "Repairs for library tables",
@@ -3013,7 +3013,7 @@
         "difficulty": 2,
         "questions": [
           {
-            "type": "problem",
+            "type": "reason",
             "q": "What made the bench unstable?",
             "choices": [
               "A floor tile moved beneath a foot.",
@@ -4618,7 +4618,7 @@
               "paragraph": 1
             },
             "type": "synonym",
-            "q": "The word “release” in paragraph 2 is closest in meaning to",
+            "q": "The word \"release\" in paragraph 2 is closest in meaning to",
             "choices": [
               "Give away",
               "Let out",
@@ -4827,7 +4827,7 @@
               "paragraph": 1
             },
             "type": "synonym",
-            "q": "The word “pause” in paragraph 2 is closest in meaning to",
+            "q": "The word \"pause\" in paragraph 2 is closest in meaning to",
             "choices": [
               "Reply",
               "Mistake",
@@ -4850,7 +4850,7 @@
         "setType": "single",
         "passages": [
           {
-            "type": "website",
+            "type": "webpage",
             "title": "Borrowing a speaking kit",
             "heading": [],
             "body": [
@@ -5546,22 +5546,22 @@
             "type": "inference",
             "q": "What should happen to the cooler returning on the morning truck?",
             "choices": [
-              "It should be returned with the dishes still inside.",
+              "It should be placed on the narrow shelf.",
               "It should be placed on a low trolley.",
-              "It should be opened at the receiving desk.",
-              "It should be carried by its strap."
+              "It should be placed on the short counter.",
+              "It should be placed by the south door."
             ],
             "ko": {
               "choices": [
-                "음식이 안에 있는 채로 돌려보내야 한다.",
+                "좁은 선반에 놓아야 한다.",
                 "낮은 카트에 올려야 한다.",
-                "수령대에서 열어야 한다.",
-                "옆 끈으로 들어 옮겨야 한다."
+                "짧은 카운터에 놓아야 한다.",
+                "남쪽 문에 두어야 한다."
               ],
               "q": "아침 트럭으로 돌아오는 냉각 상자는 어떻게 처리하는가?"
             },
             "answer": 1,
-            "explain": "메일에서 아침 트럭 상자의 “top handle cracked”가 확인되므로 파손 손잡이 지침의 (B)다. (D)는 금지, (C)는 닫아 두며, (A)는 음식을 옮긴 뒤 빈 파손 상자를 기사가 가져간다. cracked는 금이 간이다."
+            "explain": "이메일에서 아침에 오는 상자는 “its top handle cracked”이므로 파손 손잡이 지침인 (B)다. (A)는 뚜껑이 느슨한 상자, (C)는 표기가 없는 상자, (D)는 바퀴가 걸린 상자의 자리다. cracked는 금이 간이다."
           },
           {
             "type": "detail",
@@ -5593,7 +5593,7 @@
             "heading": [],
             "body": [
               "Meal containers for the community lunch leave our kitchen in one of three sleeves. Choose a gray sleeve for a container that does not need a temperature check at the receiving desk. A blue sleeve is for a warm meal that must be scanned at delivery. Use a green sleeve for chilled food that needs a scan. The colors have no relation to the menu choices or the number of portions inside. Write the destination and the dispatch time on the outer label before sealing the sleeve.",
-              "If a cooler arrives with a damaged handle, keep the lid closed. Place it on a low trolley and wait for the kitchen supervisor to take it. Do not lift it by its side strap. The supervisor can transfer its contents to a sound cooler at the loading bay. Ask the driver to take the damaged cooler back only after the dishes have been moved. Any sets of serving spoons should travel separately in the narrow fabric bag."
+              "If a cooler arrives with a damaged handle, keep the lid closed. Place it on a low trolley and wait for the kitchen supervisor to take it. Do not lift it by its side strap. The supervisor can transfer its contents to a sound cooler at the loading bay. Ask the driver to take the damaged cooler back only after the dishes have been moved. Any sets of serving spoons should travel separately in the narrow fabric bag. If the cooler has a loose lid, put it on the narrow shelf. For a missing label, put it on the short counter. When a wheel is jammed, leave it by the south door."
             ]
           },
           {
@@ -5612,7 +5612,7 @@
             "heading": [],
             "body": [
               "지역 점심용 식품 용기는 세 종류 포장 띠 중 하나를 씌워 주방에서 보냅니다. 받는 데스크에서 온도 점검이 필요 없는 용기에는 회색 띠를 고르세요. 배송할 때 스캔해야 하는 따뜻한 식사는 파란 띠를 씁니다. 스캔이 필요한 차가운 식품에는 초록 띠를 쓰세요. 색은 메뉴 선택이나 안에 든 분량과 관련 없습니다. 띠를 닫기 전에 바깥 표기에 목적지와 발송 시각을 적으세요.",
-              "냉각 상자의 손잡이가 파손되어 도착하면 뚜껑을 닫아 두세요. 낮은 카트에 올리고 주방 감독자가 가져갈 때까지 기다리세요. 옆 끈으로 들어서는 안 됩니다. 감독자가 하역장에서 내용물을 멀쩡한 냉각 상자로 옮길 수 있습니다. 음식을 옮긴 뒤에만 기사에게 파손 상자를 가져가라고 하세요. 서빙용 숟가락 세트는 좁은 천 가방에 따로 나릅니다."
+              "냉각 상자의 손잡이가 파손되어 도착하면 뚜껑을 닫아 두세요. 낮은 카트에 올리고 주방 감독자가 가져갈 때까지 기다리세요. 옆 끈으로 들어서는 안 됩니다. 감독자가 하역장에서 내용물을 멀쩡한 냉각 상자로 옮길 수 있습니다. 음식을 옮긴 뒤에만 기사에게 파손 상자를 가져가라고 하세요. 서빙용 숟가락 세트는 좁은 천 가방에 따로 나릅니다. 냉각 상자 뚜껑이 느슨하면 좁은 선반에 두세요. 표기가 빠진 상자는 짧은 카운터 위에 놓으세요. 바퀴가 걸렸으면 남쪽 문에 두세요."
             ]
           },
           {
@@ -5921,22 +5921,22 @@
             "type": "inference",
             "q": "Where should Ms. Xandell put her group’s instruction card afterward?",
             "choices": [
-              "In the narrow tray for revisions",
-              "By the sink",
-              "In the blue folder",
-              "In the green folder"
+              "Tray W-14",
+              "Tray V-10",
+              "Tray Y-22",
+              "Tray X-18"
             ],
             "ko": {
               "choices": [
-                "수정용 좁은 쟁반에",
-                "싱크대 옆에",
-                "파란 파일에",
-                "초록 파일에"
+                "W-14 쟁반",
+                "V-10 쟁반",
+                "Y-22 쟁반",
+                "X-18 쟁반"
               ],
               "q": "잰델 씨가 활동 뒤 조의 설명 카드를 어디에 두어야 하는가?"
             },
             "answer": 0,
-            "explain": "메일의 “copy their idea onto the official feedback form”은 정식 제안이다. 배정표의 “suggestion … narrow tray”를 적용하며 (C)와 (D)는 보통 반납용, (B)는 젖은 카드용이나 이 카드는 마른 상태다. revision은 내용을 고치는 일이다."
+            "explain": "이메일의 “copy their idea onto the official feedback form”을 배정표에 적용하면 정식 제안이 있는 설명 카드는 (A)에 둔다. (B)는 젖은 카드용이고, (C)와 (D)는 제안이 없는 파란색·초록색 카드 반납용이다. feedback form은 의견 양식이다."
           },
           {
             "type": "detail",
@@ -5976,7 +5976,7 @@
             "title": "Recipe allocation sheet",
             "heading": [],
             "body": [
-              "Return reusable cards dry. At the end of an ordinary session, put a clean card in the matching color folder beside the sign-out sheet. If a teacher sends us a suggestion for a future class, put the card in the narrow tray marked for revisions instead. Leave it on top of the tray with the suggestion form beneath it. This lets the program staff compare the classroom comment with the current instructions. If the suggestion is accepted, staff will update the card before it is returned to its usual folder. Wet cards should be left flat by the sink to dry first."
+              "Return reusable cards dry. At the end of an ordinary session, put a clean card in tray X-18 for a green edge or tray Y-22 for a blue edge. If a teacher sends us a suggestion for a future class, put the card in tray W-14 instead. Leave it on top of the tray with the suggestion form beneath it. This lets the program staff compare the classroom comment with the current instructions. If the suggestion is accepted, staff will update the card before it is returned to its usual tray. Wet cards should be left flat in tray V-10 by the sink to dry first."
             ],
             "table": [
               [
@@ -6034,7 +6034,7 @@
             "title": "조리법 배정표",
             "heading": [],
             "body": [
-              "다시 쓰는 카드는 마른 상태로 반납하세요. 일반 활동이 끝나면 깨끗한 카드를 반출기록지 옆 같은 색 파일에 꽂으세요. 강사가 앞으로의 수업에 대한 제안을 보내면 대신 수정용 좁은 쟁반에 카드를 두세요. 제안서를 밑에 놓고 그 위에 카드를 얹으세요. 그러면 진행 직원이 수업 중 의견을 현재 지시와 비교할 수 있습니다. 제안을 받아들이면 직원이 카드를 고친 뒤 원래 파일로 돌려놓습니다. 젖은 카드는 먼저 싱크대 옆에 펴서 말리세요."
+              "다시 쓰는 카드는 마른 상태로 반납하세요. 일반 활동이 끝나면 깨끗한 카드를 초록 테두리면 X-18, 파란 테두리면 Y-22 쟁반에 두세요. 강사가 앞으로의 수업에 대한 제안을 보내면 대신 W-14 쟁반에 카드를 두세요. 제안서를 밑에 놓고 그 위에 카드를 얹으세요. 그러면 진행 직원이 수업 중 의견을 현재 지시와 비교할 수 있습니다. 제안을 받아들이면 직원이 카드를 고친 뒤 원래 쟁반으로 돌려놓습니다. 젖은 카드는 먼저 싱크대 옆 V-10 쟁반에 펴서 말리세요."
             ],
             "table": [
               [
@@ -6195,7 +6195,7 @@
         "setType": "triple",
         "passages": [
           {
-            "type": "website",
+            "type": "webpage",
             "title": "Booking temporary displays for the Werren Education Festival",
             "heading": [],
             "body": [

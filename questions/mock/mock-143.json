@@ -25,9 +25,9 @@
         "place": "ceramics-workshop",
         "alt": "도예 공방에서 작업대에 옆으로 놓인 작은 도기 병 바깥을 한 손으로 잡고 솔을 대는 여성",
         "trap": [
-          "wrong-object",
-          "wrong-action",
-          "wrong-location"
+          "association",
+          "action",
+          "position"
         ],
         "image": "images/mock/m1-143-1.webp",
         "id": "m-p1-143-01",
@@ -55,9 +55,9 @@
         "place": "bakery-loading-area",
         "alt": "제과점 문밖에서 쌓아 놓은 금속 망 상자 위로 세 번째 빈 상자를 두 손으로 든 남성",
         "trap": [
-          "wrong-state",
-          "wrong-action",
-          "wrong-object"
+          "action",
+          "action",
+          "association"
         ],
         "image": "images/mock/m1-143-2.webp",
         "id": "m-p1-143-02",
@@ -85,9 +85,9 @@
         "place": "conference-hall",
         "alt": "빈 강당에서 여성이 의자에 앉아 있고 옆에 선 남성이 비어 있는 의자의 등받이를 짚고 있다",
         "trap": [
-          "wrong-action",
-          "wrong-state",
-          "wrong-location"
+          "action",
+          "action",
+          "position"
         ],
         "image": "images/mock/m1-143-3.webp",
         "id": "m-p1-143-03",
@@ -115,9 +115,9 @@
         "place": "book-workshop",
         "alt": "책이 놓인 작업실에서 남성이 겉천을 넓게 잡아 탁자에 펴고 여성이 양손으로 닫힌 상자를 든 모습",
         "trap": [
-          "wrong-action",
-          "wrong-location",
-          "wrong-state"
+          "action",
+          "position",
+          "action"
         ],
         "image": "images/mock/m1-143-4.webp",
         "id": "m-p1-143-04",
@@ -145,9 +145,9 @@
         "place": "music-room",
         "alt": "팔걸이 의자의 좌판 위에 닫힌 악기 케이스가 놓이고, 옆 벽 쪽에 접힌 보면대가 기울어 서 있다",
         "trap": [
-          "wrong-state",
-          "wrong-location",
-          "wrong-object"
+          "action",
+          "position",
+          "association"
         ],
         "image": "images/mock/m1-143-5.webp",
         "id": "m-p1-143-05",
@@ -175,9 +175,9 @@
         "place": "kitchen",
         "alt": "목제 선반 두 단에 흰 그릇들이 한 줄씩 놓여 있고 왼쪽 모서리에는 누빔 장갑이 걸려 있다",
         "trap": [
-          "wrong-state",
-          "wrong-location",
-          "wrong-object"
+          "action",
+          "position",
+          "association"
         ],
         "image": "images/mock/m1-143-6.webp",
         "id": "m-p1-143-06",
@@ -205,7 +205,7 @@
         "explain": "“On the rail”이 걸어 둘 위치다. (B)는 말리는 기간, (A)는 깨끗한 옷의 치수라 젖은 옷을 놓을 곳을 지정하지 않는다. rail은 옷을 걸 수 있는 봉이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-01",
@@ -257,7 +257,7 @@
         "explain": "“water-based paint with a matte finish”는 도료의 종류와 마감이다. (C)는 도료가 들어갈 위치, (A)는 칠하는 순서라 재료를 답하지 않는다. matte는 광택이 없는이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-03",
@@ -309,7 +309,7 @@
         "explain": "“The one on the door facing the station”이 대상 장치를 가리킨다. (B)는 수리공의 도착 시점, (C)는 문 자체의 주문으로 교체할 장치를 고르지 못한다. facing은 ~을 향하고 있는이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-05",
@@ -361,7 +361,7 @@
         "explain": "“the loading supervisor”가 관리하는 사람의 역할이다. (C)는 위치, (A)는 배터리의 사용 기간을 답하므로 누가 책임지는지 알려 주지 않는다. in charge of는 ~을 담당하는이다.",
         "difficulty": 1,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "wrong-subject"
         ],
         "id": "m-p2-143-07",
@@ -388,7 +388,7 @@
         "difficulty": 2,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-143-08",
         "test": 143
@@ -414,7 +414,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "same-word"
+          "repeat-word"
         ],
         "id": "m-p2-143-09",
         "test": 143
@@ -439,7 +439,7 @@
         "explain": "“About half an hour”가 굳는 데 걸리는 시간이다. (A)는 바르는 도구, (B)는 바른 제품을 말한다. set은 여기서 액체나 반죽이 굳다이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-10",
@@ -491,7 +491,7 @@
         "explain": "“clipped it to the back”이 영수증의 위치다. (C)는 부품 비용, (A)는 설치 시각이라 영수증을 찾는 데 필요한 위치가 아니다. clip은 집게로 고정하다이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-12",
@@ -543,7 +543,7 @@
         "explain": "“a loose wire at the back”이 전원 연결을 끊은 이유다. (B)는 상영 시각, (C)는 다른 화면의 출처라 뽑은 원인을 설명하지 않는다. unplug는 플러그를 뽑다이다.",
         "difficulty": 3,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-14",
@@ -595,7 +595,7 @@
         "explain": "“Just before the second lesson”이 수거할 시점을 정한다. (B)는 도구, (A)는 장소를 답해 때를 알려 주지 않는다. cooling rack은 식힘 선반이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-16",
@@ -647,7 +647,7 @@
         "explain": "“still measuring the first tag”가 필요한 길이를 아직 정하지 못한 이유다. (C)는 다른 물품과 너비 비교, (A)는 가격표를 둔 위치다. measure는 길이나 크기를 재다이다.",
         "difficulty": 3,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-18",
@@ -699,7 +699,7 @@
         "explain": "“A photograph of the college kitchen”이 표지에 더한 내용이다. (A)는 위치, (B)는 조리에 사용한 도구로 표지 변경을 직접 답하지 않는다. cover는 책의 표지다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-20",
@@ -752,7 +752,7 @@
         "difficulty": 2,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-143-22",
         "test": 143
@@ -777,7 +777,7 @@
         "explain": "“Veda, the building assistant”가 열쇠를 지닌 사람이다. (C)는 시설의 개방 시점, (B)는 열쇠 개수라 가지고 있는 사람을 답하지 않는다. a set of는 한 벌 또는 한 묶음이다.",
         "difficulty": 1,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-143-23",
@@ -830,7 +830,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "same-word"
+          "repeat-word"
         ],
         "id": "m-p2-143-25",
         "test": 143
@@ -4640,7 +4640,7 @@
               "paragraph": 0
             },
             "type": "synonym",
-            "q": "The word “obscured” in paragraph 1 is closest in meaning to",
+            "q": "The word \"obscured\" in paragraph 1 is closest in meaning to",
             "choices": [
               "covered with a cloth",
               "moved to another room",
@@ -5049,7 +5049,7 @@
               "paragraph": 1
             },
             "type": "synonym",
-            "q": "The word “secured” in paragraph 2 is closest in meaning to",
+            "q": "The word \"secured\" in paragraph 2 is closest in meaning to",
             "choices": [
               "held firmly in place",
               "removed from a container",
@@ -5662,7 +5662,7 @@
         "test": 143
       },
       {
-        "difficulty": 4,
+        "difficulty": 3,
         "questions": [
           {
             "type": "detail",
@@ -5898,7 +5898,7 @@
         "test": 143
       },
       {
-        "difficulty": 4,
+        "difficulty": 3,
         "questions": [
           {
             "type": "purpose",
@@ -6124,7 +6124,7 @@
         "test": 143
       },
       {
-        "difficulty": 4,
+        "difficulty": 3,
         "questions": [
           {
             "type": "detail",

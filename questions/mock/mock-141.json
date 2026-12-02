@@ -25,9 +25,9 @@
         "place": "garden",
         "alt": "흙을 담은 나무 화단 옆에 무릎을 꿇고 모종 곁의 흙에 모종삽을 대는 여성",
         "trap": [
-          "wrong-action",
-          "wrong-state",
-          "wrong-object"
+          "action",
+          "action",
+          "association"
         ],
         "image": "images/mock/m1-141-1.webp",
         "id": "m-p1-141-01",
@@ -55,9 +55,9 @@
         "place": "kitchen",
         "alt": "열린 오븐 앞에서 양손에 오븐 장갑을 끼고 쿠키가 담긴 금속 쟁반을 든 남성",
         "trap": [
-          "wrong-action",
-          "wrong-object",
-          "wrong-state"
+          "action",
+          "association",
+          "action"
         ],
         "image": "images/mock/m1-141-2.webp",
         "id": "m-p1-141-02",
@@ -85,9 +85,9 @@
         "place": "theater",
         "alt": "빈 공연장 무대에서 긴 직사각형 단의 양 끝을 잡아 허리 높이로 든 두 사람",
         "trap": [
-          "wrong-state",
-          "wrong-action",
-          "wrong-object"
+          "action",
+          "action",
+          "association"
         ],
         "image": "images/mock/m1-141-3.webp",
         "id": "m-p1-141-03",
@@ -115,9 +115,9 @@
         "place": "classroom",
         "alt": "탁자 앞에 앉은 여성이 종이 한 장을 양손으로 들고 옆에 서 있는 남성이 그쪽을 보는 모습",
         "trap": [
-          "wrong-state",
-          "wrong-action",
-          "wrong-object"
+          "action",
+          "action",
+          "association"
         ],
         "image": "images/mock/m1-141-4.webp",
         "id": "m-p1-141-04",
@@ -145,9 +145,9 @@
         "place": "kitchen",
         "alt": "나무 선반 아래 갈고리에 걸린 금속 국자들과 아래 작업대에 떨어져 놓인 흰 그릇 두 개",
         "trap": [
-          "wrong-location",
-          "wrong-state",
-          "wrong-object"
+          "position",
+          "action",
+          "association"
         ],
         "image": "images/mock/m1-141-5.webp",
         "id": "m-p1-141-05",
@@ -175,9 +175,9 @@
         "place": "loading-yard",
         "alt": "지붕이 있는 하역장 왼편에 곧게 세워 둔 나무 통 세 개와 뒤쪽의 닫힌 셔터",
         "trap": [
-          "wrong-state",
-          "wrong-location",
-          "wrong-object"
+          "action",
+          "position",
+          "association"
         ],
         "image": "images/mock/m1-141-6.webp",
         "id": "m-p1-141-06",
@@ -205,8 +205,8 @@
         "explain": "“had to warm up behind it”은 커튼 뒤에서 램프를 예열해야 했다는 이유다. (A)는 시연 시간, (C)는 교체 시점을 답한다. lower the curtain은 커튼을 내리다라는 뜻이다.",
         "difficulty": 3,
         "trap": [
-          "sound",
-          "wrong-question"
+          "similar-sound",
+          "wh-mismatch"
         ],
         "id": "m-p2-141-01",
         "test": 141
@@ -257,7 +257,7 @@
         "explain": "“our stage technician”이 초기화할 사람의 역할을 밝힌다. (B)는 시점, (C)는 도구를 답한다. reset은 설정을 초기화하다이다.",
         "difficulty": 1,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-141-03",
@@ -309,7 +309,7 @@
         "explain": "“whether they still need it”은 미수령 물품이 여전히 필요한지 후속 확인하는 말이다. (C)는 가구 재질, (B)는 개인용 덮개다. table linen은 테이블용 천 제품을 뜻한다.",
         "difficulty": 3,
         "trap": [
-          "same-word",
+          "repeat-word",
           "related-word"
         ],
         "id": "m-p2-141-05",
@@ -336,7 +336,7 @@
         "difficulty": 2,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-141-06",
         "test": 141
@@ -362,7 +362,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "same-word"
+          "repeat-word"
         ],
         "id": "m-p2-141-07",
         "test": 141
@@ -387,7 +387,7 @@
         "explain": "“in the shallow drawer”가 보관 위치를 알려 준다. (A)는 사용 대상, (B)는 현재 롤의 남은 수량만 밝힌다. shallow drawer는 깊이가 얕은 서랍이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-141-08",
@@ -440,7 +440,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-141-10",
         "test": 141
@@ -488,10 +488,10 @@
           "q": "접시 세트 중 어느 것을 극장 카페로 보내야 하나요?"
         },
         "answer": 1,
-        "explain": "“a gray rim”이 목적지에 맞는 접시를 구분해 준다. (A)는 재개일, (C)는 포장 수량이다. rim은 접시 등의 테두리다.",
+        "explain": "“the set that has a gray rim”은 회색 테두리가 있는 접시 세트를 가리킨다. (A)는 카페가 다시 문을 여는 날, (C)는 접시의 배송 상자 수를 말하므로 어느 세트를 가져갈지 알려 주지 않는다. rim은 접시 가장자리를 둘러싼 테두리다.",
         "difficulty": 3,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-141-12",
@@ -518,7 +518,7 @@
         "difficulty": 2,
         "trap": [
           "related-word",
-          "same-word"
+          "repeat-word"
         ],
         "id": "m-p2-141-13",
         "test": 141
@@ -544,7 +544,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "same-word"
+          "repeat-word"
         ],
         "id": "m-p2-141-14",
         "test": 141
@@ -569,7 +569,7 @@
         "explain": "“After every practical lesson”은 수업마다 반복되는 세탁 빈도다. (A)는 장소, (C)는 끈이 달린 앞치마를 말한다. tie는 묶는 끈이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-141-15",
@@ -622,7 +622,7 @@
         "difficulty": 2,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-141-17",
         "test": 141
@@ -673,7 +673,7 @@
         "explain": "“our afternoon guide”가 안내할 사람을 특정한다. (B)는 동선, (A)는 작업실의 비품을 말한다. lead someone through는 ~을 통해 누군가를 안내하다이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-141-19",
@@ -700,7 +700,7 @@
         "difficulty": 1,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-141-20",
         "test": 141
@@ -726,7 +726,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-141-21",
         "test": 141
@@ -777,7 +777,7 @@
         "explain": "“Until fifteen minutes after closing”이 이용 종료 시점을 알려 준다. (A)는 위치, (C)는 연 방법이다. conservatory는 여기서 식물 온실이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-141-23",
@@ -830,7 +830,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "same-word"
+          "repeat-word"
         ],
         "id": "m-p2-141-25",
         "test": 141
@@ -4637,7 +4637,7 @@
               "paragraph": 1
             },
             "type": "synonym",
-            "q": "The word “recurring” is closest in meaning to",
+            "q": "The word \"recurring\" is closest in meaning to",
             "choices": [
               "becoming louder",
               "moving outside",
@@ -5046,7 +5046,7 @@
               "paragraph": 1
             },
             "type": "synonym",
-            "q": "The word “traced” in paragraph 2 is closest in meaning to",
+            "q": "The word \"traced\" in paragraph 2 is closest in meaning to",
             "choices": [
               "turned over the edge of",
               "copied the shape of",
@@ -5369,21 +5369,21 @@
             "q": "What will most likely happen to the loan for W14?",
             "choices": [
               "It will keep its original end date.",
-              "It will be transferred to a different library branch.",
+              "It will close early when the instrument is received.",
               "It will be extended until the repair is finished.",
-              "It will be moved to the start of the Wednesday class."
+              "It will transfer to another class."
             ],
             "ko": {
               "choices": [
                 "원래 종료일을 유지한다.",
-                "도서관의 다른 지점으로 이전된다.",
-                "수리가 끝날 때까지 연장된다.",
-                "수요반 수업 시작으로 옮겨진다."
+                "악기를 받으면 조기에 종료한다.",
+                "수리가 끝날 때까지 연장한다.",
+                "다른 수업으로 옮긴다."
               ],
               "q": "W14 대여는 어떻게 될 가능성이 가장 큰가?"
             },
             "answer": 0,
-            "explain": "웹 규칙은 다음 이용자가 부속품을 찾아갔다면 연장이 불가능하다고 한다. 이메일에서 상대가 스탠드를 찾아갔으므로 (C)는 불가하다. (D)와 (B)는 기간이나 지점을 바꾸는 별도 조치다. extend a loan은 대여 기간을 늘리다이다."
+            "explain": "“the next borrower has already collected an accessory”라면 연장은 불가능하다. 이메일에서 다음 이용자가 스탠드를 찾아갔기 때문에 (A)다. (B)는 조기 종료 요청 때, (C)는 부속품 수령 전 연장이 가능할 때, (D)는 대여자가 수업을 옮길 때 적용한다. accessory는 악기의 부속품이다."
           },
           {
             "type": "detail",
@@ -5414,7 +5414,7 @@
             "title": "Repairs to borrowed instruments at Werring Music Library",
             "heading": [],
             "body": [
-              "The library lends instruments for lessons of up to twelve weeks. If a part comes loose during a loan, leave the instrument in its case and contact the library. The lending desk can extend the current loan for the time it takes to complete a repair. However, it cannot extend a loan if the next borrower has already collected an accessory for that instrument.",
+              "The library lends instruments for lessons of up to twelve weeks. If a part comes loose during a loan, leave the instrument in its case and contact the library. The lending desk can extend the current loan for the time it takes to complete a repair. However, it cannot extend a loan if the next borrower has already collected an accessory for that instrument. If the borrower asks to end a loan early, the desk closes it on receipt. Borrowers who change classes may move the loan to the other class if they notify the desk.",
               "A loose foot or pad normally goes to the bench repairer on the first floor. Anything that needs sound testing instead goes to the upstairs practice bay. We provide a replacement instrument from its own case when a repair will overlap a class, subject to availability. When possible, the replacement will be the same size as the one on the current loan. Return both cases to the same counter once the library sends a message saying the work is complete."
             ],
             "table": [
@@ -5457,7 +5457,7 @@
             "title": "웨링 음악 도서관 대여 악기 수리",
             "heading": [],
             "body": [
-              "도서관은 최장 12주 수업에 악기를 빌려줍니다. 대여 도중 부품이 느슨해지면 악기를 케이스 안에 두고 도서관에 연락하십시오. 대출 데스크에서는 수리에 걸리는 만큼 현재 대여 기간을 연장할 수 있습니다. 그러나 다음 이용자가 해당 악기의 부속품을 이미 찾아갔다면 연장할 수 없습니다.",
+              "도서관은 최장 12주 수업에 악기를 빌려줍니다. 대여 도중 부품이 느슨해지면 악기를 케이스 안에 두고 도서관에 연락하십시오. 대출 데스크에서는 수리에 걸리는 만큼 현재 대여 기간을 연장할 수 있습니다. 그러나 다음 이용자가 해당 악기의 부속품을 이미 찾아갔다면 연장할 수 없습니다. 대여자가 일찍 종료해 달라고 하면 물품을 받는 즉시 종료 처리합니다. 수업을 옮긴 대여자가 데스크에 알리면 대여 기록도 새 수업으로 옮길 수 있습니다.",
               "느슨해진 받침이나 패드는 일반적으로 1층 수리 담당자에게 보냅니다. 소리 시험이 필요한 악기는 대신 위층 연습실로 보냅니다. 수리 기간과 수업이 겹치는 경우 재고가 있으면 별도 케이스에 든 대체 악기를 제공합니다. 가능하면 대체 악기는 현재 대여한 것과 크기가 같습니다. 도서관에서 작업을 마쳤다는 메시지를 보내면 두 케이스를 같은 카운터에 돌려주십시오."
             ],
             "table": [
@@ -5654,7 +5654,7 @@
         "test": 141
       },
       {
-        "difficulty": 4,
+        "difficulty": 3,
         "questions": [
           {
             "type": "purpose",
@@ -5880,7 +5880,7 @@
         "test": 141
       },
       {
-        "difficulty": 4,
+        "difficulty": 3,
         "questions": [
           {
             "type": "detail",
@@ -6106,7 +6106,7 @@
         "test": 141
       },
       {
-        "difficulty": 4,
+        "difficulty": 3,
         "questions": [
           {
             "type": "purpose",

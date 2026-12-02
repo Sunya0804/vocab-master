@@ -25,9 +25,9 @@
         "place": "book-workroom",
         "alt": "창가 작업대에서 천으로 감싼 닫힌 책을 직사각형 보호 상자 입구에 절반쯤 넣은 채 잡은 여성",
         "trap": [
-          "wrong-action",
-          "wrong-state",
-          "wrong-location"
+          "action",
+          "action",
+          "position"
         ],
         "image": "images/mock/m1-144-1.webp",
         "id": "m-p1-144-01",
@@ -55,9 +55,9 @@
         "place": "covered-plant-market",
         "alt": "지붕 있는 식물 시장에서 앞치마를 한 여성이 금속 물뿌리개로 나무 화분의 흙에 물을 붓고 있다",
         "trap": [
-          "wrong-action",
-          "wrong-object",
-          "wrong-state"
+          "action",
+          "association",
+          "action"
         ],
         "image": "images/mock/m1-144-2.webp",
         "id": "m-p1-144-02",
@@ -85,9 +85,9 @@
         "place": "ceramics-workshop",
         "alt": "작업대의 세운 점토 타일을 두 사람이 보고 있고, 여성이 타일의 위쪽 모서리에 삼각자를 댄 모습",
         "trap": [
-          "wrong-action",
-          "wrong-object",
-          "wrong-state"
+          "action",
+          "association",
+          "action"
         ],
         "image": "images/mock/m1-144-3.webp",
         "id": "m-p1-144-03",
@@ -115,9 +115,9 @@
         "place": "event-hall",
         "alt": "빈 홀에서 조끼를 입은 두 사람이 각각 서 있는 나무 이젤 하나를 양손으로 잡고 몸을 약간 숙였다",
         "trap": [
-          "wrong-state",
-          "wrong-action",
-          "wrong-object"
+          "action",
+          "action",
+          "association"
         ],
         "image": "images/mock/m1-144-4.webp",
         "id": "m-p1-144-04",
@@ -145,9 +145,9 @@
         "place": "meeting-room",
         "alt": "창 옆 둥근 탁자 위에 빈 유리 물병과 컵받침이 쌓여 있고 접이식 의자 두 개가 뒤 벽에 기대어 있다",
         "trap": [
-          "wrong-state",
-          "wrong-location",
-          "wrong-object"
+          "action",
+          "position",
+          "association"
         ],
         "image": "images/mock/m1-144-5.webp",
         "id": "m-p1-144-05",
@@ -175,9 +175,9 @@
         "place": "catering-room",
         "alt": "금속 작업대 위 나무 정리대 여러 칸에 손잡이가 달린 서빙용 판이 세로로 꽂혀 있다",
         "trap": [
-          "wrong-state",
-          "wrong-location",
-          "wrong-object"
+          "action",
+          "position",
+          "association"
         ],
         "image": "images/mock/m1-144-6.webp",
         "id": "m-p1-144-06",
@@ -205,7 +205,7 @@
         "explain": "“A slim rod”가 말림을 막을 물품이며 아래쪽에 끼운다. (C)는 설치 위치, (B)는 실행 시점으로 어떤 도구를 쓰는지는 알려 주지 않는다. curl은 가장자리가 둥글게 말리다이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-144-01",
@@ -257,7 +257,7 @@
         "explain": "“at the rear counter”에 있는 기술자가 받을 곳과 담당자다. (A)는 경첩이라는 도구, (B)는 이전 투어 종료 시각이라 잠금 핀을 찾는 위치가 아니다. lock pin은 움직임을 막는 잠금 핀이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-144-03",
@@ -335,7 +335,7 @@
         "explain": "“the workshop assistant”인 잭을 지목한다. (C)는 장비 검사 장소, (B)는 검사 시점이므로 누가 점검했는지를 알려 주지 않는다. equipment는 활동에 쓰는 장비다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-144-06",
@@ -362,7 +362,7 @@
         "difficulty": 1,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-144-07",
         "test": 144
@@ -388,7 +388,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-144-08",
         "test": 144
@@ -439,7 +439,7 @@
         "explain": "“At twenty past seven”이 출발 시각이다. (B)는 출발 장소, (C)는 차량 정원으로 셔틀의 첫 출발이 언제인지 알려 주지 않는다. shuttle은 정해진 구간을 오가는 차다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-144-10",
@@ -492,7 +492,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-144-12",
         "test": 144
@@ -543,7 +543,7 @@
         "explain": "“begins with the tutor's introduction”은 찾으려는 녹음의 특징이다. (C)는 문 상태, (A)는 장비의 음량 조정으로 어느 녹음인지 직접 가리키지 않는다. recording은 저장한 소리다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-144-14",
@@ -595,7 +595,7 @@
         "explain": "“Every half hour”가 점검 빈도다. (B)는 장소, (C)는 조작 방법이라 점검 간격을 답하지 않는다. display는 여기서 수치를 보여 주는 화면이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-144-16",
@@ -648,7 +648,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "wrong-question"
+          "wh-mismatch"
         ],
         "id": "m-p2-144-18",
         "test": 144
@@ -673,7 +673,7 @@
         "explain": "“a spare for the guest lecturer”가 두 번째 마이크를 놓은 이유다. (B)는 받침대의 장소, (A)는 시험을 했다던 시점이라 마이크 추가 이유와 다르다. guest lecturer는 초청 강연자다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-144-19",
@@ -725,7 +725,7 @@
         "explain": "“the driver from the main office”인 와일라가 수령한다. (A)는 입구의 위치, (C)는 장비를 접어 둔 상태라 사람이 누군지 답하지 않는다. pick up은 물건을 찾아가다이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-144-21",
@@ -777,7 +777,7 @@
         "explain": "“A colored ribbon”이 손잡이에 달린 물건이다. (A)는 장소, (B)는 매듭 방식이라 묶인 물건이 무엇인지 답하지 않는다. tie는 매듭으로 묶다이다.",
         "difficulty": 2,
         "trap": [
-          "wrong-question",
+          "wh-mismatch",
           "related-word"
         ],
         "id": "m-p2-144-23",
@@ -830,7 +830,7 @@
         "difficulty": 3,
         "trap": [
           "related-word",
-          "same-word"
+          "repeat-word"
         ],
         "id": "m-p2-144-25",
         "test": 144
@@ -4641,7 +4641,7 @@
               "paragraph": 1
             },
             "type": "synonym",
-            "q": "The word “indicates” in paragraph 2 is closest in meaning to",
+            "q": "The word \"indicates\" in paragraph 2 is closest in meaning to",
             "choices": [
               "points out",
               "covers up",
@@ -5050,7 +5050,7 @@
               "paragraph": 0
             },
             "type": "synonym",
-            "q": "The word “rim” in paragraph 1 is closest in meaning to",
+            "q": "The word \"rim\" in paragraph 1 is closest in meaning to",
             "choices": [
               "outer label",
               "upper edge",
@@ -5576,22 +5576,22 @@
             "type": "inference",
             "q": "Who should see the second panel before it leaves the room?",
             "choices": [
-              "A student from the next class",
-              "The manufacturer of the fabric",
-              "The person who cleans the trolley cover",
+              "The room attendant",
+              "The equipment clerk",
+              "The technician",
               "The teacher responsible for the pressing room"
             ],
             "ko": {
               "choices": [
-                "다음 수업 수강생",
-                "천 제조업체",
-                "카트 덮개를 청소하는 사람",
-                "다림질실의 담당 교사"
+                "실습실 관리인",
+                "장비 담당자",
+                "기술자",
+                "다림질실 담당 교사"
               ],
               "q": "두 번째 패널이 방을 나가기 전에 누가 확인해야 하는가?"
             },
             "answer": 3,
-            "explain": "이메일은 두 번째의 수업 카드가 떨어졌다고 하고 공지는 카드가 없으면 “take it to the teacher”라고 한다. (A)는 작업실 다음 이용자, (C)는 덮개 관리, (B)는 천 출처다. missing은 있어야 할 것이 빠진이다."
+            "explain": "이메일에서는 번호가 있는 수업 카드가 떨어졌다고 하고, 공지는 그런 경우 (D)에게 가져가라고 한다. (A)는 직물 표기가 빠진 경우, (B)는 카트 덮개가 찢어진 경우, (C)는 발판이 휜 경우에 연락한다. class card는 학급 번호를 적은 카드다."
           },
           {
             "type": "detail",
@@ -5623,7 +5623,7 @@
             "heading": [],
             "body": [
               "The pressing room at Werral Textile School has two counters for finished work. A panel that will be measured again can be placed flat on the gray counter until its edges cool. A panel that needs a second pressing should stay on the low wooden rack near the door. Leave enough room between panels so a teacher can lift one without moving another. Do not hang any panel with wet corners.",
-              "Return fully finished panels to the covered trolley only after attaching both the class card and the fabric label. Panels that have just been pressed may damage the cover if they are still warm. If you find a finished panel with a missing class card, take it to the teacher before moving it out of the room. The teacher keeps blank cards in a drawer next to the measuring bench. Use a pencil on the card so the next class can change the number if it borrows the same panel. Once the trolley is full, move it back to the place marked on the floor behind the door."
+              "Return fully finished panels to the covered trolley only after attaching both the class card and the fabric label. Panels that have just been pressed may damage the cover if they are still warm. If you find a finished panel with a missing class card, take it to the teacher before moving it out of the room. The teacher keeps blank cards in a drawer next to the measuring bench. Use a pencil on the card so the next class can change the number if it borrows the same panel. Once the trolley is full, move it back to the place marked on the floor behind the door. Ask the room attendant about a missing fabric label. Report a torn trolley cover to the equipment clerk and a bent pedal to the technician."
             ]
           },
           {
@@ -5634,7 +5634,7 @@
             ],
             "body": [
               "One of the side table's two panels curled as it warmed up. I pressed it again and made the corners flat. The tutor now wants to see whether the long edge gained a few millimeters, so she will use the measuring tape when she comes in. The edge still feels warm. Can you move it off the side table before the next class needs the space?",
-              "The other panel is ready to go. Its fabric label is attached, but the card with the class number came off during pressing. I found only a torn piece under the foot pedal. Please follow the room procedure before you put that panel on the trolley. The afternoon teacher will ask about it when she comes in."
+              "The other panel is ready to go. Its fabric label is attached, but the card with the class number came off during pressing. I found only a torn piece under the foot pedal. Please follow the room procedure before you put that panel on the trolley. Please let me know when it is ready for collection."
             ]
           }
         ],
@@ -5644,7 +5644,7 @@
             "heading": [],
             "body": [
               "웨럴 직물학교 다림질실에는 완성 작업물을 둘 카운터 두 곳이 있습니다. 다시 치수를 잴 패널은 가장자리가 식을 때까지 회색 카운터에 평평하게 펼칠 수 있습니다. 한 번 더 다려야 하는 패널은 문 근처 낮은 나무 선반에 두십시오. 교사가 다른 것을 움직이지 않고 한 장을 들 수 있게 패널 사이를 띄우십시오. 모서리가 젖은 패널은 걸지 마십시오.",
-              "완성된 패널은 수업 카드와 천 표기를 모두 달고 나서 덮개 있는 카트에 돌려두십시오. 방금 다린 패널이 아직 따뜻하면 덮개가 상할 수 있습니다. 완성 패널에 수업 카드가 없으면 방 바깥으로 옮기기 전에 교사에게 가져가십시오. 교사는 치수를 재는 작업대 옆 서랍에 빈 카드를 보관합니다. 다음 반이 같은 패널을 빌릴 때 번호를 바꿀 수 있도록 카드에는 연필로 적으십시오. 카트가 가득 차면 문 뒤 바닥에 표시된 자리로 돌려놓으십시오."
+              "완성된 패널은 수업 카드와 천 표기를 모두 달고 나서 덮개 있는 카트에 돌려두십시오. 방금 다린 패널이 아직 따뜻하면 덮개가 상할 수 있습니다. 완성 패널에 수업 카드가 없으면 방 바깥으로 옮기기 전에 교사에게 가져가십시오. 교사는 치수를 재는 작업대 옆 서랍에 빈 카드를 보관합니다. 다음 반이 같은 패널을 빌릴 때 번호를 바꿀 수 있도록 카드에는 연필로 적으십시오. 카트가 가득 차면 문 뒤 바닥에 표시된 자리로 돌려놓으십시오. 직물 표기가 빠졌으면 실습실 관리인에게 물으세요. 카트 덮개가 찢어지면 장비 담당자에게, 발판이 휘면 기술자에게 알리세요."
             ]
           },
           {
@@ -5654,7 +5654,7 @@
             ],
             "body": [
               "옆 탁자 패널 두 장 중 한 장은 따뜻해지면서 말렸습니다. 다시 다려 모서리를 펴 두었습니다. 강사는 긴 가장자리가 몇 밀리미터 늘었는지 보려 하므로 들어오면 줄자로 잴 예정입니다. 가장자리는 아직 따뜻합니다. 다음 반이 그 공간을 쓰기 전에 옆 탁자에서 옮겨 주시겠어요?",
-              "다른 패널은 보낼 준비가 됐습니다. 천 표기는 달려 있지만 수업 번호가 적힌 카드가 다림질 중 떨어졌습니다. 발판 밑에서 찢어진 조각만 찾았습니다. 두 번째 패널을 카트에 싣기 전에 방의 절차를 따라 주세요. 오후 교사가 들어오면 그것에 대해 물어볼 것입니다."
+              "다른 패널은 보낼 준비가 됐습니다. 천 표기는 달려 있지만 수업 번호가 적힌 카드가 다림질 중 떨어졌습니다. 발판 밑에서 찢어진 조각만 찾았습니다. 두 번째 패널을 카트에 싣기 전에 방의 절차를 따라 주세요. 수령 준비가 되면 알려 주세요."
             ]
           }
         ],
@@ -5662,7 +5662,7 @@
         "test": 144
       },
       {
-        "difficulty": 4,
+        "difficulty": 3,
         "questions": [
           {
             "type": "detail",
@@ -5731,24 +5731,24 @@
           {
             "crossRef": true,
             "type": "inference",
-            "q": "Which step can Zane skip at his next interview?",
+            "q": "What should Zane do when he attends his next interview?",
             "choices": [
-              "Bringing proof of the earlier test",
-              "Listening to the opening explanation",
-              "Registering for the new test",
-              "Showing the new tool in use"
+              "Collect a replacement card before starting.",
+              "Show his card and go straight to the new task.",
+              "Listen to the full opening explanation before starting.",
+              "Wait outside until a spare tool is brought in."
             ],
             "ko": {
+              "q": "제인은 다음 면접에 참석할 때 무엇을 해야 하는가?",
               "choices": [
-                "이전 시험 증빙 가져오기",
-                "시작 설명 듣기",
-                "새 시험에 등록하기",
-                "새 공구 사용을 시연하기"
-              ],
-              "q": "제인은 다음 면접에서 어느 단계를 건너뛸 수 있는가?"
+                "시작 전에 새 카드를 받는다.",
+                "카드를 보여 주고 곧바로 새 과제를 시연한다.",
+                "과제 전에 시작 설명을 끝까지 듣는다.",
+                "예비 공구를 가져올 때까지 밖에서 기다린다."
+              ]
             },
             "answer": 1,
-            "explain": "이메일에서 이전 시험을 통과하고 카드를 가지고 있다. 공지는 그때 도입 설명을 생략하되 새 과제를 시연해야 한다고 한다. (D)는 필수 시연, (A)는 도입을 건너뛸 증빙, (C)는 이메일에서 먼저 요청한 절차다. in full은 처음부터 끝까지 전부이다."
+            "explain": "이메일에서 제인은 이전 시험에 합격했고 서명 카드도 갖고 있다. 공지의 “may skip its opening explanation”과 증빙 지시에 따라 (B)다. (A)는 카드를 잃어버린 경우, (C)는 첫 응시, (D)는 예비 공구를 받을 경우다. proof는 사실을 확인하는 증빙이다."
           },
           {
             "type": "detail",
@@ -5780,7 +5780,7 @@
             "heading": [],
             "body": [
               "Verren Design Academy requires a short interview before learners can use its evening workshop. The assessor will ask a learner to complete one ordinary task with a sample tool. The learner may request a different tool if a handle or control is difficult to reach. Demonstrate the task rather than preparing a long spoken description. The assessor can note questions at the end if there is time.",
-              "Use the table to identify the relevant test code. A learner who has already passed one practical interview may skip its opening explanation but must demonstrate any new task in full. In that case bring the card from the first interview as proof. Collect a replacement card from the office before arriving if you have lost it. The results are sent to the booking desk at the end of the next working day. A learner who needs a copy for another class may collect one after the desk receives the results. The academy does not mail the original cards while the evening course is running."
+              "Use the table to identify the relevant test code. A learner who has already passed one practical interview may skip its opening explanation but must demonstrate any new task in full. In that case bring the card from the first interview as proof. Collect a replacement card from the office before arriving if you have lost it. The results are sent to the booking desk at the end of the next working day. A learner who needs a copy for another class may collect one after the desk receives the results. The academy does not mail the original cards while the evening course is running. First-time candidates attend the full explanation. Candidates assigned a tool from the spare pack should wait near the entrance until the assessor has collected it."
             ]
           },
           {
@@ -5836,7 +5836,7 @@
             "heading": [],
             "body": [
               "베런 디자인 학교에서는 저녁 작업실을 쓰기 전에 짧은 면접을 봅니다. 평가자가 수강생에게 견본 공구로 일반 과제 하나를 수행하라고 합니다. 손잡이나 조작부에 손이 닿기 어려우면 다른 공구를 요청할 수 있습니다. 긴 구두 설명을 준비하는 대신 작업을 시연하십시오. 시간이 나면 마지막에 평가자가 질문을 기록할 수 있습니다.",
-              "표에서 알맞은 시험 코드를 확인하십시오. 실기 면접을 한 번 통과한 수강생은 처음 설명을 건너뛸 수 있지만 새 과제는 모두 시연해야 합니다. 그 경우 첫 면접 카드를 증빙으로 가져오십시오. 잃어버렸다면 도착 전에 사무실에서 다시 받아 가십시오. 결과는 다음 근무일이 끝날 때 예약 데스크로 보냅니다. 다른 수업에 사본이 필요한 수강생은 데스크에서 결과를 받은 뒤 수령할 수 있습니다. 저녁 과정 중에는 학교에서 카드 원본을 우편으로 보내지 않습니다."
+              "표에서 알맞은 시험 코드를 확인하십시오. 실기 면접을 한 번 통과한 수강생은 처음 설명을 건너뛸 수 있지만 새 과제는 모두 시연해야 합니다. 그 경우 첫 면접 카드를 증빙으로 가져오십시오. 잃어버렸다면 도착 전에 사무실에서 다시 받아 가십시오. 결과는 다음 근무일이 끝날 때 예약 데스크로 보냅니다. 다른 수업에 사본이 필요한 수강생은 데스크에서 결과를 받은 뒤 수령할 수 있습니다. 저녁 과정 중에는 학교에서 카드 원본을 우편으로 보내지 않습니다. 처음 응시하는 사람은 시작 설명을 끝까지 듣습니다. 예비 공구를 쓰게 된 응시자는 평가자가 공구를 가져올 때까지 입구 근처에서 기다립니다."
             ]
           },
           {
@@ -5888,7 +5888,7 @@
         "test": 144
       },
       {
-        "difficulty": 4,
+        "difficulty": 3,
         "questions": [
           {
             "type": "purpose",
@@ -6125,7 +6125,7 @@
         "test": 144
       },
       {
-        "difficulty": 4,
+        "difficulty": 3,
         "questions": [
           {
             "type": "detail",
