@@ -7,10 +7,10 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "store",
-        "alt": "남자 앞 작업대의 열쇠 가공기에 황동 열쇠 하나가 고정되어 있다. 남자의 손은 기계의 레버 쪽에 있다.",
+        "alt": "남자가 나무 탁자 뒤에 서 있고, 그 앞에 기계 한 대가 놓여 있다.",
         "choices": [
           "He's locking a door with a key.",
-          "A key is clamped in the machine in front of the man.",
+          "A man is standing behind a table with a machine on it.",
           "He's putting on a work apron.",
           "He's counting the keys in the tray."
         ],
@@ -21,14 +21,15 @@
             "남자 앞 기계에 열쇠가 고정되어 있다.",
             "남자가 작업용 앞치마를 입는 중이다.",
             "남자가 쟁반의 열쇠를 세고 있다."
-          ]
+          ],
+          "1": "남자가 기계가 놓인 탁자 뒤에 서 있다."
         },
         "trap": [
           "association",
           "wearing",
           "action"
         ],
-        "explain": "(B) ‘clamped in the machine’는 기계에 물려 고정된 상태를 뜻한다. 금속 열쇠 한 개가 작업대 위 기계의 고정 장치에 놓였다. (A)는 열쇠를 끼울 문이나 자물쇠가 없다, (C)는 남자의 손에 앞치마가 없다, (D)는 쟁반에 여러 열쇠가 놓여 있지 않다.",
+        "explain": "(B) ‘behind a table with a machine on it’은 기계가 놓인 탁자 뒤라는 뜻이다. 남자는 탁자 뒤에 서 있고 탁자 위의 기계가 남자 앞에 있다. (A) 주변에 잠글 문이 없고, (C) 앞치마를 입는 모습이 보이지 않으며, (D) 쟁반에 놓인 여러 열쇠를 세고 있지 않다.",
         "id": "m-p1-54-01",
         "test": 54,
         "image": "images/mock/m1-54-1-v2.webp"
@@ -67,9 +68,9 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "restaurant",
-        "alt": "남자가 기울인 병에서 물줄기가 탁자 위 유리잔을 향한다. 탁자 왼쪽 끝에는 접시가 쌓여 있다.",
+        "alt": "남자가 기울인 병에서 액체가 탁자 위 컵으로 흘러 들어간다. 탁자 왼쪽에는 접시가 쌓여 있다.",
         "choices": [
-          "He's pouring water into a glass.",
+          "He's pouring liquid from a bottle into a cup.",
           "He's clearing the plates from the table.",
           "He's lighting a candle on the table.",
           "He's putting on his vest."
@@ -81,14 +82,15 @@
             "남자가 테이블에서 접시를 치우고 있다.",
             "남자가 테이블의 촛불을 켜고 있다.",
             "남자가 조끼를 입는 중이다."
-          ]
+          ],
+          "0": "남자가 병에서 컵으로 액체를 붓고 있다."
         },
         "trap": [
           "action",
           "association",
           "wearing"
         ],
-        "explain": "(A) ‘pouring water into a glass’는 유리잔에 물을 붓는다는 뜻이다. 병에서 나온 물줄기가 탁자 위 잔으로 이어진다. (B)는 접시는 탁자 끝에 쌓인 채 있다, (C)는 탁자에 불을 붙이는 양초가 없다, (D)는 남자가 조끼를 손에 든 모습이 없다.",
+        "explain": "(A) ‘pouring liquid from a bottle into a cup’은 병에서 컵으로 액체를 붓는다는 뜻이다. 기울인 병과 탁자 위 컵 사이에 액체가 흐르는 모습이 보인다. (B) 접시는 탁자 끝에 쌓인 채 있고, (C) 탁자에 촛불이 없으며, (D) 남자는 조끼를 입고 있지 않다.",
         "id": "m-p1-54-03",
         "test": 54,
         "image": "images/mock/m1-54-3-v2.webp"
@@ -97,12 +99,12 @@
         "difficulty": 3,
         "photoType": "group",
         "place": "outdoor-work",
-        "alt": "두 사람이 고무 호스의 서로 다른 쪽을 잡고 서 있다. 왼쪽 바닥에는 호스 릴이 있다.",
+        "alt": "두 사람이 호스의 서로 다른 쪽을 잡고 서 있다. 왼쪽 바닥에는 호스 릴이 있다.",
         "choices": [
           "They're digging with shovels.",
           "The hose is hanging from a wall.",
           "Both workers are wearing hard hats.",
-          "Two workers are holding a hose."
+          "Two people are holding a hose."
         ],
         "answer": 3,
         "ko": {
@@ -111,14 +113,15 @@
             "호스가 벽에 걸려 있다.",
             "두 작업자 모두 안전모를 쓰고 있다.",
             "작업자 두 명이 호스를 잡고 있다."
-          ]
+          ],
+          "3": "두 사람이 호스를 잡고 있다."
         },
         "trap": [
           "action",
           "being",
           "wearing"
         ],
-        "explain": "(D) ‘holding a hose’는 호스를 잡고 있다는 뜻이다. 두 사람이 손으로 잡은 호스가 가운데에서 아래로 늘어진다. (A)는 두 사람이 삽을 잡고 땅을 파지 않는다, (B)는 호스는 벽에 걸린 상태가 아니다, (C)는 두 사람은 안전모를 쓰지 않았다.",
+        "explain": "(D) ‘holding a hose’는 호스를 잡고 있다는 뜻이다. 두 사람이 손으로 잡은 호스가 가운데에서 아래로 늘어진다. (A) 두 사람이 삽을 잡고 있지 않고, (B) 호스가 벽에 걸려 있지 않으며, (C) 두 사람 모두 안전모를 쓰지 않았다.",
         "id": "m-p1-54-04",
         "test": 54,
         "image": "images/mock/m1-54-4-v2.webp"
@@ -131,7 +134,7 @@
         "choices": [
           "The crates are being loaded onto a dolly.",
           "One crate is lying open on the floor.",
-          "Three crates are stacked against the wall.",
+          "Three crates are stacked near a wall.",
           "A worker is sorting the paper packets."
         ],
         "answer": 2,
@@ -141,14 +144,15 @@
             "상자 하나가 바닥에 열린 채 놓여 있다.",
             "상자 세 개가 벽에 포개어 쌓여 있다.",
             "작업자가 종이 봉지를 분류하고 있다."
-          ]
+          ],
+          "2": "벽 근처에 상자 세 개가 쌓여 있다."
         },
         "trap": [
           "being",
           "position",
           "association"
         ],
-        "explain": "(C) ‘stacked against the wall’는 벽 쪽에 포개어 쌓였다는 뜻이다. 벽 앞 바닥에서 나무 상자가 세 층을 이루고 있다. (A)는 오른쪽 대차는 비어 있다, (B)는 상자는 뚜껑을 연 채 바닥에 누워 있지 않다, (D)는 종이 봉투를 정리하는 사람이 없다.",
+        "explain": "(C) ‘stacked near a wall’은 벽 근처에 포개어 쌓였다는 뜻이다. 벽 앞 바닥에서 나무 상자가 세 층을 이루고 있다. (A) 오른쪽 대차가 비어 있고, (B) 열린 상자가 보이지 않으며, (D) 종이 봉지를 분류하는 사람이 없다.",
         "id": "m-p1-54-05",
         "test": 54,
         "image": "images/mock/m1-54-5-v2.webp"
@@ -157,10 +161,10 @@
         "difficulty": 2,
         "photoType": "object",
         "place": "home",
-        "alt": "자전거 한 대가 콘크리트 벽 쪽으로 조금 기울어 서 있다.",
+        "alt": "자전거 한 대가 콘크리트 벽 바로 앞에 서 있다.",
         "choices": [
           "The bicycle is being pumped up.",
-          "A bicycle is leaning against a wall.",
+          "A bicycle is standing next to a wall.",
           "The helmet is on a rider's head.",
           "Someone is locking the bicycle."
         ],
@@ -171,14 +175,15 @@
             "자전거 한 대가 벽에 기대어 서 있다.",
             "헬멧이 사람 머리에 쓰여 있다.",
             "누군가 자전거를 자물쇠로 묶고 있다."
-          ]
+          ],
+          "1": "자전거 한 대가 벽 옆에 서 있다."
         },
         "trap": [
           "being",
           "position",
           "association"
         ],
-        "explain": "(B) ‘leaning against a wall’는 벽 쪽에 기대어 있다는 뜻이다. 자전거 바퀴는 바닥에 있고 위쪽 손잡이는 벽에 가깝다. (A)는 타이어에 공기를 넣는 펌프가 없다, (C)는 자전거를 타는 사람이나 헬멧이 보이지 않는다, (D)는 자전거를 잠그는 손이 없다.",
+        "explain": "(B) ‘standing next to a wall’은 벽 옆에 서 있다는 뜻이다. 자전거의 두 바퀴가 콘크리트 벽 앞 바닥에 닿아 있다. (A) 타이어에 공기를 넣는 펌프가 없고, (C) 자전거를 타는 사람이 없으며, (D) 자전거를 잠그는 모습이 없다.",
         "id": "m-p1-54-06",
         "test": 54,
         "image": "images/mock/m1-54-6-v2.webp"
@@ -519,7 +524,7 @@
           "related-word",
           "wrong-subject"
         ],
-        "explain": "“How did the client learn about the price change”에서 고객이 가격 인상 소식을 들은 경로를 물어 담당자가 안내했을 수 있다고 답한다. 정답은 (B)다. (A) 가격 변경 시점만 말하고, (C) 사내 공지만으로 고객에게 알린 경로를 설명하지 못한다. 핵심 표현은 account manager(고객사 담당자)이다.",
+        "explain": "“How did the client learn about the price change”에서 고객이 가격 변경 소식을 들은 경로를 물어 담당자가 안내했을 수 있다고 답한다. 정답은 (B)다. (A) 가격 변경 시점만 말하고, (C) 사내 공지만으로 고객에게 알린 경로를 설명하지 못한다. 핵심 표현은 account manager(고객사 담당자)이다.",
         "test": 54,
         "id": "m-p2-54-13"
       },
@@ -737,14 +742,14 @@
         "q": "Who's handling the inbox while Dan is away?",
         "choices": [
           "Inboxes hold fifty messages.",
-          "Nobody, so I've been answering them.",
+          "No one's been assigned to it, so I've been answering the messages.",
           "Dan left on Friday."
         ],
         "answer": 1,
         "ko": {
           "q": "댄이 자리 비운 사이 메일함은 누가 맡나요?",
           "choices": [
-            "메일함에는 50통이 들어 있어요.",
+            "메일함에는 메일을 50통 보관할 수 있어요.",
             "맡은 사람이 따로 없어서 제가 메일에 답하고 있어요.",
             "댄은 금요일에 갔어요."
           ]
@@ -763,7 +768,7 @@
         "q": "I can't find the file with the new product photos.",
         "choices": [
           "It's in the shared project drive.",
-          "Files are stored by project.",
+          "The printer is out of paper.",
           "Photos were taken in June."
         ],
         "answer": 0,
@@ -771,7 +776,7 @@
           "q": "새 제품 사진이 든 파일을 못 찾겠어요.",
           "choices": [
             "공용 프로젝트 드라이브에 있어요.",
-            "파일은 프로젝트별로 저장돼요.",
+            "프린터 용지가 떨어졌어요.",
             "사진은 6월에 찍었어요."
           ]
         },
@@ -779,7 +784,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“I can't find the file with the new product photos”에서 신제품 사진 파일을 찾지 못하는 상황에 공유 프로젝트 드라이브에 있다고 알려 준다. 정답은 (A)다. (B) 파일을 프로젝트별로 정리한다는 원칙이며, (C) 촬영한 달을 말한다. 핵심 표현은 shared project drive(공유 프로젝트 드라이브)이다.",
+        "explain": "“I can't find the file with the new product photos”에서 신제품 사진 파일을 찾지 못하는 상황에 공유 프로젝트 드라이브에 있다고 알려 준다. 정답은 (A)다. (B) 프린터에 용지가 없다는 말이며, (C) 촬영한 달을 말한다. 핵심 표현은 shared project drive(공유 프로젝트 드라이브)이다.",
         "test": 54,
         "id": "m-p2-54-23"
       },
@@ -1095,11 +1100,11 @@
           }
         ],
         "scriptKo": [
-          "도시 거래처용 유리 제품은 포장됐는데 상자에 파손 주의 라벨이 없어요.",
+          "도시(Dorsey) 거래처용 유리 제품은 포장됐는데 상자에 파손 주의 라벨이 없어요.",
           "상자가 몇 개죠? 지난번에는 상자가 여섯 개였고 완충재도 더 넣어야 했어요.",
-          "이번엔 여덟 개예요. 그중 두 개에 큰 잔이 들어 있어요.",
+          "이번엔 여덟 개예요. 그중 두 개에 키가 큰 유리잔이 들어 있어요.",
           "창고에 라벨이 있어요. 한 롤 가져올게요.",
-          "여덟 개 모두 라벨을 붙일게요. 큰 잔이 든 상자도 표시할까요?",
+          "여덟 개 모두 라벨을 붙일게요. 키가 큰 유리잔이 든 상자도 표시할까요?",
           "네. 그 두 개에 '세워서 운반'이라고 적어 주세요. 택배 기사가 라벨을 봐요.",
           "택배사에 전화해 작은 차량을 보내 달라고 하겠어요."
         ],
@@ -1166,7 +1171,7 @@
                 "라벨을 더 주문한다"
               ]
             },
-            "explain": "“Put 'upright' on those two”에서 두 번째 남자는 높은 잔이 든 두 상자에 세운 상태로 운반하라는 별도 표시를 한다. 정답은 (A)다. (B) 모든 잔을 다시 포장하지 않고, (C) 운전하기보다 라벨을 붙이며, (D) 라벨은 창고에서 가져온다. 핵심 표현은 upright(똑바로 세워서)이다."
+            "explain": "“Put 'upright' on those two”에서 두 번째 남자는 키가 큰 유리잔이 든 두 상자에 세운 상태로 운반하라는 별도 표시를 한다. 정답은 (A)다. (B) 모든 잔을 다시 포장하지 않고, (C) 운전하기보다 라벨을 붙이며, (D) 라벨은 창고에서 가져온다. 핵심 표현은 upright(똑바로 세워서)이다."
           }
         ]
       },
@@ -1766,8 +1771,8 @@
           "네. 웹사이트에서 여기서 반품 가능하다고 했어요.",
           "가능합니다. 상자에 있는 바코드만 스캔하면 돼요.",
           "상자 밑에 있어요.",
-          "매장 적립금과 원래 카드로의 환불 중 어느 쪽을 원하시나요? 카드로 환불하면 사흘 걸립니다.",
-          "그럼 환불해 주세요."
+          "매장에서 쓸 수 있는 환불 금액과 결제하신 카드로 받는 환불 중 어느 쪽을 원하시나요? 카드 환불은 사흘 걸립니다.",
+          "그럼 결제한 카드로 환불해 주세요."
         ],
         "graphic": null,
         "questions": [
@@ -1826,13 +1831,13 @@
             "ko": {
               "q": "여자는 무엇을 선택하는가?",
               "choices": [
-                "매장 크레딧",
+                "매장에서만 쓸 수 있는 환불 금액",
                 "카드 환불",
                 "교환",
                 "재주문"
               ]
             },
-            "explain": "“I'll take the refund on my card, then”에서 직원이 두 가지를 제안하자 여자는 결제에 썼던 카드로 사흘 안에 환불받는 방식을 고른다. 정답은 (B)다. (A) 매장에서만 쓸 적립금을 받지 않고, (C) 다른 주전자로 바꾸지 않으며, (D) 새로 주문하지 않는다. 핵심 표현은 refund to the original card(원래 결제 카드로 환불하다)이다."
+            "explain": "“I'll take the refund on my card, then”에서 여자는 사흘이 걸려도 결제한 카드로 환불받겠다고 선택한다. 정답은 (B)다. (A) 매장에서만 쓸 수 있는 환불 금액을 고르지 않고, (C) 다른 주전자로 바꾸지 않으며, (D) 새로 주문하지 않는다. 핵심 표현은 refund to the original card(원래 결제 카드로 환불하다)이다."
           }
         ]
       },
@@ -2119,7 +2124,7 @@
           },
           {
             "s": "W",
-            "t": "I've confirmed twenty medium matte posters with standard service."
+            "t": "Yes, twenty medium matte posters with standard service, please."
           }
         ],
         "scriptKo": [
@@ -2129,7 +2134,7 @@
           "열흘 남았으니 표준 인쇄로 충분하겠어요. 무광과 유광 중 어느 쪽이 좋으세요?",
           "무광으로 해요. 행사장 벽에 보통 크기 20장을 붙일 거예요.",
           "주문서를 작성할게요. 가격은 선택한 크기에 따라 달라져요.",
-          "보통 크기 무광 포스터 스무 장을 표준 인쇄로 확정했어요."
+          "네, 중형 무광 포스터 스무 장을 일반 인쇄로 부탁드려요."
         ],
         "graphic": {
           "title": "Poster Prices (per copy)",
@@ -3105,7 +3110,7 @@
           },
           {
             "type": "detail",
-            "q": "Which visitors get a discounted visit?",
+            "q": "Which customers qualify for the discounted visit?",
             "choices": [
               "Those with a squeaking chair",
               "Companies with more than ten chairs",
@@ -3204,7 +3209,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "동료가 '누구에게 작은 거죠?'라고 말하는 이유는 무엇인가?",
+              "q": "동료가 '누구에게 불편이 작다는 거죠?'라고 말하는 이유는 무엇인가?",
               "choices": [
                 "그 계획이 누구의 편의를 희생하는지 묻려고",
                 "점심 시간을 줄이자고 하려고",
@@ -3750,7 +3755,7 @@
         "test": 54,
         "type": "vocab",
         "difficulty": 3,
-        "q": "Because only managers responded, the survey results were criticized for their lack of -------.",
+        "q": "Because only managers responded, the survey results were criticized for their lack of -------. The sample did not represent the workforce the survey was meant to measure.",
         "choices": [
           "validity",
           "vanity",
@@ -3758,7 +3763,7 @@
           "velocity"
         ],
         "answer": 0,
-        "ko": "관리자들만 응답했기 때문에 설문 결과는 타당성이 부족하다는 비판을 받았다.",
+        "ko": "관리자들만 응답했기 때문에 설문 결과는 타당성이 부족하다는 비판을 받았다. 응답자 집단은 설문 대상인 전체 직원의 의견을 대표하지 못했다.",
         "explain": "“Because only managers responded”에서 설문에 관리자만 포함돼 결과가 전체 직원을 제대로 대변하는지 의심받으므로 타당성을 뜻하는 validity를 쓴다. 정답은 (A)다. (B) vanity는 허영이고, (C) visibility는 잘 보이는 정도이며, (D) velocity는 속도다. 핵심 표현은 lack of validity(타당성 부족)이다."
       },
       {
@@ -3806,7 +3811,7 @@
           "enclose"
         ],
         "answer": 0,
-        "ko": "물류 회사는 시 경계 밖 배송에 소량의 추가 요금을 부과할 것이다.",
+        "ko": "물류 회사는 시 경계 밖 배송에 소액의 추가 요금을 부과할 것이다.",
         "explain": "“a small surcharge for deliveries outside the city limits”에서 시 경계를 벗어나는 배송에 업체가 추가 요금을 부과한다는 문장이다. 정답은 (A)다. (B) enrich는 풍부하게 하고, (C) endorse는 지지하거나 보증하며, (D) enclose는 동봉하거나 둘러싼다는 뜻이다. 핵심 표현은 impose a surcharge(할증료를 부과하다)이다."
       },
       {
@@ -4021,15 +4026,15 @@
           "제목: 회의실 재사용 물병"
         ],
         "paragraphs": [
-          "{1} The glass bottles in the meeting rooms will be replaced with lighter steel ones next week. The old bottles are heavy and several have chipped during cleaning. The change will be noted in the room-booking guide.",
+          "{1} The new steel bottles will arrive next week. The old bottles are heavy and several have chipped during cleaning. The change will be noted in the room-booking guide.",
           "Staff may take a bottle from the kitchenette on the second floor. {2} finishing a meeting, please leave used bottles in the bin beside the sink rather than on the table.",
           "The new bottles keep drinks cold longer and are much {3} to carry. The supplier will deliver them on Monday, and the old ones will be recycled.",
           "If you cannot find a bottle, the loss may be {4} to office services."
         ],
         "paragraphsKo": [
-          "{1} 회의실의 유리 물병은 다음 주에 더 가벼운 스테인리스 제품으로 교체됩니다. 기존 병은 무겁고 세척 중 여러 개가 깨졌습니다. 이번 변경 사항은 회의실 예약 안내에도 적히겠습니다.",
+          "{1} 새 강철 물병은 다음 주에 도착합니다. 기존 병은 무겁고 세척 중 여러 개의 일부가 깨졌습니다. 이번 변경 사항은 회의실 예약 안내에도 적히겠습니다.",
           "직원들은 2층 탕비실에서 물병을 가져갈 수 있습니다. 회의가 {2}, 사용한 병은 테이블에 두지 말고 싱크대 옆 통에 넣어 주십시오.",
-          "새 병은 음료를 더 오래 차갑게 유지하며 들고 다니기 쉽습니다. 기존 병보다 무게가 훨씬 {3}. 공급업체가 월요일에 배송하며 기존 병은 재활용됩니다.",
+          "새 병은 음료를 더 오래 차갑게 유지합니다. 들어 보면 기존 병보다 훨씬 {3}. 공급업체가 월요일에 배송하며 기존 병은 재활용됩니다.",
           "물병을 찾을 수 없으면 그 사실을 사무 지원팀에 {4} 주십시오."
         ],
         "questions": [
@@ -4050,7 +4055,7 @@
                 "디자인팀이 2층으로 이사했습니다."
               ]
             },
-            "explain": "“will be replaced with lighter steel ones”에서 회의실 유리병을 더 가벼운 금속 제품으로 바꾼다는 공지가 내용의 첫 문장으로 적합하다. 정답은 (C)다. (A) 탕비실을 닫지 않고, (B) 직원에게 자기 컵을 요구하지 않으며, (D) 디자인팀이 이전했다는 소식도 아니다. 핵심 표현은 replace glass bottles(유리 물병을 교체하다)이다.",
+            "explain": "“The new steel bottles will arrive next week”에서 회의실 유리병을 더 가벼운 금속 제품으로 바꾼다는 공지가 내용의 첫 문장으로 적합하다. 정답은 (C)다. (A) 탕비실을 닫지 않고, (B) 직원에게 자기 컵을 요구하지 않으며, (D) 디자인팀이 이전했다는 소식도 아니다. 핵심 표현은 replace glass bottles(유리 물병을 교체하다)이다.",
             "answer": 2
           },
           {
@@ -4170,19 +4175,19 @@
             "type": "connector",
             "choices": [
               "Whether",
-              "Although",
+              "In spite of",
               "Unless",
               "Since"
             ],
             "ko": {
               "choices": [
                 "때문인지",
-                "때문이더라도",
+                "그런데도",
                 "때문이 아니라면",
                 "때문에"
               ]
             },
-            "explain": "“Standard mailing adds at least fifteen working days”에서 4월 2일까지 주주가 받아야 하지만 일반 우편은 인쇄 후에도 오래 걸리는 것이 급행을 요청하는 이유다. 정답은 (D)다. (A) Whether는 여부를 묻고, (B) Although는 양보이며, (C) Unless는 조건을 반대로 만든다. 핵심 표현은 since(…이므로)이다.",
+            "explain": "“Standard mailing adds at least fifteen working days”에서 4월 2일까지 주주가 받아야 하지만 일반 우편은 인쇄 후에도 오래 걸리는 것이 급행을 요청하는 이유다. 정답은 (D)다. (A) Whether는 여부를 묻고, (B) In spite of 뒤에는 명사구나 동명사구가 필요하며, (C) Unless는 조건을 반대로 만든다. 핵심 표현은 since(…이므로)이다.",
             "answer": 3
           },
           {
@@ -4216,14 +4221,14 @@
             "type": "sentence",
             "choices": [
               "Please send extra copies to the shareholders by post.",
-              "The printed report will be dispatched to shareholders on March 30.",
+              "The printed report will be sent to shareholders by courier on March 30.",
               "Please ask the printer to bind the report in two volumes.",
               "Please include last year's figures in the appendix."
             ],
             "ko": {
               "choices": [
                 "추가 사본을 우편으로 주주에게 보내 주십시오.",
-                "인쇄된 보고서는 3월 30일에 특송으로 주주에게 발송합니다.",
+                "인쇄 보고서는 3월 30일에 특송으로 주주에게 발송합니다.",
                 "보고서를 두 권으로 제본해 달라고 인쇄소에 요청해 주십시오.",
                 "부록에 지난해 수치를 포함해 주십시오."
               ]
@@ -4251,7 +4256,7 @@
           "제목: 소방 훈련 관찰 양식"
         ],
         "paragraphs": [
-          "The fire drill on July 2 will start at 10 A.M. without advance notice to most staff. Observers will stand at each stairwell and record how long evacuation takes. {1} Please bring a clipboard and a pen.",
+          "The fire drill on July 2 will start at 10 A.M. without advance notice to most staff. Observers will stand at each stairwell and record how long evacuation takes. {1}, please bring a clipboard and a pen.",
           "The forms have been updated, and the old version should not be used. {2} only the new form has the required box for recording the time the last person leaves the floor.",
           "Observers should remain at their posts until the all-clear is given. {3} These obstruction notes and evacuation times will be discussed at the safety meeting on July 8.",
           "Please return the completed forms to coordination {4} July 5."
@@ -4561,7 +4566,7 @@
               {
                 "time": "9:26 A.M.",
                 "name": "Ilse Barron",
-                "t": "Great. Keep the meeting room booking, though; we may still need it for the next session."
+                "t": "Great. Keep the meeting room booking, though; the room is reserved for our weekly series and we may still need it for the next session."
               },
               {
                 "time": "9:28 A.M.",
@@ -4579,7 +4584,7 @@
               "오전 9시 22분, 레자 하다드: 가능은 하지만 견본품은 회의실에 맞게 이미 포장되어 있습니다. 고객이 견본품을 보기는 하나요?",
               "오전 9시 23분, 일제 배런: 대신 클로즈업 사진을 요청했습니다. 오늘 밤에 사진을 보내고 내일 수치를 설명하면 됩니다.",
               "오전 9시 25분, 레자 하다드: 점심 전에 사진을 찍겠습니다. 그때가 견본실 조명이 더 좋습니다.",
-              "오전 9시 26분, 일제 배런: 좋습니다. 다만 회의실 예약은 유지해 주세요. 다음 회의에 필요할 수도 있습니다.",
+              "오전 9시 26분, 일제 배런: 좋습니다. 다만 회의실 예약은 유지해 주세요. 매주 열리는 회의 전체를 예약해 둔 거라 다음 회의에 필요할 수도 있습니다.",
               "오전 9시 28분, 레자 하다드: 사진은 6시까지 준비됩니다. 회의 전에 보내실 수 있습니다."
             ]
           }
@@ -4625,7 +4630,7 @@
                 "나중에 쓸 수 있도록 예약을 그대로 두자는 뜻이다."
               ]
             },
-            "explain": "“we may still need it for the next session”에서 내일은 영상으로 하더라도 다음 회의에서 공간을 쓸 수 있으므로 현재 예약을 그대로 두라는 말이다. 정답은 (D)다. (A) 청소가 필요하다고 하지 않고, (B) 잘못 예약한 게 아니며, (C) 다음 회의를 취소하지 않는다. 핵심 표현은 keep a booking(예약을 유지하다)이다."
+            "explain": "“we may still need it for the next session”에서 내일은 영상으로 하더라도 다음 회의에서 공간을 쓸 수 있으므로 매주 이어지는 예약을 그대로 두라는 말이다. 정답은 (D)다. (A) 청소가 필요하다고 하지 않고, (B) 잘못 예약한 게 아니며, (C) 다음 회의를 취소하지 않는다. 핵심 표현은 keep a booking(예약을 유지하다)이다."
           }
         ]
       },
@@ -5107,7 +5112,7 @@
           },
           {
             "type": "detail",
-            "q": "What must still be done after each session?",
+            "q": "What must still be done after each training session?",
             "choices": [
               "The bulletin is e-mailed to all staff.",
               "A signed attendance sheet is filed.",
@@ -5116,7 +5121,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "회의 후에도 반드시 해야 하는 일은 무엇인가?",
+              "q": "교육이 끝날 때마다 해야 하는 일은 무엇인가?",
               "choices": [
                 "소식지를 모든 직원에게 이메일로 보낸다.",
                 "서명된 참석자 명단을 기록으로 보관한다.",
@@ -5187,7 +5192,7 @@
               {
                 "time": "10:09 A.M.",
                 "name": "Marisol Quintero",
-                "t": "Then let's keep Thursday. Joram can come in early, set the feed, and leave before the night shift."
+                "t": "Then let's keep Thursday. Joram can come in early to set the feed and run the demo, then go home for a rest before returning for the night shift."
               },
               {
                 "time": "10:10 A.M.",
@@ -5231,9 +5236,9 @@
               "오전 10시 4분, 마리솔 킨테로: 고객 팀은 금요일 오전에 귀국합니다. 요람이 지켜보는 가운데 저희 쪽 사람이 프레스를 조작하면 어떨까요?",
               "오전 10시 6분, 렌 알콧: 저는 구형 프레스만 다뤘습니다. 설정값을 알려 주면 조작은 할 수 있습니다.",
               "오전 10시 7분, 콜린 게스케: 설정값은 안전 덮개 안 카드에 있습니다. 보통 시작할 때 공급량을 눈으로 조정합니다.",
-              "오전 10시 9분, 마리솔 킨테로: 그럼 목요일로 하죠. 요람이 일찍 와서 공급량을 맞추고 야간 근무 전에 가면 됩니다.",
+              "오전 10시 9분, 마리솔 킨테로: 그럼 목요일로 하죠. 요람이 일찍 와서 공급량을 맞추고 시연한 다음 집에서 좀 쉬고 야간 근무 때 돌아오면 됩니다.",
               "오전 10시 10분, 렌 알콧: 내일 요람이랑 순서를 한 번 연습해서 방문객에게 설명할 준비를 하겠습니다.",
-              "오전 10시 11분, 콜린 게스케: 좋습니다. 요람이 하루 종일 현장에 없다는 점은 고객에게 말하지 마세요.",
+              "오전 10시 11분, 콜린 게스케: 좋습니다. 요람이 현장에 하루 종일 있지는 못한다는 점은 고객에게 말하지 마세요.",
               "오전 10시 13분, 마리솔 킨테로: 알겠습니다. 요람은 조작자로, 저는 안내자로 소개하겠습니다.",
               "오전 10시 14분, 렌 알콧: 시연대에 둘 설정 카드 사본을 출력하겠습니다.",
               "오전 10시 15분, 콜린 게스케: 제가 가기 전에 공급량 카드를 직접 확인하겠습니다. 설정이 틀리면 고객 시간만 낭비됩니다.",
@@ -5295,7 +5300,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "오전 10시 11분에 게스케 씨가 “요람이 하루 종일 현장에 없다는 점은 고객에게 말하지 마세요”라고 한 말은 무엇을 뜻하는가?",
+              "q": "오전 10시 11분에 게스케 씨가 “요람이 현장에 하루 종일 있지는 못한다는 점은 고객에게 말하지 마세요”라고 한 말은 무엇을 뜻하는가?",
               "choices": [
                 "요람이 하루 중 일부만 현장에 있다는 사실을 고객에게 알리지 말라는 뜻이다.",
                 "고객이 방문을 취소했다는 뜻이다.",
@@ -5579,7 +5584,7 @@
               "Halden House — Reception services"
             ],
             "body": [
-              "Halden House issues visitor parking permits through the reception desk. A half-day permit is valid from 8 A.M. to 1 P.M. and costs $6. A full-day permit is valid from 8 A.M. to 6 P.M. and costs $11. A two-day permit is valid for two consecutive weekdays and costs $19. Permits must be collected by the visitor at the reception desk; they cannot be reserved in a tenant's name.",
+              "Halden House issues visitor parking permits through the reception desk. A half-day permit is valid from 8 A.M. to 1 P.M. and costs $6. A full-day permit is valid from 8 A.M. to 6 P.M. and costs $11. A two-day permit is valid for two consecutive weekdays and costs $19. Permits must be collected in person, normally at the main reception desk; they cannot be reserved in a tenant's name.",
               "Visitors who need to move a vehicle between the north and south car parks must use a full-day or two-day permit. The south car park has a height limit of 2.1 meters; the north car park has no height limit. Reception staff are on duty from 7:30 A.M. to 6:30 P.M. on weekdays. A permit issued before 9 A.M. may be collected at the security lodge instead of the main desk.",
               "Tenants should give the visitor's registration number to reception in advance. Lost permits are charged at $15, and a replacement can be issued at the same desk. The car parks are closed on Sunday, and vehicles left overnight without a two-day permit are removed at the owner's expense."
             ]
@@ -5609,8 +5614,8 @@
               "할덴 하우스 — 접수 서비스 안내"
             ],
             "body": [
-              "할덴 하우스는 접수 데스크를 통해 방문객 주차증을 발급합니다. 반일권은 오전 8시부터 오후 1시까지 유효하며 6달러입니다. 종일권은 오전 8시부터 오후 6시까지 유효하며 11달러입니다. 이틀권은 연속된 두 평일에 사용할 수 있고 19달러입니다. 주차증은 방문객이 직접 접수 데스크에서 받아야 하며 입주 기업 이름으로 미리 예약할 수 없습니다.",
-              "북쪽과 남쪽 주차장 사이에 차량을 옮겨야 하는 방문객은 종일권이나 이틀권을 사용해야 합니다. 남쪽 주차장의 높이 제한은 2.1미터이고 북쪽 주차장에는 제한이 없습니다. 접수 담당자는 평일 오전 7시 30분부터 오후 6시 30분까지 근무합니다. 오전 9시 전에 발급된 주차증은 본 데스크가 아니라 경비실에서 받을 수 있습니다.",
+              "할덴 하우스는 접수 데스크를 통해 방문객 주차증을 발급합니다. 반일권은 오전 8시부터 오후 1시까지 유효하며 6달러입니다. 종일권은 오전 8시부터 오후 6시까지 유효하며 11달러입니다. 이틀권은 연속된 두 평일에 사용할 수 있고 19달러입니다. 주차증은 방문객이 직접 받아야 합니다. 일반 수령 장소는 본관 접수 데스크이며 입주 기업 이름으로 미리 예약할 수 없습니다.",
+              "북쪽과 남쪽 주차장 사이에 차량을 옮겨야 하는 방문객은 종일권이나 이틀권을 사용해야 합니다. 남쪽 주차장의 높이 제한은 2.1미터이고 북쪽 주차장에는 제한이 없습니다. 접수 담당자는 평일 오전 7시 30분부터 오후 6시 30분까지 근무합니다. 오전 9시 전에 발급된 주차증은 본관 접수 데스크 대신 경비실에서도 받을 수 있습니다.",
               "입주 기업은 방문객의 차량 번호를 미리 접수 데스크에 알려 주어야 합니다. 주차증을 분실하면 15달러가 부과되며 같은 데스크에서 재발급받을 수 있습니다. 주차장은 일요일에 문을 닫고, 이틀권 없이 밤새 세워 둔 차량은 소유주 비용으로 견인됩니다."
             ]
           },
@@ -5855,7 +5860,7 @@
             ],
             "body": [
               "안녕하세요.",
-              "저희는 7월 20일에 접수용 의자를 주문하고 예약금을 냈습니다. 전시장은 8월 1일에 생산을 시작했다고 확인해 주었습니다. 8월 3일에 배송팀이 전화해 의자가 8월 22일이 아니라 9월 12일에 온다고 했습니다. 8월 25일에 개원하는데 그날까지 기다릴 수 없습니다.",
+              "저희는 7월 20일에 접수용 의자를 주문하고 예약금을 냈습니다. 전시장은 8월 1일에 생산을 시작했다고 확인해 주었습니다. 8월 3일에 배송팀이 전화해 의자가 8월 22일이 아니라 9월 12일에 온다고 했습니다. 8월 25일에 개원하는데 9월 12일까지 기다릴 수 없습니다.",
               "일정 문제가 해결된다면 주문을 유지하고 싶습니다. 지금 취소하면 예약금이 어떻게 되는지도 알고 싶습니다. 회계팀에는 아직 청구서가 도착하지 않았습니다. 답변에 주문 번호를 적어 주시고 저희가 서면 확인을 보내야 하는지도 알려 주십시오.",
               "감사합니다.",
               "에므리스 베일"
@@ -6412,7 +6417,7 @@
               [
                 "T4",
                 "1",
-                "Cracked screen",
+                "Working, cracked screen",
                 "Present"
               ]
             ],
@@ -6484,7 +6489,7 @@
               [
                 "T4",
                 "1",
-                "화면 균열",
+                "작동, 화면 균열",
                 "있음"
               ]
             ],

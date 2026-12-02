@@ -10,10 +10,10 @@
         "photoType": "single",
         "place": "office",
         "image": "images/mock/m1-41-1-v2.webp",
-        "alt": "남자가 장비 랙 앞에 서서 일부가 앞으로 나온 금속 장비에 한 손을 대고 있다.",
+        "alt": "남자가 여러 칸이 있는 수납장 옆에 서서 가운데 칸 쪽으로 한 손을 내밀고 있다.",
         "choices": [
           "He's unplugging a monitor from a computer.",
-          "A device is partly inserted into a rack in front of a man.",
+          "A man is standing next to a cabinet with several compartments.",
           "He's wiping the front of a cabinet.",
           "He's sitting on the floor with a laptop."
         ],
@@ -24,14 +24,16 @@
             "남자 앞 랙에 장비 하나가 일부 들어가 있다.",
             "남자가 캐비닛 앞면을 닦고 있다.",
             "남자가 바닥에 앉아 노트북을 쓰고 있다."
-          ]
+          ],
+          "1": "남자가 여러 칸으로 나뉜 수납장 옆에 서 있다.",
+          "0": "남자가 컴퓨터에서 모니터 연결선을 뽑고 있다."
         },
         "trap": [
           "absent",
           "action",
           "position"
         ],
-        "explain": "(B) ‘partly inserted into a rack’는 랙에 일부가 들어간 채 있다는 뜻이다. 남자가 손을 댄 금속 장비의 앞부분이 다른 장비보다 앞으로 나와 있다. (A)는 모니터에서 선을 뽑는 모습이 없다, (C)는 남자의 손에 닦는 천이 없다, (D)는 남자는 바닥에 앉아 있지 않다."
+        "explain": "(B) ‘a cabinet with several compartments’는 여러 칸으로 나뉜 수납장이다. 남자 옆 수납장은 빈 윗칸과 그 아래의 여러 칸으로 나뉜다. (A) 모니터 선을 뽑는 모습이 없고, (C) 남자는 닦을 천을 들고 있지 않으며, (D) 두 발을 바닥에 딛고 서 있다."
       },
       {
         "id": "m-p1-41-02",
@@ -40,12 +42,12 @@
         "photoType": "single",
         "place": "lab",
         "image": "images/mock/m1-41-2-v2.webp",
-        "alt": "여자가 작업대 뒤에서 케이블 끝을 한 손으로 잡고 다른 손의 압착 도구를 연결부에 대고 있다.",
+        "alt": "여자가 탁자 뒤에 서서 케이블 한쪽과 길쭉한 공구를 양손에 들고 있다.",
         "choices": [
           "She's plugging a cable into a wall outlet.",
           "She's cutting a wire with a pair of scissors.",
           "She's coiling some cables on the floor.",
-          "She's attaching a connector to a cable end."
+          "A woman is holding a cable and a tool above a table."
         ],
         "answer": 3,
         "ko": {
@@ -54,14 +56,15 @@
             "여자가 가위로 전선을 자르고 있다.",
             "여자가 바닥에서 케이블을 감고 있다.",
             "여자가 케이블 끝에 커넥터를 끼우고 있다."
-          ]
+          ],
+          "3": "여자가 탁자 위쪽에 케이블과 공구를 들고 있다."
         },
         "trap": [
           "absent",
           "action",
           "position"
         ],
-        "explain": "(D) ‘attaching a connector to a cable end’는 케이블 끝에 커넥터를 붙이는 동작이다. 양손 사이 금속 연결부에 길쭉한 공구가 닿아 있다. (A)는 케이블을 벽 콘센트에 꽂지 않는다, (B)는 도구의 끝은 연결부를 잡고 있으며 절단용 가위가 아니다, (C)는 케이블은 바닥이 아니라 손에 있다."
+        "explain": "(D) ‘holding a cable and a tool’은 케이블과 공구를 들고 있다는 뜻이다. 여자의 양손 사이에 짧은 케이블과 길쭉한 공구가 보인다. (A) 주변에 케이블을 꽂는 콘센트가 없고, (B) 일반 가위로 전선을 자르지 않으며, (C) 케이블은 바닥 위에 감겨 있지 않다."
       },
       {
         "id": "m-p1-41-03",
@@ -70,12 +73,12 @@
         "photoType": "single",
         "place": "office",
         "image": "images/mock/m1-41-3-v2.webp",
-        "alt": "여자가 헤드폰을 쓰고 작업대 앞에 서 있다. 한 손을 믹싱 콘솔 아래쪽의 슬라이더에 대고 있다.",
+        "alt": "여자가 헤드폰을 쓰고 탁자 뒤에 서 있다. 한 손을 믹싱 보드의 슬라이더에 대고 있다.",
         "choices": [
           "She's answering a call at a reception desk.",
           "She's carrying a pair of speakers.",
           "She's tuning a guitar in a studio.",
-          "She's adjusting the controls on a mixing board."
+          "The woman's hand is on the controls of a mixing board."
         ],
         "answer": 3,
         "ko": {
@@ -84,14 +87,15 @@
             "여자가 스피커 한 쌍을 들고 가고 있다.",
             "여자가 스튜디오에서 기타를 조율하고 있다.",
             "여자가 믹싱 보드의 조절 장치를 만지고 있다."
-          ]
+          ],
+          "3": "여자가 믹싱 보드의 조절 장치에 손을 대고 있다."
         },
         "trap": [
           "association",
           "absent",
           "association"
         ],
-        "explain": "(D) ‘adjusting the controls on a mixing board’는 음향 장비의 조절부를 다루는 동작이다. 여자는 헤드폰을 쓰고 콘솔의 슬라이더에 손을 대고 있다. (A)는 전화 수화기를 들고 있지 않다, (B)는 큰 스피커를 안아 나르고 있지 않다, (C)는 손에 기타가 없다."
+        "explain": "(D) ‘hand is on the controls’는 조절 장치에 손을 대고 있다는 뜻이다. 헤드폰을 쓴 여자의 손이 믹싱 보드의 슬라이더 쪽에 닿아 있다. (A) 전화 수화기를 들지 않고, (B) 스피커를 나르지 않으며, (C) 기타를 들고 있지 않다."
       },
       {
         "id": "m-p1-41-04",
@@ -100,9 +104,9 @@
         "photoType": "group",
         "place": "store",
         "image": "images/mock/m1-41-4-v2.webp",
-        "alt": "두 사람이 작업대 뒤에 서서 탁자 위에 펼친 큰 인쇄물의 양쪽 가장자리로 손을 내밀고 있다.",
+        "alt": "두 사람이 탁자 뒤에 서 있다. 두 사람 사이의 탁자 위에 큰 인쇄물이 펼쳐져 있다.",
         "choices": [
-          "A large printed sheet is spread out on a table between two workers.",
+          "A large printed sheet is spread out on a table between two people.",
           "They're folding a blanket into a box.",
           "One of them is cutting the sheet with scissors.",
           "A customer is paying at the counter."
@@ -114,14 +118,15 @@
             "두 사람이 담요를 접어 상자에 넣고 있다.",
             "한 사람이 가위로 시트를 자르고 있다.",
             "손님이 계산대에서 값을 치르고 있다."
-          ]
+          ],
+          "0": "두 사람 사이에 있는 탁자 위에 큰 인쇄물이 펼쳐져 있다."
         },
         "trap": [
           "association",
           "action",
           "absent"
         ],
-        "explain": "(A) ‘spread out on a table’는 탁자 위에 넓게 펼쳐진 상태라는 뜻이다. 글줄 모양이 있는 종이 한 장이 두 작업자 앞에 있다. (B)는 상자 안에 접어 넣는 담요가 없다, (C)는 두 사람의 손에 가위가 없다, (D)는 계산대에서 값을 치르는 손님이 없다."
+        "explain": "(A) ‘spread out on a table’은 탁자 위에 펼쳐진 상태라는 뜻이다. 두 사람 사이 탁자 위에 글줄이 있는 종이 한 장이 넓게 펼쳐져 있다. (B) 담요를 접어 넣을 상자가 없고, (C) 두 사람 손에 가위가 없으며, (D) 돈을 주고받는 모습이 없다."
       },
       {
         "id": "m-p1-41-05",
@@ -144,7 +149,8 @@
             "두 사람이 기둥에 고정된 위성 안테나 옆에 서 있다.",
             "한 사람이 사다리를 타고 내려오고 있다.",
             "두 사람이 위성 접시를 접어 보관하고 있다."
-          ]
+          ],
+          "3": "두 사람이 접시형 안테나를 접어 보관하고 있다."
         },
         "trap": [
           "association",
@@ -160,11 +166,11 @@
         "photoType": "object",
         "place": "lab",
         "image": "images/mock/m1-41-6-v2.webp",
-        "alt": "탁자 위 3D 프린터의 상단에 필라멘트 롤이 달려 있다. 롤의 실이 아래의 노즐 쪽으로 이어진다.",
+        "alt": "탁자 위 3D 프린터의 상단에 필라멘트 롤이 있다. 롤에서 나오는 실이 아래의 노즐 쪽으로 이어진다.",
         "choices": [
           "A machine is being taken apart on a desk.",
           "Some tools are hanging on a wall.",
-          "A spool of filament has been mounted on a printer.",
+          "A spool of filament is positioned above the printer's nozzle.",
           "Some printed parts are scattered on the floor."
         ],
         "answer": 2,
@@ -174,14 +180,15 @@
             "공구 몇 개가 벽에 걸려 있다.",
             "필라멘트 롤이 프린터 옆면에 끼워져 있다.",
             "출력물 몇 개가 바닥에 흩어져 있다."
-          ]
+          ],
+          "2": "필라멘트 롤이 프린터의 노즐 위쪽에 있다."
         },
         "trap": [
           "being",
           "position",
           "absent"
         ],
-        "explain": "(C) ‘a spool of filament’는 필라멘트를 감아 놓은 롤이다. 프린터 위쪽에 그 롤이 고정돼 있고 실이 헤드로 이어진다. (A)는 기계를 분해하는 사람이 없다, (B)는 벽에 공구가 걸려 있지 않다, (D)는 바닥에 출력물이 흩어져 있지 않다."
+        "explain": "(C) ‘a spool of filament’는 필라멘트를 감아 놓은 롤이다. 프린터 위쪽에 롤이 있고 거기서 나온 필라멘트가 아래쪽 헤드로 이어진다. (A) 기계를 분해하는 사람이 없고, (B) 벽에 공구가 걸려 있지 않으며, (D) 바닥에 출력물이 흩어져 있지 않다."
       }
     ],
     "2": [
@@ -257,7 +264,7 @@
           "choices": [
             "네, 매주 금요일이요.",
             "두 페이지 정도인 것 같아요.",
-            "회사 블로그에요."
+            "회사 블로그에 올리세요."
           ]
         },
         "trap": [
@@ -870,7 +877,7 @@
         "choices": [
           "Did the client agree to that?",
           "The demo version is free.",
-          "The demo takes twenty minutes."
+          "They ordered twenty chairs."
         ],
         "answer": 0,
         "ko": {
@@ -878,14 +885,14 @@
           "choices": [
             "고객이 거기에 동의했나요?",
             "데모 버전은 무료예요.",
-            "시연은 20분 걸려요."
+            "그쪽에서 의자 스무 개를 주문했어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“Did the client agree to that?”에서 that은 시연 시간을 목요일 오후로 옮긴 일이므로 (A)다. (B)는 시연을 시험용 소프트웨어 버전으로 해석했고, (C)는 시연에 걸리는 길이만 알려 준다. move a demo to Thursday는 시연 일정을 목요일로 변경하다라는 뜻이다.",
+        "explain": "“Did the client agree to that?”에서 that은 시연 시간을 목요일 오후로 옮긴 일이므로 (A)다. (B)는 시연을 시험용 소프트웨어 버전으로 해석했고, (C)는 의자를 주문한 수량을 말할 뿐 시연 날짜 변경에 관해 반응하지 않는다. move a demo to Thursday는 시연 일정을 목요일로 변경하다라는 뜻이다.",
         "test": 41,
         "id": "m-p2-41-24"
       },
@@ -1196,7 +1203,7 @@
         "scriptKo": [
           "와 주셔서 감사해요, 하다드 씨. 브로슈어용으로 로고 색상을 조정했어요.",
           "화면에서는 훨씬 선명한데, 이 인쇄 시안에서는 주황색이 칙칙해 보이네요.",
-          "시안이 일반 사색 인쇄 방식이라 그런 거예요. 종이 위에서 주황색이 조금 달라져요.",
+          "시안이 일반적인 4도 인쇄 방식이라 그런 거예요. 종이 위에서 주황색이 조금 달라져요.",
           "로고에만 별색 잉크를 하나 더 쓰면 되지만, 인쇄비가 15퍼센트 정도 올라갑니다.",
           "예산은 그대로 두고 싶어요. 인쇄에서도 잘 버티는 더 진한 주황을 고를 수 있을까요?",
           "네. 두 가지 버전을 준비해서 내일 아침에 보내 드릴게요.",
@@ -1311,11 +1318,11 @@
         ],
         "scriptKo": [
           "어제 녹음한 셰프 인터뷰를 들었는데, 그분 쪽에 파일 전체로 약한 울림이 있어요.",
-          "달리아 씨, 주방에서 헤드폰 없이 접속해서 노트북 스피커 소리가 마이크로 다시 들어갔어요.",
+          "달리아 씨, 셰프가 레스토랑 주방에서 헤드폰 없이 접속해서 노트북 스피커 소리가 마이크로 다시 들어갔어요.",
           "편집으로 고칠 수 있을까요, 아니면 다시 녹음해야 하나요?",
           "소프트웨어로 줄일 수는 있지만 목소리가 텅 빈 것처럼 들려요. 목요일에 20분만 다시 받고 싶어요.",
           "그분은 목요일에 여행 중이에요. 에피소드가 공개되기 전인 금요일 아침은 어때요?",
-          "금요일이면 됩니다. 헤드셋을 특급 배송으로 보내고 간단한 설치 안내도 함께 드릴게요.",
+          "금요일이면 됩니다. 헤드셋을 다음 날 도착하는 특급 배송으로 보내고 간단한 설정 안내도 함께 드릴게요.",
           "이번에는 녹음 사본을 로컬 드라이브에도 저장해 주세요. 지난번 파일은 복구하는 데 몇 시간 걸렸어요.",
           "그렇게 하죠. 작업하면서 스튜디오 드라이브에도 사본을 저장할게요."
         ],
@@ -1749,7 +1756,7 @@
           },
           {
             "s": "M",
-            "t": "If we move the river scene to two, we'll have three hours of daylight."
+            "t": "If we move the river scene to two, we'll have more than three hours of daylight."
           },
           {
             "s": "W",
@@ -1772,7 +1779,7 @@
           "강변 촬영 허가가 6시에 끝나는데, 일몰은 5시 40분이래요.",
           "그러면 걷는 장면을 다 찍기 전에 빛이 사라지겠네요.",
           "호텔 객실은 오전에만 비어 있다는 걸 방금 알았어요. 실내 인터뷰를 오후에 그대로 진행할 수 없어요.",
-          "강변 장면을 2시로 옮기면 세 시간의 햇빛을 확보할 수 있어요.",
+          "강변 장면을 2시로 옮기면 세 시간 넘게 햇빛을 확보할 수 있어요.",
           "두 장면 순서를 바꿔요. 배우에게 9시 대신 정오에 오라고 할게요.",
           "장비를 옮기는 데 한 시간은 필요해요.",
           "촬영 일정표를 수정하고 밴에서 먹을 점심도 주문할게요.",
@@ -2244,7 +2251,7 @@
           },
           {
             "s": "W",
-            "t": "Yes, they'll be responding to each other. We can't start before ten because the building opens then."
+            "t": "Yes, they'll be responding to each other. We can't start before ten because our recording crew arrives then."
           },
           {
             "s": "M",
@@ -2270,7 +2277,7 @@
         "scriptKo": [
           "패널 녹음이 목요일 오전에 있어요. 발언자가 다섯 명이고, 두 시간 동안 방이 필요해요.",
           "프레야 씨, 모두 같이 앉아야 하나요?",
-          "네, 서로 이야기를 주고받아야 해서요. 건물이 10시에 문을 열어서 그전에는 시작할 수 없어요.",
+          "네, 서로 이야기를 주고받아야 해서요. 녹음팀이 10시에 도착해서 그전에는 시작할 수 없어요.",
           "그리고 한 분은 12시 30분 기차가 있어서 12시까지는 끝내야 해요.",
           "목요일 오전에 다섯 명이 앉을 방이 비어 있나요?",
           "네 명용 방은 11시까지 비지만 너무 작아요. 여섯 명용 방은 10시부터 12시까지 열려 있어요.",
@@ -2375,7 +2382,7 @@
                 "한 발언자가 12시 30분 기차를 탄다."
               ]
             },
-            "explain": "“one of them has a train at twelve thirty”라서 출연자가 열차를 탈 시간을 확보하려면 정오 전에 끝내야 하므로 (D)다. (A) 예약할 방의 빈 시간이 정오까지라는 것과 건물 폐관은 다르다. (B) 장비가 그때 도착한다는 말이 없고, (C) 정오를 기점으로 요금이 오른다고 하지 않는다. finish by noon은 늦어도 정오까지 마치다라는 뜻이다."
+            "explain": "“one of them has a train at twelve thirty”라서 출연자가 열차를 탈 시간을 확보하려면 정오까지 끝내야 하므로 (D)다. (A) 예약할 방의 빈 시간이 정오까지라는 것과 건물 폐관은 다르다. (B) 장비가 그때 도착한다는 말이 없고, (C) 정오를 기점으로 요금이 오른다고 하지 않는다. finish by noon은 늦어도 정오까지 마치다라는 뜻이다."
           }
         ]
       },
@@ -2650,7 +2657,7 @@
           },
           {
             "s": "M",
-            "t": "Testing found two crashes when files are larger than four gigabytes, and the fix needs another week."
+            "t": "Testing found two crashes in the batch-crop tool when files are larger than four gigabytes, and the fix needs another week."
           },
           {
             "s": "M",
@@ -2675,7 +2682,7 @@
         ],
         "scriptKo": [
           "새 기능을 보기 전에 사진 편집기의 출시일을 정하고 넘어가죠.",
-          "테스트에서 4기가바이트를 넘는 파일을 처리할 때 프로그램이 두 차례 종료됐고, 수정에는 일주일이 더 필요해요.",
+          "테스트에서 일괄 자르기 도구로 4기가바이트를 넘는 파일을 처리할 때 프로그램이 두 차례 비정상 종료됐고, 수정에는 일주일이 더 필요해요.",
           "마케팅팀은 이미 28일로 출시 웨비나를 잡아 두어서, 날짜를 옮기면 비용이 들어요.",
           "일괄 자르기 도구 없이 편집기를 먼저 내보내고 다음 업데이트에 넣을 수도 있어요.",
           "그러면 웨비나 일정은 지키고 테스터들에게 필요한 시간도 줄 수 있어요.",
@@ -2724,7 +2731,7 @@
                 "큰 파일에서 발생하는 꺼짐"
               ]
             },
-            "explain": "시험에서 “two crashes when files are larger than four gigabytes”가 나왔으므로 (D)다. (A) 다운로드 속도가 아니라 프로그램이 닫히는 문제다. (B) 도움말은 지난주에 번역됐고, (C) 카메라 장비를 검사하지 않았다. crash는 소프트웨어가 오류로 비정상 종료하는 일이다."
+            "explain": "시험에서 “two crashes in the batch-crop tool”가 나왔으므로 (D)다. (A) 다운로드 속도가 아니라 프로그램이 닫히는 문제다. (B) 도움말은 지난주에 번역됐고, (C) 카메라 장비를 검사하지 않았다. crash는 소프트웨어가 오류로 비정상 종료하는 일이다."
           },
           {
             "type": "suggest",
@@ -2783,7 +2790,7 @@
         "scriptKo": [
           "실버데일 헥사노바 시스템스 사무실의 모든 직원 여러분께 알립니다.",
           "토요일 오전 7시부터 정오까지 인터넷 제공업체가 건물로 들어오는 주 케이블을 교체합니다.",
-          "그 시간에는 유선 네트워크와 사무실 전화를 쓸 수 없지만, 휴대전화 신호에는 영향이 없습니다.",
+          "그 시간에는 유선 네트워크와 사무실 전화를 쓸 수 없지만, 휴대전화 신호에는 영향이 없을 것으로 보입니다.",
           "그날 아침 고객과 연락해야 하는 분은 개인 휴대전화를 쓰시고, 업무 파일은 공유 서버 대신 PC에 저장해 주십시오.",
           "서버실은 계속 잠겨 있으니 보안팀에 문을 열어 달라고 하지 마십시오.",
           "오후 1시까지는 서비스가 복구될 예정이며, 연결이 확인되면 짧게 메시지를 보내 드리겠습니다."
@@ -2977,7 +2984,7 @@
           },
           {
             "s": "W",
-            "t": "The company's founder, Priya Oyelaran, told reporters, 'We would rather turn away money.'"
+            "t": "The company's founder, Priya Oyelaran, told reporters, 'We would rather turn away money.' She said the support team needs to keep up with requests from people who already use the app."
           },
           {
             "s": "W",
@@ -2989,16 +2996,16 @@
           },
           {
             "s": "W",
-            "t": "The company would not say how many customers are currently waiting, or how long the pause will last."
+            "t": "The company would not say how many customers are currently waiting and did not give a firm date for reopening sales."
           }
         ],
         "scriptKo": [
           "오늘 저녁 기술 뉴스입니다. 리버몬트의 한 소프트웨어 회사가 신규 고객에게 일정 관리 앱 판매를 중단했습니다.",
           "바이트웰 시스템스는 이 결정이 일시적이며, 인기 리뷰 영상 이후 가입이 급증한 데 따른 것이라고 밝혔습니다.",
-          "창업자 프리야 오옐라란은 기자들에게 '우리는 돈을 거절하는 편이 낫다'고 말했습니다.",
+          "창업자 프리야 오옐라란은 기자들에게 '우리는 돈을 거절하는 편이 낫다'고 말했습니다. 이미 앱을 쓰는 고객들의 문의를 지원팀이 감당할 수 있어야 한다고 설명했습니다.",
           "바이트웰은 이번 달 지원 인력 열다섯 명을 채용했고 1월에 판매를 재개할 예정입니다.",
           "분석가들은 무료 버전이 계속 제공되어 소규모 사용자가 경쟁사로 옮기지 않을 수 있다고 봅니다.",
-          "회사는 현재 몇 명의 고객이 기다리고 있는지, 판매 중단이 언제까지 이어질지는 밝히지 않았습니다."
+          "회사는 대기 중인 고객 수를 공개하지 않았고 판매 재개 날짜도 확정해 발표하지 않았습니다."
         ],
         "graphic": null,
         "questions": [
@@ -3405,7 +3412,7 @@
           },
           {
             "s": "W",
-            "t": "Any team that cannot deliver before that date is out, however attractive its price."
+            "t": "Any team that cannot deliver by that date is out, however attractive its price."
           },
           {
             "s": "W",
@@ -3413,16 +3420,16 @@
           },
           {
             "s": "W",
-            "t": "With those two conditions, only one option remains, and I would like your approval to book it."
+            "t": "With those three conditions, only one option remains, and I would like your approval to book it."
           }
         ],
         "scriptKo": [
           "3월 출시 전에 새 재고 앱을 테스트해 줄 외부 팀이 네 곳 있어요.",
           "팀마다 고정 요금을 받고 시작일도 다르며, 표에 각 팀이 무엇을 하는지 나와 있어요.",
           "최소 서른 개 매장의 결과가 필요하고, 개발팀이 문제를 고칠 시간을 남기려면 보고서가 20일까지 와야 해요.",
-          "그 날짜 전에 결과를 낼 수 없는 팀은 가격이 아무리 좋아도 제외예요.",
+          "그 날짜까지 결과를 낼 수 없는 팀은 가격이 아무리 좋아도 제외예요.",
           "보험사 쪽에서도 테스터가 원격이 아니라 직접 매장을 방문해야 한다고 요구해요.",
-          "두 조건을 모두 채우는 곳은 한 곳뿐이라서, 그 업체와 계약해도 되는지 승인을 받고 싶어요."
+          "세 조건을 모두 채우는 곳은 한 곳뿐이라서, 그 업체와 계약해도 되는지 승인을 받고 싶어요."
         ],
         "graphic": {
           "title": "Testing Team Proposals",
@@ -3887,7 +3894,7 @@
         "test": 41,
         "type": "comparison",
         "difficulty": 3,
-        "q": "The more often the cache is cleared, the ------- the pages load for returning visitors.",
+        "q": "The closer the server is to its users, the ------- the pages load.",
         "choices": [
           "fast",
           "faster",
@@ -3895,15 +3902,15 @@
           "more fast"
         ],
         "answer": 1,
-        "ko": "캐시를 더 자주 비울수록 재방문 방문객에게 페이지가 더 빨리 로드된다.",
-        "explain": "(B) the 비교급, the 비교급 구문이므로 faster가 맞다. (A) fast는 원급, (C) fastest는 최상급이고 (D) more fast는 잘못된 비교급 형태다. the more often … the faster …는 더 자주 할수록 더 빨라진다는 뜻이다."
+        "ko": "서버가 사용자와 가까울수록 페이지가 더 빨리 로드된다.",
+        "explain": "(B) the 비교급, the 비교급 구문이므로 faster가 맞다. (A) fast는 원급, (C) fastest는 최상급이고 (D) more fast는 잘못된 비교급 형태다. the closer … the faster …는 더 가까울수록 더 빨라진다는 뜻이다."
       },
       {
         "id": "m-p5-41-15",
         "test": 41,
         "type": "pronoun",
         "difficulty": 1,
-        "q": "The two vendors submitted bids on Monday, but ------- of them included the required security certificate, so both bids were rejected.",
+        "q": "The two vendors submitted bids on Monday, but ------- of them included the required security certificate, so both bids were rejected for that omission.",
         "choices": [
           "neither",
           "either",
@@ -3911,7 +3918,7 @@
           "every"
         ],
         "answer": 0,
-        "ko": "두 업체가 월요일에 입찰서를 냈지만 어느 쪽도 필수 보안 인증서를 첨부하지 않아 두 입찰이 모두 거절되었다.",
+        "ko": "두 업체가 월요일에 입찰서를 냈지만 어느 쪽도 필수 보안 인증서를 첨부하지 않아 그 누락 때문에 두 입찰이 모두 거절되었다.",
         "explain": "(A) 인증서가 빠져 두 입찰이 모두 거절됐다. 두 업체 중 어느 쪽도 제출하지 않았다는 뜻의 neither of them이 맞다. (B) either는 두 업체 중 어느 한쪽을 가리킨다 / (C) both는 두 업체 모두라는 뜻이다 / (D) every of them은 개별 대상을 나열하는 표준 표현이 아니다. neither of them은 둘 다 해당하지 않는다는 뜻이다."
       },
       {
@@ -4389,12 +4396,12 @@
         ],
         "paragraphs": [
           "For decades, Fiberon Telecom's copper cables carried every call and web page in Rivermont. The company has now {1} most of that network with fiber, which handles far more data and fails less often in wet weather. {2} Crews are taking down the old cable and selling the metal for scrap.",
-          "The switch has also changed how repairs are handled. A broken copper line used to require a technician to {3} a pair of wires by hand at the junction box; a fiber fault is usually traced from the office and fixed remotely.",
+          "The switch has also changed how repairs are handled. A broken copper line used to require a technician to {3} a pair of wires by hand at the junction box; an engineer can usually locate a fiber fault from the office and send a crew to the right spot.",
           "The company says the new network is also more {4} during storms, when water can reach overhead cables. Customers who lose service now wait hours rather than days for a repair."
         ],
         "paragraphsKo": [
           "수십 년 동안 파이버론 텔레콤의 구리 케이블은 리버몬트의 모든 통화와 웹 페이지를 실어 날랐습니다. 이 회사는 이제 그 네트워크의 대부분을 광케이블로 {1}, 광케이블은 훨씬 많은 데이터를 처리하고 습한 날씨에도 고장이 덜 납니다. {2} 작업반은 옛 케이블을 걷어내고 금속을 고철로 팔고 있습니다.",
-          "이번 전환은 수리 방식도 바꾸었습니다. 끊어진 구리 회선은 예전에 기술자가 접속함에서 두 가닥의 전선을 손으로 {3} 해야 했지만, 광케이블 고장은 보통 사무실에서 추적해 원격으로 고칩니다.",
+          "이번 전환은 수리 방식도 바꾸었습니다. 끊어진 구리 회선은 예전에 기술자가 접속함에서 두 가닥의 전선을 손으로 {3} 해야 했지만, 광케이블에 문제가 생기면 기사가 보통 사무실에서 고장 위치를 확인하고 해당 지점으로 작업반을 보낼 수 있습니다.",
           "회사는 물이 가공 케이블에 닿을 수 있는 폭풍 때에도 새 네트워크가 더 {4} 편이라고 말합니다. 서비스가 끊긴 고객은 이제 수리가 될 때까지 며칠이 아니라 몇 시간을 기다립니다."
         ],
         "questions": [
@@ -4552,19 +4559,19 @@
             "type": "sentence",
             "choices": [
               "The correction is small, but it must be applied to every episode we publish.",
-              "Listeners rarely notice small differences in loudness.",
+              "Listeners can download older episodes from the previous partner's website.",
               "Our host records each episode in a single afternoon.",
               "Music beds are licensed from a separate library."
             ],
             "ko": {
               "choices": [
                 "수정 폭은 작지만, 저희가 공개하는 모든 에피소드에 적용해야 합니다.",
-                "청취자는 음량의 작은 차이를 거의 알아차리지 못한다.",
+                "청취자는 이전 배급사의 웹사이트에서 지난 에피소드를 내려받을 수 있습니다.",
                 "저희 진행자는 각 에피소드를 하루 오후에 녹음한다.",
                 "배경 음악은 별도 라이브러리에서 사용 허가를 받는다."
               ]
             },
-            "explain": "“last year's settings are no longer safe”에 이어 차이가 작아도 매회 보정하라는 (A)가 나와야 스크린샷 안내로 자연스럽게 연결된다. (B) 청취자가 작은 차이를 거의 느끼지 않는다는 문장은 필요한 작업을 지시하지 않는다. (C) 녹음에 드는 시간과 (D) 배경음악 사용권은 음량 보정과 무관하다. correction은 여기서 수치를 기준에 맞게 보정하는 일이다.",
+            "explain": "“last year's settings are no longer safe”에 이어 차이가 작아도 매회 보정하라는 (A)가 나와야 스크린샷 안내로 자연스럽게 연결된다. (B) 이전 배급사에서 지난 회차를 내려받는 일은 이번 음량 보정과 무관하다. (C) 녹음에 드는 시간과 (D) 배경음악 사용권은 음량 보정과 무관하다. correction은 여기서 수치를 기준에 맞게 보정하는 일이다.",
             "blank": 3,
             "answer": 0
           },
@@ -4644,13 +4651,13 @@
           {
             "title": "테스트 태블릿에 설치된 빌드",
             "lines": [
-              "테스트 태블릿에서 영수증 촬영 카메라를 열 때마다 경비 보고 앱이 강제 종료돼요.",
-              "로그인 화면 맨 아래에 표시된 빌드 번호가 몇 번인가요?",
-              "2.4.1이에요.",
-              "그러면 설명이 되네요. 카메라 수정은 월요일에 배포된 2.4.2에 들어갔어요.",
-              "공유 드라이브에는 아직 예전 설치 파일이 있어요. 새 파일을 올리고 새 링크를 보내 드릴게요.",
-              "그럼 이번 강제 종료는 새로 생긴 결함이 아닌가요?",
-              "아니에요. 정오 팀 회의 전에 2.4.2를 시험해 보고, 카메라가 여전히 안 되면 알려 주세요."
+              "오전 9시 32분, 사토 하나: 테스트 태블릿에서 영수증 촬영 카메라를 열 때마다 경비 보고 앱이 강제 종료돼요.",
+              "오전 9시 34분, 엘리아스 모로: 로그인 화면 맨 아래에 표시된 빌드 번호가 몇 번인가요?",
+              "오전 9시 36분, 사토 하나: 2.4.1이에요.",
+              "오전 9시 38분, 엘리아스 모로: 그러면 설명이 되네요. 카메라 수정은 월요일에 배포된 2.4.2에 들어갔어요.",
+              "오전 9시 39분, 엘리아스 모로: 공유 드라이브에는 아직 예전 설치 파일이 있어요. 새 파일을 올리고 새 링크를 보내 드릴게요.",
+              "오전 9시 41분, 사토 하나: 그럼 이번 강제 종료는 새로 생긴 결함이 아닌가요?",
+              "오전 9시 42분, 엘리아스 모로: 아니에요. 정오 팀 회의 전에 2.4.2를 시험해 보고, 카메라가 여전히 안 되면 알려 주세요."
             ]
           }
         ],
@@ -5385,18 +5392,18 @@
           {
             "title": "거절된 앱 업데이트",
             "lines": [
-              "앱 마켓이 오늘 아침 5.2 버전을 거절했어요. 심사자가 개인정보 양식에는 진단 정보라고 되어 있는데 앱이 사용자 계정에 연결된 충돌 보고서도 보낸다고 하네요.",
-              "심사 메모에는 열 영업일 안에 답변하라고 되어 있어서 시간은 좀 있어요.",
-              "정확한 문구가 궁금하면 심사자 메모를 여기 가지고 있어요. 보고서를 얼마나 보관하는지도 묻고 있네요.",
-              "충돌 보고서는 3월에 추가한 분석 도구에서 나와요. 제대로 신고하거나 도구를 빼는 두 가지 방법이 있어요.",
-              "마케팅팀은 사람들이 어느 화면에서 이탈하는지 보려고 그 도구를 써요. 총계만 보고하는 버전이 있나요?",
-              "네. 익명 모드에서는 계정 ID를 빼요. 그래도 다시 제출하려면 양식을 고쳐야 해요.",
-              "출시를 알리는 뉴스레터가 이미 인쇄에 들어가서 또 미루기는 곤란해요.",
-              "출시는 목요일로 잡혀 있어요. 오늘 도구를 바꾸면 내일 QA가 다시 시험할 수 있나요?",
-              "정오까지 그 SDK 없이 빌드를 내보낼 수 있어요. 그러면 양식 재심사를 피할 수 있지만 사용자별 충돌 세부 정보는 잃어요.",
-              "출시 주간에는 그 세부 정보를 잃어도 괜찮아요.",
-              "출시 후에 비교할 수 있도록 두 버전을 모두 준비해 둘게요.",
-              "그럼 그 방식으로 가고 다음 달에 전체 보고서를 다시 논의해요."
+              "오후 2시 5분, 비앙카 로시: 앱 마켓이 오늘 아침 5.2 버전을 거절했어요. 심사자가 개인정보 양식에는 진단 정보라고 되어 있는데 앱이 사용자 계정에 연결된 충돌 보고서도 보낸다고 하네요.",
+              "오후 2시 6분, 비앙카 로시: 심사 메모에는 열 영업일 안에 답변하라고 되어 있어서 시간은 좀 있어요.",
+              "오후 2시 7분, 비앙카 로시: 정확한 문구가 궁금하면 심사자 메모를 여기 가지고 있어요. 보고서를 얼마나 보관하는지도 묻고 있네요.",
+              "오후 2시 8분, 토마스 이케다: 충돌 보고서는 3월에 추가한 분석 도구에서 나와요. 제대로 신고하거나 도구를 빼는 두 가지 방법이 있어요.",
+              "오후 2시 10분, 프레야 로랑: 마케팅팀은 사람들이 어느 화면에서 이탈하는지 보려고 그 도구를 써요. 총계만 보고하는 버전이 있나요?",
+              "오후 2시 12분, 토마스 이케다: 네. 익명 모드에서는 계정 ID를 빼요. 그래도 다시 제출하려면 양식을 고쳐야 해요.",
+              "오후 2시 14분, 프레야 로랑: 출시를 알리는 뉴스레터가 이미 인쇄에 들어가서 또 미루기는 곤란해요.",
+              "오후 2시 15분, 비앙카 로시: 출시는 목요일로 잡혀 있어요. 오늘 도구를 바꾸면 내일 QA가 다시 시험할 수 있나요?",
+              "오후 2시 17분, 토마스 이케다: 정오까지 그 SDK 없이 빌드를 내보낼 수 있어요. 그러면 양식 재심사를 피할 수 있지만 사용자별 충돌 세부 정보는 잃어요.",
+              "오후 2시 19분, 프레야 로랑: 출시 주간에는 그 세부 정보를 잃어도 괜찮아요.",
+              "오후 2시 20분, 토마스 이케다: 출시 후에 비교할 수 있도록 두 버전을 모두 준비해 둘게요.",
+              "오후 2시 21분, 비앙카 로시: 그럼 그 방식으로 가고 다음 달에 전체 보고서를 다시 논의해요."
             ]
           }
         ],
@@ -5778,7 +5785,7 @@
             "heading": [],
             "body": [
               "바이트웰 시스템스는 기사들이 회사에서 지급한 휴대전화에서 표준 버전이 열리지 않는다고 보고한 뒤 배송 경로 앱의 더 작은 버전을 내놓았다. 전체 앱은 최소 2GB의 메모리와 약 400MB의 여유 저장 공간이 있는 기기가 필요하다. 새 라이트 버전은 그 절반의 메모리만 필요로 하며 설치 시간도 훨씬 짧다.",
-              "라이트 버전은 회전 안내와 주소 검색, 기사가 문 앞에서 택배를 기록할 때 쓰는 사진 단계를 그대로 유지한다. 신호가 없는 곳에서 쓰도록 지도 타일을 저장하지는 않으며 실시간 교통 정보도 보여 주지 않는다. 바이트웰은 두 버전 모두 매달 같은 안전 업데이트를 받고 경로 기록이 같은 차량 보고서에 나타난다고 밝혔다.",
+              "라이트 버전은 구간별 길 안내와 주소 검색, 기사가 문 앞의 소포를 사진으로 기록하는 기능를 그대로 유지한다. 신호가 없는 곳에서 쓰도록 지도 타일을 저장하지는 않으며 실시간 교통 정보도 보여 주지 않는다. 바이트웰은 두 버전 모두 매달 같은 안전 업데이트를 받고 경로 기록이 같은 차량 보고서에 나타난다고 밝혔다.",
               "업체당 활성화된 기기 50대까지 무료다. 그 이상은 어느 버전이든 월 기기당 2달러이며, 새 계약 없이 언제든 버전을 바꿀 수 있다. 라이트 버전은 안드로이드 휴대전화에서만 실행되고 전체 앱은 아이폰에서도 실행된다. 라이트 버전은 38MB, 전체 버전은 210MB다."
             ]
           },
@@ -6344,7 +6351,7 @@
           },
           {
             "type": "detail",
-            "q": "What does the plan information say is provided at no cost?",
+            "q": "Under a 24-month term, what does the plan information say is supplied at no cost?",
             "choices": [
               "Call recording on every plan",
               "Number porting on Voice Plus",
@@ -6353,7 +6360,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "요금제 안내에 따르면 무상으로 제공되는 것은 무엇인가?",
+              "q": "요금제 안내에 따르면 24개월 약정 시 무엇이 무상으로 제공되는가?",
               "choices": [
                 "모든 요금제의 통화 녹음",
                 "보이스 플러스의 번호 이전",
@@ -6387,7 +6394,7 @@
           },
           {
             "type": "inference",
-            "q": "What will the one-time charge for moving the numbers be?",
+            "q": "What will the one-time charge for moving the numbers be under Voice Plus?",
             "choices": [
               "$120",
               "$240",
@@ -6396,7 +6403,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "번호 이전에 대한 일회성 요금은 얼마인가?",
+              "q": "보이스 플러스에서 번호를 이전할 때 한 번만 부과되는 요금은 얼마인가?",
               "choices": [
                 "120달러",
                 "240달러",
@@ -6805,7 +6812,7 @@
               "제목: 출장 중 업데이트"
             ],
             "body": [
-              "안녕하세요, 안녕하세요.",
+              "안녕하세요.",
               "저희 팀 네 명은 3월 28일부터 베이리지 고객사에 나와 있고 5월 2일에야 사무실로 돌아갑니다. 노트북은 나온 뒤로 사무실 네트워크에 연결한 적이 없습니다.",
               "호텔 네트워크는 100MB가 넘는 다운로드를 막는데 설치 파일은 220MB여서 여기서는 받을 수 없습니다. 협력사 계약 직원 두 명이 옆에서 함께 일하는데, 같은 파일을 설치해야 하는지 물어서 뭐라고 해야 할지 모르겠습니다.",
               "저희는 매일 노트북으로 고객 시스템 시험을 하기 때문에 지금 접속이 끊기면 작업이 멈춥니다.",

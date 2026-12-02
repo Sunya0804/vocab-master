@@ -10,12 +10,12 @@
         "photoType": "single",
         "place": "office",
         "image": "images/mock/m1-44-1-v2.webp",
-        "alt": "남자가 벽에 나란히 댄 색 견본 쪽에 한 손을 내밀고 있다. 왼쪽에 창이 있고 오른쪽에는 사다리가 세워져 있다.",
+        "alt": "타일 벽을 향해 선 남자 오른쪽에 사다리가 펼쳐져 있고 왼쪽 벽에는 틀이 있는 판이 걸려 있다.",
         "choices": [
           "A man is hanging a framed picture.",
           "A man is painting the wall with a roller.",
           "A man is measuring a window frame.",
-          "A man is comparing color samples against a wall."
+          "A ladder is standing to the right of a man."
         ],
         "answer": 3,
         "ko": {
@@ -24,14 +24,15 @@
             "남자가 롤러로 벽에 페인트를 칠하고 있다.",
             "남자가 창틀의 치수를 재고 있다.",
             "남자가 색 견본을 벽에 대 보고 비교하고 있다."
-          ]
+          ],
+          "3": "남자 오른쪽에 사다리가 세워져 있다."
         },
         "trap": [
           "action",
           "action",
           "association"
         ],
-        "explain": "(D) ‘comparing color samples’는 색 견본을 비교하는 동작이다. 타일 벽의 작은 견본들이 서로 다른 명암으로 나란하고 남자의 손이 견본 쪽에 닿아 있다. (A)는 손으로 액자 그림을 걸고 있지 않다, (B)는 남자의 손에 붓이나 롤러가 없다, (C)는 창틀에 줄자를 댄 모습이 없다."
+        "explain": "(D) ‘a ladder is standing to the right’는 오른쪽에 사다리가 세워져 있다는 뜻이다. 사다리가 남자 오른쪽 바닥에 펼쳐져 있다. (A) 벽에 장식이 있지만 남자가 액자를 걸고 있지 않고, (B) 롤러로 페인트칠하지 않으며, (C) 창틀을 재는 도구가 보이지 않는다."
       },
       {
         "id": "m-p1-44-02",
@@ -40,12 +41,12 @@
         "photoType": "single",
         "place": "warehouse",
         "image": "images/mock/m1-44-2-v2.webp",
-        "alt": "여자 앞 탁자에 상자가 있고 상자의 앞면과 오른쪽을 기포 완충재가 둘러싸고 있다. 여자가 완충재 끝을 잡고 있다.",
+        "alt": "여자 앞 탁자에 상자가 놓여 있다. 상자 앞면은 기포 완충재가 덮고 있다.",
         "choices": [
           "She's opening a cardboard box with a knife.",
           "She's sweeping the floor near a shelf.",
           "She's stacking boxes on a pallet.",
-          "She's wrapping a box with bubble wrap."
+          "A box on a table is partly covered with bubble wrap."
         ],
         "answer": 3,
         "ko": {
@@ -54,14 +55,15 @@
             "여자가 선반 옆 바닥을 쓸고 있다.",
             "여자가 팔레트 위에 상자를 쌓고 있다.",
             "여자가 상자를 완충재로 감싸고 있다."
-          ]
+          ],
+          "3": "탁자 위 상자의 일부가 기포 완충재로 덮여 있다."
         },
         "trap": [
           "action",
           "absent",
           "action"
         ],
-        "explain": "(D) ‘wrapping a box with bubble wrap’는 상자를 기포 완충재로 감싸는 동작이다. 여자가 붙잡은 완충재의 돌기가 상자 앞을 둘러싸고 있다. (A)는 칼을 사용해 상자를 열고 있지 않다, (B)는 여자의 손에 빗자루가 없다, (C)는 상자는 팔레트가 아니라 탁자 위에 한 개 놓였다."
+        "explain": "(D) ‘partly covered with bubble wrap’은 일부가 기포 완충재에 덮였다는 뜻이다. 탁자에 놓인 상자 앞에 둥근 돌기가 있는 완충재가 보인다. (A) 칼로 상자를 열고 있지 않고, (B) 바닥을 쓸지 않으며, (C) 탁자 위에 상자 하나만 놓여 있다."
       },
       {
         "id": "m-p1-44-03",
@@ -70,10 +72,10 @@
         "photoType": "group",
         "place": "street",
         "image": "images/mock/m1-44-3-v2.webp",
-        "alt": "한 사람이 삼각대 위 카메라에 손을 대고, 다른 사람이 헤드폰을 착용하고 마이크 스탠드 옆에 서 있다.",
+        "alt": "남자가 삼각대 위 카메라 쪽으로 손을 뻗고 있고 여자는 헤드셋을 쓴 채 스탠드에 달린 마이크 옆에 서 있다.",
         "choices": [
           "They're watching a parade from the sidewalk.",
-          "A camera operator and a sound technician are filming.",
+          "A woman wearing a headset is standing next to a microphone.",
           "They're repairing a streetlight on a ladder.",
           "They're selling newspapers from a stand."
         ],
@@ -84,14 +86,15 @@
             "촬영 기사와 음향 기사가 촬영을 하고 있다.",
             "두 사람이 사다리 위에서 가로등을 수리하고 있다.",
             "두 사람이 가판대에서 신문을 팔고 있다."
-          ]
+          ],
+          "1": "헤드셋을 쓴 여자가 마이크 옆에 서 있다."
         },
         "trap": [
           "association",
           "association",
           "absent"
         ],
-        "explain": "(B) ‘a camera operator and a sound technician’는 촬영 담당자와 음향 담당자다. 한 사람은 삼각대 카메라를 조작하고 다른 사람은 헤드폰을 쓰고 마이크 앞에 있다. (A)는 행렬을 구경하는 장면이 없다, (C)는 사다리나 가로등이 없다, (D)는 신문을 판매하는 가판대가 없다."
+        "explain": "(B) ‘standing next to a microphone’은 마이크 옆에 서 있다는 뜻이다. 헤드셋을 쓴 여자 바로 옆에 스탠드형 마이크가 보인다. (A) 행렬을 보는 모습이 없고, (C) 사다리나 가로등이 없으며, (D) 가판대에서 신문을 팔지 않는다."
       },
       {
         "id": "m-p1-44-04",
@@ -104,7 +107,7 @@
         "choices": [
           "A man is taking off his glasses.",
           "A woman is handing a remote control to a man.",
-          "A woman is adjusting the headset of a seated man.",
+          "A woman is touching the headset worn by a seated man.",
           "They're both wearing headphones and listening to music."
         ],
         "answer": 2,
@@ -114,14 +117,15 @@
             "여자가 남자에게 리모컨을 건네고 있다.",
             "여자가 앉아 있는 남자의 헤드셋을 조정하고 있다.",
             "두 사람 모두 헤드폰을 쓰고 음악을 듣고 있다."
-          ]
+          ],
+          "2": "여자가 앉아 있는 남자가 쓴 헤드셋에 손을 대고 있다."
         },
         "trap": [
           "action",
           "absent",
           "wearing"
         ],
-        "explain": "(C) ‘the headset of a seated man’는 앉은 남자가 착용한 헤드셋이라는 뜻이다. 여자의 손이 남자의 귀 가까이 있는 헤드셋에 닿아 있다. (A)는 남자가 안경을 얼굴에서 벗지 않는다, (B)는 여자가 리모컨을 들고 있지 않다, (D)는 헤드셋을 착용한 사람은 남자 한 명뿐이다."
+        "explain": "(C) ‘touching the headset’은 헤드셋에 손을 대고 있다는 뜻이다. 서 있는 여자의 손이 앉은 남자의 귀를 덮은 헤드셋에 닿아 있다. (A) 남자가 안경을 벗는 모습이 없고, (B) 여자는 리모컨을 들고 있지 않으며, (D) 헤드셋은 남자만 착용했다."
       },
       {
         "id": "m-p1-44-05",
@@ -130,7 +134,7 @@
         "photoType": "object",
         "place": "street",
         "image": "images/mock/m1-44-5-v2.webp",
-        "alt": "잔디 옆에 금속 기둥이 서 있고 그 상부에 카메라와 태양광 패널이 고정되어 있다.",
+        "alt": "잔디 위에 금속 기둥이 서 있고 그 상부에 카메라와 태양광 패널이 고정되어 있다.",
         "choices": [
           "A camera is being installed by a worker on a pole.",
           "Some traffic lights have been removed from the pole.",
@@ -160,9 +164,9 @@
         "photoType": "object",
         "place": "restaurant",
         "image": "images/mock/m1-44-6-v2.webp",
-        "alt": "기둥형 받침대에 달린 가로 화면이 카운터 위에 있다. 카운터에는 소형 프린터, 작은 종이와 컵이 놓여 있다.",
+        "alt": "카운터 위 기둥형 받침대에 가로 화면이 달려 있다. 카운터에는 작은 기기, 종이 두 장과 컵도 놓여 있다.",
         "choices": [
-          "An order screen has been mounted above a counter.",
+          "A screen is mounted on a stand on the counter.",
           "Some trays are being washed in a sink.",
           "A menu board is leaning against the wall.",
           "The receipt printer has been placed on the floor."
@@ -174,14 +178,15 @@
             "쟁반 몇 개가 개수대에서 씻기고 있다.",
             "메뉴판이 벽에 기대어 서 있다.",
             "영수증 프린터가 바닥에 놓여 있다."
-          ]
+          ],
+          "0": "카운터 위 받침대에 화면이 고정되어 있다."
         },
         "trap": [
           "being",
           "position",
           "position"
         ],
-        "explain": "(A) ‘mounted above a counter’는 카운터 상판보다 높은 곳에 고정됐다는 뜻이다. 화면은 카운터 위의 독립형 기둥에 달려 있다. (B)는 쟁반을 씻을 개수대나 사람이 없다, (C)는 화면은 벽에 기대지 않고 받침 위에 있다, (D)는 프린터는 바닥이 아닌 카운터 위에 있다."
+        "explain": "(A) ‘mounted on a stand’는 받침대에 고정돼 있다는 뜻이다. 화면은 카운터 위 기둥형 받침대에 달려 있다. (B) 쟁반을 씻는 개수대나 사람이 없고, (C) 화면은 벽에 기대지 않고 받침대 위에 있으며, (D) 소형 기기는 카운터 위에 있다."
       }
     ],
     "2": [
@@ -254,7 +259,7 @@
         "choices": [
           "It's installed on six computers.",
           "At the end of March.",
-          "We renewed it online."
+          "We downloaded it this morning."
         ],
         "answer": 1,
         "ko": {
@@ -262,14 +267,14 @@
           "choices": [
             "여섯 대에 설치되어 있어요.",
             "3월 말이요.",
-            "온라인으로 갱신했어요."
+            "오늘 아침에 내려받았어요."
           ]
         },
         "trap": [
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "“At the end of March”가 사용권이 끝나는 시점으로 (B)다. (A)의 여섯 대는 설치한 기기 수이며, (C)는 지난번 갱신 방법으로 만료일을 알려 주지 않는다. expire는 계약이나 사용권이 기한에 도달해 효력을 잃다라는 뜻이다.",
+        "explain": "“At the end of March”가 사용권이 끝나는 시점으로 (B)다. (A)의 여섯 대는 설치한 기기 수이며, (C)는 내려받은 시각이라 만료일을 알려 주지 않는다. expire는 계약이나 사용권이 기한에 도달해 효력을 잃다라는 뜻이다.",
         "test": 44,
         "id": "m-p2-44-03",
         "choiceOrder": [
@@ -1054,7 +1059,7 @@
           },
           {
             "s": "M",
-            "t": "Were those meetings requested by us?"
+            "t": "Were those meetings added at the client's request?"
           },
           {
             "s": "W",
@@ -1080,7 +1085,7 @@
         "scriptKo": [
           "우마 씨, 프리랜서 편집자의 청구서에 30시간으로 되어 있는데 계약상 작업 한도는 20시간이에요.",
           "그분은 원래 업무 지시서에 없던 기획 회의에도 두 번 참석했어요.",
-          "그 회의는 우리가 요청했나요?",
+          "고객이 그 회의에 참석해 달라고 요청했나요?",
           "네, 고객이 두 회의 모두 참석해 달라고 했어요. 추가 시간은 지급해야 해요.",
           "그러면 결제를 처리하기 전에 수정된 발주서가 필요해요.",
           "증액을 승인해서 오늘 보내 드릴게요.",
@@ -1129,7 +1134,7 @@
                 "고객이 마감을 바꿨다."
               ]
             },
-            "explain": "“two planning meetings that weren't in the original brief”에 참석했으므로 당초 범위보다 더 일한 (C)다. (A) 수정 작업을 반복해서가 아니고, (B) 시작이 늦어진 것도 아니다. (D) 고객이 변경한 것은 참석 여부이며 기한을 바꾸지는 않는다. brief는 계약한 일의 범위를 정리한 업무 지시서다."
+            "explain": "“two planning meetings that weren't in the original brief”에 참석했으므로 당초 범위보다 더 일한 (C)다. (A) 수정 작업을 반복해서가 아니고, (B) 시작이 늦어진 것도 아니다. (D) 고객은 회의 참석을 요청했고 마감을 바꾸지는 않았다. brief는 계약한 일의 범위를 정리한 업무 지시서다."
           },
           {
             "type": "next",
@@ -1286,7 +1291,7 @@
           },
           {
             "s": "M2",
-            "t": "The printer trimmed three millimeters more than the dieline allowed. That's why the title moved up."
+            "t": "The printer trimmed three millimeters more than the dieline allowed. That's why the title is closer to the top edge."
           },
           {
             "s": "W",
@@ -1312,7 +1317,7 @@
         "scriptKo": [
           "책 표지 시안이 인쇄소에서 돌아왔는데, 제목이 위쪽 가장자리에 너무 가까워요.",
           "그러네요. 부제도 우리가 승인한 파일보다 흐려 보여요.",
-          "인쇄소가 도면 허용치보다 3밀리미터 더 재단해서 제목이 위로 올라간 거예요.",
+          "인쇄소가 재단선의 허용 범위보다 3밀리미터를 더 잘라서 제목이 위쪽 가장자리에 가까워진 거예요.",
           "표지 전체를 다시 하지 않고 배치를 조정할 수 있을까요?",
           "네, 텍스트 덩어리를 아래로 옮기고 부제 굵기를 조금 높이면 됩니다.",
           "그러면 책등 너비가 바뀌나요?",
@@ -1886,7 +1891,7 @@
           },
           {
             "s": "M",
-            "t": "We have a change freeze until Thursday. The earliest window is Thursday at six."
+            "t": "The change freeze ends at six on Thursday morning. That's the earliest window we have."
           },
           {
             "s": "W",
@@ -1901,7 +1906,7 @@
           "그 설정을 귀사 쪽에서 바꿀 수 있나요?",
           "네, 다만 20분 정도의 유지보수 시간이 필요해요.",
           "직원들이 8시에 출근해요. 7시 전에 할 수 있나요?",
-          "목요일까지 변경 금지 기간이라 가장 이른 시간이 목요일 6시예요.",
+          "설정을 변경할 수 없는 기간이 목요일 오전 6시에 끝납니다. 그때가 가장 빠른 작업 시간이에요.",
           "그러면 오늘은 임시 우회 방법을 보내 주세요."
         ],
         "graphic": null,
@@ -1967,7 +1972,7 @@
                 "환불"
               ]
             },
-            "explain": "“The earliest window is Thursday at six”라 오늘 정식 설정을 바꿀 수 없어 차선책을 달라는 (B)다. (A) 인증서는 이미 고객이 갱신했고, (C) 더 이른 작업을 물었지만 제한으로 불가능하다는 답을 들었다. (D) 비용을 돌려달란 말은 없다. workaround는 근본 해결 전에 문제를 피해서 작업하는 임시 방법이다."
+            "explain": "“The change freeze ends at six on Thursday morning”라 오늘 정식 설정을 바꿀 수 없어 차선책을 달라는 (B)다. (A) 인증서는 이미 고객이 갱신했고, (C) 더 이른 작업을 물었지만 제한으로 불가능하다는 답을 들었다. (D) 비용을 돌려달란 말은 없다. workaround는 근본 해결 전에 문제를 피해서 작업하는 임시 방법이다."
           }
         ]
       },
@@ -2417,7 +2422,7 @@
           },
           {
             "s": "M",
-            "t": "It's fast, but at that distance the face would look distorted in a small room."
+            "t": "It's fast, but you'd have to get too close to fill the frame with a face, which can exaggerate facial features."
           },
           {
             "s": "W",
@@ -2434,7 +2439,7 @@
           "사진작가는 얼굴 촬영에 초점 거리가 최소 70밀리미터인 것도 선호해요.",
           "그러면 두 조건을 모두 맞추는 렌즈는 하나뿐이에요. 하루 55달러예요.",
           "35밀리미터 버전은 너무 광각인가요?",
-          "밝기는 좋지만 그 거리에서는 좁은 방에서 얼굴이 왜곡돼 보일 거예요.",
+          "밝은 렌즈지만 얼굴을 화면에 가득 담으려면 너무 가까이 다가가야 해서 이목구비가 과장돼 보일 수 있어요.",
           "85mm 렌즈를 금요일과 토요일로 예약해요.",
           "이틀 모두 아직 가능한지 확인할게요."
         ],
@@ -2676,7 +2681,7 @@
           },
           {
             "s": "M",
-            "t": "That way nobody abandons the process, and sales still gets the information they need later."
+            "t": "That should reduce the number of people who abandon sign-up, and sales can still get the information they need later."
           }
         ],
         "scriptKo": [
@@ -2685,7 +2690,7 @@
           "두 번째는 회사명과 전화번호까지 물어보는데, 테스터들은 1분이 넘게 걸렸어요.",
           "그런데 긴 양식은 영업팀이 후속 연락에 쓸 수 있는 정보를 제공했어요.",
           "지금은 짧은 양식을 쓰고, 계정이 만들어진 뒤에 추가 정보를 물어보는 방법도 있어요.",
-          "그러면 중간에 포기하는 사람이 없고, 영업팀도 나중에 필요한 정보를 받을 수 있어요."
+          "그러면 가입을 중간에 포기하는 사람이 줄고 영업팀은 필요한 정보를 나중에 받을 수 있습니다."
         ],
         "graphic": null,
         "questions": [
@@ -3001,7 +3006,7 @@
           "실버데일 애니메이션 스튜디오에 오신 것을 환영합니다. 어젯밤 보신 시리즈를 여기서 그렸어요.",
           "앞의 화면에 나오는 장면은 아직 작업 중이라 색이 없는 캐릭터도 있어요.",
           "저희 일러스트레이터가 중요한 순간을 손으로 그리고, 소프트웨어가 그 사이 움직임을 채워요.",
-          "말보다 빠른 과정이지만, 완성된 영상 1분에는 여전히 3주쯤 걸려요.",
+          "설명만 들으면 오래 걸릴 것 같지만 실제로는 생각보다 빠른 과정이에요. 그래도 완성 영상 1분을 만드는 데 3주쯤 걸려요.",
           "이 방에서는 그림이 완성되기 전에 성우 녹음을 해서, 애니메이터가 타이밍을 맞추기 쉽게 해요.",
           "마지막으로 상영실에서 같은 장면을 음악을 넣은 버전과 음악을 뺀 버전으로 보실 거예요."
         ],
@@ -3308,7 +3313,7 @@
           },
           {
             "s": "W",
-            "t": "The building is not flexible, as I told my manager, so please tell me which option you prefer."
+            "t": "The building manager can't move the lift maintenance, so please tell me which option you prefer."
           },
           {
             "s": "W",
@@ -3320,7 +3325,7 @@
           "촬영팀에서 방금 건물 엘리베이터가 하루 종일 운행하지 않는다고 알려 왔어요.",
           "장비를 네 층까지 손으로 옮겨야 해서 두 시간쯤 더 걸릴 거예요.",
           "날짜를 그대로 두고 9시 대신 7시에 시작하거나, 추가 비용 없이 화요일로 촬영을 옮길 수 있어요.",
-          "제가 관리자에게 말했듯이 건물 쪽은 융통성이 없으니, 어느 쪽이 좋은지 알려 주세요.",
+          "건물 관리자가 엘리베이터 점검 일정을 옮길 수 없다고 하니 어느 쪽이 좋을지 알려 주세요.",
           "둘 다 어려우면 저희 스튜디오에서 찍고 사무실 장면을 나중에 합성할 수도 있어요."
         ],
         "graphic": null,
@@ -3745,14 +3750,14 @@
         "difficulty": 2,
         "q": "The two teams shared a single budget, and each covered ------- own travel costs.",
         "choices": [
-          "their",
+          "them",
           "theirs",
           "its",
           "it"
         ],
         "answer": 2,
         "ko": "두 팀은 예산 하나를 함께 썼고, 각 팀이 자체 출장 경비를 부담했다.",
-        "explain": "각 팀이 자기 출장비를 냈으므로 “each covered … own travel costs”에서 단수인 팀을 받는 소유격 (C) its가 맞다. (A) their는 여기서 두 팀을 함께 받는데 각 팀을 개별로 말한다. (B) theirs는 뒤에 소유 대상을 다시 쓰지 않고, (D) it은 명사를 소유격으로 꾸미지 못한다. cover expenses는 비용을 부담하다라는 뜻이다."
+        "explain": "각 팀이 자기 출장비를 냈으므로 “each covered … own travel costs”에서 단수인 팀을 받는 소유격 (C) its가 맞다. (A) them은 목적격이고 뒤의 own travel costs를 꾸미지 못한다. (B) theirs는 뒤에 소유 대상을 다시 쓰지 않고, (D) it은 명사를 소유격으로 꾸미지 못한다. cover expenses는 비용을 부담하다라는 뜻이다."
       },
       {
         "id": "m-p5-44-06",
@@ -3807,7 +3812,7 @@
         "test": 44,
         "type": "vocab",
         "difficulty": 1,
-        "q": "Click here to ------- the file to your computer.",
+        "q": "Click here to ------- the file from our website to your computer.",
         "choices": [
           "upload",
           "download",
@@ -3815,7 +3820,7 @@
           "upgrade"
         ],
         "answer": 1,
-        "ko": "파일을 컴퓨터로 내려받으려면 여기를 클릭하라.",
+        "ko": "웹사이트의 파일을 컴퓨터로 내려받으려면 여기를 클릭하라.",
         "explain": "(B) 컴퓨터로 파일을 받는다는 download가 맞다. (A) upload는 반대 방향으로 올리는 것을 뜻하고 (C) update와 (D) upgrade는 갱신·향상을 의미한다. download a file은 원격 저장소의 파일을 자기 기기에 내려받다라는 뜻이다."
       },
       {
@@ -3907,12 +3912,12 @@
         "choices": [
           "she",
           "hers",
-          "herself",
+          "she herself",
           "her"
         ],
         "answer": 3,
         "ko": "소포는 달리아 모로 씨 앞으로 온 것이었고 배달원이 그녀에게 직접 건넸다.",
-        "explain": "(D) 배달원이 소포를 모로 씨에게 직접 건넸다. 전치사 to의 목적어로 모로 씨를 가리키는 목적격 대명사 her를 쓴다. (A) she는 주격이다 / (B) hers는 소유 대명사다 / (C) herself를 쓰면 문장의 배달원 자신을 가리키게 된다. in person은 다른 사람을 통하거나 우편으로 하지 않고 직접이라는 뜻이다."
+        "explain": "(D) 배달원이 소포를 모로 씨에게 직접 건넸다. 전치사 to의 목적어로 모로 씨를 가리키는 목적격 대명사 her를 쓴다. (A) she는 주격이다 / (B) hers는 소유 대명사다 / (C) she herself는 주격이 강조된 표현이라 전치사 to의 목적어가 되지 못한다. in person은 다른 사람을 통하거나 우편으로 하지 않고 직접이라는 뜻이다."
       },
       {
         "id": "m-p5-44-16",
@@ -4004,11 +4009,11 @@
           "substantial",
           "superficial",
           "sequential",
-          "subjective"
+          "incidental"
         ],
         "answer": 1,
         "ko": "그 컨설턴트의 조언은 피상적이어서 원인이 아니라 증상만 다루었다.",
-        "explain": "(B) 원인이 아닌 증상만 다룬다는 문맥에서 superficial이 맞다. (A) substantial은 상당한, (C) sequential은 순차적인, (D) subjective는 주관적인이라는 뜻이다. superficial advice는 문제의 겉에 드러난 부분만 다루는 피상적인 조언이다."
+        "explain": "(B) 원인이 아닌 증상만 다룬다는 문맥에서 superficial이 맞다. (A) substantial은 상당한, (C) sequential은 순차적인, (D) incidental은 부차적이라는 뜻으로 조언이 얼마나 깊이 분석했는지를 설명하지 않는다. superficial advice는 문제의 겉에 드러난 부분만 다루는 피상적인 조언이다."
       },
       {
         "id": "m-p5-44-22",
@@ -4501,7 +4506,7 @@
         "paragraphsKo": [
           "참가 기업 등록은 10월 14일 오전 7시 리버몬트 컨벤션 센터 북쪽 로비에서 시작됩니다. 확정 이메일과 팀원 각자의 사진이 있는 신분증을 가져오십시오. 배지는 현장에서 인쇄되며 미리 {1} 수 없습니다.",
           "차량은 후문에서 20분 동안 짐을 내릴 수 있고, 그 뒤에는 하역 구역을 떠나야 합니다. {2} 그 동선에 있는 데스크에서 카트를 이용할 수 있으며, 화물용 엘리베이터로 위층 홀까지 갈 수 있습니다.",
-          "배치도는 첫 초안 이후 세 차례 {3}, 최종본은 지금 온라인에 있습니다. 출발 전에 부스 위치를 확인해 주십시오. {4} 준비 시간이 더 필요한 참가 기업은 10월 13일 오후 6시까지 현장 관리자에게 알려야 합니다."
+          "배치도는 첫 초안 이후 세 차례 {3}. 최종본은 지금 온라인에 있습니다. 출발 전에 부스 위치를 확인해 주십시오. {4} 준비 시간이 더 필요한 참가 기업은 10월 13일 오후 6시까지 현장 관리자에게 알려야 합니다."
         ],
         "questions": [
           {
@@ -4557,7 +4562,7 @@
                 "바뀌었다",
                 "바뀔 것이다",
                 "바뀌어 왔다",
-                "바뀌어 있었었다"
+                "그전까지 바뀌어 있었다"
               ]
             },
             "explain": "“three times since the first draft”로 초안부터 지금까지 세 번 바뀌어 최종본이 올라 있으므로 (C) has changed다. (A) changed는 일어난 때가 끝난 과거에 초점을 두고, (B) will change는 앞으로 바뀐다는 말이다. (D) had changed는 현재가 아니라 이미 지나간 기준점까지를 설명한다. floor plan은 부스 등의 위치를 그린 배치도다.",
@@ -5047,9 +5052,9 @@
             "body": [
               "Dear Ms. Nakamura,",
               "We have reviewed the plan for filming two scenes in your office on 12 May. The crew will consist of nine people and will use the east meeting room and the corridor between 7 A.M. and 2 P.M. We will cover the floor and reinstate the furniture before the office reopens.",
-              "The production carries liability insurance of two million dollars and will provide a certificate before the shoot. If the schedule changes, please tell us at least three days in advance so we can adjust the crew and equipment. We will not drill into walls or alter the lighting fixtures. Our crew will eat lunch outside the building and will not use the office kitchen. A member of our team will walk through the space with you at the end of the day.",
+              "The production carries liability insurance of two million dollars and will provide a certificate before the shoot. It will name your building and cover both the east meeting room and the corridor. If the schedule changes, please tell us at least three days in advance so we can adjust the crew and equipment. We will not drill into walls or alter the lighting fixtures. Our crew will eat lunch outside the building and will not use the office kitchen. A member of our team will walk through the space with you at the end of the day.",
               "Sincerely,",
-              "Gabriel Moreau, Location Manager The certificate will name your building and cover both filming areas, the east meeting room and the corridor."
+              "Gabriel Moreau, Location Manager"
             ]
           }
         ],
@@ -5064,9 +5069,9 @@
             "body": [
               "나카무라 씨께,",
               "5월 12일 귀 사무실에서 두 장면을 촬영하는 계획을 검토했습니다. 촬영팀은 아홉 명이며 오전 7시부터 오후 2시까지 동쪽 회의실과 복도를 사용합니다. 바닥을 덮고 사무실이 다시 문을 열기 전에 가구를 원래대로 되돌려 놓겠습니다.",
-              "제작사는 200만 달러의 배상 책임 보험에 가입되어 있으며 촬영 전에 보험 증서를 제출합니다. 일정이 바뀌면 인력과 장비를 조정할 수 있도록 최소 3일 전에 알려 주십시오. 벽에 구멍을 뚫거나 조명 기구를 변경하지는 않습니다. 촬영팀은 건물 밖에서 점심을 먹고 사무실 주방을 사용하지 않습니다. 촬영이 끝나면 저희 팀원 한 명이 함께 공간을 점검합니다.",
+              "제작사는 200만 달러의 배상 책임 보험에 가입되어 있으며 촬영 전에 보험 증서를 제출합니다. 증서에는 귀 건물의 이름이 기재되고 동쪽 회의실과 복도가 모두 보장됩니다. 일정이 바뀌면 인력과 장비를 조정할 수 있도록 최소 3일 전에 알려 주십시오. 벽에 구멍을 뚫거나 조명 기구를 변경하지는 않습니다. 촬영팀은 건물 밖에서 점심을 먹고 사무실 주방을 사용하지 않습니다. 촬영이 끝나면 저희 팀원 한 명이 함께 공간을 점검합니다.",
               "감사합니다.",
-              "가브리엘 모로, 로케이션 매니저 보험 증서에는 귀 건물의 이름이 기재되며 동쪽 회의실과 복도 두 촬영 구역이 모두 보장됩니다."
+              "가브리엘 모로, 촬영 장소 담당"
             ]
           }
         ],
@@ -5315,18 +5320,18 @@
           {
             "title": "출시 영상이 너무 길다",
             "lines": [
-              "출시 영상이 3분짜리예요. 소셜 채널 통계를 보면 대부분의 시청자가 40초 만에 떠나요.",
-              "평균은 모바일 42초, 데스크톱 1분 10초예요.",
-              "창업자는 전체 제품 시연을 유지하고 싶어 해요. 짧게 줄이면 도구가 단순해 보일 거라고 생각하죠.",
-              "너무 많이 자르면 설치 단계가 사라져서 지원 요청이 늘어날 거예요.",
-              "가장 강한 20초로 시작하고 전체 시연은 링크 뒤에 두는 방법이 있어요.",
-              "공개 전에 작은 시청자 집단으로 두 도입부를 시험해 볼 수 있어요.",
-              "채널에는 그게 통하지만, 랜딩 페이지에는 설치 과정을 설명하는 버전이 여전히 필요해요.",
-              "전체 시연을 버튼 뒤에 둘 수 있어요. 자세한 내용을 원하는 사람은 클릭하고, 나머지는 결과를 먼저 보게 되죠.",
-              "짧은 버전 마지막에 전체 영상으로 안내하는 화면을 넣을 수 있어요.",
-              "오늘 60초 버전을 편집할 수 있어요. 전체 영상은 제품 페이지에 그대로 둘 수 있고요.",
-              "공개 전에 창업자에게 짧은 버전을 검토해 달라고 하세요. 반대하면 도입부를 조정할 수 있어요.",
-              "오늘 오후에 조회 수치와 함께 보내 드릴게요. 전체 영상은 자세한 내용을 원하는 사람을 위해 제품 페이지에 그대로 남습니다."
+              "오후 1시 5분, 마테오 게레라: 출시 영상이 3분짜리예요. 소셜 채널 통계를 보면 대부분의 시청자가 40초 만에 떠나요.",
+              "오후 1시 6분, 마테오 게레라: 평균은 모바일 42초, 데스크톱 1분 10초예요.",
+              "오후 1시 7분, 하나 다카하시: 창업자는 전체 제품 시연을 유지하고 싶어 해요. 짧게 줄이면 도구가 단순해 보일 거라고 생각하죠.",
+              "오후 1시 8분, 하나 다카하시: 너무 많이 자르면 설치 단계가 사라져서 지원 요청이 늘어날 거예요.",
+              "오후 1시 9분, 에밀 피셔: 가장 강한 20초로 시작하고 전체 시연은 링크 뒤에 두는 방법이 있어요.",
+              "오후 1시 10분, 마테오 게레라: 공개 전에 작은 시청자 집단으로 두 도입부를 시험해 볼 수 있어요.",
+              "오후 1시 11분, 마테오 게레라: 채널에는 그게 통하지만, 랜딩 페이지에는 설치 과정을 설명하는 버전이 여전히 필요해요.",
+              "오후 1시 12분, 하나 다카하시: 버튼을 누르면 전체 시연이 열리게 할 수 있어요. 자세한 내용을 원하는 사람은 클릭하고, 나머지는 결과를 먼저 보게 되죠.",
+              "오후 1시 13분, 에밀 피셔: 짧은 버전 마지막에 전체 영상으로 안내하는 화면을 넣을 수 있어요.",
+              "오후 1시 14분, 에밀 피셔: 오늘 60초 버전을 편집할 수 있어요. 전체 영상은 제품 페이지에 그대로 둘 수 있고요.",
+              "오후 1시 15분, 마테오 게레라: 공개 전에 창업자에게 짧은 버전을 검토해 달라고 하세요. 반대하면 도입부를 조정할 수 있어요.",
+              "오후 1시 16분, 하나 다카하시: 오늘 오후에 조회 수치와 함께 보내 드릴게요. 전체 영상은 자세한 내용을 원하는 사람을 위해 제품 페이지에 그대로 남습니다."
             ]
           }
         ],
@@ -5425,7 +5430,7 @@
         "passages": [
           {
             "type": "advertisement",
-            "title": "Retire the device, not its data",
+            "title": "Retire equipment without leaving data behind",
             "heading": [
               "Kernelia Secure — Certified erasure for business equipment"
             ],
@@ -5519,7 +5524,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This saves the IT team several hours during an office move.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Skipping that in-house wipe saves the IT team several hours during an office move.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5528,7 +5533,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “이 덕분에 사무실 이전 때 IT팀이 몇 시간을 절약할 수 있습니다.”",
+              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “사내에서 직접 하는 그 삭제 작업을 생략하면 사무실을 이전할 때 IT팀이 몇 시간을 절약할 수 있습니다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5536,7 +5541,7 @@
                 "[4]"
               ]
             },
-            "explain": "“Your staff do not need to wipe anything before collection” 뒤 [3]에서 This가 사전 삭제를 맡기면 되는 조치를 가리켜 (C)다. (A) [1]의 앞은 증명서이고, (B) [2]는 삭제 불가 드라이브를 파기하는 절차다. (D) [4] 앞에서는 직원이 충전기와 케이스를 떼어야 한다. wipe는 저장된 데이터를 지우다라는 뜻이다."
+            "explain": "“Your staff do not need to wipe anything before collection” 뒤 [3]에서 that in-house wipe가 생략할 수 있는 사내 데이터 삭제 작업을 가리켜 (C)다. (A) [1]의 앞은 증명서이고, (B) [2]는 삭제 불가 드라이브를 파기하는 절차다. (D) [4] 앞에서는 직원이 충전기와 케이스를 떼어야 한다. wipe는 저장된 데이터를 지우다라는 뜻이다."
           }
         ]
       },
@@ -5638,7 +5643,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"A second pair of pads, included in the box, adds about a year of use.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The box also includes a spare pair of those ear pads.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5647,7 +5652,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “상자에 포함된 두 번째 이어패드 한 쌍은 약 1년의 사용 기간을 더해 줍니다.”",
+              "q": "다음 문장이 들어가기에 가장 적절한 위치는 [1], [2], [3], [4] 중 어디인가? “제품 상자에는 그 이어패드의 여분도 한 쌍 들어 있습니다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5655,7 +5660,7 @@
                 "[4]"
               ]
             },
-            "explain": "“The ear pads are comfortable for a full shift” 뒤 [1]에서 이어패드 여분에 대한 설명이 이어져 (A)다. (B) [2]는 배터리 충전 뒤이고, (C) [3]에서는 두 기기 연결을 설명한다. (D) [4]는 휴대용 케이스에서 전반적 추천으로 넘어가는 곳이다. pad는 귀를 감싸는 부드러운 쿠션이다."
+            "explain": "“The ear pads are comfortable for a full shift” 뒤 [1]에서 those ear pads가 가리킬 이어패드의 설명이 앞에 있어 (A)다. (B) [2]는 배터리 충전 뒤이고, (C) [3]에서는 두 기기 연결을 설명한다. (D) [4]는 휴대용 케이스에서 전반적 추천으로 넘어가는 곳이다. pad는 귀를 감싸는 부드러운 쿠션이다."
           }
         ]
       },
@@ -5674,7 +5679,7 @@
             "body": [
               "The college wireless network will be replaced on July 14 and 15. The new network uses a recent security standard, and a device must support that standard to join it. Devices that can use only the older standard will not connect after July 16, when the present network is switched off.",
               "Staff and students keep their existing usernames, but every device must be registered once on the new network. Printers and projectors connected by cable do not need to be registered.",
-              "The IT desk on the ground floor of the library will be open from 8 A.M. to 8 P.M. on July 14 to 16. Twenty loan laptops are available for staff who need one for teaching during the change. Guest accounts for visitors can be requested at the desk with the name of the host department. Anyone who needs help registering a device may bring it to the desk, and the process takes about five minutes."
+              "The IT desk on the ground floor of the library will be open from 8 A.M. to 8 P.M. on July 14 to 16. Staff may request loan laptops for their classes during the change. Twenty laptops are available. Guest accounts for visitors can be requested at the desk with the name of the host department. Anyone who needs help registering a device may bring it to the desk, and the process takes about five minutes."
             ]
           },
           {
@@ -5689,7 +5694,7 @@
             "body": [
               "Hello,",
               "We run a summer drawing workshop from July 14 to 18 in the media lab, with 20 visiting students. The lab has 12 drawing tablets bought in 2019. The manufacturer stopped updating their software last year, and they can use only the older wireless standard.",
-              "The students will use the tablets for four hours each morning. The lab also has a projector connected by cable and a printer that uses the network. The workshop is part of a programme we run with two local schools. The workshop uses an online drawing tool, and all 20 students need a compatible device at the same time.",
+              "Students need to work on their own devices for four hours each morning. The lab also has a projector connected by cable and a printer that uses the network. The workshop is part of a programme we run with two local schools. The workshop uses an online drawing tool, and all 20 students need a compatible device at the same time. The lab has no other devices for student use.",
               "Will the tablets work during the workshop? If they will not, can we borrow enough laptops for the students, and can the visitors receive accounts without each one applying separately?",
               "Regards,",
               "Tomas Hara"
@@ -5705,7 +5710,7 @@
             "body": [
               "교내 무선 네트워크가 7월 14일과 15일에 교체된다. 새 네트워크는 최신 보안 표준을 사용하며, 기기가 그 표준을 지원해야 접속할 수 있다. 기존 표준만 쓸 수 있는 기기는 현재 네트워크가 꺼지는 7월 16일 이후에는 접속하지 못한다.",
               "교직원과 학생은 기존 아이디를 그대로 쓰지만, 모든 기기를 새 네트워크에 한 번 등록해야 한다. 케이블로 연결된 프린터와 프로젝터는 등록하지 않아도 된다.",
-              "도서관 1층 IT 데스크는 7월 14일부터 16일까지 오전 8시부터 오후 8시까지 운영한다. 변경 기간에 수업용으로 필요한 교직원을 위해 노트북 20대를 대여한다. 방문객용 게스트 계정은 주관 부서 이름과 함께 데스크에서 신청할 수 있다. 기기 등록을 도와야 하는 사람은 기기를 데스크로 가져오면 되고, 등록에는 약 5분이 걸린다."
+              "도서관 1층 IT 데스크는 7월 14일부터 16일까지 오전 8시부터 오후 8시까지 운영한다. 교직원은 전환 기간에 담당하는 수업에 쓸 대여용 노트북을 신청할 수 있다. 대여 가능한 노트북은 20대다. 방문객용 게스트 계정은 주관 부서 이름과 함께 데스크에서 신청할 수 있다. 기기 등록을 도와야 하는 사람은 기기를 데스크로 가져오면 되고, 등록에는 약 5분이 걸린다."
             ]
           },
           {
@@ -5719,7 +5724,7 @@
             "body": [
               "안녕하세요.",
               "저희는 7월 14일부터 18일까지 미디어랩에서 방문 학생 20명과 여름 드로잉 워크숍을 엽니다. 랩에는 2019년에 산 드로잉 태블릿이 12대 있습니다. 제조사가 작년에 소프트웨어 업데이트를 중단했고, 이 기기들은 예전 무선 표준만 쓸 수 있습니다.",
-              "학생들은 매일 오전 네 시간 동안 태블릿을 사용합니다. 랩에는 케이블로 연결된 프로젝터와 네트워크를 쓰는 프린터도 있습니다. 이 워크숍은 지역 학교 두 곳과 함께하는 프로그램의 일부입니다. 워크숍에서는 온라인 드로잉 도구를 사용하며 학생 20명 모두가 동시에 호환 기기를 한 대씩 써야 합니다.",
+              "학생들은 매일 오전 네 시간 동안 각자의 기기로 작업해야 합니다. 랩에는 케이블로 연결된 프로젝터와 네트워크를 쓰는 프린터도 있습니다. 이 워크숍은 지역 학교 두 곳과 함께하는 프로그램의 일부입니다. 워크숍에서는 온라인 드로잉 도구를 사용하며 학생 20명 모두가 동시에 호환 기기를 한 대씩 써야 합니다. 미디어랩에 학생들이 쓸 수 있는 다른 기기는 없습니다.",
               "워크숍 기간에 태블릿이 작동할까요? 작동하지 않는다면 학생 수만큼 노트북을 빌릴 수 있는지, 방문객이 각자 신청하지 않고도 계정을 받을 수 있는지 알고 싶습니다.",
               "감사합니다.",
               "토마스 하라"
@@ -5907,7 +5912,7 @@
               ]
             ],
             "body": [
-              "The outcome column is completed by the workshop supervisor after the repair estimate is entered. A cracked screen on a device that is otherwise sound is replaced at a fixed cost of $85. Devices with a cracked screen are held until the replacement glass arrives, usually within four working days. Battery replacement is charged to the ward that receives the device."
+              "The outcome column is completed by the workshop supervisor after the repair estimate is entered. A cracked screen on an otherwise sound device that is eligible for refurbishment is replaced at a fixed cost of $85. Devices with a cracked screen are held until the replacement glass arrives, usually within four working days. Battery replacement is charged to the ward that receives the device."
             ]
           }
         ],
@@ -5975,7 +5980,7 @@
               ]
             ],
             "body": [
-              "결과란은 수리 견적이 입력된 뒤 작업장 감독이 작성한다. 다른 부분이 정상인 기기의 화면 균열은 정액 85달러에 교체한다. 화면에 균열이 있는 기기는 교체 유리가 도착할 때까지 보관하며 보통 영업일 4일이 걸린다. 배터리 교체비는 기기를 받는 병동에 청구한다."
+              "결과란은 수리 견적이 입력된 뒤 작업장 감독이 작성한다. 재정비 기준을 충족하고 다른 부분이 정상인 기기의 화면 균열은 정액 85달러에 교체한다. 화면에 균열이 있는 기기는 교체 유리가 도착할 때까지 보관하며 보통 영업일 4일이 걸린다. 배터리 교체비는 기기를 받는 병동에 청구한다."
             ]
           }
         ],
@@ -6003,7 +6008,7 @@
           },
           {
             "type": "detail",
-            "q": "What is done with a cracked screen on an otherwise sound device?",
+            "q": "What is done with a cracked screen on an otherwise sound device that is eligible for refurbishment?",
             "choices": [
               "The device is stripped for parts.",
               "The screen is replaced at a fixed cost.",
@@ -6012,7 +6017,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "다른 부분이 정상인 기기의 화면에 균열이 있으면 어떻게 하는가?",
+              "q": "재정비 기준을 충족하고 다른 부분이 정상인 기기의 화면에 균열이 있으면 어떻게 하는가?",
               "choices": [
                 "기기를 부품용으로 분해한다.",
                 "화면을 정액으로 교체한다.",
@@ -6020,7 +6025,7 @@
                 "1년 보증으로 처리한다."
               ]
             },
-            "explain": "“a cracked screen on a device that is otherwise sound is replaced at a fixed cost of $85”라 (B)다. (A) 다른 곳이 멀쩡하면 화면만 교체한다. (C) 제조사에 반송하지 않고, (D) 1년 보증은 수리 후 배포한 기기에 적용된다. otherwise sound는 언급된 부분을 빼면 상태가 양호하다는 뜻이다."
+            "explain": "“an otherwise sound device that is eligible for refurbishment”의 화면 균열은 정액 85달러로 교체하므로 (B)다. (A) 다른 곳이 멀쩡하면 화면만 교체한다. (C) 제조사에 반송하지 않고, (D) 1년 보증은 수리 후 배포한 기기에 적용된다. otherwise sound는 언급된 부분을 빼면 상태가 양호하다는 뜻이다."
           },
           {
             "type": "inference",
@@ -6119,7 +6124,7 @@
             ],
             "body": [
               "On 31 March 2022 we will stop supporting Deskline Classic, the desktop version of our ticket system. After that date the program will still open, but it will receive no security updates, and the sync with the web version will stop.",
-              "Data can be exported until 31 March 2022. The export tool copies tickets, comments, and attachments up to 10 MB. Larger attachments must be downloaded one at a time before the export is run. Accounts with more than 1,000 attachments above that size may ask our migration team to copy them instead; such requests must reach us by 1 March 2022. You can request copying by that deadline even if staff training continues into June 2022.",
+              "Data can be exported until 31 March 2022. The export tool copies tickets, comments, and attachments up to 10 MB. Larger attachments must be downloaded one at a time before the export is run. Accounts with more than 1,000 attachments above that size may ask our migration team to copy them instead; such requests must reach us by 1 March 2022. If staff training continues past March, request the copy by March 1. The migration team can prepare it before export closes so you can import it into Deskline Web after training.",
               "Deskline Web keeps the ticket layout your team already knows and adds shared views and a mobile app. Migration guides and four training webinars are available. Customers on an annual plan may move at any point in their term without a new contract."
             ]
           },
@@ -6162,7 +6167,7 @@
             ],
             "body": [
               "2022년 3월 31일부로 티켓 시스템의 데스크톱 버전인 데스크라인 클래식 지원을 중단합니다. 그날 이후에도 프로그램은 열리지만 보안 업데이트를 받지 못하고 웹 버전과의 동기화도 멈춥니다.",
-              "데이터는 2022년 3월 31일까지 내보낼 수 있습니다. 내보내기 도구는 티켓, 댓글, 10MB 이하 첨부 파일을 복사합니다. 그보다 큰 첨부 파일은 내보내기 전에 하나씩 내려받아야 합니다. 해당 크기를 넘는 첨부 파일이 1,000개가 넘는 계정은 저희 이전 팀에 복사를 요청할 수 있으며, 요청은 2022년 3월 1일까지 도착해야 합니다. 직원 교육이 2022년 6월까지 이어져도 이 기한 안에 복사를 요청할 수 있습니다.",
+              "데이터는 2022년 3월 31일까지 내보낼 수 있습니다. 내보내기 도구는 티켓, 댓글, 10MB 이하 첨부 파일을 복사합니다. 그보다 큰 첨부 파일은 내보내기 전에 하나씩 내려받아야 합니다. 해당 크기를 넘는 첨부 파일이 1,000개가 넘는 계정은 저희 이전 팀에 복사를 요청할 수 있으며, 요청은 2022년 3월 1일까지 도착해야 합니다. 직원 교육이 3월을 넘겨 이어지더라도 복사는 3월 1일까지 요청하십시오. 이전팀이 내보내기 기한 전에 사본을 준비하면 교육을 마친 뒤 데스크라인 웹으로 가져올 수 있습니다.",
               "데스크라인 웹은 지금 쓰는 티켓 배치를 유지하고 공유 보기와 모바일 앱을 더합니다. 이전 안내서와 교육 웹 세미나 네 편을 제공합니다. 연간 요금제 고객은 계약 기간 중 언제든 새 계약 없이 옮길 수 있습니다."
             ]
           },
@@ -6252,7 +6257,7 @@
           },
           {
             "type": "inference",
-            "q": "What can the clinic do instead of downloading every file?",
+            "q": "What can the clinic do by March 1 instead of downloading every file?",
             "choices": [
               "Ask the migration team to copy the attachments",
               "Send the files to another customer",
@@ -6261,7 +6266,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "클리닉은 모든 파일을 내려받는 대신 무엇을 할 수 있는가?",
+              "q": "클리닉은 모든 파일을 하나씩 내려받는 대신 3월 1일까지 무엇을 할 수 있는가?",
               "choices": [
                 "이전 팀에 첨부 파일 복사를 요청한다",
                 "파일을 다른 고객에게 보낸다",
@@ -6311,7 +6316,7 @@
               "Subject: Approval of new software"
             ],
             "body": [
-              "From September 1, every new software purchase must be approved before an order is placed. A tool costing less than $500 a year is approved by the department head. A request for $500 or more also needs approval from IT, which checks security and data handling.",
+              "Every new software order placed on or after September 1 must be approved under this policy, even if the request was submitted earlier. A tool costing less than $500 a year is approved by the department head. A request for $500 or more also needs approval from IT, which checks security and data handling.",
               "Trials are limited to 30 days and must not hold real student records. Any tool that will store student or patient data needs a data-protection review, which takes about two weeks.",
               "Renewals are handled by procurement, not by individual teams, so please do not pay with a departmental card. Send requests on the standard form with the number of users and the annual cost. If a request is urgent, mark it on the form, and IT will review it within two working days. The form is on the procurement page of the staff intranet. Questions about the process should go to the procurement mailbox."
             ]
@@ -6382,7 +6387,7 @@
               "제목: 새 소프트웨어 승인"
             ],
             "body": [
-              "9월 1일부터 모든 새 소프트웨어 구매는 주문 전에 승인을 받아야 합니다. 연 500달러 미만인 도구는 부서장이 승인합니다. 연 500달러 이상인 요청은 보안과 데이터 처리를 점검하는 IT의 승인도 필요합니다.",
+              "요청서를 미리 제출했더라도 9월 1일 이후 발행하는 새 소프트웨어의 구매 주문은 이 절차에 따라 사전 승인을 받아야 합니다. 연 500달러 미만인 도구는 부서장이 승인합니다. 연 500달러 이상인 요청은 보안과 데이터 처리를 점검하는 IT의 승인도 필요합니다.",
               "시험 사용은 30일로 제한되며 실제 학생 기록을 보관해서는 안 됩니다. 학생이나 환자 데이터를 저장할 도구는 데이터 보호 검토가 필요하며 약 2주가 걸립니다.",
               "갱신은 개별 팀이 아니라 구매팀이 처리하므로 부서 카드로 결제하지 마십시오. 사용자 수와 연간 비용을 적어 표준 양식으로 요청을 보내십시오. 긴급한 요청은 양식에 표시하면 IT가 영업일 기준 2일 안에 검토합니다. 양식은 직원 인트라넷의 구매 페이지에 있습니다. 절차에 관한 질문은 구매팀 메일함으로 보내 주십시오."
             ]
@@ -6727,7 +6732,7 @@
           },
           {
             "type": "inference",
-            "q": "How many calls would the sync make if price and stock were batched?",
+            "q": "How many calls would the sync make if price and stock were sent together in batches of 100 products and images were still sent individually?",
             "choices": [
               "40,400",
               "40,000",
@@ -6736,7 +6741,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "가격과 재고를 묶어 보내면 동기화는 몇 건의 호출을 하는가?",
+              "q": "가격과 재고를 상품 100개씩 함께 묶고 이미지는 계속 개별 전송하면 동기화에는 몇 건의 호출이 필요한가?",
               "choices": [
                 "40,400건",
                 "40,000건",

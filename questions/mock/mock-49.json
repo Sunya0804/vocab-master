@@ -10,10 +10,10 @@
         "photoType": "single",
         "place": "home",
         "image": "images/mock/m1-49-1-v2.webp",
-        "alt": "여자가 창 앞 커튼의 왼쪽 가장자리를 한 손으로 당기고 있다.",
+        "alt": "여자가 창 앞에 걸린 커튼의 왼쪽 가장자리에 한 손을 대고 있다.",
         "choices": [
           "She's hanging a curtain rod above a window.",
-          "She's pulling a curtain to one side.",
+          "She's holding the edge of a curtain.",
           "She's washing a window with a cloth.",
           "The curtains have been taken down."
         ],
@@ -21,7 +21,7 @@
         "ko": {
           "choices": [
             "여자가 창문 위에 커튼 레일을 달고 있다.",
-            "여자가 커튼을 한쪽으로 밀어 젖히고 있다.",
+            "여자가 커튼 가장자리를 잡고 있다.",
             "여자가 천으로 창문을 닦고 있다.",
             "커튼이 창에서 떼어져 있다."
           ]
@@ -31,7 +31,7 @@
           "action",
           "position"
         ],
-        "explain": "(B) ‘pulling a curtain to one side’는 커튼을 한쪽으로 당기는 동작이다. 여자의 손이 커튼 끝에 닿고 천의 왼쪽 가장자리가 바깥으로 늘어났다. (A)는 커튼 봉은 이미 창 위에 달려 있다, (C)는 여자가 손으로 잡은 것은 창을 닦는 천이 아니라 커튼이다, (D)는 커튼은 봉에서 내려와 있지 않다."
+        "explain": "(B) the edge of a curtain은 ‘커튼 가장자리’다. 여자의 손이 창을 가린 커튼 왼쪽 끝에 닿아 있다. (A)의 커튼 봉은 이미 창 위에 달렸고, (C)처럼 천으로 창을 닦지 않는다. (D)와 달리 커튼은 창 앞에 걸려 있다."
       },
       {
         "id": "m-p1-49-02",
@@ -40,20 +40,20 @@
         "photoType": "single",
         "place": "outdoor-work",
         "image": "images/mock/m1-49-2-v2.webp",
-        "alt": "잔디에 흰 선이 이어져 있고 그 끝의 바퀴 달린 도색 기계 손잡이를 남자가 잡고 있다.",
+        "alt": "풀밭의 곧은 흰 선 끝에 바퀴 달린 장비가 있고, 남자가 장비의 긴 손잡이를 잡고 있다.",
         "choices": [
-          "He's mowing the grass along the sideline.",
+          "He's cutting the grass with a pair of shears.",
           "He's rolling up a long white hose.",
           "The field has been covered with a tarp.",
-          "He's marking a line on a sports field."
+          "A man is holding the handle of a wheeled device beside a white line."
         ],
         "answer": 3,
         "ko": {
           "choices": [
-            "남자가 사이드라인을 따라 잔디를 깎고 있다.",
+            "남자가 전지가위로 풀을 자르고 있다.",
             "남자가 긴 흰 호스를 말고 있다.",
             "운동장이 천막으로 덮여 있다.",
-            "남자가 운동장에 선을 긋고 있다."
+            "남자가 흰 선 옆에서 바퀴 달린 장비의 손잡이를 잡고 있다."
           ]
         },
         "trap": [
@@ -61,7 +61,7 @@
           "association",
           "position"
         ],
-        "explain": "(D) ‘marking a line’는 선을 긋는다는 뜻이다. 남자는 바퀴 달린 도색 기계를 잡고 있고 그 뒤 잔디에 곧은 흰 선이 보인다. (A)는 바닥에서 풀을 깎아낸 흔적이 없다, (B)는 흰 물체는 말아 놓는 호스가 아니라 잔디의 선이다, (C)는 잔디는 덮개에 가려지지 않았다."
+        "explain": "(D) wheeled device는 ‘바퀴 달린 장비’다. 남자가 바퀴가 달린 장비의 긴 손잡이를 잡고 있고 그 옆 풀밭에 흰 선이 있다. (A)의 전지가위는 없고, (B)의 흰 선은 사람이 말아 올리는 호스가 아니다. (C)와 달리 풀밭은 드러나 있다."
       },
       {
         "id": "m-p1-49-03",
@@ -70,7 +70,7 @@
         "photoType": "group",
         "place": "warehouse",
         "image": "images/mock/m1-49-3-v2.webp",
-        "alt": "선반 윗단과 그 아래 단에 상자가 나뉘어 놓여 있다. 오른쪽 바닥에도 상자 하나가 있다.",
+        "alt": "선반 위쪽에는 상자 네 개가 두 단에 두 개씩 놓여 있다. 낮은 두 단은 비어 있고 오른쪽 바닥에 상자 하나가 있다.",
         "choices": [
           "They're opening a box with a knife.",
           "The shelves are completely empty.",
@@ -105,7 +105,7 @@
           "They're stacking plates in a cupboard.",
           "They're wiping a counter with a towel.",
           "Several plates are standing in a drying rack.",
-          "All of the plates have been put away."
+          "All the plates are inside a closed cupboard."
         ],
         "answer": 2,
         "ko": {
@@ -113,7 +113,7 @@
             "두 사람이 찬장에 접시를 쌓고 있다.",
             "두 사람이 행주로 조리대를 닦고 있다.",
             "접시 여러 장이 건조대에 세워져 있다.",
-            "모든 접시가 다 정리되어 있다."
+            "접시가 모두 닫힌 찬장 안에 있다."
           ]
         },
         "trap": [
@@ -121,7 +121,7 @@
           "action",
           "position"
         ],
-        "explain": "(C) ‘standing in a drying rack’는 건조대의 칸에 세워져 있다는 뜻이다. 접시 가장자리가 탁자 위 금속 건조대의 칸 사이에 보인다. (A)는 접시가 찬장 안에 있지 않다, (B)는 두 사람 손에 닦는 천이 없다, (D)는 건조대 바깥 탁자에도 접시 한 장이 남아 있다."
+        "explain": "(C) ‘standing in a drying rack’는 건조대의 칸에 세워져 있다는 뜻이다. 접시 가장자리가 탁자 위 금속 건조대의 칸 사이에 보인다. (A)는 접시가 찬장 안에 있지 않다, (B)는 두 사람 손에 닦는 천이 없다, (D)는 찬장에 넣은 상태가 아니라 건조대와 탁자에 접시가 보인다."
       },
       {
         "id": "m-p1-49-05",
@@ -666,7 +666,7 @@
         ],
         "answer": 0,
         "ko": {
-          "q": "주차 위반 딱지는 어떻게 이의 신청하나요?",
+          "q": "주차 위반 고지서에 이의를 제기하려면 어떻게 해야 하나요?",
           "choices": [
             "뒷면에 안내가 인쇄되어 있어요.",
             "저는 차고에 주차했어요.",
@@ -2028,7 +2028,7 @@
           }
         ],
         "scriptKo": [
-          "조사 비용과 교육 예산은 거의 다 썼는데, 식물 값은 일부만 지불했어요.",
+          "조사 예산은 다 쓰고 교육 예산도 대부분 썼지만, 식물 값은 일부만 지불했어요.",
           "안내판은 아직 주문하지 않았어요. 그 돈을 식물 쪽으로 옮길 수 있을까요?",
           "보조금 규정은 항목 간 소액 전용을 허용해요. 10퍼센트까지요.",
           "안내판이 1,200달러니까 10퍼센트면 120달러뿐이에요. 별로 도움이 안 되네요.",
@@ -2437,7 +2437,7 @@
           },
           {
             "s": "M",
-            "t": "The landlord's agent has hinted that he might accept a longer term instead, perhaps eight years, at the same rent."
+            "t": "The landlord's agent has hinted that he might accept a longer term instead, perhaps eight years, at the current rent for all eight years."
           },
           {
             "s": "M",
@@ -2456,7 +2456,7 @@
           "들에서 들어와 주셔서 고맙습니다. 임대인이 베일크레스트 땅을 5년 더 임대하겠다고 했는데, 3년 차에 임대료가 8퍼센트 오릅니다.",
           "현재 계약은 200헥타르이고, 동쪽 40헥타르는 배수 문제가 있어 저희가 직접 고쳐야 합니다.",
           "지난봄 아래쪽 밭의 지하 배수관을 저희가 설치한 만큼, 갱신은 하되 인상 폭을 줄이도록 협상하고 싶습니다.",
-          "임대인 대리인이 대신 기간을 더 늘리는 쪽, 아마 8년에 같은 임대료라면 받아들일 수도 있다고 흘렸습니다.",
+          "임대인 대리인이 대신 기간을 더 늘리는 쪽, 아마 현재 임대료를 8년 내내 유지하는 조건이라면 받아들일 수도 있다고 흘렸습니다.",
           "5년 계약보다 3년 더 이 땅에 묶이지만, 임대료가 오르는 상황에 대비할 수 있습니다.",
           "동쪽 구역에 계속 밀을 심을지, 한 철 클로버를 심을지도 정해야 합니다.",
           "어느 쪽이든 금요일까지 보낼 답을 정하고 싶습니다."
@@ -2530,7 +2530,7 @@
                 "내년에 임대료가 내릴 것이다."
               ]
             },
-            "explain": "“perhaps eight years, at the same rent”에서 임대인 측이 기존의 5년 제안 대신 같은 임대료로 8년에 합의할 수 있다는 말이다. 정답은 (C)다. (B) 아직 서명하지 않았고, (A) 동쪽 경작지를 매각하지 않으며, (D) 내년 임대료가 낮아진다는 말이 아니다. 핵심 표현은 a longer term(더 긴 계약 기간)이다.",
+            "explain": "“at the current rent for all eight years”에서 임대인 측이 기존의 5년 제안 대신 지금 임대료를 8년간 유지하는 조건에 합의할 수 있다는 말이다. 정답은 (C)다. (B) 아직 서명하지 않았고, (A) 동쪽 경작지를 매각하지 않으며, (D) 내년 임대료가 낮아진다는 말이 아니다. 핵심 표현은 a longer term(더 긴 계약 기간)이다.",
             "choiceOrder": [
               2,
               1,
@@ -3093,7 +3093,7 @@
           "메도우사이드 낙농장에 오신 것을 환영합니다. 이곳에서 소 200마리 정도의 젖을 짜고, 매일 아침 소 떼 전체를 목초지로 내보냅니다.",
           "자갈길에서 벗어나지 말고 전기 울타리는 만지지 마세요. 견학 중에는 전원이 꺼져 있지만요.",
           "왼쪽 건물은 착유실입니다. 소들이 하루 두 번 들어와 기계로 젖을 짭니다.",
-          "소마다 목걸이를 차고 있는데, 얼마나 먹고 얼마나 움직이는지를 기록해 몸이 나빠지기 전에 알 수 있어요.",
+          "소마다 목걸이를 차고 있는데, 얼마나 먹고 얼마나 움직이는지를 기록해 건강에 이상이 생기면 일찍 알아챌 수 있어요.",
           "우유는 뒤쪽 탱크에서 식힌 뒤 이틀에 한 번 트럭이 와서 웨스트마치 유가공 공장으로 가져갑니다.",
           "이 농장에서는 살균을 하지 않습니다. 유가공 공장에서 처리해요.",
           "견학은 송아지 축사에서 끝나고, 저희가 준비한 젖병으로 가장 어린 송아지에게 먹이를 줄 수 있습니다."
@@ -3905,7 +3905,7 @@
         ],
         "answer": 3,
         "ko": "주최 측이 예상했던 것보다 적은 수의 자원봉사자가 왔다.",
-        "explain": "“Fewer volunteers showed up”에서 지원자가 예상한 수보다 적게 왔으므로 비교급 fewer에 대응하는 접속사 than을 쓴다. 정답은 (D)다. (A) as는 동등 비교에 쓰이고, (B) that은 비교 대상을 잇지 못하며, (C) then은 그때 또는 그다음이라는 뜻이다. 핵심 표현은 fewer than expected(예상보다 적은)이다."
+        "explain": "“Fewer volunteers showed up”에서 주최 측이 예상한 수보다 적게 왔으므로 비교급 fewer에 대응하는 접속사 than을 쓴다. 정답은 (D)다. (A) as는 동등 비교에 쓰이고, (B) that은 비교 대상을 잇지 못하며, (C) then은 그때 또는 그다음이라는 뜻이다. 핵심 표현은 fewer than expected(예상보다 적은)이다."
       },
       {
         "id": "m-p5-49-11",
@@ -4254,7 +4254,7 @@
         "paragraphsKo": [
           "추운 달은 방문객에게는 조용하지만 실내에서 지내는 시간이 늘어나는 동물들에게는 힘든 시기입니다. 사육사들은 더 다양한 행동 풍부화 프로그램을 요청했고, 큐레이터들도 동의합니다. {1}",
           "준비물은 비쌀 필요가 없습니다. 판지 상자, 나뭇가지, 낯선 냄새가 밴 천은 해당 종에 안전하기만 하면 모두 유용합니다. 각 구역의 목록은 금요일까지 사육사실에 게시됩니다. 동물이 물어뜯은 것은 튼튼해 보이더라도 {2} 주십시오.",
-          "포유류 구역은 직원들의 시간이 부족해 예전에는 넉 달에 새 준비물을 세 개밖에 마련하지 못했습니다. 새 순환 방식이 그것을 바꿔야 합니다. 11월부터 조류 구역은 비슷한 제도를 {3}, 앵무새들의 행동에서 나타난 {4}은(는) 모든 사육사가 느낄 정도였습니다."
+          "포유류 구역은 직원들의 시간이 부족해 예전에는 넉 달에 새 준비물을 세 개밖에 마련하지 못했습니다. 새 순환 방식이 그것을 바꿔야 합니다. 11월부터 조류 구역은 비슷한 제도를 {3} 앵무새들의 행동에서 나타난 {4}은(는) 모든 사육사가 느낄 정도였습니다."
         ],
         "questions": [
           {
@@ -4307,10 +4307,10 @@
             ],
             "ko": {
               "choices": [
-                "운영한다",
-                "운영해 왔다",
-                "운영되어 왔다",
-                "운영할 것이다"
+                "운영하며",
+                "운영해 왔으며",
+                "운영되어 왔으며",
+                "운영할 것이며"
               ]
             },
             "explain": "“Since November, the birds section”에서 조류 구역이 11월부터 비슷한 제도를 운영해 왔으므로 과거부터 이어진 일을 현재완료로 나타낸다. 정답은 (B)다. (A) 단순현재는 과거의 시작과 현재를 잇지 않고, (C) 수동형 뒤에 목적어가 남으며, (D) 미래형은 이미 시행 중인 것과 어긋난다. 핵심 표현은 run a scheme(제도를 운영하다)이다.",
@@ -4364,7 +4364,7 @@
         "paragraphsKo": [
           "3월에 초등학교 인근에 설치한 센서 열 대가 지금 시간별 측정값을 보내고 있습니다. 첫 여덟 주 자료를 보면 이산화질소는 교통량이 가장 많은 평일 아침 7시에서 9시 사이에 최고치를 보입니다. 순환도로 인근 두 학교에서 기록된 수치는 저희가 처음 {1} 것보다 높습니다.",
           "이런 양상이 네트워크 전체에서 일관되므로 장비 고장일 가능성은 낮습니다. {2} 4월에 센서 한 대가 실제로 고장 났지만 이틀 안에 교체되었고, 빠진 시간은 도표에 표시되어 있습니다.",
-          "7월 3일 시의회 회의에 제출할 전체 보고서를 준비하겠습니다. 대시보드는 4월에 공개되었고, 그 뒤로 해석 없이 시간별 수치를 {3}, 주민들이 직접 확인할 수 있습니다. {4} 순환도로 인근 두 학교에서는 학부모에게 측정값을 설명하는 자리를 요청해 왔습니다."
+          "7월 3일 시의회 회의에 제출할 전체 보고서를 준비하겠습니다. 대시보드는 4월에 공개되었고, 그 뒤로 해석 없이 시간별 수치를 {3} 주민들이 직접 확인할 수 있습니다. {4} 순환도로 인근 두 학교에서는 학부모에게 측정값을 설명하는 자리를 요청해 왔습니다."
         ],
         "questions": [
           {
@@ -4417,10 +4417,10 @@
             ],
             "ko": {
               "choices": [
-                "표시한다",
-                "표시되어 왔다",
-                "표시해 왔다",
-                "표시할 것이다"
+                "표시하며",
+                "표시되어 왔으며",
+                "표시해 왔으며",
+                "표시할 것이며"
               ]
             },
             "explain": "“since then it … the hourly figures”에서 4월에 공개한 뒤 시간별 수치를 지금까지 표시하고 있으므로 능동 현재완료가 맞다. 정답은 (C)다. (A) 현재형만으로는 4월부터의 기간을 나타내지 않고, (B) 표시되는 것은 수치여서 대시보드를 수동 주어로 둘 수 없으며, (D) 미래형은 이미 제공한 사실과 다르다. 핵심 표현은 display hourly figures(시간별 수치를 표시하다)이다.",
@@ -4473,7 +4473,7 @@
         ],
         "paragraphsKo": [
           "시가 베일크레스트 레저 그라운드 주차장 포장 공사를 시작했고, 공사로 정문이 6주 동안 막힙니다. 관람객은 밀스트리트의 옆문으로 출입하게 됩니다. 주차 공간이 {1} 때문에 4월의 12세 이하 경기 전체를 언더우드 아카데미의 북쪽 구장으로 옮겼습니다.",
-          "북쪽 구장에는 탈의실 두 개와 작은 관람석이 있어 매주 토요일 예정된 네 경기를 치르기에 충분합니다. 경기 시작 시각은 공지된 대로 유지되지만, 팀은 평소보다 30분 일찍 도착해야 합니다. 아카데미는 3년 동안 우리 결승전을 치러 왔으므로 그곳 관리 직원들은 우리 요구를 잘 압니다. 시가 포장 공사를 발표했을 때 리그는 북쪽 구장에 대해 아카데미와 {2}, 협약은 사흘 뒤 서명되었습니다.",
+          "북쪽 구장에는 탈의실 두 개와 작은 관람석이 있어 매주 토요일 예정된 네 경기를 치르기에 충분합니다. 경기 시작 시각은 공지된 대로 유지되지만, 팀은 평소보다 30분 일찍 도착해야 합니다. 아카데미는 3년 동안 우리 결승전을 치러 왔으므로 그곳 관리 직원들은 우리 요구를 잘 압니다. 시가 포장 공사를 발표했을 때 리그는 북쪽 구장에 대해 아카데미와 {2} 협약은 사흘 뒤 서명되었습니다.",
           "이번 변경은 열두 팀에 영향을 줍니다. 리그 웹사이트에서 수정된 목록을 확인하고 4월 4일까지 경기 일정을 확정해 주십시오. 경기 일정의 {3}은(는) 양 팀 코치의 동의가 필요합니다. 북쪽 구장에서 경기할 수 없는 팀은 대안을 마련할 수 있도록 금요일 전에 사무국에 알려 주십시오. {4}"
         ],
         "questions": [
@@ -4507,10 +4507,10 @@
             ],
             "ko": {
               "choices": [
-                "연락한다",
-                "연락했다",
-                "연락을 받았다",
-                "연락할 것이다"
+                "연락하며",
+                "연락했으며",
+                "연락을 받았으며",
+                "연락할 것이며"
               ]
             },
             "explain": "“When the resurfacing was announced”에서 포장 공사를 발표했을 때 리그가 구장 사용을 문의했고 사흘 뒤 협약을 맺었다는 과거 순서이므로 contacted가 맞다. 정답은 (B)다. (A) 현재형은 과거 이야기와 맞지 않고, (C) 수동태는 아카데미에 연락한 리그의 역할을 뒤집으며, (D) 미래형은 이미 끝난 일에 맞지 않는다. 핵심 표현은 contact someone about(…에 관해 연락하다)이다.",
@@ -4578,7 +4578,7 @@
         "paragraphsKo": [
           "구내식당은 껍질이나 커피 찌꺼기보다 훨씬 많은 것을 버립니다. 접시에 남은 음식, 유통기한이 지난 빵, 사용한 식용유는 모두 일반 쓰레기에서 자리를 차지하며, 분해되면서 메탄을 {1}. 그로브웰 오가닉스는 그런 물질을 따로 수거해 지역 농가용 퇴비로 만듭니다.",
           "우리 서비스는 간단한 주간 순환으로 운영됩니다. 월요일에 뚜껑 있는 수거함을 두고, 목요일에 수거하며, 같은 날 오후에 깨끗한 통으로 돌려드립니다. 기사는 가득 찬 통을 빈 통으로 {2} 수거 내역 요약을 남깁니다.",
-          "이 제도는 대부분의 일반 쓰레기 계약보다 비용이 적고, 요금이 물량에 따라 오르지 않습니다. 1월부터 우리는 학교 급식실 마흔한 곳과 병원 구내식당 세 곳과 {3}, 두 건의 계약이 추가로 준비되고 있습니다. {4}"
+          "이 제도는 대부분의 일반 쓰레기 계약보다 비용이 적고, 요금이 물량에 따라 오르지 않습니다. 1월부터 우리는 학교 급식실 마흔한 곳 및 병원 구내식당 세 곳과 {3} 두 건의 계약이 추가로 준비되고 있습니다. {4}"
         ],
         "questions": [
           {
@@ -4625,19 +4625,19 @@
             "type": "tense",
             "choices": [
               "sign",
-              "has signed",
+              "had signed",
               "will sign",
               "have signed"
             ],
             "ko": {
               "choices": [
-                "계약한다",
-                "계약해 왔다",
-                "계약할 것이다",
-                "계약해 왔다"
+                "계약을 맺으며",
+                "계약을 이미 맺었으며",
+                "계약을 맺을 것이며",
+                "계약을 맺어 왔으며"
               ]
             },
-            "explain": "“Since January we”에서 1월부터 계약을 맺어 현재까지 학교 41곳과 병원 구내식당 세 곳을 확보했으므로 have signed가 맞다. 정답은 (D)다. (A) 단순현재는 완료된 누계를 나타내지 못하고, (B) has signed는 we와 수가 맞지 않으며, (C) 미래형은 이미 맺은 계약을 가리키지 못한다. 핵심 표현은 sign a contract(계약을 맺다)이다.",
+            "explain": "(D) “Since January”부터 지금까지 업체가 확보한 계약을 말하므로 have signed가 알맞다. (A)의 현재형은 이미 달성한 누계를 나타내지 않고, (B)의 과거완료에는 뒤따르는 과거 기준점이 없다. (C)의 미래형은 이미 맺은 계약에 맞지 않는다. sign a contract는 ‘계약을 맺다’다.",
             "blank": 3,
             "answer": 3
           },
@@ -4646,18 +4646,18 @@
             "choices": [
               "Used cooking oil is collected by a different company.",
               "Ask for a trial month, and we will report the weight before you commit to a contract.",
-              "Bins must be rinsed by the customer before collection.",
+              "Customers must collect their empty bins from our depot on Thursdays.",
               "Only schools may join the scheme this year."
             ],
             "ko": {
               "choices": [
                 "사용한 식용유는 다른 업체가 수거한다.",
                 "한 달 체험을 신청하시면 계약 전에 중량을 보고해 드립니다.",
-                "수거 전에 고객이 통을 헹궈야 한다.",
+                "고객은 목요일에 저희 집하장에서 빈 통을 직접 가져가야 합니다.",
                 "올해는 학교만 이 제도에 참여할 수 있다."
               ]
             },
-            "explain": "“two more contracts are being prepared”에서 서비스 도입 성과를 소개한 광고의 끝에는 계약 전에 한 달 시험을 신청하라는 안내가 어울린다. 정답은 (B)다. (A) 식용유도 수거한다고 했고, (C) 업체가 통을 깨끗이 돌려준다고 했으며, (D) 병원 구내식당도 계약했다. 핵심 표현은 a trial month(한 달 시험 이용)이다.",
+            "explain": "“two more contracts are being prepared”에서 서비스 도입 성과를 소개한 광고의 끝에는 계약 전에 한 달 시험을 신청하라는 안내가 어울린다. 정답은 (B)다. (A) 식용유도 수거한다고 했고, (C) 고객이 집하장에 갈 필요 없이 업체가 목요일 오후에 깨끗한 통을 돌려주며, (D) 병원 구내식당도 계약했다. 핵심 표현은 a trial month(한 달 시험 이용)이다.",
             "blank": 4,
             "answer": 1
           }
@@ -5010,7 +5010,7 @@
             "q": "What is included in the annual fee?",
             "choices": [
               "A second bin",
-              "Up to four extra sacks per collection",
+              "Collection of up to four extra sacks per visit",
               "Delivery of compost to the home",
               "Weekly collections"
             ],
@@ -5019,7 +5019,7 @@
               "q": "연회비에 포함되는 것은 무엇인가?",
               "choices": [
                 "두 번째 수거통",
-                "수거 때마다 자루 최대 네 개",
+                "수거 때마다 추가 자루 최대 네 개 수거",
                 "가정으로의 퇴비 배달",
                 "매주 수거"
               ]
@@ -6286,7 +6286,7 @@
               "제목: 6월 18일 진단"
             ],
             "body": [
-              "퀸런 사장님께,",
+              "퀸런 님께,",
               "진단은 6월 18일 오전 9시로 확정되었습니다. 진단사가 다락과 1층 모든 방에 접근해야 합니다. 난방로 앞 공간을 비우고 바깥문을 막는 가구를 옮겨 주십시오. 진단사는 집 안에서 신발 덮개를 착용합니다.",
               "방문은 약 4시간 걸립니다. 진단사는 진입로에 차를 대고 블로어 도어 장비를 밴으로 가져옵니다. 반려동물이 있으면 바깥문이 열려 있는 동안 닫힌 방에 있어야 합니다.",
               "서면 보고서는 방문 후 영업일 기준 5일 안에 발송됩니다.",
@@ -6431,7 +6431,7 @@
             ],
             "body": [
               "The monthly test of the flood warning sirens will take place on Tuesday, June 3, at 10:00 A.M. Most units will sound for sixty seconds. Siren S-07 will remain silent while engineers replace its control unit, and residents near that site should not expect to hear the test tone.",
-              "Residents should not telephone the emergency services during the test. Anyone who notices a siren that fails to sound, or that makes an unusual noise, should report it through the council's online fault form or call the public safety line. Please do not approach a siren tower while work is in progress.",
+              "Residents should not telephone the emergency services during the test. Anyone who notices another siren that fails to sound or makes an unusual noise should report it through the council's online fault form or call the public safety line. Please do not approach a siren tower while work is in progress.",
               "The next test after June will follow the usual monthly pattern. The council thanks residents for their patience during the installation programme."
             ]
           },
@@ -6496,8 +6496,8 @@
               "베일크레스트 지역 의회 — 공고"
             ],
             "body": [
-              "홍수 경보 사이렌 월례 시험이 6월 3일 화요일 오전 10시에 실시됩니다. 대부분의 장비는 60초 동안 울립니다. S-07 사이렌은 엔지니어가 제어 장치를 교체하는 동안 침묵하며, 그 지점 근처 주민은 시험음을 듣지 못할 것입니다.",
-              "시험 중에는 응급 서비스에 전화하지 마십시오. 사이렌이 울리지 않거나 이상한 소리를 내는 것을 발견한 주민은 의회 온라인 고장 신고서로 알리거나 공공 안전 전화로 연락해 주십시오. 공사 중에는 사이렌 탑에 접근하지 마십시오.",
+              "홍수 경보 사이렌 월례 시험이 6월 3일 화요일 오전 10시에 실시됩니다. 대부분의 장비는 60초 동안 울립니다. S-07 사이렌은 엔지니어가 제어 장치를 교체하는 동안 울리지 않으며, 그 지점 근처 주민은 시험음을 듣지 못할 것입니다.",
+              "시험 중에는 응급 서비스에 전화하지 마십시오. S-07을 제외한 사이렌이 울리지 않거나 이상한 소리를 내는 것을 발견한 주민은 의회 온라인 고장 신고서로 알리거나 공공 안전 전화로 연락해 주십시오. 공사 중에는 사이렌 탑에 접근하지 마십시오.",
               "6월 이후 다음 시험은 평소의 월례 일정을 따릅니다. 설치 기간 동안 기다려 주신 주민 여러분께 감사드립니다."
             ]
           },

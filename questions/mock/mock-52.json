@@ -7,10 +7,10 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "store",
-        "alt": "여자가 책이 꽂힌 진열대 앞에서 노트 두 권을 양손에 하나씩 들고 내려다보고 있다.",
+        "alt": "여자가 책이 꽂힌 진열대 앞에서 양손에 책을 한 권씩 들고 내려다보고 있다.",
         "choices": [
           "She's writing in the open notebook.",
-          "She's comparing two notebooks.",
+          "The woman is holding a book in each hand.",
           "She's sliding a notebook into her bag.",
           "She's turning the price tags over."
         ],
@@ -21,14 +21,15 @@
             "여자가 노트 두 권을 비교하고 있다.",
             "여자가 노트를 가방에 넣고 있다.",
             "여자가 가격표를 뒤집고 있다."
-          ]
+          ],
+          "1": "여자가 양손에 책을 한 권씩 들고 있다."
         },
         "trap": [
           "action",
           "association",
           "position"
         ],
-        "explain": "(B) ‘comparing two notebooks’는 노트 두 권을 비교해 살펴본다는 뜻이다. 여자는 색이 다른 노트 두 권을 따로 들어 보고 있다. (A)는 두 손 모두 펜 대신 노트를 들었다, (C)는 노트를 넣고 있는 가방이 없다, (D)는 가격표를 뒤집는 동작이 보이지 않는다.",
+        "explain": "(B) ‘a book in each hand’는 양손에 책을 한 권씩 들었다는 뜻이다. 진열대 앞에 선 여자의 양손에 책이 각각 보인다. (A) 펼쳐 놓은 페이지에 글을 쓰지 않고, (C) 책을 가방에 넣지 않으며, (D) 가격표를 뒤집지 않는다.",
         "id": "m-p1-52-01",
         "test": 52,
         "image": "images/mock/m1-52-1-v2.webp"
@@ -58,7 +59,7 @@
           "association",
           "wearing"
         ],
-        "explain": "(C) ‘a pole pruner against a branch’는 나뭇가지에 댄 긴 전정 도구라는 뜻이다. 바닥에 선 남자가 긴 자루 끝을 높은 가지 쪽에 올렸다. (A)는 두 발이 바닥에 있고 사다리가 없다, (B)는 도구는 짧은 손톱이 아니라 긴 자루가 있는 전정 도구다, (D)는 남자가 장갑을 끼는 모습이 없다.",
+        "explain": "(C) ‘a pole pruner against a branch’는 긴 자루가 달린 전정 도구를 나뭇가지에 댄 모습이다. 남자가 두 발을 바닥에 디딘 채 자루의 끝을 높은 가지에 댔다. (A) 사다리가 없고, (B) 손에 쥔 도구에는 높은 곳까지 닿는 긴 자루가 있으며, (D) 장갑을 끼는 동작이 보이지 않는다.",
         "id": "m-p1-52-02",
         "test": 52,
         "image": "images/mock/m1-52-2-v2.webp"
@@ -69,7 +70,7 @@
         "place": "transport",
         "alt": "여자가 트렁크 뚜껑이 열린 자동차 뒤에 서서 여행 가방의 손잡이를 잡고 있다.",
         "choices": [
-          "She's holding a suitcase beside the open trunk.",
+          "She's holding a suitcase handle beside the open trunk.",
           "She's rolling a suitcase along the sidewalk.",
           "She's paying the driver through the window.",
           "She's opening the passenger door."
@@ -81,14 +82,15 @@
             "여자가 인도를 따라 여행 가방을 끌고 있다.",
             "여자가 창문으로 운전자에게 요금을 내고 있다.",
             "여자가 조수석 문을 열고 있다."
-          ]
+          ],
+          "0": "여자가 열린 트렁크 옆에서 여행 가방의 손잡이를 잡고 있다."
         },
         "trap": [
           "action",
           "association",
           "position"
         ],
-        "explain": "(A) ‘beside the open trunk’는 열린 트렁크 옆이라는 뜻이다. 여자 앞에 여행 가방이 있고 바로 옆 차 뒤쪽의 뚜껑이 올라가 있다. (B)는 가방은 한곳에 세워져 있고 여자는 서 있다, (C)는 차창을 통해 돈을 건네는 모습이 없다, (D)는 열린 부분은 승객석 문이 아니라 트렁크다.",
+        "explain": "(A) ‘holding a suitcase handle’은 여행 가방의 손잡이를 잡고 있다는 뜻이다. 가방은 바닥에 세워져 있고 여자 뒤쪽으로 자동차의 트렁크 뚜껑이 올라가 있다. (B) 여자는 가방을 끌고 걷지 않고, (C) 차창으로 돈을 건네지 않으며, (D) 조수석 문을 열고 있지 않다.",
         "id": "m-p1-52-03",
         "test": 52,
         "image": "images/mock/m1-52-3-v2.webp"
@@ -102,7 +104,7 @@
           "They're stacking sealed boxes on a pallet.",
           "The scale is being checked by a supervisor.",
           "Both workers are wearing hard hats.",
-          "Two workers are standing behind an open box."
+          "Two people are standing behind an open box."
         ],
         "answer": 3,
         "ko": {
@@ -111,14 +113,15 @@
             "저울을 감독관이 점검하고 있다.",
             "두 작업자 모두 안전모를 쓰고 있다.",
             "작업자 두 명이 열린 상자 뒤에 서 있다."
-          ]
+          ],
+          "3": "두 사람이 열린 상자 뒤에 서 있다."
         },
         "trap": [
           "action",
           "being",
           "wearing"
         ],
-        "explain": "(D) ‘behind an open box’는 열린 상자 뒤라는 뜻이다. 탁자 위 상자의 뚜껑이 열려 있고 그 뒤에 두 사람이 서 있다. (A)는 상자는 하나이며 팔레트에 쌓여 있지 않다, (B)는 저울을 확인하는 장면이 없다, (C)는 두 사람의 머리에 안전모가 없다.",
+        "explain": "(D) ‘behind an open box’는 열린 상자 뒤라는 뜻이다. 탁자 위 상자의 뚜껑이 열려 있고 그 뒤에 두 사람이 서 있다. (A) 상자는 탁자 위에 하나 놓여 있고 팔레트가 없으며, (B) 저울을 확인하는 모습이 없고, (C) 두 사람 모두 안전모를 쓰지 않았다.",
         "id": "m-p1-52-04",
         "test": 52,
         "image": "images/mock/m1-52-4-v2.webp"
@@ -127,10 +130,10 @@
         "difficulty": 3,
         "photoType": "group",
         "place": "street",
-        "alt": "카운터 위 저울에 과일이 놓여 있고 여자 한 명이 그 과일에 손을 대고 있다. 반대쪽에 남자가 서 있다.",
+        "alt": "카운터 위 받침대에 과일이 놓여 있고 두 사람이 카운터 양쪽에 서 있다.",
         "choices": [
           "The customer is paying with a card.",
-          "There is some fruit on a scale in front of a vendor.",
+          "Some fruit is resting on a platform on the counter.",
           "The pears are being packed into crates.",
           "Both people are holding an umbrella."
         ],
@@ -141,14 +144,15 @@
             "판매자 앞 저울 위에 과일이 놓여 있다.",
             "배가 상자에 포장되고 있다.",
             "두 사람 모두 우산을 들고 있다."
-          ]
+          ],
+          "1": "카운터 위 받침대에 과일이 놓여 있다."
         },
         "trap": [
           "association",
           "being",
           "position"
         ],
-        "explain": "(B) ‘fruit on a scale’는 저울 위에 올려놓은 과일이라는 뜻이다. 카운터 위 저울 받침에 둥근 과일이 여럿 보인다. (A)는 남자의 손에 결제 카드가 없다, (C)는 과일은 상자가 아니라 저울 위에 있다, (D)는 두 사람은 우산을 잡고 있지 않다.",
+        "explain": "(B) ‘resting on a platform’은 받침대에 놓여 있다는 뜻이다. 카운터 위의 평평한 받침대에 둥근 과일이 보인다. (A) 카드를 건네는 모습이 없고, (C) 과일이 상자에 담기고 있지 않으며, (D) 두 사람 모두 우산을 들지 않았다.",
         "id": "m-p1-52-05",
         "test": 52,
         "image": "images/mock/m1-52-5-v2.webp"
@@ -161,7 +165,7 @@
         "choices": [
           "One jar is lying on its side.",
           "The lids are being removed from the jars.",
-          "Four spice jars are standing on a wall shelf.",
+          "Four jars are standing on a wall shelf.",
           "The spices are being mixed for a recipe."
         ],
         "answer": 2,
@@ -171,14 +175,15 @@
             "병 뚜껑이 벗겨지고 있는 중이다.",
             "향신료 병 네 개가 벽 선반에 서 있다.",
             "조리용 향신료가 섞이고 있다."
-          ]
+          ],
+          "2": "병 네 개가 벽 선반 위에 세워져 있다."
         },
         "trap": [
           "position",
           "being",
           "association"
         ],
-        "explain": "(C) ‘jars standing on a wall shelf’는 벽 선반 위에 세워진 병을 뜻한다. 네 병 모두 바닥면을 선반에 대고 있다. (A)는 옆으로 눕혀 놓은 병이 없다, (B)는 병의 뚜껑은 그대로 달려 있다, (D)는 향신료를 섞는 그릇이나 사람이 없다.",
+        "explain": "(C) ‘jars standing on a wall shelf’는 벽 선반 위에 세워진 병을 뜻한다. 네 병 모두 바닥면을 선반에 대고 있다. (A) 옆으로 누운 병이 없고, (B) 네 병에 모두 뚜껑이 닫혀 있으며, (D) 병 안의 내용물을 꺼내 섞는 모습이 없다.",
         "id": "m-p1-52-06",
         "test": 52,
         "image": "images/mock/m1-52-6-v2.webp"
@@ -1616,7 +1621,7 @@
           },
           {
             "s": "W",
-            "t": "That the bonus will appear in the next payment at the end of the month. No one needs to apply."
+            "t": "That the bonus will appear in the October payment at the end of that month. No one needs to apply."
           },
           {
             "s": "M",
@@ -1629,7 +1634,7 @@
           "고치기 전에 직원들이 추가 금액을 보게 될까요?",
           "아니요. 지급 파일이 아직 은행에 안 갔어요.",
           "다행이네요. 이미 문의한 부서장들에게 뭐라고 할까요?",
-          "다음 지급분에 상여금이 들어온다고 하면 돼요. 따로 신청할 필요는 없어요.",
+          "10월 말 급여에 상여금이 들어온다고 하면 돼요. 따로 신청할 필요는 없어요.",
           "짧게 공지할게요. 수정이 끝나면 확인 부탁드려요."
         ],
         "graphic": null,
@@ -1701,7 +1706,7 @@
                 "은행에 전화한다"
               ]
             },
-            "explain": "“I'll send a short note”에서 남자는 다음 지급분에 상여금을 넣고 별도 신청은 필요 없다는 내용을 부서장에게 보낸다. 정답은 (C)다. (A) 9월 급여 지급을 승인하지 않고, (B) 자기 상여금을 신청하지 않으며, (D) 은행에 전화하지 않는다. 핵심 표현은 send a note(짧은 안내를 보내다)이다."
+            "explain": "“I'll send a short note”에서 남자는 10월 말 급여에 상여금이 나오고 별도 신청은 필요 없다는 내용을 부서장에게 보낸다. 정답은 (C)다. (A) 9월 급여 지급을 승인하지 않고, (B) 자기 상여금을 신청하지 않으며, (D) 은행에 전화하지 않는다. 핵심 표현은 send a note(짧은 안내를 보내다)이다."
           }
         ]
       },
@@ -2122,7 +2127,7 @@
         ],
         "scriptKo": [
           "로비 바닥을 샌딩할 기계가 필요해요. 작업은 5일쯤 걸릴 것 같아요.",
-          "일일 대여와 주간 대여가 있어요. 일주일이 하루씩 빌리는 것보다 싸요.",
+          "일일 대여와 주간 대여가 있어요. 일주일 대여료가 일일 요금으로 닷새를 빌리는 것보다 싸요.",
           "맞죠. 하지만 월요일부터 금요일까지만 쓰면 토요일 아침에 반납해도 되죠.",
           "대여에 패드는 포함되는데 먼지 봉투는 별도 요금이에요.",
           "옛 기계에 쓰던 게 있어요. 보증금을 내야 하나요?",
@@ -3822,8 +3827,8 @@
           "who"
         ],
         "answer": 0,
-        "ko": "지역 영업 상을 받은 팀을 이끄는 델라크루아 씨가 전략 회의에 참석할 것이다.",
-        "explain": "“Ms. Delacroix, ------- team”에서 영업상을 받은 팀이 들라크루아 씨의 팀임을 덧붙이므로 명사 team을 꾸미는 소유격 관계대명사가 필요하다. 정답은 (A)다. (B) which는 사물을 받는 관계대명사이고, (C) that은 쉼표 뒤 보충 설명에 맞지 않으며, (D) who는 소유형이 아니다. 핵심 표현은 whose team(그 사람이 이끄는 팀)이다."
+        "ko": "소속 팀이 지역 영업상을 받은 델라크루아 씨가 전략 회의에 참석할 것이다.",
+        "explain": "“Ms. Delacroix, ------- team”에서 영업상을 받은 팀이 델라크루아 씨의 팀임을 덧붙이므로 명사 team을 꾸미는 소유격 관계대명사가 필요하다. 정답은 (A)다. (B) which는 사물을 받는 관계대명사이고, (C) that은 쉼표 뒤 보충 설명에 맞지 않으며, (D) who는 소유형이 아니다. 핵심 표현은 whose team(그 사람이 속한 팀)이다."
       },
       {
         "id": "m-p5-52-09",
@@ -3910,7 +3915,7 @@
         "test": 52,
         "type": "comparison",
         "difficulty": 2,
-        "q": "The west wing's rental rate is nearly ------- as the east wing's, despite its larger size.",
+        "q": "The west wing's rental rate is nearly ------- as the east wing's, although both wings have the same amount of usable space.",
         "choices": [
           "twice as much",
           "twice as many",
@@ -3918,7 +3923,7 @@
           "twice more"
         ],
         "answer": 0,
-        "ko": "서쪽 별관의 임대료는 면적이 더 큼에도 동쪽 별관의 거의 두 배에 달한다.",
+        "ko": "두 별관의 실제 사용 면적은 같지만 서쪽 별관의 임대료는 동쪽 별관의 거의 두 배에 달한다.",
         "explain": "“nearly ------- as the east wing's”에서 금액을 비교하며 서쪽이 동쪽 임대료의 거의 두 배라는 말이므로 배수 뒤에 as much as를 쓴다. 정답은 (A)다. (B) many는 셀 수 있는 수를 비교하고, (C) as twice much는 어순이 틀리며, (D) twice more 뒤에 as가 이어지지 않는다. 핵심 표현은 twice as much as(…의 두 배)이다."
       },
       {
@@ -4204,7 +4209,7 @@
         ],
         "paragraphsKo": [
           "{1} 탕비실 정수기의 필터는 마지막으로 1월에 교체되었습니다. 그 후 여러 지점에서 물맛이 조금 이상하다는 보고가 있어, 유지보수 계약에 분기별 교체 항목이 추가되었습니다.",
-          "기사가 5월 18일 그 주에 각 사무실을 방문합니다. 기사 방문 시 직원이 참석할 필요가 {2} 싱크대 아래 수납장은 잠그지 마십시오.",
+          "기사가 5월 18일이 있는 주에 각 사무실을 방문합니다. 기사 방문 시 직원이 참석할 필요가 {2} 싱크대 아래 수납장은 잠그지 마십시오.",
           "기사는 정수기의 누수 여부도 {3} 수납장 안 스티커에 날짜를 적습니다. 공급업체가 본사에 청구하므로 지점에서 필터를 따로 주문하지 마십시오.",
           "일정에 관한 질문은 5월 15일까지 시설팀 {4}로 보내 주십시오."
         ],
@@ -4540,7 +4545,7 @@
         ],
         "paragraphsKo": [
           "현장팀은 가을 조사용으로 태블릿 20대를 빌렸습니다. 15대는 반납되었고, 나머지 5대는 지난 금요일에도 아직 사용 중이었습니다. {1}, 장비 대여팀은 겨울 재고 조사가 시작되기 전에 이를 돌려받아야 합니다.",
-          "각 태블릿에 원래 충전기가 있는지, 화면이 깨끗한지 확인해 주십시오. 손상이 있다면 반납 양식의 댓글란에 {2} 해 주십시오.",
+          "각 태블릿에 원래 충전기가 있는지, 화면이 깨끗한지 확인해 주십시오. 손상 내역은 반납 양식 의견란에 {2} 합니다.",
           "물품은 월요일에 도착했고, 직원들은 그 후 계속 분류하고 있습니다. 반납용 상자는 장비실 문 옆에 {3}. 상자를 봉인한 뒤에는 복도에 두지 말고 선반에 올려 주십시오.",
           "{4} 금요일 수거 전에 대여팀 직원이 각 상자를 확인할 예정입니다."
         ],
@@ -4576,10 +4581,10 @@
             ],
             "ko": {
               "choices": [
-                "기록된",
-                "예약된",
-                "줄어든",
-                "갱신된"
+                "기록해야",
+                "예약해야",
+                "줄여야",
+                "갱신해야"
               ]
             },
             "explain": "“in the comment box on the return form”에서 제품이 손상되면 반환 양식의 의견란에 그 정보를 적어야 하므로 recorded가 알맞다. 정답은 (A)다. (B) reserved는 미리 확보한 것이고, (C) reduced는 줄인다는 뜻이며, (D) renewed는 갱신하거나 새로 한다는 뜻이다. 핵심 표현은 record damage(손상 내역을 기록하다)이다.",
@@ -4819,7 +4824,7 @@
         ],
         "passagesKo": [
           {
-            "title": "콜드 스토어에서도 읽히는 라벨",
+            "title": "냉동 창고에서도 읽히는 라벨",
             "heading": [],
             "body": [
               "냉동 상자는 몇 시간씩 냉동 창고를 드나들며, 첫 시간에 떨어져 나간 라벨은 배송 전체를 알아보기 어렵게 만듭니다. 네르베이 라벨 웍스는 영하 20도까지 붙어 있고 일반 열전사 프린터로도 선명하게 인쇄되는 원지와 접착제 조합을 만듭니다.",
@@ -5279,7 +5284,7 @@
                 "필드노츠이다."
               ]
             },
-            "explain": "“at least thirty days before the renewal date”에서 자동 갱신되는 필드노츠는 6월 1일이 갱신일이라 30일 전인 5월 2일까지 해지 통지가 도착해야 한다. 정답은 (D)다. (A) 레저리와, (B) 트랜짓은 자동 갱신이 없고, (C) 스케치라인의 갱신일은 7월 3일이다. 핵심 표현은 cancellation deadline(해지 기한)이다."
+            "explain": "“at least thirty days before the renewal date”에 따라 자동 갱신일이 6월 1일인 필드노츠는 30일 전인 5월 2일까지 해지 통지가 도착해야 한다. 정답은 (D)다. (A) 레저리와 (C) 트랜짓은 자동 갱신되지 않고, (B) 스케치라인은 7월 3일에 자동 갱신되므로 6월 3일까지 해지하면 된다. 핵심 표현은 cancellation deadline(해지 기한)이다."
           },
           {
             "type": "detail",
@@ -6164,7 +6169,7 @@
                 "비커 크기가 잘못되었다.",
                 "보관 상자가 없었다.",
                 "배송이 7월 8일에 도착했다.",
-                "실린더 2개에 금이 갔다."
+                "실린더 2개의 일부가 깨졌다."
               ]
             },
             "explain": "“two of the graduated cylinders were chipped”에서 물건을 받은 날 개봉해 눈금 실린더 두 개가 깨진 것을 확인했고 원 포장에 보관했다. 정답은 (D)다. (A) 비커는 손상되지 않고, (B) 보관 상자도 있으며, (C) 7월 8일은 청구서 날짜다. 핵심 표현은 chipped(일부가 깨진)이다."
@@ -6848,7 +6853,7 @@
                 "18달러"
               ]
             },
-            "explain": "“1 percent of the declared amount”에서 신고 가액이 500달러를 넘는 1,800달러이므로 전체 신고액의 1퍼센트인 18달러를 부과한다. 정답은 (D)다. (A) 500달러는 기본 보장 한도이고, (B) 1,800달러는 물품 가액이며, (C) 13달러는 1,300달러짜리의 보험료다. 핵심 표현은 declared amount(신고 가액)이다.",
+            "explain": "“1 percent of the declared amount”에서 신고 가액이 500달러를 넘는 1,800달러이므로 전체 신고액의 1퍼센트인 18달러를 부과한다. 정답은 (D)다. (A) 500달러는 기본 보장 한도이고, (B) 1,800달러는 물품 가액이며, (C) 13달러는 기본 보장 한도인 500달러를 잘못 뺀 1,300달러를 기준으로 계산한 금액이다. 핵심 표현은 declared amount(신고 가액)이다.",
             "crossRef": true
           },
           {

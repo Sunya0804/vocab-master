@@ -7,12 +7,12 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "office",
-        "alt": "여자가 작업대 위 문서에 작은 스탬프를 눌러 대고 있다.",
+        "alt": "여자가 작업대 앞에 서 있고 여자 앞의 문서 위에 도장이 놓여 있다.",
         "choices": [
           "She's signing the document with a pen.",
           "She's sealing the envelopes.",
           "She's putting on her glasses.",
-          "She's stamping a document."
+          "A stamp is resting on a document in front of the woman."
         ],
         "answer": 3,
         "ko": {
@@ -21,14 +21,15 @@
             "여자가 봉투를 봉하고 있다.",
             "여자가 안경을 끼는 중이다.",
             "여자가 서류에 스탬프를 찍고 있다."
-          ]
+          ],
+          "3": "여자 앞의 문서 위에 도장이 놓여 있다."
         },
         "trap": [
           "action",
           "association",
           "wearing"
         ],
-        "explain": "(D) ‘stamping a document’는 문서에 도장을 찍는 동작이다. 여자의 손 아래 도장의 평평한 밑부분이 종이에 닿아 있다. (A)는 펜으로 서명을 하는 모습이 없다, (B)는 봉투를 손으로 봉하지 않는다, (C)는 여자는 안경을 들고 있지 않다.",
+        "explain": "(D) ‘a stamp is resting on a document’는 문서 위에 도장이 놓여 있다는 뜻이다. 도장의 밑면이 종이에 닿아 있다. (A) 여자가 펜으로 서명하지 않고, (B) 작업대에 봉투가 없으며, (C) 여자가 안경을 쓰는 모습이 없다.",
         "id": "m-p1-53-01",
         "test": 53,
         "image": "images/mock/m1-53-1-v2.webp"
@@ -37,9 +38,9 @@
         "difficulty": 3,
         "photoType": "single",
         "place": "lab",
-        "alt": "남자가 작업대의 시료 거치대 옆에서 작은 관 하나를 손에 들고 있다.",
+        "alt": "남자가 작업대 위의 관 거치대 옆에서 뚜껑이 있는 관 하나를 들고 있다.",
         "choices": [
-          "A person is holding a tube next to a rack of samples.",
+          "A man is holding a tube next to a rack.",
           "He's labeling the sample tubes.",
           "He's putting on his safety glasses.",
           "He's sorting the tubes into the rack."
@@ -51,14 +52,15 @@
             "남자가 시료관에 라벨을 붙이고 있다.",
             "남자가 보안경을 쓰는 중이다.",
             "남자가 시료관을 랙에 분류해 넣고 있다."
-          ]
+          ],
+          "0": "남자가 거치대 옆에서 관 하나를 들고 있다."
         },
         "trap": [
           "action",
           "wearing",
           "position"
         ],
-        "explain": "(A) ‘a rack of samples’는 여러 시료가 꽂힌 거치대라는 뜻이다. 거치대 옆 남자의 손에는 관 하나가 있다. (B)는 관에 라벨을 붙이는 모습이 없다, (C)는 남자가 보안경을 들지 않았다, (D)는 손에 든 관은 거치대 칸 밖에 있다.",
+        "explain": "(A) ‘holding a tube next to a rack’은 거치대 옆에서 관을 들고 있다는 뜻이다. 남자의 손에 관 하나가 있고 탁자 위 거치대에는 네 개가 꽂혀 있다. (B) 라벨을 붙이지 않고, (C) 보안경을 쓰는 모습이 없으며, (D) 손에 든 관은 아직 거치대 칸 밖에 있다.",
         "id": "m-p1-53-02",
         "test": 53,
         "image": "images/mock/m1-53-2-v2.webp"
@@ -67,11 +69,11 @@
         "difficulty": 2,
         "photoType": "group",
         "place": "restaurant",
-        "alt": "여자가 탁자 위 천을 눌러 닦고 있고, 남자가 그 옆에 서 있다. 탁자 왼쪽에 의자가 하나 있다.",
+        "alt": "여자와 남자가 탁자 뒤에 서 있고 두 사람 사이의 탁자 위에는 천이 놓여 있다. 탁자 왼쪽에 의자가 하나 있다.",
         "choices": [
           "Dishes are being cleared from the tables.",
           "The chairs are being carried outside.",
-          "One worker is wiping a table.",
+          "A cloth is lying on a table between the two people.",
           "They're putting on their aprons."
         ],
         "answer": 2,
@@ -81,14 +83,15 @@
             "의자들이 밖으로 옮겨지고 있다.",
             "한 작업자가 탁자를 닦고 있다.",
             "두 사람이 앞치마를 입는 중이다."
-          ]
+          ],
+          "2": "두 사람 사이의 탁자 위에 천이 놓여 있다."
         },
         "trap": [
           "being",
           "position",
           "wearing"
         ],
-        "explain": "(C) ‘wiping a table’는 탁자 표면을 닦는 동작이다. 여자는 손바닥 아래 놓인 천을 탁자 위에 대고 있다. (A)는 탁자에 치우는 그릇이 없다, (B)는 의자는 탁자 옆 바닥에 놓여 있다, (D)는 앞치마를 입는 손동작이 없다.",
+        "explain": "(C) ‘a cloth is lying on a table’은 천이 탁자 위에 놓여 있다는 뜻이다. 두 사람 사이 탁자 위에 줄무늬 천이 보인다. (A) 탁자 위에 접시가 없고, (B) 의자는 탁자 옆 바닥에 있으며, (D) 두 사람이 앞치마를 입는 모습은 없다.",
         "id": "m-p1-53-03",
         "test": 53,
         "image": "images/mock/m1-53-3-v2.webp"
@@ -127,12 +130,12 @@
         "difficulty": 1,
         "photoType": "object",
         "place": "street",
-        "alt": "야외 포장 바닥에 뚜껑이 닫힌 재활용통 세 개가 한 줄로 놓여 있다.",
+        "alt": "벽 앞 포장된 바닥에 뚜껑이 닫힌 통 세 개가 줄지어 있다.",
         "choices": [
           "The lids are being lifted.",
           "One bin is lying on its side.",
           "A worker is sorting the recyclables.",
-          "Three recycling bins are lined up on the sidewalk."
+          "Three bins with lids are lined up on a paved surface."
         ],
         "answer": 3,
         "ko": {
@@ -141,14 +144,16 @@
             "쓰레통 하나가 옆으로 누워 있다.",
             "작업자가 재활용품을 분류하고 있다.",
             "재활용 쓰레통 세 개가 보도에 나란히 놓여 있다."
-          ]
+          ],
+          "3": "뚜껑이 있는 통 세 개가 포장된 바닥에 줄지어 있다.",
+          "1": "통 하나가 옆으로 누워 있다."
         },
         "trap": [
           "being",
           "position",
           "association"
         ],
-        "explain": "(D) ‘three recycling bins are lined up’는 재활용통 세 개가 줄지어 있다는 뜻이다. 각 통이 바닥에 똑바로 서 있고 뚜껑은 닫혀 있다. (A)는 들려 올라간 뚜껑이 없다, (B)는 세 통 모두 세워져 있다, (C)는 재활용품을 분류하는 사람이 없다.",
+        "explain": "(D) ‘three bins with lids are lined up’은 뚜껑이 있는 통 세 개가 줄지어 있다는 뜻이다. 벽 앞 바닥에 통 세 개가 세워져 있다. (A) 세 뚜껑이 모두 닫혀 있고, (B) 옆으로 누운 통이 없으며, (C) 통 주위에 사람이 없다.",
         "id": "m-p1-53-05",
         "test": 53,
         "image": "images/mock/m1-53-5-v2.webp"
@@ -779,11 +784,11 @@
         ],
         "answer": 1,
         "ko": {
-          "q": "수리 중인 회의용 전화기는 언제 돌아오나요?",
+          "q": "수리를 마친 회의용 전화기는 언제 돌아오나요?",
           "choices": [
             "모든 회의실에 전화기가 있어요.",
             "업체가 아직 날짜를 정하지 않았어요.",
-            "우리는 지난화요일에 고장 신고를 했어요."
+            "우리는 지난 화요일에 고장 신고를 했어요."
           ]
         },
         "trap": [
@@ -1145,7 +1150,7 @@
           "모양은 그대로 두고 글꼴만 바꿀 수 있어요. 결정에 도움이 될까요?",
           "네. 모양이 지금 그대로라면 그 정도는 받아들일 수 있어요.",
           "좋아요. 오늘 밤에 새 버전을 보낼게요. 인쇄소가 목요일 아침까지 필요하대요.",
-          "색상 코드도 함께 넣어 주세요. 지난번에 색을 임의로 맞추더라고요.",
+          "색상 코드도 함께 넣어 주세요. 지난번에 색을 짐작해서 잘못 맞췄거든요.",
           "보내기 전에 파일에 코드를 추가하겠어요."
         ],
         "graphic": null,
@@ -2258,7 +2263,7 @@
           },
           {
             "s": "W",
-            "t": "We have a standard room and a quiet room. The quiet one faces the garden and the pond."
+            "t": "We have a standard room and a quiet garden room. The garden room overlooks the garden and pond."
           },
           {
             "s": "M",
@@ -2283,7 +2288,7 @@
         ],
         "scriptKo": [
           "웨스트베리에서 이틀 묵을 방이 필요해요. 회의는 목요일 아침이에요.",
-          "일반 객실과 조용한 객실이 있어요. 조용한 방은 정원과 연못 쪽을 봐요.",
+          "일반 객실과 조용한 정원 객실이 있어요. 정원 객실에서는 정원과 연못이 보여요.",
           "조용한 객실로 할게요. 요금에 아침 식사나 다른 혜택이 있나요?",
           "평일에만 아침 식사가 포함되고 주차는 매일 밤 별도 요금이에요.",
           "화요일 저녁에 도착해 회의가 끝나는 목요일 아침에 떠날게요.",
@@ -2863,7 +2868,7 @@
               "choices": [
                 "식사를 고른다",
                 "기사를 만난다",
-                "호텔 객실을 확인한다",
+                "호텔 회의실을 확인한다",
                 "새 시간을 이메일로 확인해 준다"
               ]
             },
@@ -3652,7 +3657,7 @@
                 "2:00"
               ]
             },
-            "explain": "“the two-bedroom unit, 2B, again”에서 지난번과 다른 직원 데브가 2B호를 안내하는 시간은 표에서 오후 한 시다. 정답은 (B)다. (A) 오전 10시는 마르타가 2B를 보여 주고, (C) 11시와, (D) 오후 두 시는 다른 3A호 일정이다. 핵심 표현은 available slot(예약 가능한 시간대)이다."
+            "explain": "“the two-bedroom unit, 2B, again”에서 지난번과 다른 직원 데브가 2B호를 안내하는 시간은 표에서 오후 한 시다. 정답은 (B)다. (A) 오전 10시는 마르타가 2B를 보여 주고, (C) 오전 11시는 마르타가, (D) 오후 두 시는 데브가 안내하는 3A호 일정이다. 핵심 표현은 available slot(예약 가능한 시간대)이다."
           },
           {
             "type": "detail",
@@ -3897,7 +3902,7 @@
         "test": 53,
         "type": "prep-conj",
         "difficulty": 2,
-        "q": "The agency will extend the deadline ------- written requests from at least three member firms, as required by the extension policy.",
+        "q": "The agency will extend the deadline ------- written requests from at least three member firms, as required by the extension policy. The policy requires that minimum before a deadline can be extended.",
         "choices": [
           "without",
           "according",
@@ -3905,7 +3910,7 @@
           "as though"
         ],
         "answer": 2,
-        "ko": "연장 규정에 따라 회원사 세 곳 이상에서 서면 요청이 들어오면 기관이 기한을 연장한다.",
+        "ko": "연장 규정에 따라 회원사 세 곳 이상에서 서면 요청이 들어오면 기관이 기한을 연장한다. 규정상 기한을 연장하려면 최소 세 곳의 요청이 필요하다.",
         "explain": "“written requests from at least three member firms”에서 연장 규정에 필요한 서면 요청 세 건 이상이 들어오는 경우 마감이 연장되므로 upon을 쓴다. 정답은 (C)다. (A) without은 요청이 없어도 된다는 뜻이고, (B) according에는 to가 필요하며, (D) as though 뒤에는 명사구만 올 수 없다. 핵심 표현은 upon written request(서면 요청이 접수되면)이다."
       },
       {
@@ -3961,16 +3966,16 @@
         "test": 53,
         "type": "vocab",
         "difficulty": 1,
-        "q": "The new thermal mug keeps drinks hot longer than ------- models.",
+        "q": "The new thermal mug keeps drinks hot longer than ------- models, which lacked the new vacuum insulation.",
         "choices": [
-          "precise",
+          "precisely",
           "previous",
           "previously",
           "privately"
         ],
         "answer": 1,
-        "ko": "새 보온 머그컵은 이전 모델보다 음료를 더 오래 뜨겁게 유지한다.",
-        "explain": "“keeps drinks hot longer than ------- models”에서 새 보온 머그가 그 이전 제품들보다 오랫동안 열을 유지한다고 비교하므로 previous를 쓴다. 정답은 (B)다. (A) precise는 정확하다는 뜻이고, (C) previously는 부사이며, (D) privately도 명사를 앞에서 꾸미는 형용사가 아니다. 핵심 표현은 previous models(이전 모델들)이다."
+        "ko": "새 보온 머그컵은 새 진공 단열 기능이 없던 이전 모델보다 음료를 더 오래 뜨겁게 유지한다.",
+        "explain": "“which lacked the new vacuum insulation”에서 새 단열 기능이 없는 과거 모델과 비교하므로 models를 꾸미는 previous가 알맞다. 정답은 (B)다. (A) precisely는 정확히, (C) previously는 이전에, (D) privately는 비공개로라는 뜻의 부사여서 빈칸에서 명사 models를 꾸미지 못한다. 핵심 표현은 previous models(이전 모델들)이다."
       },
       {
         "id": "m-p5-53-18",
@@ -4414,13 +4419,13 @@
         "paragraphs": [
           "Loose cables under a desk are easy to trip over and hard to trace. Loomate clips hold up to six cords against the edge of a work surface, leaving the floor clear. {1} Each clip can be removed and reused when equipment changes.",
           "The clips are made of soft rubber, so they do not scratch furniture. {2} a desk is moved, the cords stay in place instead of dangling behind it.",
-          "Installation takes no tools. If your desk edge is shorter than a strip, adjust the length before you peel the backing. Peel the backing, press the strip onto a clean surface, and slide the cables into the slots. {3} Offices can order a box of twelve for less than the price of a single cable tray.",
+          "Installation takes no tools. If your desk edge is shorter than a strip, adjust the length before you peel the backing. {3} Once the strip fits, peel the backing, press it onto a clean surface, and slide the cables into the slots. Offices can order a box of twelve for less than the price of a single cable tray.",
           "Order before the end of the month to receive a {4} pack at no extra cost."
         ],
         "paragraphsKo": [
           "책상 아래에 늘어진 케이블은 걸려 넘어지기 쉽고 어떤 선인지 알아보기 어렵습니다. 루메이트 클립은 최대 여섯 가닥의 선을 책상 가장자리에 고정해 바닥을 깔끔하게 유지합니다. {1} 장비가 바뀌면 각 클립을 떼어 다시 사용할 수 있습니다.",
           "클립은 부드러운 고무로 만들어져 가구에 흠집을 내지 않습니다. 책상을 {2} 선이 뒤로 늘어지지 않고 제자리에 유지됩니다.",
-          "설치에 도구는 필요하지 않습니다. 책상 가장자리가 띠보다 짧으면 접착면 보호지를 떼기 전에 길이를 맞추십시오. 보호지를 떼어 깨끗한 표면에 누른 뒤 선을 홈에 밀어 넣으면 됩니다. {3} 사무실에서는 케이블 트레이 하나 값보다 낮은 가격에 열두 개들이 한 상자를 주문할 수 있습니다.",
+          "설치에 도구는 필요하지 않습니다. 책상 가장자리가 띠보다 짧으면 접착면 보호지를 떼기 전에 길이를 맞추십시오. {3} 길이를 맞춘 뒤 보호지를 떼고, 깨끗한 표면에 띠를 눌러 붙인 다음 선을 홈에 밀어 넣으십시오. 사무실에서는 케이블 트레이 하나 값보다 낮은 가격에 열두 개들이 한 상자를 주문할 수 있습니다.",
           "이번 달 안에 주문하면 {4} 팩을 추가 비용 없이 받을 수 있습니다."
         ],
         "questions": [
@@ -4449,19 +4454,19 @@
             "type": "connector",
             "choices": [
               "Since",
-              "Although",
+              "Nevertheless",
               "Unless",
               "Whenever"
             ],
             "ko": {
               "choices": [
                 "옮기기 때문에",
-                "옮기더라도",
+                "그런데도 옮긴다",
                 "옮기지 않으면",
                 "옮길 때마다"
               ]
             },
-            "explain": "“the cords stay in place instead of dangling”에서 책상을 옮길 때마다 줄이 뒤로 늘어지지 않고 제자리에 있는 반복 상황을 설명한다. 정답은 (D)다. (A) Since는 원인이고, (B) Although는 양보를 나타내며, (C) Unless는 책상을 옮기지 않는 조건으로 뜻을 바꾼다. 핵심 표현은 whenever(…할 때마다)이다.",
+            "explain": "“the cords stay in place instead of dangling”에서 책상을 옮길 때마다 줄이 뒤로 늘어지지 않고 제자리에 있는 반복 상황을 설명한다. 정답은 (D)다. (A) Since는 원인이고, (B) Nevertheless는 문장 부사여서 뒤의 절을 종속절로 만들지 못하며, (C) Unless는 책상을 옮기지 않는 조건으로 뜻을 바꾼다. 핵심 표현은 whenever(…할 때마다)이다.",
             "answer": 3
           },
           {
@@ -4481,7 +4486,7 @@
                 "기사가 오후에 스트립을 설치해 줄 수 있다."
               ]
             },
-            "explain": "“adjust the length before you peel the backing”에서 책상 가장자리가 짧을 경우 띠의 길이를 먼저 맞추라고 했으므로 잘라 쓸 수 있다는 문장이 맞다. 정답은 (B)다. (A) 색상은 길이 문제가 아니고, (C) 콘센트 수와 무관하며, (D) 기사를 부르지 않고 도구 없이 설치한다. 핵심 표현은 cut to fit(규격에 맞게 자르다)이다.",
+            "explain": "“adjust the length before you peel the backing” 다음에 띠를 잘라 길이를 맞출 수 있다고 설명한다. 이어지는 “Once the strip fits”가 길이 조절이 끝났음을 받아 주므로 정답은 (B)다. (A) 색상 수와 (C) 콘센트 수로는 길이 조절 방법을 설명할 수 없고, (D) 기사나 도구 없이 설치할 수 있다고 했다. 핵심 표현은 cut to fit(규격에 맞게 자르다)이다.",
             "answer": 1
           },
           {
@@ -4991,7 +4996,7 @@
             ],
             "body": [
               "고객의 평가를 위해 보내는 견본품 비용은 요청한 지점에 청구됩니다. 저희 요청으로 고객이 견본품을 돌려보낼 때의 반송 운송비도 고객 계정이 아니라 같은 지점에 청구됩니다.",
-              "서류를 고객이 처리했다고 해서 고객 이름으로 반송을 예약하지 마십시오. 반송을 예약할 때 원래 발송서에 적힌 지점 코드를 사용하십시오. 출하 당시 불량이었던 물품을 돌려받는 경우에는 예약에 '품질'로 표시하고 검수 메모를 영업 운영팀에 보내십시오.이런 건은 다른 비용 센터가 처리합니다. 예약 확인증을 발송서와 함께 보관하면 월말에 비용을 추적할 수 있습니다. 잘못 고객에게 청구된 운송비는 월말 마감 전에 차감해야 합니다.",
+              "서류를 고객이 처리했다고 해서 고객 이름으로 반송을 예약하지 마십시오. 반송을 예약할 때 원래 발송서에 적힌 지점 코드를 사용하십시오. 출하 당시 불량이었던 물품을 돌려받는 경우에는 예약에 '품질'로 표시하고 검수 메모를 영업 운영팀에 보내십시오. 이런 건은 다른 비용 센터가 처리합니다. 예약 확인증을 발송서와 함께 보관하면 월말에 비용을 추적할 수 있습니다. 잘못 고객에게 청구된 운송비는 월말 마감 전에 차감해야 합니다.",
               "개별 배송에 관한 문의에는 원래 라벨의 주소 위에 인쇄된 발송 번호를 함께 적어 주십시오."
             ]
           }
@@ -4999,7 +5004,7 @@
         "questions": [
           {
             "type": "detail",
-            "q": "Who pays for a return requested by the company?",
+            "q": "Who pays the freight when the company asks a customer to return samples that are not defective?",
             "choices": [
               "The customer who received the samples",
               "The courier that carries them",
@@ -5008,15 +5013,15 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "회사가 요청한 반송 비용은 누가 부담하는가?",
+              "q": "회사가 고객에게 불량이 없는 견본품을 돌려보내 달라고 하면 반송 운송비는 누가 부담하는가?",
               "choices": [
                 "견본품을 받은 고객이다.",
                 "운송을 맡은 택배사이다.",
-                "견본품을 요청한 지점",
+                "견본품을 요청한 지점이다.",
                 "검수팀이다."
               ]
             },
-            "explain": "“the return freight is charged to that same branch”에서 회사의 요청으로 견본을 돌려보내면 견본을 처음 요청한 지점에 반송 운송비를 배정한다. 정답은 (C)다. (A) 수령 고객이 부담하지 않고, (B) 택배사는 운송만 맡으며, (D) 검수팀은 결함 반송일 때 보내는 자료와 관련된다. 핵심 표현은 return freight(반송 운송비)이다."
+            "explain": "“the return freight is charged to that same branch”에서 회사의 요청으로 불량이 없는 견본을 돌려보내면 견본을 처음 요청한 지점에 반송 운송비를 배정한다. 정답은 (C)다. (A) 수령 고객이 부담하지 않고, (B) 택배사는 운송만 맡으며, (D) 검수팀은 결함 반송일 때 보내는 자료와 관련된다. 핵심 표현은 return freight(반송 운송비)이다."
           },
           {
             "type": "detail",
@@ -5671,7 +5676,7 @@
               "q": "라비가 배송 확인서에 서명할 수 없는 이유는 무엇인가?",
               "choices": [
                 "회사를 퇴사했기 때문이다.",
-                "다른 장소에 출장 가 있기 때문이다.",
+                "다른 근무 장소에 있기 때문이다.",
                 "전화를 휴대하지 않았기 때문이다.",
                 "회의에 참석 중이기 때문이다."
               ]
@@ -5685,7 +5690,7 @@
               "A manager's official seal",
               "Payment at the door",
               "A photograph of the boxes",
-              "A signature linked to the name on the order"
+              "The signature and the name of the person who placed the order"
             ],
             "answer": 3,
             "ko": {
@@ -5694,7 +5699,7 @@
                 "관리자의 공식 도장이다.",
                 "현장 결제이다.",
                 "상자 사진이다.",
-                "주문서 이름과 연결된 서명이다."
+                "수령자의 서명과 주문자의 이름이다."
               ]
             },
             "explain": "“A substitute may sign in their own name if the order holder's name is added”에서 대신 받는 직원은 자신의 이름으로 서명할 수 있지만 주문자 이름도 같이 적어야 한다. 정답은 (D)다. (A) 관리자 직인을 요구하지 않고, (B) 현장 결제를 언급하지 않으며, (C) 사진은 내부 기록을 남기는 용도다. 핵심 표현은 sign for a delivery(배송 수령에 서명하다)이다."
@@ -5862,7 +5867,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "소화물은 어느 칸에 넣었을 것인가?",
+              "q": "소화물은 어느 규격의 사물함에 넣었는가?",
               "choices": [
                 "작은 칸",
                 "중간 칸",
