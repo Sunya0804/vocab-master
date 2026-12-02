@@ -12,6 +12,7 @@
 | 30회 | 200 | 11 | 18 | 6 |
 | 31회 | 200 | 9 | 26 | 6 |
 | 32회 | 200 | 9 | 25 | 5 |
+| 33회 | 200 | 8 | 23 | 4 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -378,3 +379,38 @@
 | m-p7-32-14 3번 | critical | 정답과 해설은 2인실만 써서 5실을 계산하지만 회사는 객실 수를 최소화하며, 본문에 4인 가족실이 있다. 가족실 두 개와 1인실 하나면 세 객실로 9명을 수용한다. | 가족실 두 개와 1인실 한 개를 같은 객차에 배정할 수 있다고 답신에 명시하고 B 3개를 정답으로 바꾼다. |
 | m-p7-32-14 4번 | high | 해설은 1인당 두 개를 단체 전체에 합산하는 것을 가정한다. 왕복 양식인데 질문은 한 방향만인지도 묻지 않는다. | 편지에 단체는 짐 허용량을 합산할 수 있고 개당 $12는 편도마다 청구한다고 밝힌다. 질문을 `How much will the club pay for extra luggage on the outward journey?`로 수정한다. |
 | m-p7-32-15 4~5번 | high | 표는 우편 발송일과 같은 날 접수됐고 가스 증명서도 동봉됐다고 하나 문자는 증명서를 별도 이메일로 보냈다. 네 자리 중 빈 자리도 확인되지 않는다. 한국어는 `How much longer`를 ‘얼마나 긴가’로 옮겼다. | 표에 `Received March 3`과 `Gas certificate received later by e-mail`을 쓰고 문자에 빈 모퉁이 자리가 하나 있음을 추가한다. 질문은 ‘작년보다 얼마나 길어졌나요?’로 수정한다. |
+| 33회 Part 1 | medium | 1~6번 회색 3D 모형에서 사물 식별과 동작 방향 판단에 필요한 단서가 부족하다. | 정답을 뒷받침하는 사물과 손동작이 분명한 실사로 교체한다. |
+| m-p1-33-01 | high | 도마와 칼 모양은 보이나 허브가 거의 보이지 않는다. 대체 텍스트의 마늘, 가스레인지와 냄비 뚜껑은 사진에 없다. | C를 `A man is holding a knife over a cutting board.`(남자가 도마 위로 칼을 들고 있다)로 바꾸고 대체 텍스트에서 확인되지 않는 요소를 삭제한다. |
+| m-p1-33-02 | critical | 사진 속 사람은 탁자 뒤에 서 있다. 손이 상자 속 구두를 잡고 있지 않아 A의 ‘꺼내는 중’을 확인할 수 없다. 대체 텍스트의 착석·무릎 위 상자·양말도 사진과 다르다. | A를 `An open box is sitting on the table in front of the man.`(남자 앞 탁자 위에 열린 상자가 놓여 있다)로 변경한다. |
+| m-p1-33-03 | high | 납작한 물체에 손을 대고 있지만 봉투 입구에 카드를 밀어 넣는 동작은 보이지 않는다. 대체 텍스트의 열린 봉투 더미와 빈 의자도 없다. | D를 `A woman is standing behind a desk with an envelope on it.`(여자가 봉투가 놓인 책상 뒤에 서 있다)로 바꾸거나 봉투와 카드를 구별할 수 있는 실사를 사용한다. |
+| m-p1-33-05 | critical | 두 사람이 받침대에 이미 놓인 스피커 옆에 있으며, 정답 C의 올리기와 A의 내리기를 사진에서 구분할 수 없다. 대체 텍스트의 바닥 케이블 릴도 없다. | C를 `A speaker is mounted on a stand between two people.`(두 사람 사이에 스피커가 받침대 위에 있다)로 바꾸고 A는 `The speaker is being packed into a box.`로 교체한다. |
+| m-p1-33-06 | high | 손잡이가 선 쇼핑백과 소형 단말기는 보이나 해설과 대체 텍스트에 있는 영수증 롤은 보이지 않는다. | ‘단말기 옆에 손잡이가 달린 쇼핑백 두 개가 놓여 있다’로 고치고 영수증 롤은 사진에 보이지 않는다고 설명한다. |
+| m-p2-33-07 | high | 영문의 `retirement dinner`를 송년 만찬으로 옮겨 모임의 목적을 바꿨다. | ‘퇴임 기념 만찬 비용은 어떻게 나눌까요?’로 고친다. |
+| m-p2-33-13 | critical | A는 4시 예약 현황을 보고 결정하자는 자연스러운 응답이고 C `Yes, five sounds right`도 5시를 직접 고르는 답이다. `Yes`를 붙였다고 뒤의 응답이 무효가 되지는 않는다. | C를 `Yes, we painted the patio last week.`(네, 지난주에 테라스를 칠했어요)로 바꾸고 해설에서 5시를 고르는 보기가 없도록 한다. |
+| m-p3-33-03 3번 | high | 두 명의 남자가 등장하는데 `the man`을 특정하지 않았다. 보험사에 문의하자고 제안한 M도 자신이 하겠다고 말하지 않는다. | M의 마지막 대사를 `I'll ask the insurer whether it can cover the lobby for one night.`로 바꾸고 질문은 `What will the first man do next?`로 쓴다. |
+| m-p3-33-04 1번 | high | 여자는 강변 경로가 있는지 물었고 지도를 제공한 것은 남자다. 질문은 여자가 지도를 요청한 것으로 전제한다. | `Why does the woman ask about a riverside route?`로 고치고 B를 `To avoid the main road`(큰길을 피하기 위해)로 맞춘다. |
+| m-p3-33-08 1~2번 | high | 40명을 두 조로 나눈다고만 해 의자 8개를 더한다는 근거가 없다. 한 시간보다 짧으면 끝내지 못한다는 말 이후에도 한 조에는 50분만 배정한다. | 20명씩 두 조로 나눠 의자 4개를 추가하고, 두 조 모두 워크숍을 60분씩 진행하도록 대사를 바꾼다. |
+| m-p3-33-12 1~2번 | high | 대본과 3번 해설은 수요일 발송·목요일 도착인데 1~2번 해설만 마감을 토요일로 바꿨다. | 두 해설의 ‘토요일’을 ‘목요일’로 수정한다. |
+| m-p3-33-13 3번 | critical | 두 세션 등록 D는 B홀 소셜 미디어 좌석 예약 B를 포함한다. 둘 다 직원이 직접 하겠다는 조치다. | B를 `Move the afternoon session to Hall B.`(오후 세션을 B홀로 옮긴다)로 바꾼다. |
+| m-p4-33-04 1번 | medium | 한 화자가 근무조를 설명하지만 문항은 복수 `speakers`라고 한다. | `What is the speaker planning?`으로 수정한다. |
+| m-p4-33-05 1~3번 | high | ‘지난주에 반품한 코트’라고 시작한 뒤 이미 상자 속을 확인했다고 한다. 그 코트의 재수거와 반품 라벨을 제안하고 배송도 오늘과 내일로 바뀐다. | `I'm calling about the size problem you reported last week.`로 시작한다. `From the photo you sent, the box is marked medium but the coat is a large. We can deliver the medium tomorrow and collect the large at the same time.`로 통일한다. |
+| m-p4-33-09 1번 | critical | 원문은 7시 예약인데 한국어는 8시로 바꿨다. 영문에도 30분 대기나 $400 최소 주문액에 대한 손님의 허용 조건이 없어 창가와 별실 중 하나를 고를 근거가 부족하다. | 한국어를 7시로 고치고 대본에 `You said you can wait until 7:30 for an indoor table, but don't want a minimum spend.`(7시 반까지 기다릴 수 있지만 최소 주문액은 원치 않으시죠)를 넣는다. |
+| m-p4-33-10 2~3번 | medium | 두 문항의 답이 모두 같은 층이다. 3번 대본이 층을 직접 말해 2번의 그래픽 확인을 생략할 수 있다. | 3번을 `Which area is still being set up?`로 바꾸고 정답을 `The exhibition hall`로 고친다. |
+| m-p5-33-14 | critical | C `Although`와 B `Because`가 모두 성립한다. 내부가 다 예약돼 테라스로 안내했다는 인과관계도 자연스럽다. | B를 `Therefore`로 바꾸고 완전한 두 절 사이에서 양보를 나타내는 C를 설명한다. |
+| m-p5-33-15 | high | 한국어는 와인 목록의 길이를 레스토랑 자체와 비교한다. | ‘그 와인 목록은 이 지역 대부분의 레스토랑의 와인 목록보다 길다’로 고친다. |
+| m-p5-33-18 | medium | 한국어에 ‘훌륭했지만, 그러나’가 중복된다. | ‘메인 요리는 훌륭했지만 디저트는 실망스러웠다’로 바꾼다. |
+| m-p5-33-22 | high | ‘지역 농산물을 쓰지 않는다’와 ‘모든 재료가 섬에서 온다’의 관계를 이해하려면 섬이 지역에 속하지 않는다는 별도 정보가 필요하다. | `The chef uses ------- produce from the mainland nor imports from abroad. Every ingredient comes from the island where the restaurant is located.`로 고친다. |
+| m-p5-33-23 | high | 출시 시점이 과거라고 명시되지 않았다. 다가올 출시의 준비 현황을 설명할 때 `has tested … before the launch`도 가능하다. | `When the restaurant launched the menu last Monday, the kitchen brigade ------- it for three weeks.`로 과거 기준 시점을 명시한다. |
+| m-p6-33-01 1~4번 | high | 한국어 `{1} 등록`, `{2} 매진`은 두 정답을 드러낸다. 4번의 도보 승객 안내 B도 20분 전 도착 문장 뒤에 자연스럽게 들어갈 수 있다. | 한국어 반복 단어를 지우고 4번 직전에 `If your group will arrive by coach, follow these instructions.`라는 문장을 추가한다. |
+| m-p6-33-02 1~4번 | high | 한국어에서 마련·그러나·보내 둔 부분이 답을 노출한다. 12명에게 대안을 권하면서 여덟 자리만 확보한다. 3번 C의 리프트도 미니버스를 받아 자연스럽게 이어진다. | 반복되는 번역 단어를 빼고 자리를 12개로 바꾼다. 3번 C는 `The minibus on the old-town route leaves at 8 A.M.`으로 교체해 B가 정원 코스를 이어받게 한다. |
+| m-p6-33-03 1~3번 | high | 택배가 평일 오후 4시에 수거한다는 것만으로 금요일 오전 도착을 예측할 수 없다. 한국어 ‘만들었고’, ‘포장하겠습니다’, ‘따라서’가 빈칸 정답을 반복한다. | `The courier will collect it at 4 P.M. today, Thursday, and guarantees next-morning delivery.`로 수정하고 한국어에 정답 의미가 중복되지 않게 한다. |
+| m-p6-33-04 2~4번 | high | 한국어 `{2} 안내판`, `{4} 바꾸는`이 답을 빈칸 옆에 제공한다. 2번 해설의 ‘진열창 위’는 원문의 `beside`와 다르다. | ‘진열창 옆의 작은 {2}에는 …’, ‘수업을 수익 사업으로 {4} 것이 목표는 아니었다’로 바꾸고 해설도 ‘진열창 옆’으로 고친다. |
+| m-p7-33-05 2~3번 | high | 시식 날짜를 기한까지 잡아 둔다고 한 직후, 지나도 그대로 시식할 수 있다고 한다. 실제 기한은 날짜가 아니라 메뉴 선택 범위에 적용된다. | `We will hold the full tasting selection open until then.`(그때까지는 전체 시식 메뉴를 선택할 수 있게 해 둡니다)로 수정하고 3번의 인용과 해설을 맞춘다. |
+| m-p7-33-07 3번 | high | 가격표는 `Unit price`만 적어 플래터나 보온병당 요금인지 1인분당인지 불분명하다. 해설의 계산에서는 빵 바구니가 빠졌다. | 표를 `Price per serving`으로 밝히고 여섯 줄을 모두 합산한 `24×3.20 + 12×2.50 + 16×2.00 + 10×3.40 + 20×1.80 + 12×1.20 = $223.20`를 해설에 적는다. |
+| m-p7-33-08 1번 | high | 예약 없는 방문자를 위해 100자리를 따로 남긴다면서 온라인 예약이 마감되자 비예약 방문자를 돌려보냈다고 한다. 어느 좌석이 소진됐는지 빠졌다. | ‘도입 초기에는 현장 예약용 자리까지 소진된 날 일부 방문자가 입장하지 못했다’고 수정한다. |
+| m-p7-33-09 4번 | critical | 삽입 문장 `It`의 선행사인 `The Riverside Suite`가 바로 앞에 있고, `also`가 위치 설명을 더하는 [1]이 가장 자연스럽다. 정답 [3] 바로 앞에는 기존 하역장과 새 출입구만 나온다. | [1]로 정답을 바꾸고 삽입 문장을 `The suite is also a short walk from the Mill Lane service entrance, which should help your exhibitors.`로 수정한다. |
+| m-p7-33-10 4번 | high | 백업을 언급하는 실제 목적은 장애 중 4시까지의 예약 목록을 사용하기 위해서다. 키 B는 그 목록의 한계일 뿐이다. | `What limitation does Mr. Bristow mention about the backup?`(브리스토는 백업의 어떤 한계를 언급하는가?)로 수정한다. |
+| m-p7-33-11 2~5번 | high | 표에 유아침대가 ‘보관 물품’으로 적혔지만 본문은 들어가지 않아 옆에 뒀다고 한다. 자정마다 모든 사물함을 비운다는 규정과 최대 24시간 요금도 함께 적용하기 어렵다. | 표의 물품을 `Small backpack only. Cot did not fit.`로 수정한다. 자정 정리는 대여 기간이 만료된 물품에만 적용한다고 명시하고 5번에 만료 조건을 추가한다. |
+| m-p7-33-12 3번 | critical | 의자는 4월 20일 맡겼고 소요 시간은 약 3주라서 5월 9일에 완성됐다는 보장이 없다. 해설은 시장이 열고 손님이 돌아오는 정보만으로 수령 가능일을 확정한다. | 영문 이메일에 `The assistant confirmed that the chair will be ready for collection on Friday, May 9.`(5월 9일 금요일에 완성품을 찾을 수 있다고 확인했다)를 넣는다. |
+| m-p7-33-13 3~4번 | high | 3월 12일과 1월 18일의 차이는 평년 53일, 윤년 54일인데 연도가 없다. 채팅에서 택 상태가 중요하다고 하는 것은 재고 정리 상품은 상태와 무관하다는 규정과도 충돌한다. | 구매·접수일에 같은 평년 2025년을 적고 ‘택 상태’ 논의를 `Let's check which terms apply to the promotion shown on the receipt.`로 고친다. |
+| m-p7-33-15 3~4번 | high | 78명을 수용하는 저택 전체 패키지에 고객의 핵심 요구인 담장 정원과 천막 사용이 가능한지 없다. 천막이 없어 꽃잎 위치를 바꿔야 하는지까지 불명확하다. | 저택 전체 패키지에 `The walled garden is included, and a marquee may be added on request.`를 추가한다. 2번의 천막 보기는 `A marquee at no extra charge`로 바꾼다. |
