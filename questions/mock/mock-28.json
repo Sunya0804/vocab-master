@@ -252,7 +252,7 @@
         "difficulty": 3,
         "q": "When will the revised curriculum be ready for review?",
         "choices": [
-          "The classroom ceiling was repainted.",
+          "The course includes a field trip.",
           "That depends on the textbook committee.",
           "It's a twelve-week course."
         ],
@@ -260,7 +260,7 @@
         "ko": {
           "q": "수정된 교육 과정은 언제 검토할 수 있게 되나요?",
           "choices": [
-            "교실 천장을 다시 칠했어요.",
+            "이 과정에는 현장 견학이 포함돼요.",
             "교재 위원회에 달려 있어요.",
             "열두 주짜리 과정이에요."
           ]
@@ -269,7 +269,7 @@
           "wh-mismatch",
           "repeat-word"
         ],
-        "explain": "(B) “That depends on the textbook committee”는 교재 위원회에 따라 검토할 수 있는 날짜가 달라진다는 뜻입니다. (A)는 교실 천장 도색, (C)는 과정의 길이입니다. 어느 쪽도 검토 가능한 시점을 설명하지 않습니다. depend on은 ‘~에 달려 있다’입니다.",
+        "explain": "(B) “That depends on the textbook committee”는 교재 위원회에 따라 검토할 수 있는 날짜가 달라진다는 뜻입니다. (A)는 교육 과정에 포함된 활동, (C)는 과정 기간에 관한 말이라 검토할 수 있는 날짜를 알려 주지 않습니다. depend on은 ‘~에 달려 있다’입니다.",
         "test": 28,
         "id": "m-p2-28-03",
         "choiceOrder": [
@@ -552,7 +552,7 @@
         "difficulty": 2,
         "q": "Is the training room booked for the safety briefing?",
         "choices": [
-          "The new name badges are blue.",
+          "The training room has a whiteboard.",
           "No, it's still available.",
           "The briefing covers fire safety."
         ],
@@ -560,7 +560,7 @@
         "ko": {
           "q": "안전 교육을 위해 연수실이 예약됐나요?",
           "choices": [
-            "새 명찰은 파란색이에요.",
+            "연수실에는 화이트보드가 있어요.",
             "아니요, 아직 비어 있어요.",
             "교육에서는 화재 안전을 다뤄요."
           ]
@@ -569,7 +569,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “No, it's still available”은 연수실에 아직 예약이 없다는 뜻입니다. (A)는 새 명찰의 색, (C)는 안전 설명회의 주제라 방이 예약됐는지 말하지 않습니다. available은 ‘예약할 수 있는’입니다.",
+        "explain": "(B) “No, it's still available”은 연수실에 아직 예약이 없다는 뜻입니다. (A)는 연수실에 있는 비품, (C)는 안전 설명회의 주제라 방이 예약됐는지 말하지 않습니다. available은 ‘예약할 수 있는’입니다.",
         "test": 28,
         "id": "m-p2-28-13",
         "choiceOrder": [
@@ -832,7 +832,7 @@
         "q": "Can you take over the Tuesday evening lecture?",
         "choices": [
           "The lecture hall is full.",
-          "The newspapers are beside the front door.",
+          "It's a two-hour lecture.",
           "I'd have to check with my supervisor."
         ],
         "answer": 2,
@@ -840,7 +840,7 @@
           "q": "화요일 저녁 강의를 대신 맡아 주실 수 있나요?",
           "choices": [
             "강의실은 꽉 찼어요.",
-            "신문은 현관문 옆에 있어요.",
+            "두 시간짜리 강의예요.",
             "상사에게 확인을 받아 봐야 해요."
           ]
         },
@@ -848,7 +848,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "(C) “I'd have to check with my supervisor”는 화요일 저녁 강의를 맡기 전에 상사에게 확인해야 한다는 답입니다. (A)는 강의실이 찼다는 말로 대강 가능 여부를 밝히지 않고, (B)는 신문이 놓인 위치입니다. take over는 ‘업무를 넘겨받다’입니다.",
+        "explain": "(C) “I'd have to check with my supervisor”는 화요일 저녁 강의를 맡기 전에 상사에게 확인해야 한다는 답입니다. (A)는 강의실 정원 상태, (B)는 강의 길이입니다. take over는 ‘업무를 넘겨받다’입니다.",
         "test": 28,
         "id": "m-p2-28-22",
         "choiceOrder": [
@@ -864,7 +864,7 @@
         "choices": [
           "The edition is popular.",
           "I'll call the distributor about a replacement.",
-          "The roof was repaired last month."
+          "Yes, they arrived early."
         ],
         "answer": 1,
         "ko": {
@@ -872,14 +872,14 @@
           "choices": [
             "그 판은 인기가 많아요.",
             "유통업체에 교체를 문의해 볼게요.",
-            "지난달에 지붕을 수리했어요."
+            "네, 일찍 도착했어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “I'll call the distributor about a replacement”라 잘못 온 판본의 교체를 유통사에 요청합니다. (A)는 인기 평가이고, (C)는 지붕 수리에 관한 말로 교재 판본과 관계없습니다. replacement는 ‘교체품’입니다.",
+        "explain": "(B) “I'll call the distributor about a replacement”라 잘못 온 판본의 교체를 유통사에 요청합니다. (A)는 인기 평가이고, (C)는 배송이 빨랐다는 정보라 판본 오류에 대응하지 않습니다. replacement는 ‘교체품’입니다.",
         "test": 28,
         "id": "m-p2-28-23",
         "choiceOrder": [
@@ -895,7 +895,7 @@
         "choices": [
           "I'll add it to the budget request.",
           "The lab is on level one.",
-          "The side entrance has a green door."
+          "Yes, it's quite cold."
         ],
         "answer": 0,
         "ko": {
@@ -903,14 +903,14 @@
           "choices": [
             "예산 요청서에 넣을게요.",
             "연구실은 1층에 있어요.",
-            "옆 출입구의 문은 초록색이에요."
+            "네, 꽤 추워요."
           ]
         },
         "trap": [
           "related-word",
           "repeat-word"
         ],
-        "explain": "(A) “I'll add it to the budget request”는 실험실의 새 냉동고를 예산 요청에 넣겠다는 말입니다. (B)는 실험실 층수이고, (C)는 옆 출입구의 문 색을 말해 냉동고 교체 필요성에 답하지 않습니다. budget request는 ‘예산 요청서’입니다.",
+        "explain": "(A) “I'll add it to the budget request”는 실험실의 새 냉동고를 예산 요청에 넣겠다는 말입니다. (B)는 실험실 층수이고, (C)는 추운 상태에 대한 말입니다. budget request는 ‘예산 요청서’입니다.",
         "test": 28,
         "id": "m-p2-28-24",
         "choiceOrder": [
