@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "restaurant",
+    "alt": "남자 한 명이 조리대 위 접시 위로 조리 도구를 들고 있다. 접시 오른쪽에는 나무 그릇이 놓여 있다.",
+    "choices": [
+      "Both cooks are washing pots at the sink.",
+      "A cook is holding a utensil above a plate.",
+      "A cook is putting on an apron.",
+      "A pan is being placed in the oven."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "두 요리사가 모두 싱크대에서 냄비를 씻고 있다.",
+        "요리사가 접시 위에 조리 도구를 들고 있다.",
+        "요리사 한 명이 앞치마를 입는 중이다.",
+        "팬이 오븐에 넣어지고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "wearing",
+      "being"
+    ],
+    "explain": "(B) ‘holding a utensil above a plate’는 접시 위에 조리 도구를 들고 있다는 뜻이다. (A)와 달리 조리사는 한 명이며 접시 위에 도구를 들고 있다. (C)의 앞치마를 입는 모습이나 (D)의 오븐에 팬을 넣는 동작은 없다.",
+    "id": "m-p1-63-01",
+    "test": 63,
+    "image": "images/mock/m1-63-1-v2.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "restaurant",
+    "alt": "여자가 탁자에 놓인 메모지 위에 펜을 대고 서 있다. 종이 왼쪽에는 작은 직사각형 장치가 있다.",
+    "choices": [
+      "She's clearing plates from a table.",
+      "She's seating a customer at a table.",
+      "She's writing on a notepad.",
+      "She's carrying a tray of drinks."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "그녀는 테이블에서 접시를 치우고 있다.",
+        "그녀는 손님을 테이블에 안내하고 있다.",
+        "여자가 메모지에 글을 쓰고 있다.",
+        "그녀는 음료가 담긴 쟁반을 나르고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "absent"
+    ],
+    "explain": "(C) ‘writing on a notepad’는 메모지에 쓰고 있다는 뜻으로, 여자는 탁자 위 종이에 펜을 대고 있다. 탁자에는 (A)의 접시가 없고, (B)처럼 자리를 안내받는 손님도 없으며, (D)의 음료 쟁반은 들고 있지 않다.",
+    "id": "m-p1-63-02",
+    "test": 63,
+    "image": "images/mock/m1-63-2-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "restaurant",
+    "alt": "여자가 타르트 껍질이 놓인 쟁반 위에서 짤주머니를 들고 있다. 짤주머니 끝이 타르트 하나를 향하고 있다.",
+    "choices": [
+      "She's placing the tray in the oven.",
+      "She's putting on oven mitts.",
+      "The tarts are being dusted with sugar.",
+      "She's piping cream onto tart shells."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "그녀는 쟁반을 오븐에 넣고 있다.",
+        "그녀는 오븐 장갑을 끼는 중이다.",
+        "타르트에 설탕이 뿌려지고 있다.",
+        "그녀는 타르트 껍질 위에 크림을 짜고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "wearing",
+      "being"
+    ],
+    "explain": "(D) ‘piping cream onto tart shells’는 타르트 껍질에 짤주머니로 크림을 짜는 동작이다. 주머니 끝이 타르트를 향하고 옆에는 크림이 올라간 타르트가 있다. (A)의 쟁반은 조리대 위, (B)의 손은 맨손이며 (C)처럼 위에서 설탕을 뿌리는 모습은 없다.",
+    "id": "m-p1-63-03",
+    "test": 63,
+    "image": "images/mock/m1-63-3-v3.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "object",
+    "place": "restaurant",
+    "alt": "탁자 위 쟁반에 손잡이 달린 컵 다섯 개가 입구를 위로 향한 채 한 줄로 놓여 있다.",
+    "choices": [
+      "Five cups are lined up on a tray.",
+      "A cook is drying the dishes with a towel.",
+      "The sink is full of soapy water.",
+      "The plates are being put into a cupboard."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "쟁반에 컵 다섯 개가 나란히 놓여 있다.",
+        "요리사가 수건으로 접시를 닦고 있다.",
+        "싱크대가 비눗물로 가득 차 있다.",
+        "접시들이 찬장에 정리되고 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "position",
+      "being"
+    ],
+    "explain": "(A) ‘lined up on a tray’는 쟁반 위에 나란히 놓여 있다는 뜻으로, 컵 다섯 개가 한 줄을 이룬다. (B)처럼 그릇을 닦거나 (D)처럼 접시를 넣는 사람이 없고, (C)의 물이 담긴 싱크대도 보이지 않는다.",
+    "id": "m-p1-63-04",
+    "test": 63,
+    "image": "images/mock/m1-63-4-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "restaurant",
+    "alt": "여자 한 명이 컵 세 개가 담긴 쟁반을 두 손으로 들고 서 있다. 오른쪽에 빈 의자가 있다.",
+    "choices": [
+      "Both servers are wiping the tables.",
+      "The umbrellas are being folded.",
+      "One server is carrying a tray of cups.",
+      "The servers are putting on their aprons."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "두 서버가 모두 테이블을 닦고 있다.",
+        "파라솔들이 접히고 있다.",
+        "서버 한 명이 컵이 담긴 쟁반을 나르고 있다.",
+        "서버들이 앞치마를 입는 중이다."
+      ]
+    },
+    "trap": [
+      "action",
+      "being",
+      "wearing"
+    ],
+    "explain": "(C) ‘carrying a tray of cups’는 컵이 든 쟁반을 들고 있다는 뜻이다. 여자는 컵 세 개를 올린 쟁반을 두 손으로 들고 있다. (A)와 (D)는 직원이 여럿인 상황을 말하지만 사진에는 한 사람만 있으며, (B)처럼 접는 파라솔은 없다.",
+    "id": "m-p1-63-05",
+    "test": 63,
+    "image": "images/mock/m1-63-5-v2.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "street",
+    "alt": "격자무늬 타일 벽 앞 카운터 위에 라벨이 붙은 병 다섯 개가 한 줄로 놓여 있다.",
+    "choices": [
+      "A customer is ordering at the window.",
+      "Condiment bottles are lined up on the counter.",
+      "The bottles are stacked on top of one another.",
+      "The truck is being driven away from the curb."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "손님이 창구에서 주문하고 있다.",
+        "양념병들이 카운터에 나란히 놓여 있다.",
+        "병들이 서로 위아래로 쌓여 있다.",
+        "트럭이 커브에서 떠나고 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "position",
+      "being"
+    ],
+    "explain": "(B) ‘condiment bottles’는 양념을 담는 병이다. 라벨이 붙은 다섯 병이 같은 조리대 위에 나란히 서 있으므로 포개 놓였다는 (C)는 틀리다. (A)의 주문하는 손님은 없고 (D)처럼 트럭이 떠나는 모습도 없다.",
+    "id": "m-p1-63-06",
+    "test": 63,
+    "image": "images/mock/m1-63-6-v2.webp"
+  }
+]
