@@ -608,7 +608,7 @@
         "choices": [
           "The venue is downtown.",
           "I'll e-mail a PDF this afternoon.",
-          "Yes, the map is accurate."
+          "The map legend is printed in red."
         ],
         "answer": 1,
         "ko": {
@@ -616,14 +616,14 @@
           "choices": [
             "행사장은 시내에 있어요.",
             "오후에 PDF로 이메일 보내 드릴게요.",
-            "네, 지도는 정확해요."
+            "지도 범례는 빨간색으로 인쇄돼 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "“I'll e-mail a PDF this afternoon”(오늘 오후 PDF를 이메일로 보내 드릴게요)라는 (B)가 지도 발송을 약속한다. (A) 도심이라는 위치 설명과 (C) 지도가 정확하다는 보증만으로는 요청한 파일을 받지 못한다. a map of the venue는 행사장 배치도다.",
+        "explain": "(B) “I'll e-mail a PDF this afternoon.”는 오늘 오후에 행사장 지도를 PDF로 이메일에 첨부해 보내겠다는 답이다. (A)는 행사장 위치를 말한다. (C)는 범례가 인쇄된 색을 말한다. venue는 ‘행사장’이다.",
         "test": 65,
         "id": "m-p2-65-17"
       },
@@ -814,7 +814,7 @@
         "difficulty": 2,
         "q": "Should we keep the stage outside or move it in?",
         "choices": [
-          "Yes, the weather is fine.",
+          "The stage curtains are dark blue.",
           "The stage crew arrives at seven.",
           "Let's move it in; rain is coming."
         ],
@@ -822,7 +822,7 @@
         "ko": {
           "q": "무대를 야외에 둘까요, 실내로 옮길까요?",
           "choices": [
-            "네, 날씨가 좋아요.",
+            "무대 커튼은 짙은 파란색이에요.",
             "무대 팀은 일곱 시에 와요.",
             "실내로 옮겨요, 비가 온대요."
           ]
@@ -831,7 +831,7 @@
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "“Let's move it in; rain is coming”(비가 올 테니 안으로 옮겨요)이라는 (C)가 장소 하나와 이유를 골랐다. (A) 날씨가 좋다는 맞장구만으로는 장소를 결정하지 않고, (B) 무대팀의 7시 도착은 선택과 별개다. move it in은 여기서 무대를 실내로 옮기다라는 뜻이다.",
+        "explain": "(C) “Let's move it in; rain is coming.”는 비가 올 것이므로 무대를 실내로 옮기자는 답이다. (A)는 무대 커튼의 색이다. (B)는 무대 작업팀 도착 시각이다. move it in은 여기서 ‘실내로 옮기다’이다.",
         "test": 65,
         "id": "m-p2-65-25"
       }
