@@ -28,7 +28,7 @@
           "association",
           "action"
         ],
-        "explain": "남자가 서서 가방을 머리 위 선반에 올리고 있다. 좌석은 비어 있고 컵은 테이블에 놓여 있으며 얼굴은 선반을 향한다.",
+        "explain": "남자가 서서 가방을 머리 위 선반에 올리고 있다. 좌석은 비어 있고 컵은 테이블에 놓여 있으며 얼굴은 선반을 향한다. overhead rack은 ‘좌석 위 짐 선반’이다.",
         "id": "m-p1-20-01",
         "test": 20,
         "image": "images/mock/m1-20-1.webp"
@@ -37,7 +37,7 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "outdoor-work",
-        "alt": "상점 앞 보도에서 남자 한 명이 긴 막대 끝에 달린 고무 밀대로 큰 유리 진열창을 위에서 아래로 닦고 있다. 발치에 물이 담긴 양동이 하나가 바로 서 있다. 진열창 안은 비어 있고, 근처에 사다리는 없다. 보도 가장자리에 자전거 한 대가 세워져 있다.",
+        "alt": "상점 앞 보도에서 남자 한 명이 긴 막대 끝에 달린 고무 밀대로 큰 유리 진열창을 닦고 있다. 발치에 파란 양동이 하나가 바로 서 있다. 진열창 안은 비어 있고, 근처에 사다리는 없다. 보도 가장자리에 자전거 한 대가 세워져 있다.",
         "choices": [
           "He's cleaning a window with a long tool.",
           "He's emptying a bucket onto the sidewalk.",
@@ -58,7 +58,7 @@
           "absent",
           "association"
         ],
-        "explain": "남자가 긴 막대에 달린 밀대로 유리창을 닦고 있다. 양동이는 바로 서 있고 사다리는 없으며 진열창 안은 비어 있다.",
+        "explain": "남자가 긴 막대에 달린 밀대로 유리창을 닦고 있다. 양동이는 바로 서 있고 사다리는 없으며 진열창 안은 비어 있다. display window는 ‘가게 앞 진열창’이다.",
         "id": "m-p1-20-02",
         "test": 20,
         "image": "images/mock/m1-20-2.webp"
@@ -127,7 +127,7 @@
         "difficulty": 2,
         "photoType": "object",
         "place": "street",
-        "alt": "보도 카페 앞에 둥근 야외 테이블 세 개가 있고, 각 테이블 가운데 파라솔이 모두 접혀 끈으로 묶여 있다. 의자들은 테이블 주위 바닥에 놓여 있고 테이블 위에는 아무것도 없다. 카페 유리문은 닫혀 있고 문 옆에 화분 두 개가 있다. 사람은 없다.",
+        "alt": "보도 카페 앞에 둥근 야외 테이블 세 개가 있고, 각 테이블 가운데 파라솔이 모두 접혀 끈으로 묶여 있다. 의자들은 테이블 주위 바닥에 놓여 있고 테이블 위에 식기나 음식은 보이지 않는다. 카페 유리문은 닫혀 있고 문 옆에 화분 두 개가 있다. 사람은 없다.",
         "choices": [
           "Some umbrellas have been opened over the tables.",
           "The umbrellas have been folded up.",
@@ -148,7 +148,7 @@
           "position",
           "absent"
         ],
-        "explain": "파라솔이 모두 접혀 묶여 있다. 의자는 바닥에 놓여 있고 사람은 없다.",
+        "explain": "파라솔이 모두 접혀 묶여 있다. 의자는 바닥에 놓여 있고 사람은 없다. fold up은 여기서 ‘접어 두다’이다.",
         "id": "m-p1-20-05",
         "test": 20,
         "image": "images/mock/m1-20-5.webp"
@@ -178,7 +178,7 @@
           "position",
           "position"
         ],
-        "explain": "펜던트 조명들이 높이를 달리해 매달려 있다. 설치하는 사람은 없고 조명은 모두 켜져 있으며 상자는 비어 있다.",
+        "explain": "펜던트 조명들이 높이를 달리해 매달려 있다. 설치하는 사람은 없고 조명은 모두 켜져 있으며 상자는 비어 있다. at varying heights는 ‘서로 다른 높이에서’라는 뜻이다.",
         "id": "m-p1-20-06",
         "test": 20,
         "image": "images/mock/m1-20-6.webp"
@@ -207,7 +207,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "“Yesterday afternoon”은 어제 오후라는 뜻이다. 복사기가 언제 도착했는지 답한 (B)다. (A)는 양면 인쇄 기능을 설명하고, (C)는 사람에게 아홉 시까지 오라는 부탁이다.",
+        "explain": "“Yesterday afternoon”은 어제 오후라는 뜻이다. 복사기가 언제 도착했는지 답한 (B)다. (A)는 양면 인쇄 기능을 설명하고, (C)는 사람에게 아홉 시까지 오라는 부탁이다. double-sided copies는 ‘양면 복사본’이다.",
         "test": 20,
         "id": "m-p2-20-01"
       },
@@ -571,7 +571,7 @@
           "repeat-word",
           "wrong-subject"
         ],
-        "explain": "“It depends on the weather this week”는 이번 주 날씨에 따라 완료가 달라진다는 뜻이라 (A)다. (B)는 주차 구획의 번호이고, (C)는 5년 전 포장 이력이라 현재 공사의 종료일이 아니다.",
+        "explain": "“It depends on the weather this week”는 이번 주 날씨에 따라 완료가 달라진다는 뜻이라 (A)다. (B)는 주차 구획의 번호이고, (C)는 5년 전 포장 이력이라 현재 공사의 종료일이 아니다. depend on은 ‘~에 달려 있다’이다.",
         "test": 20,
         "id": "m-p2-20-15"
       },
@@ -638,7 +638,7 @@
         ],
         "answer": 2,
         "ko": {
-          "q": "컨벤션 센터까지 가장 빠른 길이 뭐예요?",
+          "q": "컨벤션 센터까지 가장 빨리 가려면 어떻게 가요?",
           "choices": [
             "편리한 위치예요.",
             "그는 빨리 배워요.",
@@ -649,7 +649,7 @@
           "similar-sound",
           "repeat-word"
         ],
-        "explain": "“The subway, since traffic's heavy now”는 도로가 막혀 지하철이 빠르다는 뜻이다. 이동 방법을 고른 (C)다. (A)는 위치가 편리하다고만 하고, (B)의 fast는 학습 속도를 꾸민다.",
+        "explain": "“The subway, since traffic's heavy now”는 도로가 막혀 지하철이 빠르다는 뜻이다. 이동 방법을 고른 (C)다. (A)는 위치가 편리하다고만 하고, (B)의 fast는 학습 속도를 꾸민다. traffic is heavy는 ‘차가 많이 막힌다’라는 뜻이다.",
         "test": 20,
         "id": "m-p2-20-18"
       },
@@ -779,7 +779,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "“So the new website is working”은 새 사이트가 효과를 보고 있다는 뜻이다. 온라인 주문 증가를 해석한 (C)다. (A)의 order는 비품 주문 지시이고, (B)의 rise는 해가 뜨는 시각이다.",
+        "explain": "“So the new website is working”은 새 사이트가 효과를 보고 있다는 뜻이다. 온라인 주문 증가를 해석한 (C)다. (A)의 order는 비품 주문 지시이고, (B)의 rise는 해가 뜨는 시각이다. a rise in orders는 ‘주문 증가’이다.",
         "test": 20,
         "id": "m-p2-20-23"
       },
@@ -831,7 +831,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "“Just around the corner”는 바로 모퉁이만 돌면 된다는 뜻이다. 정류장 위치를 알려 주는 (C)다. (A)는 버스 운행이 늦다는 소식이고, (B)의 stop은 신호 앞에서 멈추라는 동사다.",
+        "explain": "“Just around the corner”는 바로 모퉁이만 돌면 된다는 뜻이다. 정류장 위치를 알려 주는 (C)다. (A)는 버스 운행이 늦다는 소식이고, (B)의 stop은 신호 앞에서 멈추라는 동사다. around the corner는 여기서 ‘모퉁이를 돌면 바로’이다.",
         "test": 20,
         "id": "m-p2-20-25"
       }
@@ -1457,7 +1457,7 @@
                 "감사인들의 출장 준비에 더 많은 수고가 든다."
               ]
             },
-            "explain": "“many of the photos are blurry”는 앱으로 올린 영수증 사진 중 흐린 것이 많다는 뜻이다. 인쇄 영수증 분류는 쉽지만 앱 자료를 다시 받아야 하는 (A)다. (B) 종이는 이미 월별 정리했고, (C) 찾기 어렵다고 하지 않았다. (D) 감사인의 이동 계획과 다르다."
+            "explain": "“many of the photos are blurry”는 앱으로 올린 영수증 사진 중 흐린 것이 많다는 뜻이다. 인쇄 영수증 분류는 쉽지만 앱 자료를 다시 받아야 하는 (A)다. (B) 종이는 이미 월별 정리했고, (C) 찾기 어렵다고 하지 않았다. (D) 감사인의 이동 계획과 다르다. file by month는 ‘월별로 분류해 보관하다’이다."
           },
           {
             "type": "reason",
@@ -1478,7 +1478,7 @@
                 "지출 한도를 넘었다."
               ]
             },
-            "explain": "“The auditors will want readable copies”는 감사인이 내용을 읽을 수 있는 사본을 요구한다는 뜻이다. 사진 선명도가 문제인 (A)다. (B) 다른 달에 들어간 게 아니며, (C) 삭제되지 않았다. (D) 지출 한도 초과도 아니다."
+            "explain": "“The auditors will want readable copies”는 감사인이 내용을 읽을 수 있는 사본을 요구한다는 뜻이다. 사진 선명도가 문제인 (A)다. (B) 다른 달에 들어간 게 아니며, (C) 삭제되지 않았다. (D) 지출 한도 초과도 아니다. blurry는 ‘흐릿한’이다."
           },
           {
             "type": "suggest",
@@ -1917,7 +1917,7 @@
                 "관리자들이 한정된 광고 예산을 두고 경쟁할 것이다."
               ]
             },
-            "explain": "“the empty shop two blocks away”는 두 블록밖에 떨어지지 않은 빈 점포라는 뜻이다. 인근 점포가 기존 고객을 가져갈 수 있다는 (C)다. (A) 공급 조건이나 (B) 인력 확보 경쟁이 아니고, (D) 광고 예산 배분도 아니다."
+            "explain": "“the empty shop two blocks away”는 두 블록밖에 떨어지지 않은 빈 점포라는 뜻이다. 인근 점포가 기존 고객을 가져갈 수 있다는 (C)다. (A) 공급 조건이나 (B) 인력 확보 경쟁이 아니고, (D) 광고 예산 배분도 아니다. compete with ourselves는 여기서 ‘같은 회사의 매장끼리 경쟁하다’이다."
           },
           {
             "type": "next",
@@ -2220,7 +2220,7 @@
                 "건물주에게 보증금을 낸다"
               ]
             },
-            "explain": "“I'll scan everything before it goes”는 보내기 전에 문서를 전부 스캔한다는 뜻으로 (A)다. (B) 변호사는 이미 두 문서를 요청했다. (C) 임대 계약에는 서명했고, (D) 집주인에게 새 보증금을 주지 않는다."
+            "explain": "“I'll scan everything before it goes”는 보내기 전에 문서를 전부 스캔한다는 뜻으로 (A)다. (B) 변호사는 이미 두 문서를 요청했다. (C) 임대 계약에는 서명했고, (D) 집주인에게 새 보증금을 주지 않는다. scan은 ‘스캔하여 전자 사본으로 만들다’이다."
           }
         ]
       },
@@ -2356,7 +2356,7 @@
                 "도시락이 배달된다."
               ]
             },
-            "explain": "“a buffet this time instead of boxed lunches”는 도시락 대신 뷔페를 낸다는 뜻이라 (C)다. (A) 식사는 구내식당에 남고, (B) 시간을 줄인다는 말은 없다. (D) 도시락 배달은 이번에는 안 한다."
+            "explain": "“a buffet this time instead of boxed lunches”는 도시락 대신 뷔페를 낸다는 뜻이라 (C)다. (A) 식사는 구내식당에 남고, (B) 시간을 줄인다는 말은 없다. (D) 도시락 배달은 이번에는 안 한다. boxed lunch는 ‘포장 도시락’이다."
           }
         ]
       }
@@ -2634,7 +2634,7 @@
                 "무료 빵"
               ]
             },
-            "explain": "“free samples of a new aged cheddar”는 새 숙성 체더를 무료 시식한다는 뜻이라 (A)다. (B) 할인하는 것은 목장 상품이고, (C) 요리를 시연하지 않는다. (D) 빵은 제과 코너에서 갓 나왔다."
+            "explain": "“free samples of a new aged cheddar”는 새 숙성 체더를 무료 시식한다는 뜻이라 (A)다. (B) 할인하는 것은 목장 상품이고, (C) 요리를 시연하지 않는다. (D) 빵은 제과 코너에서 갓 나왔다. free sample은 여기서 ‘무료 시식품’이다."
           },
           {
             "type": "detail",
@@ -2676,7 +2676,7 @@
                 "대량 배송이 온다."
               ]
             },
-            "explain": "“for staff training”은 직원 교육을 위해서라는 뜻이다. 한 시간 일찍 닫는 이유인 (A)다. (B) 재고를 세거나 (C) 주차장을 수리하는 일정은 아니며, (D) 대량 납품을 받으려는 것도 아니다."
+            "explain": "“for staff training”은 직원 교육을 위해서라는 뜻이다. 한 시간 일찍 닫는 이유인 (A)다. (B) 재고를 세거나 (C) 주차장을 수리하는 일정은 아니며, (D) 대량 납품을 받으려는 것도 아니다. close an hour early는 ‘한 시간 일찍 문을 닫다’이다."
           }
         ]
       },
@@ -2867,7 +2867,7 @@
                 "메인 스트리트로 옮긴다"
               ]
             },
-            "explain": "“Businesses must pay the rest”는 시가 내지 않는 나머지를 가게가 부담한다는 뜻이라 (C)다. (A) 지역 인력 채용이나 (B) 주말 개점 조건은 없다. (D) 메인가는 우선 지원이지 이전 요건이 아니다."
+            "explain": "“Businesses must pay the rest”는 시가 내지 않는 나머지를 가게가 부담한다는 뜻이라 (C)다. (A) 지역 인력 채용이나 (B) 주말 개점 조건은 없다. (D) 메인가는 우선 지원이지 이전 요건이 아니다. cover the cost는 ‘비용을 부담하다’이다."
           },
           {
             "type": "detail",
@@ -2989,7 +2989,7 @@
                 "새 전화 시스템을 설치한다"
               ]
             },
-            "explain": "“test it with a small group of customers next month”는 다음 달 소수 고객을 대상으로 시험한다는 뜻이다. 새 회신 서비스를 시범 운영할 (A)다. (B) 인력 추가나 (C) 전수 설문은 아니고, (D) 제공사가 기능을 설정할 수 있다."
+            "explain": "“test it with a small group of customers next month”는 다음 달 소수 고객을 대상으로 시험한다는 뜻이다. 새 회신 서비스를 시범 운영할 (A)다. (B) 인력 추가나 (C) 전수 설문은 아니고, (D) 제공사가 기능을 설정할 수 있다. callback option은 ‘나중에 다시 전화해 주는 기능’이다."
           }
         ]
       },
@@ -3083,7 +3083,7 @@
           },
           {
             "type": "intention",
-            "q": "Why does the speaker say, \"That may put the increase in perspective\"?",
+            "q": "What is the speaker referring to when he says, \"That may put the increase in perspective\"?",
             "choices": [
               "Comparable buildings have cut their rents this year.",
               "A longer lease would avoid future rent increases.",
@@ -3092,7 +3092,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "화자는 왜 \"That may put the increase in perspective\"라고 말하는가?",
+              "q": "화자가 \"That may put the increase in perspective\"라고 말할 때 That은 무엇을 가리키는가?",
               "choices": [
                 "비슷한 건물들이 올해 임대료를 내렸다.",
                 "더 긴 임대 계약을 하면 앞으로 임대료가 오르지 않는다.",
@@ -3100,7 +3100,7 @@
                 "같은 층의 다른 입주사들이 이미 임대를 갱신했다."
               ]
             },
-            "explain": "“Other tenants on your floor have already renewed their leases”는 같은 층의 입주사가 이미 계약을 갱신했다는 뜻이다. 인상을 판단할 근거인 (D)다. (A) 비교 건물이 값을 내렸다는 말은 없고, (B) 미래 동결을 보장하지 않는다. (C) 현 임대료는 인상 전이다."
+            "explain": "“Other tenants on your floor have already renewed their leases”는 같은 층의 입주사가 이미 계약을 갱신했다는 뜻이다. That은 이 계약 갱신 사례인 (D)를 가리킨다. (A) 비교 건물이 값을 내렸다는 말은 없고, (B) 미래 동결을 보장하지 않는다. (C) 현 임대료는 인상 전이다. put an increase in perspective는 ‘다른 사례에 비춰 인상 폭을 판단할 수 있게 하다’이다."
           }
         ]
       },
@@ -3295,7 +3295,7 @@
                 "공장을 연다."
               ]
             },
-            "explain": "“Our online orders have grown so quickly”는 온라인 주문이 매우 빨리 늘었다는 뜻이다. 보관할 곳이 모자라는 (C)다. (A) 임대 만료 때문이 아니고, (B) 고속도로는 탐색 조건이다. (D) 새 공장이 아니라 창고를 찾는다."
+            "explain": "“Our online orders have grown so quickly”는 온라인 주문이 매우 빨리 늘었다는 뜻이다. 보관할 곳이 모자라는 (C)다. (A) 임대 만료 때문이 아니고, (B) 고속도로는 탐색 조건이다. (D) 새 공장이 아니라 창고를 찾는다. run out of storage room은 ‘보관할 공간이 부족해지다’이다."
           },
           {
             "type": "graphic",
@@ -3430,7 +3430,7 @@
                 "화요일"
               ]
             },
-            "explain": "“on the day we normally serve our pasta dish”는 파스타가 나오는 날을 말한다. 표의 채소 라자냐는 (D) 화요일이다. (A) 월요일은 닭고기, (B) 수요일은 생선 타코, (C) 금요일은 버섯 피자다."
+            "explain": "“on the day we normally serve our pasta dish”는 파스타가 나오는 날을 말한다. 표의 채소 라자냐는 (D) 화요일이다. (A) 월요일은 닭고기, (B) 수요일은 생선 타코, (C) 금요일은 버섯 피자다. special은 여기서 ‘그날의 특선 메뉴’이다."
           },
           {
             "type": "detail",
@@ -3508,7 +3508,7 @@
         ],
         "answer": 1,
         "ko": "매장 관리자는 금요일에 가게가 일찍 문을 닫는다고 공지했다.",
-        "explain": "“that the shop would close early on Friday”는 금요일에 일찍 닫는다는 발표 내용이다. make an 뒤에는 발표 자체인 (B) announcement가 온다. (A)는 발표하는 동사, (C)는 과거형·분사다. (D)는 발표하는 사람이다."
+        "explain": "“that the shop would close early on Friday”는 금요일에 일찍 닫는다는 발표 내용이다. make an 뒤에는 발표 자체인 (B) announcement가 온다. (A)는 발표하는 동사, (C)는 과거형·분사다. (D)는 발표하는 사람이다. make an announcement는 ‘공지를 하다’이다."
       },
       {
         "id": "m-p5-20-03",
@@ -3588,7 +3588,7 @@
         ],
         "answer": 3,
         "ko": "지역 에너지 공급 회사는 노후 가스관을 10년 안에 모두 교체하는 계획을 발표했다.",
-        "explain": "“a plan to replace all aging gas pipelines”는 노후 배관을 교체할 계획이라는 뜻이다. 이를 처음 공개한 (D) unveiled가 맞다. (A)는 얽힌 것을 풀거나 해체, (B)는 짐을 내림, (C)는 감긴 것을 푸는 행동을 가리킨다."
+        "explain": "“a plan to replace all aging gas pipelines”는 노후 배관을 교체할 계획이라는 뜻이다. 이를 처음 공개한 (D) unveiled가 맞다. (A)는 얽힌 것을 풀거나 해체, (B)는 짐을 내림, (C)는 감긴 것을 푸는 행동을 가리킨다. unveil a plan은 ‘계획을 처음 공개하다’이다."
       },
       {
         "id": "m-p5-20-08",
@@ -3700,7 +3700,7 @@
         ],
         "answer": 0,
         "ko": "그 농업 협동조합은 원두를 로스터에게 직접 판매해 더 높은 가격을 받을 수 있었다.",
-        "explain": "“by selling directly to roasters”는 원두 볶는 업체에 직거래했다는 뜻이다. 더 높은 가격을 받을 수 있다는 (A) command가 맞다. (B)는 칭찬, (C)는 논평, (D)는 시작이라는 뜻이다."
+        "explain": "“by selling directly to roasters”는 원두 볶는 업체에 직거래했다는 뜻이다. 더 높은 가격을 받을 수 있다는 (A) command가 맞다. (B)는 칭찬, (C)는 논평, (D)는 시작이라는 뜻이다. command higher prices는 ‘더 높은 가격을 받을 수 있다’이다."
       },
       {
         "id": "m-p5-20-15",
@@ -3732,7 +3732,7 @@
         ],
         "answer": 2,
         "ko": "오늘 결제가 처리되기만 하면 주문품은 내일 발송될 것이다.",
-        "explain": "“the payment clears today”는 오늘 결제가 처리된다는 뜻이다. 그러기만 하면 내일 보낸다는 (C) as long as가 맞다. (A)는 추가, (B)는 범위나 한계이고, (D)는 즉시의 의미를 만들려면 as가 하나 더 필요하다."
+        "explain": "“the payment clears today”는 오늘 결제가 처리된다는 뜻이다. 그러기만 하면 내일 보낸다는 (C) as long as가 맞다. (A)는 추가, (B)는 범위나 한계이고, (D)는 즉시의 의미를 만들려면 as가 하나 더 필요하다. as long as는 여기서 ‘~하기만 하면’이다."
       },
       {
         "id": "m-p5-20-17",
@@ -4018,7 +4018,7 @@
                 "반면에"
               ]
             },
-            "explain": "“those too damaged to repair will be taken apart”는 수리 못 하는 의자는 분해한다는 뜻이다. 양호품 재판매와 대비되는 (D) By contrast다. (A) 재판매의 예가 아니고, (B) 재판매가 분해를 일으키지 않는다. (C) 같은 말의 반복도 아니다.",
+            "explain": "“those too damaged to repair will be taken apart”는 수리 못 하는 의자는 분해한다는 뜻이다. 양호품 재판매와 대비되는 (D) By contrast다. (A) 재판매의 예가 아니고, (B) 재판매가 분해를 일으키지 않는다. (C) 같은 말의 반복도 아니다. take apart는 ‘분해하다’이다.",
             "blank": 2,
             "answer": 3
           },
@@ -4038,7 +4038,7 @@
                 "공개하다"
               ]
             },
-            "explain": "“especially popular with start-up companies”는 새로 시작한 회사들이 주로 좋아하리라는 뜻이다. 초기에 지출을 제한하는 (B) limit가 맞다. (A) 부풀리거나 (C) 축하하는 말이 아니고, (D) 금액을 공개하는 일도 아니다.",
+            "explain": "“especially popular with start-up companies”는 새로 시작한 회사들이 주로 좋아하리라는 뜻이다. 초기에 지출을 제한하는 (B) limit가 맞다. (A) 부풀리거나 (C) 축하하는 말이 아니고, (D) 금액을 공개하는 일도 아니다. limit spending은 ‘지출을 제한하다’이다.",
             "blank": 3,
             "answer": 1
           },
@@ -4058,7 +4058,7 @@
                 "그러나 이런 회사들은 재생 의자를 살 자격이 없다."
               ]
             },
-            "explain": "“60 percent of the current price of an identical new chair”는 같은 새 의자의 60% 가격이라는 뜻이다. 비용을 아끼는 업체에 40% 저렴한 (A)가 자연스럽다. (B) 정가 선호나 (C) 동일가 인상은 반대며, (D) 구매 자격을 제한하지 않는다.",
+            "explain": "“60 percent of the current price of an identical new chair”는 같은 새 의자의 60% 가격이라는 뜻이다. 비용을 아끼는 업체에 40% 저렴한 (A)가 자연스럽다. (B) 정가 선호나 (C) 동일가 인상은 반대며, (D) 구매 자격을 제한하지 않는다. identical은 ‘똑같은’이다.",
             "blank": 4,
             "answer": 0
           }
@@ -4218,7 +4218,7 @@
                 "조정하는"
               ]
             },
-            "explain": "“some ask us to skip that period entirely”는 휴무 기간에 청소를 생략해 달라는 뜻이다. 일정에 맞게 조정한다는 (D) adjusting이다. (A) 금지하는 조치, (B) 빌리거나 (C) 규칙을 그대로 적용하는 일이 아니다.",
+            "explain": "“some ask us to skip that period entirely”는 휴무 기간에 청소를 생략해 달라는 뜻이다. 일정에 맞게 조정한다는 (D) adjusting이다. (A) 금지하는 조치, (B) 빌리거나 (C) 규칙을 그대로 적용하는 일이 아니다. skip that period는 ‘그 기간에는 작업을 건너뛰다’이다.",
             "blank": 1,
             "answer": 3
           },
@@ -4238,7 +4238,7 @@
                 "닫혀 있어 왔다"
               ]
             },
-            "explain": "“we will not clean during those days”는 그 기간에 청소하지 않는다는 뜻이다. 이번 휴일에 사무실이 닫히는 (A)가 맞다. (B) 계속 문을 연 것은 작년, (C)는 과거 상태다. (D) 이미 닫혀 온 기간이 아니라 앞으로의 일정이다.",
+            "explain": "“we will not clean during those days”는 그 기간에 청소하지 않는다는 뜻이다. 이번 휴일에 사무실이 닫히는 (A)가 맞다. (B) 계속 문을 연 것은 작년, (C)는 과거 상태다. (D) 이미 닫혀 온 기간이 아니라 앞으로의 일정이다. will be closed는 ‘문을 닫을 예정이다’라는 뜻이다.",
             "blank": 2,
             "answer": 0
           },
@@ -4278,7 +4278,7 @@
                 "휴무 기간에 저희 팀이 매일 저녁 들어갈 수 있도록 사무실을 잠그지 말아 달라."
               ]
             },
-            "explain": "“Unless you request otherwise”는 별도 요청이 없으면이라는 뜻이다. 휴업 중 청소가 필요할 때 연락하라는 (C)가 어울린다. (A)와 (D)는 매일 청소를 전제로 한다. (B) 카펫을 22일에 청소한다는 앞말과 충돌한다.",
+            "explain": "“Unless you request otherwise”는 별도 요청이 없으면이라는 뜻이다. 휴업 중 청소가 필요할 때 연락하라는 (C)가 어울린다. (A)와 (D)는 매일 청소를 전제로 한다. (B) 카펫을 22일에 청소한다는 앞말과 충돌한다. resume는 ‘재개하다’이다.",
             "blank": 4,
             "answer": 2
           }
@@ -4342,7 +4342,7 @@
                 "운반할 수 있을 것이다"
               ]
             },
-            "explain": "“Their arrival will launch our first 30-kilogram cycle delivery service”는 새 자전거가 오면 30kg 서비스가 시작된다는 뜻이다. 그때 가능한 (D)다. (A)는 여전히 못 한다고 하고, (B)는 과거, (C)는 이미 해 왔다는 말이다.",
+            "explain": "“Their arrival will launch our first 30-kilogram cycle delivery service”는 새 자전거가 오면 30kg 서비스가 시작된다는 뜻이다. 그때 가능한 (D)다. (A)는 여전히 못 한다고 하고, (B)는 과거, (C)는 이미 해 왔다는 말이다. in service는 ‘운행 중인’ 또는 ‘업무에 투입된’이다.",
             "blank": 2,
             "answer": 3
           },
@@ -4461,7 +4461,7 @@
                 "버려진다."
               ]
             },
-            "explain": "“handed to the building manager after thirty days”는 30일 뒤 건물 관리자에게 넘긴다는 뜻이라 (A)다. (B) 기부하는 것은 우산과 옷 등이다. (C) 제조사에 보내거나 (D) 일반 폐기하는 목록에 휴대전화가 들어가지 않는다."
+            "explain": "“handed to the building manager after thirty days”는 30일 뒤 건물 관리자에게 넘긴다는 뜻이라 (A)다. (B) 기부하는 것은 우산과 옷 등이다. (C) 제조사에 보내거나 (D) 일반 폐기하는 목록에 휴대전화가 들어가지 않는다. unclaimed는 ‘주인이 찾으러 오지 않은’이다."
           }
         ]
       },
@@ -4697,7 +4697,7 @@
                 "이전 주문 기록"
               ]
             },
-            "explain": "“download copies of past invoices”는 이전 청구서를 내려받는다는 뜻이다. 싸게 살 수 있다는 (A)는 제시되지 않는다. (B) 청구서 열람, (C) 주간 반복 주문, (D) 주문 이력 확인은 포털 기능으로 적혀 있다."
+            "explain": "“download copies of past invoices”는 이전 청구서를 내려받는다는 뜻이다. 싸게 살 수 있다는 (A)는 제시되지 않는다. (B) 청구서 열람, (C) 주간 반복 주문, (D) 주문 이력 확인은 포털 기능으로 적혀 있다. standing order는 ‘정해진 주기로 반복되는 주문’이다."
           },
           {
             "type": "detail",
@@ -4718,7 +4718,7 @@
                 "동료에게 초대장을 수락하라고 한다"
               ]
             },
-            "explain": "“please let us know before September 1”은 기존 대표 사용자가 떠났다면 9월 전에 알려 달라는 뜻으로 (C)다. (A) 전화 주문은 과도기 선택이다. (B) 새 계정을 직접 만들거나 (D) 다른 직원이 초대를 대신 수락하는 절차가 아니다."
+            "explain": "“please let us know before September 1”은 기존 대표 사용자가 떠났다면 9월 전에 알려 달라는 뜻으로 (C)다. (A) 전화 주문은 과도기 선택이다. (B) 새 계정을 직접 만들거나 (D) 다른 직원이 초대를 대신 수락하는 절차가 아니다. activate an account는 ‘계정을 활성화하다’이다."
           }
         ]
       },
@@ -4780,7 +4780,7 @@
                 "화요일 정오"
               ]
             },
-            "explain": "“by 5:00 P.M. on the working day before”는 방문 직전 영업일 오후 5시까지라는 뜻이다. 수요일 방문이라 (B) 화요일 5시다. (A) 월요일까지 요구하지 않고, (C) 수요일 아침은 늦다. (D) 화요일 정오보다 늦어도 된다."
+            "explain": "“by 5:00 P.M. on the working day before”는 방문 직전 영업일 오후 5시까지라는 뜻이다. 수요일 방문이라 (B) 화요일 5시다. (A) 월요일까지 요구하지 않고, (C) 수요일 아침은 늦다. (D) 화요일 정오보다 늦어도 된다. working day는 ‘근무일’이다."
           },
           {
             "type": "detail",
@@ -5338,7 +5338,7 @@
                 "포장팀은 다른 램프에 집중해야 한다."
               ]
             },
-            "explain": "“keep its boxes on the shelf behind the tables”는 대형 상자를 작업대 뒤 선반에 둔다는 뜻이다. 적게 쓰니 손 닿는 곳에 놓을 필요 없어 (B)다. (A) 생산 중단이나 (C) 모델 배송비를 말하지 않고, (D) 어느 램프를 먼저 포장할지도 아니다."
+            "explain": "“keep its boxes on the shelf behind the tables”는 대형 상자를 작업대 뒤 선반에 둔다는 뜻이다. 적게 쓰니 손 닿는 곳에 놓을 필요 없어 (B)다. (A) 생산 중단이나 (C) 모델 배송비를 말하지 않고, (D) 어느 램프를 먼저 포장할지도 아니다. close at hand는 ‘바로 손이 닿는 곳에’라는 뜻이다."
           },
           {
             "type": "detail",
@@ -5590,7 +5590,7 @@
                 "고객이 인쇄 과정을 볼 수 있다."
               ]
             },
-            "explain": "“we can check every order before it leaves the studio”는 출고 전에 주문품을 하나씩 검사할 수 있다는 뜻이라 (C)다. (A) 배송도 가능하지만 검수 이점과 다르다. (B) 온라인 주문이 더 비싸거나 (D) 고객이 작업을 본다는 말은 없다."
+            "explain": "“we can check every order before it leaves the studio”는 출고 전에 주문품을 하나씩 검사할 수 있다는 뜻이라 (C)다. (A) 배송도 가능하지만 검수 이점과 다르다. (B) 온라인 주문이 더 비싸거나 (D) 고객이 작업을 본다는 말은 없다. on site는 ‘현장에서’이다."
           },
           {
             "type": "detail",
@@ -5611,7 +5611,7 @@
                 "변호사가 세 명뿐이다."
               ]
             },
-            "explain": "“opened its office on Mercer Lane last month”는 지난달 새 주소에 사무실을 열었다는 뜻으로 (A)다. (B) 이 인쇄소는 처음이고, (C) 24시간 급행이 필요 없다. (D) 세 명은 이번에 추가되는 변호사들이다."
+            "explain": "“opened its office on Mercer Lane last month”는 지난달 새 주소에 사무실을 열었다는 뜻으로 (A)다. (B) 이 인쇄소는 처음이고, (C) 24시간 급행이 필요 없다. (D) 세 명은 이번에 추가되는 변호사들이다. original design files는 ‘원본 디자인 파일’이다."
           },
           {
             "type": "inference",
@@ -6145,7 +6145,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "두 시간의 점심시간 동안 래피드클린 40이 세척할 수 있는 최대 랙 수는 얼마인가?",
+              "q": "두 시간의 점심시간 동안 래피드클린 40이 세척할 수 있는 최대 식기 바구니 수는 얼마인가?",
               "choices": [
                 "40",
                 "80",
@@ -6153,7 +6153,7 @@
                 "150"
               ]
             },
-            "explain": "“clean up to 40 racks of dishes per hour”는 한 시간에 최대 40걸이 분량이라는 뜻이다. 두 시간은 (B) 80이다. (A)는 한 시간치, (C)는 평소 세척 수요이며, (D)는 점심 손님 수다.",
+            "explain": "“clean up to 40 racks of dishes per hour”는 한 시간에 식기 바구니 최대 40개 분량이라는 뜻이다. 두 시간은 (B) 80이다. (A)는 한 시간치, (C)는 평소 세척 수요이며, (D)는 점심 손님 수다. up to는 ‘최대 ~까지’이다.",
             "crossRef": true
           },
           {
@@ -6175,7 +6175,7 @@
                 "주방 직원 명단"
               ]
             },
-            "explain": "“a photograph of the installation area, including the outlet and the hot-water pipe”는 전원과 온수관이 보이는 장소 사진을 찍으라는 뜻이라 (A)다. (B) 대금이나 (C) 기사의 면허, (D) 직원 명단을 보내는 요청은 없다."
+            "explain": "“a photograph of the installation area, including the outlet and the hot-water pipe”는 콘센트와 온수관이 보이도록 설치 장소를 찍어 사진을 보내 달라는 뜻이라 (A)다. (B) 대금이나 (C) 기사의 면허, (D) 직원 명단을 보내는 요청은 없다. hot-water pipe는 ‘온수관’이다."
           }
         ],
         "crossRefValidation": [
@@ -6392,7 +6392,7 @@
             "q": "What are workshop participants asked to bring?",
             "choices": [
               "A printed workbook",
-              "A computer",
+              "A laptop with access to the training portal",
               "Their staff identification card",
               "Lunch"
             ],
@@ -6401,12 +6401,12 @@
               "q": "워크숍 참가자들은 무엇을 가져오라는 요청을 받는가?",
               "choices": [
                 "인쇄한 교재",
-                "컴퓨터",
+                "교육 포털에 접속할 수 있는 노트북",
                 "직원 신분증",
                 "점심"
               ]
             },
-            "explain": "(B)는 “Participants will need to bring a laptop with access to the training portal”에서 확인된다. 교육 포털에 접속할 수 있는 노트북이 필요하다. (A)의 교재는 등록할 때 받으며, (C) 직원증을 가져오라는 안내는 없다. (D)의 점심은 워크숍이 끝난 뒤 식당에서 제공한다."
+            "explain": "(B)는 “Participants will need to bring a laptop with access to the training portal”에서 확인된다. 교육 포털에 접속할 수 있는 노트북이 필요하다. (A)의 교재는 등록할 때 받으며, (C) 직원증을 가져오라는 안내는 없다. (D)의 점심은 워크숍이 끝난 뒤 식당에서 제공한다. sign in은 여기서 ‘출석 등록을 하다’이다."
           },
           {
             "type": "inference",
@@ -6726,7 +6726,7 @@
                 "회사가 프린터를 등록하지 않았다."
               ]
             },
-            "explain": "“Technician labor is covered for the first year only”이므로 구매 후 1년을 넘긴 Halcyon에 청구된 것은 (C)의 작업 인건비다. 점검에서 비승인 소모품 흔적이 없어 (A)는 틀리고, 지난해 3월 구매분은 부품 보장 2년 안이라 (B)도 틀리다. (D) 공인 판매점 구매 제품은 자동 등록된다.",
+            "explain": "“Technician labor is covered for the first year only”이므로 구매 후 1년을 넘긴 Halcyon에 청구된 것은 (C)의 작업 인건비다. 점검에서 비승인 소모품 흔적이 없어 (A)는 틀리고, 지난해 3월 구매분은 부품 보장 2년 안이라 (B)도 틀리다. (D) 공인 판매점 구매 제품은 자동 등록된다. technician labor는 ‘기술자의 작업 인건비’이다.",
             "crossRef": true
           },
           {
