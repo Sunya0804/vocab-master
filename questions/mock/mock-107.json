@@ -52,7 +52,7 @@
           "choices": [
             "여자가 카트 위에 서 있다.",
             "여자가 카펫을 어깨에 멘 채 옮기고 있다.",
-            "여자가 발판에 카펫을 펼치고 있다.",
+            "여자가 하역장 바닥에 카펫을 펼치고 있다.",
             "여자가 두루마리를 똑바로 세워 잡고 있다."
           ]
         },
@@ -434,7 +434,7 @@
         "ko": {
           "q": "지금부터 전시장 사진을 찍어도 될까요?",
           "choices": [
-            "마지막 손님이 아직 화면에 들어와요.",
+            "마지막 손님이 아직 촬영 화면 안에 있어요.",
             "사진은 봉투 하나에 담겨 왔어요.",
             "이 방에는 큰 거울이 세 개 있어요."
           ]
@@ -788,7 +788,7 @@
         "test": 107,
         "difficulty": 3,
         "type": "wh",
-        "q": "Where is the contact sheet for the proofreaders?",
+        "q": "Where is the list of contact information for the proofreaders?",
         "choices": [
           "It hasn't been released to our department yet.",
           "There are three proofreaders on the first shift.",
@@ -1167,7 +1167,7 @@
           },
           {
             "s": "W",
-            "t": "Could we replace the handle with a shorter one? I think the supplier still makes a lower profile version in the same style."
+            "t": "Could we replace the handle with one that's shorter and doesn't stick out as far? I think the supplier still makes one in the same style."
           },
           {
             "s": "M",
@@ -1188,7 +1188,7 @@
         ],
         "scriptKo": [
           "모사번 하우스 임차인이 보관장의 문을 끝까지 열면 새 손잡이가 벽을 긁는다고 신고했어요.",
-          "손잡이를 더 짧은 것으로 교체할 수 있을까요? 공급업체에서 같은 디자인의 낮은 제품을 아직 만드는 것 같아요.",
+          "손잡이를 더 짧고 덜 튀어나오는 것으로 교체할 수 있을까요? 공급업체에서 같은 디자인으로 아직 만드는 것 같아요.",
           "더 짧은 손잡이는 기존 나사 구멍 중 하나만 가려요. 장 앞면에 특수 마감이 돼 있어 임차인은 구멍을 메우고 칠하는 걸 원치 않아요.",
           "그럼 손잡이는 그대로 두고 문 위쪽에 작은 멈춤 장치를 달죠. 금속 경첩판에 고정할 수 있어요.",
           "그거라면 되겠네요. 멈춤 장치를 고르기 전에 문을 얼마나 열어야 하는지 임차인에게 보여 달라고 할게요.",
@@ -1567,7 +1567,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "남자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "남자가 “맨 윗줄은 그대로 두세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "거래 창구에서 팔레트 보증금을 받는 일을 그만둬야 한다.",
                 "고객이 새 온라인 주소에서 결제해야 한다.",
@@ -1763,7 +1763,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "여자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "여자가 “아래쪽 가장자리에 힘이 가지 않게 해요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "앞선 시험에서 시간을 잰 휴대전화가 잘못됐다.",
                 "쐐기를 쓰면 시험 조건이 달라진다.",
@@ -2667,7 +2667,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “도면을 다시 탁자 위에 놓으세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "중개인이 회의용 도면을 더 크게 그려야 한다.",
                 "참석자들이 도면을 임대 계약서와 함께 보관해야 한다.",
@@ -2684,7 +2684,7 @@
               "As a different parcel that is for sale",
               "As a right granted to the maintenance crew",
               "As a route closed during the survey",
-              "As part of the property being leased"
+              "As part of the landlord's parcel"
             ],
             "answer": 3,
             "ko": {
@@ -2693,7 +2693,7 @@
                 "매각하는 별도의 토지로",
                 "관리팀에게 부여한 통행권으로",
                 "측량 중 통행이 막힌 경로로",
-                "임대 대상 부지의 일부로"
+                "임대인 소유 필지의 일부로"
               ]
             },
             "explain": "(D) “marked the rear passage as part of the landlord's parcel”에서 중개인은 뒤편 통로를 임대인의 토지에 포함해 표시했다. (A) 별도 매각 필지가 아니다, (B) 통행 권리의 유무는 새 측량에서 확인한다, (C) 통로가 폐쇄됐다는 표시가 아니다. parcel은 부동산에서 ‘토지 필지’다."
@@ -2911,7 +2911,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “두 열을 모두 보이게 두세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "공급업체가 이틀에 나눠 작업 내용을 발표해야 한다.",
                 "시공업체가 방의 지지 기둥 두 개를 보존해야 한다.",
@@ -2939,7 +2939,7 @@
           },
           {
             "s": "M",
-            "t": "Stay below the line out here. The arrows on the paving show where you can walk without crossing the low channels."
+            "t": "Stay on this side of the line. The arrows on the paving show where you can walk without crossing the low channels."
           },
           {
             "s": "M",
@@ -2953,7 +2953,7 @@
         "scriptKo": [
           "옥상으로 나가기 전에 건물 이쪽 끝을 따라 설치한 빗물 수로를 잠깐 살펴보세요.",
           "가운데 수로는 마당의 탱크로 흘러들었지만 넘침관을 시험하는 동안 연결을 끊었습니다.",
-          "여기서는 표시선 아래쪽에 머무르세요. 바닥의 화살표는 얕은 수로를 가로지르지 않고 걸을 수 있는 곳을 가리킵니다.",
+          "여기서는 표시선 이쪽에 머무르세요. 바닥의 화살표는 얕은 수로를 가로지르지 않고 걸을 수 있는 곳을 가리킵니다.",
           "수로 한 곳은 복원하려고 안감을 떼어 냈기 때문에 겉보기보다 깊습니다. 제가 반대편 문을 열기 전에 사진을 찍어 주세요.",
           "옥상을 건넌 다음 그 설비에서 아래쪽 화단으로 물을 보내는 방식을 살펴볼 겁니다."
         ],
@@ -2982,7 +2982,7 @@
           },
           {
             "type": "intention",
-            "q": "What does the guide mean by \"Stay below the line out here\"?",
+            "q": "What does the guide mean by \"Stay on this side of the line\"?",
             "choices": [
               "Visitors should follow a route that avoids open channels.",
               "Visitors should descend to watch the water reach the tank.",
@@ -2991,7 +2991,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "안내자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "안내자가 “여기서는 표시선 이쪽에 머무르세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "관람객은 수로를 피하는 경로를 따라야 한다.",
                 "관람객은 아래로 내려가 물이 탱크에 도달하는 모습을 봐야 한다.",
@@ -3210,7 +3210,7 @@
                 "M330"
               ]
             },
-            "explain": "(B) “cover turnover cleaning” 및 “work outside the staffing plan”은 임차인 교체 청소 중 계획 외 근무를 뜻해 ‘Unscheduled visit’ 줄의 계정이 맞다. (A) 견본 사무실 준비의 정규 근무다, (C) 교체 청소의 정규 근무다, (D) 견본 사무실 준비의 비정규 근무다. turnover cleaning은 ‘임차인 교체 청소’이다."
+            "explain": "(B) “cover turnover cleaning” 및 “work outside the staffing plan”은 임차인 교체 청소 중 계획 외 근무를 뜻해 ‘Unscheduled visit’ 줄의 계정 N870이 맞다. (A) 견본 사무실 준비의 정규 근무다, (C) 교체 청소의 정규 근무다, (D) 견본 사무실 준비의 비정규 근무다. turnover cleaning은 ‘임차인 교체 청소’이다."
           },
           {
             "type": "suggest",
@@ -3383,7 +3383,7 @@
                 "O20"
               ]
             },
-            "explain": "(D) “produced the greatest decrease”는 표에서 처리 전후의 소음 차이가 최대인 재료를 골랐다는 말이다. (A) 77에서 66으로 11 dB 줄었다, (B) 75에서 63으로 12 dB 줄었다, (C) 73에서 62로 11 dB 줄었다. decrease는 ‘감소’이다."
+            "explain": "(D) “produced the greatest decrease”는 표의 O20은 79 dB에서 65 dB로 14 dB 낮아져 감소 폭이 가장 크다는 뜻이다. (A) 77에서 66으로 11 dB 줄었다, (B) 75에서 63으로 12 dB 줄었다, (C) 73에서 62로 11 dB 줄었다. decrease는 ‘감소’이다."
           }
         ]
       }
@@ -3642,7 +3642,7 @@
           "permit"
         ],
         "answer": 2,
-        "ko": "폐기물을 줄이기 위해 카펫 공급업체는 자투리를 회수하고 다음 주문 금액에서 공제할 적립금을 주기로 했다.",
+        "ko": "폐기물을 줄이기 위해 카펫 공급업체는 자투리를 회수하고 그 값을 다음 주문 대금에서 빼 주기로 했다.",
         "explain": "(C) 공급업체가 남은 카펫을 회수하고 그 값을 다음 주문 대금에서 빼 주는 맥락이다. (A) 지불 사실을 적은 증빙에 불과하다, (B) 마감일은 대금에서 공제할 수 없다, (D) 허가증은 주문 대금을 줄여 주지 않는다. issue a credit은 ‘공제액을 발행하다’이다."
       },
       {
@@ -3690,7 +3690,7 @@
           "wherever"
         ],
         "answer": 3,
-        "ko": "설비 배관과 받침쇠 사이에 충분한 공간을 낼 수 있는 곳이라면 어디든 칸막이를 설치할 수 있다.",
+        "ko": "설비 배관이 지나가더라도 고정용 받침쇠를 설치할 공간이 충분한 곳이면 어디든 칸막이를 설치할 수 있다.",
         "explain": "(D) 배관 주변에 브래킷 공간이 확보된 곳이면 어디든 칸막이를 설치할 수 있으므로 장소를 이끄는 복합관계부사가 맞다. (A) 선택할 것을 가리킨다, (B) 사람을 가리키는 목적격이다, (C) 방식이나 정도를 나타낸다. bracket은 ‘고정용 받침대’이다."
       },
       {
@@ -3764,14 +3764,14 @@
         "difficulty": 3,
         "q": "Purchasing canceled the duplicate order before shipment to avoid an unnecessary ------- against the project's material budget.",
         "choices": [
-          "deposit",
+          "rebate",
           "waiver",
           "charge",
           "discount"
         ],
         "answer": 2,
         "ko": "구매팀은 프로젝트 자재 예산에 불필요한 비용이 청구되는 일을 막기 위해 배송 전 중복 주문을 취소했다.",
-        "explain": "(C) 중복 주문이 배송되기 전에 취소해 자재 예산에 불필요하게 청구되는 비용을 피한다는 뜻이다. (A) 미리 맡기거나 지불하는 금액이다, (B) 요건이나 비용의 적용을 면제하는 조처다, (D) 가격을 낮추므로 예산 부담을 줄인다. duplicate order는 ‘중복 주문’이다."
+        "explain": "(C) 중복 주문이 배송되기 전에 취소해 자재 예산에 불필요하게 청구되는 비용을 피한다는 뜻이다. (A) rebate는 결제액의 일부를 돌려받는 환급이다, (B) 요건이나 비용의 적용을 면제하는 조처다, (D) 가격을 낮추므로 예산 부담을 줄인다. duplicate order는 ‘중복 주문’이다."
       },
       {
         "id": "m-p5-107-25",
@@ -4048,7 +4048,7 @@
               "individually",
               "repeatedly",
               "patiently",
-              "formally"
+              "anonymously"
             ],
             "answer": 0,
             "ko": {
@@ -4056,10 +4056,10 @@
                 "개별적으로",
                 "반복해서",
                 "인내심을 가지고",
-                "정식으로"
+                "익명으로"
               ]
             },
-            "explain": "“I will give our single response”에서 담당자가 팀의 의견을 모아 답 하나를 전달하므로 (A) individually, 즉 ‘개별적으로’ 연락할 필요가 없다. (B)의 repeatedly는 횟수, (C)의 patiently는 기다리는 태도, (D)의 formally는 격식을 나타내므로 여러 사람의 의견을 하나로 모으는 이유를 설명하지 못한다."
+            "explain": "“I will give our single response”에서 담당자가 팀의 의견을 모아 답 하나를 전달하므로 (A) individually, 즉 ‘개별적으로’ 연락할 필요가 없다. (B)의 repeatedly는 횟수, (C)의 patiently는 기다리는 태도, (D)의 anonymously는 이름을 밝히지 않는 방식을 뜻하므로 여러 사람의 의견을 하나로 모으는 이유를 설명하지 못한다."
           },
           {
             "blank": 4,
@@ -4364,7 +4364,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "같은 위치에서 채취한 용기에는 어떤 정보를 추가해야 하는가?",
+              "q": "같은 곳에서 채취한 흙을 담은 용기에는 어떤 정보를 추가해야 하는가?",
               "choices": [
                 "운반 쟁반의 크기가 얼마인지",
                 "땅속 어느 깊이에서 흙을 채취했는지",
@@ -4544,7 +4544,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 8시 27분에 맬러린 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오전 8시 27분에 맬러린 씨가 “아무것도 걸리지 않게 해 드려요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "수리점이 줄자를 닦아서 돌려줘야 한다.",
                 "점검 때 통로에 방해물이 없어야 한다.",
@@ -4823,7 +4823,7 @@
               "제목: 식사 주문 시 식단 요구 표시"
             ],
             "body": [
-              "이번 달까지는 작업팀별 식사 요청을 한 장에 인쇄했습니다. 이제 주방의 다른 층에서 일부 식사를 만들기 때문에 식단 제한 사항이 있는 요청은 주방 직원에게 별도 사본이 필요합니다. 접수 담당자는 같은 팀의 주문을 한 번 더 입력할 필요 없이 제한 사항 체크박스를 선택해 사본을 만들 수 있습니다.",
+              "이번 달까지는 작업팀별 식사 요청을 한 장에 인쇄했습니다. 이제 일부 식사를 다른 층에서 만들기 때문에 식단 제한 사항이 있는 요청은 주방 직원에게 별도 사본이 필요합니다. 접수 담당자는 같은 팀의 주문을 한 번 더 입력할 필요 없이 제한 사항 체크박스를 선택해 사본을 만들 수 있습니다.",
               "약어를 쓰는 대신 식사를 주문한 사람이 설명한 제한 사항을 그대로 적으세요. 새 요청서에는 전체 어구가 들어갈 자리가 있고 짧은 코드는 다른 조리사가 다르게 이해할 수 있습니다. 기존 메뉴 카드에서는 코드 목록을 없앴습니다.",
               "배송 당일 아침 10시까지 막판 변경 내용을 입력하세요. 10시 이후에 오류를 발견한 담당자는 주방에 전화하세요. 그때는 이미 첫 사본을 인쇄했을 것이므로 사본을 한 장 더 제출하면 안 됩니다."
             ]
@@ -4844,7 +4844,7 @@
               "q": "주방에 특정 식사 요청의 사본이 필요한 이유는 무엇인가?",
               "choices": [
                 "일부 식사는 다른 층에서 준비하기 때문이다.",
-                "작업팀별로 같은 메뉴를 두 번 조리해야 하기 때문이다.",
+                "작업팀마다 같은 주문을 두 번 접수해야 하기 때문이다.",
                 "기존 메뉴에 더 큰 용지를 썼기 때문이다.",
                 "여러 주방 직원이 같은 약어를 쓰기 때문이다."
               ]
@@ -5215,7 +5215,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "오후 2시 43분에 옴브레이 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오후 2시 43분에 옴브레이 씨가 “교육용 부속품은 그대로 쓸 수 있게 해 주세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "상자에 공기가 들어가는 구멍을 만들어야 한다.",
                 "다음 교육에 필요한 부속품을 남겨 두어야 한다.",
@@ -5322,7 +5322,7 @@
                 "허용된 배송 시간을 이미 다 썼기 때문이다.",
                 "임차인이 문을 열기를 기다렸기 때문이다.",
                 "다른 밴 옆을 통과할 수 있을지 판단할 수 없었기 때문이다.",
-                "표시된 주차 구역에 들어갈 차표가 없었기 때문이다."
+                "표시한 주차 구역에 들어갈 주차권이 없었기 때문이다."
               ]
             },
             "explain": "(C) “could not tell whether there was room to pass”는 주차된 차량을 지나갈 공간이 있는지 기사들이 가늠하지 못했다는 뜻이다. (A) 시간 제한은 시험 뒤 검토 대상이다, (B) 문을 열어 줄 세입자를 기다린 것이 아니다, (D) 주차 표식은 시험 때 그릴 예정이다. hold back은 ‘주저하며 기다리다’이다."
@@ -5451,7 +5451,7 @@
             "body": [
               "One drawer arrived with a crack across the front. It's the bottom drawer in a set of four, and the two above it now rub against the damaged front when I open them. You can see the crack in the photo I took before the installer removed the box.",
               "I can't measure across the crack because one corner is gone. I took a measurement across the wood face of the intact drawer above it, from left edge to right edge, and it was 450 millimeters. I can run my finger around either edge on that front without feeling a corner where the sides meet the face.",
-              "Please keep the current hand grips on the order so the replacements match the other drawers. I can send a second photograph with a ruler beside the good drawer if it helps."
+              "I plan to reuse the original handles so the new front matches the other drawers. I can send a second photograph with a ruler beside the good drawer if it helps."
             ]
           }
         ],
@@ -5503,7 +5503,7 @@
             "body": [
               "서랍 하나가 앞판에 금이 간 채로 도착했습니다. 네 개 중 가장 아래 서랍이고, 이제 위에 있는 두 개를 열면 손상된 앞판에 닿습니다. 설치 기사가 포장을 치우기 전에 찍은 사진에서 균열을 볼 수 있습니다.",
               "모서리 하나가 떨어져 나가 균열이 있는 앞판은 폭을 잴 수 없습니다. 바로 위의 손상되지 않은 서랍 앞면 목재를 왼쪽 끝에서 오른쪽 끝까지 쟀더니 450밀리미터였습니다. 앞판 양쪽 가장자리를 손가락으로 만져 봐도 측면과 앞면이 만나는 곳에서 각이 느껴지지 않습니다.",
-              "교체한 뒤에도 나머지 서랍과 맞도록 기존 손잡이를 사용해 주세요. 필요하다면 손상되지 않은 서랍 옆에 자를 둔 사진도 더 보낼 수 있습니다."
+              "새 앞판이 나머지 서랍과 어울리도록 기존 손잡이를 다시 사용할 생각입니다. 필요하다면 손상되지 않은 서랍 옆에 자를 둔 사진도 더 보낼 수 있습니다."
             ]
           }
         ],
@@ -5569,7 +5569,7 @@
                 "MO-6"
               ]
             },
-            "explain": "(A) “it was 450 millimeters” 및 “without feeling a corner”는 폭이 450밀리미터이고 모서리가 둥글다는 뜻이다. 표에서 두 조건을 만족하는 코드를 고른다. (B) 410밀리미터 각진형이다, (C) 둥글지만 폭이 410밀리미터다, (D) 폭은 같아도 모서리가 각져 있다. rounded는 ‘둥근’이다.",
+            "explain": "(A) “it was 450 millimeters” 및 “without feeling a corner”는 폭이 450밀리미터이고 모서리가 둥글다는 뜻이다. 표에서 두 조건을 만족하는 코드는 NR-1이다. (B) 410밀리미터 각진형이다, (C) 둥글지만 폭이 410밀리미터다, (D) 폭은 같아도 모서리가 각져 있다. rounded는 ‘둥근’이다.",
             "crossRef": true
           },
           {
@@ -5612,7 +5612,7 @@
                 "치수를 보여 주는 추가 사진"
               ]
             },
-            "explain": "(D) “I can send a second photograph with a ruler”는 온전한 서랍에 자를 댄 사진을 추가로 보낼 수 있다는 말이다. (A) 영수증을 제시하겠다는 말이 아니다, (B) 마감재 조각은 업체가 색을 맞출 때 사용하는 것이다, (C) 손잡이는 기존 것을 유지해 달라는 요청이다. ruler는 ‘자’이다."
+            "explain": "(D) “I can send a second photograph with a ruler”는 온전한 서랍에 자를 댄 사진을 추가로 보낼 수 있다는 말이다. (A) 영수증을 제시하겠다는 말이 아니다, (B) 마감재 조각은 업체가 색을 맞출 때 사용하는 것이다, (C) 손잡이는 다른 서랍에서 받아 보내는 대신 손상된 서랍에서 떼어 재사용할 계획이다. ruler는 ‘자’이다."
           }
         ]
       },
@@ -5737,7 +5737,7 @@
                 "M 등급"
               ]
             },
-            "explain": "(B) “one outside visitor accompanied by one of our employees” 및 “only one person”에서 외부 기술자 한 명이 시설 직원과 함께 시험대를 쓰는 등급을 찾는다. (A) 모두 부서 소속일 때다, (C) 외부 방문객 두 명 이상이어야 한다, (D) 부서 직원 한 명만 쓰는 경우다. accompanied by는 ‘~와 동행하는’이다.",
+            "explain": "(B) “one outside visitor accompanied by one of our employees” 및 “only one person”에서 외부 기술자 한 명이 시설 직원과 함께 시험대를 쓰므로 O 등급이 맞다. (A) 모두 부서 소속일 때다, (C) 외부 방문객 두 명 이상이어야 한다, (D) 부서 직원 한 명만 쓰는 경우다. accompanied by는 ‘~와 동행하는’이다.",
             "crossRef": true
           },
           {
@@ -6015,7 +6015,7 @@
           },
           {
             "type": "detail",
-            "q": "What does the form advise workers to check before reserving an overnight stay?",
+            "q": "According to the May host site table, what should staff check before booking an overnight stay?",
             "choices": [
               "The number assigned to a transport claim",
               "The date of the next room inspection",
@@ -6024,7 +6024,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "양식에서 숙박을 예약하기 전에 직원에게 무엇을 확인하라고 하는가?",
+              "q": "5월 방문지 활동표에서는 숙박을 예약하기 전에 무엇을 확인하라고 하는가?",
               "choices": [
                 "교통비 청구에 배정된 번호",
                 "다음 공간 점검 날짜",
@@ -6032,7 +6032,7 @@
                 "점심 식사 장소의 빈자리"
               ]
             },
-            "explain": "“check with regional finance for the current dinner allowance”에서 숙박 예약 전에 재무팀에 저녁 식비 한도를 확인하라는 (C)가 답이다. (A)의 교통비 청구 번호는 청구 뒤 받고, (B)의 사전 점검 날짜는 식비 한도 확인에 쓰지 않는다. (D)의 점심 장소 좌석은 예약 기준이 아니며, dinner allowance는 ‘저녁 식비 한도’다."
+            "explain": "“check with regional finance for the current dinner allowance”에서 숙박 예약 전에 재무팀에 저녁 식비 한도를 확인하라는 표의 안내가 (C)의 근거다. (A)의 교통비 청구 번호는 청구 뒤 받고, (B)의 사전 점검 날짜는 식비 한도 확인에 쓰지 않는다. (D)의 점심 장소 좌석은 예약 기준이 아니며, dinner allowance는 ‘저녁 식비 한도’다."
           }
         ]
       },
@@ -6238,7 +6238,7 @@
                 "OV-55"
               ]
             },
-            "explain": "(A) “the smaller of the two shipments” 및 “Third-floor training room”에서 3층 교육실에 납품한 두 건을 비교하면 12개를 납품한 송장이 맞다. (B) 별관 영업실에 납품한 건이다, (C) 같은 교육실에 18개를 납품한 건이다, (D) 12개지만 중앙 안내 데스크 납품 건이다. shipment는 ‘납품 건’이다.",
+            "explain": "(A) “the smaller of the two shipments” 및 “Third-floor training room”에서 3층 교육실에 납품한 두 건을 비교하면 12개를 납품한 송장 MR-83이 맞다. (B) 별관 영업실에 납품한 건이다, (C) 같은 교육실에 18개를 납품한 건이다, (D) 12개지만 중앙 안내 데스크 납품 건이다. shipment는 ‘납품 건’이다.",
             "crossRef": true
           },
           {
@@ -6260,7 +6260,7 @@
                 "시더"
               ]
             },
-            "explain": "(B) “a production family printed on the invoice” 및 “MR-83”에서 창구가 확인하는 값은 3층 교육실에 납품한 소량 주문의 송장에 적힌 생산 계열이다. (A) 중앙 안내 데스크에 납품한 계열이다, (C) 교육실의 더 큰 주문에 해당한다, (D) 별관 영업실의 계열이다. production family는 ‘생산 계열’이다.",
+            "explain": "(B) “a production family printed on the invoice” 및 “MR-83”에서 창구가 확인하는 값은 3층 교육실에 납품한 소량 주문의 송장에 적힌 생산 계열 Flint다. (A) 중앙 안내 데스크에 납품한 계열이다, (C) 교육실의 더 큰 주문에 해당한다, (D) 별관 영업실의 계열이다. production family는 ‘생산 계열’이다.",
             "crossRef": true
           },
           {
@@ -6490,7 +6490,7 @@
                 "넬버"
               ]
             },
-            "explain": "(A) “from an exposed ceiling” 및 “starting at four or later”에서 노출 천장과 4시 이후 수업 시작을 모두 만족하는 방을 찾는다. (B) 3시 20분에 수업을 시작한다, (C) 수업 없는 방에서는 케이블을 점검한다, (D) 시각 조건은 맞지만 마감 패널 천장이다. exposed ceiling은 ‘노출 천장’이다.",
+            "explain": "(A) “from an exposed ceiling” 및 “starting at four or later”에서 노출 천장과 4시 이후 수업 시작을 모두 만족하는 방은 오후 4시 15분에 수업이 시작하는 마든이다. (B) 3시 20분에 수업을 시작한다, (C) 수업 없는 방에서는 케이블을 점검한다, (D) 시각 조건은 맞지만 마감 패널 천장이다. exposed ceiling은 ‘노출 천장’이다.",
             "crossRef": true
           },
           {
@@ -6512,7 +6512,7 @@
                 "담당 강사 없음"
               ]
             },
-            "explain": "(A) “the teacher assigned to the room with that design” 및 “Finished panels”에서 가림 설치 방식의 방은 마감 패널 천장이다. 일정표에서 그 방 담당 강사를 고른다. (B) 노출 구조인 오스미어를 담당한다, (C) 노출 구조인 마든을 담당한다, (D) 강사가 없는 오르벨도 노출 구조다. concealed는 ‘가려진’이다.",
+            "explain": "(A) “the teacher assigned to the room with that design” 및 “Finished panels”에서 가림 설치 방식의 방은 마감 패널 천장이다. 일정표에 따르면 그 방 넬버의 담당 강사는 미나 오렐런이다. (B) 노출 구조인 오스미어를 담당한다, (C) 노출 구조인 마든을 담당한다, (D) 강사가 없는 오르벨도 노출 구조다. concealed는 ‘가려진’이다.",
             "crossRef": true
           },
           {
