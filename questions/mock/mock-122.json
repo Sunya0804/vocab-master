@@ -484,7 +484,7 @@
         "ko": {
           "choices": [
             "기사가 관리자와 이야기했어요.",
-            "네, 약 10분 전이었어요.",
+            "네, 강연보다 약 10분 먼저 도착했어요.",
             "강연은 테라스에서 열릴 거예요."
           ],
           "q": "강연이 시작하기 전에 배송 차량이 도착했나요?"
@@ -617,7 +617,7 @@
             "다 합해서 일곱 개뿐이에요.",
             "입구에서 왼쪽으로 돌았어요."
           ],
-          "q": "손님들은 천 가방을 몇 개 돌려줬나요?"
+          "q": "손님들은 리넨 가방을 몇 개 돌려줬나요?"
         },
         "explain": "손님이 돌려준 린넨 가방 수는 (B)의 “Only seven altogether”에 나온 총 일곱 개다. (A)는 가방을 접어 보관하는 방식이고, (C)는 입구에서 왼쪽으로 돌아갔다는 이동 경로다. altogether는 수량과 함께 ‘모두 합쳐’라는 뜻이다.",
         "trap": [
@@ -1133,7 +1133,7 @@
               ],
               "q": "오늘 아침 부스에서 무엇을 꺼냈는가?"
             },
-            "explain": "“The stands went back to the main stage this morning”에서 (D) 보면대다. (C) 책상은 첫 보관 구획에 있고 (A) 선반은 부스에 남는다. (B) 복도 조명은 스위치로 켠다. music stand는 보면대다."
+            "explain": "“The stands went back to the main stage this morning”에서 (D) 보면대다. (C) 책상은 첫 보관 구획에 있고 (A) 선반은 부스에 있을 것으로 예상되는 물건이다. (B) 복도 조명은 스위치로 켠다. music stand는 보면대다."
           },
           {
             "type": "next",
@@ -1195,7 +1195,7 @@
           "접수대에 두고 가라는 스티커를 붙일 수 있겠어요.",
           "수업실의 첫 시연에 쓰는 모니터 밑에 두는 게 더 편할 거예요.",
           "좋아요. 내일 오전 수업 전에 내놓을까요?",
-          "네, 강사가 수업실 문을 열자마자 펼쳐 둘게요."
+          "네, 강사가 수업실 문을 열자마자 꺼내 놓을게요."
         ],
         "graphic": null,
         "questions": [
@@ -1258,7 +1258,7 @@
                 "두 번째 수업이 진행 중일 때",
                 "강사가 수업실 문을 열 때"
               ],
-              "q": "남자는 언제 앨범을 펼쳐 둘 것인가?"
+              "q": "남자는 언제 앨범을 꺼내 놓을 것인가?"
             },
             "explain": "“as soon as the instructor opens the room”이라고 하므로 (D)다. (A) 공개 행사는 이미 마쳤고, (B) 스티커는 선택하지 않은 대안이다. (C) 두 번째가 아닌 다음 오전 수업 전에 마련한다. set out은 사람에게 보이도록 꺼내 놓다라는 뜻이다."
           }
@@ -1778,7 +1778,7 @@
               "Whether a basket matches the products in color",
               "Whether a delivery is marked with the right date",
               "Whether the shop has enough order forms",
-              "Whether samples display their intended prices"
+              "Whether the register shows the correct prices"
             ],
             "answer": 3,
             "ko": {
@@ -1786,7 +1786,7 @@
                 "바구니 색깔이 제품과 어울리는지",
                 "배송품에 맞는 날짜가 적혔는지",
                 "매장에 주문 양식이 충분한지",
-                "견본의 가격이 의도대로 표시되는지"
+                "계산대에 올바른 가격이 표시되는지"
               ],
               "q": "여자는 개점 전에 무엇을 확인할 것인가?"
             },
@@ -2064,11 +2064,11 @@
         ],
         "scriptKo": [
           "매장에서 음료 판매대의 비어 있는 투명 병을 반납해 달라고 했어요. 병은 가방에 넣고 뚜껑은 별도 주머니에 담았어요.",
-          "뚜껑을 병에 다시 끼워야 보증금을 돌려준대요. 수거함을 고르기 전에 뚜껑을 도로 끼워요.",
+          "뚜껑을 병에 다시 끼워야 환급해 준대요. 수거함을 고르기 전에 뚜껑을 도로 끼워요.",
           "앞쪽 수거함은 이미 비웠을까요? 지난 화요일에는 거기에 반환했어요.",
           "표를 보면 아직 가득 차 있어요. 매장에서 같은 종류 병을 받는 두 번째 수거함을 마련했어요. 그것을 쓸 수 있죠.",
           "좋아요. 가방을 카트에 올려 반납 구역으로 갈게요.",
-          "영수증을 갖고 가요. 보증금 반환을 기록할 때 필요해요."
+          "영수증을 갖고 가요. 환급 내역을 기록할 때 필요해요."
         ],
         "graphic": {
           "title": "Bins for Bottle Returns",
@@ -2142,7 +2142,7 @@
               ],
               "q": "도표를 보시오. 화자들은 어느 수거함을 사용할 것인가?"
             },
-            "explain": "“clear bottles”에 캡을 다시 끼워야 하며 앞쪽은 “still full”이다. (C) S가 캡이 있는 투명 병을 받는 빈 수거함이다. (B)는 캡 없는 병용, (D)는 가득 찼고 (A)는 유색 병용이다. return area는 반납 구역이다."
+            "explain": "“clear bottles”에 캡을 다시 끼워야 하며 앞쪽은 “still full”이다. (C) S가 캡이 있는 투명 병을 받는 사용 가능한 수거함이다. (B)는 캡 없는 병용, (D)는 가득 찼고 (A)는 유색 병용이다. return area는 반납 구역이다."
           },
           {
             "type": "suggest",
@@ -3350,7 +3350,7 @@
               ],
               "q": "도표를 보시오. 어느 자원봉사자를 골라야 하는가?"
             },
-            "explain": "스페인어 안내자는 5시 40분 전에 “at least twenty minutes with the curator”가 필요하다. (B) Rian은 스페인어를 하며 5시부터 가능하다. (A)와 (D)는 5시 20분 이후 가능하고 (C)는 시간은 맞아도 이탈리아어 담당이다. go over the route는 ‘경로를 검토하다’다."
+            "explain": "스페인어 안내자는 5시 40분 전에 “at least twenty minutes with the curator”가 필요하다. (B) Rian은 스페인어를 하며 5시부터 가능하다. (A)와 (D)는 5시 20분 이후 가능하고 (C)는 시간이 맞지만 도표의 언어가 스페인어가 아니라 이탈리아어다. go over the route는 ‘경로를 검토하다’다."
           },
           {
             "type": "detail",
@@ -3371,7 +3371,7 @@
               ],
               "q": "투어는 어디에 처음 멈출 것인가?"
             },
-            "explain": "“The first stop will be near the window”라 (C) 자연광이 있는 곳이다. (A) 실외 접수나 (D) 뒤 계단, (B) 스태프 복도를 지나는 대신 작품에 햇빛이 드는 전시실로 간다. near the window는 창가에라는 뜻이다."
+            "explain": "“The first stop will be near the window”라 (C) 자연광이 있는 곳이다. (A) 전시실 밖 데스크나 (D) 뒤 계단, (B) 스태프 복도를 지나는 대신 작품에 햇빛이 드는 전시실로 간다. near the window는 창가에라는 뜻이다."
           }
         ],
         "id": "m-p4-122-10",
@@ -3759,7 +3759,7 @@
         ],
         "answer": 3,
         "ko": "부스 관리자는 갑자기 바람이 불어 메뉴 종이가 도로에 흩어지지 않도록 모서리 두 곳에 작은 추를 올려놓았다.",
-        "explain": "“a sudden breeze”가 종이를 한꺼번에 날려 흩뜨리는 상황에 (D) scatter가 맞다. (B)는 공식적으로 옮기다에 쓰이고, (A)는 붙잡아 고정하다라는 반대 결과다. (C)는 뒤의 into와 연결되지 않는다. breeze는 산들바람이다.",
+        "explain": "“a sudden breeze”가 종이를 한꺼번에 날려 흩뜨리는 상황에 (D) scatter가 맞다. (B)는 한곳에서 다른 곳으로 옮긴다는 일반적인 뜻이고, (A)는 붙잡아 고정하다라는 반대 결과다. (C)는 뒤의 into와 연결되지 않는다. breeze는 산들바람이다.",
         "id": "m-p5-122-24",
         "test": 122
       },
@@ -4181,7 +4181,7 @@
         ],
         "headingKo": [],
         "paragraphsKo": [
-          "레그웬 지역 라디오는 학생들에게 옛 역 시계 수리에 관한 인터뷰를 녹음하도록 권했습니다. 건물이 복원 공사로 닫히기 전에 역장은 시계의 원래 소리를 휴대 녹음기에 {1}. 기계 장치를 교체한 뒤 한 번 더 녹음했지만 종소리는 더 짧아진 상태였습니다. {2} 각 학생 프로그램의 첫머리에 그 소리가 나옵니다.",
+          "레그웬 지역 라디오는 학생들에게 방송국의 옛 시계 수리에 관한 인터뷰를 녹음하도록 권했습니다. 건물이 복원 공사로 닫히기 전에 방송국 책임자는 시계의 원래 소리를 휴대 녹음기에 {1}. 기계 장치를 교체한 뒤 한 번 더 녹음했지만 종소리는 더 짧아진 상태였습니다. {2} 각 학생 프로그램의 첫머리에 그 소리가 나옵니다.",
           "제작자는 학생들에게 파일 제목을 알아보기 쉽게 정하라고 했습니다. 제목에 인터뷰 대상자 이름이 들어가면 서명한 허가서와 대조해 {3} 확인하세요. 필요하면 방송 담당자가 인터뷰 본문에서 도입부를 {4} 수 있게 첫 질문 전에 잠시 쉬세요. 방송국은 선정된 인터뷰 목록을 현관에 게시합니다."
         ],
         "questions": [
@@ -4219,7 +4219,7 @@
               "choices": [
                 "건물이 닫힐 때마다 새 시계는 이제 아무 소리도 내지 않습니다.",
                 "독자 여러 명이 다른 역의 버스 녹음을 가져왔습니다.",
-                "역장은 시계의 어떤 녹음도 틀면 안 된다고 했습니다.",
+                "방송국 책임자는 시계의 어떤 녹음도 틀면 안 된다고 했습니다.",
                 "제작자는 앞서 녹음한 소리를 공통 신호로 삼기로 했습니다."
               ]
             },
@@ -4664,7 +4664,7 @@
               ],
               "q": "전화번호를 아래쪽에 넣어야 하는 이유는 무엇인가?"
             },
-            "explain": "번호가 7월에 바뀌며 아래에 두면 “we can cover it with a narrow label”이라 (A)다. (D) 데스크에서 볼 위치가 아니고, (B) 기존 하나를 계속 쓴다는 뜻도 아니다. (C) 글자 크기는 다른 견본을 따르라고 한다. update는 최신 내용으로 바꾸다라는 뜻이다."
+            "explain": "번호가 7월에 바뀌며 아래에 두면 “we can cover it with a narrow label”이라 (A)다. (D)의 접수대에서 잘 보여야 한다는 이유는 없으며, (B)의 번호 수는 라벨을 붙이기 쉽게 배치하는 이유가 아니다. (C)의 글꼴 제약 대신 좁은 테두리 견본과 같은 글자 크기를 쓰라고 한다. update는 최신 내용으로 바꾸다라는 뜻이다."
           },
           {
             "type": "detail",
@@ -5805,7 +5805,7 @@
               "To: Renna Parrel, studio planner"
             ],
             "body": [
-              "Our retired instrument maker has agreed to describe how he used to shape small wooden drums. After the interview he will play one of them in the room so listeners can hear its tone. We plan to record the whole thing in one visit. He is attending a reception across town earlier that evening. He can arrive from seven onward but has to catch his bus at seven fifty-five. We expect twenty minutes of recording, including the demonstration but excluding setup.",
+              "Our retired instrument maker has agreed to describe how he used to shape small wooden drums. After the interview he will play one of them in the room so listeners can hear its tone. We plan to record the whole thing in one visit. He is attending a reception across town earlier that evening. He can arrive from seven onward but has to catch his bus at seven fifty-five. We cannot begin setup until he arrives with the drum. We expect twenty minutes of recording, including the demonstration but excluding setup.",
               "He said he can stand during the recording, so there will be just one chair needed for his guest. Please tell us whether the lobby has a place to wait until the technician is ready to check the equipment with us. The guest will bring a short printed introduction to read into the microphone."
             ]
           }
@@ -5863,7 +5863,7 @@
               "수신: 레나 파렐 스튜디오 담당자"
             ],
             "body": [
-              "은퇴한 악기 제작자가 작은 나무 북을 만들던 방법을 설명해 주기로 했습니다. 인터뷰 뒤에는 청취자가 음색을 들을 수 있게 그중 하나를 방 안에서 연주할 겁니다. 한 번 방문해서 모든 것을 녹음할 계획입니다. 그날 저녁 이곳에 오기 전 도시 반대편의 리셉션에 참석합니다. 그는 일곱 시부터 올 수 있지만 7시 55분 버스를 타야 합니다. 시연을 포함해 설치를 제외한 녹음은 20분으로 예상합니다.",
+              "은퇴한 악기 제작자가 작은 나무 북을 만들던 방법을 설명해 주기로 했습니다. 인터뷰 뒤에는 청취자가 음색을 들을 수 있게 그중 하나를 방 안에서 연주할 겁니다. 한 번 방문해서 모든 것을 녹음할 계획입니다. 그날 저녁 이곳에 오기 전 도시 반대편의 리셉션에 참석합니다. 그는 일곱 시부터 올 수 있지만 7시 55분 버스를 타야 합니다. 그가 북을 가져오기 전에는 녹음 준비를 시작할 수 없습니다. 시연을 포함해 설치를 제외한 녹음은 20분으로 예상합니다.",
               "그분은 녹음 동안 서 있어도 된다고 해서 동행한 손님용 의자 하나만 필요합니다. 기술자가 저희와 설비를 점검할 준비를 마칠 때까지 로비에 기다릴 곳이 있는지 알려 주세요. 동행인은 마이크에 읽을 짧은 인쇄 소개를 가져올 것입니다."
             ]
           }
@@ -5931,7 +5931,7 @@
               ],
               "q": "렌 씨는 어느 시간대를 요청해야 하는가?"
             },
-            "explain": "북을 연주하므로 “reserve the main room”을 적용하고 준비 포함 30분을 7시 이후부터 7시 55분 전에 확보해야 한다. (A) R은 주 녹음실의 7:15~7:45다. (B) P는 7시에 도착하면 7시 25분까지 25분만 남는다. (C) S는 7시 30분부터 30분을 쓰면 버스 출발 뒤에 끝나고, (D) Q는 악기를 연주할 수 없는 소형실이다. slot은 ‘예약 가능 시간대’다.",
+            "explain": "북을 연주하므로 “reserve the main room”을 적용하고 북이 도착하는 7시 이후에만 준비를 시작할 수 있어 준비 포함 30분을 7시 55분 전에 확보해야 한다. (A) R은 주 녹음실의 7:15~7:45다. (B) P는 7시에 도착하면 7시 25분까지 25분만 남는다. (C) S는 7시 30분부터 30분을 쓰면 버스 출발 뒤에 끝나고, (D) Q는 악기를 연주할 수 없는 소형실이다. slot은 ‘예약 가능 시간대’다.",
             "crossRef": true
           },
           {
