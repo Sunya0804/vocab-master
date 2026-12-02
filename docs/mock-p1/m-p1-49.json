@@ -1,0 +1,182 @@
+[
+  {
+    "id": "m-p1-49-01",
+    "test": 49,
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "home",
+    "image": "images/mock/m1-49-1-v2.webp",
+    "alt": "여자가 창 앞 커튼의 왼쪽 가장자리를 한 손으로 당기고 있다.",
+    "choices": [
+      "She's hanging a curtain rod above a window.",
+      "She's pulling a curtain to one side.",
+      "She's washing a window with a cloth.",
+      "The curtains have been taken down."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "여자가 창문 위에 커튼 레일을 달고 있다.",
+        "여자가 커튼을 한쪽으로 밀어 젖히고 있다.",
+        "여자가 천으로 창문을 닦고 있다.",
+        "커튼이 창에서 떼어져 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "position"
+    ],
+    "explain": "(B) ‘pulling a curtain to one side’는 커튼을 한쪽으로 당기는 동작이다. 여자의 손이 커튼 끝에 닿고 천의 왼쪽 가장자리가 바깥으로 늘어났다. (A)는 커튼 봉은 이미 창 위에 달려 있다, (C)는 여자가 손으로 잡은 것은 창을 닦는 천이 아니라 커튼이다, (D)는 커튼은 봉에서 내려와 있지 않다."
+  },
+  {
+    "id": "m-p1-49-02",
+    "test": 49,
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "outdoor-work",
+    "image": "images/mock/m1-49-2-v2.webp",
+    "alt": "잔디에 흰 선이 이어져 있고 그 끝의 바퀴 달린 도색 기계 손잡이를 남자가 잡고 있다.",
+    "choices": [
+      "He's mowing the grass along the sideline.",
+      "He's rolling up a long white hose.",
+      "The field has been covered with a tarp.",
+      "He's marking a line on a sports field."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "남자가 사이드라인을 따라 잔디를 깎고 있다.",
+        "남자가 긴 흰 호스를 말고 있다.",
+        "운동장이 천막으로 덮여 있다.",
+        "남자가 운동장에 선을 긋고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "association",
+      "position"
+    ],
+    "explain": "(D) ‘marking a line’는 선을 긋는다는 뜻이다. 남자는 바퀴 달린 도색 기계를 잡고 있고 그 뒤 잔디에 곧은 흰 선이 보인다. (A)는 바닥에서 풀을 깎아낸 흔적이 없다, (B)는 흰 물체는 말아 놓는 호스가 아니라 잔디의 선이다, (C)는 잔디는 덮개에 가려지지 않았다."
+  },
+  {
+    "id": "m-p1-49-03",
+    "test": 49,
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "warehouse",
+    "image": "images/mock/m1-49-3-v2.webp",
+    "alt": "선반 윗단과 그 아래 단에 상자가 나뉘어 놓여 있다. 오른쪽 바닥에도 상자 하나가 있다.",
+    "choices": [
+      "They're opening a box with a knife.",
+      "The shelves are completely empty.",
+      "Some boxes are already stored on the shelves.",
+      "A box is being pushed across the floor."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "두 사람이 칼로 상자를 열고 있다.",
+        "선반들이 완전히 비어 있다.",
+        "상자 몇 개가 이미 선반에 놓여 있다.",
+        "상자 하나가 바닥을 따라 밀리고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "position",
+      "being"
+    ],
+    "explain": "(C) ‘already stored on the shelves’는 이미 선반 위에 보관돼 있다는 뜻이다. 선반 윗단과 가운데 단에 상자가 놓여 있다. (A)는 칼로 상자를 여는 사람이 없다, (B)는 선반은 비어 있지 않다, (D)는 오른쪽 상자는 바닥에 놓인 채 움직이는 사람이 없다."
+  },
+  {
+    "id": "m-p1-49-04",
+    "test": 49,
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "restaurant",
+    "image": "images/mock/m1-49-4-v2.webp",
+    "alt": "두 사람이 작업대 위 접시 건조대 쪽으로 손을 내밀고 있다. 접시는 건조대에 세워져 있고 왼쪽에 한 장이 더 놓여 있다.",
+    "choices": [
+      "They're stacking plates in a cupboard.",
+      "They're wiping a counter with a towel.",
+      "Several plates are standing in a drying rack.",
+      "All of the plates have been put away."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "두 사람이 찬장에 접시를 쌓고 있다.",
+        "두 사람이 행주로 조리대를 닦고 있다.",
+        "접시 여러 장이 건조대에 세워져 있다.",
+        "모든 접시가 다 정리되어 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "action",
+      "position"
+    ],
+    "explain": "(C) ‘standing in a drying rack’는 건조대의 칸에 세워져 있다는 뜻이다. 접시 가장자리가 탁자 위 금속 건조대의 칸 사이에 보인다. (A)는 접시가 찬장 안에 있지 않다, (B)는 두 사람 손에 닦는 천이 없다, (D)는 건조대 바깥 탁자에도 접시 한 장이 남아 있다."
+  },
+  {
+    "id": "m-p1-49-05",
+    "test": 49,
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "transport",
+    "image": "images/mock/m1-49-5-v2.webp",
+    "alt": "철로 위 화물용 평판차에 벽이 골진 컨테이너 두 개가 나란히 실려 있다.",
+    "choices": [
+      "A train is being washed at a depot.",
+      "Two containers have been loaded onto a railcar.",
+      "The containers are being opened for inspection.",
+      "The railcar is empty and ready for loading."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "기차가 차량기지에서 세차되고 있다.",
+        "컨테이너 두 개가 화차 위에 실려 있다.",
+        "컨테이너들이 점검을 위해 열리고 있다.",
+        "화차가 비어 있어 짐을 실을 준비가 되어 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "absent",
+      "position"
+    ],
+    "explain": "(B) ‘loaded onto a railcar’는 철도 차량에 실려 있다는 뜻이다. 컨테이너 두 개를 받친 평판차 아래 바퀴와 레일이 보인다. (A)는 차량을 세척하는 물이나 작업자가 없다, (C)는 컨테이너는 닫혀 있는 상태다, (D)는 화차 위에는 컨테이너가 두 개 있어 비어 있지 않다."
+  },
+  {
+    "id": "m-p1-49-06",
+    "test": 49,
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "store",
+    "image": "images/mock/m1-49-6-v2.webp",
+    "alt": "선반과 서랍장 위 벽에 자전거 바퀴 세 개가 서로 다른 높이로 걸려 있다.",
+    "choices": [
+      "A bicycle is being assembled on the floor.",
+      "The tires have been stacked in a corner.",
+      "Some wheels are being attached to a frame.",
+      "Bicycle wheels are hanging on a wall."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "자전거 한 대가 바닥에서 조립되고 있다.",
+        "타이어들이 구석에 쌓여 있다.",
+        "바퀴 몇 개가 프레임에 장착되고 있다.",
+        "자전거 바퀴들이 벽에 걸려 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "absent"
+    ],
+    "explain": "(D) ‘bicycle wheels are hanging’는 자전거 바퀴가 매달려 있다는 뜻이다. 바퀴 세 개의 위쪽이 벽에서 나온 고리에 걸려 있다. (A)는 바닥에 조립 중인 자전거가 없다, (B)는 타이어는 구석에 쌓여 있지 않다, (C)는 바퀴가 자전거 몸체에 붙어 있지 않다."
+  }
+]
