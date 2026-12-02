@@ -11,6 +11,8 @@
 | 62 | 200 | 12 | 9 | 2 |
 | 63 | 200 | 10 | 9 | 1 |
 | 64 | 200 | 11 | 7 | 2 |
+| 65 | 200 | 9 | 9 | 1 |
+| 합계 | 2,000 | 110 | 115 | 21 |
 
 ## 지적 사항
 
@@ -67,7 +69,7 @@
 | m-p4-57-05 1번 | medium | Part 4의 독백인데 영어 질문이 복수 화자 `the speakers`를 전제한다. | 질문을 `What is the speaker discussing?`로 고친다. |
 | m-p4-57-07 2번 | high | 대본 번역에 중국어 `单价`가 섞여 있다. | 해당 문장을 `공동 구매로 책 한 권당 가격이 내려갔고, 덕분에 서점들은 영업 시간을 늘릴 수 있게 됐습니다.`로 고친다. |
 | m-p4-57-08 3번 | critical | 독립형 선반 사용(C)과 구멍을 전혀 뚫지 않음(A)이 같은 대안으로 성립한다. 대본에는 독립형 선반에 구멍을 뚫어야 한다는 조건이 없다. | (A)를 `Use the original short anchors` / `처음 제안한 짧은 앵커를 쓴다`로 교체한다. |
-| m-p5-57-06 | critical | `summon a taxi for the guest`와 `arrange a taxi for the guest`가 모두 문법·업무 문맥에 맞는다. | `summon`을 `dispatch`로 바꾸면 운송 관리 문맥에서는 여전히 가능하므로, 해당 보기를 `assign` 대신 `assemble`로 교체한다. 해설은 `손님을 위해 택시를 마련하겠다는 뜻이므로 arrange가 맞다.`로 정리한다. |
+| m-p5-57-06 | critical | `summon a taxi for the guest`와 `arrange a taxi for the guest`가 모두 문법·업무 문맥에 맞는다. | `summon`을 `assemble`로 교체한다. 해설은 `손님을 위해 택시를 마련하겠다는 뜻이므로 arrange가 맞다.`로 정리한다. |
 | m-p5-57-07 | critical | 정책이 그날 시행되는 `on the first`와 늦어도 그날까지 시행되는 `by the first`는 모두 자연스럽다. | `by`를 `during`으로 교체한다. 번역은 `새 정책은 다음 달 1일부터 시행된다.`로 유지한다. |
 | m-p5-57-10 | high | 영문에 소유자의 이름이 없지만 한국어 번역에 노바크 씨가 새로 등장한다. | 번역을 `회의실에서 발견된 공책은 그녀의 것이어서 담당자가 돌려주었다.`로 고친다. |
 | m-p5-57-17 | high | `designed intuitively`는 직관에 따라 설계했다는 뜻으로도 읽힌다. 번역과 출제 근거는 직원에게 직관적으로 쓰기 쉬운 앱을 의도한다. | 지문을 `The new scheduling app was designed to be ------- for staff with little technical experience.`로 바꾸고 정답을 `intuitive`로 지정한다. 해설에서 `be` 뒤 형용사가 앱의 특성을 나타낸다고 설명한다. |
@@ -103,7 +105,7 @@
 | m-p5-58-14 | critical | 수치를 기록한 때가 `before`로 이미 명시돼 있어 `had been recorded`와 `were recorded` 모두 자연스럽다. | `were recorded`를 `were recording`으로 바꾸고, 해설을 `수치는 기록되는 대상이므로 수동태가 필요하다. 보고서가 발행되기 전의 기록을 말하므로 had been recorded가 맞다.`로 고친다. |
 | m-p5-58-25 | critical | 창고 폐쇄가 재고 조사 완료 순간까지 계속되거나 조사를 마치는 동안 계속된다는 해석이 둘 다 가능하다. | `while`을 `despite`로 교체해 `remain closed`가 나타내는 계속 기간과 `until`이 유일하게 맞게 한다. |
 | m-p6-58-02 4번 | critical | 자전거를 빼갈 때 태그를 반납하는 절차와 태그를 제시하는 절차가 모두 가능하다. 태그를 사무실에 남겨야 한다는 단서는 없다. | 직전 문장에 `The desk keeps each tag for the next renter.` / `데스크는 다음 이용자가 쓰도록 태그를 보관합니다.`를 추가하고 `present`를 `rearrange`로 교체한다. |
-| m-p6-58-03 2번 | critical | 표시 정답 Whereas를 넣으면 앞 문장이 마침표로 끝나고 `Whereas this time we want ...`가 종속절 조각으로 남는다. 다른 세 접속사도 완전한 문장을 만들지 못한다. | 영어 지문을 `Last year's report used too many pictures of headquarters, {2} this time we want a clearer view of daily operations in the branches.`로 바꾼다. |
+| m-p6-58-03 2번 | critical | 표시 정답 Whereas를 넣으면 앞 문장이 마침표로 끝나고 `Whereas this time we want ...`가 종속절 조각으로 남는다. 다른 세 접속사도 완전한 문장을 만들지 못한다. | 영어 지문을 `Last year's report used too many pictures of headquarters, {2} this time we want a clearer view of daily operations in the branches.`로 바꾸고, `Whereas`를 포함한 네 보기의 첫 글자를 소문자로 고친다. |
 | m-p6-58-03 3번 | critical | `a short summary of each scene`과 `a short caption of each scene`은 둘 다 장면을 열다섯 단어 안으로 덧붙인다는 문맥과 맞는다. | 지문을 `Please include a short {3} under each photograph, no more than fifteen words.`로 고치고 `summary`를 `footage`로 교체한다. |
 | m-p7-58-08 3번 | critical | 보증 적용 구성품을 바퀴와 페달로 명시했으므로 끈(D)뿐 아니라 선반(C)도 적용 대상에 없다. | 지문에 선반도 보증된다고 명시한다. `A two-year parts guarantee covers the wheels, pedal, and shelves, but not the straps.` |
 | m-p7-58-13 3번 | high | 영어의 `played a second time`은 한 파일이 다시 재생되었다는 의미지만 번역 `두 번째로 재생된 파일`은 재생 순서를 묻는다. | 한국어 질문을 `시험 중 한 번 더 반복 재생된 파일은 무엇인가?`로 고친다. |
@@ -128,7 +130,7 @@
 | m-p6-59-01 3번 | high | 메모 날짜가 4월 29일인데 `finished the April 30 count`로 이후 날짜의 조사가 완료됐다고 서술한다. | 제목부 날짜를 `May 1` / `5월 1일`로 바꾼다. |
 | m-p6-59-02 3번 | critical | 주어 `the guest`는 3인칭 단수라 `collects`가 필요하다. 선택지 `collect`를 넣으면 수일치 오류가 나고 나머지도 이 미래 시간절에 맞지 않는다. | 표시 정답 `collect`를 `collects`로 고친다. 해설을 `미래 시점을 나타내는 until절에는 현재형을 쓰며 the guest가 단수이므로 collects가 맞다.`로 바꾼다. |
 | m-p6-59-03 1번 | critical | 지급이 일시 중지됐으므로 `The delay has now been resolved`와 `The discrepancy has now been resolved` 모두 앞 문장을 받아 자연스럽다. | `delay`를 `delivery`로 교체하고 해설에 서로 다른 은행 정보가 해소됐다는 점을 명시한다. |
-| m-p6-59-03 2번 | critical | 공급업체 기록을 고친 것이 청구서 승인에 선행하면서 승인 사유도 되므로 `After`와 `Because`가 모두 자연스럽다. | `Because`를 `Unless`와 겹치지 않는 `In spite of`로 교체한다. `After`가 두 완료 사건의 시간 순서를 연결한다고 설명한다. |
+| m-p6-59-03 2번 | critical | 공급업체 기록을 고친 것이 청구서 승인에 선행하면서 승인 사유도 되므로 `After`와 `Because`가 모두 자연스럽다. | `Because`를 `In spite of`로 교체한다. `After`가 두 완료 사건의 시간 순서를 연결한다고 설명한다. |
 | m-p6-59-04 1번 | critical | 신규 서비스의 운영 시간 안내에는 `is offered`와 `will be offered`가 모두 가능하다. | `will be offered`를 `offers itself`로 교체하고 해설에 현재 운영 중인 서비스의 통상 시간을 설명한다고 적는다. |
 | m-p7-59-10 1번 | high | 양식 없이도 요청을 보낼 수 있으며 대기 명단에 남는다. 양식은 요청을 제출하기 위한 필수 첨부물이 아니라 예약 확정 조건이다. | 질문을 `What must be attached before a reservation can be confirmed?` / `예약이 확정되려면 무엇을 첨부해야 하는가?`로 고친다. |
 | m-p1-60-01 | critical | 여자는 직사각형 물체를 선반 앞에 내밀고 있다. 책을 선반에서 꺼내는 중인지 넣는 중인지 사진으로 가를 수 없다. alt의 안경과 포개진 책이 있는 탁자는 보이지 않는다. | 정답을 `A woman is standing beside a shelf with several books on it.` / `여자가 책 여러 권이 놓인 선반 옆에 서 있다.`로 바꾼다. alt와 해설에서도 동작 방향을 언급하지 않는다. |
@@ -197,7 +199,7 @@
 | m-p5-62-09 | high | 번역에서 운전면허증과 신용카드를 모두 보증금으로 요구한다고 읽힌다. | 영어를 `The rental company requires a valid driver's license and takes a deposit on a credit card.`로 명료화한 뒤 해당 단어를 빈칸으로 둔다. 한국어는 `렌터카 회사는 유효한 운전면허증을 요구하며 신용카드로 보증금을 받는다.`로 고친다. |
 | m-p5-62-18 | critical | 연결 열차가 아직 출발하지 않은 상황이라면 지난 지연을 가정으로 두고 `we would catch`를 쓰는 혼합가정문도 성립한다. | 지문에 `The connecting train left an hour ago.`를 앞 문장으로 추가해 가정의 결과 시점을 과거로 고정한다. |
 | m-p5-62-27 | critical | 미래 기한과 함께 `will open`과 `will have opened` 모두 세 역을 연말까지 개통한다는 말이 된다. | `will open`을 `will have been opened`로 바꿔 `the city`가 주어인 능동 구문에 맞지 않게 한다. |
-| m-p5-62-28 | critical | `a secure checkpoint`와 `a security checkpoint`가 모두 안전 절차를 거치는 검색 지점이라는 문맥에서 가능하다. 해설의 '형용사 secure는 명사를 수식하지 못한다'는 설명도 틀렸다. | `secure`를 `security's` 대신 `securingly`로 교체하고 해설을 `security checkpoint는 보안 검색대를 가리키는 명사구다.`로 고친다. |
+| m-p5-62-28 | critical | `a secure checkpoint`와 `a security checkpoint`가 모두 안전 절차를 거치는 검색 지점이라는 문맥에서 가능하다. 해설의 '형용사 secure는 명사를 수식하지 못한다'는 설명도 틀렸다. | `secure`를 `secures`로 교체하고 해설을 `security checkpoint는 보안 검색대를 가리키는 명사구다.`로 고친다. |
 | m-p6-62-04 3번 | critical | 흠집이 어제 이미 있었다는 문장은 신고가 과거라는 단서로 충분하지 않다. 현재까지 유효한 보고 `has reported`와 완료된 신고 `reported`가 모두 가능하다. | 지문을 `The previous driver {3} the scratch on the rear door on yesterday morning's return form.`으로 고친다. |
 | m-p7-62-03 1번 | high | `single-trip cover`는 여행 한 건에 적용되는 보장이며 귀국할 때 끝난다. 번역의 `편도 여행 보장`은 돌아오는 편을 보장하지 않는 뜻으로 바뀐다. | 제목·첫 문장·질문을 `단일 여행 보장`, `단일 여행 보장은 보험료를 납부하면 시작해 여행자가 귀가할 때 끝납니다.`, `단일 여행 보장은 언제 시작되는가?`로 맞춘다. |
 | m-p7-62-09 3번 | high | 질문은 `issued`가 3문단에 있다고 하지만 단어는 5문단의 `After the visa is issued`에 있다. | 질문을 `In the paragraph beginning “Applicants who make a mistake,” the word “issued” is closest in meaning to …`로 고치고 한국어도 마지막 문단을 가리키게 한다. |
@@ -218,7 +220,7 @@
 | m-p5-63-16 | critical | `rested for ten minutes before it was served`와 `had been resting for ten minutes before it was served`는 모두 조리 후 10분간 둔 상태를 설명한다. | `rested`를 `rests`로 교체하고, 해설에서 서빙 시점까지 이어진 상태를 과거완료진행형이 나타낸다고 적는다. |
 | m-p5-63-26 | critical | `require that` 뒤에 `be stored`를 쓰는 가정법과 `is stored`를 쓰는 영국 영어 용법 모두 가능하다. | 오답 `is stored`를 `are stored`로 교체한다. `seafood`를 불가산 단수로 사용한 이 문장에서는 `are stored`가 맞지 않는다. |
 | m-p5-63-29 | critical | `usage of local ingredients`도 지역 식재료를 사용하는 행위를 뜻한다. 해설의 용법·사용량으로만 한정하는 구별은 이 문맥에 적용할 수 없다. | `usage`를 `usable`로 교체한다. 해설을 `the chef's use of local ingredients는 셰프가 지역 식재료를 사용하는 것을 뜻한다.`로 바꾼다. |
-| m-p6-63-02 4번 | critical | 단체가 도착할 때 `When`과 도착 전에 `Before` 모두 착석 전에 최종 인원을 확인하라는 자연스러운 절차다. | 지문을 `{4} the group checks in at the host stand, confirm the final number before seating them.`으로 바꾸고 `Before`를 `In case`로 교체한다. |
+| m-p6-63-02 4번 | critical | 단체가 도착할 때 `When`과 도착 전에 `Before` 모두 착석 전에 최종 인원을 확인하라는 자연스러운 절차다. | 지문을 `{4} the group checks in at the host stand, confirm the final number before seating them.`으로 바꾸고 `Before`를 `Despite`로 교체한다. |
 | m-p7-63-06 3번 | high | 공지의 불이익은 `next year`에 초대하지 않는 것이다. 정답은 향후 모든 축제에 초대받지 못한다고 넓혀 말한다. | 정답을 `They will not be invited back next year.` / `다음 해 축제에 다시 초대되지 않는다.`로 고친다. |
 | m-p7-63-11 3번 | critical | 9일 전에 접수돼 14일 사전 예약 요건을 어겼다. 보증금 448.50달러는 기본 패키지의 25%일 뿐이며, 커피와 디저트를 포함한 주문액 2,158달러의 25%는 539.50달러다. | 안내문을 `A deposit of 25 percent of the base package price, excluding extras, is required to hold the date.`로 고친다. 해설에 추가 항목을 제외한 기본 금액 1,794달러의 25%라는 계산을 넣는다. |
 | m-p7-63-11 4번 | high | `China`는 식기 문맥에서 도자기 식기라는 뜻이다. 번역 보기와 해설의 `중국기`는 해당 물품을 설명하지 못한다. | 한국어 보기는 `모든 패키지에 도자기 식기와 서빙 인력이 포함된다.`로, 해설은 `도자기 식기와 2시간의 서빙 인력은 그랜드 하스에만 포함된다.`로 바꾼다. |
@@ -243,3 +245,22 @@
 | m-p7-64-12 5번 | high | 약관은 파손된 상품을 교환하거나 크레딧을 발행한다고 한다. 이 고객에게 크레딧을 주기로 정해졌다는 근거는 없다. | 질문을 `If Ferro & Fold issues a full credit for the three damaged shelves, how much will it be?` / `파손 선반 세 개에 대해 전액을 크레딧으로 처리한다면 얼마인가?`로 고친다. |
 | m-p7-64-13 4번 | critical | 규정은 불량품에 수리·교체·환불이 모두 가능하다고 한다. 고객이 환불을 선호한다는 사실만으로 수리(C)와 환불(B) 중 하나를 확정할 수 없다. | 질문을 `Why is the lamp eligible to be returned?`로 고치고 정답을 `The switch is faulty, and Ms. Beck is within the 90-day return period.`로 한다. 보기는 `It was unused.`, `The switch is faulty, and Ms. Beck is within the 90-day return period.`, `It was bought with a gift card.`, `Ms. Beck kept the original box.`로 맞춘다. |
 | m-p7-64-15 2번 | high | 해설은 생일인 달에 적립률이 두 배가 된다고 한다. 지문은 생일 포인트가 자동 지급된다고만 한다. | 해설의 마지막 부분을 `생일인 달에는 생일 포인트가 자동 지급되지만, 이 보너스는 친구가 첫 구매를 했을 때 받는다.`로 바꾼다. |
+| m-p1-65-01 | critical | 여자가 들고 있는 줄처럼 보이는 물체는 보이지만 이름표를 끼우는 부분이 구별되지 않는다. 탁자 위에도 등록 양식 더미가 없다. | 정답을 `A woman is standing behind a counter, holding a cord.` / `여자가 카운터 뒤에 서서 줄을 손에 들고 있다.`로 바꾸고 alt와 해설에서 이름표 부착과 양식 더미를 삭제한다. |
+| m-p1-65-02 | critical | 두 사람 앞에 패널 두 장은 보이지만 공구로 볼트를 조여 고정하는 동작은 확인할 수 없다. alt에 적힌 안전모도 보이지 않는다. | 정답을 `Two people are standing behind a pair of panels.` / `두 사람이 패널 두 장 뒤에 서 있다.`로 고치고 alt에서 렌치, 볼트, 안전모를 지운다. |
+| m-p1-65-03 | high | 그림의 높이가 서로 다르고 벤치가 벽 앞에 있다. alt와 해설은 같은 높이, 방 가운데 벤치와 오른쪽 그림 앞의 로프 차단막을 묘사한다. | alt를 `벽에 액자 그림 세 점이 서로 조금 다른 높이로 걸려 있고, 벽 앞에 빈 벤치가 있다.`로 바꾼다. 해설에서 로프 차단막이 세워져 있다는 문장을 지운다. |
+| m-p1-65-04 | critical | 사진에는 사람 세 명과 기둥에 고정된 직사각형 판이 있다. 가이드가 작은 깃발을 높이 들었는지 보이지 않고 alt의 여행객 네 명과도 다르다. | 정답을 `Three people are standing near a sign on a post.` / `세 사람이 기둥에 붙은 표지판 근처에 서 있다.`로 바꾸고 alt와 해설을 같은 장면으로 맞춘다. |
+| m-p1-65-05 | critical | 인물이 받침대 위 조명 같은 물체에 손을 댄 상태지만 각도를 조정하는지 알 수 없다. 스피커와 목에 걸린 헤드폰도 보이지 않는다. | 정답을 `A man is standing beside a light mounted on a stand.` / `남자가 받침대에 고정된 조명 옆에 서 있다.`로 바꾸고 alt와 해설에서 방향 조절 동작을 지운다. |
+| m-p1-65-06 | high | 사진에는 철제 문 한 개와 그 앞에 늘어진 둥근 고리들이 보인다. alt와 해설의 개찰구 세 개·유모차·매표소는 보이지 않는다. | alt를 `철제 문 앞쪽에 고리로 된 줄이 가로로 늘어져 있다.`로 바꾸고 해설에서 다른 개찰구와 유모차를 지운다. |
+| m-p1-65-01~06 | medium | Part 1 6장이 무채색 3D 렌더이며 줄, 가이드 깃발, 조명 조절 등 작은 소품과 손동작의 구분이 어렵다. | 등록 데스크와 행사장 실제 사진으로 교체한다. 1번의 원래 보기를 유지한다면 이름표와 줄을 연결하는 클립 및 손의 접점을 보여 준다. |
+| m-p3-65-01 3번 | high | 직원은 10분 뒤에 다시 오거나 문자를 받는 두 방법을 제안하며, 고객이 어느 방법을 고르는지 대본에 없다. | 질문을 `How does the man offer to notify the woman when the badge is ready?` / `직원은 배지가 준비되면 어떤 방식으로 알리겠다고 제안하는가?`로 바꾼다. |
+| m-p3-65-02 3번 | high | 커피 머신을 어떻게 하라는 질문의 정답 `Get coffee from the hospitality area`는 기기에 할 조치를 말하지 않는다. 대본은 플러그를 뽑고 같은 회로에 다시 연결하지 말라고 한다. | 정답을 `Unplug it and keep it off that circuit.` / `플러그를 뽑고 그 회로에는 다시 연결하지 않는다.`로 바꾼다. |
+| m-p3-65-03 1번 | high | 영어 대본의 미술관 `reinstallation`은 전시 설치를 다시 한다는 뜻이다. 정답과 번역은 갤러리 건물을 보수하는 `renovation`이라고 적었다. | 정답을 `The east gallery is closed while the exhibits are being reinstalled.` / `동쪽 전시실에서 전시물을 다시 설치하느라 문을 닫았다.`로 바꾼다. |
+| m-p3-65-12 1번 | high | 원본 B의 `One hundred eighteen`은 한국어에서 `120명`, 원본 C의 `One hundred twenty`는 `118명`이다. 한국어 채점 보기가 인원 정보를 뒤집는다. | `ko.choices`를 원본 배열 순서대로 `112명`, `118명`, `120명`, `108명`으로 고친다. |
+| m-p3-65-12 2번 | critical | 4번 테이블은 카트가 계속 지나는 곳이면서 표상 10석이 이미 다 찼다. 코르발란 씨에게 부적합한 이유로 화면 (C) 만석과 (D) 카트 통행이 모두 맞는다. | 질문을 `What problem near table four does the woman mention?` / `여자가 말한 4번 테이블 주변의 문제는 무엇인가?`로 바꾸거나, `It is already full.`을 `It is close to a loudspeaker.`로 교체한다. |
+| m-p3-65-12 3번 | high | 원본 영어 보기는 2번, 4번, 11번, 9번 테이블 순서인데 한국어는 9번, 2번, 4번, 11번이다. 화면에서 11번이라는 한국어 보기가 정답으로 채점된다. | `ko.choices`를 `2번 테이블`, `4번 테이블`, `11번 테이블`, `9번 테이블`로 배열한다. `choiceOrder` 적용 후 화면 (C)는 9번 테이블이어야 한다. |
+| m-p4-65-09 1번 | high | 오크도 수용 인원·프로젝터·무단차 요건을 충족한다. 메이플만 구별하는 것은 오후 2시 투어 가능 여부인데 질문은 행사장 요건만 묻는 것으로 읽힌다. | 질문을 `Which room meets the group's needs and is available for the 2 P.M. tour?` / `단체 요건을 충족하고 오후 2시에 둘러볼 수 있는 방은 어디인가?`로 고친다. |
+| m-p5-65-13 | critical | `the allowed time`은 허용된 발표 시간이고 `the allotted time`은 배정된 발표 시간이다. 발표 일정표에 두 표현이 모두 자연스럽다. | `allowed`를 `awaited`로 교체하고 해설을 `allotted time은 발표에 배정된 시간을 뜻한다.`로 고친다. |
+| m-p5-65-17 | critical | 정보 데스크의 무료 대여를 `borrow audio guides free of charge`와 `rent audio guides free of charge` 모두로 안내할 수 있다. | `rent`를 `rented`로 교체하고 `can` 다음에 동사 원형이 온다고 설명한다. |
+| m-p6-65-01 3번 | critical | `By then, volunteers will prepare …`와 `By then, volunteers will have prepared …` 모두 개장 전에 준비를 마치겠다는 맥락에 맞는다. | `will prepare`를 `will have been prepared`로 교체한다. 해설에 자원봉사자가 준비하는 주체라는 점과 오전 9시까지 완료된다는 점을 적는다. |
+| m-p7-65-01 4번 | high | 10시 30분 출발은 `could`로 제안되었고 마지막 메시지는 명단 확정 후 가이드 두 명을 확정하겠다고 한다. 질문과 보기는 출발을 확정한다. | 질문을 `What is proposed for half past ten?` / `오전 10시 30분 일정으로 어떤 제안이 나왔는가?`로 바꾸고 정답을 `A second guide could start a tour.`로 고친다. |
+| m-p7-65-15 4번 | critical | 오후 2시 투어에는 세 자리만 남았는데 손의 신청은 성인 네 명이다. 실제 청구액을 묻는 현재 질문에서 40달러는 네 명 모두 투어가 확정된다는 전제가 필요하다. | 오후 투어 잔여석은 유지하고 질문을 `What would Mr. Thorne's group pay if all four places were available?` / `네 자리가 모두 확보된다면 손 씨 일행의 투어 요금은 얼마인가?`로 바꾼다. |
