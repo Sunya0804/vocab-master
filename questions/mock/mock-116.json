@@ -539,9 +539,9 @@
             "광택을 낸 황동이에요.",
             "예비 라벨은 잠글 수 있는 제 서랍에 보관할게요."
           ],
-          "q": "보관실 문이 아직 제대로 잠기지 않아요."
+          "q": "보관실 문이 아직 걸쇠에 제대로 걸리지 않아요."
         },
-        "explain": "창고 문이 잘 잠기지 않는다는 말에 (C)는 “in my locked drawer”에 예비 라벨을 보관하겠다고 대응한다. (A)의 룸메이트 이사나 (B)의 광택이 나는 황동 마감은 물품을 안전하게 보관할 대책이 아니다. locked drawer는 ‘잠긴 서랍’이다.",
+        "explain": "보관실 문이 걸쇠에 제대로 걸리지 않자 (C)는 “in my locked drawer”에 예비 라벨을 보관하겠다고 대응한다. (A)의 룸메이트 이사나 (B)의 광택이 나는 황동 마감은 물품을 안전하게 보관할 대책이 아니다. locked drawer는 ‘잠긴 서랍’이다.",
         "trap": [
           "similar-sound",
           "related-word"
@@ -902,7 +902,7 @@
             "q": "What did the factory do?",
             "choices": [
               "It installed the dials on the lamps.",
-              "It supplied the revised dials for free.",
+              "It supplied the revised dials at no additional charge.",
               "It increased its delivery charges.",
               "It printed a new set of labels."
             ],
@@ -910,7 +910,7 @@
             "ko": {
               "choices": [
                 "조명에 다이얼을 설치했다.",
-                "개선한 다이얼을 무료로 공급했다.",
+                "개선한 다이얼을 추가 비용 없이 공급했다.",
                 "배송료를 올렸다.",
                 "라벨을 새로 인쇄했다."
               ],
@@ -1508,7 +1508,7 @@
           }
         ],
         "scriptKo": [
-          "라베사 메디컬 접수팀에서 스페인어 전화 안내 녹음을 도와줄 수 있냐고 했어요. 일부 메뉴 번호가 예상과 다른 순서로 읽힌 것 같대요.",
+          "라베사 메디컬 접수팀에서 스페인어 전화 안내 녹음을 도와줄 수 있냐고 했어요. 일부 메뉴 선택지가 예상과 다른 순서로 읽힌 것 같대요.",
           "전화 건 사람처럼 선택지를 하나씩 들어 봐야겠어요. 접수대에 전화벨이 울리지 않게 녹음에 접속할 수 있나요?",
           "작업 안내서 맨 위에 있는 시험용 번호를 쓰세요. 그 번호로 걸면 항상 메뉴가 먼저 나와요.",
           "그럼 빈 회의실에서 전화해 볼게요. 각 부분을 두 번 이상 들어야겠어요.",
@@ -1721,7 +1721,7 @@
         ],
         "scriptKo": [
           "직원 출입구 단차에 관한 손글씨 신고서가 건의함에 세 장 있어요. 안전 회의 자료로 타이핑할까요?",
-          "네, 다만 각각 따로 작성해 주세요. 하나는 고무 매트 끝부분 문제고, 나머지는 단차 자체가 높다는 내용이에요.",
+          "네, 다만 각각 따로 작성해 주세요. 하나는 고무 매트 끝부분 문제고, 나머지 두 건은 단차의 높이에 관한 내용이에요.",
           "같은 분류로 세 건을 세려고 했어요. 그러면 스프레드시트가 더 깔끔하거든요.",
           "바닥은 스프레드시트가 아니잖아요. 매트와 단차에는 서로 다른 해결책이 필요해요.",
           "알겠어요. 두 원인에 대해 열을 나눌게요. 출입구 사진도 필요하세요?",
@@ -1932,7 +1932,7 @@
           }
         ],
         "scriptKo": [
-          "한 고객이 휴대용 스캐너를 차 안에서 세워 둘 받침대가 필요하대요. 스캐너 밑면이 23센티미터이고, 기술자가 운반 카트 없이 계단 위로 들고 올라가야 해요.",
+          "한 고객이 휴대용 스캐너를 차 안에서 세워 둘 받침대가 필요하대요. 스캐너 밑면의 너비가 23센티미터이고, 기술자가 운반 카트 없이 계단 위로 들고 올라가야 해요.",
           "그럼 밑면을 올릴 수 있으면서 운반용 끈이 달린 모델이 필요하네요. 여기 있는 받침대는 모두 높이가 충분하니 높이로는 고를 수 없어요.",
           "고르고 나서 수리 창구에서 찾아갈 수 있게 따로 놓을게요.",
           "작업장에서 아직 종이 대여증을 나눠 주나요?",
@@ -2196,7 +2196,7 @@
           },
           {
             "s": "M",
-            "t": "Let's get a spare power cable as well. Last time we almost ran out halfway through."
+            "t": "Let's get a spare power cable for the camera as well. Last time its battery almost ran out halfway through."
           },
           {
             "s": "W",
@@ -2208,7 +2208,7 @@
           "업무 중 이미 조절식 받침대를 쓰는 사람을 모집해야겠네요. 시험 시간 내내 책상 조절법을 가르칠 수는 없으니까요.",
           "좋아요. 화면을 읽으려고 멈추는 위치에 관한 질문을 추가할게요.",
           "얼굴이 녹화되지 않도록 키보드를 향해 카메라를 설치할게요.",
-          "예비 전원 케이블도 구합시다. 지난번엔 중간에 전원이 거의 다 떨어졌어요.",
+          "카메라용 예비 전원 케이블도 구합시다. 지난번에는 도중에 카메라 배터리가 거의 방전됐어요.",
           "맞아요. 패널은 한 패널을 통째로 섭외하세요. 방에 아홉 자리 있고, 조사에는 적어도 일곱 명이 필요해요."
         ],
         "graphic": {
@@ -3319,7 +3319,7 @@
             "type": "detail",
             "q": "Why did the branches submit claims?",
             "choices": [
-              "Merchandise fixtures arrived damaged.",
+              "Some display cases were damaged.",
               "Delivery charges were collected twice.",
               "The supplier delayed a training visit.",
               "Customer returns were sent to the wrong branch."
@@ -3631,12 +3631,12 @@
         "choices": [
           "retain",
           "issue",
-          "file",
+          "cancel",
           "trace"
         ],
         "answer": 1,
         "ko": "청구서에 중복 항목이 있음을 발견한 회계 담당자는 공급업체에 새 번호로 수정 송장을 발행해 달라고 했다.",
-        "explain": "“a corrected invoice under a new number”를 고객에게 내어 줄 때는 (B) issue를 쓴다. (A)는 계속 보유하다, (C)는 보관하거나 제출하다, (D)는 경로를 추적하다로, 수정 송장을 새 번호로 발행한다는 뜻이 없다. duplicate line은 ‘중복 항목’이다.",
+        "explain": "중복 항목을 발견한 뒤 ‘a corrected invoice under a new number’를 요청하므로 (B) issue가 맞다. (A) retain은 기존 서류를 보관하는 동사이고, (C) cancel은 송장을 무효로 만들며, (D) trace는 기록의 경로를 추적한다. ‘issue an invoice’는 송장을 발행하다는 뜻이다.",
         "id": "m-p5-116-16",
         "test": 116
       },
@@ -3859,8 +3859,8 @@
           "audit"
         ],
         "answer": 1,
-        "ko": "건물주는 사전 통보 없이 이미 자물쇠를 바꾼 임차인들에게 설치비를 면제해 주기로 했다.",
-        "explain": "“locks had already been changed without notice”라고 했으므로 미리 알리지 않고 자물쇠를 바꾼 임차인들에게 설치비를 면제하는 (B) waive가 맞다. (A)는 비용 추산, (C)는 다른 금액에서의 차감, (D)는 회계 점검이어서 청구를 포기한다는 뜻이 아니다. fitting fee는 ‘장착비’다.",
+        "ko": "건물주는 사전 통보 없이 자물쇠가 이미 교체된 임차인들에게 설치비를 면제해 주기로 했다.",
+        "explain": "‘locks had already been changed without notice’는 교체한 사람이 누구인지 밝히지 않고, 임차인에게 알리지 않은 채 자물쇠가 이미 바뀌었다는 뜻이다. 설치비를 받지 않기로 했으므로 (B) waive가 맞다. (A)는 비용 추산, (C)는 다른 금액에서의 차감, (D)는 회계 점검이어서 청구를 포기한다는 뜻이 아니다. fitting fee는 ‘장착비’다.",
         "id": "m-p5-116-30",
         "test": 116
       }
@@ -4941,7 +4941,7 @@
                 "고객이 정기적으로 잘못된 파일을 보냈다.",
                 "일정표에 프린터 모델 이름이 없었다.",
                 "다른 인쇄 작업 때문에 대조 작업이 중단될 수 있었다.",
-                "일부 견본 인쇄에 손상되지 않은 용지가 필요했다."
+                "일부 견본 인쇄에 훼손되지 않은 작업 지시서가 필요했다."
               ],
               "q": "작업자들은 왜 문제를 제기했는가?"
             },
@@ -5138,7 +5138,7 @@
               "Perlune Service Center"
             ],
             "body": [
-              "Our printed repair quotes have room for a model name on only one line. [1] Customers are sometimes unable to match that line to the product label because the full name on the label continues beyond the edge of the quote. Last winter, two customers authorized work on one item and later called to say that they thought the quote referred to another.",
+              "Our printed repair quotes have room for a model name on only one line. [1] Customers are sometimes unable to match that line to the product label because the quote cuts off the full name shown on the label. Last winter, two customers authorized work on one item and later called to say that they thought the quote referred to another.",
               "Beginning next month, type the short version of the model name from the reference binder. [2] Use that divider even when the index shows the full name under a different tab. The binder is on the tall shelf above the quote printer, next to the forms for ordering parts. If a model has no entry, write its full name on the second line of the quote by hand and contact the parts desk, which will add the short name to the binder. [3] After the name has been added, you can use it for later quotes.",
               "Keep the serial number in the usual box underneath the model name. A customer who brings in two products from the same model range will still need a way to tell the quotes apart. File all handwritten quotes in the same tray as the printed ones. [4]"
             ]
@@ -5177,7 +5177,7 @@
               ],
               "q": "절차를 바꾸는 이유는 무엇인가?"
             },
-            "explain": "정식 모델명이 “continues beyond the edge of the quote”라 잘려 다른 모델로 오해했다. 따라서 (C)다. (A) 바인더 크기, (B) 프린터가 여분 장을 출력하는 일, (D) 부품 주문 서명은 변경 이유가 아니다. quote는 ‘견적서’다."
+            "explain": "‘the quote cuts off the full name shown on the label’이므로 견적서의 잘린 명칭을 다른 제품으로 오해했다. 따라서 (C)다. (A) 바인더 크기, (B) 프린터가 여분 장을 출력하는 일, (D) 부품 주문 서명은 변경 이유가 아니다. quote는 ‘견적서’다."
           },
           {
             "type": "detail",
@@ -5594,7 +5594,7 @@
             "body": [
               "평가팀들은 때때로 저희 작업실 두 곳을 번갈아 쓴다. 9월부터 정문 접수 창구가 닫힌 뒤에도 열어 두는 작업실마다 팀에서 별도의 장비 관리 책임자를 등록해야 한다. 해당 담당자는 방에서 빌린 장비를 반납하고 저녁 재고 목록에 서명한다. 접수보다 먼저 문을 닫는 방들은 접수 직원이 마감 점검을 하므로 관리 책임자를 한 사람으로 두어도 된다.",
               "이 절차는 센터에서 빌린 장비에 적용되며, 집게와 조절식 받침대, 기준 모형을 포함한다. 팀에서 가져온 물품은 계속 그 팀이 관리한다. 다른 방의 작업이 지연되더라도 센터 장비는 처음 지급한 방에 두어야 한다. 대여 범위를 늘려야 한다면 장비를 옮기기 전에 접수 창구에 문의한다.",
-              "방별 관리 책임자 이름은 근무 현황판에 표시된다. 교대 내용을 창구가 닫히기 전에 반영할 수 있도록 정오까지 접수에 전달한다. 저녁 재고 목록에 붙인 사본은 직원용이므로 작업실에 둔다."
+              "방별 관리 책임자 이름은 근무 현황판에 표시된다. 담당자 이름의 변경을 창구가 닫히기 전에 반영할 수 있도록 정오까지 접수에 전달한다. 저녁 재고 목록에 붙인 사본은 직원용이므로 작업실에 둔다."
             ]
           },
           {
@@ -5671,7 +5671,7 @@
               ],
               "q": "어느 팀은 자기 방만 담당할 관리 책임자를 지정해야 하는가?"
             },
-            "explain": "규칙은 접수 “closes” 뒤까지 운영하는 방에 적용된다. 6시 접수 마감보다 늦게 6:10에 닫는 (B) Querven만 해당하고, (A)는 오전, (C)는 5:15, (D)는 5:40에 끝난다. custodian은 ‘물품 관리 책임자’다.",
+            "explain": "‘each room that remains open after the main reception desk closes’에 별도 관리 책임자를 둬야 한다. 6시 접수 마감보다 늦게 6:10에 닫는 (B) Querven만 해당하고, (A)는 오전, (C)는 5:15, (D)는 5:40에 끝난다. custodian은 ‘물품 관리 책임자’다.",
             "crossRef": true
           },
           {
@@ -5827,7 +5827,7 @@
             ],
             "body": [
               "다음 주 전시장에서는 이전 모델을 시연한다. 시제품은 일주일 내내 지정 받침대에 둔다. 방문객은 자기 확대경으로 기기를 자세히 볼 수 있으나 부품을 뗄 수는 없다. 매일 전시장을 열기 전 시제품 앞 가장자리가 명찰에 맞춰 정렬됐는지 확인한다. 명찰은 방문객에게 나눠 주지 않고 받침대에 둔다.",
-              "최신 모델 설명에 분리된 부속품이 있다고 표시되면 투명 임시 덮개를 사용한다. 전시장을 닫았을 때 그 밖의 기기에는 무지 천 덮개를 씌운다. 파손된 천 덮개는 비품 캐비닛에서 새것으로 교체하되 시제품 받침대는 옮기지 않는다. 투명 덮개는 저녁 감독자가 달며 주간 직원은 들어 올리지 않는다."
+              "해당 모델의 현행 설명에 별도 부속품이 있다고 표시되면 투명 임시 덮개를 사용한다. 전시장을 닫았을 때 그 밖의 기기에는 무지 천 덮개를 씌운다. 파손된 천 덮개는 비품 캐비닛에서 새것으로 교체하되 시제품 받침대는 옮기지 않는다. 투명 덮개는 저녁 감독자가 달며 주간 직원은 들어 올리지 않는다."
             ]
           },
           {
@@ -6555,7 +6555,7 @@
               "Until the editor phones the customer",
               "Until the updated instructions arrive",
               "Until the next invoice is issued",
-              "Until the end of the working week"
+              "Until Friday of that week"
             ],
             "answer": 3,
             "ko": {
@@ -6563,7 +6563,7 @@
                 "편집자가 고객에게 전화할 때까지",
                 "수정 지침이 도착할 때까지",
                 "다음 송장이 발행될 때까지",
-                "해당 근무 주 마지막 날까지"
+                "그 주 금요일까지"
               ],
               "q": "처음 녹음한 파일은 언제까지 내려받을 수 있는가?"
             },
