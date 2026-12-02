@@ -82,7 +82,7 @@
             "두 사람이 벽에 자전거를 걸고 있다.",
             "한 사람이 자전거를 타고 매장 밖으로 나가고 있다.",
             "두 사람이 같은 스패너에 손을 뻗고 있다.",
-            "한 사람이 분리한 바퀴를 곧게 들어 올리고 있다."
+            "한 사람이 분리된 바퀴를 똑바로 세워 들고 있다."
           ]
         },
         "trap": [
@@ -110,7 +110,7 @@
         "ko": {
           "choices": [
             "한 사람이 등 위쪽에 종이를 들고 있다.",
-            "두 사람이 의자에 앉아 있다.",
+            "두 사람이 등받이 없는 의자에 앉아 있다.",
             "한 사람이 탁자 위로 올라가고 있다.",
             "두 사람이 천장에서 등을 내리고 있다."
           ]
@@ -246,14 +246,14 @@
         "choices": [
           "The hallway is about three meters wide.",
           "I repaired the bench last month.",
-          "The floor underneath it is being painted."
+          "They're painting the floor where the bench usually stands."
         ],
         "answer": 2,
         "ko": {
           "choices": [
             "복도 너비는 약 3미터예요.",
             "지난달에 작업대를 수리했어요.",
-            "그 아래의 바닥을 칠하고 있어요."
+            "작업대를 평소 두던 자리의 바닥을 칠하고 있어요."
           ],
           "q": "왜 수리 작업대를 복도로 밀어냈나요?"
         },
@@ -261,7 +261,7 @@
           "related-word",
           "wrong-subject"
         ],
-        "explain": "(C) “The floor underneath it is being painted”라는 답에서 작업대가 있던 바닥을 칠하는 중임을 알 수 있다. (A)는 복도 폭이고 (B)는 지난달 작업대 자체를 수리한 일이다. underneath ~의 바로 아래에."
+        "explain": "(C) “They're painting the floor where the bench usually stands”라는 답에서 작업대가 있던 바닥을 칠하는 중임을 알 수 있다. (A)는 복도 폭이고 (B)는 지난달 작업대 자체를 수리한 일이다. usually 대개, 평소에."
       },
       {
         "id": "m-p2-93-04",
@@ -582,15 +582,15 @@
         "difficulty": 3,
         "q": "Is the shop taking orders for the folding stools already?",
         "choices": [
-          "The larger order came in at ten.",
-          "The buyer still needs to set the final price.",
+          "The larger order for floor lamps came in at ten.",
+          "Orders open once the buyer sets the final price.",
           "I folded all the stools before closing."
         ],
         "answer": 1,
         "ko": {
           "choices": [
-            "더 큰 주문은 열 시에 들어왔어요.",
-            "구매 담당자가 최종 가격을 아직 정해야 해요.",
+            "스탠드 조명 대량 주문은 열 시에 들어왔어요.",
+            "구매 담당자가 최종 가격을 정하면 주문을 받기 시작해요.",
             "폐점 전에 의자를 모두 접었어요."
           ],
           "q": "매장에서 접이식 의자 주문을 벌써 받고 있나요?"
@@ -599,7 +599,7 @@
           "wrong-subject",
           "repeat-word"
         ],
-        "explain": "(B) “still needs to set the final price”라 접이식 의자 주문을 받을 준비가 아직 끝나지 않았다. (A)의 열 시는 다른 주문이 온 시각이고 (C)는 의자를 접었다는 행동이다. set the final price 최종 가격을 정하다."
+        "explain": "(B) “Orders open once the buyer sets the final price”라 접이식 의자 주문을 받을 준비가 아직 끝나지 않았다. (A)의 열 시는 조명 주문이 들어온 시각이고 (C)는 의자를 접었다는 행동이다. set the final price 최종 가격을 정하다."
       },
       {
         "id": "m-p2-93-17",
@@ -3661,7 +3661,7 @@
         ],
         "answer": 2,
         "ko": "배송 밴이 옛 시장에 도착했을 때 직원들은 이미 가벼운 진열대를 모두 안뜰에 옮겼다.",
-        "explain": "(C) 과거 완료는 이미 지난 도착 시점으로부터 보아 먼저 완료된 운반을 표시한다. (D)는 현재를, (B)는 미래를, (A)는 현재 진행을 기준으로 해 과거 시점과 맞지 않는다. courtyard 안뜰."
+        "explain": "(C) 과거 완료는 이미 지난 도착 시점으로부터 보아 먼저 완료된 운반을 표시한다. (D)는 현재완료를, (B)는 미래를, (A)는 현재 진행을 기준으로 해 과거 시점과 맞지 않는다. courtyard 안뜰."
       },
       {
         "id": "m-p5-93-10",
@@ -4119,11 +4119,11 @@
           "위층 창고로 가는 임시 경로"
         ],
         "paragraphs": [
-          "The rear stairs will be painted on Friday. Please carry any boxes needed upstairs before the work begins. The floor crew {1} the handrail already. Its screw holes are now empty. You can see the replacement hanging from a low hook in the workshop. Leave it there so the crew can find it after the walls have dried.",
+          "The rear stairs will be painted on Friday. Please carry any boxes needed upstairs before the work begins. The floor crew {1} the handrail already. Its screw holes are now empty. You can see the replacement hanging from a low hook in the workshop. Leave it there so the crew can find it after the paint has dried.",
           "{2} That side corridor will remain open even when the stairs are blocked. Customers cannot use it because it goes through our storage area. The clerk at the front counter will provide an escort {3} a supplier needs to reach the room. All the normal signs will go back {4} the work is complete."
         ],
         "paragraphsKo": [
-          "금요일에 뒤쪽 계단을 칠합니다. 작업이 시작되기 전에 위층에서 필요한 상자들을 옮기세요. 바닥 작업반은 벌써 손잡이 난간을 {1}. 지금은 나사를 뺀 구멍만 남아 있습니다. 작업장의 낮은 고리에 교체품이 걸려 있는 것을 볼 수 있습니다. 벽이 마른 뒤 작업반이 찾을 수 있도록 거기에 두세요.",
+          "금요일에 뒤쪽 계단을 칠합니다. 작업이 시작되기 전에 위층에서 필요한 상자들을 옮기세요. 바닥 작업반은 벌써 손잡이 난간을 {1}. 지금은 나사를 뺀 구멍만 남아 있습니다. 작업장의 낮은 고리에 교체품이 걸려 있는 것을 볼 수 있습니다. 페인트가 마른 뒤 작업반이 찾을 수 있도록 거기에 두세요.",
           "{2} 그 옆 복도는 계단이 막혀도 열어 둘 것입니다. 보관 구역을 지나므로 고객은 이용할 수 없습니다. 공급업체 직원이 그 방에 가야 {3} 정면 데스크 점원이 동행합니다. 작업이 끝{4} 평소 쓰는 안내판을 모두 다시 댑니다."
         ],
         "questions": [
@@ -4520,7 +4520,7 @@
               ],
               "q": "오전 10시 13분에 홀 씨가 “남는 쟁반에는 다른 일을 맡기죠”라고 말한 뜻은 무엇인가?"
             },
-            "explain": "(C) 직후 문마다 쟁반을 놓아 쓴 이름표를 받자고 한다. (B)의 투표 행사를 옮기거나 (A)의 쟁반을 돌려주는 대신 다른 기능을 주고 (D)의 ‘일’은 사람의 업무가 아니다. spare 여분의."
+            "explain": "(C) 직후 “a place to leave their used name badges”를 만들자고 하므로 여분 쟁반에 새 용도를 주자는 뜻이다. (B)의 투표 행사를 옮기거나 (A)의 쟁반을 돌려주는 대신 다른 기능을 주고 (D)의 ‘일’은 사람의 업무가 아니다. spare 여분의."
           }
         ]
       },
@@ -4826,7 +4826,7 @@
               ],
               "q": "인사말 뒤 두 번째 문단에서 ‘cumbersome’과 뜻이 가장 가까운 것은?"
             },
-            "explain": "(B) 기존 카트에 안 들어가고 문이 넓은 밴을 써야 해 옮기기 불편하다는 뜻이다. (D)의 조립, (C)의 찾기, (A)의 교체 비용과는 다른 물리적 제약을 설명한다. wide rear door 넓은 후면 문.",
+            "explain": "(B) “will not fit in the trolley”라 문이 넓은 밴을 써야 하므로 옮기기 불편하다는 뜻이다. (D)의 조립, (C)의 찾기, (A)의 교체 비용과는 다른 물리적 제약을 설명한다. wide rear door 넓은 후면 문.",
             "ref": {
               "passage": 0,
               "paragraph": 2
@@ -5226,7 +5226,7 @@
               ],
               "q": "오후 2시 6분에 고브 씨가 “빈 양동이가 시장 마감 종보다 먼저 오게 하죠”라고 쓴 뜻은 무엇인가?"
             },
-            "explain": "(D) 뒤이어 꽃 매대 기사에게 다섯 시 반에 오라고 한다. (B)의 매대 영업 순서가 아니라 상하차 일정이며, (C)의 양동이를 종으로 쓰거나 (A)의 음식 팀 출구를 바꾸는 말도 아니다. closing bell 마감을 알리는 종."
+            "explain": "(D) 꽃 매대 기사에게 “arrive at five thirty”라고 하면 여섯 시 폐점 전에 물건을 내릴 수 있다. (B)의 매대 영업 순서가 아니라 상하차 일정이며, (C)의 양동이를 종으로 쓰거나 (A)의 음식 팀 출구를 바꾸는 말도 아니다. closing bell 마감을 알리는 종."
           },
           {
             "type": "detail",
@@ -5633,7 +5633,7 @@
               ],
               "q": "쓸 수 있는 액자 중 어느 것을 걸기 전에 방문 점검이 필요한가?"
             },
-            "explain": "(D) 안내상 고리 하나인 액자는 설치 전에 방문하고 메일에서 정원 스케치만 고리다. (A)와 (B)는 뒷면 철사가 있으며 (C)는 철사가 있고 그 주에 학교에 간다. single hook 고리 하나.",
+            "explain": "(D) 안내문의 “anything that relies on a single hook”은 사전 방문이 필요하며 정원 스케치만 해당한다. (A)와 (B)는 뒷면 철사가 있으며 (C)는 철사가 있고 그 주에 학교에 간다. single hook 고리 하나.",
             "crossRef": true
           },
           {
@@ -5655,7 +5655,7 @@
               ],
               "q": "쓸 수 있는 액자 중 어느 것이 서비스 출입문으로 들어와야 하는가?"
             },
-            "explain": "(C) 안내는 유리 가장자리가 드러나면 서비스 문을 쓰라 하고 이메일에서 탁자 풍경이 해당한다. (B)는 해당 주에 학교에 가고 (D)는 덮여 있고 (A)는 나무 테두리다. uncovered 드러난.",
+            "explain": "(C) 안내가 “Do not bring a frame with an uncovered glass edge through the public door”라고 하며 탁자 풍경에 해당한다. (B)는 해당 주에 학교에 가고 (D)는 덮여 있고 (A)는 나무 테두리다. uncovered 드러난.",
             "crossRef": true
           },
           {
@@ -5796,7 +5796,7 @@
               ],
               "q": "누가 오전에 방문해야 하는가?"
             },
-            "explain": "(A) 메일에서 헨리가 손으로 칠한 천을 가져가고, 웹페이지에서는 그 서명을 오전에만 받을 수 있다고 한다. (B)는 보기만 하고 (D)는 자연광 탁자를 쓰며 (C)는 일반 면 견본을 빌린다. signature 서명.",
+            "explain": "(A) 메일에서 헨리가 손으로 칠한 천을 가져가고, 웹페이지는 “We can only provide that signature in the morning”이라고 명시한다. (B)는 보기만 하고 (D)는 자연광 탁자를 쓰며 (C)는 일반 면 견본을 빌린다. signature 서명.",
             "crossRef": true
           },
           {
@@ -5818,7 +5818,7 @@
               ],
               "q": "누가 창가 탁자를 예약해야 하는가?"
             },
-            "explain": "(C) 이메일상 지젤이 자연광에서 파란 견본을 비교하고 웹페이지는 그런 작업에 창가 탁자를 예약하라고 한다. (A)와 (B)는 손으로 칠한 것을 보거나 빌리며 (D)는 무지 견본을 빌린다. daylight 자연광.",
+            "explain": "(C) 이메일상 지젤이 자연광에서 파란 견본을 비교하고 웹페이지는 “Swatches that must be compared under daylight should go to the window table”이라고 안내한다. (A)와 (B)는 손으로 칠한 것을 보거나 빌리며 (D)는 무지 견본을 빌린다. daylight 자연광.",
             "crossRef": true
           },
           {
@@ -6046,7 +6046,7 @@
               ],
               "q": "포장 비품장의 상자를 받칠 수 있는 시험용 부품은 어느 것인가?"
             },
-            "explain": "(A) 메일에서 상자를 앞으로 빼야 하고 공지에서 막힌 턱은 그 동작을 방해한다. 메일의 30cm와 5kg에 맞는 것은 표의 G74다. (C)는 앞쪽 턱이 막힘, (D)는 36cm 필요, (B)는 너무 넓고 하중도 부족하다. load limit 하중 한계.",
+            "explain": "(A) 메일의 “The boxes have to slide out at the front”에 따라 상자를 앞으로 빼야 하고 공지에서 막힌 턱은 그 동작을 방해한다. 메일의 30cm와 5kg에 맞는 것은 표의 G74다. (C)는 앞쪽 턱이 막힘, (D)는 36cm 필요, (B)는 너무 넓고 하중도 부족하다. load limit 하중 한계.",
             "crossRef": true
           },
           {
@@ -6068,7 +6068,7 @@
               ],
               "q": "공구 비품장의 포장하지 않은 물품에 적합한 시험용 부품은 어느 것인가?"
             },
-            "explain": "(D) 메일상 36cm 공간에 낱개 고리 6kg을 올린다. 공지상 닫힌 끝이 필요하며 표에서 I29는 막힌 끝과 7kg 한계를 갖춘다. (A)는 하중이 부족하고 (B), (C)는 끝이 열려 있다. lip 가장자리의 둘러막는 턱.",
+            "explain": "(D) 메일상 36cm 공간에 낱개 고리 6kg을 올린다. 공지의 “Only a bracket that has a closed lip can hold loose hooks”에 따라 닫힌 턱이 필요하며 표에서 I29는 막힌 끝과 7kg 한계를 갖춘다. (A)는 하중이 부족하고 (B), (C)는 끝이 열려 있다. lip 가장자리의 둘러막는 턱.",
             "crossRef": true
           },
           {
@@ -6294,7 +6294,7 @@
               ],
               "q": "홀 씨가 다리 대신 도로를 이용해 가져가야 할 소포는 어느 것인가?"
             },
-            "explain": "(A) 이메일은 두 액자를 다리로 운반할 구상이었지만 50cm 초과 액자는 웹 안내상 도로를 써야 한다. 표의 G07은 55cm다. (B)는 48cm, (C)와 (D)는 그의 물품이 아니다. footbridge 인도교.",
+            "explain": "(A) 이메일은 두 액자를 다리로 운반할 구상이었지만 안내에서 “wider than fifty centimeters”인 액자는 도로로 가야 한다. 표의 G07은 55cm다. (B)는 48cm, (C)와 (D)는 그의 물품이 아니다. footbridge 인도교.",
             "crossRef": true
           },
           {
@@ -6316,7 +6316,7 @@
               ],
               "q": "어느 소포를 목적지에서 사람에게 직접 건네야 하는가?"
             },
-            "explain": "(D) 메일상 지도에 대여 서류가 들어 있어 웹 안내에 따라 직원에게 직접 건넨다. 목록의 액자 지도 코드는 I63이다. (B)는 인쇄물이고 (A)와 (C)는 이번 봉사자의 물품이 아니다. hand to ...에게 직접 건네다.",
+            "explain": "(D) 메일상 지도에 대여 서류가 들어 있어 “must be handed to an employee of the receiving site”라는 안내에 따라 수령 장소의 직원에게 직접 건넨다. 목록의 액자 지도 코드는 I63이다. (B)는 인쇄물이고 (A)와 (C)는 이번 봉사자의 물품이 아니다. hand to ...에게 직접 건네다.",
             "crossRef": true
           },
           {
@@ -6542,7 +6542,7 @@
               ],
               "q": "어느 이동식 장비가 올봄 지원 규칙에 맞는가?"
             },
-            "explain": "(C) 메일상 외투 걸이는 3건에 다 쓰며 웹페이지 기준은 최소 3건이다. 양식의 G33이 외투 걸이다. (B)의 모자 선반은 행사 두 건만 확정, (A)와 (D)는 고정식이다. scheduled 예정된.",
+            "explain": "(C) 메일상 외투 걸이는 3건에 다 쓰며 웹페이지는 “at least three scheduled shows”를 요구한다. 양식의 G33이 외투 걸이다. (B)의 모자 선반은 행사 두 건만 확정, (A)와 (D)는 고정식이다. scheduled 예정된.",
             "crossRef": true
           },
           {
@@ -6564,7 +6564,7 @@
               ],
               "q": "어느 자격 있는 요청에 쇼윈도 사진을 제출해야 하는가?"
             },
-            "explain": "(B) 웹페이지는 고정식에 사진을 요구하며 양식의 H56과 G18이 고정식이다. 메일에서 (D)의 거울 G18은 지난가을 구매라 기간이 지나 자격이 없고, (A)와 (C)는 이동식이라 프로그램을 사용한다. permanent 고정식의.",
+            "explain": "(B) “submit one photograph of the whole window after installation”은 고정식의 요건이며 양식의 H56과 G18이 고정식이다. 메일에서 (D)의 거울 G18은 지난가을 구매라 기간이 지나 자격이 없고, (A)와 (C)는 이동식이라 프로그램을 사용한다. permanent 고정식의.",
             "crossRef": true
           },
           {
@@ -6586,7 +6586,7 @@
               ],
               "q": "웹페이지 첫 문단에서 ‘eligible’과 뜻이 가장 가까운 것은?"
             },
-            "explain": "(B) 정해진 시기에 중고 판매상에게서 샀을 때 지원 조건에 든다는 문맥이라 qualified와 가깝다. (D)는 제외 상태이며 (A)의 가격과 (C)의 조립 여부는 단어 자체의 뜻이 아니다. application period 신청 기간.",
+            "explain": "(B) “only if it was obtained from a used-fixture dealer during the current application period”라는 조건을 충족한다는 뜻이라 qualified와 가깝다. (D)는 제외 상태이며 (A)의 가격과 (C)의 조립 여부는 단어 자체의 뜻이 아니다. application period 신청 기간.",
             "ref": {
               "passage": 0,
               "paragraph": 0
