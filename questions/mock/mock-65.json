@@ -168,7 +168,7 @@
         "ko": {
           "choices": [
             "방문객들이 개찰구에 줄을 서고 있다.",
-            "한 개찰구에 체인이 가로로 걸려 있다.",
+            "쇠사슬이 문 하나를 가로질러 걸려 있다.",
             "문이 열린 채로 있다.",
             "누군가 문을 열기 위해 자물쇠를 풀고 있다."
           ]
@@ -1444,7 +1444,7 @@
             "q": "What does the man offer the woman?",
             "choices": [
               "A refund of the park tickets",
-              "Passes for another ride",
+              "An exchange for passes to another attraction",
               "A private tour of the park",
               "A later entry time"
             ],
@@ -1453,7 +1453,7 @@
               "q": "남자는 여자에게 무엇을 제안하나요?",
               "choices": [
                 "놀이공원 입장권 환불",
-                "다른 놀이기구 이용권",
+                "기존 이용권을 다른 시설의 이용권으로 교환",
                 "공원 비공개 투어",
                 "늦은 입장 시간"
               ]
@@ -1589,7 +1589,7 @@
           },
           {
             "type": "next",
-            "q": "What will the planner do next?",
+            "q": "What will the man who asks about the lighting do next?",
             "choices": [
               "Bring two floor lamps to the loft",
               "Tell the officiant and the couple",
@@ -1598,7 +1598,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "기획자는 다음에 무엇을 할 건가요?",
+              "q": "조명이 충분한지 묻는 남자는 다음에 무엇을 할 것인가?",
               "choices": [
                 "다락방으로 바닥 조명 두 개를 가져간다",
                 "주례자와 신랑 신부에게 알린다",
@@ -4127,14 +4127,14 @@
         "difficulty": 3,
         "q": "The museum ------- more than a million visitors since it reopened in 2019.",
         "choices": [
-          "welcomed",
+          "have welcomed",
           "welcomes",
           "has welcomed",
           "had welcomed"
         ],
         "answer": 2,
         "ko": "그 박물관은 2019년 재개관 이후 백만 명이 넘는 방문객을 맞이했다.",
-        "explain": "2019년 재개관 이후 지금까지의 누적 방문객을 세므로 현재완료 (C) has welcomed다. (A) welcomed는 지나간 완료 사건, (B) welcomes는 현재 일반 사실, (D) had welcomed는 다른 과거 이전을 나타낸다. reopen은 문을 다시 열다라는 뜻이다."
+        "explain": "2019년 재개관 이후 지금까지의 누적 방문객을 세므로 현재완료 (C) has welcomed다. (A) have welcomed는 단수 주어 The museum과 수가 맞지 않음, (B) welcomes는 현재 일반 사실, (D) had welcomed는 다른 과거 이전을 나타낸다. reopen은 문을 다시 열다라는 뜻이다."
       },
       {
         "id": "m-p5-65-11",
@@ -5605,7 +5605,7 @@
           },
           {
             "type": "synonym",
-            "q": "In the e-mail, the word \"held\" in paragraph 2 is closest in meaning to",
+            "q": "In the sentence about items found by the cleaning crew, the word \"held\" is closest in meaning to",
             "ref": {
               "passage": 0,
               "paragraph": 1
@@ -5618,7 +5618,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "이메일 2문단에서 “held”와 의미가 가장 가까운 것은 무엇인가?",
+              "q": "청소 담당자가 발견한 물품을 설명하는 문장에서 “held”와 뜻이 가장 가까운 것은 무엇인가?",
               "choices": [
                 "임대되었다",
                 "보관되었다",
@@ -7010,7 +7010,7 @@
             "body": [
               "Hello,",
               "Fern & Flint Pottery arrived at 7:25 A.M. and its van left the green at 7:40 A.M. Copper Kettle Foods arrived at 8:05 A.M., and its van was still on the green at 8:20 A.M. Marlow Bindery arrived at 7:35 A.M. and left at 7:42 A.M.",
-              "Tessellate Studio arrived at 8:05 A.M. and used the loading lane until 8:14 A.M. The studio asked whether it could plug in a small display light at its booth. Copper Kettle asked to use a warming tray beside its booth.",
+              "Tessellate Studio arrived at 8:05 A.M., used the loading lane, and drove its van off the green at 8:14 A.M. The studio asked whether it could plug in a small display light at its booth. Copper Kettle asked to use a warming tray beside its booth.",
               "The gate tent recorded check-ins from Fern & Flint, Marlow, and Tessellate before 8:30 A.M. No check-in was recorded for Copper Kettle before 9 A.M. The north lot held forty-two vehicles at 9:15 A.M.",
               "Regards, Lorcan Fairbanks"
             ]
@@ -7091,7 +7091,7 @@
             "body": [
               "안녕하세요.",
               "펀 앤 플린트 도예는 오전 7시 25분에 도착했고 차량은 오전 7시 40분에 그린을 떠났습니다. 코퍼 케틀 푸즈는 오전 8시 5분에 도착했고 그 차량은 오전 8시 20분에도 그린에 있었습니다. 말로 바인더리는 오전 7시 35분에 도착해 오전 7시 42분에 떠났습니다.",
-              "테셀레이트 스튜디오는 오전 8시 5분에 도착해 오전 8시 14분까지 하역 차선을 사용했습니다. 스튜디오는 부스에 작은 전시등을 꽂아도 되는지 물었습니다. 코퍼 케틀은 부스 옆에서 워밍 트레이를 사용해도 되는지 물었습니다.",
+              "테셀레이트 스튜디오는 오전 8시 5분에 도착해 하역 차선을 이용했고, 오전 8시 14분에 밴을 몰고 그린을 떠났습니다. 스튜디오는 부스에 작은 전시등을 꽂아도 되는지 물었습니다. 코퍼 케틀은 부스 옆에서 워밍 트레이를 사용해도 되는지 물었습니다.",
               "입구 텐트는 오전 8시 30분 전에 펀 앤 플린트, 말로, 테셀레이트의 확인을 기록했습니다. 코퍼 케틀은 오전 9시 전까지 확인 기록이 없었습니다. 북쪽 주차장에는 오전 9시 15분에 차량 42대가 있었습니다.",
               "로컨 페어뱅크스 드림"
             ]
@@ -7160,7 +7160,7 @@
                 "코퍼 케틀 푸즈"
               ]
             },
-            "explain": "Copper Kettle의 밴은 “still on the green at 8:20 A.M.”인데 B열은 8시까지라 (D)다. (A) 7시 40분과 (B) 7시 42분은 A열 7시 45분 전이고, (C)는 8시 14분으로 C열 8시 15분 전이다. loading lane은 상하차 차량용 차로다."
+            "explain": "Copper Kettle의 밴은 “still on the green at 8:20 A.M.”인데 B열은 8시까지라 (D)다. (A) 7시 40분과 (B) 7시 42분은 A열 7시 45분 전이고, (C)는 8시 14분에 밴을 빼서 C열 마감인 8시 15분을 지켰다. loading lane은 상하차 차량용 차로다."
           },
           {
             "type": "inference",
@@ -7186,7 +7186,7 @@
           },
           {
             "type": "synonym",
-            "q": "In the e-mail, the word \"recorded\" in paragraph 4 is closest in meaning to",
+            "q": "In the email sentence about vendor check-ins, the word \"recorded\" is closest in meaning to",
             "choices": [
               "repeated",
               "changed",
@@ -7199,7 +7199,7 @@
               "paragraph": 3
             },
             "ko": {
-              "q": "이메일 4문단의 recorded는 다음 중 무엇과 의미가 가장 가까운가?",
+              "q": "업체의 현장 접수를 설명하는 이메일 문장에서 “recorded”와 뜻이 가장 가까운 것은 무엇인가?",
               "choices": [
                 "반복했다",
                 "바꿨다",
@@ -7339,7 +7339,7 @@
             ],
             "body": [
               "Guests are counted as everyone in the party, including the member. Children under five are listed for seating but are not charged for a tour.",
-              "Requests are reviewed in the order received. The bookings office will confirm the time and the amount due by e-mail. A member who needs step-free access should note it on this form."
+              "The status on the form is taken from the card presented at the desk. The bookings office checks renewals. Requests are reviewed in the order received. The bookings office will confirm the time and the amount due by e-mail. A member who needs step-free access should note it on this form."
             ]
           },
           {
@@ -7353,7 +7353,7 @@
             ],
             "body": [
               "Hello,",
-              "The 11 A.M. curator tour on October 22 has five places left. The 2 P.M. tour has three places left. Both tours last about seventy minutes, and the meeting point is the information desk in the main hall. The museum shop will stay open until 5:30 P.M. on October 22.",
+              "Both requests are for the scheduled group tours. The 11 A.M. curator tour on October 22 has five places left. The 2 P.M. tour has three places left. Both tours last about seventy minutes, and the meeting point is the information desk in the main hall. The museum shop will stay open until 5:30 P.M. on October 22.",
               "Ms. Merriweather's Patron membership is current through December. Mr. Thorne's Dual membership lapsed on September 30; he renewed on October 1, and the payment cleared the same day.",
               "The north entrance has a step-free route to the gallery and the conservation studio. The lift to the studio is being serviced on October 22 between 8 A.M. and noon, so the studio will be reached by the east stairs that morning.",
               "Regards, Rosalind Everhart"
@@ -7409,7 +7409,7 @@
             ],
             "body": [
               "인원은 회원 본인을 포함한 일행 전원을 뜻합니다. 5세 미만 어린이는 좌석을 위해 기재하지만 투어비는 내지 않습니다.",
-              "접수된 순서대로 검토합니다. 예약팀은 이메일로 시간과 결제 금액을 확정합니다. 계단 없는 이동이 필요한 회원은 이 양식에 적어야 합니다."
+              "이 양식의 회원 상태는 접수처에 제시한 카드에 적힌 정보입니다. 예약팀은 갱신 기록을 확인합니다. 접수된 순서대로 검토합니다. 예약팀은 이메일로 시간과 결제 금액을 확정합니다. 계단 없는 이동이 필요한 회원은 이 양식에 적어야 합니다."
             ]
           },
           {
@@ -7422,7 +7422,7 @@
             ],
             "body": [
               "안녕하세요.",
-              "10월 22일 오전 11시 큐레이터 투어는 5자리, 오후 2시 투어는 3자리가 남아 있습니다. 두 투어는 약 70분이며 집결 장소는 본관 안내 데스크입니다. 10월 22일에는 박물관 상점이 오후 5시 30분까지 문을 엽니다.",
+              "두 건 모두 정해진 시간에 출발하는 단체 투어 신청입니다. 10월 22일 오전 11시 큐레이터 투어는 5자리, 오후 2시 투어는 3자리가 남아 있습니다. 두 투어는 약 70분이며 집결 장소는 본관 안내 데스크입니다. 10월 22일에는 박물관 상점이 오후 5시 30분까지 문을 엽니다.",
               "메리웨더 씨의 패트런 회원 자격은 12월까지 유효합니다. 손 씨의 듀얼 회원 자격은 9월 30일에 만료되었고 10월 1일에 갱신되었으며 같은 날 결제가 완료되었습니다.",
               "북쪽 입구에는 전시실과 보존 스튜디오로 이어지는 계단 없는 경로가 있습니다. 10월 22일 오전 8시부터 정오까지 보존 스튜디오로 가는 엘리베이터를 점검하므로, 그날 오전에는 동쪽 계단으로 스튜디오에 갈 수 있습니다.",
               "로절린드 에버하트 드림"
@@ -7492,7 +7492,7 @@
                 "7명 전원이 무료로 확정된다."
               ]
             },
-            "explain": "신청서의 일행은 7명인데 “The 11 A.M. curator tour … has five places left”(오전 투어 5석만 남음)라 (A)다. (B) 오후도 3석이고, (C) 멤버십은 12월까지 유효하며, (D) 일곱 명을 수용할 수 없다. places left는 남은 자리 수다."
+            "explain": "신청서의 일행 7명이 정규 단체 투어를 신청했는데 “The 11 A.M. curator tour … has five places left”(오전 투어 5석만 남음)라 (A)다. (B) 오후도 3석이고, (C) 멤버십은 12월까지 유효하며, (D) 일곱 명을 수용할 수 없다. places left는 남은 자리 수다."
           },
           {
             "type": "inference",
@@ -7514,7 +7514,7 @@
                 "128달러"
               ]
             },
-            "explain": "Thorne은 갱신한 Dual 회원이고 “Tour tickets for Individual and Dual members cost $10 per person”이라 동반자를 포함한 성인 네 명에 40달러인 (B)다. (A)는 1인 비회원의 입장 포함 비용, (C)는 18달러 네 장, (D)는 32달러 네 명분이다. per person은 1인당이다."
+            "explain": "양식의 만료일은 제시한 카드 기준이고, 이메일에서 Thorne의 Dual 회원권 갱신을 확인했다. 안내문의 “Tour tickets for Individual and Dual members cost $10 per person”이라 동반자를 포함한 성인 네 명에 40달러인 (B)다. (A)는 1인 비회원의 입장 포함 비용, (C)는 18달러 네 장, (D)는 32달러 네 명분이다. per person은 1인당이다."
           },
           {
             "type": "detail",
