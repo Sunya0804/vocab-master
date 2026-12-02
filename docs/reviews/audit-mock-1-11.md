@@ -85,11 +85,11 @@
 | m-p7-6-10 4번 | medium | 삽입 문장의 `that inspection interval`에 앞서 명시된 구간이 없다. [3]을 골라도 어떤 구간인지 뒤 문장을 읽어야 알 수 있다. | 삽입 문장을 `The following booking rule applies when a team needs a scale before its returned unit is cleared.`로, 번역을 `반납한 저울이 사용 승인을 받기 전에 저울이 필요한 팀에는 다음 예약 규칙이 적용됩니다.`로 고친다. · 반영 |
 | m-p7-6-11 3번 | high | 질문은 광고가 어느 호에 실릴지 확정적으로 묻는다. 이메일은 해당 호의 반면 광고 자리 예약을 요청하는 단계이며 아직 게재 확정은 없다. | 질문을 `Which issue is Ms. Delven asking to advertise in?`으로, 번역을 `델벤 씨가 광고를 게재해 달라고 요청한 호는 어느 것인가?`로 바꾼다. · 반영 |
 | m-p7-6-14 4번 | high | 한국어 질문의 `돌발 정지가 가장 짧은`은 개별 정지 중 최단을 가리킬 수 있다. 영어와 해설은 기계별 비계획 정지 시간의 합계를 비교한다. | 한국어 질문을 `예정된 청소 시간을 제외한 비계획 정지 시간의 합계가 가장 적은 프레스에는 어떤 문제가 있었는가?`로 고친다. · 반영 |
-| m-p2-7-22 | high | 같은 대화의 질문은 `인터뷰`라고 옮겼는데 오답 A의 `interview room`은 `면접실`로 특정했다. 대화에는 채용 면접이라는 단서가 없다. | A를 `인터뷰실은 위층에 있어요.`로 고친다. |
-| m-p3-7-08 1번 | high | 해설은 쉼표와 공백 사용 방식만 다르다고 한다. 다섯째 발언은 통화 기호도 숫자 뒤에 놓인다고 밝힌다. | 해설을 `가격 자체는 같다. 현지에서는 소수를 쉼표로 표시하고 천 단위 묶음을 공백으로 구분하며 금액 뒤에 통화 기호를 쓴다.`로 바꾼다. |
-| m-p3-7-13 3번 | critical | 대본에서 여자는 일정 요청에 반출 목록을 첨부한다. 표시 정답 A의 영어 `The items to be retrieved`는 목록 대신 반출할 필름 물품 자체를 뜻한다. 나머지 영어 보기에도 목록이 없다. | A를 `A list of the items to be retrieved`로 바꾼다. 한국어 보기 `반출할 항목 목록`과 목록을 근거로 한 해설을 사용한다. |
-| m-p4-7-01 3번 | medium | D의 직원 양말 색은 출입구 맞춤 배치에 영향을 줄 수 없어 대본을 듣지 않고도 배제된다. | D를 `Whether the entrance floor is usually wet`으로, 번역을 `입구 바닥이 평소 젖어 있는지`로 바꾼다. |
-| m-p5-7-09 | medium | 길이를 재는 도구를 고르는 보기에서 줄자 외의 세 개는 밸브·쟁반·마개다. 문장 일부만 읽어도 후보가 하나로 줄어든다. | 문장을 `The mattress seller unrolls a flexible measuring ------- along each bed frame before recommending a size.`로 바꾸고 A·B·D를 `ruler`, `scale`, `gauge`로 교체한다. 번역은 `매트리스 판매자는 크기를 추천하기 전에 유연한 줄자를 각 침대 프레임을 따라 펼쳐 잰다.`로 고친다. |
+| m-p2-7-22 | high | 같은 대화의 질문은 `인터뷰`라고 옮겼는데 오답 A의 `interview room`은 `면접실`로 특정했다. 대화에는 채용 면접이라는 단서가 없다. | A를 `인터뷰실은 위층에 있어요.`로 고친다. · 반영 |
+| m-p3-7-08 1번 | high | 해설은 쉼표와 공백 사용 방식만 다르다고 한다. 다섯째 발언은 통화 기호도 숫자 뒤에 놓인다고 밝힌다. | 해설을 `가격 자체는 같다. 현지에서는 소수를 쉼표로 표시하고 천 단위 묶음을 공백으로 구분하며 금액 뒤에 통화 기호를 쓴다.`로 바꾼다. · 반영 |
+| m-p3-7-13 3번 | critical | 대본에서 여자는 일정 요청에 반출 목록을 첨부한다. 표시 정답 A의 영어 `The items to be retrieved`는 목록 대신 반출할 필름 물품 자체를 뜻한다. 나머지 영어 보기에도 목록이 없다. | A를 `A list of the items to be retrieved`로 바꾼다. 한국어 보기 `반출할 항목 목록`과 목록을 근거로 한 해설을 사용한다. · 반영 |
+| m-p4-7-01 3번 | medium | D의 직원 양말 색은 출입구 맞춤 배치에 영향을 줄 수 없어 대본을 듣지 않고도 배제된다. | D를 `Whether the entrance floor is usually wet`으로, 번역을 `입구 바닥이 평소 젖어 있는지`로 바꾼다. · 반영 |
+| m-p5-7-09 | medium | 길이를 재는 도구를 고르는 보기에서 줄자 외의 세 개는 밸브·쟁반·마개다. 문장 일부만 읽어도 후보가 하나로 줄어든다. | 문장을 `The mattress seller unrolls a flexible measuring ------- along each bed frame before recommending a size.`로 바꾸고 A·B·D를 `ruler`, `scale`, `gauge`로 교체한다. 번역은 `매트리스 판매자는 크기를 추천하기 전에 유연한 줄자를 각 침대 프레임을 따라 펼쳐 잰다.`로 고친다. · 반영 |
 | m-p3-8-06 1번 | medium | A `Through prerecorded headphones`는 헤드폰 자체를 사전 녹음했다고 표현한다. 해설은 A를 동시 녹음으로 설명한다. | A를 `Through a recording played on headphones`(헤드폰으로 재생하는 녹음을 통해)로 고치고, 해설에는 발표자가 짧게 말하고 멈출 때마다 통역한다고 명시한다. |
 | m-p3-8-08 2번 | high | D의 `fitting observations`는 대본에서 사이즈 표와 대조한다고 명시한 모델의 신체 치수와 다르다. 피팅 관찰은 별도로 보관한다. | D를 `Both the fit model’s measurements and the company’s size chart`(피팅 모델의 신체 치수와 회사 사이즈 표)로 고친다. |
 | m-p3-8-11 2번 | medium | A 번역 `일부 타일을 자르거나 파손될 수 있다`는 `자르다`와 `파손되다`의 주어가 일치하지 않는다. | A를 `일부 타일은 잘리거나 파손될 수 있다`로 고친다. |
