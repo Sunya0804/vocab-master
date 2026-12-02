@@ -67,7 +67,7 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "store",
-        "alt": "카운터 뒤에 한 여자가 서 있으며 카운터 위에 작은 단말기, 프린터와 화면이 놓여 있다.",
+        "alt": "여자가 카운터 뒤에 서 있다. 앞의 카운터 위에는 화면이 달린 기기 한 대와 작은 기기 두 대가 놓여 있다.",
         "choices": [
           "She's bagging the groceries.",
           "She's restocking the shelves beside the register.",
@@ -97,11 +97,11 @@
         "difficulty": 1,
         "photoType": "object",
         "place": "store",
-        "alt": "등받이가 있는 나무 벤치 한가운데에 줄무늬가 있고 끝에 술이 달린 스카프가 접혀 놓여 있다.",
+        "alt": "등받이가 있는 나무 벤치 한가운데에 줄무늬가 있고 끝에 술이 달린 천이 놓여 있다.",
         "choices": [
           "The mannequins are wearing hats.",
           "The display is being rearranged.",
-          "A scarf is folded on a bench.",
+          "A piece of fringed fabric rests on a bench.",
           "A ladder is leaning against the glass."
         ],
         "answer": 2,
@@ -109,7 +109,7 @@
           "choices": [
             "마네킹들이 모자를 쓰고 있다.",
             "진열이 다시 배치되고 있다.",
-            "스카프가 벤치 위에 접혀 있다.",
+            "끝에 술이 달린 천이 벤치 위에 놓여 있다.",
             "사다리가 유리에 기대어 서 있다."
           ]
         },
@@ -118,7 +118,7 @@
           "being",
           "position"
         ],
-        "explain": "(C) ‘folded on a bench’는 접힌 채 벤치 위에 있다는 뜻이다. 줄무늬가 있는 스카프가 좌판 위에 놓여 있고, (A)의 모자를 쓴 마네킹, (D)의 유리에 기댄 사다리는 보이지 않는다. (B)처럼 진열을 바꾸는 사람도 없다.",
+        "explain": "(C) ‘fringed fabric’은 끝에 술이 달린 천이다. 줄무늬 천이 벤치 좌판 위에 놓여 있고, (A)의 모자를 쓴 마네킹, (D)의 유리에 기댄 사다리는 보이지 않는다. (B)처럼 진열을 바꾸는 사람도 없다.",
         "id": "m-p1-64-04",
         "test": 64,
         "image": "images/mock/m1-64-4-v2.webp"
@@ -127,9 +127,9 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "warehouse",
-        "alt": "여자가 선반 위 상자 앞에 손을 뻗어 작은 휴대용 스캐너를 들고 있다.",
+        "alt": "여자가 선반 위 상자 쪽으로 손을 뻗고 작은 기기를 들고 있다.",
         "choices": [
-          "She's holding a handheld scanner near a box.",
+          "She's holding a small device near a box on a shelf.",
           "She's driving a forklift.",
           "She's stacking boxes on a pallet.",
           "The boxes are being unloaded from a truck."
@@ -137,7 +137,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "여자가 상자 가까이에서 휴대용 스캐너를 들고 있다.",
+            "여자가 선반 위 상자 근처에 작은 기기를 들고 있다.",
             "그녀는 지게차를 운전하고 있다.",
             "그녀는 팔레트에 상자를 쌓고 있다.",
             "상자들이 트럭에서 내려지고 있다."
@@ -148,7 +148,7 @@
           "action",
           "being"
         ],
-        "explain": "(A) ‘handheld scanner’는 손으로 드는 스캐너다. 여자는 선반의 상자 앞에서 스캐너를 들고 있고, (B)처럼 지게차를 운전하거나 (C)처럼 팔레트에 상자를 쌓지 않는다. (D)와 달리 상자는 트럭이 아닌 선반 위에 놓여 있다.",
+        "explain": "(A) ‘near a box on a shelf’는 선반 위 상자 가까이라는 뜻이다. 여자는 그 상자 쪽으로 작은 기기를 들고 손을 뻗고 있고, (B)처럼 지게차를 운전하거나 (C)처럼 팔레트에 상자를 쌓지 않는다. (D)와 달리 상자는 트럭이 아닌 선반 위에 놓여 있다.",
         "id": "m-p1-64-05",
         "test": 64,
         "image": "images/mock/m1-64-5-v2.webp"
@@ -788,7 +788,7 @@
         "difficulty": 1,
         "q": "The shopping bags aren't free anymore, are they?",
         "choices": [
-          "You're right; we switched to paper last month.",
+          "That's right. They're ten cents each now.",
           "Bags are by the register.",
           "I brought my own bag."
         ],
@@ -796,7 +796,7 @@
         "ko": {
           "q": "쇼핑백이 이제 무료가 아니죠?",
           "choices": [
-            "맞아요, 지난달부터 종이봉투로 바꿨어요.",
+            "맞아요. 이제 한 장에 10센트예요.",
             "봉투는 계산대 옆에 있어요.",
             "저는 제 가방을 가져왔어요."
           ]
@@ -805,7 +805,7 @@
           "repeat-word",
           "wrong-subject"
         ],
-        "explain": "“You're right; we switched to paper last month”(맞아요. 지난달에 종이봉투로 바꿨어요)라는 (A)가 유료 전환을 확인한다. (B) 계산대 옆에 봉투가 있다는 말과 (C) 자기 가방을 가져왔다는 말은 요금을 확인해 주지 않는다. switch to는 ~으로 바꾸다라는 뜻이다.",
+        "explain": "“They’re ten cents each now”(이제 한 장에 10센트다)라는 (A)가 쇼핑백에 요금이 생겼는지 답한다. (B)는 봉투를 구할 수 있는 장소이고, (C)는 손님이 자기 가방을 가져왔다는 말이라 봉투 가격을 확인해 주지 않는다. ten cents each는 한 장에 10센트라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-24"
       },
@@ -1673,24 +1673,24 @@
         "questions": [
           {
             "type": "reason",
-            "q": "What is the supplier's problem?",
+            "q": "What problem does the store face with the new towels?",
             "choices": [
-              "The delivery will be late",
+              "They will arrive after the sale starts",
               "The towels are the wrong color",
               "The price has increased",
               "The order was canceled"
             ],
             "answer": 0,
             "ko": {
-              "q": "공급업체에 무슨 문제가 있나요?",
+              "q": "매장이 새 수건과 관련해 겪는 문제는 무엇인가?",
               "choices": [
-                "배송이 늦어진다",
+                "할인 행사가 시작된 뒤에 도착한다",
                 "수건 색이 잘못됐다",
                 "가격이 올랐다",
                 "주문이 취소됐다"
               ]
             },
-            "explain": "“the new towels won't arrive until the twenty-second”(새 수건은 22일에야 들어온다)인데 할인 행사가 그 전에 시작해 (A)다. (B) 색상 문제와 (C) 가격 인상은 없으며, (D) 주문은 취소되지 않고 늦어진다. linen supplier는 직물 제품 공급업체다.",
+            "explain": "“the new towels won't arrive until the twenty-second”(새 수건은 22일에야 들어온다)인데 할인 행사가 그 전에 시작해 (A)다. (B) 색상 문제와 (C) 가격 인상은 없으며, (D) 주문은 취소되지 않았고 행사 시작 뒤 도착할 예정이다. linen supplier는 직물 제품 공급업체다.",
             "choiceOrder": [
               1,
               0,
@@ -3749,7 +3749,7 @@
             [
               "B2",
               "Hal",
-              "Grilled skewers",
+              "Skewers (grilled on site)",
               "No"
             ],
             [
@@ -3780,7 +3780,7 @@
                 "수키"
               ]
             },
-            "explain": "“stalls with cooking equipment must move to the covered row where the power points are”(조리 장비를 쓰는 가판대는 전원이 있는 곳으로 옮겨야 한다)라 전원이 없는 꼬치점 Hal (B)다. (A)는 내장 오븐이 있는 자리 그대로, (C) 치즈와 (D) 꽃에는 조리 장비가 없다. power point는 콘센트다."
+            "explain": "“stalls with cooking equipment must move to the covered row where the power points are”(조리 장비를 쓰는 가판대는 전원이 있는 곳으로 옮겨야 한다)라 현장에서 꼬치를 굽지만 전원이 없는 Hal (B)다. (A)는 내장 오븐이 있는 자리 그대로, (C) 치즈와 (D) 꽃에는 조리 장비가 없다. power point는 콘센트다."
           },
           {
             "type": "detail",
@@ -4385,19 +4385,19 @@
             "type": "tense",
             "choices": [
               "skipped",
-              "had skipped",
+              "had been skipped",
               "have skipped",
-              "were skipping"
+              "was skipping"
             ],
             "ko": {
               "choices": [
                 "건너뛰었다",
-                "그전에 건너뛰었다",
+                "그전에 건너뛰어졌다",
                 "건너뛰었다(현재까지)",
                 "건너뛰고 있었다"
               ]
             },
-            "explain": "“Last December”에 두 점포가 점검을 건너뛴 사건을 말해 (A) skipped다. (B) had skipped는 1월 회의 이전이라는 관계를 따로 강조할 필요가 없고, (C) have skipped는 끝난 작년 12월과, (D) were skipping은 완료된 누락보다 진행 중이던 행동을 부각한다. on leave는 휴가 중이라는 뜻이다.",
+            "explain": "“Last December”에 두 매장이 점검을 건너뛴 사건이라 (A)의 단순과거가 맞다. (B)는 점포가 생략됐다는 수동태가 되어 목적어 checks를 받지 못한다. (C)는 현재완료라 특정 과거와 맞지 않고, (D)는 복수 주어에 was를 쓴다. on leave는 휴가 중이라는 뜻이다.",
             "answer": 0
           },
           {
@@ -4669,19 +4669,19 @@
             "type": "vocab",
             "choices": [
               "merchant",
-              "merchandising",
+              "merchandised",
               "merchants",
               "merchandise"
             ],
             "ko": {
               "choices": [
                 "상인",
-                "상품 기획",
+                "상품으로 판매된",
                 "상인들",
                 "판매 상품"
               ]
             },
-            "explain": "보험 증명과 함께 임시 매장이 팔 상품을 설명하는 것이므로 (D) merchandise다. (A) merchant와 (C) merchants는 판매자, (B) merchandising은 상품 전시와 판촉을 가리켜 판매할 상품 그 자체와 다르다. proof of insurance는 보험 가입 증명이다.",
+            "explain": "보험 증명과 함께 임시 매장이 팔 상품을 설명하는 것이므로 (D) merchandise다. (A) merchant와 (C) merchants는 판매자, (B) merchandised는 동사의 과거형 또는 분사라 소유격 뒤에서 판매할 물건을 가리키지 못한다. proof of insurance는 보험 가입 증명이다.",
             "answer": 3
           },
           {
@@ -4817,7 +4817,7 @@
             "choices": [
               "The neighbour must sign a special form.",
               "The shelf will be left at the front door.",
-              "The shelf must be received at Mr. Rune's home.",
+              "Someone must accept the shelf at the billing address.",
               "The billing address must be changed first."
             ],
             "answer": 2,
@@ -4826,7 +4826,7 @@
               "choices": [
                 "이웃이 별도 양식에 서명해야 한다.",
                 "선반을 현관문 앞에 두고 간다.",
-                "선반은 룬 씨의 집에서 받아야 한다.",
+                "청구서에 적힌 주소에서 누군가가 선반을 직접 받아야 한다.",
                 "먼저 청구서 주소를 바꿔야 한다."
               ]
             },
@@ -5553,7 +5553,7 @@
               {
                 "time": "8:23 A.M.",
                 "name": "Priya Devan",
-                "t": "Mark one as damaged and send me the form. Don't change the count until the window is checked."
+                "t": "Report one as missing and send me the form. Don't change the count until the window is checked."
               },
               {
                 "time": "8:25 A.M.",
@@ -5581,7 +5581,7 @@
               "오전 8시 17분, 프리야 데반: 창문 쪽을 확인해 보세요. 비주얼팀이 금요일에 봄 진열용으로 하나를 빌려 갔습니다.",
               "오전 8시 19분, 레나 오어: 지금 찾아보겠습니다. 거기 있으면 시스템이 맞는 것이고 조정할 필요가 전혀 없습니다.",
               "오전 8시 21분, 로완 파이크: 없다면요?",
-              "오전 8시 23분, 프리야 데반: 하나를 손상으로 처리하고 저에게 양식을 보내세요. 창문을 확인할 때까지 수치를 바꾸지 마세요.",
+              "오전 8시 23분, 프리야 데반: 한 개가 분실됐다고 기록하고 저에게 양식을 보내세요. 창문을 확인할 때까지 수치를 바꾸지 마세요.",
               "오전 8시 25분, 레나 오어: 여기서 보입니다—창문 안, 초록색 그릇이 있는 선반 위에 있습니다.",
               "오전 8시 27분, 로완 파이크: 좋습니다. 그러면 수치는 48개로 맞고, 다음 실사가 빨라지도록 여분 하나가 어디 있는지 적어 두겠습니다."
             ]
@@ -5614,17 +5614,17 @@
             "q": "At 8:23 A.M., what does Ms. Devan most likely mean when she writes, \"Don't change the count until the window is checked\"?",
             "choices": [
               "The window display must be rearranged.",
-              "The adjustment should wait until the missing mug is located.",
-              "The damage form must be sent immediately.",
+              "Staff should check the display window before adjusting the stock count.",
+              "A missing-stock form must be submitted immediately.",
               "The system total is certainly wrong."
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 8시 23분에 데반 씨가 “창문을 확인할 때까지 수치를 바꾸지 마세요”라고 쓴 말의 의미로 가장 알맞은 것은 무엇인가?",
+              "q": "오전 8시 23분에 데반 씨가 “쇼윈도를 확인할 때까지 수치를 바꾸지 마세요”라고 쓴 말의 의미로 가장 알맞은 것은 무엇인가?",
               "choices": [
                 "창문 진열을 다시 배치해야 한다.",
-                "없는 머그컵을 찾을 때까지 조정을 미뤄야 한다.",
-                "손상 양식을 즉시 보내야 한다.",
+                "재고 수량을 조정하기 전에 쇼윈도를 확인해야 한다.",
+                "재고 분실 보고서를 즉시 제출해야 한다.",
                 "시스템 총수는 분명히 틀렸다."
               ]
             },
@@ -6201,7 +6201,7 @@
             "title": "Ferro & Fold — wholesale terms",
             "heading": [],
             "body": [
-              "Ferro & Fold supplies brass fittings, oak shelving, and mirror panels to independent shops. Orders are sent within two working days of receipt. The minimum order is $400; orders below that amount carry a $35 handling charge. We pack every order by hand and photograph it before it leaves the warehouse.",
+              "Ferro & Fold supplies brass fittings, oak shelving, and mirror panels to independent shops. Orders are sent within two working days of receipt. Orders below $400 are accepted but carry a $35 handling charge. We pack every order by hand and photograph it before it leaves the warehouse.",
               "Delivery is free on orders over $600. Orders between $400 and $600 are charged $45. We deliver to the ground floor only; upstairs delivery is arranged separately at $60. Deliveries are made on weekdays between 8 A.M. and 4 P.M., and the driver will not leave goods without a signature.",
               "Payment is due thirty days from the invoice date. A discount of 1.5 percent is allowed when the invoice is paid within seven days of its date. The discount applies to the goods only, not to delivery or handling charges. We accept bank transfer; card payments carry a 2 percent fee, which is added to the invoice.",
               "Backordered items are sent as soon as they arrive, with no additional delivery charge. If an item is damaged on arrival, report it within five days with a photograph; we will replace it or issue a credit. Unwanted goods may be returned within fourteen days, but a restocking fee of 15 percent is deducted. Discontinued lines cannot be returned. We cannot hold stock for more than ten days without payment."
@@ -6246,7 +6246,7 @@
               ]
             ],
             "body": [
-              "Delivered to Nook & Weft, 8 Padget Street, on March 6 and signed for by J. Okon. Three of the oak shelves were found to have chipped corners when the cartons were opened, and Mr. Okon reported the damage, with photographs, on March 9. The mirror panels are on backorder and are expected to leave our warehouse on March 20. No delivery charge appears on this invoice. Mr. Okon has told our accounts team that he will pay on March 10. The shelves were made to the standard 90 cm length; the hooks are the brushed brass finish ordered in February."
+              "The hooks and shelves were delivered to Nook & Weft, 8 Padget Street, on March 6 and signed for by J. Okon. Three of the oak shelves were found to have chipped corners when the cartons were opened, and Mr. Okon reported the damage, with photographs, on March 9. The mirror panels are on backorder and are expected to leave our warehouse on March 20. No delivery charge appears on this invoice. Mr. Okon has told our accounts team that he will pay on March 10. The shelves were made to the standard 90 cm length; the hooks are the brushed brass finish ordered in February."
             ]
           }
         ],
@@ -6255,7 +6255,7 @@
             "title": "페로 앤 폴드 — 도매 약관",
             "heading": [],
             "body": [
-              "페로 앤 폴드는 독립 상점에 황동 부속품, 오크 선반, 거울 패널을 공급합니다. 주문은 접수 후 영업일 2일 안에 발송합니다. 최소 주문은 400달러이며 그보다 적으면 35달러 처리비가 붙습니다. 모든 주문은 손으로 포장하고 창고를 떠나기 전에 사진을 찍습니다.",
+              "페로 앤 폴드는 독립 상점에 황동 부속품, 오크 선반, 거울 패널을 공급합니다. 주문은 접수 후 영업일 2일 안에 발송합니다. 400달러 미만 주문도 받지만 35달러의 처리 수수료가 붙습니다. 모든 주문은 손으로 포장하고 창고를 떠나기 전에 사진을 찍습니다.",
               "600달러를 넘는 주문은 배달이 무료입니다. 400달러에서 600달러 사이 주문은 45달러를 받습니다. 1층까지만 배달하며 위층 배달은 별도로 60달러에 마련합니다. 배달은 평일 오전 8시부터 오후 4시 사이에 하며, 기사는 서명 없이 물건을 두고 가지 않습니다.",
               "대금은 청구서 날짜부터 30일 후에 지불합니다. 청구서 날짜부터 7일 안에 결제하면 1.5퍼센트 할인이 적용됩니다. 할인은 상품에만 적용되고 배달비나 처리비에는 적용되지 않습니다. 계좌 이체를 받으며 카드 결제는 2퍼센트 수수료가 청구서에 추가됩니다.",
               "품절 후 주문된 품목은 입고되는 대로 보내며 추가 배달비가 없습니다. 도착 시 파손된 품목은 5일 안에 사진과 함께 알리면 교체하거나 크레딧을 발행합니다. 불필요한 상품은 14일 안에 반품할 수 있지만 15퍼센트 재입고 수수료가 공제됩니다. 단종 품목은 반품할 수 없습니다. 결제 없이 재고를 10일 넘게 보관할 수 없습니다."
@@ -6299,7 +6299,7 @@
               ]
             ],
             "body": [
-              "3월 6일 누크 앤 웨프트, 8 패짓 스트리트에 배달되었고 J. 오콘이 서명했습니다. 상자를 열었을 때 오크 선반 세 개의 모서리가 깨져 있었고, 오콘 씨는 3월 9일에 사진과 함께 파손을 신고했습니다. 거울 패널은 품절 후 주문 상태이며 3월 20일에 창고를 떠날 예정입니다. 이 청구서에는 배달비가 없습니다. 오콘 씨는 3월 10일에 결제하겠다고 회계팀에 알려 왔습니다. 선반은 표준 90cm 길이로 제작되었고 고리는 2월에 주문한 브러시드 황동 마감입니다."
+              "황동 고리와 오크 선반은 3월 6일 패짓 스트리트 8번지의 누크 앤 웨프트에 배달되었고 J. 오콘이 수령 확인 서명을 했습니다. 상자를 열었을 때 오크 선반 세 개의 모서리가 깨져 있었고, 오콘 씨는 3월 9일에 사진과 함께 파손을 신고했습니다. 거울 패널은 품절 후 주문 상태이며 3월 20일에 창고를 떠날 예정입니다. 이 청구서에는 배달비가 없습니다. 오콘 씨는 3월 10일에 결제하겠다고 회계팀에 알려 왔습니다. 선반은 표준 90cm 길이로 제작되었고 고리는 2월에 주문한 브러시드 황동 마감입니다."
             ]
           }
         ],
@@ -6351,7 +6351,7 @@
             "q": "Which statement about invoice FF-2093 is NOT true?",
             "choices": [
               "It lists six mirror panels.",
-              "It was signed for on March 6.",
+              "The hooks and shelves were signed for on March 6.",
               "It includes a delivery charge.",
               "The mirrors are on backorder."
             ],
@@ -6360,7 +6360,7 @@
               "q": "청구서 FF-2093에 관한 설명 중 사실이 아닌 것은 무엇인가?",
               "choices": [
                 "거울 패널 6개가 적혀 있다.",
-                "3월 6일에 서명받았다.",
+                "고리와 선반은 3월 6일 수령 확인 서명을 받았다.",
                 "배달비가 포함되어 있다.",
                 "거울은 품절 후 주문 상태이다."
               ]
@@ -6369,7 +6369,7 @@
           },
           {
             "type": "inference",
-            "q": "How much would the customer save by paying on March 10?",
+            "q": "How much would the customer save by paying the original invoice on March 10 before any damage credit?",
             "choices": [
               "$9.36",
               "$0",
@@ -6379,7 +6379,7 @@
             "answer": 0,
             "crossRef": true,
             "ko": {
-              "q": "3월 10일에 결제하면 고객은 얼마를 절약하는가?",
+              "q": "고객이 파손 차감을 받기 전의 원래 청구액을 3월 10일에 결제하면 얼마를 절약하는가?",
               "choices": [
                 "9.36달러",
                 "0달러",
