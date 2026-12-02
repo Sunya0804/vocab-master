@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "restaurant",
+    "alt": "조리대 뒤에 남자 한 명이 서 있다. 남자 앞에 접시가 놓여 있고 접시 오른쪽에 프라이팬이 있다.",
+    "choices": [
+      "He's washing the pan in the sink.",
+      "He's putting on an oven mitt.",
+      "He's filling a pot with water.",
+      "A plate is on the table in front of the cook."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "남자가 싱크대에서 팬을 씻고 있다.",
+        "남자가 오븐 장갑을 끼는 중이다.",
+        "남자가 냄비에 물을 채우고 있다.",
+        "요리사 앞 탁자에 접시가 놓여 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "wearing",
+      "association"
+    ],
+    "explain": "(D) ‘in front of the cook’는 요리사 앞이라는 뜻이다. 접시는 탁자 위에서 요리사보다 카메라 쪽에 놓여 있다. (A)는 프라이팬은 싱크대가 아닌 조리대 위에 있다, (B)는 남자의 손에는 오븐 장갑이 들려 있지 않다, (C)는 남자가 냄비에 물을 붓고 있지 않다.",
+    "id": "m-p1-59-01",
+    "test": 59,
+    "image": "images/mock/m1-59-1-v2.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "street",
+    "alt": "남자가 뚜껑이 열린 원통형 쓰레기통 옆에 서 있다.",
+    "choices": [
+      "The lid of the bin is open.",
+      "He's picking up litter with a grabber.",
+      "He's putting on a jacket.",
+      "He's waiting at a bus stop."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "쓰레기통의 뚜껑이 열려 있다.",
+        "남자가 집게로 쓰레기를 줍고 있다.",
+        "남자가 재킷을 입는 중이다.",
+        "남자가 버스 정류장에서 기다리고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "wearing",
+      "association"
+    ],
+    "explain": "(A) ‘the lid of the bin’는 쓰레기통의 뚜껑이다. 뚜껑이 위로 들려 있어 통의 열린 입구가 보인다. (B)는 남자의 손에 집게가 없다, (C)는 남자가 재킷을 입고 있지 않다, (D)는 남자의 옆에 있는 것은 쓰레기통이며 정류장 표지가 없다.",
+    "id": "m-p1-59-02",
+    "test": 59,
+    "image": "images/mock/m1-59-2-v2.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "single",
+    "place": "office",
+    "alt": "여자 앞 책상 위에 종이가 여러 장 포개져 있고 오른쪽에 책상용 스탠드가 있다.",
+    "choices": [
+      "She's sitting down at the desk.",
+      "She's putting on a headset.",
+      "Some papers are stacked on the desktop.",
+      "She's closing the window blinds."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "여자가 책상에 앉고 있다.",
+        "여자가 헤드셋을 쓰는 중이다.",
+        "책상 위에 종이가 포개져 있다.",
+        "여자가 창문 블라인드를 내리고 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "wearing",
+      "absent"
+    ],
+    "explain": "(C) ‘stacked on the desktop’는 책상 상판 위에 쌓여 있다는 뜻이다. 상판 중앙 쪽에 여러 장의 종이가 포개져 있다. (A)는 여자는 의자에 앉는 자세가 아니라 서 있다, (B)는 여자는 헤드셋을 들지 않았다, (D)는 창문 블라인드를 잡고 있지 않다.",
+    "id": "m-p1-59-03",
+    "test": 59,
+    "image": "images/mock/m1-59-3-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "transport",
+    "alt": "두 사람이 나란히 서 있고 각 사람 앞 바닥에 손잡이가 올라간 여행 가방이 하나씩 세워져 있다.",
+    "choices": [
+      "They're boarding the train.",
+      "They're putting on their coats.",
+      "The train is pulling into the station.",
+      "Two suitcases are standing in front of the travelers."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "두 사람이 기차에 타고 있다.",
+        "두 사람이 외투를 입는 중이다.",
+        "기차가 역으로 들어오고 있다.",
+        "여행자들 앞에 여행 가방 두 개가 세워져 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "wearing",
+      "absent"
+    ],
+    "explain": "(D) ‘in front of the travelers’는 여행자들 앞이라는 뜻이다. 바퀴 달린 가방 두 개가 두 사람보다 카메라 쪽에 서 있다. (A)는 두 사람이 열차 입구로 이동하는 모습이 없다, (B)는 외투를 손으로 들어 올린 사람이 없다, (C)는 승강장에 들어오는 열차가 보이지 않는다.",
+    "id": "m-p1-59-04",
+    "test": 59,
+    "image": "images/mock/m1-59-4-v2.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "warehouse",
+    "alt": "왼쪽 팔레트는 비어 있고 오른쪽 팔레트에는 상자 두 개가 놓여 있다.",
+    "choices": [
+      "Both pallets are fully loaded.",
+      "A forklift is lifting a pallet.",
+      "The boxes are being wrapped in plastic.",
+      "One pallet is empty while the other holds boxes."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "두 팔레트 모두 가득 실려 있다.",
+        "지게차가 팔레트를 들어 올리고 있다.",
+        "상자들이 비닐로 포장되고 있는 중이다.",
+        "한 팔레트는 비어 있고 다른 팔레트에는 상자가 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "absent",
+      "being"
+    ],
+    "explain": "(D) ‘one pallet is empty’는 팔레트 하나가 비어 있다는 뜻이다. 왼쪽 팔레트 위에는 물건이 없고 오른쪽에만 상자 두 개가 있다. (A)는 상자가 있는 쪽은 오른쪽 한 곳이다, (B)는 두 팔레트는 바닥에 있고 지게차가 없다, (C)는 상자를 비닐로 감싸는 손이나 필름이 없다.",
+    "id": "m-p1-59-05",
+    "test": 59,
+    "image": "images/mock/m1-59-5-v2.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "object",
+    "place": "store",
+    "alt": "탁자에 끈이 달린 신발이 두 켤레 놓여 있다. 왼쪽 켤레의 끈은 매여 있고 오른쪽 켤레의 끈은 탁자 위로 늘어져 있다.",
+    "choices": [
+      "Both pairs have tied laces.",
+      "A customer is trying on shoes.",
+      "One pair has untied laces.",
+      "The shoes are being placed on a shelf."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "두 켤레의 끈이 모두 묶여 있다.",
+        "고객이 신발을 신어 보고 있다.",
+        "한 켤레만 끈이 풀려 있다.",
+        "신발을 선반에 놓고 있는 중이다."
+      ]
+    },
+    "trap": [
+      "position",
+      "being",
+      "being"
+    ],
+    "explain": "(C) ‘untied laces’는 묶이지 않은 신발끈이다. 오른쪽 켤레의 끈 끝 두 가닥이 매듭 없이 늘어져 있다. (A)는 끈이 묶인 것은 왼쪽 켤레뿐이다, (B)는 신발을 신어 보는 사람이 없다, (D)는 신발은 선반에 올려지는 중이 아니라 탁자 위에 놓여 있다.",
+    "id": "m-p1-59-06",
+    "test": 59,
+    "image": "images/mock/m1-59-6-v2.webp"
+  }
+]
