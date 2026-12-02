@@ -204,7 +204,7 @@
             "기존 건물의 방 두 곳이요."
           ]
         },
-        "explain": "When은 시작 시각을 묻는다. (B)의 “At six fifteen in the west hall”는 “6시 15분에 서쪽 홀에서요”라는 뜻이다. (A)는 “저녁 안내원은 새 유니폼이 있어요”라고 해 사람에 관한 말이라 시점을 묻는 데 맞지 않는다. (C)는 “기존 건물의 방 두 곳이요”라고 해 장소에 관한 말이라 시점을 묻는 데 맞지 않는다.",
+        "explain": "시작 시각을 묻는 ‘When’에 ‘At six fifteen’이라고 답하고 서쪽 홀까지 알려 주는 (B)가 맞다. (A) 저녁 안내원의 새 유니폼은 시간표와 관계없고, (C) 기존 건물의 방 두 곳은 장소 정보만 준다.",
         "difficulty": 1,
         "trap": [
           "wh-mismatch",
@@ -230,7 +230,7 @@
             "건물 기술자가 했어요."
           ]
         },
-        "explain": "Who에 조작한 사람인 건물 기술자로 답한다. (C)의 “The building engineer did”는 “건물 기술자가 했어요”라는 뜻이다. (A)는 “오늘 오전에 20도로요”라고 해 시간에 관한 말이라 사람을 묻는 데 맞지 않는다. (B)는 “대기 구역은 일곱 시에 열어요”라고 해 여기서 묻는 사람을 밝혀 주지 않는다.",
+        "explain": "‘Who’는 난방을 조절한 사람을 묻고 (C) ‘The building engineer did’의 ‘did’가 앞의 작업을 받아 답한다. (A)는 설정 온도와 시각만 말하고, (B) 일곱 시는 대기 구역의 개방 시각이다.",
         "difficulty": 1,
         "trap": [
           "wh-mismatch",
@@ -256,7 +256,7 @@
             "호텔은 내년에 담요를 바꿔요."
           ]
         },
-        "explain": "호텔 책상에 놓았다는 말은 이미 도착했다는 간접 응답이다. (A)의 “A porter put them on your desk this morning”는 “오늘 아침 짐 운반 직원이 견본을 선생님 책상에 뒀어요”라는 뜻이다. (B)는 “견본은 여러 색상으로 나와요”라고 해 확인할 사실과 관계가 없다. (C)는 “호텔은 내년에 담요를 바꿔요”라고 해 확인할 사실과 관계가 없다.",
+        "explain": "도착 여부를 묻는 말에 (A) ‘put them on your desk this morning’은 견본이 이미 도착했음을 간접적으로 알려 준다. (B)는 견본의 색상 종류만, (C)는 호텔의 내년 담요 교체 계획만 말한다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",
@@ -282,7 +282,7 @@
             "물론이죠. 바로 내릴게요."
           ]
         },
-        "explain": "바로 블라인드를 내리겠다고 수락한다. (C)의 “Certainly. I'll pull it down right away”는 “물론이죠. 바로 내릴게요”라는 뜻이다. (A)는 “진열장에는 서랍이 두 개 있어요”라고 해 수량에 관한 말이고 부탁의 처리 여부를 답하지 않는다. (B)는 “창이 큰길을 향해요”라고 해 부탁의 처리 여부를 답하지 않는다.",
+        "explain": "‘Could you lower’는 블라인드를 내려 달라는 부탁이다. (C) ‘I’ll pull it down right away’는 그 요청을 수락하고, (A) 진열장 서랍 수와 (B) 창이 향하는 방향은 블라인드를 내리겠다는 응답이 아니다.",
         "difficulty": 2,
         "trap": [
           "repeat-word",
@@ -308,7 +308,7 @@
             "두 단이면 충분해요."
           ]
         },
-        "explain": "Where에 사다리가 있는 위치로 답한다. (A)의 “Behind the dividing wall”는 “칸막이벽 뒤에요”라는 뜻이다. (B)는 “모형은 지난 화요일에 왔어요”라고 해 시간에 관한 말이라 장소를 묻는 데 맞지 않는다. (C)는 “두 단이면 충분해요”라고 해 수량에 관한 말이라 장소를 묻는 데 맞지 않는다.",
+        "explain": "‘Where’로 사다리 위치를 물었으므로 ‘Behind the dividing wall’(A)이 맞다. (B) 지난 화요일은 모형 도착 날짜이고, (C) 두 단이면 된다는 말은 필요한 높이에 관한 정보라 어디서 찾는지는 알 수 없다.",
         "difficulty": 1,
         "trap": [
           "wh-mismatch",
@@ -334,7 +334,7 @@
             "지난주에 새 접수 직원을 만났어요."
           ]
         },
-        "explain": "옆문을 쓸 수 없다는 사실로 호텔 창구 쪽이 적합함을 간접적으로 알린다. (B)의 “The side entrance is locked until noon”는 “옆문은 정오까지 잠겨 있어요”라는 뜻이다. (A)는 “호텔 창구는 참나무로 만들었어요”라고 해 장소에 관한 말이고 어느 쪽을 택할지 알려 주지 않는다. (C)는 “지난주에 새 접수 직원을 만났어요”라고 해 어느 쪽을 택할지 알려 주지 않는다.",
+        "explain": "아홉 시에 만날 장소 둘 중 하나를 골라야 하는데 (B) ‘locked until noon’이라고 하므로 옆문을 그 시각에 쓸 수 없다. (A) 창구의 재질로는 만날 장소를 정할 수 없고, (C) 새 접수 직원을 만난 일은 지난주의 사건이다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",
@@ -360,7 +360,7 @@
             "매주 정기 점검을 시작할 때요."
           ]
         },
-        "explain": "How often에는 매주라는 빈도로 답한다. (C)의 “At the start of every weekly inspection”는 “매주 정기 점검을 시작할 때요”라는 뜻이다. (A)는 “수하물 선반의 폭이 좁아요”라고 해 장소에 관한 말이라 빈도를 묻는 데 맞지 않는다. (B)는 “볼트는 틀 밑에 있어요”라고 해 여기서 묻는 빈도를 밝혀 주지 않는다.",
+        "explain": "‘How often’은 점검 빈도를 묻고, ‘every weekly inspection’(C)은 주마다 정기 점검을 시작할 때라는 일정으로 답한다. (A)는 선반의 폭을, (B)는 볼트가 달린 위치를 알려 준다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -386,7 +386,7 @@
             "작은 상자에 여분 전구를 뒀어요."
           ]
         },
-        "explain": "열쇠가 다른 곳에서 쓰인다고 하여 이 출입문에는 맞지 않음을 암시한다. (B)의 “That key is for the linen cupboard”는 “그 열쇠는 리넨 보관장용이에요”라는 뜻이다. (A)는 “문은 정원 쪽으로 열려요”라고 해 되묻는 사실을 확인하지 않는다. (C)는 “작은 상자에 여분 전구를 뒀어요”라고 해 되묻는 사실을 확인하지 않는다.",
+        "explain": "작은 열쇠로 문이 안 열리느냐는 말에 (B) ‘That key is for the linen cupboard’는 그 열쇠의 실제 용도를 알려 준다. (A) 문이 정원 쪽으로 열린다는 설명은 열쇠와 무관하고, (C) 작은 상자에 넣은 것은 전구다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",
@@ -412,7 +412,7 @@
             "가로대는 나사 세 개로 고정돼요."
           ]
         },
-        "explain": "발판을 제안해 닿기 어려운 문제를 해결한다. (A)의 “You can use the step beside the cabinet”는 “보관장 옆 발판을 써도 돼요”라는 뜻이다. (B)는 “걸이는 지난봄에 만들었어요”라고 해 앞말의 상황에 대한 반응이 아니다. (C)는 “가로대는 나사 세 개로 고정돼요”라고 해 앞말의 상황에 대한 반응이 아니다.",
+        "explain": "마지막 걸이에 손이 닿지 않으므로 ‘use the step beside the cabinet’이라는 (A)가 바로 써 볼 해결책이다. (B) 걸이를 만든 시기나 (C) 가로대를 고정한 나사 수는 손이 닿지 않는 문제를 해결하지 못한다.",
         "difficulty": 2,
         "trap": [
           "repeat-word",
@@ -438,7 +438,7 @@
             "마지막 셔틀은 여덟 시에 떠나요."
           ]
         },
-        "explain": "How many에 인원수 아홉 명으로 답한다. (A)의 “Nine, including the guide”는 “안내원을 포함해 아홉 명이에요”라는 뜻이다. (B)는 “역 북쪽 끝에서요”라고 해 장소에 관한 말이라 수량을 묻는 데 맞지 않는다. (C)는 “마지막 셔틀은 여덟 시에 떠나요”라고 해 여기서 묻는 수량을 밝혀 주지 않는다.",
+        "explain": "‘How many people’에 ‘Nine, including the guide’로 예약 인원을 답하는 (A)가 맞다. (B) 역의 북쪽 끝은 장소이고, (C) 여덟 시는 막차의 출발 시각이어서 사람 수를 나타내지 않는다.",
         "difficulty": 1,
         "trap": [
           "wh-mismatch",
@@ -464,7 +464,7 @@
             "회의가 점심 바로 전에 끝났어요."
           ]
         },
-        "explain": "예약이 없어 이용할 수 있다는 응답이다. (B)의 “Yes, nobody has reserved it today”는 “네, 오늘 신청한 사람이 없어요”라는 뜻이다. (A)는 “어제 탁자 두 개의 치수를 쟀어요”라고 해 시간에 관한 말이고 확인할 사실과 관계가 없다. (C)는 “회의가 점심 바로 전에 끝났어요”라고 해 확인할 사실과 관계가 없다.",
+        "explain": "작은 탁자를 아직 쓸 수 있느냐는 질문에 (B) ‘nobody has reserved it today’가 오늘 예약이 비어 있다는 근거를 준다. (A)는 어제 치수를 잰 일이고, (C)는 끝난 회의의 종료 시각이라 탁자의 현재 예약 상태를 알 수 없다.",
         "difficulty": 2,
         "trap": [
           "repeat-word",
@@ -490,7 +490,7 @@
             "시간표는 투명 폴더에 있어요."
           ]
         },
-        "explain": "화면 수리 때문에 종이로 대신한다. (B)의 “The training screen is being repaired”는 “교육용 화면을 수리 중이에요”라는 뜻이다. (A)는 “9년 동안 강사로 일했어요”라고 해 여기서 묻는 이유를 밝혀 주지 않는다. (C)는 “시간표는 투명 폴더에 있어요”라고 해 여기서 묻는 이유를 밝혀 주지 않는다.",
+        "explain": "‘Why’는 종이 시간표를 쓰는 이유를 묻는다. (B) ‘The training screen is being repaired’가 화면을 쓸 수 없는 사정을 설명하고, (A)의 근속 기간과 (C)의 폴더 위치는 종이를 선택한 이유가 아니다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -516,7 +516,7 @@
             "모두 아직 늦은 체크인을 돕고 있어요."
           ]
         },
-        "explain": "전원이 다른 일에 투입됐다는 말로 바로 보낼 수 없음을 간접적으로 전달한다. (C)의 “Everyone is still helping with the late check-in”는 “모두 아직 늦은 체크인을 돕고 있어요”라는 뜻이다. (A)는 “수하물 구역은 이제 다른 문을 써요”라고 해 여닫는 동작을 다루므로 부탁의 처리 여부를 답하지 않는다. (B)는 “수하물을 크기별로 쌓았어요”라고 해 부탁의 처리 여부를 답하지 않는다.",
+        "explain": "수하물 구역으로 인력을 더 보내 달라는 말에 (C) ‘Everyone is still helping with the late check-in’은 당장 보낼 사람이 없다는 간접 답이다. (A) 출입문 변경과 (B) 짐을 크기별로 쌓는 일은 추가 인력 배정을 설명하지 않는다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",
@@ -542,7 +542,7 @@
             "안내원은 저녁 열차를 탈 거예요."
           ]
         },
-        "explain": "What은 서랍에 둔 물건을 묻는다. (A)의 “A set of tickets for tomorrow's group”는 “내일 단체의 입장권 한 묶음이요”라는 뜻이다. (B)는 “긴 서랍 위 선반에요”라고 해 장소에 관한 말이라 묻는 내용을 묻는 데 맞지 않는다. (C)는 “안내원은 저녁 열차를 탈 거예요”라고 해 사람에 관한 말이라 묻는 내용을 묻는 데 맞지 않는다.",
+        "explain": "‘What did the guide leave’는 남겨 둔 물건을 묻고, ‘A set of tickets for tomorrow’s group’(A)이 그 물건을 알려 준다. (B) 서랍 위 선반은 장소이며, (C) 저녁 열차는 안내원이 탈 교통편이다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -568,7 +568,7 @@
             "재킷을 일찍 배달받았어요."
           ]
         },
-        "explain": "더 밝은 곳을 알려 주어 라벨을 구분할 수 있게 한다. (A)의 “The window gets brighter light in the afternoon”는 “오후에 창문 쪽에 더 밝은 빛이 들어요”라는 뜻이다. (B)는 “라벨은 소매를 따라 꿰매져요”라고 해 앞말의 상황에 대한 반응이 아니다. (C)는 “재킷을 일찍 배달받았어요”라고 해 물건 수령을 다루므로 앞말의 상황에 대한 반응이 아니다.",
+        "explain": "현재 조명 아래 라벨을 구별하기 어렵다면 ‘brighter light in the afternoon’이 드는 창가를 활용하자는 (A)가 자연스럽다. (B)는 라벨을 꿰맨 위치만 말하고, (C)는 재킷의 배송 시점이다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",
@@ -594,7 +594,7 @@
             "먼저 옆 손잡이를 떼었어요."
           ]
         },
-        "explain": "How에 폭을 줄인 방법으로 답한다. (C)의 “We took off its side handles first”는 “먼저 옆 손잡이를 떼었어요”라는 뜻이다. (A)는 “직원 승강기 옆에서요”라고 해 장소에 관한 말이라 방법을 묻는 데 맞지 않는다. (B)는 “오후 교대가 끝날 때까지요”라고 해 시간에 관한 말이라 방법을 묻는 데 맞지 않는다.",
+        "explain": "‘How did’는 좁은 통로를 지난 방법을 묻는다. (C) ‘took off its side handles first’는 손잡이를 떼어 폭을 줄였다는 답이며, (A) 승강기 옆은 위치, (B) 교대가 끝날 때는 시한이다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -620,7 +620,7 @@
             "지난달에 컬러 견본을 제출했어요."
           ]
         },
-        "explain": "검정으로만 인쇄하라고 직접 선택한다. (A)의 “Use black so the old printer can handle them”는 “기존 프린터로 뽑을 수 있게 검정으로 하세요”라는 뜻이다. (B)는 “양쪽 문에 안내문이 있어요”라고 해 어느 쪽을 택할지 알려 주지 않는다. (C)는 “지난달에 컬러 견본을 제출했어요”라고 해 어느 쪽을 택할지 알려 주지 않는다.",
+        "explain": "컬러와 흑백 중 선택하는 질문에 (A) ‘Use black’이 기존 프린터에 맞는 색을 바로 지정한다. (B)는 공지가 붙은 문을 설명하고, (C)는 지난달 컬러 견본을 제출한 사실만 알린다.",
         "difficulty": 2,
         "trap": [
           "repeat-word",
@@ -646,7 +646,7 @@
             "기사가 준비 작업대 아래에 두고 갔어요."
           ]
         },
-        "explain": "기사가 팬을 두고 갔다는 사실로 도착 여부를 알려 준다. (C)의 “The driver left it under the prep table”는 “기사가 준비 작업대 아래에 두고 갔어요”라는 뜻이다. (A)는 “밀가루는 다른 업체에서 샀어요”라고 해 구매나 수령에 관한 말이고 확인할 사실과 관계가 없다. (B)는 “오븐은 예열에 20분 걸려요”라고 해 수량에 관한 말이고 확인할 사실과 관계가 없다.",
+        "explain": "새 팬이 배송됐는지 묻자 (C) ‘The driver left it under the prep table’이 도착한 물건의 위치까지 알려 준다. (A)의 다른 업체에서 산 것은 밀가루고, (B)의 오븐 예열과는 팬 수령 여부가 연결되지 않는다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",
@@ -672,7 +672,7 @@
             "창문 옆 맨 아래 선반이요."
           ]
         },
-        "explain": "Which shelf가 요구하는 위치는 창문 옆 맨 아래다. (C)의 “The bottom one by the window”는 “창문 옆 맨 아래 선반이요”라는 뜻이다. (A)는 “담요 세 장을 더 주문했어요”라고 해 구매나 수령에 관한 말이라 묻는 내용을 묻는 데 맞지 않는다. (B)는 “기사가 점심 전에 접었어요”라고 해 사람에 관한 말이라 묻는 내용을 묻는 데 맞지 않는다.",
+        "explain": "‘Which shelf’로 깨끗한 담요가 있는 선반을 특정해 달라고 했으므로 (C) ‘The bottom one by the window’가 답이다. (A) 추가 주문 수량이나 (B) 기사가 담요를 접은 시간으로는 어느 선반인지 알 수 없다.",
         "difficulty": 1,
         "trap": [
           "wh-mismatch",
@@ -698,7 +698,7 @@
             "두 번째 벨이 울린 뒤 일을 멈췄어요."
           ]
         },
-        "explain": "윗부분에 하나만 있다고 확인한다. (A)의 “No, there's only the one at the top”는 “네, 위쪽에 하나만 있어요”라는 뜻이다. (B)는 “보관장이 가방을 넣기에 좁아요”라고 해 장소에 관한 말이고 되묻는 사실을 확인하지 않는다. (C)는 “두 번째 벨이 울린 뒤 일을 멈췄어요”라고 해 되묻는 사실을 확인하지 않는다.",
+        "explain": "두 번째 자물쇠가 없다는 확인에는 ‘No, there’s only the one at the top’(A)이 맞다. 부정 의문에 No라고 하면서 위의 자물쇠 하나뿐임을 알린다. (B)는 가방을 넣을 폭, (C)는 두 번째 벨이 울린 뒤의 작업 종료를 말한다.",
         "difficulty": 2,
         "trap": [
           "repeat-word",
@@ -724,7 +724,7 @@
             "점심 뒤 15분 정도 후예요."
           ]
         },
-        "explain": "Where에 대기 장소인 사무실 뒤 골목으로 답한다. (B)의 “In the lane behind the coach office”는 “버스 사무실 뒤쪽 골목에서요”라는 뜻이다. (A)는 “기사는 돌아가는 지름길을 알아요”라고 해 사람에 관한 말이라 장소를 묻는 데 맞지 않는다. (C)는 “점심 뒤 15분 정도 후예요”라고 해 수량에 관한 말이라 장소를 묻는 데 맞지 않는다.",
+        "explain": "‘Where’에 맞춰 운전기사가 대기할 골목을 ‘behind the coach office’로 특정한 (B)가 적절하다. (A)의 지름길은 돌아오는 경로이며, (C) 점심 후 15분은 위치 대신 시간을 제시한다.",
         "difficulty": 1,
         "trap": [
           "wh-mismatch",
@@ -750,7 +750,7 @@
             "강사가 새 길을 보여 줬어요."
           ]
         },
-        "explain": "바로 강사에게 가져다준다며 요청을 받아들인다. (B)의 “All right. I'll take it to her now”는 “알았어요. 지금 가져다 드릴게요”라는 뜻이다. (A)는 “홀 조명이 꺼져 있어요”라고 해 부탁의 처리 여부를 답하지 않는다. (C)는 “강사가 새 길을 보여 줬어요”라고 해 사람에 관한 말이고 부탁의 처리 여부를 답하지 않는다.",
+        "explain": "열쇠를 강사에게 돌려주라는 요청이라 ‘I’ll take it to her now’(B)가 수락과 실행 시점을 함께 전한다. (A) 조명이 꺼졌다는 말과 (C) 강사가 알려 준 새 경로는 열쇠 반환에 답하지 않는다.",
         "difficulty": 2,
         "trap": [
           "repeat-word",
@@ -776,7 +776,7 @@
             "전시판은 호텔 소유예요."
           ]
         },
-        "explain": "확인 후에 옮길 수 있다는 조건으로 시점을 간접 답변한다. (A)의 “The painter has to check them first”는 “먼저 도장 작업자가 확인해야 해요”라는 뜻이다. (B)는 “문틀이 더 넓은 문을 쓰세요”라고 해 여기서 묻는 시점을 밝혀 주지 않는다. (C)는 “전시판은 호텔 소유예요”라고 해 여기서 묻는 시점을 밝혀 주지 않는다.",
+        "explain": "이동할 수 있는 때는 (A) ‘The painter has to check them first’에서 알 수 있듯 작업자가 먼저 확인한 뒤다. (B)의 넓은 문틀은 옮길 통로에 관한 조언이고, (C) 호텔 소유라는 말은 이동 시점을 설명하지 않는다.",
         "difficulty": 3,
         "trap": [
           "wh-mismatch",
@@ -802,7 +802,7 @@
             "열차가 10분 지연됐어요."
           ]
         },
-        "explain": "봉투마다 한 부씩 있으니 포함된다. (B)의 “Yes, there's one in every envelope”는 “네, 봉투마다 하나 들어 있어요”라는 뜻이다. (A)는 “지도에 급행 노선 두 개가 나와요”라고 해 확인할 사실과 관계가 없다. (C)는 “열차가 10분 지연됐어요”라고 해 수량에 관한 말이고 확인할 사실과 관계가 없다.",
+        "explain": "이용권에 지도가 포함됐느냐는 질문에 (B) ‘Yes, there’s one in every envelope’이 봉투마다 한 장이 있다고 확인한다. (A)는 지도에 표시된 노선 수이며, (C)는 열차 지연 시간이다.",
         "difficulty": 2,
         "trap": [
           "repeat-word",
@@ -828,7 +828,7 @@
             "윗부분에 끼우는 집게가 있어요."
           ]
         },
-        "explain": "집게를 끼워 빠지지 않게 하자는 대응이다. (C)의 “We have a clip that fits over the top”는 “윗부분에 끼우는 집게가 있어요”라는 뜻이다. (A)는 “홀더가 열 개 들이 상자로 왔어요”라고 해 수량에 관한 말이고 앞말의 상황에 대한 반응이 아니다. (B)는 “이용권에 손님 이름이 나와요”라고 해 앞말의 상황에 대한 반응이 아니다.",
+        "explain": "종이 이용권이 홀더에서 빠진다면 (C) ‘a clip that fits over the top’으로 윗부분을 잡아 고정할 수 있다. (A) 홀더 한 상자의 수량이나 (B) 이용권에 인쇄된 이름은 종이가 빠지는 원인을 해결하지 않는다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",
@@ -897,7 +897,7 @@
                 "긴 선"
               ]
             },
-            "explain": "“The short cable will reach the socket”이라 짧은 선을 쓴다. 긴 선은 대기 줄 공간에 늘어질 수 있다. (A) “야외 창구 옆에 있는 선”, (C) “이미 서랍에 있는 선”, (D) “긴 선”은 “짧은 선”과 다른 내용이다."
+            "explain": "“The short cable will reach the socket under the service desk”라서 오늘 밤은 짧은 선으로 충분하다. (A)의 야외 창구에는 내일 긴 선을 쓴다. (C)의 서랍은 보관처이며 (D)의 긴 선은 사람들 줄까지 늘어진다."
           },
           {
             "type": "suggest",
@@ -918,7 +918,7 @@
                 "선을 고정한다."
               ]
             },
-            "explain": "(D)의 근거는 “fasten the short cable to the underside of the desk”이다. “fasten ... to the underside”는 책상 아래 표면에 선을 고정하는 뜻이다. 콘센트는 이미 거기 있다. (A) “서랍을 설치한다”, (B) “사용하지 않는 스캐너를 보관한다”, (C) “콘센트를 옮긴다”는 지시한 “선을 고정한다”와 다르다."
+            "explain": "“fasten the short cable to the underside of the desk”에서 fasten은 책상 밑에 단단히 붙인다는 뜻이다. (A)의 서랍을 설치하거나 (B)의 스캐너를 넣는 일이 아니다. (C)의 콘센트는 이미 접근할 수 있는 곳에 있다."
           },
           {
             "type": "detail",
@@ -939,7 +939,7 @@
                 "파란 서랍에"
               ]
             },
-            "explain": "(D)의 근거는 “leave it in the blue drawer”이다. 다음 날 야외 창구에서 쓸 예정이다. (A) “역의 대기 줄 옆에”, (B) “서비스 창구 밑에”, (C) “승차권 스캐너 안에”는 “파란 서랍”과 다른 위치다."
+            "explain": "“leave it in the blue drawer for the outdoor desk”의 it은 내일 쓸 긴 선이다. (A)의 대기 줄은 선이 늘어져서는 안 되는 곳이다. (B)의 책상 밑은 짧은 선을 고정하고 (C)의 기계 안에 긴 선을 넣지 않는다."
           }
         ]
       },
@@ -1003,7 +1003,7 @@
                 "유리 뒤에"
               ]
             },
-            "explain": "(A)의 근거는 “for the outdoor menu”이다. 여기 창구에 놓을 것은 작은 칠판이다. (B) “주방 창구 끝에”, (C) “급식업체 사무실 안에”, (D) “유리 뒤에”는 “야외 메뉴 전시”와 다른 위치다."
+            "explain": "“That one is for the outdoor menu”의 That one은 둥근 받침이 있는 넓은 칠판이다. (B)의 부엌 카운터에는 작은 판을 둔다. (C)의 급식 사무실에 보관하지 않으며 (D)의 유리는 가려지면 안 된다."
           },
           {
             "type": "reason",
@@ -1024,7 +1024,7 @@
                 "메뉴 한 가지가 아직 확정되지 않았다."
               ]
             },
-            "explain": "“until the caterer confirms the second soup”가 이유다. 분필은 곧 옆에 둔다. (A)는 “주방에 분필이 없다”, (B)는 “칠판이 받침에 서지 않는다”, (C)는 “가격을 다른 칠판에 인쇄했다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "“Leave it blank until the caterer confirms the second soup”는 두 번째 수프가 정해지기 전까지 쓰지 말라는 뜻이다. (A)의 분필은 옆에 가져다 놓고 (B)처럼 칠판이 서지 않는 게 아니다. (C)의 가격을 다른 데 이미 인쇄하지 않았다."
           },
           {
             "type": "suggest",
@@ -1045,7 +1045,7 @@
                 "둥근 받침"
               ]
             },
-            "explain": "“white pieces will be easier to read”라 흰 분필을 권한다. 둥근 받침은 큰 칠판에 있다. (A) “유리 선반”, (C) “종이 가격표”, (D) “둥근 받침”은 지시한 “흰색 분필”과 다르다."
+            "explain": "“The white pieces will be easier to read in the afternoon light”에서 white pieces는 흰 분필이다. (A)의 유리는 칠판 뒤쪽이고 (C)의 종이 가격표 대신 칠판에 쓴다. (D)의 둥근 받침은 실외용 판을 알아보는 단서다."
           }
         ]
       },
@@ -1109,7 +1109,7 @@
                 "태그가 빠져 있었다."
               ]
             },
-            "explain": "“too narrow for guests to get around it”에서 우산을 피해 가기 어려웠다고 했다. 태그는 붙어 있다. (A)는 “정오까지 반납해야 했다”, (C)는 “천막 지붕에서 떨어졌다”, (D)는 “태그가 빠져 있었다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "“The passage was too narrow for guests to get around it”은 줄을 선 손님이 우산을 피해 지나가기 어려웠다는 말이다. (A)의 정오 반납이나 (C)의 낙하 때문이 아니다. (D)의 금속 태그는 남아 있어 영수증과 확인한다."
           },
           {
             "type": "where",
@@ -1130,7 +1130,7 @@
                 "입구 가까운 벤치 위"
               ]
             },
-            "explain": "“moved it under the awning”에서 awning은 벽 등에 다는 차양이다. 천막 옆은 이전 위치다. (A) “매표 계산대 옆”, (C) “대여 천막 안”, (D) “입구 가까운 벤치 위”는 “차양 아래”와 다른 위치다."
+            "explain": "“I moved it under the awning”에서 awning은 햇빛이나 비를 막는 차양이다. (A)의 매표 위치나 (C)의 대여 텐트에서 찾지 않는다. (D)의 입구 벤치가 아니라 차양 아래로 옮겼다."
           },
           {
             "type": "suggest",
@@ -1151,7 +1151,7 @@
                 "천막의 금속 표지"
               ]
             },
-            "explain": "(C)의 근거는 “which matches the number on my receipt”이다. 대여 기간이 저녁에 끝날 때까지 받아 둔 영수증을 보관한다. 금속 태그는 우산에 달려 있다. (A) “여분 손잡이”, (B) “대기 줄 번호”, (D) “천막의 금속 표지”는 지시한 “자신의 영수증”과 다르다."
+            "explain": "“Keep it until the rental period ends this evening”의 it은 우산 번호가 적힌 영수증이다. (A)의 손잡이와 (D)의 금속 표지는 들고 있으라는 물건이 아니다. (B)의 대기 번호가 아니라 태그와 영수증의 대여 번호를 비교한다."
           }
         ]
       },
@@ -1215,7 +1215,7 @@
                 "밴 문이 걸렸다."
               ]
             },
-            "explain": "“one of its feet moved back and forth”는 발판 다리 하나가 흔들렸다는 말이다. (C)의 “다리 하나가 움직였다”에 해당한다. (A) “포장면이 갈라지기 시작했다”, (B) “손잡이가 부러졌다”, (D) “밴 문이 걸렸다”는 “다리 하나가 움직였다”와 다른 내용이다."
+            "explain": "“one of its feet moved back and forth”에서 back and forth는 앞뒤로 움직였다는 뜻이다. (A)의 포장이 깨지거나 (B)의 손잡이가 떨어진 건 아니다. (D)의 문이 막힌 것이 아니라 발판의 받침 하나가 헐겁다."
           },
           {
             "type": "suggest",
@@ -1236,7 +1236,7 @@
                 "시계 방향으로 돌려서"
               ]
             },
-            "explain": "(D)의 근거는 “Turn the loose one clockwise until it touches the paving”이다. clockwise는 시계 방향으로 돌리라는 뜻이다. 바닥에 닿을 때까지 다리를 돌린다. (A) “완전히 빼서”, (B) “두 번째 발판으로 받쳐서”, (C) “밴 밑으로 밀어서”는 지시한 “시계 방향으로 돌려서”와 다르다."
+            "explain": "“Turn the loose one clockwise until it touches the paving”에서 clockwise는 시곗바늘 방향이다. (A)처럼 떼어 내지 않고 (B)의 큰 발판은 예비용이다. (C)처럼 밴 아래로 미는 대신 받침이 바닥에 닿도록 돌린다."
           },
           {
             "type": "detail",
@@ -1257,7 +1257,7 @@
                 "새 빨간 다리"
               ]
             },
-            "explain": "(B)의 근거는 “Keep the larger step in the van as a spare”이다. as a spare는 예비로라는 뜻이다. (A) “여분 문 손잡이”, (C) “환영 창구 목록”, (D) “새 빨간 다리”는 “더 큰 발판”과 다른 내용이다."
+            "explain": "“Keep the larger step in the van as a spare”에서 spare는 고장 등에 대비한 예비품이다. (A)의 문손잡이와 (D)의 빨간 발을 새로 넣지 않는다. (C)의 프런트에는 시험을 도와 달라고 한다."
           }
         ]
       },
@@ -1321,7 +1321,7 @@
                 "맨 위층에 판자를 보내기 위해"
               ]
             },
-            "explain": "“longer cases will fit”이라고 한다. 기존 담요를 다른 곳으로 옮겨 악기 공간을 마련한다. (A)는 “음악가 사진을 전시하기 위해”, (B)는 “밑쪽 라벨을 찾기 위해”, (D)는 “맨 위층에 판자를 보내기 위해”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "“the longer cases will fit if we remove the middle shelf”라고 하므로 긴 악기 케이스를 넣을 공간을 확보한다. (A)의 사진이나 (B)의 아래쪽 라벨을 보려는 것이 아니다. (D)의 위층에 보내는 것은 담요다."
           },
           {
             "type": "detail",
@@ -1342,7 +1342,7 @@
                 "악기 케이스 네 개"
               ]
             },
-            "explain": "“leave four with the top floor”의 four는 여분 담요를 가리킨다. 나머지 담요는 리넨실로 간다. (B) “쓰지 않은 라벨 한 롤”, (C) “보관장에서 빼낸 선반”, (D) “악기 케이스 네 개”는 “담요 네 장”과 다른 내용이다."
+            "explain": "“leave four with the top floor”에서 four는 가운데 선반에 있던 담요 네 장이다. (B)의 라벨은 악기 상자에 붙이고 (C)의 선반은 공간 때문에 뺀다. (D)의 악기 케이스는 낮은 보관장에 둔다."
           },
           {
             "type": "suggest",
@@ -1363,7 +1363,7 @@
                 "손잡이에"
               ]
             },
-            "explain": "(D)의 근거는 “put the sticker on a handle”이다. 천 표면에는 붙이기 어렵다. (A) “중간 선반에”, (B) “거친 천을 따라”, (C) “케이스마다 안쪽에”는 “손잡이”와 다른 위치다."
+            "explain": "“put the sticker on a handle, since the fabric has a rough finish”는 거친 표면 대신 손잡이에 붙이라는 말이다. (A)의 선반은 장착 위치가 아니고 (B)의 천에는 잘 붙지 않는다. (C)의 케이스 안쪽에 숨기지 않는다."
           }
         ]
       },
@@ -1427,7 +1427,7 @@
                 "나무 벤치"
               ]
             },
-            "explain": "(C)의 근거는 “triangles for covered shelters”이다. 이는 “지붕 있는 쉼터”라는 뜻이다. (A) “매표 창구”, (B) “정문”, (D) “나무 벤치”는 “지붕 있는 쉼터”와 다른 내용이다."
+            "explain": "“small circles for the benches and triangles for covered shelters”에서 triangles는 지붕 있는 쉼터를 가리킨다. (A)의 매표소나 (B)의 입구 기호가 아니다. (D)의 벤치는 작은 원이다."
           },
           {
             "type": "suggest",
@@ -1448,7 +1448,7 @@
                 "쉼터에서 떨어진 곳에 옮긴다."
               ]
             },
-            "explain": "(C)의 근거는 “keep the triangles but make them larger”이다. 윤곽을 두껍게 하자는 제안은 남자가 덧붙인다. (A) “표지에만 놓는다”, (B) “원으로 바꾼다”, (D) “쉼터에서 떨어진 곳에 옮긴다”는 지시한 “더 큰 크기로 인쇄한다”와 다르다."
+            "explain": "“keep the triangles but make them larger”는 삼각형은 그대로 두고 크기만 키우자는 말이다. (A)의 책자 표지로 옮기거나 (B)처럼 원으로 바꾸지 않는다. (D)의 쉼터와 다른 위치에 표시하자는 제안도 아니다."
           },
           {
             "type": "detail",
@@ -1469,7 +1469,7 @@
                 "작년 안내 책자 안에"
               ]
             },
-            "explain": "“beside my keyboard”에 놓으라고 한다. 남자는 접수처로 가는 길에 사무실에 먼저 들른다. (B) “지붕 아래 벤치에”, (C) “접수 창구에”, (D) “작년 안내 책자 안에”는 “키보드 옆”과 다른 위치다."
+            "explain": "“Put it beside my keyboard so it stays flat”는 평평하게 둘 수 있게 키보드 옆에 놓으라는 말이다. (B)의 벤치는 지도 기호로 나오고 (C)의 프런트는 가는 길이다. (D)의 옛 안내 책자 안에 넣지 않는다."
           }
         ]
       },
@@ -1538,7 +1538,7 @@
                 "평소보다 강사가 더 많다."
               ]
             },
-            "explain": "“reached from a sitting position”은 앉은 채로 탁자를 쓸 수 있다는 뜻이다. 조명은 다른 작업대에 쓴다. (A)는 “그 아래 둥근 걸상을 보관하려 한다”, (C)는 “절단 작업대에서 조명이 필요하다”, (D)는 “평소보다 강사가 더 많다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "“it can be reached from a sitting position”은 앉은 채 손이 닿는 높이라는 뜻이다. (A)의 둥근 의자는 깨져 쓰지 않고 (C)의 조명은 재단 작업대로 옮긴다. (D)의 강사 수 때문에 낮은 탁자를 고르지 않는다."
           },
           {
             "type": "detail",
@@ -1559,7 +1559,7 @@
                 "절단 작업대에서"
               ]
             },
-            "explain": "(D)의 근거는 “needs it at the cutting bench”이다. 두 번째 여자가 it은 높은 탁자에 붙은 조명이다. (A) “아침 접수 구역에서”, (B) “안뜰 옆 낮은 탁자에서”, (C) “둥근 걸상 뒤에서”는 “절단 작업대”와 다른 위치다."
+            "explain": "“She needs it at the cutting bench”의 cutting bench는 재료를 자르는 작업대다. (A)의 안내 창구나 (B)의 낮은 뜰 작업대와 다르다. (C)의 둥근 의자는 자리가 갈라져 쓰지 않는다."
           },
           {
             "type": "suggest",
@@ -1580,7 +1580,7 @@
                 "앉는 곳에 금이 간 둥근 걸상"
               ]
             },
-            "explain": "“Get the one with the crossbar”가 지시다. 둥근 걸상의 앉는 곳에는 금이 갔다. (A) “조명이 붙은 걸상”, (C) “절단 작업대에서 가져온 걸상”, (D) “앉는 곳에 금이 간 둥근 걸상”은 지시한 “가로대 달린 걸상”과 다르다."
+            "explain": "“Get the one with the crossbar”에서 crossbar는 다리 사이 가로대다. (A)의 조명은 높은 탁자에 달려 있고 (C)의 재단대는 조명을 가져갈 곳이다. (D)의 둥근 스툴은 앉는 면이 깨졌다."
           }
         ]
       },
@@ -1644,7 +1644,7 @@
                 "안내원이 다른 호텔로 옮긴다."
               ]
             },
-            "explain": "“added an extra hour”로 독서실을 한 시간 더 운영한다. 자물쇠는 그대로 쓴다. (B) “도서관에 카페를 연다”, (C) “문 자물쇠를 교체한다”, (D) “안내원이 다른 호텔로 옮긴다”는 “독서실 문을 더 오래 연다”와 다른 내용이다."
+            "explain": "“added an extra hour to the evening reading room”은 저녁 독서실을 한 시간 더 연다는 뜻이다. (B)의 카페는 이미 있고 (C)의 자물쇠는 기존 것을 쓰며 (D)의 안내원을 다른 호텔로 보내지 않는다."
           },
           {
             "type": "intention",
@@ -1665,7 +1665,7 @@
                 "다른 직원이 독서실 업무를 맡을 수 있다."
               ]
             },
-            "explain": "카페 직원이 “can open the room after the guide leaves”라서 교대할 수 있다. keep the key와는 달리 업무의 인계를 뜻한다. (D)의 “다른 직원이 독서실 업무를 맡을 수 있다”에 해당한다. (A)는 “독서실을 카페 옆으로 옮겨야 한다”, (B)는 “같은 안내원이 밤마다 독서실을 열어야 한다”, (C)는 “안내원이 열쇠를 접수처에 배달해야 한다”라는 뜻으로 읽으면 앞에서 확인한 구체적인 조치를 놓친다."
+            "explain": "“The café attendant can open the room after the guide leaves at eight”는 카페 직원이 나중 시간대를 맡을 수 있다는 뜻이다. (A)의 방을 옮기지 않고 (B)처럼 같은 안내원을 더 남기지 않는다. (C)의 열쇠는 프런트가 아니라 카페 직원이 쓴다."
           },
           {
             "type": "suggest",
@@ -1686,7 +1686,7 @@
                 "열쇠 고리를 거는 법"
               ]
             },
-            "explain": "(A)의 근거는 “show her how the old lock works”이다. 일정 사본은 설명하는 대신 서랍에 둔다. (B) “메뉴 폴더를 정리하는 법”, (C) “일정표를 인쇄하는 법”, (D) “열쇠 고리를 거는 법”은 지시한 “잠금 장치를 쓰는 법”과 다르다."
+            "explain": "“show her how the old lock works”는 기존 자물쇠 여는 법을 보여 주라는 뜻이다. (B)의 메뉴 폴더와 (C)의 여분 일정표는 서랍 주변 물건이고 (D)의 빨간 고리는 열쇠 식별용이다."
           }
         ]
       },
@@ -1750,7 +1750,7 @@
                 "음료 선반"
               ]
             },
-            "explain": "(D)의 근거는 “We are planning a trial of the airport shuttle's new drink shelf”이다. “a trial of ... new drink shelf”가 목적이다. 운전 경로와 사진은 그 시험의 수단이다. (A)는 “종이 승차권 비품”, (B)는 “새 기사의 노선”, (C)는 “공항 사진 모음”을 문제로 보지만, 대화에서 보고한 사건과 다르다."
+            "explain": "“a trial of the airport shuttle's new drink shelf”에서 trial은 셔틀에 새로 단 음료 선반의 시험이다. (A)의 종이는 표가 아니라 컵이다. (B)의 운행로는 시험 환경이고 (C)의 사진은 결과를 기록할 수단이다."
           },
           {
             "type": "intention",
@@ -1771,7 +1771,7 @@
                 "차량에서 승객을 내려야 한다."
               ]
             },
-            "explain": "“I'll fill three cups to the usual amount”가 방법이다. 선반을 교체하거나 다른 물건의 무게를 재지 않는다. (A)는 “시험 전에 짐의 무게를 재야 한다”, (C)는 “셔틀에 더 무거운 선반을 달아야 한다”, (D)는 “차량에서 승객을 내려야 한다”라는 뜻으로 읽으면 앞에서 확인한 구체적인 조치를 놓친다."
+            "explain": "“I'll fill three cups to the usual amount”는 실제처럼 종이컵 세 개에 음료를 넣겠다는 뜻이다. (A)의 짐 무게가 아니라 컵을 채웠을 때를 보며 (C)의 선반 자체는 교체하지 않는다. (D)의 승객을 줄이는 계획도 아니다."
           },
           {
             "type": "reason",
@@ -1792,7 +1792,7 @@
                 "빈 가방 공간을 남기려고"
               ]
             },
-            "explain": "(C)의 근거는 “we can compare the results”이다. “so we can compare the results”라며 선반 위치를 동일하게 유지한다. (A)는 “사진에 컵을 보이게 하려고”, (B)는 “기사가 더 쉽게 멈추게 하려고”, (D)는 “빈 가방 공간을 남기려고”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "“Leave it where it was yesterday so we can compare the results”는 어제와 위치를 같게 해 결과를 비교한다는 말이다. (A)의 촬영 구도 때문이 아니고 (B)의 정차 위치는 나중에 기록한다. (D)의 빈 가방 자리를 만들지 않는다."
           }
         ]
       },
@@ -1856,7 +1856,7 @@
                 "새 나사"
               ]
             },
-            "explain": "(D)의 근거는 “no new screws”이다. 상자에 더 넓은 판과 포장재는 상자 안 물품에 포함된다. (A) “가는 포장재 띠”, (B) “원래 배송 라벨”, (C) “교체용 판”은 “새 나사”와 다른 내용이다."
+            "explain": "“a wider plate but no new screws”는 새 상자에 넓은 판은 있고 나사는 없다는 뜻이다. (A)의 포장재가 구멍을 가리고 있고 (B)의 원래 배송 라벨도 붙어 있다. (C)의 교체 판은 상자에 들어 있다."
           },
           {
             "type": "suggest",
@@ -1877,7 +1877,7 @@
                 "새 나사로 두 판을 붙인다."
               ]
             },
-            "explain": "“Do not drill until the supplier confirms”라는 제한이다. 포장 띠를 떼고 도식과 먼저 비교한다. (B) “카트를 점심 구역에 가져간다”, (C) “종이 도식의 모서리를 자른다”, (D) “새 나사로 두 판을 붙인다”는 지시한 “공급업체의 치수 확인을 기다린다”와 다르다."
+            "explain": "“Do not drill until the supplier confirms the measurements”는 업체가 치수를 확인할 때까지 뚫지 말라는 지시다. (B)의 점심 구역 이동과 (C)의 도식 자르기는 치수 확인이 아니다. (D)의 새 나사는 오지 않았다."
           },
           {
             "type": "reason",
@@ -1898,7 +1898,7 @@
                 "나사 한 개씩 가격을 알려 준다."
               ]
             },
-            "explain": "“look up its model”에서 look up은 기록이나 자료에서 조회한다는 뜻이다. (A)의 “공급업체가 모델을 확인할 수 있다”에 해당한다. (B)는 “점심 배달 시각을 표시한다”, (C)는 “새 구멍을 뚫을 자리를 보여 준다”, (D)는 “나사 한 개씩 가격을 알려 준다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "“Add the cart's serial number so the supplier can look up its model”은 일련번호로 모델을 조회하게 한다는 뜻이다. (B)의 배달 시각, (C)의 구멍 위치, (D)의 나사 가격이 번호에 표시되는 것은 아니다."
           }
         ]
       },
@@ -1992,7 +1992,7 @@
                 "호텔이 방 이름을 표시한다."
               ]
             },
-            "explain": "“show the gate exercise on screen”가 필요 조건이다. 인쇄 도식만으로는 대체하지 못한다. (A)는 “직원들이 인쇄 지도를 셀 것이다”, (B)는 “강사가 출석표를 인쇄해야 한다”, (D)는 “호텔이 방 이름을 표시한다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "“We must show the gate exercise on screen”은 탑승구 실습을 화면에 띄워야 한다는 말이다. (A)의 지도나 (B)의 출석표 인쇄는 영사기로 하는 일이 아니다. (D)의 방 이름은 예약 뒤 출석표에서 고친다."
           },
           {
             "type": "graphic",
@@ -2013,7 +2013,7 @@
                 "대시 룸"
               ]
             },
-            "explain": "대본의 조건은 “the smallest room on this list with enough seats and a projector”이다. 16명과 강사 2명, 총 18석이 필요하다. 프로젝터가 있는 22석 Flint가 조건을 충족하는 최소 규모다. (B)는 18석이지만 프로젝터가 없다, (C)는 프로젝터가 있으나 28석으로 더 크다, (D)는 프로젝터가 있지만 16석뿐이다."
+            "explain": "“the smallest room … with enough seats and a projector”에 열여섯 명과 강사 두 명이 필요하다. (A)는 22석·영사기다. (B)는 18석이나 영사기가 없고 (D)는 16석뿐이며 (C)는 28석이라 더 크다."
           },
           {
             "type": "suggest",
@@ -2034,7 +2034,7 @@
                 "강사 수"
               ]
             },
-            "explain": "예약을 확정하면 “change the room name”이라고 한다. 참석자나 날짜는 바꾸지 않는다. (A) “실습 날짜”, (C) “직원 이름”, (D) “강사 수”는 지시한 “방 이름”과 다르다."
+            "explain": "“change the room name on the attendance sheet”는 확정 후 출석표의 방 이름을 고치라는 말이다. (A)의 날짜를 미루지 않고 (C)의 새 직원과 (D)의 강사 인원도 처음 계획에서 변하지 않는다."
           }
         ]
       },
@@ -2128,7 +2128,7 @@
                 "숙소에 달 새 차양"
               ]
             },
-            "explain": "(C)의 근거는 “three crates to bring back for the cooking class”이다. 차양은 상자를 찾아갈 장소다. (A) “시장 책임자 일정표”, (B) “학교용 출입문 세 개”, (D) “숙소에 달 새 차양”은 “수업용 상자 세 개”와 다른 내용이다."
+            "explain": "“three crates to bring back for the cooking class”의 crate는 요리 수업에 가져갈 상자다. (A)의 시장 관리자에게는 도착 시각을 보낸다. (B)의 입구는 내려 주는 곳이고 (D)의 차양은 상자 곁에서 기다릴 장소다."
           },
           {
             "type": "graphic",
@@ -2149,7 +2149,7 @@
                 "델윅 씨"
               ]
             },
-            "explain": "대본의 조건은 “earliest driver who can depart after eight thirty and drop them at that gate”이다. 8시 30분 이후 농산물 입구로 가는 에버던과 프레인 중 8시 50분의 에버던이 먼저다. (A)는 8시 40분이지만 중앙 광장으로 간다, (B)는 같은 입구에 가지만 9시에 출발한다, (D)는 해당 입구로 가지만 8시 25분에 떠난다."
+            "explain": "“earliest driver who can depart after eight thirty” 중 농산물 문에 가야 한다. (C) 8:50이 해당한다. (A)는 8:40이나 광장에 가고 (B)는 같은 문에 9시에 출발하며 (D)는 8:25로 너무 이르다."
           },
           {
             "type": "suggest",
@@ -2170,7 +2170,7 @@
                 "학교 운행에 탈 추가 승객"
               ]
             },
-            "explain": "“someone can wait with the crates under the canopy”인지 확인하려고 한다. (A)의 “상자 곁에서 기다릴 사람”에 해당한다. (B) “수업을 진행할 다른 날짜”, (C) “중앙광장 위치”, (D) “학교 운행에 탈 추가 승객”은 지시한 “상자 곁에서 기다릴 사람”과 다르다."
+            "explain": "“Ask if someone can wait with the crates under the canopy”는 차양 아래 상자와 함께 기다릴 사람이 있는지 묻는 말이다. (B)의 수업 날짜는 옮기지 않는다. (C)의 광장은 피하고 (D)의 학교 운행은 출발 전이다."
           }
         ]
       },
@@ -2264,7 +2264,7 @@
                 "보관장 문을 교체했다."
               ]
             },
-            "explain": "“the screw in the frame was removed”라 돌려 고정하는 방식은 쓸 수 없다. (A)의 “틀에 더는 나사가 없다”에 해당한다. (B)는 “라벨에 조명이 오래됐다고 나와 있다”, (C)는 “기존 갓이 이미 조리대에 있다”, (D)는 “보관장 문을 교체했다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "“the screw in the frame was removed last month”는 틀에 나사가 이제 없어 집게로 고정한다는 뜻이다. (B)의 라벨과 (C)의 창구 배치는 옛 갓을 확인하는 절차이고 (D)의 보관장 문은 너비 한계에 영향을 준다."
           },
           {
             "type": "graphic",
@@ -2285,7 +2285,7 @@
                 "F 전등갓"
               ]
             },
-            "explain": "대본의 조건은 “the widest shade that fits on the frame with the clip”이다. E는 18센티미터이며 클립으로 고정한다. F는 폭이 맞아도 나사 방식이고 G는 너무 넓다. (A)는 클립식이어도 폭이 20cm다, (B)는 클립식이어도 폭이 15cm다, (D)는 폭은 18cm지만 나사로 고정한다."
+            "explain": "“the widest shade that fits on the frame with the clip”가 기준이다. (C)는 18㎝의 집게형이다. (A)는 20㎝로 문에 닿고 (B)는 같게 집게여도 15㎝로 좁으며 (D)의 18㎝는 나사형이다."
           },
           {
             "type": "suggest",
@@ -2306,7 +2306,7 @@
                 "보관장 나사"
               ]
             },
-            "explain": "(B)의 근거는 “I can check its label”이다. “so I can check its label”의 its는 기존 전등갓이다. 천은 조리대 표면을 보호한다. (A) “교체 물품 상자의 클립”, (C) “조리대에 있는 천”, (D) “보관장 나사”는 지시한 “기존 전등갓의 라벨”과 다르다."
+            "explain": "“Put the old shade on the counter so I can check its label”은 기존 전등갓의 라벨을 확인한다는 뜻이다. (A)의 교체품 집게는 선택 조건이고 (C)의 천은 갓을 받친다. (D)의 나사는 지난달 틀에서 제거됐다."
           }
         ]
       }
@@ -2367,7 +2367,7 @@
                 "먼 벽 옆 받침대에서"
               ]
             },
-            "explain": "“from the long table by the door”가 수령 장소다. 벽 옆에는 물이 있다. (A) “예약한 좌석에서”, (B) “호텔 밖 보관장에서”, (D) “먼 벽 옆 받침대에서”는 “문 옆 긴 탁자”와 다른 위치다."
+            "explain": "“choose a numbered tray from the long table by the door”는 문 옆 긴 탁자에서 번호 쟁반을 고르라는 뜻이다. (A)의 좌석에는 음식을 가져다준다. (B)의 바깥 장은 나오지 않고 (D)의 먼 벽 쪽에는 물이 있다."
           },
           {
             "type": "detail",
@@ -2388,7 +2388,7 @@
                 "손잡이 모양"
               ]
             },
-            "explain": "“square handles”가 전용 쟁반 표식이다. 다른 손님은 둥근 손잡이를 쓴다. (A) “물병 크기”, (B) “번호 색”, (C) “받침대 높이”는 “손잡이 모양”과 다른 내용이다."
+            "explain": "“trays with square handles are reserved for the group that is leaving at eight”는 네모 손잡이가 여덟 시 단체용이라는 뜻이다. (A)의 병 크기나 (B)의 번호 색이 기준이 아니다. (C)의 허리 높이 거치대는 물을 두는 곳이다."
           },
           {
             "type": "suggest",
@@ -2409,7 +2409,7 @@
                 "주문 영수증"
               ]
             },
-            "explain": "(A)의 근거는 “Do not remove the number”이다. 직원이 나중에 쟁반과 번호를 함께 걷는다. (B) “병의 손잡이”, (C) “컵 둘레 라벨”, (D) “주문 영수증”은 지시한 “쟁반에 붙은 번호”와 다르다."
+            "explain": "“Do not remove the number from the tray”라 했으므로 주문을 받은 뒤에도 번호를 붙여 둔다. (B)의 병 손잡이와 (C)의 컵 라벨이 아니다. (D)의 주문 영수증 대신 직원이 번호와 쟁반을 함께 회수한다."
           }
         ]
       },
@@ -2468,7 +2468,7 @@
                 "새 가격표"
               ]
             },
-            "explain": "“a pair of small wooden display clips”를 발견했다. 가격표는 집게를 다는 물건이다. (B) “방문객용 메모 두 개”, (C) “대량 주문 영수증”, (D) “새 가격표”는 “나무 집게 한 쌍”과 다른 내용이다."
+            "explain": "“I found a pair of small wooden display clips”에서 display clips는 가격판을 붙드는 집게다. (B)의 메모는 접수 직원에게 한 장 남겼고 (C)의 큰 주문은 창고에 들어온다. (D)의 판은 집게가 맞는지 볼 대상이다."
           },
           {
             "type": "suggest",
@@ -2489,7 +2489,7 @@
                 "기존 입구 탁자에"
               ]
             },
-            "explain": "“leave those clips with reception”이라고 한다. 창고는 주문을 받고 있어 탁자도 옮겼다. (B) “매장 창문 옆에”, (C) “창고 안에”, (D) “기존 입구 탁자에”는 “접수처”와 다른 위치다."
+            "explain": "“leave those clips with reception rather than taking them to the storeroom”은 접수처에 맡기라는 말이다. (B)의 창가에는 원래 가격판이 있고 (C)의 창고는 납품 중이다. (D)의 입구 탁자는 이미 옮겼다."
           },
           {
             "type": "detail",
@@ -2510,7 +2510,7 @@
                 "판에 집게가 맞는지 시험한다."
               ]
             },
-            "explain": "(D)의 근거는 “check whether they fit around the new board”이다. fit around는 둘러 끼울 수 있다는 뜻이다. (A) “접수처에서 결제금을 걷는다”, (B) “방문객과 배달 상자를 연다”, (C) “매장 창문 표지를 옮긴다”는 “판에 집게가 맞는지 시험한다”와 다른 내용이다."
+            "explain": "“check whether they fit around the new board”는 정오에 새 판을 집게로 잡을 수 있는지 시험한다는 뜻이다. (A)의 결제를 받거나 (B)의 방문객과 상자를 여는 일이 아니다. (C)의 창가 가격판을 옮기지는 않는다."
           }
         ]
       },
@@ -2569,7 +2569,7 @@
                 "종이 영수증"
               ]
             },
-            "explain": "(C)의 근거는 “loaded folded towels into a small wooden basket”이다. 금속판은 승강기 내부 마감재다. (A) “나무 틀”, (B) “금속판”, (D) “종이 영수증”은 “접은 수건”과 다른 내용이다."
+            "explain": "“Staff loaded folded towels into a small wooden basket”는 직원이 접은 수건을 승강기 바구니에 담았다는 뜻이다. (A)의 나무 틀과 (B)의 얇은 금속판은 승강기의 부품이다. (D)의 영수증은 벽 옆에 전시한다."
           },
           {
             "type": "detail",
@@ -2590,7 +2590,7 @@
                 "벽 근처 판에서"
               ]
             },
-            "explain": "영수증은 “pinned to the narrow board”에 있다. 바구니는 관람용이며 물건을 넣지 않는다. (A) “열린 바구니 안에서”, (B) “승강기 손잡이에서”, (C) “안뜰 입구에서”는 “벽 근처 판”과 다른 위치다."
+            "explain": "“the original laundry receipt pinned to the narrow board by the wall”은 벽 옆 좁은 판에 꽂힌 세탁 영수증이다. (A)의 바구니는 비워 두고 (B)의 손잡이는 승강기를 당기는 곳이다. (C)의 안뜰은 투어가 끝나는 장소다."
           },
           {
             "type": "where",
@@ -2611,7 +2611,7 @@
                 "호텔 정문에서"
               ]
             },
-            "explain": "(C)의 근거는 “finish the tour in the courtyard”이다. 그곳에서 안내원이 질문에 답한다. (A) “세탁 사무실에서”, (B) “리넨 승강기 옆에서”, (D) “호텔 정문에서”는 “안뜰”과 다른 위치다."
+            "explain": "“We will finish the tour in the courtyard”에서 courtyard는 안내원이 질문을 받을 안뜰이다. (A)의 세탁실로 가는 것이 아니고 (B)의 승강기는 지금 보는 전시물이다. (D)의 정문이 아니라 안뜰에서 마친다."
           }
         ]
       },
@@ -2670,7 +2670,7 @@
                 "열차를 교체하고 있다."
               ]
             },
-            "explain": "“clean the stones beneath its roof” 하느라 평소 승강장을 닫았다. 열차는 서쪽에서 정상 출발한다. (A)는 “택시 승강장 위에 지붕을 만들고 있다”, (B)는 “직원이 매표 시설을 닫고 있다”, (D)는 “열차를 교체하고 있다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "“while crews clean the stones beneath its roof”는 평소 승강장의 지붕 아래 돌을 청소한다는 뜻이다. (A)의 승강장 지붕이 아닌 택시 정류장 신설이 아니며 (B)의 매표소에는 직원이 남는다. (D)의 열차는 다른 승강장에서 출발한다."
           },
           {
             "type": "intention",
@@ -2691,7 +2691,7 @@
                 "청소 구역을 통과해 짐을 나른다."
               ]
             },
-            "explain": "(C)의 근거는 “The indoor bridge is available”이다. 실내 다리는 창고 뒤로 나간다. “follow the blue arrows”가 대신 이용할 길이다. (A)는 “과수원에 가는 다른 열차를 기다린다”, (B)는 “서쪽 승강장 밖에서 택시를 찾는다”, (D)는 “청소 구역을 통과해 짐을 나른다”라는 뜻으로 읽으면 앞에서 확인한 구체적인 조치를 놓친다."
+            "explain": "“Follow the blue arrows along the path past the taxi stand”는 택시 정류장 옆의 표시된 길을 따라가라는 뜻이다. (A)의 다른 열차를 기다리지 않고 (B)의 택시를 타라는 말이 아니다. (D)의 청소 구역을 통과하지 않는다."
           },
           {
             "type": "detail",
@@ -2712,7 +2712,7 @@
                 "창고 뒤 직원"
               ]
             },
-            "explain": "(A)의 근거는 “The first arrow is on the side of the ticket shelter”이다. “ask that employee”의 that employee는 첫 화살표가 있는 매표 시설에서 기다리는 직원이다. (B)는 “승강장을 청소하는 직원”, (C)는 “택시 승강장의 기사”, (D)는 “창고 뒤 직원”에게 그 역할을 돌리지만, 근거에서 그 일을 맡은 사람이 따로 확인된다."
+            "explain": "“Anyone who needs help with a bag can ask that employee”의 that employee는 매표 대기소 직원이다. (B)의 청소 인력은 평소 승강장에 있고 (C)의 택시 정류장은 경로 단서다. (D)의 창고 뒤는 실내 다리 끝이다."
           }
         ]
       },
@@ -2771,7 +2771,7 @@
                 "보관 상자 라벨"
               ]
             },
-            "explain": "“replace the narrow seam”은 좌석 주머니 하단의 박음질을 새로 하는 뜻이다. (C)의 “좌석 주머니 솔기”에 해당한다. (A)는 “교실 문틀”, (B)는 “수리 키트 손잡이”, (D)는 “보관 상자 라벨”을 문제로 보지만, 대화에서 보고한 사건과 다르다."
+            "explain": "“replace the narrow seam that runs along the lower edge”는 버스 좌석 주머니 아랫단의 솔기를 바꾸는 일이다. (A)의 틀은 작업용으로 제공되고 (B)의 수리 도구와 (D)의 보관함 표지는 교체를 배우는 대상이 아니다."
           },
           {
             "type": "condition",
@@ -2792,7 +2792,7 @@
                 "다른 작업실 강사"
               ]
             },
-            "explain": "“have used a hand needle before”가 오전 조건이다. 초보자는 오후 수업이 있다. (A)는 “바느질 도구가 없는 초보자”, (C)는 “예약표가 필요한 기사”, (D)는 “다른 작업실 강사”에게 그 역할을 돌리지만, 근거에서 그 일을 맡은 사람이 따로 확인된다."
+            "explain": "“reserved for employees who have used a hand needle before”에 따라 손바느질 경험이 있는 직원을 오전에 받는다. (A)의 초보는 오후에 참석한다. (C)의 예약표나 (D)의 다른 작업장 경력보다 바늘 사용 경험이 조건이다."
           },
           {
             "type": "suggest",
@@ -2813,7 +2813,7 @@
                 "오전 수업 영수증"
               ]
             },
-            "explain": "“a loose sample from a repair kit”를 지참한다. 기본 틀과 천은 작업실이 제공한다. (B) “완성된 좌석 틀”, (C) “새 예약 양식”, (D) “오전 수업 영수증”은 지시한 “수리 키트의 재료 견본”과 다르다."
+            "explain": "“bring a loose sample from a repair kit”의 loose sample은 수리 용품에서 떼어 온 낱개의 천 견본이다. (B)의 좌석 틀은 실습장에서 마련한다. (C)의 신청 양식이나 (D)의 영수증으로는 재질을 살펴볼 수 없다."
           }
         ]
       },
@@ -2872,7 +2872,7 @@
                 "복원 담당자가 가로대 전체를 칠했다."
               ]
             },
-            "explain": "“where carts used to bump against it”가 원인이다. 경첩 교체는 앞으로 할 작업이다. (A) “표지가 그쪽에 걸렸다”, (C) “거기서 경첩을 뺐다”, (D) “복원 담당자가 가로대 전체를 칠했다”는 “카트가 반복해 부딪혔다”와 다른 내용이다."
+            "explain": "‘where carts used to bump against it’은 수레가 난간의 같은 부분에 여러 번 부딪혔다는 뜻이므로 (B)다. (A) 표지판은 틀에 걸려 있고, (C) 경첩은 이달에 교체할 예정이며, (D) 복원사는 아직 닳은 자국을 덮지 않았다."
           },
           {
             "type": "intention",
@@ -2893,7 +2893,7 @@
                 "자원봉사자가 각자의 작업기를 써야 한다."
               ]
             },
-            "explain": "(A)의 근거는 “would not be able to tell how the gate was used”이다. 흔적을 덮으면 닳은 부분을 보여 주면서 사용법을 설명할 계획이다. (B)는 “복원 담당자가 새 자국을 그려야 한다”, (C)는 “디자이너가 사진을 금속에 인쇄해야 한다”, (D)는 “자원봉사자가 각자의 작업기를 써야 한다”라는 뜻으로 읽으면 앞에서 확인한 구체적인 조치를 놓친다."
+            "explain": "‘then visitors would not be able to tell how the gate was used’에서 자국을 덮으면 예전 쓰임을 알 수 없다고 하므로 (A)처럼 드러난 상태로 보존하라는 말이다. (B) 새 자국에서는 사용 이력을 읽을 수 없고, (C) 사진을 금속에 인쇄한다는 말은 없으며, (D) 자원봉사자에게는 작업 참여 방법을 안내한다."
           },
           {
             "type": "detail",
@@ -2914,7 +2914,7 @@
                 "헐거운 경첩 교체"
               ]
             },
-            "explain": "(D)의 근거는 “limited to replacing loose hinges”이다. 표지는 일단 틀에 남기고 가로대 흔적도 남긴다. (A) “금속 표지 도장”, (B) “새 철문 설치”, (C) “아래 가로대 교체”는 “헐거운 경첩 교체”와 다른 내용이다."
+            "explain": "‘will be limited to replacing loose hinges’가 이달 작업 범위를 헐거운 경첩 교체로 한정하므로 (D)다. (A) 표지판은 사진을 찍을 때까지 그대로 두고, (B) 기존 철문을 전시하며, (C) 아래쪽 난간에는 보존할 마모 흔적이 있다."
           }
         ]
       },
@@ -2973,7 +2973,7 @@
                 "실습용 표를 나눠 주기"
               ]
             },
-            "explain": "(B)의 근거는 “for anyone who has a question about the timetable”이다. 출석은 유리문 옆에서 받는다. (A) “저녁 수업용 의자 보관하기”, (C) “모든 신입 수강생 출석 확인하기”, (D) “실습용 표를 나눠 주기”는 “시간표 질문에 답하기”와 다른 내용이다."
+            "explain": "기존 책상은 ‘for anyone who has a question about the timetable’이라고 했으므로 시간표 문의에 쓰인다(B). (A) 의자를 보관한다는 말이 없고, (C) 출석 확인은 유리문 옆에서 하며, (D) 연습용 표는 두 번째 의자에 둔다."
           },
           {
             "type": "intention",
@@ -2994,7 +2994,7 @@
                 "수업 전체를 다른 층으로 옮긴다."
               ]
             },
-            "explain": "“a temporary table with a clipboard”로 기존 문의 창구와 구분해 출석 줄을 맡긴다. (B)의 “별도 출석 구역을 마련한다”에 해당한다. (A)는 “수강생이 서로 다른 날 오게 한다”, (C)는 “출구 근처 가구를 모두 교체한다”, (D)는 “수업 전체를 다른 층으로 옮긴다”라는 뜻으로 읽으면 앞에서 확인한 구체적인 조치를 놓친다."
+            "explain": "‘A temporary table with a clipboard is enough’라는 설명에서 도착한 교육생이 따로 서명할 자리를 만들자는 뜻임을 알 수 있다(B). (A) 교육생의 도착 날짜를 나누지 않고, (C) 임시 테이블 하나면 충분하며, (D) 교실 전체를 이전한다는 말은 없다."
           },
           {
             "type": "suggest",
@@ -3015,7 +3015,7 @@
                 "저녁 강사의 가방 안에"
               ]
             },
-            "explain": "(A)의 근거는 “on the second chair”이다. 출석 탁자 위에는 펼쳐 놓지 않는다. (B) “출석 탁자 위에”, (C) “최종 교실 안내판 옆에”, (D) “저녁 강사의 가방 안에”는 “두 번째 의자”와 다른 위치다."
+            "explain": "‘put the practice tickets on the second chair’에서 표를 놓을 곳을 두 번째 의자로 지정한다(A). (B) 서명 테이블은 바로 뒤의 ‘rather than’으로 배제하고, (C) 표지판은 교실 번호가 정해지면 달며, (D) 저녁 강사에게는 자리 배치 사진을 보내려 한다."
           }
         ]
       },
@@ -3074,7 +3074,7 @@
                 "긴 전원선"
               ]
             },
-            "explain": "“the long power lead is still missing”이라고 한다. 낮은 설정은 이제 작동하고 필터는 작업대에 있다. (A) “저속 스위치”, (B) “깨끗한 작업대”, (C) “교체용 필터”는 “긴 전원선”과 다른 내용이다."
+            "explain": "‘the long power lead is still missing’에서 긴 전원선이 아직 없다고 했으므로 (D)다. (A) 저속 설정은 이제 작동하고, (B) 작업대 위에는 필터가 있으며, (C) 필터는 분실된 것이 아니라 젖은 채로 남아 있다."
           },
           {
             "type": "detail",
@@ -3095,7 +3095,7 @@
                 "부품 보관장 안에서"
               ]
             },
-            "explain": "“socket behind the sink”에 짧은 선이 닿으므로 그 자리에서 쓸 수 있다. (C)의 “세면대 근처에서”에 해당한다. (A) “호텔 입구에서”, (B) “전화기 옆에서”, (D) “부품 보관장 안에서”는 “세면대 근처”와 다른 위치다."
+            "explain": "‘The short lead can reach the socket behind the sink’에서 현재 전원선이 닿는 위치가 세면대 뒤임을 알 수 있어 (C)다. (A) 호텔 입구나 (B) 전화기 옆의 콘센트는 언급하지 않았고, (D) 부품 보관장은 건조기를 사용할 곳으로 제시되지 않았다."
           },
           {
             "type": "condition",
@@ -3116,7 +3116,7 @@
                 "기술자가 다시 전화했는지"
               ]
             },
-            "explain": "“make sure it has dried completely”의 it은 빼 둔 필터를 가리킨다. (B)의 “필터가 완전히 말랐는지”에 해당한다. (A)는 “교체 전원선이 더 긴지”, (C)는 “작업대를 옮겼는지”, (D)는 “기술자가 다시 전화했는지”라는 조치를 취하면 앞에서 설명한 조건을 처리할 수 없다."
+            "explain": "‘make sure it has dried completely’의 ‘it’은 수리 후 작업대에 둔 젖은 필터를 가리켜 (B)가 답이다. (A) 긴 전원선이 도착하기 전에도 사용 가능하며, (C) 작업대 이동은 요구되지 않았고, (D) 다시 전화하는 것은 부품이 네 시 전에 올 때의 조건이다."
           }
         ]
       },
@@ -3205,7 +3205,7 @@
                 "48번 주문"
               ]
             },
-            "explain": "대본의 조건은 “cannot go above the second floor”, “requests delivery before seven thirty”이다. 7시 30분 전이고 2층 이하인 건 47번이다. 45번은 시간이 맞아도 3층에 있다. (A)는 7시 10분이지만 3층이다, (C)는 1층이지만 7시 45분이다, (D)는 2층이지만 7시 30분 정각이다."
+            "explain": "‘before seven thirty’와 ‘cannot go above the second floor’가 모두 적용되어 2층에 7시 20분을 요청한 47번(B)이 맞다. (A) 45번은 7시 10분이지만 3층이고, (C) 46번은 7시 45분이며, (D) 48번은 정확히 7시 30분이라 ‘전’에 해당하지 않는다."
           },
           {
             "type": "detail",
@@ -3226,7 +3226,7 @@
                 "늦은 조식을 요청한 투숙객"
               ]
             },
-            "explain": "“guests who asked for the later breakfast service” 몫이다. 첫 배달 카트에는 싣지 않는다. (A)는 “승강기를 점검하는 직원”, (B)는 “1층에 등록한 방문객”, (C)는 “과일 쟁반을 가져오는 직원”에게 그 역할을 돌리지만, 근거에서 그 일을 맡은 사람이 따로 확인된다."
+            "explain": "냉장 보관한 병은 ‘for the guests who asked for the later breakfast service’라고 하므로 늦은 조식을 요청한 손님 몫이다(D). (A) 승강기 점검 인력은 운행 제한과 관련되며, (B) 숙박 층수는 주스 배정 조건이 아니고, (C) 직원은 과일 쟁반을 나르는 역할이다."
           },
           {
             "type": "detail",
@@ -3247,7 +3247,7 @@
                 "수리가 필요한 승강기"
               ]
             },
-            "explain": "(A)의 근거는 “enter the return time”이다. return time은 카트 복귀 시각이다. (B) “과일의 보관 장소”, (C) “주스를 주문한 손님 수”, (D) “수리가 필요한 승강기”는 “카트가 돌아오는 시각”과 다른 내용이다."
+            "explain": "‘enter the return time on the slip’에서 프런트가 기록할 것은 카트가 돌아온 시각(A)이다. (B) 과일 보관 위치는 용지에 적을 정보로 제시되지 않았고, (C) 주스는 늦은 조식 손님용으로 따로 두며, (D) 승강기 점검은 카트가 갈 수 있는 층수에 영향을 준다."
           }
         ]
       },
@@ -3336,7 +3336,7 @@
                 "G 보관장"
               ]
             },
-            "explain": "대본의 조건은 “fewer than nine slots is too small”, “with a flat rear edge”이다. 9칸 이상이고 뒷면이 평평한 E와 G 중 E가 9칸으로 더 작다. F는 뒤가 굽었다. (A)는 8칸만 있다, (C)는 9칸이지만 뒷면이 굽었다, (D)는 뒷면은 평평하지만 12칸으로 더 크다."
+            "explain": "‘fewer than nine slots is too small’이고 ‘flat rear edge’인 것 중 ‘the fewest slots’를 고르면 평평한 뒷면의 9칸 E(B)다. (A) D는 8칸, (C) F는 등판이 굽어 있으며, (D) G는 평평하지만 12칸으로 E보다 크다."
           },
           {
             "type": "detail",
@@ -3357,7 +3357,7 @@
                 "뒷면 패널을 고칠 때"
               ]
             },
-            "explain": "“shortly before the tour returns”에 문을 연다. 아침 창구는 바닥을 비워 주는 이유다. (A) “프린터를 옮긴 뒤”, (C) “아침 창구가 열릴 때”, (D) “뒷면 패널을 고칠 때”는 “투어가 돌아오기 직전”과 다른 시점이다."
+            "explain": "‘shortly before the tour returns’라고 했으므로 저녁 담당자가 여는 때는 관광팀이 돌아오기 직전(B)이다. (A) 프린터는 열쇠를 둘 위치의 기준이며, (C) 아침 안내 데스크는 바닥 공간을 확보할 대상이고, (D) 벽판 수리를 마칠 때까지 기다리라는 말은 없다."
           },
           {
             "type": "suggest",
@@ -3378,7 +3378,7 @@
                 "프린터 옆 봉투에"
               ]
             },
-            "explain": "(D)의 근거는 “in the envelope by the printer”이다. spare key는 여분 열쇠라는 뜻이다. (A) “헐거운 벽 패널 밑에”, (B) “빈 우산 칸 안에”, (C) “아침 접수 창구 뒤에”는 “프린터 옆 봉투”와 다른 위치다."
+            "explain": "‘leave a spare key in the envelope by the printer’에서 여분 열쇠를 프린터 옆 봉투에 두라고 지시한다(D). (A) 벽판 아래는 수납장의 뒷면이 들어갈 자리이며, (B) 수납 칸에는 우산을 넣고, (C) 아침 접수대는 주변 공간을 비울 이유로 나온다."
           }
         ]
       }
@@ -3398,7 +3398,7 @@
         ],
         "answer": 1,
         "ko": "예약이 40건을 넘으면 연락선 운영사는 늦은 운항편에 승무원을 한 명 더 배정한다.",
-        "explain": "assign A to B는 사람을 업무에 배정한다는 뜻이다. postpone은 연기, inspect은 점검, borrow는 빌리는 행동이다. (A) “borrow”는 “빌리다”, (C) “postpone”는 “뒤로 미루다”, (D) “inspect”는 “검사하다”의 뜻이므로 근거에서 설명한 행동이나 상태와 다르다."
+        "explain": "예약이 마흔 건을 넘자 늦은 배편에 선원 한 명을 더 배치하므로 ‘assign a crew member to’의 (B)다. (A) borrow는 빌리다, (C) postpone은 연기하다, (D) inspect는 검사하다로, 셋 다 선원의 근무 배정을 나타내지 않는다."
       },
       {
         "id": "m-p5-83-02",
@@ -3414,7 +3414,7 @@
         ],
         "answer": 1,
         "ko": "아랫서랍을 다시 사용하기 전에 손상된 승차권 보관장을 주의 깊게 수리한다.",
-        "explain": "(B)의 “carefully”는 “주의 깊게”라는 뜻이다. 동사 repaired의 방식을 수식하는 부사 carefully가 알맞다. careful은 형용사, care는 명사나 동사, caring은 형용사나 분사다. (A) “care”는 명사 또는 동사, (C) “caring”는 분사 또는 형용사, (D) “careful”는 형용사 형태라 해당 문장 성분을 채울 수 없다."
+        "explain": "‘will be repaired’를 꾸며 서랍을 다시 쓰기 전에 조심스럽게 고친다는 뜻의 부사 carefully(B)가 필요하다. (A) care는 명사나 동사, (C) caring은 분사 또는 형용사, (D) careful은 형용사여서 수리하는 방식을 나타내는 부사 자리에 맞지 않는다."
       },
       {
         "id": "m-p5-83-03",
@@ -3430,7 +3430,7 @@
         ],
         "answer": 3,
         "ko": "투어가 끝날 때마다 서쪽 입구에서 천 노선도를 회수한다.",
-        "explain": "(D)의 “are collected”는 “수거된다”라는 뜻이다. 주어 maps는 복수이며 수거되는 대상이다. (A) “has collected”는 현재완료, (B) “collects”는 단수 현재형, (C) “is collecting”는 현재진행형 형태여서 근거의 시제, 주어 또는 태를 놓친다."
+        "explain": "투어 뒤마다 복수 주어 ‘maps’가 회수되므로 현재 수동태 are collected(D)를 쓴다. (A) has collected와 (B) collects는 단수 주어에 쓰는 능동형이고, (C) is collecting도 단수 현재진행형이라 지도가 회수되는 상황과 수 일치에 어긋난다."
       },
       {
         "id": "m-p5-83-04",
@@ -3446,7 +3446,7 @@
         ],
         "answer": 2,
         "ko": "객실을 이용할 수 있을 때까지 투숙객은 표시한 선반 위에 여행 가방을 둘 수 있다.",
-        "explain": "(C)의 “on”는 “~ 위에, ~에”라는 뜻이다. 선반 표면 위를 나타내는 전치사 on이 맞다. during과 throughout는 여기서 기간과 어울리고 through는 통과를 뜻한다. (A) “through”는 통과 경로, (B) “during”는 기간의 명사구, (D) “throughout”는 기간이나 범위 전체의 명사구 관계를 나타내므로 이 자리에 맞지 않는다."
+        "explain": "표시된 선반의 윗면에 가방을 얹어 두므로 위치 전치사 on(C)이 들어간다. (A) through는 선반을 통과한다는 뜻이고, (B) during은 일이 일어나는 기간, (D) throughout는 기간 내내나 공간 곳곳을 나타내므로 놓을 표면을 가리키지 못한다."
       },
       {
         "id": "m-p5-83-05",
@@ -3462,7 +3462,7 @@
         ],
         "answer": 0,
         "ko": "시설팀은 보관장 문이 새 타일에 더는 긁히지 않도록 각 문의 아래쪽을 조금 잘라 낼 것이다.",
-        "explain": "trim은 가장자리를 조금 잘라 내다라는 뜻이다. 바닥과 접촉하는 아랫부분을 줄이는 데 필요하다. (B) “lift”는 “들어 올리다”, (C) “stack”는 “포개어 쌓다”, (D) “align”는 “위치나 방향을 맞추다”의 뜻이므로 근거에서 설명한 행동이나 상태와 다르다."
+        "explain": "‘the bottom of each cabinet door’가 새 타일에 쓸리지 않도록 밑단을 잘라 낸다는 뜻이므로 trim(A)이다. (B) lift는 들어 올리기, (C) stack은 포개어 쌓기, (D) align은 줄이나 위치 맞추기여서 문 밑단을 깎는 작업을 가리키지 않는다."
       },
       {
         "id": "m-p5-83-06",
@@ -3478,7 +3478,7 @@
         ],
         "answer": 1,
         "ko": "기술자가 역 표지 옆 외부 조명을 조절하는 스위치를 고쳤다.",
-        "explain": "(B)의 “A technician repaired the switch that controlled the”가 알맞다. controlled의 주어가 빠져 있으므로 사물 switch를 받는 주격 관계대명사 that이 필요하다. whose는 소유를, where는 장소를 나타낸다. (A) “whom”는 사람 선행사의 목적격, (C) “where”는 장소의 관계부사, (D) “whose”는 소유 관계 용법이므로 선행사와 뒤 절을 필요한 방식으로 연결하지 못한다."
+        "explain": "스위치가 외부 조명을 제어했으므로 빈칸에 사물 선행사 ‘the switch’를 받는 주격 관계대명사 that(B)이 들어간다. (A) whom은 사람을 받는 목적격, (C) where는 장소를 나타내는 관계부사, (D) whose는 뒤에 소유 대상인 명사가 필요하다."
       },
       {
         "id": "m-p5-83-07",
@@ -3494,7 +3494,7 @@
         ],
         "answer": 1,
         "ko": "안내원은 가구 배송 일정을 잡기 전에 객실 예약을 서면으로 확인해 달라고 했다.",
-        "explain": "(B)의 “confirmation”는 “확인”이라는 뜻이다. 형용사 written의 수식을 받고 of가 대상을 이끄는 명사는 confirmation이다. confirmed와 confirming은 분사 형태다. (A) “confirm”는 동사, (C) “confirming”는 동명사 또는 분사, (D) “confirmed”는 과거형 또는 분사 형태라 해당 문장 성분을 채울 수 없다."
+        "explain": "가구를 배송하기 전에 객실 예약에 대한 서면 확인을 요청하므로 ‘written confirmation of’의 명사 confirmation(B)이 맞다. (A) confirm은 동사 원형, (C) confirming은 ‘written’ 뒤에서 확인서를 뜻할 명사형으로 어색하며, (D) confirmed는 과거형 또는 과거분사다."
       },
       {
         "id": "m-p5-83-08",
@@ -3510,7 +3510,7 @@
         ],
         "answer": 3,
         "ko": "기사 두 명은 실습용 밴을 몰고 대여 사무실을 떠나기 전에 각자 영수증을 확인했다.",
-        "explain": "(D)의 “their”는 “그들의”라는 뜻이다. own receipts 앞에는 주어 two drivers의 소유격 their가 온다. theirs는 뒤에 명사를 붙이지 않는다. (A) “they”는 주격, (B) “theirs”는 소유대명사, (C) “them”는 목적격 용법이어서 해당 자리에 요구되는 수나 격과 다르다."
+        "explain": "운전자들이 각자 자기 영수증을 확인했으므로 명사구 ‘own receipts’ 앞에 소유격 their(D)를 쓴다. (A) they는 주격, (B) theirs는 명사를 대신하는 소유대명사, (C) them은 목적격이라 이 명사를 한정하지 못한다."
       },
       {
         "id": "m-p5-83-09",
@@ -3526,7 +3526,7 @@
         ],
         "answer": 1,
         "ko": "안내원은 투어 이용권을 사무실에 더 쉽게 돌려줄 수 있게 인쇄된 표를 날짜별로 분류한다.",
-        "explain": "sort by date는 날짜순으로 나누어 정리한다는 표현이다. 숨기거나 보관하거나 제거하는 동작은 날짜별 분류를 가리키지 않는다. (A) “save”는 “보관하거나 절약하다”, (C) “remove”는 “제거하다”, (D) “hide”는 “숨기다”의 뜻이므로 근거에서 설명한 행동이나 상태와 다르다."
+        "explain": "사무실에 돌려보내기 쉽도록 인쇄한 표를 ‘by date’에 맞춰 분류하므로 sort(B)가 답이다. (A) save는 보관하거나 저장한다는 뜻이고, (C) remove는 치우기, (D) hide는 감추기여서 날짜별 정리를 표현하지 않는다."
       },
       {
         "id": "m-p5-83-10",
@@ -3542,7 +3542,7 @@
         ],
         "answer": 2,
         "ko": "교체할 가격표를 달 수 있을 때까지 매장은 기존 안내문을 그대로 둘 것이다.",
-        "explain": "(C)의 “until”는 “~까지”라는 뜻이다. until은 상태를 유지하는 마지막 시점을 나타낸다. during처럼 명사구를 이끄는 말은 주어와 동사가 갖춰진 절에 쓸 수 없다. (A) “toward”는 방향, (B) “in spite of”는 양보의 명사구, (D) “during”는 기간의 명사구 관계를 나타내므로 이 자리에 맞지 않는다."
+        "explain": "교체할 가격표를 걸 수 있는 시점까지 공지를 유지하므로 시간 접속사 until(C)이 들어간다. (A) toward는 방향, (B) in spite of는 양보, (D) during은 기간을 나타내는 전치사여서 뒤의 주어와 동사가 있는 절을 이 방식으로 연결할 수 없다."
       },
       {
         "id": "m-p5-83-11",
@@ -3558,7 +3558,7 @@
         ],
         "answer": 2,
         "ko": "복원 담당자는 돌 그릇이 작업대에 미끄러져 떨어질 때 충격을 완화하려고 아래에 쿠션을 놓았다.",
-        "explain": "(C) “soften”는 부드럽게 하거나 충격을 줄이다라는 뜻이다. 쿠션의 목적은 충격을 약하게 하는 것이므로 soften the impact가 자연스럽다. 예측이나 표시는 충격 자체를 줄이지 않는다. (A)는 “표시하다”, (B)는 “예측하다”, (D)는 “늘리다”의 뜻이라 “under the stone bowl to soften the impact if it slipped”의 맥락에 맞지 않는다."
+        "explain": "돌그릇이 떨어질 경우 쿠션으로 ‘the impact’를 줄이려는 것이므로 soften(C)이 맞다. (A) mark는 표시하다, (B) predict는 예측하다이고, (D) increase는 충격을 오히려 늘린다는 뜻으로 쿠션을 놓는 목적과 반대다."
       },
       {
         "id": "m-p5-83-12",
@@ -3574,7 +3574,7 @@
         ],
         "answer": 3,
         "ko": "새 프린터로 글자가 바랜 수하물 표의 읽을 수 있는 사본을 만들 수 있다.",
-        "explain": "(D)의 “readable”는 “읽을 수 있는”이라는 뜻이다. a와 copy 사이에서 사본의 특성을 설명하는 형용사는 readable이다. readably는 부사이고 reads는 여기에 들어갈 동사 형태가 아니다. (A) “readably”는 부사, (B) “reads”는 복수 명사 또는 현재형, (C) “read”는 동사 형태라 해당 문장 성분을 채울 수 없다."
+        "explain": "빛바랜 수하물 표를 읽을 수 있는 상태로 복사하므로 ‘copy’를 수식하는 형용사 readable(D)이 답이다. (A) readably는 부사, (B) reads는 현재 동사, (C) read는 동사 원형이나 과거형으로, 셋 다 ‘읽기 쉬운’ 사본을 뜻하는 형용사가 아니다."
       },
       {
         "id": "m-p5-83-13",
@@ -3590,7 +3590,7 @@
         ],
         "answer": 1,
         "ko": "어제 버스가 역에 도착할 때 호텔 직원은 이미 단체 수하물 태그를 모두 인쇄했다.",
-        "explain": "(B)의 “had printed”는 “그전에 인쇄했다”라는 뜻이다. 과거 도착 시점보다 먼저 인쇄를 마쳤으므로 had printed를 쓴다. (A) “has been printing”는 현재완료진행형, (C) “will print”는 미래형, (D) “prints”는 단수 현재형 형태여서 근거의 시제, 주어 또는 태를 놓친다."
+        "explain": "‘By the time the coach reached the station yesterday’보다 먼저 꼬리표 인쇄를 마쳤으므로 과거완료 had printed(B)다. (A) has been printing은 현재를 기준으로 한 지속, (C) will print는 미래, (D) prints는 현재 습관에 쓰인다."
       },
       {
         "id": "m-p5-83-14",
@@ -3606,7 +3606,7 @@
         ],
         "answer": 1,
         "ko": "직원이 먼 쪽 벽에 두꺼운 천을 건 뒤 승강기 근처 복도가 상당히 더 조용해졌다.",
-        "explain": "(B)의 “considerably”는 “상당히”라는 뜻이다. 비교급 quieter를 정도부사 considerably가 수식한다. quite, very와 too는 이 자리에서 비교급을 수식하는 일반적 용법이 아니다. (A) “very”는 형용사나 부사의 강조, (C) “quite”는 정도를 꾸미는 부사, (D) “too”는 지나친 정도의 용법이라 이 비교 구조에 맞지 않는다."
+        "explain": "두꺼운 천을 걸자 복도가 전보다 훨씬 조용해졌으므로 비교급 ‘quieter’의 차이를 강조하는 considerably(B)가 맞다. (A) very와 (C) quite는 보통 원급을 꾸미고, (D) too도 ‘too quiet’처럼 지나친 정도를 나타내며 이 비교급을 직접 꾸미지 않는다."
       },
       {
         "id": "m-p5-83-15",
@@ -3622,7 +3622,7 @@
         ],
         "answer": 2,
         "ko": "방문자 카드를 인쇄하기 전에 각 카드의 출발 출입구가 올바른지 확인하십시오.",
-        "explain": "(C) “verify”는 사실인지 대조해 확인하다라는 뜻이다. verify는 정확한지를 확인한다는 동사다. 허용이나 게시는 출입구 정보를 실제로 대조하는 일과 다르다. (A)는 “발행하거나 공개하다”, (B)는 “허용하다”, (D)는 “망설이다”의 뜻이라 “you print the visitor cards, verify that each card lists the”의 맥락에 맞지 않는다."
+        "explain": "방문객 카드를 인쇄하기 전에 각 카드에 정확한 출발 게이트가 적혔는지 확인하므로 ‘verify that’의 (C)다. (A) publish는 게시, (B) permit은 허용으로 정확성 검토가 아니며, (D) hesitate는 망설인다는 뜻이고 ‘that’절을 이렇게 목적어로 취하지 않는다."
       },
       {
         "id": "m-p5-83-16",
@@ -3638,7 +3638,7 @@
         ],
         "answer": 2,
         "ko": "주 계단의 수리 작업에도 불구하고 이곳은 사진 촬영자에게 계속 열려 있을 것이다.",
-        "explain": "(C)의 “despite”는 “~에도 불구하고”라는 뜻이다. 뒤에 명사구 repair work가 오고 수리와 개방의 양보를 나타낸다. despite는 명사구를 받을 수 있다. (A) “as soon as”는 직후의 시점, (B) “unless”는 부정 조건의 절, (D) “although”는 양보의 절 관계를 나타내므로 이 자리에 맞지 않는다."
+        "explain": "계단 공사가 있어도 사진 촬영 장소는 계속 문을 연다는 뜻이며 뒤가 명사구 ‘the repair work’이므로 despite(C)를 쓴다. (A) as soon as는 시점, (B) unless는 예외 조건을 잇는 접속사이고, (D) although는 양보의 뜻은 맞지만 뒤에 절이 필요하다."
       },
       {
         "id": "m-p5-83-17",
@@ -3654,7 +3654,7 @@
         ],
         "answer": 0,
         "ko": "수리 견적서와 최종 청구서를 서로 다른 폴더에 넣어 혼동이 없게 하십시오.",
-        "explain": "(A)의 “separate”는 “별개의”라는 뜻이다. folders를 꾸미는 형용사 separate가 필요하다. separately는 부사, separation은 명사, separates는 동사다. (B) “separation”는 명사, (C) “separates”는 복수 명사 또는 현재형, (D) “separately”는 부사 형태라 해당 문장 성분을 채울 수 없다."
+        "explain": "견적서와 최종 청구서가 섞이지 않게 서로 다른 폴더에 넣으므로 ‘folders’를 꾸미는 separate(A)가 맞다. (B) separation은 분리라는 명사, (C) separates는 3인칭 단수 동사, (D) separately는 보관하는 방식을 나타낼 부사다."
       },
       {
         "id": "m-p5-83-18",
@@ -3670,7 +3670,7 @@
         ],
         "answer": 2,
         "ko": "내일 여섯 시까지 마지막 방문객이 떠나면 책임자가 저녁 식사 전에 뒷문을 닫을 수 있다.",
-        "explain": "(C)의 “leave”는 “떠나다 또는 두고 가다”라는 뜻이다. 내일 일어날 수 있는 일반 조건을 나타내는 if절에는 현재형 leave가 온다. (A) “had left”는 과거완료, (B) “will be leaving”는 미래진행형, (D) “left”는 과거형 또는 분사 형태여서 근거의 시제, 주어 또는 태를 놓친다."
+        "explain": "‘by six tomorrow’까지 방문객이 떠나면 문을 닫을 수 있다는 실제 미래 조건이어서 if절은 현재형 leave(C)를 쓴다. (A) had left와 (D) left는 각각 과거완료와 과거형이며, (B) will be leaving은 조건절에서 미래를 현재형으로 나타내는 이 구문에 맞지 않는다."
       },
       {
         "id": "m-p5-83-19",
@@ -3686,7 +3686,7 @@
         ],
         "answer": 0,
         "ko": "사진작가는 기록 보관소에 대기실에 걸 기차역 옛 사진 사본을 제공할 수 있는지 물었다.",
-        "explain": "(A) “supply”는 공급하다라는 뜻이다. 보관소가 필요한 물품을 제공하는 상황으로 supply가 맞다. borrow는 반대로 빌려 오는 행동이다. (B)는 “추정하다”, (C)는 “감지하거나 발견하다”, (D)는 “빌리다”의 뜻이라 “asked whether the archive could supply a copy of the old”의 맥락에 맞지 않는다."
+        "explain": "대기실에 걸 사진 사본을 기록 보관소에서 제공할 수 있는지 묻고 있으므로 supply(A)가 답이다. (B) estimate는 추산, (C) detect는 발견이나 감지이며, (D) borrow는 보관소가 오히려 다른 곳에서 사본을 빌리는 동작이다."
       },
       {
         "id": "m-p5-83-20",
@@ -3702,7 +3702,7 @@
         ],
         "answer": 1,
         "ko": "기사는 전날 오전 함께 승강기를 시험한 기술자와 이야기를 나눴다.",
-        "explain": "(B)의 “spoke to the technician with whom she had tested the”가 알맞다. 전치사 with 뒤에서 사람 technician을 받는 관계대명사는 whom이다. which는 사물을 받고 that은 전치사 바로 뒤에 쓸 수 없다. (A) “that”는 제한적 관계절의 관계대명사, (C) “whose”는 소유 관계, (D) “which”는 사물 선행사의 관계대명사 용법이므로 선행사와 뒤 절을 필요한 방식으로 연결하지 못한다."
+        "explain": "기술자와 함께 승강기를 시험했으므로 ‘with’의 목적어로 사람인 ‘the technician’을 받는 whom(B)을 쓴다. (A) that은 전치사 바로 뒤에 둘 수 없고, (C) whose는 소유 대상을 나타낼 명사가 필요하며, (D) which는 사람을 선행사로 받지 않는다."
       },
       {
         "id": "m-p5-83-21",
@@ -3718,7 +3718,7 @@
         ],
         "answer": 0,
         "ko": "공항 안내판은 아래 좌석에서 항공편 번호가 더 잘 읽히도록 각도를 크게 기울였다.",
-        "explain": "(A)의 “legibility”는 “판독 가능성”이라는 뜻이다. the와 of 사이에 명사 legibility가 와야 한다. legible과 legibly는 각각 형용사와 부사다. (B) “legibly”는 부사, (C) “legibles”는 복수 명사 또는 현재형, (D) “legible”는 형용사 형태라 해당 문장 성분을 채울 수 없다."
+        "explain": "아래 좌석에서도 항공편 번호를 읽기 쉽도록 판을 기울였으므로 ‘the … of’ 자리에 명사 legibility(A)가 맞다. (B) legibly는 부사, (C) legibles는 가독성을 뜻하는 명사형이 아니며, (D) legible은 명사를 꾸미는 형용사다."
       },
       {
         "id": "m-p5-83-22",
@@ -3734,7 +3734,7 @@
         ],
         "answer": 3,
         "ko": "객실 배치도 두 가지 중 어느 쪽에도 서비스 입구 옆 세면실이 없다.",
-        "explain": "(D)의 “neither”는 “둘 중 어느 것도 아님”이라는 뜻이다. 둘 모두에서 해당하지 않는다는 단수 대명사 neither가 includes와 호응한다. either of는 뒤에 대상이 필요하다. (A) “them”는 목적격, (B) “theirs”는 소유대명사, (C) “either of”는 둘 중 하나를 고르는 표현 용법이어서 해당 자리에 요구되는 수나 격과 다르다."
+        "explain": "두 안 가운데 어느 쪽에도 서비스 출입구 옆 화장실이 없다는 말은 단수 동사 ‘includes’의 주어 neither(D)로 완성된다. (A) them은 목적격, (B) theirs는 복수의 설계안을 가리켜 단수 동사와 맞지 않고, (C) either of는 뒤에 ‘the plans’ 같은 목적어가 필요하다."
       },
       {
         "id": "m-p5-83-23",
@@ -3750,7 +3750,7 @@
         ],
         "answer": 3,
         "ko": "방화문으로 가는 통로를 막지 않는다면 물품을 창구 옆에 두어도 된다.",
-        "explain": "(D)의 “provided that”는 “~라는 조건이라면”이라는 뜻이다. 통로를 막지 않는 것이 허용 조건이므로 provided that이 알맞다. whereas는 대비를 나타내며 because of와 during은 이 절을 이끌지 않는다. (A) “because of”는 이유의 명사구, (B) “whereas”는 대비의 절, (C) “during”는 기간의 명사구 관계를 나타내므로 이 자리에 맞지 않는다."
+        "explain": "물건을 둘 수 있는 조건은 방화문 통로를 막지 않는 것이므로 ‘~하는 경우에 한해’라는 provided that(D)이 맞다. (A) because of와 (C) during은 뒤에 명사구가 필요하고, (B) whereas는 두 사실을 대비할 뿐 보관을 허용하는 조건을 붙이지 않는다."
       },
       {
         "id": "m-p5-83-24",
@@ -3766,7 +3766,7 @@
         ],
         "answer": 0,
         "ko": "직원들은 반납 전표와 새 주문 전표를 구별하려고 선반에 색 칸막이를 넣었다.",
-        "explain": "distinguish A from B는 두 대상을 구별한다는 표현이다. 칸막이는 배송이나 보강을 위한 것이 아니다. (B) “strengthen”는 “강하게 하다”, (C) “deliver”는 “배달하다”, (D) “borrow”는 “빌리다”의 뜻이므로 근거에서 설명한 행동이나 상태와 다르다."
+        "explain": "색 칸막이로 반품 전표와 신규 주문 전표를 구분하므로 ‘distinguish A from B’의 (A)가 답이다. (B) strengthen은 강화, (C) deliver는 전달, (D) borrow는 빌리기를 뜻해 두 종류를 식별한다는 문맥에 맞지 않는다."
       },
       {
         "id": "m-p5-83-25",
@@ -3782,7 +3782,7 @@
         ],
         "answer": 0,
         "ko": "담당자는 거래 번호를 확인한 뒤 손상된 손잡이를 무료로 교체해 주겠다고 약속했다.",
-        "explain": "(A)의 “replacement”는 “교체 또는 대체품”이라는 뜻이다. a free 뒤에는 단수 명사 replacement가 필요하다. replace는 동사, replaceable은 형용사, replacements는 복수다. (B) “replacements”는 복수 명사 또는 현재형, (C) “replace”는 동사, (D) “replaceable”는 형용사 형태라 해당 문장 성분을 채울 수 없다."
+        "explain": "손상된 손잡이를 무료로 교체해 주겠다는 약속이므로 ‘a free’ 뒤에는 단수 명사 replacement(A)가 온다. (B) replacements는 복수여서 ‘a’와 함께 쓸 수 없고, (C) replace는 동사, (D) replaceable은 교체할 수 있다는 형용사다."
       },
       {
         "id": "m-p5-83-26",
@@ -3798,7 +3798,7 @@
         ],
         "answer": 0,
         "ko": "접수 직원은 방문객이 작성한 양식을 받은 후에만 객실 열쇠를 내줄 것이다.",
-        "explain": "issue는 정해진 절차에 따라 지급한다는 뜻이다. 서류를 받아 열쇠를 보관하거나 취소하는 문맥이 아니다. (B) “cancel”는 “취소하다”, (C) “lose”는 “잃다”, (D) “store”는 “보관하다”의 뜻이므로 근거에서 설명한 행동이나 상태와 다르다."
+        "explain": "기입된 양식을 받아야만 손님에게 열쇠를 내준다는 절차이므로 issue(A)가 맞다. (B) cancel은 취소, (C) lose는 분실, (D) store는 보관이어서 접수 완료 후 열쇠를 건네는 행위를 나타내지 않는다."
       },
       {
         "id": "m-p5-83-27",
@@ -3814,7 +3814,7 @@
         ],
         "answer": 3,
         "ko": "책임자는 고객이 쉽게 찾도록 체크인 창구를 정문 쪽으로 몇 미터 옮겼다.",
-        "explain": "(D)의 “toward”는 “~을 향하여”라는 뜻이다. 이동 방향을 나타내는 toward가 알맞다. throughout와 during은 이동 방향 표현이 아니다. (A) “during”는 기간의 명사구, (B) “inside of”는 내부 공간, (C) “throughout”는 기간이나 범위 전체의 명사구 관계를 나타내므로 이 자리에 맞지 않는다."
+        "explain": "‘moved … several meters’의 이동 방향이 손님이 쉽게 찾을 정문 쪽이므로 toward(D)가 들어간다. (A) during은 시간을 나타내고, (B) inside of는 내부 위치, (C) throughout는 공간 전역에 걸친 범위여서 책상의 이동 방향을 표현하지 못한다."
       },
       {
         "id": "m-p5-83-28",
@@ -3830,7 +3830,7 @@
         ],
         "answer": 0,
         "ko": "책임자는 운송업체가 싣기 전에 공급업체에 선반을 보호용 종이로 싸 달라고 했다.",
-        "explain": "wrap A in B는 A를 B에 싸는 표현이다. 보호용 종이는 작업 기구나 설치 장소가 아니다. (B) “install”는 “설치하다”, (C) “estimate”는 “추정하다”, (D) “detach”는 “분리하다”의 뜻이므로 근거에서 설명한 행동이나 상태와 다르다."
+        "explain": "운송업체가 싣기 전에 선반을 보호용 종이로 싸라고 했으므로 ‘wrap … in’의 (A)가 맞다. (B) install은 설치, (C) estimate는 추산, (D) detach는 떼어 내기여서 종이로 표면을 보호하는 포장 작업과 다르다."
       },
       {
         "id": "m-p5-83-29",
@@ -3846,7 +3846,7 @@
         ],
         "answer": 3,
         "ko": "일정표를 접수팀과 역 직원에게 동시에 보내 두 팀이 함께 받았다.",
-        "explain": "(D)의 “simultaneously”는 “동시에”라는 뜻이다. sent를 수식하고 함께 받았다는 뜻과 맞는 부사는 simultaneously다. simultaneous는 형용사다. (A) “simultaneity”는 명사, (B) “simultaneities”는 복수 명사 또는 현재형, (C) “simultaneous”는 형용사 형태라 해당 문장 성분을 채울 수 없다."
+        "explain": "두 팀이 일정을 함께 받았으므로 ‘was sent’를 꾸미는 부사 simultaneously(D)가 맞다. (A) simultaneity는 동시성이라는 명사, (B) simultaneities는 그 복수형, (C) simultaneous는 형용사여서 발송 시점을 꾸미지 못한다."
       },
       {
         "id": "m-p5-83-30",
@@ -3862,7 +3862,7 @@
         ],
         "answer": 2,
         "ko": "짐 운반 직원이 옆 수납칸을 확인했다면 어제 투어 전에 접은 경사로를 찾았을 것이다.",
-        "explain": "(C)의 “would have found”는 “찾았을 것이다”라는 뜻이다. 이미 지난 tour에 관한 반대 가정이다. if절의 과거완료 had checked에는 would have found가 대응한다. (A) “has found”는 현재완료, (B) “found next time”는 앞으로 올 시점을 명시하는 표현, (D) “will find”는 미래형 형태여서 근거의 시제, 주어 또는 태를 놓친다."
+        "explain": "‘had checked’로 어제 실제로 하지 않은 일을 가정하므로 결과절은 과거의 반대 상황인 would have found(C)다. (A) has found는 현재완료로 결과를 사실로 제시하고, (B) found next time은 어제 이전의 가정과 시간이 충돌하며, (D) will find는 미래 결과다."
       }
     ],
     "6": [
@@ -3910,7 +3910,7 @@
                 "뒤집어"
               ]
             },
-            "explain": "(A) “it in the envelope upright to keep the marked starting”에서 upright는 “똑바로 세워”라는 뜻이다. 출발점이 위쪽에 그대로 오려면 바로 세운 방향으로 집어넣어야 한다. upright는 위아래가 바르게 세워진 상태다. (B)는 “옆으로 눕혀”, (C)는 “느슨하게”, (D)는 “뒤집어”의 의미여서 해당 문장의 행동이나 상태를 나타내지 못한다."
+            "explain": "‘to keep the marked starting point at the top’이므로 출발점 표시가 위로 오도록 지도를 똑바르게 넣는 upright(A)가 맞다. (B) sideways는 옆으로, (D) backwards는 반대 방향으로 놓는 것이고, (C) loosely는 헐겁게 둔다는 뜻으로 방향을 정하지 않는다."
           },
           {
             "blank": 2,
@@ -3930,7 +3930,7 @@
                 "산책이 끝날 때까지 산책로 표지를 상자에 두십시오."
               ]
             },
-            "explain": "(C)가 들어가야 뒤의 “That label makes it easier for a guest to find the correct map”가 이어진다. 다음 문장의 that label은 봉투 겉면에 붙이고 경로 선택에 도움이 되는 이름 라벨이다. (A)는 손님에게 지도를 그려 달라고 한다, (B)는 봉투 안에 메뉴를 넣으므로 지도 이름을 구분할 수 없다, (D)는 산책로 표지를 두는 위치만 말한다."
+            "explain": "바로 다음의 ‘That label’이 봉투를 열지 않고 맞는 지도를 찾게 해 준다고 하므로 겉에 코스 이름을 붙이라는 (C)가 맞다. (A) 손님이 지도를 그리거나 (B) 봉투 안에 메뉴를 넣어도 겉에서 코스를 구별할 수 없고, (D) 경로 표지판 보관은 봉투 라벨과 무관하다."
           },
           {
             "blank": 3,
@@ -3950,7 +3950,7 @@
                 "세지"
               ]
             },
-            "explain": "(A) “Do not discard the spare maps until the”에서 discard는 “버리지”라는 뜻이다. 확정 인원보다 지도 여유분을 유지해야 하므로 수를 세기 전에 버리지 말라는 안내다. discard는 더 이상 필요 없다고 여겨 버린다는 뜻이다. (B)는 “코팅하지”, (C)는 “라벨을 붙이지”, (D)는 “세지”의 의미여서 해당 문장의 행동이나 상태를 나타내지 못한다."
+            "explain": "‘rather than putting them into the recycling sack’에서 손님 수 확인 전에는 여분 지도를 버리지 말라고 하므로 discard(A)다. (B) laminate는 코팅, (C) label은 표기, (D) count는 개수 확인이므로 재활용 자루에 넣는 동작과 일치하지 않는다."
           },
           {
             "blank": 4,
@@ -3970,7 +3970,7 @@
                 "옆"
               ]
             },
-            "explain": "(D) “beside”는 “옆”을 뜻한다. 창 근처에 있는 바구니를 설명하므로 위치 전치사 beside가 맞다. during과 throughout는 여기서 시간·범위를 나타내며 except는 제외 의미다. (A) “during”는 기간의 명사구, (B) “throughout”는 기간이나 범위 전체의 명사구, (C) “except”는 예외 관계를 나타내므로 이 자리에 맞지 않는다."
+            "explain": "안내원이 꺼낼 수 있게 큰 창 옆의 바구니에 두므로 위치를 나타내는 beside(D)가 맞다. (A) during은 시간, (B) throughout는 공간 전체나 기간 내내, (C) except는 대상을 제외한다는 뜻이라 창을 위치 기준으로 쓰는 데 맞지 않는다."
           }
         ]
       },
@@ -4014,7 +4014,7 @@
                 "을 지나"
               ]
             },
-            "explain": "(C) “lids before placing each jar in the bin”에서 in는 “에”라는 뜻이다. 회수함 내부에 집어넣으므로 전치사 in이 필요하다. past와 along은 이동 경로이며 toward는 회수함 방향까지만 나타낸다. (A) “along”는 어떤 경로를 따르는 위치, (B) “toward”는 방향, (D) “past”는 지나가는 경로 관계를 나타내므로 이 자리에 맞지 않는다."
+            "explain": "유리병을 넣는 목적지가 ‘the glass return bin’이므로 ‘placing each jar in the bin’의 (C)가 맞다. (A) along은 통 옆을 따라, (B) toward는 통 쪽으로, (D) past는 통을 지나서라는 뜻으로 통 안에 넣었다는 의미가 없다."
           },
           {
             "blank": 2,
@@ -4034,7 +4034,7 @@
                 "유리병의 절반을 셀 수 있게 주 창구 옆에 두십시오."
               ]
             },
-            "explain": "(B)가 들어가야 뒤의 “A worker can use that information to decide whether a jar can go”가 이어진다. that information은 병의 손상 여부여야 일반 회수함을 쓸지 판단할 수 있다. (A)는 선반의 표지만 떼라고 한다, (C)는 가판대의 주인을 알려도 병의 손상 여부를 알 수 없다, (D)는 병의 수만 세는 지시다."
+            "explain": "‘whether a jar can go in the normal bin or needs a separate container’를 판단할 정보는 병 입구가 깨졌는지이므로 (B)가 맞다. (A) 표지판 제거와 (D) 수량 집계는 개별 병의 상태를 알려 주지 않고, (C) 소속 매대는 손상 여부와 다르다."
           },
           {
             "blank": 3,
@@ -4054,7 +4054,7 @@
                 "둘 것입니다"
               ]
             },
-            "explain": "(C) “A volunteer also left several chipped jars on the”에서 left는 “두었습니다”라는 뜻이다. 어제 정리 중에 있었고 같은 날 책임자가 반송까지 끝낸 사건이다. leave의 단순과거 left가 적절하다. (A) “is leaving”는 현재진행형, (B) “has never left”는 현재완료, (D) “will leave”는 미래형 용법이어서 글의 사건 시점과 맞지 않는다."
+            "explain": "‘during yesterday’s cleanup’ 중 한 자원봉사자가 병을 잘못 두고 간 일을 이어 말하므로 단순과거 left(C)가 맞다. (A) is leaving은 현재진행, (B) has never left는 지금까지 남긴 적 없다는 말로 사건을 부정하고, (D) will leave는 미래다."
           },
           {
             "blank": 4,
@@ -4074,7 +4074,7 @@
                 "받침 통"
               ]
             },
-            "explain": "(D) “standing upright in a shallow pan until a worker checks”에서 pan는 “받침 통”이라는 뜻이다. 병을 똑바로 세워 담아 둘 수 있는 얕은 통은 pan이다. 시트와 걸이에는 병을 넣을 수 없다. (A)는 “들보”, (B)는 “시트”, (C)는 “걸이”의 의미여서 해당 문장의 행동이나 상태를 나타내지 못한다."
+            "explain": "손상된 병을 점검할 때까지 ‘standing upright in a shallow’ 용기에 놓으므로 얕은 통을 뜻하는 pan(D)이 맞다. (A) beam은 들보, (B) sheet는 평평한 시트, (C) hook은 걸이이므로 깨진 유리 조각을 담을 수 있는 용기를 가리키지 않는다."
           }
         ]
       },
@@ -4122,7 +4122,7 @@
                 "더라도"
               ]
             },
-            "explain": "(A) “because”는 “기 때문에”를 뜻한다. 손잡이 위까지 씌울 공간이 필요하다는 사실이 느슨한 덮개를 쓰는 이유다. because는 그 직접 원인을 붙인다. (B) “so that”는 목적, (C) “unless”는 부정 조건, (D) “even if”는 가정적 양보에 쓰므로 이 글의 문장 사이 관계와 다르다."
+            "explain": "노란 덮개를 느슨하게 두는 이유가 ‘they have to fit over the handles of the taller carts’이므로 because(A)를 쓴다. (B) so that은 목적을 이끌어 ‘have to’로 제시된 필요의 이유와 다르고, (C) unless는 예외 조건, (D) even if는 양보다."
           },
           {
             "blank": 2,
@@ -4142,7 +4142,7 @@
                 "덮개를 말리려고 고리에 걸기 전에 모두 접으십시오."
               ]
             },
-            "explain": "(D)가 들어가야 뒤의 “The hooks on the wall do not hold the cover safely unless it is”가 이어진다. 뒤에서 접힌 덮개만 고리에 안전하게 걸 수 있다고 한다. (A)는 덮개를 펴서 걸라는 반대 지시다, (B)는 덮개를 걸 고리를 없앤다, (C)는 젖은 채로 보관장에 넣으므로 말리는 과정이 없다."
+            "explain": "바로 뒤에서 ‘do not hold the cover safely unless it is already folded’라고 설명하므로 먼저 접어서 걸라는 (D)가 맞다. (A) 펼쳐 걸면 안전하지 않고, (B) 걸이를 없애라는 지시는 없으며, (C) 젖은 덮개는 보관장에 바로 넣기보다 접어서 말린다."
           },
           {
             "blank": 3,
@@ -4162,7 +4162,7 @@
                 "수행하는지"
               ]
             },
-            "explain": "(B) “record how many covers are awaiting repair”에서 awaiting는 “기다리는지”라는 뜻이다. 고쳐야 해서 대기 중인 덮개의 수를 센다. await repair는 수리를 기다린다는 뜻이다. (A)는 “제공하는지”, (C)는 “피하는지”, (D)는 “수행하는지”의 의미여서 해당 문장의 행동이나 상태를 나타내지 못한다."
+            "explain": "하루가 끝나면 ‘how many covers are … repair’를 기록하므로 수리 대기 중을 뜻하는 awaiting(B)이 들어간다. (A) providing은 수리를 제공한다는 말이고, (C) avoiding은 수리를 피한다는 뜻이며, (D) performing은 덮개가 직접 수리하는 꼴이 된다."
           },
           {
             "blank": 4,
@@ -4182,7 +4182,7 @@
                 "교체용"
               ]
             },
-            "explain": "(D) “you need a replacement cover before putting your cart”에서 replacement는 “교체용”이라는 뜻이다. 수리할 덮개 대신 다시 운행할 카트에 씌울 물건이 필요하다. replacement는 교체에 쓰는 것을 가리킨다. (A)는 “아직 해결되지 않은”, (B)는 “깨지기 쉬운”, (C)는 “이전에 쓴”의 의미여서 해당 문장의 행동이나 상태를 나타내지 못한다."
+            "explain": "‘before putting your cart back into use’에서 카트를 다시 쓰기 전에 기존 덮개를 대신할 물품을 청하므로 replacement(D)가 맞다. (A) outstanding은 미해결 상태나 뛰어남, (B) fragile은 쉽게 손상됨, (C) previous는 이전 물품을 뜻해 교체용이라는 목적을 담지 못한다."
           }
         ]
       },
@@ -4226,7 +4226,7 @@
                 "항상 인쇄해 왔습니다"
               ]
             },
-            "explain": "(A) “printed”는 “인쇄했습니다”를 뜻한다. 올봄까지의 관행을 서술하고 다음 문장도 과거의 폐기를 설명한다. (B) “will print”는 미래형, (C) “is printing”는 현재진행형, (D) “has always printed”는 현재완료 용법이어서 글의 사건 시점과 맞지 않는다."
+            "explain": "‘Until this spring’까지 이어졌고 뒤에서 새 태그 사용으로 바뀌므로 예전 종이 태그 인쇄는 단순과거 printed(A)로 쓴다. (B) will print는 미래, (C) is printing은 현재진행, (D) has always printed는 현재까지 늘 지속됐다는 말이다."
           },
           {
             "blank": 2,
@@ -4246,7 +4246,7 @@
                 "새 시간표 덕분에 같은 직원들이 날마다 함께 식사할 수 있습니다."
               ]
             },
-            "explain": "(C)가 들어가야 뒤의 “To prepare one of the new tags, a worker can wipe off the old”가 이어진다. 이어지는 new tags와 wipe off를 설명할 문장이 필요하다. (A)는 식당 폐쇄를 설명한다, (B)는 종이 태그는 분필 자국을 지워 쓰는 새 태그가 아니다, (D)는 근무 시간표를 설명한다."
+            "explain": "새 태그에서 ‘wipe off the old name and enter the current reservation’이 가능하고 아래에는 분필 받침이 있으므로 (C)가 맞다. (A) 식당 폐쇄와 (D) 식사 조 재편은 새 태그를 소개하지 않으며, (B) 더 큰 종이 태그를 찍으면 이름을 지우고 재사용한다는 설명과 이어지지 않는다."
           },
           {
             "blank": 3,
@@ -4266,7 +4266,7 @@
                 "영수증"
               ]
             },
-            "explain": "(B) “Each tag has a ledge along the bottom, where a”에서 ledge는 “턱”이라는 뜻이다. 분필을 올려 둘 수 있는 하단 돌출부를 ledge라고 한다. 영수증과 봉인은 받침 부품이 아니다. (A)는 “구멍”, (C)는 “봉인”, (D)는 “영수증”의 의미여서 해당 문장의 행동이나 상태를 나타내지 못한다."
+            "explain": "분필 조각을 놓을 수 있는 ‘along the bottom, where a short piece of chalk can rest’의 구조는 좁게 튀어나온 받침 ledge(B)다. (A) hole은 구멍, (C) seal은 봉인, (D) receipt는 영수증이므로 분필을 얹어 두는 부분을 가리키지 않는다."
           },
           {
             "blank": 4,
@@ -4286,7 +4286,7 @@
                 "는 것처럼"
               ]
             },
-            "explain": "(B) “before”는 “기 전에”를 뜻한다. 첫 검토에 반영하도록 검토가 끝나기 전까지 제안을 받는 절차다. before가 추가할 수 있는 시기를 제한한다. (A) “although”는 양보, (C) “after”는 뒤에 오는 시점, (D) “as though”는 그런 것처럼 보이는 상태에 쓰므로 이 글의 문장 사이 관계와 다르다."
+            "explain": "관리자가 ‘wants to consider staff suggestions in that first review’라고 하므로 검토가 끝나기 전인 before(B)에 의견을 넣어야 한다. (A) although는 양보, (D) as though는 가정이나 유사성을 나타내고, (C) after는 의견을 첫 검토에 반영하기에 늦다."
           }
         ]
       }
@@ -4350,7 +4350,7 @@
                 "새 벤치가 너무 낮다."
               ]
             },
-            "explain": "“those marks were difficult to see”에 대응해 짙은 새 슬리브를 붙이려 한다. 기존 슬리브는 사라진 것이 아니다. (A)는 “기존 슬리브가 없었다”, (C)는 “오후 자원봉사자가 다른 서랍을 쓸 것이다”, (D)는 “새 벤치가 너무 낮다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "흰 덮개의 눈금이 ‘difficult to see through the back window’였으므로 더 잘 보이는 덮개로 바꾸려는 (B)가 답이다. (A) 기존 덮개는 실제로 도착했고, (C) 서랍은 기존 덮개를 둘 곳이며, (D) 낮은 벤치는 문제점이 아니라 임시 설치 위치다."
           },
           {
             "type": "suggest",
@@ -4371,7 +4371,7 @@
                 "낮은 벤치 위에"
               ]
             },
-            "explain": "(D)의 근거는 “Set the gauge on the low bench for now”이다. 비품 서랍에는 기존 슬리브를 넣는다. (A) “정원 쉼터 안에”, (B) “비품 서랍에”, (C) “뒤쪽 창 뒤에”는 “낮은 벤치 위”와 다른 위치다."
+            "explain": "‘Set the gauge on the low bench for now’라고 했으므로 우량계는 잠시 낮은 벤치에 둔다(D). (A) 정원 쉼터는 가져온 곳, (B) 서랍에는 기존 덮개만 넣고, (C) 뒤쪽 창문은 눈금이 잘 안 보였던 관찰 위치다."
           }
         ]
       },
@@ -4417,7 +4417,7 @@
                 "큰 작업대 위"
               ]
             },
-            "explain": "(A)의 근거는 “a loose handle should stay on the red shelf”이다. 쓸 수 있는 안내틀만 높은 장에 넣는다. (B) “감독자 편지함 안”, (C) “높은 보관장 안”, (D) “큰 작업대 위”는 “빨간 선반 위”와 다른 위치다."
+            "explain": "‘A guide with a loose handle should stay on the red shelf’에서 손잡이가 헐거운 도구는 빨간 선반에 남기라고 한다(A). (B) 편지함에는 분실 메모를 두고, (C) 큰 보관장에는 쓸 수 있는 도구를 넣으며, (D) 작업대에는 대여할 도구가 있었다."
           },
           {
             "type": "suggest",
@@ -4438,7 +4438,7 @@
                 "감독자에게 메모를 남긴다."
               ]
             },
-            "explain": "(D)의 근거는 “put a short note in the supervisor's letter tray”이다. 옆방에서 추가로 빌리지 않는다. (A) “가기 전에 보관장을 잠근다”, (B) “모든 도구를 작업대에 둔다”, (C) “다른 방에서 안내틀을 빌린다”는 지시한 “감독자에게 메모를 남긴다”와 다르다."
+            "explain": "‘If a guide is missing, put a short note in the supervisor’s letter tray’라는 분실 시 지침에 따라 (D)가 맞다. (A) 보관장을 잠그는 사람은 감독자이고, (B) 모든 도구를 작업대에 놓으라는 말은 없으며, (C) 옆방 도구를 빌리는 행동은 명시적으로 피하라고 한다."
           }
         ]
       },
@@ -4484,7 +4484,7 @@
                 "다리 도면 사본"
               ]
             },
-            "explain": "“A set of early recordings is available at reception”이라고 한다. 신발은 손님이 가져와야 한다. (A) “안내원용 우산”, (B) “밑창이 평평한 신발”, (D) “다리 도면 사본”은 “새 소리 녹음 모음”과 다른 내용이다."
+            "explain": "‘A set of early recordings is available at reception’이 접수처에서 구할 수 있는 물품을 알려 주므로 (C)가 맞다. (A) 우산과 (D) 다리 도면의 배부는 나오지 않으며, (B) 평평한 밑창의 신발은 손님이 직접 챙긴다."
           },
           {
             "type": "reason",
@@ -4505,7 +4505,7 @@
                 "안내원이 길을 점검해야 한다."
               ]
             },
-            "explain": "“check the route after overnight rain”을 하고 출발하려고 시간을 30분 늦춘다. (D)의 “안내원이 길을 점검해야 한다”에 해당한다. (A)는 “접수처에서 새 신발을 나눠 준다”, (B)는 “손님들이 먼저 시연을 녹음한다”, (C)는 “보행자 다리를 교체한다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "토요일에 늦추는 이유를 ‘so the guide can check the route after overnight rain’이라고 밝혔으므로 (D)다. (A) 신발은 각자 준비하며, (B) 손님이 미리 녹음한다는 말이 없고, (C) 다리는 교체하는 것이 아니라 비 때문에 미끄러울 수 있다."
           }
         ]
       },
@@ -4561,7 +4561,7 @@
                 "소포 선반에 천을 고정한다."
               ]
             },
-            "explain": "“shows which edge should face the floor”가 방향에 관한 안내다. 반납증은 별도로 받는다. (A)는 “전시실 문이 열린 상태로 있게 한다”, (C)는 “유일한 반납 영수증 역할을 한다”, (D)는 “소포 선반에 천을 고정한다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "덮개가 ‘shows which edge should face the floor when it is hung’이라고 했으므로 천을 걸 방향을 알려 준다(B). (A) 전시실 문과는 관계없고, (C) 반납증은 별도로 요청하며, (D) 천은 선반보다 넓어 긴 통에 말아 두었다."
           },
           {
             "type": "where",
@@ -4582,7 +4582,7 @@
                 "호텔 매장 창구에"
               ]
             },
-            "explain": "“Bring it to the small desk by the stairwell”이라고 했다. 가게는 오후 배송 때 받을 수 없다. (B) “오후 배송 구역에”, (C) “갤러리 소포 선반에”, (D) “호텔 매장 창구에”는 “계단실 옆 창구”와 다른 위치다."
+            "explain": "반납할 때 ‘Bring it to the small desk by the stairwell’이라고 했으므로 (A)가 맞다. (B) 오후 배송 중에는 통을 받을 수 없고, (C) 소포 선반은 천보다 좁으며, (D) 호텔 매장은 천을 빌려주는 곳이지만 계단 옆 책상이 지정된 반납처다."
           }
         ]
       },
@@ -4630,7 +4630,7 @@
                 "제과점이 오븐 한 대를 교체했다."
               ]
             },
-            "explain": "두 번째 카페 창구에 “did not have an attendant ready”여서 따뜻한 빵을 아무도 없는 곳에 놓지 않도록 시간을 늦췄다. (A)의 “한 카페에서 창구에 직원이 나올 시간이 필요하다”에 해당한다. (B)는 “공항 출입구가 일주일 내내 닫혔다”, (C)는 “카페에서 빵을 덜 받는다”, (D)는 “제과점이 오븐 한 대를 교체했다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "‘the second café did not have an attendant ready at its counter’였고 빵을 빈 계산대에 두지 않으려고 순서를 늦췄으므로 (A)다. (B) 게이트 폐쇄는 나오지 않고, (C) 빵 수량 감소가 아니라 굽는 시간 변경이며, (D) 두 판 모두 같은 오븐에서 굽는다."
           },
           {
             "type": "where",
@@ -4651,7 +4651,7 @@
                 "제과점 문 안쪽에"
               ]
             },
-            "explain": "“posted inside the bakery door”가 정확한 위치다. 출입구 가까이에 있는 것은 카페다. (A) “두 번째 카페 창구 위에”, (B) “구내식당 쟁반 선반 위에”, (C) “아침 출입구 옆에”는 “제과점 문 안쪽”과 다른 위치다."
+            "explain": "새 일정은 ‘posted inside the bakery door’라고 하므로 제과점 문 안쪽(D)에 붙는다. (A) 두 번째 카페 계산대는 빵을 받는 곳이고, (B) 쟁반 선반은 게시 장소로 제시되지 않았으며, (C) 아침 게이트는 가까운 카페 위치를 설명한다."
           },
           {
             "type": "synonym",
@@ -4672,7 +4672,7 @@
                 "조정하다"
               ]
             },
-            "explain": "“to adjust only the smaller batch if a departure changes again”에서 adjust는 “조정하다”이라는 뜻이라 (D)가 맞다. 일정이 다시 바뀌면 작은 묶음의 시간을 조금 수정한다는 뜻이므로 modify가 맞다. (A) “취소하다”, (B) “점검하다”, (C) “배송하다”은 그 문맥에서 단어가 나타내는 뜻과 다르다.",
+            "explain": "‘if a departure changes again’에 맞춰 소량 굽는 시간대를 조정한다는 뜻이므로 modify(D)다. (A) cancel은 작업을 없애는 것, (B) inspect는 살펴보는 것, (C) deliver는 빵을 가져다주는 것으로 일정 자체를 바꾼다는 의미와 다르다.",
             "ref": {
               "passage": 0,
               "paragraph": 1
@@ -4724,7 +4724,7 @@
                 "담당자에게 상자를 위층에 나르라고 한다."
               ]
             },
-            "explain": "“only need to take measurements”라면 방 밖 작은 작업대를 예약 없이 쓴다. (A)의 “바깥 작업대에서 치수를 잰다”에 해당한다. (B)는 “작업대에 보관할 재료를 가져온다”, (C)는 “서서 쓰는 탁자에서 모형을 만든다”, (D)는 “담당자에게 상자를 위층에 나르라고 한다”라는 조치를 취하면 앞에서 설명한 조건을 처리할 수 없다."
+            "explain": "‘the small counter outside the room is available without a booking’이므로 바깥 카운터에서 치수를 재는 (A)가 맞다. (B) 개인 재료를 가져오려면 미리 알려야 하고, (C) 조립 공간은 예약 대상이며, (D) 직원은 상자를 나르려고 작업실을 비울 수 없다."
           },
           {
             "type": "reason",
@@ -4745,7 +4745,7 @@
                 "직원이 작업대 수를 바꿔야 한다."
               ]
             },
-            "explain": "담당자가 부품이 상판을 “will not scratch”할지 확인하기 위해서다. (B)의 “직원이 상판이 손상되지 않도록 확인해야 한다”에 해당한다. (A)는 “단체 재료를 매장에 반납해야 한다”, (C)는 “단체마다 새로 인쇄한 모형 키트를 받는다”, (D)는 “직원이 작업대 수를 바꿔야 한다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "‘check that the parts will not scratch the table’에서 사전 통보를 받은 직원이 탁자에 흠집이 생길지 살핀다고 했다(B). (A) 재료를 매장에 반납하라는 규정은 없고, (C) 모델 키트 제공을 위한 절차가 아니며, (D) 작업대 수를 바꾼다는 말도 없다."
           },
           {
             "type": "suggest",
@@ -4766,7 +4766,7 @@
                 "매장에 새 자를 주문한다."
               ]
             },
-            "explain": "“write the part number on the back of the label”이라고 한다. 그래야 직원이 재고에서 뺄 수 있다. (B) “담당자의 공구함에 직접 넣는다”, (C) “떠나기 전에 다른 벤치를 요청한다”, (D) “매장에 새 자를 주문한다”는 지시한 “반납 라벨에 부품 번호를 적는다”와 다르다."
+            "explain": "부품이 깨지면 ‘write the part number on the back of the label’이라고 하므로 (A)가 답이다. (B) 직원 도구함에 넣어 두면 재고에서 뺄 번호가 전달되지 않고, (C) 작업대를 바꾸거나 (D) 자를 주문하라는 지시는 없다."
           }
         ]
       },
@@ -4822,7 +4822,7 @@
                 "점심 요금"
               ]
             },
-            "explain": "“will show meals separately”는 현재 투어 가격과 합쳐진 점심비를 분리한다는 뜻이다. (D)의 “점심 요금”에 해당한다. (A) “예약 날짜”, (B) “안내원 이름”, (C) “투어가 돌아오는 시각”은 “점심 요금”과 다른 내용이다."
+            "explain": "기존에는 ‘the tour price and the lunch charge are printed together’였는데 다음 주부터 식사가 따로 표시되므로 (D)가 맞다. (A) 예약일, (B) 안내원 이름, (C) 귀환 시각 중 어느 것도 새로 분리하는 항목으로 언급되지 않았다."
           },
           {
             "type": "synonym",
@@ -4843,7 +4843,7 @@
                 "찾아가지 않은"
               ]
             },
-            "explain": "“The revised list leaves space to indicate whether a person plans”에서 revised는 “수정된”이라는 뜻이라 (C)가 맞다. 식사 열을 더해 내용을 수정한 목록을 가리키므로 updated가 가장 가깝다. (A) “손으로 쓴”, (B) “빌린”, (D) “찾아가지 않은”은 그 문맥에서 단어가 나타내는 뜻과 다르다.",
+            "explain": "‘leaves space to indicate whether a person plans to eat with the group’은 식사 여부를 적도록 양식이 개정됐음을 보여 주므로 updated(C)가 맞다. (A) handwritten은 손으로 썼다는 뜻, (B) borrowed는 빌려 왔다는 뜻, (D) unclaimed는 찾아가지 않았다는 뜻이다.",
             "ref": {
               "passage": 0,
               "paragraph": 0
@@ -4868,7 +4868,7 @@
                 "오후 안내원"
               ]
             },
-            "explain": "(D)의 근거는 “The afternoon guide will review”이다. 저녁 직원에게는 빈 양식 복사가 가능하도록 해 놓는다. (A)는 “점심을 가져온 단체”, (B)는 “투어 사무실 사진작가”, (C)는 “저녁 접수 직원”에게 그 역할을 돌리지만, 근거에서 그 일을 맡은 사람이 따로 확인된다."
+            "explain": "‘The afternoon guide will review the first full list on Friday’에 금요일 검토 담당자가 명시되어 (D)다. (A) 도시락을 가져온 고객은 요금 분리의 계기이고, (B) 사진가는 나오지 않으며, (C) 저녁 직원은 필요하면 빈 양식을 복사한다."
           }
         ]
       },
@@ -4942,7 +4942,7 @@
                 "주방 사진"
               ]
             },
-            "explain": "(B)의 근거는 “the two cards with fruit pictures have no stands”이다. 상자에는 클립이 몇 개 있다. (A) “오렌지 상자 세트”, (C) “분필 상자”, (D) “주방 사진”은 “받침 두 개”와 다른 내용이다."
+            "explain": "‘the two cards with fruit pictures have no stands’라고 했으므로 과일 카드 두 장에 필요한 것은 받침대 두 개(B)다. (A) 주황색 상자는 오후 카드의 위치를 설명하고, (C) 분필 상자가 부족하다는 말은 없으며, (D) 카드에는 이미 과일 그림이 있다."
           },
           {
             "type": "reason",
@@ -4963,7 +4963,7 @@
                 "가로대를 너무 짧게 만든다."
               ]
             },
-            "explain": "“cannot grip that thick surface”이며 손님이 그릇을 가져갈 때 손을 뻗는 장소다. (B)의 “가장자리가 너무 두껍다”에 해당한다. (A)는 “손님이 사무실로 가져간다”, (C)는 “코팅지에 끼울 수 없다”, (D)는 “가로대를 너무 짧게 만든다”를 원인으로 들지만, 인용한 단서와 다른 사건이다."
+            "explain": "‘The clips cannot grip that thick surface’에서 아침 카운터 가장자리가 너무 두꺼워 집게가 물리지 않는다고 했다(B). (A) 손님은 그릇을 집으려 손을 뻗고, (C) 코팅지는 알레르기 공지에 쓰이며, (D) 집게는 서비스 레일에는 쓸 수 있다."
           },
           {
             "type": "suggest",
@@ -4984,7 +4984,7 @@
                 "주 조식대에"
               ]
             },
-            "explain": "(C)의 근거는 “can go on the rail near the orange crate”이다. 아침 특선 카드는 높은 받침에 놓는 걸 검토한다. (A) “냉장 보관장 옆에”, (B) “예비 받침이 든 상자 안에”, (D) “주 조식대에”는 “오렌지 상자 옆 가로대”와 다른 위치다."
+            "explain": "Denrich가 ‘The afternoon fruit card can go on the rail near the orange crate’라고 제안하므로 (C)다. (A) 냉장장 옆은 상자를 둔 벤치, (B) 상자에는 남은 받침대를 보관하고, (D) 메인 카운터는 아침 특별 메뉴 카드 자리다."
           },
           {
             "type": "next",
@@ -5005,7 +5005,7 @@
                 "과일용 그릇"
               ]
             },
-            "explain": "(B)의 근거는 “bring the laminated allergy notice”이다. 회의 뒤 사무실에서 탁자 목록도 가져올 예정이다. (A) “여분 클립 한 묶음”, (C) “여분 나무 가로대”, (D) “과일용 그릇”은 지시한 “알레르기 안내문”과 다르다."
+            "explain": "Fenway가 ‘bring the laminated allergy notice from the office’라고 하므로 사무실에서 뷔페에 가져올 것은 알레르기 공지(B)다. (A) 집게는 이미 카드 상자에 있고, (C) 레일은 카드를 걸 자리이며, (D) 과일 그릇을 가져오겠다는 말은 없다."
           }
         ]
       },
@@ -5055,7 +5055,7 @@
                 "여섯 개"
               ]
             },
-            "explain": "새 표지로 네 개를 썼고 “the other two remain inside”라고 한다. (A)의 “두 개”에 해당한다. (B)는 “여덟 개”, (C)는 “네 개”, (D)는 “여섯 개”라고 해 지문이 가리키는 대상이나 행동을 바꾼다."
+            "explain": "‘The other two remain inside the old ticket hall’에서 매표 홀에 남긴 난간은 두 개(A)다. (B) 여덟 개는 철거한 전체보다 많고, (C) 네 개는 산책로 표지판이 됐으며, (D) 여섯 개는 페리에서 떼어 낸 전체다."
           },
           {
             "type": "detail",
@@ -5076,7 +5076,7 @@
                 "기둥의 짧은 부분"
               ]
             },
-            "explain": "(C)의 근거는 “filled the bolt holes with small wooden plugs”이다. plugs는 구멍을 막는 마개다. (A) “새 연락선 페인트”, (B) “기존 볼트의 조각”, (D) “기둥의 짧은 부분”은 “작은 나무 마개”와 다른 내용이다."
+            "explain": "목수가 ‘filled the bolt holes with small wooden plugs’라고 했으므로 나무 마개(C)가 답이다. (A) 페인트는 판 뒷면에 남긴 기존 도장이고, (B) 볼트는 원래 난간을 고정했으며, (D) 기둥은 완성된 판을 세우는 데 쓴다."
           },
           {
             "type": "detail",
@@ -5097,7 +5097,7 @@
                 "표지판의 가로대 사진"
               ]
             },
-            "explain": "(C)의 근거는 “will use the same symbols as the boards”이다. 사진작가는 옛 연락선 사진을 별도로 제공한다. (A) “표지판을 만든 목수의 이름”, (B) “표지판의 기존 도장”, (D) “표지판의 가로대 사진”은 “표지판의 기호”와 다른 내용이다."
+            "explain": "인쇄 안내서는 ‘will use the same symbols as the boards’라고 했으므로 표지판의 기호(C)를 쓴다. (A) 목수 이름을 싣는다는 말은 없고, (B) 원래 도장은 판 뒷면에 남았으며, (D) 사진은 현지 사진가가 따로 제공할 페리 사진이다."
           },
           {
             "type": "insertion",
@@ -5118,7 +5118,7 @@
                 "[4]"
               ]
             },
-            "explain": "(A) 위치는 “The port office decided to use four of the” 뒤, “The other two remain inside the old ticket” 앞이다. “Those four rails”가 산책로에 쓸 네 개를 가리킨다. 이어 “The other two”가 남은 두 개와 대비된다. (B)는 이미 안내판의 가공을 설명한다, (C)는 별도의 인쇄 안내서를 소개한다, (D)는 인쇄물 배포 계획을 설명한다."
+            "explain": "‘use four of the pieces as signboards along the new waterfront walk’가 나온 직후인 [1](A)에서 ‘Those four rails’의 대상을 바로 찾을 수 있고 뒤의 ‘The other two’와 나뉜다. [2](B)는 목재 가공 과정, [3](C)는 인쇄물 소개, [4](D)는 배부 시점을 설명하는 자리다."
           }
         ]
       },
@@ -5178,7 +5178,7 @@
                 "식당 역사 설명하기"
               ]
             },
-            "explain": "(B)의 근거는 “has never opened the narrow gate”이다. 식당 역사 설명은 할 수 있다. (A) “접수처에서 배송 물품 받기”, (C) “방문객을 선물 가게로 안내하기”, (D) “식당 역사 설명하기”는 “정원으로 이어지는 문 열기”와 다른 내용이다."
+            "explain": "교육생은 ‘has never opened the narrow gate that leads from there to the service garden’이라고 하므로 (B)가 답이다. (A) 배달을 받는 사람은 접수 직원이고, (C) 선물 진열장은 별도 열쇠와 관련되며, (D) 식당의 역사는 이미 설명할 수 있다."
           },
           {
             "type": "detail",
@@ -5199,7 +5199,7 @@
                 "파란 상자에 표시로"
               ]
             },
-            "explain": "“A red ring separates it”이라고 했다. 황동은 선물 보관장 열쇠다. (A) “저녁 직원의 라벨로”, (C) “황동 손잡이로”, (D) “파란 상자에 표시로”는 지시한 “빨간 고리로”와 다르다."
+            "explain": "‘A red ring separates it from the small brass key’에서 여분 출입문 열쇠를 구별하는 표식은 빨간 고리(B)다. (A) 저녁 직원은 진열장을 채우며, (C) 황동 열쇠는 선물 진열장용이고, (D) 파란 상자는 여분 열쇠를 반납할 곳이다."
           },
           {
             "type": "who",
@@ -5220,7 +5220,7 @@
                 "식당 책임자"
               ]
             },
-            "explain": "아홉 시에서 열 시에는 접수 직원이 배달을 받으므로 “contact the dining-room supervisor”라고 한다. (D)의 “식당 책임자”에 해당한다. (A)는 “연습을 안내하는 연수생”, (B)는 “진열을 채우는 직원”, (C)는 “접수 창구 직원”에게 그 역할을 돌리지만, 근거에서 그 일을 맡은 사람이 따로 확인된다."
+            "explain": "‘between nine and ten’에는 접수 직원이 배송을 받으므로 ‘contact the dining-room supervisor’에 따라 (D)에 연락한다. (A) 교육생은 연습 참가자이며, (B) 진열장 담당자는 다른 업무를 맡고, (C) 접수 직원은 해당 시간에 배송을 처리한다."
           },
           {
             "type": "insertion",
@@ -5241,7 +5241,7 @@
                 "[4]"
               ]
             },
-            "explain": "(B) 위치는 “trainee a spare key for that practice visit” 뒤, “It must go back to the blue box behind the” 앞이다. 빌려줄 “a spare key”가 막 소개된 직후라 that key의 지칭이 분명하고 이어서 바로 반납할 위치가 나온다. (A)는 출입문과 걸쇠를 소개하는 자리다, (C)는 다음 실습 일정을 안내한다, (D)는 도움을 줄 담당자와 첫 실습의 보고를 말한다."
+            "explain": "‘lend the trainee a spare key for that practice visit’ 바로 다음인 [2](B)에서 ‘that key’가 분명해지고 이어서 상자에 돌려놓으라는 지시가 나온다. [1](A)은 열쇠 소개 전이고, [3](C)은 두 번째 연습 일정, [4](D)는 첫 방문에 대한 보고 요청 자리다."
           }
         ]
       },
@@ -5314,7 +5314,7 @@
                 "집게에 있는 판매점 코드"
               ]
             },
-            "explain": "“see the bakery's code from the platform”이 목적이어서 집게는 쟁반 바깥쪽 끝에 달아야 한다. (D)의 “집게에 있는 판매점 코드”에 해당한다. (A) “열차 전 노선”, (B) “수령표의 기사 이름”, (C) “빵 주문마다 정확한 무게”는 “집게에 있는 판매점 코드”와 다른 내용이다."
+            "explain": "‘so the attendant can see the bakery’s code from the platform’이라고 하므로 쟁반 끝 집게에 단 업체 코드(D)를 보이게 한다. (A) 전체 노선과 (C) 주문 무게는 집게에 표시하라는 정보가 아니며, (B) 전표는 Fiona에게 건넬 물건이다."
           },
           {
             "type": "detail",
@@ -5335,7 +5335,7 @@
                 "칸막이 쟁반"
               ]
             },
-            "explain": "(D)의 단서는 “A divided tray”, “I will be able to take the tray back with me on the”이다. 이메일의 두 묶음은 손으로 들 수 있고 목적지가 두 곳이다. 공지는 목적지가 둘 이상인 경우 칸막이 쟁반을 쓰도록 한다. (A) “분리한 집게용 쟁반”, (B) “바퀴 달린 쟁반”, (C) “한 칸짜리 쟁반”은 “칸막이 쟁반”과 다른 내용이다.",
+            "explain": "규정에 ‘A divided tray should be used for shipments with more than one destination’이라고 했고 주문은 카페와 학교 두 곳이므로 칸막이 쟁반(D)이다. (A) 집게는 색별 서랍에 두고, (B) 두 묶음 모두 손으로 들 수 있으며, (C) 단일 판은 한 곳으로 보낼 때 쓴다.",
             "crossRef": true
           },
           {
@@ -5357,7 +5357,7 @@
                 "배송용 별도 열차"
               ]
             },
-            "explain": "“asked us not to put any sugar on top”이라고 한다. 식당은 진한 빵을 주문했다. (A) “새 제과점 라벨 한 세트”, (B) “색이 연한 빵 두 묶음”, (D) “배송용 별도 열차”는 “위에 설탕을 올리지 않은 빵”과 다른 내용이다."
+            "explain": "학교 식당이 ‘asked us not to put any sugar on top’이라고 했으므로 윗면에 설탕을 올리지 않은 빵(C)이 맞다. (A) 라벨은 행선지를 표시하고, (B) 학교는 색이 더 진한 빵을 주문했으며, (D) 별도의 열차는 요청하지 않았다."
           },
           {
             "type": "suggest",
@@ -5378,7 +5378,7 @@
                 "수령표"
               ]
             },
-            "explain": "“Give me the collection slip”이라고 부탁했다. 쟁반은 작성자가 늦은 열차로 돌려보낸다. (A) “설탕 한 봉지”, (B) “열차 승차권”, (C) “판매점 목록 사본”은 지시한 “수령표”와 다르다."
+            "explain": "‘Give me the collection slip when you come to the platform’에 따라 Elton은 수령 전표(D)를 건넨다. (A) 설탕은 학교 주문에 넣지 않을 재료, (B) 승차권은 건넬 물품으로 나오지 않고, (C) 업체 목록 사본도 요구하지 않았다."
           },
           {
             "type": "condition",
@@ -5399,7 +5399,7 @@
                 "빵 포장지에 코드를 칠한다."
               ]
             },
-            "explain": "(B)의 근거는 “ask the window attendant to issue a replacement”이다. 담당자가 별도 서랍에 새 집게를 보관한다. (A)는 “쟁반을 제과점에 둔다”, (C)는 “다른 쟁반의 것을 가져간다”, (D)는 “빵 포장지에 코드를 칠한다”라는 조치를 취하면 앞에서 설명한 조건을 처리할 수 없다."
+            "explain": "수령 시 집게가 없으면 ‘ask the window attendant to issue a replacement’라고 하므로 (B)가 맞다. (A) 빈 쟁반을 제과점에 두라는 절차는 없으며, (C) 다른 쟁반 집게는 해당 업체를 표시하고, (D) 포장지에 코드를 칠하라고 하지 않았다."
           }
         ]
       },
@@ -5466,7 +5466,7 @@
                 "동쪽 교실에서"
               ]
             },
-            "explain": "(C)의 단서는 “The south counter handles any permit that covers work on”, “Please collect the access copy for Dr”이다. 이메일에 활주로 표시 점검이 있으므로 교실 수업도 하지만 안내상 남쪽 창구가 사본을 내준다. (A) “바깥 대기 구역에서”, (B) “북쪽 창구에서”, (D) “동쪽 교실에서”는 “남쪽 창구”와 다른 위치다.",
+            "explain": "‘The south counter handles any permit that covers work on the runway’에 오후 활주로 표지 점검이 해당하므로 (C)다. (A) 대기실은 동행을 기다리는 곳, (B) 북쪽은 교실 수업만 하는 방문객용, (D) 동쪽 교실은 오전 수업 장소다.",
             "crossRef": true
           },
           {
@@ -5488,7 +5488,7 @@
                 "교실 보조 강사 이름"
               ]
             },
-            "explain": "안내에서 마지막 활동 시각을 기재한다고 하고 “if that time changes”에 새 사본을 받으라고 한다. (C)의 “마지막 활동 시각”에 해당한다. (A) “빨간 바인더 위치”, (B) “검사지 수”, (D) “교실 보조 강사 이름”은 “마지막 활동 시각”과 다른 내용이다."
+            "explain": "‘The copy lists the time of the final activity’ 바로 뒤에서 그 시간이 변경되면 새 사본을 요청하라고 하므로 (C)다. (A) 바인더 위치와 (B) 점검 용지 수는 사본의 갱신 기준이 아니며, (D) 보조 교사의 이름이 바뀌는 경우도 해당하지 않는다."
           },
           {
             "type": "detail",
@@ -5509,7 +5509,7 @@
                 "활주로 표시를 검사하는 방법"
               ]
             },
-            "explain": "“how to inspect runway markers”를 현장에서 보여 준다. 보조 강사는 검사지를 나른다. (A) “인쇄 유인물을 배포하는 방법”, (B) “안쪽 문을 잠그는 방법”, (C) “원본 출입증을 보관하는 방법”은 “활주로 표시를 검사하는 방법”과 다른 내용이다."
+            "explain": "점심 뒤 ‘she will show a small group how to inspect runway markers’라고 하므로 활주로 표지 확인 시범(D)이 답이다. (A) 점검 용지는 조교가 배달하며, (B) 안쪽 문은 동행자만 열 수 있고, (C) 원본 허가증은 사무실에 보관된다."
           },
           {
             "type": "detail",
@@ -5530,7 +5530,7 @@
                 "팔런 씨의 이름"
               ]
             },
-            "explain": "(B)의 단서는 “Keep the escort's name on a separate slip”, “I have given Ms”이다. 안내상 별도 쪽지에는 인솔자의 이름이다. 이메일에서 에벌리 씨가 그 역할이라고 했다. (A)는 “다린 씨의 이름”, (C)는 “페널 박사의 이름”, (D)는 “팔런 씨의 이름”에게 그 역할을 돌리지만, 근거에서 그 일을 맡은 사람이 따로 확인된다.",
+            "explain": "별지에는 ‘the escort’s name’을 쓰는데, Everly가 ‘will escort the instructor this time’이므로 (B)다. (A) Darin은 사본을 수령하고, (C) Fennel은 동행이 필요한 강사이며, (D) Farlon은 이메일에서 절차를 전달한다.",
             "crossRef": true
           },
           {
@@ -5552,7 +5552,7 @@
                 "연습용 항공기 옆에"
               ]
             },
-            "explain": "(A)의 근거는 “Leave the red binder in the classroom”이다. 오전 강의에 사용할 유인물이 들어 있다. (B) “남쪽 창구에”, (C) “공항 입구 옆에”, (D) “연습용 항공기 옆에”는 “교실”과 다른 위치다."
+            "explain": "‘Leave the red binder in the classroom’에서 빨간 바인더를 교실(A)에 남기라고 했다. (B) 남쪽 창구는 허가증 수령처, (C) 공항 입구는 바인더 보관처로 언급되지 않으며, (D) 연습 항공기 옆을 지나는 활동은 오후에 한다."
           }
         ]
       },
@@ -5634,7 +5634,7 @@
                 "32파운드"
               ]
             },
-            "explain": "(C)의 근거는 “Eight pounds”이다. 토요일 당일 취소했고 체크인했지만 밴에 타지 않았다. 규정상 차량비만 환불하며 F83 영수증의 차량비는 8파운드다. (A)는 “환불금 없음”, (B)는 “24파운드”, (D)는 “32파운드”를 고르면 앞에서 확인한 수량이나 요율이 반영되지 않는다.",
+            "explain": "F83 고객은 전날 정오를 넘겨 취소했지만 ‘have checked in at the hotel. I have not boarded the van’에 해당해 승차료 8파운드(C)를 돌려받는다. (A) 환불 불가는 탑승한 손님의 자진 취소, (B) 24파운드는 도보 요금, (D) 32파운드는 전액이다.",
             "crossRef": true
           },
           {
@@ -5656,7 +5656,7 @@
                 "24파운드"
               ]
             },
-            "explain": "(D)의 단서는 “If the hotel cancels after departure, the booking”, “Twenty-four pounds”이다. 규정에서 출발 후 호텔 취소는 이미 운행한 차량비가 아닌 걷기 요금만 돌려준다. F83 걷기 요금은 24파운드다. (A)는 “32파운드”, (B)는 “8파운드”, (C)는 “환불금 없음”이라는 조치를 취하면 앞에서 설명한 조건을 처리할 수 없다.",
+            "explain": "호텔이 출발 후 취소하면 ‘refunds the walk portion only’이며 F83의 도보 요금은 24파운드(D)다. (A) 전액에는 이미 제공한 차량 이동비가 포함되고, (B) 8파운드는 차량 요금이며, (C) 도보 부분까지 환불을 거부하는 규정은 아니다.",
             "crossRef": true
           },
           {
@@ -5678,7 +5678,7 @@
                 "물 한 병"
               ]
             },
-            "explain": "“walking map that I borrowed yesterday”를 창문 옆 담당자에게 돌려줬다. (A)의 “산책 지도”에 해당한다. (B) “인쇄한 기차표”, (C) “보증금 영수증”, (D) “물 한 병”은 “산책 지도”와 다른 내용이다."
+            "explain": "‘The front desk still has the walking map that I borrowed yesterday’ 뒤에 직원에게 두고 왔다고 했으므로 산책 지도(A)다. (B) 열차는 저녁 교통편이고, (C) 이메일로 받으려는 것은 갱신된 영수증이며, (D) 물병은 로비의 별도 판매 품목이다."
           },
           {
             "type": "where",
@@ -5699,7 +5699,7 @@
                 "호텔 밴 안에서"
               ]
             },
-            "explain": "“check the message from the waiting room”이라고 했다. 그날 저녁에는 열차로 여행한다. (B) “접수 창구에서”, (C) “산책로에서”, (D) “호텔 밴 안에서”는 “대합실”과 다른 위치다."
+            "explain": "‘will check the message from the waiting room’에 따라 대기실(A)에서 메시지를 확인한다. (B) 접수 창가에는 지도를 두고 왔고, (C) 산책에는 가지 않으며, (D) 호텔 밴에도 타지 않았다."
           },
           {
             "type": "detail",
@@ -5720,7 +5720,7 @@
                 "복귀 밴 승차권"
               ]
             },
-            "explain": "“Food and bottled drinks are sold separately”라고 하며 영수증에 포함되지 않는다. (C)의 “음식과 병 음료”에 해당한다. (A) “산책 지도 사본”, (B) “인쇄 예약 영수증”, (D) “복귀 밴 승차권”은 “음식과 병 음료”와 다른 내용이다."
+            "explain": "영수증에 ‘Food and bottled drinks are sold separately in the lobby’라고 나와 (C)다. (A) 인쇄 지도는 예약에 포함되며, (B) 인쇄 영수증은 안내 데스크에서 출력해 줄 수 있고, (D) 왕복 승차 요금도 예약에 포함됐다."
           }
         ]
       },
@@ -5802,7 +5802,7 @@
                 "아무 비밀봉 페인트"
               ]
             },
-            "explain": "(A)의 근거는 “Use type FB for an outdoor panel that stands in direct sun”이다. 이메일의 앞면은 야외이고 하루 직사광선을 5시간 받는다. 지침상 네 시간을 넘으면 FB를 쓴다. (B) “EL 종류”, (C) “DV 종류”, (D) “아무 비밀봉 페인트”는 “FB 종류”와 다른 내용이다.",
+            "explain": "실외에서 하루 ‘five hours … direct sunlight’를 받으므로 4시간을 넘는 실외용 FB(A)를 고른다. (B) EL과 (D) 밀봉되지 않은 페인트는 실내용이고, (C) DV는 직사광선이 기준을 넘지 않는 실외 판에 쓴다.",
             "crossRef": true
           },
           {
@@ -5824,7 +5824,7 @@
                 "한 시간"
               ]
             },
-            "explain": "(A)의 근거는 “Two hours”이다. 점검표에서 표지 옆에 살수기를 옮겼다. 지침상 살수기 근처에 설치하는 판은 건조실의 최소 시간이 두 시간이다. (B) “네 시간”, (C) “다섯 시간”, (D) “한 시간”은 “두 시간”과 다른 내용이다.",
+            "explain": "정원 스프링클러 근처에 쓰는 판은 ‘at least two hours’ 말리는데, 조사에서 스프링클러가 표지 옆으로 옮겨졌으므로 (A)다. (B) 네 시간과 (C) 다섯 시간은 햇빛 조건이고, (D) 한 시간은 스프링클러 근처가 아닐 때다.",
             "crossRef": true
           },
           {
@@ -5846,7 +5846,7 @@
                 "뚜껑 상단을 가로질러"
               ]
             },
-            "explain": "(C)의 근거는 “check the code near the base”이다. 지침은 위쪽에서 보면 라벨이 비슷하다. (A) “입구 안내판에”, (B) “보행자 다리 표지 뒷면에”, (D) “뚜껑 상단을 가로질러”는 “용기 하단 근처”와 다른 위치다."
+            "explain": "‘check the code near the base before opening a can’이라고 하므로 두 실외용 제품의 코드는 용기 바닥 가까이(C)에 있다. (A) 입구와 (B) 다리 표지판은 작업 장소 정보이고, (D) 위에서 보면 두 라벨은 비슷해 구별하기 어렵다."
           },
           {
             "type": "suggest",
@@ -5867,7 +5867,7 @@
                 "새 나사 세트"
               ]
             },
-            "explain": "(C)의 근거는 “Leave the paper template on the cutting table”이다. 다음 달 두 번째 판을 맞춰 본다. (A) “마른 페인트 통”, (B) “서랍 열쇠 고리”, (D) “새 나사 세트”는 지시한 “종이 본”과 다르다."
+            "explain": "이메일에서 ‘Leave the paper template on the cutting table for now’라고 했으므로 종이 본(C)을 둔다. (A) 페인트 통을 작업대에 두라는 말은 없고, (B) 열쇠는 도구 서랍을 열 때 쓰며, (D) 새 나사는 다음 달에 도착할 예정이다."
           },
           {
             "type": "detail",
@@ -5888,7 +5888,7 @@
                 "서랍 한 줄"
               ]
             },
-            "explain": "점검표의 “cleared the metal box”가 접근을 막던 물체를 치웠다는 말이다. (B)의 “금속 상자”에 해당한다. (A) “종이 본”, (C) “첫 살수기”, (D) “서랍 한 줄”은 “금속 상자”와 다른 내용이다."
+            "explain": "직원 조사에 ‘cleared the metal box that was blocking access to the shelter’라고 나오므로 금속 상자(B)를 이미 치웠다. (A) 종이 본은 재단대에 두고, (C) 스프링클러는 꽃밭으로 옮겼으며, (D) 서랍은 대문 근처에 있다."
           }
         ]
       },
@@ -5970,7 +5970,7 @@
                 "높은 보관장으로"
               ]
             },
-            "explain": "(A)의 단서는 “To the supervisor's office”, “The key packet will be handed to you while the office”이다. 점검 메모의 ED 봉투에는 기존 두 개에 네모 머리 열쇠가 더해졌다. 지침에서 네모난 열쇠가 포함된 봉투는 책임자 사무실로 가져간다. (B) “얕은 서랍으로”, (C) “저녁 수거함으로”, (D) “높은 보관장으로”는 “책임자 사무실로”와 다른 위치다.",
+            "explain": "ED에는 ‘a third key with a square head’가 추가됐고 규정상 네모 머리 열쇠가 있으면 전부 감독실(A)로 가져간다. (B) 얕은 서랍은 납작 열쇠 하나, (D) 큰 장은 납작한 것과 둥근 것 두 개, (C) 반납함은 야간 운행 기록용이다.",
             "crossRef": true
           },
           {
@@ -5992,7 +5992,7 @@
                 "본 차고지 강사에게"
               ]
             },
-            "explain": "(B)의 단서는 “records must be left with the guard at that annex”, “finish with a short loop past the airport annex”이다. 이메일에서 사무실 마감 후 공항 별관에서 끝난다고 한다. 지침에 따라 별관 운행의 늦은 기록은 그곳 경비에게 맡긴다. (A) “E27 장비 상자 안에”, (C) “주 사무실 수거함에”, (D) “본 차고지 강사에게”는 “공항 별관 경비”와 다른 위치다.",
+            "explain": "이메일에서 최종 도착지로 공항 별관을 지정했고 ‘late records must be left with the guard at that annex’라고 하므로 (B)다. (A) 장비함은 여분 열쇠로 열고, (C) 본부의 반납함은 본부로 복귀한 기록용이며, (D) 강사에게 건네는 절차는 없다.",
             "crossRef": true
           },
           {
@@ -6014,7 +6014,7 @@
                 "버스 사물함"
               ]
             },
-            "explain": "점검 메모의 “That key opens the equipment chest”에서 that key는 세 번째 열쇠다. (C)의 “장비 상자”에 해당한다. (A) “얕은 서랍”, (B) “연습용 문”, (D) “버스 사물함”은 “장비 상자”와 다른 내용이다."
+            "explain": "‘That key opens the equipment chest’의 ‘That key’가 검사원이 넣은 네모 머리 열쇠를 받으므로 (C)다. (A) 얕은 서랍은 열쇠 보관 장소, (B) 연습용 문은 기존 두 열쇠를 쓰며, (D) 코치 옆 보관함에는 별도 열쇠가 있다."
           },
           {
             "type": "suggest",
@@ -6035,7 +6035,7 @@
                 "공항 별관 위치"
               ]
             },
-            "explain": "“Leave the existing mileage alone”이라고 한다. 다음 주행은 다음 기사가 내일 적는다. (A) “새 강사 이름”, (C) “주 사무실 마감 시각”, (D) “공항 별관 위치”는 지시한 “이미 기록된 주행 거리”와 다르다."
+            "explain": "기록 지시가 ‘Leave the existing mileage alone’이므로 기존 주행 거리(B)를 그대로 둔다. (A) 강사 이름과 (C) 본부 마감 시각은 변경 금지로 지정된 항목이 아니고, (D) 공항 별관은 마지막 운행의 도착지다."
           },
           {
             "type": "detail",
@@ -6056,7 +6056,7 @@
                 "차량 열쇠"
               ]
             },
-            "explain": "(A)의 근거는 “completed inspection on a separate slip while you are still at the main yard”이다. “collect those slips ... put them into the instructor's binder”에서 slips는 완료한 검사 기록이다. (B) “여행자 영수증”, (C) “저녁 노선 표지”, (D) “차량 열쇠”는 “검사 기록 쪽지”와 다른 내용이다."
+            "explain": "‘collect those slips in the morning and put them into the instructor’s binder’에서 ‘those slips’는 바로 앞에서 요청한 검사 기록 전표(A)를 가리킨다. (B) 여행객 영수증과 (C) 노선 표지는 수거 대상이 아니며, (D) 열쇠는 감독실로 간다."
           }
         ]
       }
