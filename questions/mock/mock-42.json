@@ -19,14 +19,14 @@
         ],
         "answer": 0,
         "ko": {
+          "0": "여자가 스타일러스 끝을 태블릿에 대고 있다.",
+          "3": "여자가 액자에 넣은 그림을 벽에 걸고 있다.",
           "choices": [
-            "여자가 펜으로 디지털 태블릿에 그림을 그리고 있다.",
+            "여자가 스타일러스를 태블릿에 대고 있다.",
             "여자가 두 손으로 키보드를 두드리고 있다.",
             "여자가 컴퓨터에서 문서를 출력하고 있다.",
-            "여자가 벽에 걸 그림의 액자를 끼우고 있다."
-          ],
-          "0": "여자가 스타일러스 끝을 태블릿에 대고 있다.",
-          "3": "여자가 액자에 넣은 그림을 벽에 걸고 있다."
+            "여자가 벽에 액자를 걸고 있다."
+          ]
         },
         "trap": [
           "action",
@@ -51,13 +51,13 @@
         ],
         "answer": 0,
         "ko": {
+          "0": "여자 앞에 있는 공유기에 케이블이 꽂혀 있다.",
           "choices": [
-            "여자가 공유기에 케이블을 연결하고 있다.",
+            "여자 앞 공유기에 케이블이 꽂혀 있다.",
             "여자가 소파에서 텔레비전을 보고 있다.",
             "여자가 방의 창문을 열고 있다.",
             "여자가 스탠드 조명을 벽 콘센트에 꽂고 있다."
-          ],
-          "0": "여자 앞에 있는 공유기에 케이블이 꽂혀 있다."
+          ]
         },
         "trap": [
           "association",
@@ -82,13 +82,13 @@
         ],
         "answer": 1,
         "ko": {
+          "1": "직사각형 장치와 둥근 장치가 각각 다른 받침대에 놓여 있다.",
           "choices": [
             "두 사람이 고장 난 카메라 렌즈를 고치고 있다.",
-            "휴대전화와 조명이 각각의 받침대에 달려 있다.",
+            "직사각형 장치와 원형 장치가 서로 다른 받침대에 놓여 있다.",
             "두 사람이 큰 화면으로 영상을 보고 있다.",
             "한 사람이 다른 사람의 사진을 찍고 있다."
-          ],
-          "1": "직사각형 장치와 둥근 장치가 각각 다른 받침대에 놓여 있다."
+          ]
         },
         "trap": [
           "association",
@@ -113,13 +113,13 @@
         ],
         "answer": 3,
         "ko": {
+          "3": "두 사람이 받침대 위 화면의 양옆에 서 있다.",
           "choices": [
             "손님 몇 명이 텔레비전 두 대를 비교하고 있다.",
             "두 사람이 소파를 통로로 나르고 있다.",
             "작업대에서 텔레비전이 수리되고 있다.",
-            "두 사람이 받침대 위 텔레비전 양쪽을 잡고 있다."
-          ],
-          "3": "두 사람이 받침대 위 화면의 양옆에 서 있다."
+            "두 사람이 받침대에 놓인 화면 양옆에 서 있다."
+          ]
         },
         "trap": [
           "absent",
@@ -144,13 +144,13 @@
         ],
         "answer": 2,
         "ko": {
+          "2": "납작한 기기 여러 대가 바퀴 달린 카트에 세로로 꽂혀 있다.",
           "choices": [
             "카트의 모든 칸이 가득 차 있다.",
             "카트 한 대가 복도로 밀려가고 있다.",
-            "태블릿 여러 대가 바퀴 달린 카트에 세로로 꽂혀 있다.",
+            "납작한 기기 여러 대가 바퀴 달린 카트에 세워져 있다.",
             "카트가 접힌 채 구석에 보관되어 있다."
-          ],
-          "2": "납작한 기기 여러 대가 바퀴 달린 카트에 세로로 꽂혀 있다."
+          ]
         },
         "trap": [
           "position",
@@ -175,13 +175,13 @@
         ],
         "answer": 3,
         "ko": {
+          "3": "카운터 위 받침대에 화면이 고정되어 있다.",
           "choices": [
             "요리사가 주방에서 음식을 준비하고 있다.",
             "카운터에서 메뉴가 인쇄되고 있다.",
             "영수증 롤이 바닥에 놓여 있다.",
-            "태블릿이 카운터의 받침대에 끼워져 있다."
-          ],
-          "3": "카운터 위 받침대에 화면이 고정되어 있다."
+            "카운터 위의 받침대에 화면이 고정되어 있다."
+          ]
         },
         "trap": [
           "absent",
@@ -203,7 +203,7 @@
         ],
         "answer": 2,
         "ko": {
-          "q": "이번 주말 사무실 라우터 교체는 누가 하나요?",
+          "q": "이번 주말에 사무실 라우터를 업그레이드하는 사람은 누구인가요?",
           "choices": [
             "2층에서요.",
             "네, 토요일 괜찮아요.",
@@ -214,7 +214,7 @@
           "wh-mismatch",
           "yes-no-to-wh"
         ],
-        "explain": "“A contractor from Gridline”이 주말에 라우터를 교체할 담당자를 알려 주므로 (C)다. (A)의 2층은 작업 장소다. (B)는 Yes로 토요일이 괜찮다고 확인할 뿐 누가 교체하는지 밝히지 않는다. contractor는 계약을 맺고 일을 맡는 외부 인력이다.",
+        "explain": "“A contractor from Gridline”이 주말에 라우터를 업그레이드할 담당자를 알려 주므로 (C)다. (A)의 2층은 작업 장소다. (B)는 Yes로 토요일이 괜찮다고 확인할 뿐 누가 작업하는지 밝히지 않는다. contractor는 계약을 맺고 일을 맡는 외부 인력이다.",
         "test": 42,
         "id": "m-p2-42-01",
         "choiceOrder": [
@@ -806,7 +806,7 @@
           "q": "이번 주에 야간 전화를 받아 주실 수 있나요?",
           "choices": [
             "저는 이미 다른 근무 두 개를 대신하고 있어요.",
-            "전화는 연결됐어요.",
+            "전화는 다른 곳으로 돌려졌어요.",
             "야간 근무는 6시에 끝나요."
           ]
         },
@@ -1211,7 +1211,7 @@
           }
         ],
         "scriptKo": [
-          "스피커 샘플용 새 상자가 도착했는데, 접착 날개가 폭이 8밀리미터밖에 안 돼요.",
+          "스피커 샘플용 새 상자가 도착했는데, 접착 날개의 폭이 8밀리미터밖에 안 돼요.",
           "저희 기계는 접합부를 고정하려면 최소 12밀리미터가 필요해요. 인쇄소가 도면대로 만든 건가요?",
           "인쇄소는 날개 폭이 8밀리미터인 원래 칼선을 따랐어요. 넓힌 도면은 아직 보내지 않았어요.",
           "지금 바꾸면 상자에 더 큰 원단이 필요해서 개당 원가가 올라가요.",
@@ -1262,7 +1262,7 @@
                 "뚜껑이 닫히지 않는다."
               ]
             },
-            "explain": "접합부를 붙이려면 “at least twelve millimeters”가 필요한데 상자의 접착 날개는 8mm여서 (A)다. (B) 인쇄 배치는 원래 도면을 따랐으며, (C) 골판지 두께가 문제는 아니다. (D) 조립할 때 접착할 폭이 부족한 것이지 뚜껑이 닫히지 않는 게 아니다. glue flap은 상자를 접어 붙일 때 겹치는 날개다."
+            "explain": "접합부를 붙이려면 “at least twelve millimeters”가 필요한데 상자의 접착 날개는 8mm여서 (A)다. (B) 인쇄소가 따랐다고 확인된 것은 접착 날개 폭이고, 인쇄 위치가 치우쳤다는 말은 없다. (C) 골판지 두께가 문제는 아니다. (D) 조립할 때 접착할 폭이 부족한 것이지 뚜껑이 닫히지 않는 게 아니다. glue flap은 상자를 접어 붙일 때 겹치는 날개다."
           },
           {
             "type": "reason",
@@ -1419,7 +1419,7 @@
           },
           {
             "s": "M2",
-            "t": "The partner's limit is two hundred calls a minute, and the update alone takes a hundred eighty."
+            "t": "The update and the partner's bookings share a limit of two hundred calls a minute. The update alone takes a hundred eighty."
           },
           {
             "s": "W",
@@ -1445,7 +1445,7 @@
         "scriptKo": [
           "카이 씨, 예약 파트너사에서 매일 오후 3시쯤 예약 요청이 실패한다고 해요.",
           "그때 우리 시스템이 일일 가격 업데이트를 돌려요. 허용된 요청을 대부분 그때 써 버리죠.",
-          "파트너사 한도가 분당 200건인데, 업데이트만 180건을 차지해요.",
+          "가격 업데이트와 파트너 예약은 분당 200건의 호출 한도를 함께 써요. 업데이트만으로 180건을 사용해요.",
           "업데이트를 그쪽 사무실이 닫힌 저녁으로 옮길 수 있을까요?",
           "그럴 수는 있지만, 그러면 자정까지 우리 보고서에 전날 가격이 표시돼요.",
           "파트너사에 한도가 더 높은 별도 키를 줄 수 있을까요?",
@@ -1610,7 +1610,7 @@
                 "재생기가 오래됐다."
               ]
             },
-            "explain": "“timed it to an earlier edit that had a longer opening recap”이라 이전 편집본에 표시 시각을 맞춰 (B)다. (A) 음성 파일은 손상되지 않았고, (C) 누락된 대사가 아니라 시각 차이가 문제다. (D) 재생기 버전이 아니라 어떤 영상 편집본을 썼는지 설명한다. final cut은 공개할 영상의 최종 편집본이다."
+            "explain": "“timed it to an earlier edit that had a longer opening recap”이라 이전 편집본에 표시 시각을 맞춰 (B)다. (A) 확인된 원인은 기준이 된 편집본이며 오디오 파일이 손상됐다는 말은 없다. (C) 누락된 대사가 아니라 시각 차이가 문제다. (D) 재생기 버전이 아니라 어떤 영상 편집본을 썼는지 설명한다. final cut은 공개할 영상의 최종 편집본이다."
           },
           {
             "type": "next",
@@ -2246,7 +2246,7 @@
                 "비즈니스"
               ]
             },
-            "explain": "“five terabytes and twenty-five users”인 표의 Business가 파일 약 4TB와 20명, 월 $150 이하 조건을 만족하는 (D)다. (A)는 100GB에 세 명이고 백업도 없다. (B)는 1TB에 열 명, (C)는 용량이 충분해도 월 $200이다. automatic backup은 사용자가 매번 실행하지 않아도 파일을 자동 보관하는 기능이다."
+            "explain": "“five terabytes and room for twenty-five users”인 표의 Business가 파일 약 4TB와 20명, 월 $150 이하 조건을 만족하는 (D)다. (A)는 100GB에 세 명이고 백업도 없다. (B)는 1TB에 열 명, (C)는 용량이 충분해도 월 $200이다. automatic backup은 사용자가 매번 실행하지 않아도 파일을 자동 보관하는 기능이다."
           }
         ]
       },
@@ -2484,24 +2484,24 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What kind of paper does the report need?",
+            "q": "What is one requirement for printing the annual report?",
             "choices": [
-              "Recycled paper",
-              "A lower price",
-              "A local printer",
-              "Extra copies"
+              "Use recycled paper.",
+              "Choose the lowest quote.",
+              "Use a local printer.",
+              "Print extra copies."
             ],
             "answer": 0,
             "ko": {
-              "q": "보고서에는 어떤 종이가 필요한가?",
+              "q": "연례 보고서를 인쇄할 때 충족해야 할 요건은 무엇인가?",
               "choices": [
-                "재생지",
-                "더 낮은 가격",
-                "현지 인쇄소",
-                "추가 부수"
+                "재생지를 쓴다.",
+                "가장 저렴한 견적을 고른다.",
+                "지역 인쇄소를 이용한다.",
+                "여분을 인쇄한다."
               ]
             },
-            "explain": "한 인쇄소가 “deliver in two days on recycled stock”이라 요구 사항을 충족하므로 (A) 재생지가 맞다. (B) 낮은 가격보다 $1,300 예산 안인지 확인한다. (C) 가까운 업체만 허용한다는 말은 없고, (D) 부수를 늘리라는 것도 아니다. stock은 인쇄 문맥에서 사용할 종이를 가리킨다."
+            "explain": "“The annual report needs recycled paper”에 따라 (A) 재생지를 써야 한다. (B) 가장 싼 견적은 일반지를 쓰고 일주일이 걸려 두 요건을 충족하지 못한다. (C) 근처 업체만 써야 한다는 조건은 없다. (D) 추가 부수 대신 승인 후 나흘이라는 납기를 제시한다. recycled stock은 인쇄에 쓰는 재생지다."
           },
           {
             "type": "graphic",
@@ -2587,8 +2587,8 @@
         "scriptKo": [
           "안녕하세요, 베리스트룀 씨. 파이버론 네트웍스의 누르 하다드입니다.",
           "디자인 스튜디오에서 신청하신 고속 회선은 화요일 오전 8시에서 11시 사이에 설치할 수 있어요.",
-          "방문은 보통 90분쯤 걸리고, 기사가 지하에 있는 계량기함에 들어가야 해요.",
-          "기사가 도착하기 전에 그 문이 열려 있는지 확인해 주세요.",
+          "작업은 보통 90분쯤 걸리고, 기사가 지하의 계량기함을 열어 볼 수 있어야 해요.",
+          "기사가 도착하기 전에 계량기함 문이 잠겨 있지 않은지 확인해 주세요.",
           "방문 중에도 현재 회선은 계속 살아 있어서, 새 서비스를 시험할 때까지 팀이 작업을 이어 갈 수 있어요.",
           "월 요금은 추가 라우터 두 대를 포함해 안내드린 그대로예요.",
           "오늘 답장으로 시간이 괜찮은지 알려 주시거나, 이번 주 다른 오전을 제안해 주세요."
@@ -3335,7 +3335,7 @@
           "안녕하세요, 베르마 씨. 메트릭스 미디어 이벤트팀의 시에나 나카무라입니다.",
           "22일로 예약하신 제품 출시 행사 건으로 연락드려요.",
           "고르신 홀이 그 주에 배선 공사를 해서, 옆 스튜디오로 옮기면 어떨까 합니다.",
-          "손님 수는 같고 조명은 더 좋지만, 무대가 더 좁아요.",
+          "수용 인원은 같고 조명은 더 좋지만, 무대는 더 작아요.",
           "발표자 두 분이 아주 큰 화면과 함께 무대에 선다고 하셨으니, 새 방이 괜찮을 거라고 단정하고 싶지 않아요.",
           "방금 보내 드린 평면도를 보시고 목요일까지 알려 주시겠어요?",
           "무대가 너무 좁으면 원래 홀의 다른 날짜를 찾아 드릴게요."
@@ -3379,7 +3379,7 @@
                 "주차 공간이 없다.",
                 "비용이 너무 비싸다.",
                 "조명이 나쁘다.",
-                "무대가 더 좁다."
+                "무대가 더 작다."
               ]
             },
             "explain": "“two presenters will stand on the stage with a very large screen”을 감당할 공간인지 걱정해 (D)다. (A) 주차 공간이나 (B) 비용은 걱정으로 제시하지 않고, (C) 조명은 새 공간이 더 좋다. hold는 여기서 공간이 사람을 수용할 수 있다라는 뜻이다."
@@ -3763,7 +3763,7 @@
         ],
         "answer": 2,
         "ko": "월간 보고서는 매달 첫 번째 월요일에 분석 팀이 작성한다.",
-        "explain": "“by the analytics team”은 작성하는 사람이고 매달 반복되는 일이므로 보고서가 주어인 (C) is prepared가 맞다. (A) prepares는 주어가 보고서를 작성한다는 능동이고, (B) has 뒤에는 완료를 나타내는 prepared가 필요하다. (D) preparing에는 서술어를 완성할 조동사가 없다. prepare a report는 보고서를 작성하다라는 뜻이다."
+        "explain": "“by the analytics team”은 작성 주체를 밝히고 월간 보고서는 작성되는 대상이므로 현재 수동태 (C) is prepared가 맞다. (A) prepares를 쓰면 보고서가 작성하는 주체가 된다. (B) has prepare는 has 뒤에 과거분사가 빠졌고, has prepared로 고쳐도 능동이다. (D) preparing만으로는 주절의 서술어가 완성되지 않는다. prepare a report는 ‘보고서를 작성하다’다."
       },
       {
         "id": "m-p5-42-05",
@@ -4215,10 +4215,10 @@
             ],
             "ko": {
               "choices": [
-                "발표하다",
-                "조정하다",
-                "승인하다",
-                "마련하다"
+                "발표해",
+                "조정해",
+                "승인해",
+                "마련해"
               ]
             },
             "explain": "온도가 “kept slightly higher than usual”이어서 평소의 온도 경보 기준을 미리 조절하는 (B) adjust가 맞다. (A) announce는 기준을 공개하고, (C) approve는 이미 정한 기준을 승인하는 말이다. (D) arrange는 필요한 일이나 물건을 준비하는 데 쓴다. alert threshold는 경보가 켜지는 경계값이다.",
@@ -4345,9 +4345,9 @@
             ],
             "ko": {
               "choices": [
-                "헬프 데스크는 지난달 1,240건의 보고를 받았다.",
-                "개발자는 모든 보고에 한 시간 안에 답해야 한다.",
-                "겉모습만의 오류는 보통 시험 과정에서 발견된다.",
+                "헬프 데스크는 지난달 1,240건의 보고를 받았습니다.",
+                "개발자는 모든 보고에 한 시간 안에 답해야 합니다.",
+                "겉모습에만 영향을 주는 오류는 보통 시험 과정에서 발견됩니다.",
                 "따라서 로그인하지 못하는 고객 한 명이 올린 신고가, 화면 표시 오류를 겪는 고객 백 명의 신고보다 높은 심각도로 분류될 수 있습니다."
               ]
             },
@@ -4378,20 +4378,20 @@
           {
             "type": "pos",
             "choices": [
-              "released",
+              "has released",
               "releasing",
               "release",
               "releases"
             ],
             "ko": {
               "choices": [
-                "출시된",
+                "출시했다",
                 "출시하는",
                 "출시",
                 "출시들"
               ]
             },
-            "explain": "“which are updated with every build”로 빌드마다 새로 설명을 담는 배포 안내이므로 (C) release다. (A) released notes는 이미 공개된 문서라는 뜻이고, (B) releasing은 공개하는 동작을 나타낸다. (D) releases처럼 복수로는 이 문서의 종류를 나타내지 않는다. release notes는 새 버전에 담긴 변화나 처리 기준을 알리는 문서다.",
+            "explain": "“notes, which are updated with every build”는 새 빌드의 배포 문서를 가리킨다. 문서 종류를 나타내는 명사 (C) release를 notes 앞에 쓴다. (A) has released는 주어가 필요한 현재완료 동사구다. (B) releasing은 내보내는 동작이나 진행 상태를 나타내며 배포 문서의 이름을 이루지 않는다. (D) releases는 여러 출시를 나타내는 복수 명사지만 문서 종류를 뜻하는 고정 표현에는 단수형을 쓴다. release notes는 ‘배포 안내 문서’다.",
             "blank": 4,
             "answer": 2
           }
@@ -4539,10 +4539,10 @@
             ],
             "ko": {
               "choices": [
-                "알아차리다",
-                "지명하다",
-                "협상하다",
-                "알리다"
+                "알아차려",
+                "지명해",
+                "협상해",
+                "알려"
               ]
             },
             "explain": "“of any restrictions on access to the clinics”와 연결해 출입 제약을 회사에 알리라는 (D) notify가 맞다. (A) notice는 제약을 스스로 알아차리는 뜻이고, (B) nominate는 사람을 추천하는 데 쓴다. (C) negotiate는 양측이 조건을 협의하는 동사다. notify someone of는 사람에게 특정 사실을 공식적으로 알리다라는 표현이다.",
@@ -4599,9 +4599,9 @@
             ],
             "ko": {
               "choices": [
-                "청구서는 매달 첫 영업일에 발행된다.",
+                "청구서는 매달 첫 영업일에 발행됩니다.",
                 "7월 7일에 최종 목록을 확인하기 위해 귀사 사무 관리자에게 전화하겠습니다.",
-                "새 단말기는 책상용과 무선 사용을 모두 지원한다.",
+                "새 단말기는 책상용과 무선 사용을 모두 지원합니다.",
                 "새 수화기는 두 가지 색상으로 출시됩니다."
               ]
             },
@@ -4689,7 +4689,7 @@
                 "쿼리 베이 현장의 허가"
               ]
             },
-            "explain": "도보르자크는 “I need a clean unit, or thirty minutes to erase this one”이라고 해 이전 설정이 없는 장치가 필요한 (A)다. (B) 현장 시간이 더 길어지길 기다리지 않고 깨끗한 장치를 받는다. (C) 관리자 암호는 이미 초기화했다. (D) 이전 고객의 허가를 받아야 한다는 말은 없다. configuration은 장비에 저장된 구성 설정이다."
+            "explain": "드보르작 씨는 “I need a clean unit, or thirty minutes to erase this one”이라고 해 이전 설정이 없는 장치가 필요한 (A)다. (B) 현장 시간이 더 길어지길 기다리지 않고 깨끗한 장치를 받는다. (C) 관리자 암호는 이미 초기화했다. (D) 이전 고객의 허가를 받아야 한다는 말은 없다. configuration은 장비에 저장된 구성 설정이다."
           },
           {
             "type": "intention",
@@ -4933,7 +4933,7 @@
             "q": "What happens to a test key that is unused for 14 days?",
             "choices": [
               "It is upgraded to a production key.",
-              "It stops returning sandbox data.",
+              "It keeps working until the thirtieth day.",
               "It is removed before its normal expiry.",
               "It is transferred to the account owner."
             ],
@@ -4942,12 +4942,12 @@
               "q": "14일 동안 사용하지 않은 시험 키는 어떻게 되는가?",
               "choices": [
                 "운영 키로 승격된다.",
-                "샌드박스 데이터를 반환하지 않는다.",
+                "30일째까지 계속 작동한다.",
                 "정상 만료일보다 먼저 삭제된다.",
                 "계정 소유자에게 이전된다."
               ]
             },
-            "explain": "“Keys that have not been used for 14 days are removed earlier”라 30일 정상 만료 시점보다 먼저 삭제하는 (C)다. (A) 운영 키는 별도로 관리하고, (B) 서버 응답에 대한 설명은 요청 한도와 지연에 관한 내용이다. (D) 계정 소유자는 제거 전 안내를 받을 뿐 키를 넘겨받지 않는다. expire는 정해진 유효 기간이 끝나다라는 뜻이다."
+            "explain": "“Keys that have not been used for 14 days are removed earlier”에 따라 일반 만료일인 30일 전에 삭제되므로 (C)다. (A) 운영 키는 별도로 관리한다. (B) 14일간 쓰지 않은 시험 키는 30일까지 작동하지 않는다. (D) 계정 소유자는 삭제 전 공지를 받을 뿐 키를 넘겨받지 않는다. expire는 ‘유효 기간이 끝나다’다."
           }
         ]
       },
@@ -5087,7 +5087,7 @@
             "body": [
               "파이버론 네트웍스가 쿼리 베이의 가로 캐비닛에 소형 무선 장치를 설치하기 시작했습니다. 캐비닛에는 이미 광케이블 연결과 전원 공급 장치가 있어서, 회사는 새 탑을 세우거나 새 허가를 기다리지 않고도 용량을 늘릴 수 있습니다. 각 장치는 고층 건물이 대형 기지국의 신호를 막는 밀집 거리에서 약 두 블록을 커버합니다.",
               "5월 공청회에서 주민들이 소음과 열에 대한 우려를 제기했습니다. 파이버론은 팬을 도로 쪽 면에 배치하고 설치 후 소음 수준을 측정하겠다고 약속하며 대응했습니다. 현재 12대가 가동 중이며, 회사는 시험 지역의 다운로드 속도가 피크 시간대에 더 빨라졌다고 말합니다.",
-              "다른 통신사들도 결과를 지켜보고 있습니다. 한 도시 계획 담당자는 장비가 보도를 막지 않는다면 기존 가로 시설을 재사용하는 것이 새 기지국보다 승인이 쉽다고 말했습니다. 회사는 내년에 캐비닛을 몇 대 설치할지 밝히지 않았습니다."
+              "다른 통신사들도 결과를 지켜보고 있습니다. 한 도시 계획 담당자는 장비가 보도를 막지 않는다면 기존 가로 시설을 재사용하는 것이 새 기지국보다 승인이 쉽다고 말했습니다. 회사는 내년에 기존 함체 몇 대에 무선 장치를 장착할지 밝히지 않았습니다."
             ]
           }
         ],
@@ -5111,7 +5111,7 @@
                 "도시 계획 사무소가 소유하고 있기 때문에"
               ]
             },
-            "explain": "“The cabinets already hold fiber connections and have a power supply”여서 별도 철탑 없이 신호를 중계할 수 있는 (A)다. (B) 높은 건물은 기존 큰 탑의 신호를 가로막고, (C) 함체는 새 무선 장비용으로 만든 게 아니라 기존 통신 설비다. (D) 도시 계획 담당자는 시설 소유자가 아니다. power supply는 장치에 전기를 공급하는 전원이다."
+            "explain": "“The cabinets already hold fiber connections and have a power supply”여서 별도 철탑 없이 신호를 중계할 수 있는 (A)다. (B) 높은 건물은 기존 큰 탑의 신호를 가로막고, (C) 함체는 새 무선 장비용으로 만든 게 아니라 기존 통신 설비다. (D) 도시 계획 담당자는 승인 절차를 설명할 뿐, 사무소가 함체를 소유한다고 하지 않았다. power supply는 장치에 전기를 공급하는 전원이다."
           },
           {
             "type": "detail",
@@ -5136,7 +5136,7 @@
           },
           {
             "type": "inference",
-            "q": "Why does the planning official prefer reusing street furniture?",
+            "q": "According to the planning official, what is one advantage of reusing street furniture?",
             "choices": [
               "It costs less than building a tower.",
               "It improves the appearance of the street.",
@@ -5145,7 +5145,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "계획 담당자가 가로 시설 재사용을 선호하는 이유는 무엇인가?",
+              "q": "도시 계획 담당자에 따르면 기존 가로 시설을 다시 쓰는 것의 장점은 무엇인가?",
               "choices": [
                 "탑을 세우는 것보다 비용이 적게 들기 때문에",
                 "거리 경관이 좋아지기 때문에",
@@ -5208,7 +5208,7 @@
               ]
             ],
             "body": [
-              "Severity reflects the effect on customers, not the effort required to repair a defect. High-severity defects block a release unless a workaround is documented and approved by the product lead. Low-severity items may ship with the next scheduled update.",
+              "Severity reflects the effect on customers, not the effort required to repair a defect. High-severity defects block a release unless a workaround is documented and approved by the product lead. Fixes for low-severity items may wait until the next scheduled update.",
               "Owners update the status before the Thursday meeting. A defect marked \"Fix in review\" has a proposed change waiting for a second developer; \"Investigating\" means the cause has not yet been confirmed. A defect that appears only in a test environment is usually recorded as medium, because no customer is affected yet. The list is reviewed again on Monday for items that changed severity over the weekend."
             ]
           }
@@ -5258,7 +5258,7 @@
               ]
             ],
             "body": [
-              "심각도는 결함을 고치는 데 드는 노력이 아니라 고객에게 미치는 영향을 반영합니다. 심각도가 높은 결함은 우회 방법이 문서화되어 제품 책임자의 승인을 받지 않는 한 릴리스가 중단됩니다. 심각도가 낮은 항목은 다음 정기 업데이트에 포함해 배포할 수 있습니다.",
+              "심각도는 결함을 고치는 데 드는 노력이 아니라 고객에게 미치는 영향을 반영합니다. 심각도가 높은 결함은 우회 방법이 문서화되어 제품 책임자의 승인을 받지 않는 한 릴리스가 중단됩니다. 심각도가 낮은 항목은 다음 정기 업데이트 때 수정해도 됩니다.",
               "담당자는 목요일 회의 전에 상태를 갱신합니다. \"수정 검토 중\"은 제안된 변경이 다른 개발자의 검토를 기다리고 있음을, \"원인 조사 중\"은 원인이 아직 확인되지 않았음을 뜻합니다. 시험 환경에서만 나타나는 결함은 아직 고객에게 영향이 없으므로 보통 심각도로 기록하는 것이 일반적입니다. 목록은 주말 사이 심각도가 바뀐 항목을 위해 월요일에 다시 검토합니다."
             ]
           }
@@ -5290,7 +5290,7 @@
             "q": "What may happen to a low-severity defect?",
             "choices": [
               "It must be fixed before the next release.",
-              "It may be included in the next scheduled update.",
+              "Its fix may wait until the next scheduled update.",
               "It is assigned to the product lead.",
               "It is removed from the weekly list."
             ],
@@ -5299,12 +5299,12 @@
               "q": "심각도가 낮은 결함은 어떻게 될 수 있는가?",
               "choices": [
                 "다음 릴리스 전에 반드시 고쳐야 한다.",
-                "다음 정기 업데이트에 포함될 수 있다.",
+                "다음 정기 업데이트 때 수정해도 된다.",
                 "제품 책임자에게 배정된다.",
                 "주간 목록에서 제거된다."
               ]
             },
-            "explain": "“Low-severity items may ship with the next scheduled update”라 나중 업데이트에서 처리 가능한 (B)다. (A) 기본적으로 출시를 막는 것은 심각도가 높은 건이다. (C) 제품 책임자는 우회 방법을 승인하고, (D) 심각도가 낮아도 목록에 기록된다. ship은 이 문맥에서 소프트웨어를 배포하다라는 뜻이다."
+            "explain": "“Fixes for low-severity items may wait until the next scheduled update”에 따라 (B)처럼 다음 정기 업데이트까지 수정을 미룰 수 있다. (A) 이번 출시를 막을 수 있는 조건은 높은 심각도에 적용된다. (C) 제품 책임자는 높은 심각도 결함의 우회 방법을 승인하는 역할이다. (D) 낮은 심각도의 결함도 표에 남아 있다. scheduled update는 ‘예정된 업데이트’다."
           },
           {
             "type": "inference",
@@ -5487,24 +5487,24 @@
           },
           {
             "type": "intention",
-            "q": "At 11:08 A.M., what does Ms. Kowalski most likely mean when she writes, \"We can run the same photo without the badge\"?",
+            "q": "At 11:13 A.M., why does Ms. Kowalski suggest putting the panel's name beside the award line?",
             "choices": [
-              "The campaign should use a completely different photograph.",
-              "Removing the award mark would address the platform's objection while the award is still explained elsewhere.",
-              "The award should not be mentioned anywhere in the campaign.",
-              "The platform has agreed to accept the image with a smaller badge."
+              "To ask the panel to review the photograph again.",
+              "To make it clear who gave the award.",
+              "To invite customers to vote in the competition.",
+              "To show when the campaign will start."
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 11시 8분에 코왈스키 씨가 “We can run the same photo without the badge”라고 쓴 의도는 무엇인가?",
+              "q": "오전 11시 13분에 코왈스키 씨가 수상 문구 옆에 심사위원단 이름을 넣자고 하는 이유는 무엇인가?",
               "choices": [
-                "캠페인에 완전히 다른 사진을 써야 한다는 뜻이다.",
-                "수상 표시를 빼면 플랫폼의 이의를 해소하면서 수상 사실은 다른 곳에서 설명할 수 있다는 뜻이다.",
-                "수상 사실을 캠페인 어디에도 언급하지 말아야 한다는 뜻이다.",
-                "플랫폼이 배지를 작게 줄이면 이미지를 받아들이기로 했다는 뜻이다."
+                "심사위원단에 사진을 다시 검토해 달라고 하려고.",
+                "어느 단체가 상을 줬는지 분명히 하려고.",
+                "고객에게 공모전 투표 참여를 권하려고.",
+                "캠페인이 언제 시작하는지 보여 주려고."
               ]
             },
-            "explain": "“add the award line to the landing page instead”까지 제안하므로 심사에서 문제 삼은 표식을 빼고 상은 별도로 설명하는 (B)다. (A) 다른 사진으로 교체할 계획은 없고, (C) 수상 사실을 전부 숨기지 않는다. (D) 더 작은 표식을 승인받은 상태도 아니다. run an ad는 광고를 게재하다라는 뜻이다."
+            "explain": "“put the panel's name beside the award line so the source is obvious”이므로 수여 주체를 분명히 하는 (B)다. (A) 수정 사진을 다시 봐 달라는 요청은 광고 플랫폼에 한다. (C) 고객 투표를 여는 내용은 없다. (D) 시작일은 월요일로 별도로 알린다. source는 여기서 상을 수여한 주체나 출처다."
           }
         ]
       },
@@ -5534,7 +5534,7 @@
               "미디어 비즈니스 리포트"
             ],
             "body": [
-              "리버몬트 레저는 6개월간의 계량형 유료 장벽 시험을 마쳤습니다. 예전 방식에서는 독자가 첫 기사에서 구독 안내를 받았습니다. 시험에서는 한 달에 세 기사를 읽은 뒤에야 안내가 나타났습니다. 이 변경은 가벼운 방문객에게 신문이 돈을 낼 가치가 있는지 판단할 시간을 더 주려는 것이었습니다. [1]",
+              "리버몬트 레저는 한 달에 무료로 읽을 수 있는 기사 수를 제한하는 유료 구독 방식을 6개월간 시험했습니다. 예전 방식에서는 독자가 첫 기사에서 구독 안내를 받았습니다. 시험에서는 한 달에 세 기사를 읽은 뒤에야 안내가 나타났습니다. 가끔 방문하는 독자도 구독할 가치가 있는지 판단할 시간을 더 주려는 조치였습니다. [1]",
               "결과는 편집국을 놀라게 했습니다. 전체 구독은 9퍼센트 늘었고, 사이트를 곧바로 떠나는 독자는 3분의 1 줄었습니다. [2] 증가분은 주로 검색 결과를 통해 들어와 일주일 안에 다시 방문한 독자에게서 나왔습니다. [3] 편집장은 구독을 요구받기 전에 이미 보도의 가치를 확인한 독자 덕분이라고 설명했습니다.",
               "모든 섹션이 같은 성과를 낸 것은 아닙니다. 스포츠 독자는 세 기사를 읽고도 구독하는 경우가 드물었고, 비즈니스와 지방 정부 보도가 새로운 유료 독자의 대부분을 만들어 냈습니다. [4] 레저는 해당 섹션에는 세 기사 제한을 유지하고 스포츠는 예전 안내 방식으로 되돌릴 예정입니다. 편집국은 추가 변경을 하기 전에 다음 분기 후 결과를 다시 검토할 것입니다. 신문사 소유주는 이미 가을에 두 번째 시험을 승인했습니다. 이 시험은 평일 독자만 대상으로 했기 때문에 주말 행동은 아직 알 수 없습니다."
             ]
@@ -5552,7 +5552,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "예전 유료 장벽 방식에서는 어떤 일이 있었는가?",
+              "q": "이전 구독 방식에서는 어떤 일이 있었는가?",
               "choices": [
                 "독자가 첫 기사에서 구독 안내를 보았다.",
                 "독자가 기사 다섯 개를 무료로 읽을 수 있었다.",
@@ -5907,7 +5907,7 @@
                 "스튜디오에 구성원 추가"
               ]
             },
-            "explain": "“a trash retention period of at least 45 days”와 8TB 이상, 12명이 필요하므로 90일에 40명과 30TB를 제공하는 (A)다. (B)는 2TB라 자료가 넘치고, (C)는 휴지통이 30일뿐이다. (D) 인원을 늘려도 보존 기간은 바뀌지 않는다. retention period는 삭제 파일 등을 남겨 두는 기간이다.",
+            "explain": "“a trash retention period of at least 45 days”와 8TB 이상, 12명이 필요하므로 90일에 40명과 30TB를 제공하는 (A)다. (B) Starter는 용량과 인원을 추가할 수 있어도 휴지통 보존 기간이 7일뿐이다. (C)는 휴지통이 30일뿐이다. (D) 인원을 늘려도 보존 기간은 바뀌지 않는다. retention period는 삭제 파일 등을 남겨 두는 기간이다.",
             "crossRef": true
           },
           {
@@ -6192,7 +6192,7 @@
                 "접근성 전문가 두 명을 교육하기 위해"
               ]
             },
-            "explain": "의뢰서는 “the team wants to see where they hesitate during a transfer”라고 해 60세 이상 이용자가 이체 중 어려워하는 지점을 찾는 (B)다. (A) 광고가 아니라 앱의 이체 화면을 본다. (C) 경쟁사 앱과 비교하지 않고, (D) 접근성 전문가 두 명은 참관한다. hesitate는 진행 여부를 바로 결정하지 못해 잠시 머뭇거리다라는 뜻이다."
+            "explain": "의뢰서는 “the team wants to see where they hesitate during a transfer”라고 해 60세가 넘는 이용자가 이체 중 어려워하는 지점을 찾는 (B)다. (A) 광고가 아니라 앱의 이체 화면을 본다. (C) 경쟁사 앱과 비교하지 않고, (D) 접근성 전문가 두 명은 참관한다. hesitate는 진행 여부를 바로 결정하지 못해 잠시 머뭇거리다라는 뜻이다."
           }
         ]
       },
@@ -6400,7 +6400,7 @@
             "q": "Why will each housing be produced in two sections?",
             "choices": [
               "The chosen material cannot be printed in one piece.",
-              "Its height is greater than the machine's build space.",
+              "Its longest dimension exceeds the machine's maximum print dimension.",
               "The customer ordered two slightly different versions.",
               "The express service uses a smaller machine."
             ],
@@ -6409,7 +6409,7 @@
               "q": "하우징을 왜 두 부분으로 나누어 제작하는가?",
               "choices": [
                 "선택한 재질은 한 조각으로 출력할 수 없기 때문이다.",
-                "높이가 기계의 출력 공간보다 크기 때문이다.",
+                "가장 긴 변이 기계로 출력할 수 있는 최대 치수를 넘기 때문이다.",
                 "고객이 조금씩 다른 두 가지 버전을 주문했기 때문이다.",
                 "익스프레스 서비스는 더 작은 기계를 쓰기 때문이다."
               ]
@@ -6547,7 +6547,7 @@
               {
                 "time": "11:22 A.M.",
                 "name": "Matteo Gallo",
-                "t": "The Tuesday booking in B3 is still on the calendar from last month. We agreed to move that session to Wednesday at three."
+                "t": "The Tuesday booking in B3 is still on the calendar from last month. That booking was for the interview we moved to Wednesday at three."
               },
               {
                 "time": "11:24 A.M.",
@@ -6572,7 +6572,7 @@
               {
                 "time": "11:29 A.M.",
                 "name": "Kai Watanabe",
-                "t": "Then I will ask the studio manager to take the old Tuesday entry off the calendar."
+                "t": "Then I will ask the studio manager to take the old Tuesday entry off the calendar so we can book that slot for the panel."
               }
             ]
           }
@@ -6647,12 +6647,12 @@
             "title": "스튜디오 채팅",
             "lines": [
               "오전 11:20, 카이 와타나베: 더 롱 뷰 패널이 세 명이 아니라 다섯 명이 되었어. 연구원 두 분이 오늘 아침 확정했어.",
-              "오전 11:22, 마테오 갈로: B3의 화요일 예약이 지난달 것 그대로 달력에 남아 있어. 그 세션은 수요일 3시로 옮기기로 했잖아.",
+              "오전 11:22, 마테오 갈로: B3의 화요일 예약이 지난달 것 그대로 달력에 남아 있어. 수요일 3시로 옮긴 인터뷰 일정이잖아.",
               "오전 11:24, 카이 와타나베: 그럼 화요일 9시부터 11시는 비었네. 한 분이 2시에 비행기를 타니까 오전에 녹음해야 해.",
               "오전 11:26, 프레야 비앙키: B1을 쓰면 어때? 화요일 오전에는 비어 있지만 마이크가 네 개뿐이야.",
               "오전 11:27, 카이 와타나베: 다섯 개가 필요하고, 한 분이 휠체어를 쓰셔서 마이크만큼이나 방에 들어가는 길이 중요해.",
               "오전 11:28, 프레야 비앙키: 금요일에 원탁 토론실을 확인했어. 엘리베이터가 있고 출입구도 넓어.",
-              "오전 11:29, 카이 와타나베: 그럼 스튜디오 매니저에게 화요일 예약을 달력에서 빼 달라고 할게."
+              "오전 11:29, 카이 와타나베: 그럼 그 시간에 패널을 예약할 수 있게 매니저에게 예전 화요일 일정을 지워 달라고 할게."
             ]
           }
         ],
