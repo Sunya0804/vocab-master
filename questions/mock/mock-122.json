@@ -23,7 +23,7 @@
             "여자가 화분을 창턱으로 옮기고 있다."
           ]
         },
-        "explain": "(C) 여자는 두 손으로 어두운 종이 한 장의 양끝을 잡아 탁자에서 띄워 들고 있다. (B) 레버는 위로 올라와 있고 손이 닿지 않는다. (A) 선반이나 (D) 창가 화분을 옮기고 있지도 않다. sheet는 종이 한 장이다.",
+        "explain": "(C) 여자는 두 손으로 어두운 종이 한 장의 양끝을 잡아 탁자에서 띄워 들고 있다. (B) 레버는 위로 올라와 있고 손이 닿지 않는다. (A) 뒤쪽의 상자에 손을 대지 않고 (D) 화분은 이미 창턱에 놓여 있다. sheet는 종이 한 장이다.",
         "trap": [
           "action",
           "position",
@@ -203,7 +203,7 @@
           ],
           "q": "남은 이름표를 어디에 두었나요?"
         },
-        "explain": "남은 명함을 어디에 뒀느냐는 말에 (B)는 “In the shallow drawer by the door”라고 답한다. (A)는 명단에 있는 손님 수이고, (C)는 이름의 철자가 맞다는 확인이라 여분 카드를 찾아갈 위치가 아니다. shallow drawer는 ‘깊이가 얕은 서랍’이다.",
+        "explain": "남은 이름표를 어디에 뒀느냐는 말에 (B)는 “In the shallow drawer by the door”라고 답한다. (A)는 명단에 있는 손님 수이고, (C)는 이름의 철자가 맞다는 확인이라 여분 카드를 찾아갈 위치가 아니다. shallow drawer는 ‘깊이가 얕은 서랍’이다.",
         "trap": [
           "repeat-word",
           "wh-mismatch"
@@ -867,7 +867,7 @@
           }
         ],
         "scriptKo": [
-          "핀터 레크리에이션 클럽의 가구 회원 양식을 작성 중입니다. 이름을 적을 칸은 두 개뿐인데 세 사람이 클럽을 이용할 거예요.",
+          "핀터 레크리에이션 클럽의 가구 단위 회원 신청서를 작성 중입니다. 이름을 적을 칸은 두 개뿐인데 세 사람이 클럽을 이용할 거예요.",
           "그건 옛 양식이에요. 새 양식에는 성인 두 명과 아동 두 명을 적을 수 있어요. 세 번째 분은 몇 살인가요?",
           "조카는 열네 살입니다. 부모가 해외에서 프로젝트를 하는 여름 동안 우리와 함께 살 거예요.",
           "성이 다르더라도 추가하실 수 있습니다. 지금 새 양식을 드리겠습니다.",
@@ -916,7 +916,7 @@
               ],
               "q": "남자의 조카는 몇 살인가?"
             },
-            "explain": "“My niece is fourteen”이라고 답해 (A)다. (C)와 (D)는 대화에서 말한 나이보다 각각 두 살 적고 많으며, (B) 성인에 해당하는 나이도 아니다. niece는 형제자매의 딸인 조카다."
+            "explain": "“My niece is fourteen”이라고 답해 (A)다. (B) 열여덟 살, (C) 열두 살, (D) 열여섯 살 모두 대화에 나온 조카의 나이와 다르다. niece는 형제자매의 딸인 조카다."
           },
           {
             "type": "next",
@@ -973,7 +973,7 @@
           }
         ],
         "scriptKo": [
-          "쿼라 푸즈의 대표가 이 종이 수프 컵의 접합부를 봐 달라고 해요. 충전 기계가 이제 두 배로 빠르게 돌아서 컵이 기계를 통과하면서 돌아갈 수 있어요.",
+          "쿼라 푸즈의 대표가 이 종이 수프 컵의 접합부를 봐 달라고 해요. 내용물을 채우는 기계가 이제 두 배로 빠르게 돌아서 컵이 기계를 통과하면서 돌아갈 수 있어요.",
           "샌 컵이 있었나요, 아니면 겉모습만 확인하나요?",
           "샌 건 없어요. 그런데 두 컵에 인쇄한 라벨이 접합부 아래에 들어갔어요. 정보가 일부 가려져요.",
           "글이 더 멀리 떨어지게 접합부 옆 글자가 없는 띠를 넓힐 수 있어요.",
@@ -1001,7 +1001,7 @@
               ],
               "q": "컵 디자인을 검토하는 이유는 무엇인가?"
             },
-            "explain": "“label ... ended up underneath the seam”이라 일부 문구가 가려져 (C)다. (A) 샌 제품은 없고, (D) 설비는 두 배 빠르게 돌아간다. (B) 인쇄 색이 아니라 라벨이 접히는 위치다. seam은 연결한 접합선을 뜻한다."
+            "explain": "“label ... ended up underneath the seam”이라 일부 문구가 가려져 (C)다. (A) 샌 제품은 없고, (D) 설비는 두 배 빠르게 돌아간다. (B) 라벨 색은 문제로 언급되지 않았다. 인쇄된 글이 접합부 아래로 들어가 가려지는 것이 문제다. seam은 연결한 접합선을 뜻한다."
           },
           {
             "type": "suggest",
@@ -1248,7 +1248,7 @@
               "When the tour of the building finishes",
               "When the clerk prints new stickers",
               "When the second class is in progress",
-              "When the instructor unlocks the room"
+              "When the instructor opens the classroom"
             ],
             "answer": 3,
             "ko": {
@@ -1677,7 +1677,7 @@
             "answer": 1,
             "ko": {
               "choices": [
-                "계산기용 종이 롤 몇 개",
+                "계산대용 종이 롤 몇 개",
                 "견본 상품권",
                 "신입 직원 명단",
                 "인쇄한 면접 일정표"
@@ -1937,7 +1937,7 @@
           "45분 타이머를 맞출 수 있어요. 강사가 탁자를 써야 해서 타이머가 울리자마자 천을 걸어야 해요.",
           "느린 처리는 보통 마감이 더 뻣뻣해요. 제시간에 마르는 것 중 가장 느린 걸 쓸게요.",
           "좋아요. 언제 타이머를 맞추면 되는지 알려 주세요.",
-          "건조대에 천을 올리자마자 전화할게요."
+          "건조대에 천을 올리자마자 알려 드릴게요."
         ],
         "graphic": {
           "title": "Pell Studio Fabric Treatment Times",
@@ -2015,7 +2015,7 @@
               "Start the demonstration",
               "Write down a new schedule",
               "Move the table to another room",
-              "Telephone the woman"
+              "Notify the woman that the cloth is on the rack"
             ],
             "answer": 3,
             "ko": {
@@ -2023,7 +2023,7 @@
                 "시연을 시작한다.",
                 "새 일정표를 작성한다.",
                 "탁자를 다른 방으로 옮긴다.",
-                "여자에게 전화한다."
+                "천을 건조대에 올렸다고 여자에게 알린다."
               ],
               "q": "남자는 천을 건조대에 둔 뒤 무엇을 할 것인가?"
             },
@@ -2179,7 +2179,7 @@
           },
           {
             "s": "M",
-            "t": "We can assign one crate to both packs. The printed chart shows how many packs each crate can hold and how many spaces have been assigned to other deliveries."
+            "t": "We can assign one crate to both sets of sample packs. The printed chart shows how many packs each crate can hold and how many spaces have been assigned to other deliveries."
           },
           {
             "s": "W",
@@ -2201,7 +2201,7 @@
         "scriptKo": [
           "렌빌 타일 고객이 슬레이트 견본 묶음 여덟 개와 같은 상자에 사암 견본 여덟 묶음을 추가해 달래요. 건축가들이 비교하도록 두 마감을 함께 보내길 원해요.",
           "두 종류를 한 상자에 배정할 수 있어요. 인쇄 표에는 상자마다 담을 수 있는 묶음 수와 다른 배송에 배정한 자리 수가 있어요.",
-          "그 상자 안에 인쇄 자료 덮개 두 벌을 놓을 자리도 따로 빼 두세요. 그런 자료는 견본 묶음과 같은 크기예요.",
+          "그 상자 안에 인쇄 자료를 담은 서류철 두 개를 놓을 자리도 따로 빼 두세요. 그런 자료는 견본 묶음과 같은 크기예요.",
           "상자에 프로젝트 이름을 표시할게요. 건축가 전화번호는 여전히 주문 양식에 있는 번호인가요?",
           "오늘 아침에 바뀌었어요. 상자를 포장하기 전에 수정된 상세 정보를 인쇄할게요.",
           "고마워요. 오후 휴식 뒤에 마무리할 수 있겠네요."
@@ -2240,7 +2240,7 @@
         "questions": [
           {
             "type": "reason",
-            "q": "Why does the client want both packs together?",
+            "q": "Why does the client want both kinds of sample pack delivered together?",
             "choices": [
               "To test a container label",
               "To compare different surfaces",
@@ -2335,9 +2335,9 @@
         "scriptKo": [
           "안녕하세요, 팩스턴 코트의 키라 롤프입니다. 주민 요리 행사에 냄비 세트를 빌려주신 일로 연락합니다.",
           "수업 뒤 냄비를 씻어 상자에 돌려놨습니다. 그런데 뚜껑 하나가 어떤 냄비에도 맞지 않아 다른 세트에 속할 수 있습니다.",
-          "몇 분 전에 그 뚜껑 사진을 보냈습니다. 기사가 두 시에 떠나기 전에 그 뚜껑이 맞는지 확인해 주시겠습니까?",
+          "몇 분 전에 그 뚜껑 사진을 보냈습니다. 기사가 두 시에 떠나기 전에 그 뚜껑이 귀하의 물건인지 확인해 주시겠습니까?",
           "직접 차를 몰고 오실 필요는 없습니다. 기사가 창고로 가는 길에 매장을 지나야 합니다.",
-          "그 뚜껑이 맞다면 나머지 물건과 함께 반납하도록 챙기겠습니다."
+          "귀하의 뚜껑이라면 나머지 물건과 함께 반납하도록 챙기겠습니다."
         ],
         "graphic": null,
         "questions": [
@@ -2865,7 +2865,7 @@
               ],
               "q": "유지 보수 직원은 기존 양식에 무엇을 기록하는가?"
             },
-            "explain": "“reporting the number of tasks they finish each week”에서 (B)다. (D) 배우 이름은 명단이 아니고, (C) 문의 크기는 수리 사례를 설명한다. (A) 리허설 일정은 무대 감독이 정한다. maintenance는 유지 보수다."
+            "explain": "“reporting the number of tasks they finish each week”에서 (B)다. (D) 보고 대상은 유지 보수 작업이며 배우 명단을 기록한다는 말은 없다. (C) 문의 크기는 수리 사례를 설명한다. (A) 리허설 일정은 무대 감독이 정한다. maintenance는 유지 보수다."
           },
           {
             "type": "intention",
@@ -2939,8 +2939,8 @@
           }
         ],
         "scriptKo": [
-          "렐런 올드 마켓에서 종이 등불을 처음 팔았을 때 여분 탁자가 없었습니다. 처음에는 언니가 컵을 팔던 부스의 난간에 등불을 걸었습니다.",
-          "고객은 언니 컵을 보러 와서 등불을 어떻게 만드는지 물었습니다. 그중 한 분이 나중에 시연할 수 있도록 매장 한구석을 내주겠다고 했습니다.",
+          "렐런 올드 마켓에서 종이 등불을 처음 팔았을 때 여분 탁자가 없었습니다. 처음에는 컵을 팔던 제 자매의 부스 난간에 등불을 걸었습니다.",
+          "자매가 파는 컵을 보러 온 고객은 등불을 어떻게 만드는지 물었습니다. 그중 한 분이 나중에 시연할 수 있도록 매장 한구석을 내주겠다고 했습니다.",
           "빌린 난간 하나가 큰 도움이 될 수 있습니다. 처음 판매하는 분들이 조언을 구하러 오면 첫 물량을 어떻게 걸었는지 지금도 보여 줍니다.",
           "잠시 후 저희 매장 뒤 작업실을 이용한 첫 학생 일행에게 수료증을 나눠 드리겠습니다.",
           "수료증을 받은 뒤 기념 촬영을 위해 남아 주세요."
@@ -2987,7 +2987,7 @@
               ],
               "q": "화자는 처음 어디에서 등불을 진열했는가?"
             },
-            "explain": "“hung them on the rail of the booth where my sister sold cups”라고 해 (C)다. (B) 여분 탁자가 없었고, (A) 작업실과 (D) 뒤쪽 공간은 이후 교육과 관계있다. rail은 물건을 걸 수 있는 난간이다."
+            "explain": "“hung them on the rail of the booth where my sister sold cups”라고 해 (C)다. (B) 여분 탁자가 없었고, (A) 컵을 보관하는 방이 아니라 컵을 판매하는 부스였다. (D) 뒤쪽 작업실은 학생들이 배운 곳이다. rail은 물건을 걸 수 있는 난간이다."
           },
           {
             "type": "next",
@@ -3042,7 +3042,7 @@
         "scriptKo": [
           "퀘벌 과학 체험 행사에서 시연을 준비하는 분은 방문객이 오기 전에 탁자 조명을 확인하세요. 어떤 조명에는 받침과 전선에 스위치가 하나씩 있습니다.",
           "콘센트는 이미 점검했으니 문제를 신고하기 전에 스위치 두 개를 모두 시험해 보세요. 둘 다 켜지면 받침에 작은 초록색 점이 나타납니다.",
-          "켜지지 않은 조명이 항상 고장 난 것은 아닙니다. 지난 행사에서 전선 스위치를 꺼 둔 채로 정상 조명 다섯 개를 비품실에 가져갔습니다.",
+          "켜지지 않은 조명이 항상 고장 난 것은 아닙니다. 지난 행사에서는 전선 스위치가 꺼져 있었을 뿐인데 고장인 줄 알고 정상 조명 다섯 개를 비품실에 돌려보냈습니다.",
           "그래도 조명이 안 켜지면 예비 카드에 탁자 번호를 써서 당직 데스크로 가져오세요.",
           "문을 열기 전에 기술자가 탁자로 가겠습니다."
         ],
@@ -3275,7 +3275,7 @@
           "래빅 야간 조각 전시에서 영어 입문 투어와 스페인어 입문 투어를 제공합니다. 큐레이터가 영어 투어를 이끌 수 있으니 두 번째 투어를 맡을 봉사자를 골라야 합니다.",
           "모두 5시 40분에 조각 전시실에 들어갑니다. 스페인어 일행이 들어가기 전에 안내자는 큐레이터와 적어도 20분간 경로를 검토해야 합니다.",
           "목록을 보고 충분히 일찍 와서 맞는 언어를 쓸 수 있는 사람을 고르세요. 오면 제가 무전기를 주겠습니다.",
-          "첫 정차는 창 가까이이며 햇빛이 큰 작품에 어떻게 닿는지 볼 수 있습니다.",
+          "첫 관람 지점은 창 가까이이며 햇빛이 큰 작품에 어떻게 닿는지 볼 수 있습니다.",
           "일행이 올 때까지 그곳을 비워 주세요."
         ],
         "graphic": {
@@ -3510,7 +3510,7 @@
       {
         "type": "vocab",
         "difficulty": 2,
-        "q": "Because the rehearsal takes place directly before a private event, staff must ------- the two groups' equipment in different cupboards.",
+        "q": "Because the rehearsal takes place directly before a private event, staff must ------- the two groups' equipment by storing it in different cupboards.",
         "choices": [
           "retrieve",
           "bind",
@@ -3654,7 +3654,7 @@
       {
         "type": "verb",
         "difficulty": 2,
-        "q": "We ------- on the west terrace when the rain begins, so please move the remaining chairs inside now.",
+        "q": "We ------- on the covered west terrace when the rain begins, so please move the remaining chairs there from the open courtyard now.",
         "choices": [
           "worked",
           "have worked",
@@ -3662,7 +3662,7 @@
           "had worked"
         ],
         "answer": 2,
-        "ko": "비가 내리기 시작할 때 우리는 서쪽 테라스에서 일하고 있을 것이니 남은 의자를 지금 안으로 옮겨 주세요.",
+        "ko": "비가 내리기 시작할 때 우리는 지붕이 있는 서쪽 테라스에서 일하고 있을 것이니, 뜰에 남은 의자를 지금 그쪽으로 옮겨 주세요.",
         "explain": "“when the rain begins”가 앞으로 비가 시작될 때를 가리켜 (C) will be working이 맞다. (D)는 과거완료, (B)는 현재완료, (A)는 단순과거로 미래 시점의 진행을 나타내지 않는다. remaining chairs는 남은 의자다.",
         "id": "m-p5-122-18",
         "test": 122
@@ -3766,7 +3766,7 @@
       {
         "type": "prep-conj",
         "difficulty": 1,
-        "q": "Members can leave their wet coats on the rail ------- the bench by the entrance.",
+        "q": "Members can leave their wet coats on the rail ------- the bench by the entrance, so the tray on the bench catches the drips.",
         "choices": [
           "since",
           "above",
@@ -3774,8 +3774,8 @@
           "outside of"
         ],
         "answer": 1,
-        "ko": "회원은 입구 옆 벤치 위에 있는 봉에 젖은 외투를 걸어 둘 수 있다.",
-        "explain": "걸이 봉과 벤치의 위아래 위치를 나타내는 (B) above가 맞다. (C)는 함께, (A)는 ~부터라는 시간이나 이유, (D)는 외부라 젖은 외투를 거는 위치의 높이를 제시하지 않는다. rail은 여기서 물건을 걸 수 있는 봉이다.",
+        "ko": "회원은 입구 옆 벤치 위에 있는 봉에 젖은 외투를 걸어 물방울이 벤치 위 받침에 떨어지게 할 수 있다.",
+        "explain": "“the tray on the bench catches the drips”이므로 외투를 받침보다 높이 걸어야 한다. 벤치 위쪽을 나타내는 (B) above가 맞다. (A) since는 시간이나 이유를 표시한다. (C) along with는 벤치와 함께 둔다는 뜻일 뿐 높이를 표시하지 않는다. (D) outside of는 벤치 바깥쪽이므로 받침이 바로 아래에 오는 위치가 아니다. rail은 여기서 물건을 걸 수 있는 봉이다.",
         "id": "m-p5-122-25",
         "test": 122
       },
@@ -3798,7 +3798,7 @@
       {
         "type": "verb",
         "difficulty": 3,
-        "q": "The deliveries ------- before the shop opened because all eight cartons were already beside the counter when the staff arrived.",
+        "q": "The deliveries ------- before the shop opened because all eight cartons were already beside the counter when the staff arrived at eight, half an hour before opening.",
         "choices": [
           "must have arrived",
           "might arrive",
@@ -3806,15 +3806,15 @@
           "need to arrive"
         ],
         "answer": 0,
-        "ko": "직원이 도착했을 때 상자 여덟 개가 모두 카운터 옆에 있었으니 물품은 개장 전에 도착했음이 틀림없다.",
-        "explain": "“were already beside the counter”라는 과거 증거를 보고 이미 일어난 일을 확신하므로 (A) must have arrived가 맞다. (C)는 당위, (D)는 필요, (B)는 앞으로의 가능성이라 입증된 과거를 추론하지 않는다. must have는 ~했음이 틀림없다라는 뜻이다.",
+        "ko": "직원이 개장 30분 전인 여덟 시에 도착했을 때 상자 여덟 개가 모두 카운터 옆에 있었으니 물품은 개장 전에 도착했음이 틀림없다.",
+        "explain": "상자들이 “were already beside the counter”였고 직원 도착 시각이 “half an hour before opening”이었다. 개장 전 배송이 완료됐다고 추론하므로 (A) must have arrived가 맞다. (C)는 당위, (D)는 필요, (B)는 앞으로의 가능성이라 입증된 과거를 추론하지 않는다. must have는 ~했음이 틀림없다라는 뜻이다.",
         "id": "m-p5-122-27",
         "test": 122
       },
       {
         "type": "vocab",
         "difficulty": 3,
-        "q": "After the oil spilled behind the counter, staff quickly brought pads to ------- it before it reached the wooden floorboards.",
+        "q": "After the oil spilled on the tile behind the counter, staff quickly brought pads to ------- it before it reached the wooden floorboards.",
         "choices": [
           "absorb",
           "extract",
@@ -3822,7 +3822,7 @@
           "polish"
         ],
         "answer": 0,
-        "ko": "카운터 뒤에 기름을 쏟자 직원은 기름이 목재 바닥판에 이르기 전에 흡수할 패드를 가져왔다.",
+        "ko": "카운터 뒤 타일 바닥에 기름을 쏟자 직원은 기름이 목재 바닥판에 이르기 전에 흡수할 패드를 가져왔다.",
         "explain": "직원이 “quickly brought pads”라고 했으므로 바닥판에 닿기 전에 엎질러진 기름을 패드로 흡수하는 (A) absorb가 맞다. (D) 광내기, (C) 퍼뜨리기, (B) 추출하기는 패드가 액체를 빨아들이는 작용과 다르다. spilled oil은 ‘엎질러진 기름’이다.",
         "id": "m-p5-122-28",
         "test": 122
@@ -3866,13 +3866,13 @@
         "passageType": "notice",
         "heading": [],
         "paragraphs": [
-          "Regular washing of the floor at Qenna Climbing Studio will begin on Tuesday at half past eight. Visitors can return their borrowed shoes to the bench by the entrance until eight. After that time, put shoes in the black bin next to the desk. {1} In the morning, a member of staff will take them out to check whether they need repairs.",
-          "Please do not leave items in the walkway, {2} the washing team will need to move a wide cart through that area. A member of your party can assist with checking if any gear is left on the bench. If you notice a personal item after the desk has closed, please take it to the locker marked Lost Property. To help staff make a {3} identification of the owner, write the location where you found it on an {4} label."
+          "Regular washing of the floor at Qenna Climbing Studio will begin at 8:30 A.M. on Tuesday. Until 8 P.M. on Monday, visitors can return their borrowed shoes to the bench by the entrance. After that time, put shoes in the black bin next to the desk. {1} In the morning, a member of staff will take them out to check whether they need repairs.",
+          "Please do not leave items in the walkway, {2} the washing team will need to move a wide cart through that area. A member of your party can assist with checking if any gear is left on the bench. If you notice a personal item after the desk has closed, please take it to the locker marked Lost Property. To help staff make a {3} identification of the owner, write the location where you found it on an {4} label and stick the label directly onto the item."
         ],
         "headingKo": [],
         "paragraphsKo": [
-          "퀘나 클라이밍 스튜디오 바닥 정기 세척은 화요일 8시 30분에 시작합니다. 방문객은 여덟 시까지 빌린 신발을 입구 옆 벤치에 돌려놓을 수 있습니다. 이후에는 데스크 옆 검은 통에 넣어 주세요. {1} 아침에 직원이 검은 통에서 신발을 꺼내 수리가 필요한지 확인합니다.",
-          "세척팀이 넓은 카트를 그 구역으로 옮겨야 {2} 통로에 물건을 두지 마세요. 방문객 일행 중 한 분이 벤치에 장비가 남았는지 확인하는 일을 도울 수 있습니다. 데스크가 닫힌 뒤 개인 물품을 발견하면 분실물이라고 쓰인 보관함으로 가져가세요. 직원이 주인을 {3} 식별할 수 있게 {4} 라벨에 발견한 곳을 적어 주세요."
+          "퀘나 클라이밍 스튜디오 바닥 정기 세척은 화요일 오전 8시 30분에 시작합니다. 방문객은 월요일 오후 8시까지 빌린 신발을 입구 옆 벤치에 돌려놓을 수 있습니다. 이후에는 데스크 옆 검은 통에 넣어 주세요. {1} 아침에 직원이 검은 통에서 신발을 꺼내 수리가 필요한지 확인합니다.",
+          "세척팀이 넓은 카트를 그 구역으로 옮겨야 {2} 통로에 물건을 두지 마세요. 방문객 일행 중 한 분이 벤치에 장비가 남았는지 확인하는 일을 도울 수 있습니다. 데스크가 닫힌 뒤 개인 물품을 발견하면 분실물이라고 쓰인 보관함으로 가져가세요. 직원이 주인을 {3} 방식으로 확인할 수 있게 {4} 라벨에 발견한 곳을 적어 물건에 바로 붙여 주세요."
         ],
         "questions": [
           {
@@ -3893,7 +3893,7 @@
                 "데스크는 그날 밤 신발을 모두 외부 창고로 보낼 겁니다."
               ]
             },
-            "explain": "“put shoes in the black bin next to the desk”라는 지시 뒤에서 좁은 통이 신발 전용임을 설명하는 (C)가 이어진다. (B)의 벤치는 여덟 시 이후 쓸 수 없고 (D)는 다음 날 통에서 꺼낸다는 말과 충돌하며 (A)의 선반은 반납 장소가 아니다. lid는 ‘뚜껑’이다."
+            "explain": "“put shoes in the black bin next to the desk”라는 지시 뒤에서 통이 신발 전용임을 설명하는 (C)가 이어진다. (B)의 벤치는 여덟 시 이후 쓸 수 없고 (D)는 다음 날 통에서 꺼낸다는 말과 충돌하며 (A)의 선반은 반납 장소가 아니다. lid는 ‘뚜껑’이다."
           },
           {
             "blank": 2,
@@ -3928,9 +3928,9 @@
             "ko": {
               "choices": [
                 "신뢰할 수 있게",
-                "확실하게",
-                "의존해",
-                "의지해"
+                "확실한",
+                "의존",
+                "의지하다"
               ]
             },
             "explain": "명사 identification 앞에는 식별이 믿을 만하다는 뜻의 형용사 (B) reliable이 필요하다. (A)는 부사, (D)는 의존하다라는 동사, (C)는 의존이라는 명사다. identify the owner는 주인이 누군지 알아내다라는 뜻이다."
@@ -3953,7 +3953,7 @@
                 "보이지 않는"
               ]
             },
-            "explain": "“write the location where you found it”이라고 하므로 발견 위치를 물건에 붙여 남기는 (B) adhesive 라벨이 알맞다. (A)는 뒤집을 수 있는, (C)는 유효 기간이 지난, (D)는 보이지 않는이라는 뜻이라 기록을 함께 보관하는 목적과 다르다. adhesive는 ‘붙일 수 있는’이다."
+            "explain": "“stick the label directly onto the item”이라고 했으므로 발견 장소를 적어 물건에 바로 붙일 수 있는 (B) adhesive 라벨이 알맞다. (A)는 뒤집을 수 있는, (C)는 유효 기간이 지난, (D)는 보이지 않는이라는 뜻이라 기록을 함께 보관하는 목적과 다르다. adhesive는 ‘붙일 수 있는’이다."
           }
         ],
         "id": "m-p6-122-01",
@@ -3968,7 +3968,7 @@
           "Subject: Updating the price book"
         ],
         "paragraphs": [
-          "Thanks for checking the revised prices at the Rawe branch. When their clerk sent the new file yesterday, I {1} the price chart in the training book using the figures from last month's meeting. The clerk's file includes two more items, so those will need to go into the version we share with new staff. Please add them directly {2} the existing list, on the two empty lines reserved for additions.",
+          "Thanks for checking the revised prices at the Rawe branch. When their clerk sent the new file yesterday, I {1} the price chart in the training book using the figures from last month's meeting. The clerk's file includes two more items, so those will need to go into the version we share with new staff. Please add them {2} the existing list by using the two blank lines reserved for additions.",
           "{3} Some staff still compare the new figures with the old reference book while taking an order. After you update the chart, make a new file for the branch so the two editions are easy to {4}. Send me a copy before you place it in the shared folder. I'll verify the first and last prices against the branch list."
         ],
         "headingKo": [
@@ -3977,7 +3977,7 @@
           "제목: 단가 책자 갱신"
         ],
         "paragraphsKo": [
-          "로 지점의 수정 단가를 확인해 줘서 고맙습니다. 어제 그 지점 직원이 새 파일을 보냈을 때 저는 지난달 회의 수치로 교육 책자의 단가표를 이미 {1}. 직원 파일에는 물품이 두 가지 더 있으니 신입 직원과 공유할 판에 넣어야 합니다. 기존 목록 {2}의 빈 줄 두 곳에 추가해 주세요.",
+          "로 지점의 수정 단가를 확인해 줘서 고맙습니다. 어제 그 지점 직원이 새 파일을 보냈을 때 저는 지난달 회의 수치로 교육 책자의 단가표를 이미 {1}. 직원 파일에는 물품이 두 가지 더 있으니 신입 직원과 공유할 판에 넣어야 합니다. 추가용으로 남겨 둔 두 줄을 써서 기존 목록{2} 넣어 주세요.",
           "{3} 일부 직원은 주문을 받으면서 아직 새 수치를 이전 참고용 책자와 비교합니다. 표를 갱신한 뒤에는 두 판을 쉽게 {4} 수 있게 지점용 새 파일을 만드세요. 공유 폴더에 넣기 전에 사본을 보내 주세요. 지점 목록과 대조해 첫 번째와 마지막 단가를 확인하겠습니다."
         ],
         "questions": [
@@ -4005,7 +4005,7 @@
             "blank": 2,
             "type": "connector",
             "choices": [
-              "below",
+              "to",
               "towards",
               "during",
               "among"
@@ -4013,13 +4013,13 @@
             "answer": 0,
             "ko": {
               "choices": [
-                "아래",
-                "방향",
-                "기간",
-                "사이"
+                "에",
+                " 쪽으로",
+                " 기간 동안",
+                " 사이에"
               ]
             },
-            "explain": "목록 끝에 비워 둔 두 줄에 추가하므로 위치가 기존 목록 바로 아래인 (A) below다. (C)는 시간, (D)는 기존 항목들 사이, (B)는 이동 방향이므로 빈 줄의 위치를 정확히 가리키지 않는다. reserved for는 ~을 위해 마련해 둔이라는 뜻이다."
+            "explain": "추가용 빈 줄을 써서 가격표에 품목을 넣으라고 하므로 ‘add items to the list’의 (A) to가 맞다. (B) towards는 일반적인 이동 방향을 표시한다. (C) during은 시간이 이어지는 대상을 받으며, (D) among은 여러 항목 사이를 뜻하지만 뒤에는 항목들이 아닌 목록 자체가 온다. reserved for는 ~을 위해 마련해 둔이라는 뜻이다."
           },
           {
             "blank": 3,
@@ -4111,7 +4111,7 @@
             "blank": 2,
             "type": "sentence",
             "choices": [
-              "They are both needed for our next early delivery.",
+              "They are both needed for our next early-morning delivery.",
               "The two carts will be dismantled after today's delivery.",
               "We ordered a replacement cart that arrived this afternoon.",
               "The driver can keep them until the end of the month."
@@ -4119,7 +4119,7 @@
             "answer": 0,
             "ko": {
               "choices": [
-                "둘 다 이른 다음 배송에 필요합니다.",
+                "둘 다 다음 이른 아침 배송에 필요합니다.",
                 "오늘 배송 뒤에는 두 카트를 분해할 예정입니다.",
                 "주문한 교체 카트가 오늘 오후에 도착했습니다.",
                 "기사는 월말까지 두 카트를 갖고 있어도 됩니다."
@@ -4484,7 +4484,7 @@
               ],
               "q": "월요일에 어떤 작업을 할 것인가?"
             },
-            "explain": "“On Monday we will install a new shelf”에서 (B)가 맞다. (A) 이름 붙은 용기는 금요일에 냉장고에 돌려놓는다. (D) 기존 음료는 문 쪽에 그대로 있고, (C) 냉장고 문을 칠하지 않는다. fit은 여기서 설치하다라는 뜻이다."
+            "explain": "“On Monday we will install a new shelf”에서 (B)가 맞다. (A) 이름 붙은 용기는 금요일에 냉장고에 돌려놓는다. (D) 기존 음료는 문 쪽에 그대로 있고, (C) 냉장고 문을 칠하지 않는다. fit은 이 글에서 쟁반이 공간에 알맞게 들어간다는 뜻이다."
           }
         ],
         "id": "m-p7-122-03",
@@ -4537,7 +4537,7 @@
             "lines": [
               "오전 11시 3분, 페트라 퀸넬: 오늘 밤 공연 프로그램을 받았는데 두 번째 그룹의 예전 이름이 아직 적혀 있어요. 지난달에 바꿨어요.",
               "오전 11시 5분, 라피 팰러: 문을 열기 전에 새로 뽑을 수 있어요? 사무실 프린터에 종이가 없고 비품실 상자도 비어 보여요.",
-              "결국 부족하지는 않네요. 오전 11시 6분, 페트라 퀸넬: 창가 상자는 여전히 가득해요. 문 옆 것은 재활용할 사용한 종이예요.",
+              "오전 11시 6분, 페트라 퀸넬: 알고 보니 종이가 충분해요. 창가 상자는 여전히 가득해요. 문 옆 것은 재활용할 사용한 종이예요.",
               "오전 11시 7분, 라피 팰러: 좋아요. 새 이름을 보내 주면 인쇄 전에 바꿀게요.",
               "오전 11시 8분, 페트라 퀸넬: 그쪽에서 보낸 확인 이메일을 전달할게요. 선호하는 철자가 들어 있어요.",
               "오전 11시 9분, 라피 팰러: 고마워요. 확인하시게 사본 한 부를 가져다 드릴게요."
@@ -4583,7 +4583,7 @@
                 "창가 상자에 프로그램을 인쇄할 종이가 있다.",
                 "문 옆의 쓰던 종이를 지금 재활용으로 보내야 한다."
               ],
-              "q": "오전 11시 6분에 한 “결국 부족하지는 않네요”라는 퀸넬 씨의 말은 무슨 뜻인가?"
+              "q": "오전 11시 6분에 퀸넬 씨가 한 “알고 보니 종이가 충분해요”라는 말은 무슨 뜻인가?"
             },
             "explain": "종이가 떨어진다는 말에 “The box near the window is still full”이라 답하므로 (C)다. (A) 잉크나 포스터 문제가 아니고, (B) 명칭은 고쳐야 한다. (D) 재활용 종이는 인쇄용이 아니다. after all은 여기서 ‘알고 보니’다."
           }
@@ -4711,7 +4711,7 @@
             "body": [
               "1년 전 큐브런 수리 데스크가 루발 시장 근처 작은 방에서 무료 공구 상담을 시작했다. 설립자는 청소년이 학교 과제를 가져올 것으로 예상했다. 그러나 초기 방문객 대다수는 주방 서랍이나 야외 가구를 고치려는 성인이었다. 직원은 교체해야 할 마모 부품의 이름을 모른 채 새 부품을 사는 경우가 많다는 것을 발견했다.",
               "자원봉사자가 이제 흔한 경첩과 걸쇠를 모아 참고판을 만들었다. 각 부품 옆에는 이름과 일반적인 용도가 있다. 방문객은 가져온 부품을 들어 대조할 수 있지만, 교체품을 권하기 전에 봉사자가 크기를 확인해야 한다. 참고판은 탁자에 고정돼 밖으로 가져갈 수 없다.",
-              "다음 달 봉사자들은 지역 센터에 휴대할 수 있는 작은 판을 배포할 계획이다. 받은 문의 절반 이상이 경첩에 관한 것이라 경첩에 초점을 맞출 예정이다. 데스크는 평소 요일에 계속 문을 연다."
+              "다음 달 봉사자들은 지역 센터에 휴대할 수 있는 작은 판을 배포할 계획이다. 받은 문의 중 절반을 넘는 분량이 경첩에 관한 것이라 경첩에 초점을 맞출 예정이다. 데스크는 평소 요일에 계속 문을 연다."
             ]
           }
         ],
@@ -4775,7 +4775,7 @@
             "ko": {
               "choices": [
                 "경첩은 수납장에 부착하기 쉬워서",
-                "문의 대다수가 경첩에 관한 것이어서",
+                "문의의 절반이 넘는 분량이 경첩에 관한 것이어서",
                 "경첩이 다른 부품보다 싸서",
                 "기존 판에서 경첩을 떼어 냈기 때문에"
               ],
@@ -4946,7 +4946,7 @@
               "오전 8시 12분, 피아 로든: 리타 씨를 기다려요. 낱개 중에 가장자리가 너무 넓어 쟁반에 들어가지 않는 컵이 있어서 먼저 확인해야 해요.",
               "오전 8시 13분, 리타 패서: 지금 뒷문에 있어요. 누구도 묶음을 열기 전에 비교하도록 맞는 크기 견본과 여분 쟁반을 가져왔어요.",
               "오전 8시 14분, 퀜틴 포: 고마워요. 밀봉된 컵은 일단 카운터에 두세요. 더 필요하면 카페에 걸어가서 몇 개 빌릴 수 있어요.",
-              "아홉 시라고 해도 당장 해결되지는 않아요. 오전 8시 16분, 피아 로든: 카페는 아홉 시에 열어요. 첫 일행에게는 카페 컵을 쓸 수 없겠지만 나중에 올 일행에게는 공급할 수 있어요.",
+              "오전 8시 16분, 피아 로든: 아홉 시라면 당장 해결되지는 않아요. 카페는 아홉 시에 열어요. 첫 일행에게는 카페 컵을 쓸 수 없겠지만 나중에 올 일행에게는 공급할 수 있어요.",
               "오전 8시 17분, 리타 패서: 폭이 넓은 컵은 따로 두고 들어가는 것만 셀게요. 쟁반을 내려놓도록 뒷문 옆에 자리를 내줄래요?",
               "오전 8시 18분, 퀜틴 포: 물론이죠. 접힌 탁자를 벽 쪽에 붙여 놓을게요. 교육 담당자가 인쇄한 시식 기록지를 가져올 때까지 아무도 쓰지 않을 거예요.",
               "오전 8시 20분, 피아 로든: 가격표도 첫 서랍에 뒀어요. 퀜틴 씨, 탁자를 옮긴 뒤 접수대로 가져가 주세요."
@@ -5013,7 +5013,7 @@
                 "카페에 쟁반에 맞는 컵이 아홉 개만 있다.",
                 "아홉 시까지 판매자가 맞는 컵을 배송한다."
               ],
-              "q": "오전 8시 16분에 한 “아홉 시라고 해도 당장 해결되지는 않아요”라는 로든 씨의 말은 무슨 뜻인가?"
+              "q": "오전 8시 16분에 로든 씨가 한 “아홉 시라면 당장 해결되지는 않아요”라는 말은 무슨 뜻인가?"
             },
             "explain": "“The cafe opens at nine”이라 첫 일행은 그 컵을 쓸 수 없지만 “could supply the later group”이라 한다. (B)다. (A) 카페는 추가 컵 공급처이고, (C) 아홉은 개수가 아니며, (D) 배송 시간도 아니다. right away는 ‘즉시’다."
           },
@@ -5086,7 +5086,7 @@
               ],
               "q": "자갈길을 개방한 이유는 무엇인가?"
             },
-            "explain": "“reach the river without walking through the children's play area”를 위해 개방해 (A)다. (C) 다리 사진은 다른 프로젝트 기록물이다. (B) 실내 수업실 연결과 (D) 놀이 시설 접근이 아니라 놀이 구역을 피하는 길이다. gravel은 자갈이다."
+            "explain": "“reach the river without walking through the children's play area”를 위해 개방해 (A)다. (C) 오래된 돌다리는 사진에 기록했으나 자갈길이 폐쇄된 다리를 대신했다는 내용은 없다. (B) 실내 수업실 연결과 (D) 놀이 시설 접근이 아니라 놀이 구역을 피하는 길이다. gravel은 자갈이다."
           },
           {
             "type": "detail",
@@ -5164,7 +5164,7 @@
             "title": "Parrise Furniture exchange appointments",
             "body": [
               "You can exchange an unopened Parrise Furniture kit within thirty days of purchase. Make an appointment before bringing a kit to our store. A member of staff will check that the seal is still in place. Bring the purchase receipt so we can find the original order. [1]",
-              "The standard appointment is fifteen minutes. There is one parking space beside the service door that we hold only for people exchanging very large kits. [2] We need their vehicle details so we can tell them apart from a truck bringing a new delivery. If you are arriving with a small kit, please use the main lot if possible. Ordinary appointments do not include a reserved space. [3]",
+              "The standard appointment is fifteen minutes. There is one parking space beside the service door that we hold only for people exchanging very large kits. [2] We need their vehicle details so we can distinguish vehicles booked for exchanges from delivery trucks. If you are arriving with a small kit, please use the main lot if possible. Ordinary appointments do not include a reserved space. [3]",
               "Contact the store as early as you can if your arrival time changes. An employee may be able to move your appointment to later the same day. [4] In that case, wait for a new confirmation before leaving for the store. If the shop cannot find another time the same day, it will send a list of openings on other days. Keep your original receipt until the replacement kit has been collected. We will give you a second receipt to confirm the exchange when you leave."
             ]
           }
@@ -5174,7 +5174,7 @@
             "title": "파리스 가구 교환 예약",
             "body": [
               "미개봉 파리스 가구 키트는 구매 후 30일 안에 교환할 수 있습니다. 매장에 가져오기 전에 예약하세요. 직원이 봉인이 그대로인지 확인합니다. 원래 주문을 찾을 수 있도록 영수증을 가져오세요. [1]",
-              "일반 예약은 15분입니다. 서비스 출입문 옆 주차 자리는 한 곳이며 아주 큰 키트를 교환하는 분만 이용할 수 있도록 확보합니다. [2] 새 물건을 배달하는 트럭과 구분할 수 있게 그분들의 차량 정보가 필요합니다. 작은 키트를 가져오시면 가능하면 주 주차장을 이용하세요. 일반 예약에는 별도로 확보한 자리가 없습니다. [3]",
+              "일반 예약은 15분입니다. 서비스 출입문 옆 주차 자리는 한 곳이며 아주 큰 키트를 교환하는 분만 이용할 수 있도록 확보합니다. [2] 교환 예약 차량을 배송 트럭과 구분할 수 있게 그분들의 차량 정보가 필요합니다. 작은 키트를 가져오시면 가능하면 주 주차장을 이용하세요. 일반 예약에는 별도로 확보한 자리가 없습니다. [3]",
               "도착 시간이 바뀌면 가능한 일찍 매장에 연락하세요. 직원이 같은 날 늦은 시간으로 예약을 옮겨 드릴 수 있습니다. [4] 그 경우에는 매장으로 떠나기 전에 새 확인 메시지를 기다리세요. 같은 날 다른 시간대를 찾지 못하면 다른 날의 빈 시간 목록을 보내 드립니다. 교체할 키트를 받을 때까지 원래 영수증을 갖고 계세요. 떠나실 때 교환 확인용 두 번째 영수증을 드립니다."
             ]
           }
@@ -5280,7 +5280,7 @@
               "To: Pelden School art teachers"
             ],
             "body": [
-              "We are reserving two pages of our next issue for drawings that illustrate family recipes. Each class may submit four drawings in a single envelope. The editors can reproduce a drawing only if both the child who made it and the child's parent have signed the permission record. Please send the record with the drawings, even if one of the signatures is still missing. The editors need the record to check which drawings can be used yet.",
+              "We are reserving two pages of our next issue for drawings that illustrate family recipes. Each class may submit four drawings in a single envelope. The editors can reproduce a drawing only if both the child who made it and the child's parent have signed the permission record. Please send the record with the drawings, even if one of the signatures is still missing. The editors need the record to check which drawings are ready for publication.",
               "Write a list of ingredients separately if it is difficult to read those words on the drawing. We cannot publish a drawing if the text is hard to read and a separate list is missing. Do not write over the drawing itself. The magazine will return all original drawings to the school after printing. We expect to send the package during the second week of May, but we can return an individual picture earlier if the child needs it for another class. Include a note with any request for that service. If your class wants more than the single complimentary magazine, tell me how many copies you need and I will send a price list."
             ]
           },
@@ -5553,7 +5553,7 @@
               "To: Qilin Pelli, market counter"
             ],
             "body": [
-              "I measured the case that holds our spare saucers for the tea stall. Including the cover, it is forty-five centimeters long and thirty-five centimeters wide. We will need the whole case at ten thirty on Sunday to finish packing a delivery. I cannot remove individual saucers and leave the box behind, because the customer is also buying the case.",
+              "I measured the case that holds our spare saucers for the tea stall. Including the cover, it is forty-five centimeters long and thirty-five centimeters wide. We will need the whole case at ten thirty on Sunday morning to finish packing a delivery. I cannot remove individual saucers and leave the box behind, because the customer is also buying the case.",
               "There were four spaces left when I checked this morning. The Plane shelf in the east shed is forty by forty centimeters. The Quin shelf in the east shed is fifty by thirty. The Rain shelf in the east shed is fifty by forty. The Reed shelf is the same size as Rain but is in the west shed. Please reserve a space for us and tell me when to get its tag. I'll arrive at half past four on Friday with my payment receipt. We will begin setting our stall up immediately afterward."
             ]
           }
@@ -5573,7 +5573,7 @@
               "수신: 퀼린 펠리 시장 카운터"
             ],
             "body": [
-              "차 가판대의 예비 받침 접시를 담은 상자의 치수를 쟀습니다. 덮개를 포함하면 길이 45센티미터, 폭 35센티미터입니다. 배송품을 마저 포장하려면 일요일 10시 30분에 상자 전체가 필요합니다. 고객이 상자도 함께 사므로 접시만 꺼내고 상자를 두고 갈 수는 없습니다.",
+              "차 가판대의 예비 받침 접시를 담은 상자의 치수를 쟀습니다. 덮개를 포함하면 길이 45센티미터, 폭 35센티미터입니다. 배송품을 마저 포장하려면 일요일 오전 10시 30분에 상자 전체가 필요합니다. 고객이 상자도 함께 사므로 접시만 꺼내고 상자를 두고 갈 수는 없습니다.",
               "오늘 아침 확인할 때 자리 네 곳이 남았습니다. 동쪽 창고의 플레인 선반은 가로세로 40센티미터입니다. 동쪽 창고 퀸 선반은 50에 30입니다. 동쪽 창고 레인 선반은 50에 40입니다. 리드 선반은 레인과 같은 크기지만 서쪽 창고에 있습니다. 공간을 예약해 주시고 태그를 언제 받을지 알려 주세요. 결제 영수증을 가지고 금요일 4시 반에 도착하겠습니다. 이어서 바로 가판대를 설치하겠습니다."
             ]
           }
@@ -5684,7 +5684,7 @@
               ],
               "q": "덮개를 씌운 상자의 크기는 얼마인가?"
             },
-            "explain": "“Including the cover, it is forty-five centimeters long and thirty-five centimeters wide”여서 (D)다. (A)와 (B) 및 (C)는 이용 가능한 선반의 규격이다. including the cover는 덮개를 포함해라는 뜻이다."
+            "explain": "“Including the cover, it is forty-five centimeters long and thirty-five centimeters wide”여서 (D)다. (A) 40×40cm는 Plane 선반, (B) 50×30cm는 Quin 선반이다. (C) 50×40cm는 Rain과 Reed 선반의 규격으로 상자 자체의 크기가 아니다. including the cover는 덮개를 포함해라는 뜻이다."
           }
         ],
         "crossRefValidation": [
@@ -5931,7 +5931,7 @@
               ],
               "q": "렌 씨는 어느 시간대를 요청해야 하는가?"
             },
-            "explain": "북을 연주하므로 “reserve the main room”을 적용하고 준비 포함 30분을 7시 이후부터 7시 55분 전에 확보해야 한다. (A) R은 주 녹음실의 7:15~7:45다. (B)는 도착 전, (C)는 버스 출발 뒤에 끝나고, (D)는 작은 방이다. slot은 ‘예약 가능 시간대’다.",
+            "explain": "북을 연주하므로 “reserve the main room”을 적용하고 준비 포함 30분을 7시 이후부터 7시 55분 전에 확보해야 한다. (A) R은 주 녹음실의 7:15~7:45다. (B) P는 7시에 도착하면 7시 25분까지 25분만 남는다. (C) S는 7시 30분부터 30분을 쓰면 버스 출발 뒤에 끝나고, (D) Q는 악기를 연주할 수 없는 소형실이다. slot은 ‘예약 가능 시간대’다.",
             "crossRef": true
           },
           {
@@ -6120,7 +6120,7 @@
           {
             "title": "퀘이븐 박람회에 탁본 전시",
             "body": [
-              "퀘이븐 문화유산 박람회에서 옛 고가교의 돌 탁본을 전시한다. 봄에 교통 사무소가 아침 동안 아치 아래 통로를 닫은 뒤 미술 학생들이 탁본을 만들었다. 박람회 방문객은 학생들이 연습에 썼던 목재 무늬 하나를 탁본해 볼 수 있다. 원래 석재는 고가교에 그대로 남는다. 박람회에는 문양의 배치를 관람객이 볼 수 있게 아치 사진을 전시한다.",
+              "퀘이븐 문화유산 박람회에서 옛 고가교의 돌 탁본을 전시한다. 봄에 교통 사무소가 아침 동안 아치 아래 통로를 닫은 뒤 미술 학생들이 탁본을 만들었다. 박람회 방문객은 학생들이 연습용으로 만든 목재 문양 하나를 탁본해 볼 수 있다. 원래 석재는 고가교에 그대로 남는다. 박람회에는 문양의 배치를 관람객이 볼 수 있게 아치 사진을 전시한다.",
               "박람회 교육팀은 전시관에서 틀 두 개를 빌린다. 대여 약정에 따라 탁본은 보호 패널 뒤에 있어야 하고, 패널과 작품의 가장 높은 지점 사이에 최소 0.5센티미터의 간격이 필요하다. 관람객이 전시품에 손대지 못하게 접착제 없이 틀에 고정되는 패널을 써야 한다."
             ]
           },
