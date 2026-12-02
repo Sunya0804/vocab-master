@@ -150,7 +150,7 @@
           "object",
           "number"
         ],
-        "explain": "(B) ‘at the bottom of the stairs’는 계단 맨 아래 층계참을 가리킨다. (A)의 난간은 출입구를 가로막지 않고 옆 벽을 따라 나 있다. (C)의 의자는 보이지 않으며 (D)의 계단 단에는 매트가 없다. at the bottom of the stairs 계단 아래층에.",
+        "explain": "(B) ‘at the bottom of the stairs’는 계단 맨 아래 층계참을 가리킨다. (A)의 난간은 출입구를 가로막지 않고 옆 벽을 따라 나 있다. (C)의 의자는 보이지 않으며 (D)의 계단 단에는 매트가 없다. at the bottom of the stairs 계단 맨 아래에.",
         "image": "images/mock/m1-83-5.webp"
       },
       {
@@ -542,7 +542,7 @@
             "안내원은 저녁 열차를 탈 거예요."
           ]
         },
-        "explain": "‘What did the guide leave’는 남겨 둔 물건을 묻고, ‘A set of tickets for tomorrow’s group’(A)이 그 물건을 알려 준다. (B) 서랍 위 선반은 장소이며, (C) 저녁 열차는 안내원이 탈 교통편이다. a set of tickets 승차권 한 묶음.",
+        "explain": "‘What did the guide leave’는 남겨 둔 물건을 묻고, ‘A set of tickets for tomorrow’s group’(A)이 그 물건을 알려 준다. (B) 서랍 위 선반은 장소이며, (C) 저녁 열차는 안내원이 탈 교통편이다. a set of tickets 표 한 묶음.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -1750,7 +1750,7 @@
                 "음료 선반"
               ]
             },
-            "explain": "(D) “a trial of the airport shuttle's new drink shelf”에서 trial은 셔틀에 새로 단 음료 선반의 시험이다. (A)의 종이는 표가 아니라 컵이다. (B)의 운행로는 시험 환경이고 (C)의 사진은 결과를 기록할 수단이다. a trial of the new shelf 새 선반의 시험 운행."
+            "explain": "(D) “a trial of the airport shuttle's new drink shelf”에서 trial은 셔틀에 새로 단 음료 선반의 시험이다. (A)의 종이는 표가 아니라 컵이다. (B)의 운행로는 시험 환경이고 (C)의 사진은 결과를 기록할 수단이다. a trial of the new shelf 새 선반의 시험."
           },
           {
             "type": "intention",
@@ -2670,7 +2670,7 @@
                 "열차를 교체하고 있다."
               ]
             },
-            "explain": "(C) “while crews clean the stones beneath its roof”는 평소 승강장의 지붕 아래 돌을 청소한다는 뜻이다. (A)의 승강장 지붕이 아닌 택시 정류장 신설이 아니며 (B)의 매표소에는 직원이 남는다. (D)의 열차는 다른 승강장에서 출발한다. clean the stones beneath the roof 지붕 아래 돌을 청소하다."
+            "explain": "(C) “while crews clean the stones beneath its roof”는 평소 승강장의 지붕 아래 돌을 청소한다는 뜻이다. (A)처럼 택시 정류장에 새 지붕을 만드는 작업은 하지 않으며 (B)의 매표소에는 직원이 남는다. (D)의 열차는 다른 승강장에서 출발한다. clean the stones beneath the roof 지붕 아래 돌을 청소하다."
           },
           {
             "type": "intention",
@@ -3453,7 +3453,7 @@
         "test": 83,
         "type": "vocab",
         "difficulty": 2,
-        "q": "The maintenance team will ------- the bottom of each cabinet door so it no longer scrapes the new tile.",
+        "q": "The maintenance team will ------- the bottom of each cabinet door so it no longer scrapes the new tile. A few millimeters of wood must be removed from each door.",
         "choices": [
           "trim",
           "lift",
@@ -3461,8 +3461,8 @@
           "align"
         ],
         "answer": 0,
-        "ko": "시설팀은 보관장 문이 새 타일에 더는 긁히지 않도록 각 문의 아래쪽을 조금 잘라 낼 것이다.",
-        "explain": "‘the bottom of each cabinet door’가 새 타일에 쓸리지 않도록 밑단을 잘라 낸다는 뜻이므로 trim(A)이다. (B) lift는 들어 올리기, (C) stack은 포개어 쌓기, (D) align은 줄이나 위치 맞추기여서 문 밑단을 깎는 작업을 가리키지 않는다. trim the bottom of the door 문 아래쪽을 조금 잘라 내다."
+        "ko": "시설팀은 보관장 문이 새 타일에 더는 긁히지 않도록 각 문의 아래쪽을 다듬을 것이다. 문마다 나무를 몇 밀리미터 잘라 내야 한다.",
+        "explain": "‘A few millimeters of wood must be removed’라고 했으므로 문 아래쪽을 조금 잘라 내는 trim(A)이 맞다. (B) lift는 높이 들어 올리기, (C) stack은 포개기, (D) align은 위치를 맞추기로, 나무를 잘라 내는 작업을 뜻하지 않는다. trim the bottom of the door 문 아래쪽을 조금 잘라 내다."
       },
       {
         "id": "m-p5-83-06",
@@ -3519,14 +3519,14 @@
         "difficulty": 2,
         "q": "The guide will ------- the printed tour passes by date so that returning them to the office is easier.",
         "choices": [
-          "save",
+          "misplace",
           "sort",
-          "remove",
+          "tear",
           "hide"
         ],
         "answer": 1,
         "ko": "안내원은 투어 이용권을 사무실에 더 쉽게 돌려줄 수 있게 인쇄된 표를 날짜별로 분류한다.",
-        "explain": "사무실에 돌려보내기 쉽도록 인쇄한 표를 ‘by date’에 맞춰 분류하므로 sort(B)가 답이다. (A) save는 보관하거나 저장한다는 뜻이고, (C) remove는 치우기, (D) hide는 감추기여서 날짜별 정리를 표현하지 않는다. sort the passes by date 이용권을 날짜별로 분류하다."
+        "explain": "‘by date’에 따라 인쇄한 표를 분류하면 사무실에서 돌려받기 쉬우므로 sort(B)가 맞다. (A) misplace는 잘못된 곳에 두기, (C) tear는 찢기, (D) hide는 숨기기로, 날짜별 분류를 뜻하지 않는다. sort the passes by date 이용권을 날짜별로 분류하다."
       },
       {
         "id": "m-p5-83-10",
@@ -3666,18 +3666,18 @@
           "had left",
           "has left",
           "leave",
-          "left"
+          "leaves"
         ],
         "answer": 2,
         "ko": "내일 여섯 시까지 마지막 방문객이 떠나면 책임자가 저녁 식사 전에 뒷문을 닫을 수 있다.",
-        "explain": "내일 6시까지 떠나면 뒷문을 닫을 수 있다는 조건이다. 복수 주어 the last visitors의 if절에는 (C) leave가 맞다. (A) had left는 과거완료이고 (D) left는 과거형으로 이 현실 조건의 시제와 어울리지 않는다. (B) has left는 복수 주어와 수가 맞지 않는다. leave by six tomorrow 내일 6시까지 떠나다."
+        "explain": "‘by six tomorrow’까지 방문객이 떠나면 뒷문을 닫을 수 있다는 미래 조건이다. if절의 복수 주어 ‘the last visitors’에는 현재형 leave(C)가 맞다. (A) had left는 과거완료이고, (B) has left와 (D) leaves는 단수 주어에 쓰는 형태다. leave by six tomorrow 내일 6시까지 떠나다."
       },
       {
         "id": "m-p5-83-19",
         "test": 83,
         "type": "vocab",
         "difficulty": 3,
-        "q": "The photographer asked whether the archive could ------- a copy of the old station picture to hang in the waiting room.",
+        "q": "The photographer asked whether the archive could ------- him with a copy of the old station picture to hang in the waiting room.",
         "choices": [
           "supply",
           "estimate",
@@ -3686,7 +3686,7 @@
         ],
         "answer": 0,
         "ko": "사진작가는 기록 보관소에 대기실에 걸 기차역 옛 사진 사본을 제공할 수 있는지 물었다.",
-        "explain": "대기실에 걸 사진 사본을 기록 보관소에서 제공할 수 있는지 묻고 있으므로 supply(A)가 답이다. (B) estimate는 추산, (C) detect는 발견이나 감지이며, (D) borrow는 보관소가 오히려 다른 곳에서 사본을 빌리는 동작이다. supply a copy 사본을 제공하다."
+        "explain": "‘him with a copy’처럼 공급받는 사람 뒤에 제공하는 물건이 오므로 supply(A)가 맞다. (B) estimate는 추산하다, (C) detect는 감지하다로 사본을 제공한다는 뜻이 되지 않는다. (D) borrow는 빌려 오는 동작이고 빌리는 상대와 물건을 이 순서로 연결하지 않는다. supply someone with a copy 누군가에게 사본을 제공하다."
       },
       {
         "id": "m-p5-83-20",
@@ -3734,7 +3734,7 @@
         ],
         "answer": 3,
         "ko": "객실 배치도 두 가지 중 어느 쪽에도 서비스 입구 옆 세면실이 없다.",
-        "explain": "두 안 가운데 어느 쪽에도 서비스 출입구 옆 화장실이 없다는 말은 단수 동사 ‘includes’의 주어 neither(D)로 완성된다. (A) them은 목적격, (B) theirs는 복수의 설계안을 가리켜 단수 동사와 맞지 않고, (C) either of는 뒤에 ‘the plans’ 같은 목적어가 필요하다. neither of the two plans 두 도면 중 어느 쪽도 아님."
+        "explain": "두 안 가운데 어느 쪽에도 서비스 출입구 옆 화장실이 없다는 말은 단수 동사 ‘includes’의 주어 neither(D)로 완성된다. (A) them은 목적격, (B) theirs는 소유자를 나타낼 선행 맥락 없이 어느 설계안인지를 나타낼 수 없고, (C) either of는 뒤에 ‘the plans’ 같은 목적어가 필요하다. neither of the two plans 두 도면 중 어느 쪽도 아님."
       },
       {
         "id": "m-p5-83-23",
@@ -3789,7 +3789,7 @@
         "test": 83,
         "type": "vocab",
         "difficulty": 1,
-        "q": "The reception clerk will ------- the room key only after receiving the visitor's completed form.",
+        "q": "The reception clerk will ------- the room key to the guest only after receiving the visitor's completed form.",
         "choices": [
           "issue",
           "cancel",
@@ -3797,7 +3797,7 @@
           "store"
         ],
         "answer": 0,
-        "ko": "접수 직원은 방문객이 작성한 양식을 받은 후에만 객실 열쇠를 내줄 것이다.",
+        "ko": "접수 직원은 방문객이 작성한 양식을 받은 후에만 투숙객에게 객실 열쇠를 내줄 것이다.",
         "explain": "기입된 양식을 받아야만 손님에게 열쇠를 내준다는 절차이므로 issue(A)가 맞다. (B) cancel은 취소, (C) lose는 분실, (D) store는 보관이어서 접수 완료 후 열쇠를 건네는 행위를 나타내지 않는다. issue the room key 객실 열쇠를 내주다."
       },
       {
@@ -5233,7 +5233,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 알맞은 곳은? “연수생은 그 수업에서 열쇠를 쓸 수 있지만 이후 방문을 위해 갖고 있을 수는 없습니다.”",
+              "q": "다음 문장이 들어가기에 가장 알맞은 곳은? “연수생은 그 연습에 열쇠를 쓸 수 있지만 이후 방문을 위해 갖고 있을 수는 없습니다.”",
               "choices": [
                 "[1]",
                 "[2]",
