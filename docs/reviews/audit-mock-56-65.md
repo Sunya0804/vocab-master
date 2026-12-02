@@ -9,6 +9,7 @@
 | 60 | 200 | 16 | 10 | 2 |
 | 61 | 200 | 8 | 10 | 3 |
 | 62 | 200 | 12 | 9 | 2 |
+| 63 | 200 | 10 | 9 | 1 |
 
 ## 지적 사항
 
@@ -201,3 +202,23 @@
 | m-p7-62-09 3번 | high | 질문은 `issued`가 3문단에 있다고 하지만 단어는 5문단의 `After the visa is issued`에 있다. | 질문을 `In the paragraph beginning “Applicants who make a mistake,” the word “issued” is closest in meaning to …`로 고치고 한국어도 마지막 문단을 가리키게 한다. |
 | m-p7-62-11 2번 | high | Flex가 위탁 수하물 두 개를 포함한다고 한 문단에서 동시에 Flex의 두 번째 위탁에 25달러를 요구한다. | 마지막 부분을 `A second checked bag on Classic costs $35. A third checked bag on Flex costs $25.`로 바꾸고 동일한 수량을 한국어에 반영한다. |
 | m-p7-62-14 4번 | critical | 40분 늦은 반납에 시간당 15달러를 비례 계산하면 10달러, 시작된 시간 단위를 올림하면 15달러다. 양쪽 금액이 보기인데 약관에 계산 방식이 없다. | 약관을 `If a car is returned more than 30 minutes late, we charge $15 for each started hour of delay, up to the cost of one full day.`로 고친다. |
+| m-p1-63-01 | critical | 사진에는 조리사 한 명만 있다. 접시 위로 기구를 내미는 자세는 보이지만 소스와 국자를 식별할 수 없고 alt의 두 번째 조리사와 오븐도 보이지 않는다. | 정답을 `A cook is holding a utensil above a plate.` / `요리사가 접시 위에 조리 도구를 들고 있다.`로, alt를 `조리사 한 명 앞 탁자에 그릇과 접시가 놓여 있다.`로 고친다. |
+| m-p1-63-02 | high | 사진의 종이는 탁자 위에 있다. alt는 같은 종이를 여성이 왼손에 들었다고 설명한다. 사진의 왼쪽에는 작은 직사각형 장치도 있다. | alt를 `여자가 탁자 위 종이에 펜을 대고 서 있다. 종이 왼쪽에는 작은 직사각형 장치가 놓여 있다.`로 바꾼다. |
+| m-p1-63-04 | critical | 사진에 보이는 것은 쟁반 위에 놓인 컵 다섯 개다. 컵이 뒤집혀 있다는 근거가 없고 건조대, 싱크대, 찬장, 접시 더미는 확인되지 않는다. | 정답을 `Five cups are lined up on a tray.` / `쟁반에 컵 다섯 개가 나란히 놓여 있다.`로 바꾸고 alt와 해설도 컵 수와 위치에 맞춘다. |
+| m-p1-63-05 | high | 쟁반을 든 직원 한 명만 보이며, 컵은 세 개다. alt·해설의 남자 직원, 펼쳐진 파라솔과 야외 테라스는 보이지 않는다. | alt를 `여자 한 명이 컵 세 개가 담긴 쟁반을 들고 서 있고 오른쪽에 빈 의자가 있다.`로 바꾼다. 해설은 이 자세를 정답 근거로 든다. |
+| m-p1-63-06 | high | 사진에는 카운터 위 병 다섯 개가 보이지만 alt는 네 개라고 적었다. 푸드트럭과 서비스 창이 열렸는지도 확인되지 않는다. | alt를 `격자무늬 벽 앞 카운터에 라벨이 붙은 병 다섯 개가 나란히 놓여 있다.`로 바꾸고 오답 `The service window is closed.`를 `The bottles are stacked on top of one another.`로 교체한다. |
+| m-p1-63-01~06 | medium | Part 1의 무채색 3D 렌더 여섯 장에서 컵과 도구의 표면이 단순화돼 내용물과 물체의 방향이 흐릿하다. | 실제 조리대와 식당에서 촬영한 사진으로 교체한다. 4번의 원래 정답을 유지하려면 투명한 컵의 입구와 바닥이 구별되고 건조대에 뒤집혀 있는 모습을 보여 준다. |
+| m-p2-63-15 | high | 유제품을 뺀 수프를 요청했는데 현재 육수에 버터가 든 상태에서 `We can`이라고 답한다. 버터 든 육수를 무엇으로 대체할지 안내하지 않는다. | `Yes. We can make it with our dairy-free vegetable stock.` / `네. 유제품이 들어가지 않은 채소 육수로 만들어 드릴 수 있어요.`로 바꾼다. |
+| m-p3-63-06 3번 | critical | 마지막 `You do`는 직전 질문을 한 M2에게 답한다. M2는 `the quiet server`와 함께 상을 차리겠다고 했으므로 대본이 담당 서버를 별개의 사람으로 제시한다. | 정답을 `The man who will set the corner table` / `구석 테이블을 차리겠다고 한 남자`로 바꾼다. 해설은 `여자가 “You do”라고 답한 상대는 M2다.`로 고친다. |
+| m-p3-63-09 1번 | critical | 시청은 이메일로 답신했다. 여자가 답신을 받지 못한 이유는 스팸 필터이고, 신청서가 불완전한 것은 허가가 나오지 않은 이유다. | 질문을 `Why hasn't the permit application been approved?` / `허가 신청이 아직 승인되지 않은 이유는 무엇인가?`로 바꾸고, 스팸 관련 사실은 2번에 둔다. |
+| m-p3-63-12 3번 | high | 표의 밀가루는 15개로 예상치 25개보다 10개 적다. 대본의 하역장 2개를 더해도 8개가 모자라므로 밀가루가 단순 집계 오류라는 해설이 성립하지 않는다. | 표의 밀가루 행을 `Flour \| 23 \| 25 \| -2`로 고친다. 해설을 `하역장의 두 포대를 더하면 밀가루는 25개로 일치한다. 올리브유는 카놀라유가 배송되어 6개 부족하다.`로 바꾼다. |
+| m-p4-63-07 3번 | high | 대본은 판매대 근처 쓰레기통을 이용해 달라고 하며 분리배출하라는 지시는 없다. 보기에서 `sort`를 추가했다. | 정답을 `Put it in the bins near the stalls` / `판매대 근처 쓰레기통에 버린다`로 고친다. |
+| m-p5-63-01 | critical | `insure that`도 미국 영어에서 `ensure that`과 같은 뜻으로 쓰인다. 이 문장만으로 둘 중 하나를 배제할 수 없다. | `insure`를 `enclose`로 바꾼다. 해설에 `ensure that은 뒤에 나오는 결과를 보장한다는 뜻이다.`라고 적는다. |
+| m-p5-63-16 | critical | `rested for ten minutes before it was served`와 `had been resting for ten minutes before it was served`는 모두 조리 후 10분간 둔 상태를 설명한다. | `rested`를 `rests`로 교체하고, 해설에서 서빙 시점까지 이어진 상태를 과거완료진행형이 나타낸다고 적는다. |
+| m-p5-63-26 | critical | `require that` 뒤에 `be stored`를 쓰는 가정법과 `is stored`를 쓰는 영국 영어 용법 모두 가능하다. | 오답 `is stored`를 `are stored`로 교체한다. `seafood`를 불가산 단수로 사용한 이 문장에서는 `are stored`가 맞지 않는다. |
+| m-p5-63-29 | critical | `usage of local ingredients`도 지역 식재료를 사용하는 행위를 뜻한다. 해설의 용법·사용량으로만 한정하는 구별은 이 문맥에 적용할 수 없다. | `usage`를 `usable`로 교체한다. 해설을 `the chef's use of local ingredients는 셰프가 지역 식재료를 사용하는 것을 뜻한다.`로 바꾼다. |
+| m-p6-63-02 4번 | critical | 단체가 도착할 때 `When`과 도착 전에 `Before` 모두 착석 전에 최종 인원을 확인하라는 자연스러운 절차다. | 지문을 `{4} the group checks in at the host stand, confirm the final number before seating them.`으로 바꾸고 `Before`를 `In case`로 교체한다. |
+| m-p7-63-06 3번 | high | 공지의 불이익은 `next year`에 초대하지 않는 것이다. 정답은 향후 모든 축제에 초대받지 못한다고 넓혀 말한다. | 정답을 `They will not be invited back next year.` / `다음 해 축제에 다시 초대되지 않는다.`로 고친다. |
+| m-p7-63-11 3번 | critical | 9일 전에 접수돼 14일 사전 예약 요건을 어겼다. 보증금 448.50달러는 기본 패키지의 25%일 뿐이며, 커피와 디저트를 포함한 주문액 2,158달러의 25%는 539.50달러다. | 안내문을 `A deposit of 25 percent of the base package price, excluding extras, is required to hold the date.`로 고친다. 해설에 추가 항목을 제외한 기본 금액 1,794달러의 25%라는 계산을 넣는다. |
+| m-p7-63-11 4번 | high | `China`는 식기 문맥에서 도자기 식기라는 뜻이다. 번역 보기와 해설의 `중국기`는 해당 물품을 설명하지 못한다. | 한국어 보기는 `모든 패키지에 도자기 식기와 서빙 인력이 포함된다.`로, 해설은 `도자기 식기와 2시간의 서빙 인력은 그랜드 하스에만 포함된다.`로 바꾼다. |
+| m-p7-63-13 4번 | high | 9달러는 특별식 추가 요금이다. 질문은 두 특별식의 전체 요금을 물어 기본 저녁 식사 2인분 92달러를 포함하는 해석도 생긴다. | 질문을 `What is the total surcharge for the two special dietary meals?` / `특별식 두 인분의 추가 요금 합계는 얼마인가?`로 고친다. |
