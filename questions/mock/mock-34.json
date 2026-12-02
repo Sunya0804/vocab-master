@@ -7,18 +7,18 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "office",
-        "alt": "남자가 책상 앞에 서서 상판 위 종이에 펜을 대고 있다. 옆에 다른 종이 한 장이 놓여 있다.",
+        "alt": "책상 뒤에 서 있는 남자가 상판의 종이 한 장 쪽으로 손을 뻗고 있다. 옆에 종이 한 장이 더 놓여 있다.",
         "choices": [
-          "He's reading a document aloud.",
-          "He's signing a document at his desk.",
+          "He's sitting in front of a computer.",
+          "He's reaching toward a sheet of paper on the desk.",
           "He's putting the pen into a drawer.",
           "He's stamping a form with a seal."
         ],
         "answer": 1,
         "ko": {
           "choices": [
-            "남자가 서류를 소리 내어 읽고 있다.",
-            "남자가 책상에서 서류에 서명하고 있다.",
+            "남자가 컴퓨터 앞에 앉아 있다.",
+            "남자가 책상 위의 종이 한 장 쪽으로 손을 뻗고 있다.",
             "남자가 펜을 서랍에 넣고 있다.",
             "남자가 서식에 도장을 찍고 있다."
           ]
@@ -28,7 +28,7 @@
           "action",
           "association"
         ],
-        "explain": "(B) 'signing a document'는 문서에 서명한다는 뜻이다. 남자의 손이 펜을 잡고 펼친 종이 위에 끝을 대고 있다. (A)는 문서를 손에 들어 읽지 않는다, (C)는 남자는 펜을 서랍에 넣지 않는다, (D)는 손에 도장이 아닌 펜을 들고 있다.",
+        "explain": "남자가 탁자 뒤에 서서 상판에 놓인 종이 쪽으로 손을 뻗고 있으므로 (B)다. 컴퓨터 앞에 앉아 있다는 (A)와 다르고, (C)의 서랍에 손을 넣지 않는다. (D) 도장을 누르는 모습도 없다. reach toward는 어떤 곳을 향해 손을 뻗다라는 뜻이다.",
         "id": "m-p1-34-01",
         "test": 34,
         "image": "images/mock/m1-34-1-v2.webp"
@@ -69,7 +69,7 @@
         "place": "office",
         "alt": "두 사람이 열린 노트북을 사이에 두고 탁자 뒤에 서 있다. 노트북 오른쪽에 종이 몇 장이 놓여 있다.",
         "choices": [
-          "Two coworkers are looking at a laptop together.",
+          "Two people are standing next to the same laptop.",
           "They're sitting at separate desks.",
           "The woman is closing the laptop.",
           "They're writing on a whiteboard."
@@ -77,7 +77,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "두 동료가 함께 노트북을 보고 있다.",
+            "두 사람이 같은 노트북 옆에 서 있다.",
             "두 사람이 각자 책상에 앉아 있다.",
             "여자가 노트북을 닫고 있다.",
             "두 사람이 화이트보드에 글을 쓰고 있다."
@@ -88,7 +88,7 @@
           "action",
           "absent"
         ],
-        "explain": "(A) 'looking at a laptop together'는 노트북 한 대를 함께 살펴보는 모습이다. 열린 화면이 두 사람 사이 탁자 위에 있고 두 사람은 그쪽을 보고 있다. (B)는 두 사람이 각각의 책상에 앉아 있지 않다, (C)는 노트북 화면은 열린 상태다, (D)는 화이트보드에 쓰는 장면이 없다.",
+        "explain": "탁자 위 열린 노트북 한 대 가까이에 두 사람이 서 있으므로 (A)다. (B) 각자의 책상에 앉아 있지 않고 (C) 여자는 노트북 덮개에 손을 대지 않는다. (D) 화이트보드에 글씨를 쓰는 사람도 없다. next to는 대상 바로 옆에라는 뜻이다.",
         "id": "m-p1-34-03",
         "test": 34,
         "image": "images/mock/m1-34-3-v2.webp"
@@ -127,18 +127,18 @@
         "difficulty": 3,
         "photoType": "object",
         "place": "lab",
-        "alt": "작업대 위에 뚜껑이 닫힌 원심분리 장비 두 대가 나란히 놓여 있고 앞쪽에 시험관이 꽂힌 거치대가 있다.",
+        "alt": "둥근 덮개가 달린 같은 모양의 장비 두 대가 작업대 위에 나란히 놓여 있다. 앞에는 시험관을 꽂은 거치대가 있다.",
         "choices": [
-          "The lids of the centrifuges are open.",
-          "Two centrifuges stand side by side on a bench.",
+          "Both machines have their lids open.",
+          "Two matching machines sit side by side on the bench.",
           "A technician is loading tubes into a machine.",
           "The tube rack is mounted on the wall."
         ],
         "answer": 1,
         "ko": {
           "choices": [
-            "원심분리기들의 뚜껑이 열려 있다.",
-            "원심분리기 두 대가 작업대 위에 나란히 서 있다.",
+            "장비 두 대의 뚜껑이 모두 열려 있다.",
+            "같은 모양의 장비 두 대가 작업대에 나란히 놓여 있다.",
             "기사가 기계에 시험관을 넣고 있다.",
             "시험관 거치대가 벽에 설치되어 있다."
           ]
@@ -148,7 +148,7 @@
           "absent",
           "position"
         ],
-        "explain": "(B) 'two centrifuges stand side by side'는 원심분리기 두 대가 나란히 있다는 뜻이다. 둥근 상단 뚜껑이 있는 두 장비가 작업대 위에 있다. (A)는 두 장비 모두 둥근 뚜껑을 닫았다, (C)는 관을 장비에 넣는 작업자가 없다, (D)는 거치대는 벽이 아니라 작업대 위에 놓였다.",
+        "explain": "같은 크기와 모양의 장비가 탁자에 나란히 놓여 있어 (B)다. (A) 위의 둥근 덮개는 닫혀 있고 (C) 관을 넣는 사람은 없다. (D) 거치대는 벽에 달려 있지 않고 장비 앞 탁자 위에 놓여 있다. side by side는 두 개가 나란히 있다는 뜻이다.",
         "id": "m-p1-34-05",
         "test": 34,
         "image": "images/mock/m1-34-5-v2.webp"
@@ -157,12 +157,12 @@
         "difficulty": 3,
         "photoType": "object",
         "place": "street",
-        "alt": "바닥에 펼친 사각 고무 덮개가 있고 양끝으로 검은 전선이 나와 있다.",
+        "alt": "바닥에 사각 매트 한 장이 평평하게 놓여 있다. 양쪽에서 검은 전선 끝이 드러난다.",
         "choices": [
           "The mats have been rolled up on the sidewalk.",
           "A worker is laying cables along the street.",
           "The wires are hanging above the street.",
-          "Cables on the sidewalk are covered with mats."
+          "Cable ends stick out from beneath a mat."
         ],
         "answer": 3,
         "ko": {
@@ -170,7 +170,7 @@
             "보도 위 매트들이 말려 있다.",
             "작업자가 거리를 따라 전선을 깔고 있다.",
             "전선들이 거리 위에 매달려 있다.",
-            "보도의 전선들이 매트로 덮여 있다."
+            "매트 아래에서 전선 끝이 나와 있다."
           ]
         },
         "trap": [
@@ -178,7 +178,7 @@
           "absent",
           "position"
         ],
-        "explain": "(D) 'cables are covered with mats'는 전선이 덮개 아래에 있다는 뜻이다. 바닥에 평평하게 놓인 고무 덮개 양옆으로 전선 끝이 드러난다. (A)는 덮개는 말리지 않고 펼쳐져 있다, (B)는 전선을 까는 작업자가 사진에 없다, (C)는 전선은 높은 곳에 매달리지 않고 바닥을 지난다.",
+        "explain": "바닥에 놓인 매트 양옆으로 전선 끝이 나와 있으므로 (D)다. (A) 매트는 말려 있지 않고, (B) 전선을 설치하는 사람은 없다. (C) 전선이 공중에 매달린 것도 아니다. stick out은 어떤 것의 밖으로 튀어나오다라는 뜻이다.",
         "id": "m-p1-34-06",
         "test": 34,
         "image": "images/mock/m1-34-6-v2.webp"
@@ -355,7 +355,7 @@
           "choices": [
             "이맘때 항구가 정말 좋아요.",
             "6시면 저는 괜찮아요.",
-            "그럼요, 어느 날짜로 하시겠어요?"
+            "그럼요. 어느 날 저녁으로 예약해 드릴까요?"
           ]
         },
         "trap": [
@@ -911,7 +911,7 @@
         "choices": [
           "The presentation went well.",
           "Yes, the venue is downtown.",
-          "The venue coordinator is away until Monday."
+          "Not yet. The venue coordinator is away until Monday."
         ],
         "answer": 2,
         "ko": {
@@ -919,14 +919,14 @@
           "choices": [
             "발표는 잘 끝났어요.",
             "네, 행사장은 시내에 있어요.",
-            "행사장 담당자가 월요일까지 자리에 없대요."
+            "아직이요. 행사장 담당자가 월요일까지 자리에 없어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“The venue coordinator is away until Monday”는 장비 확정을 알려 줄 담당자가 월요일까지 자리를 비운다는 답이므로 (C)다. (A)는 이미 끝난 발표의 평가이고, (B)는 장소가 도심이라는 사실을 확인한다. audiovisual equipment는 발표에 쓰는 음향·영상 장비다.",
+        "explain": "“Not yet. The venue coordinator is away until Monday”는 담당자가 자리를 비워 아직 장비를 확정하지 않았다는 (C)의 응답이다. (A)는 이미 끝난 발표의 평가이고, (B)의 Yes가 확인하는 내용은 장비 대신 행사장의 위치다. audiovisual equipment는 발표에 쓰는 음향·영상 장비다.",
         "test": 34,
         "id": "m-p2-34-25",
         "choiceOrder": [
@@ -2353,7 +2353,7 @@
           },
           {
             "type": "detail",
-            "q": "How much is the van fare?",
+            "q": "What is the charge for the van alone?",
             "choices": [
               "Twelve dollars",
               "Twenty-two dollars",
@@ -2362,7 +2362,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "밴 요금은 얼마인가?",
+              "q": "탑승객 운임을 뺀 밴 자체의 요금은 얼마인가?",
               "choices": [
                 "12달러",
                 "22달러",
@@ -3133,7 +3133,7 @@
             "q": "What does the speaker mean by \"You'll still hear the same beep at the register\"?",
             "choices": [
               "The registers are being replaced.",
-              "Paying works the same as before.",
+              "Shoppers can still scan the card as usual.",
               "The card makes a warning sound.",
               "Points must be added manually."
             ],
@@ -3142,7 +3142,7 @@
               "q": "화자가 \"계산대에서 들리는 소리는 그대로\"라고 말한 의도는 무엇인가?",
               "choices": [
                 "계산대가 교체된다.",
-                "결제 방식은 전과 같다.",
+                "고객은 전과 같이 카드를 스캔할 수 있다.",
                 "카드에서 경고음이 난다.",
                 "포인트를 직접 적립해야 한다."
               ]
@@ -3915,7 +3915,7 @@
         "test": 34,
         "type": "prep-conj",
         "difficulty": 3,
-        "q": "------- having sold every ticket, the organizers decided not to add a second show.",
+        "q": "------- the complete sellout, the organizers decided not to add a second show.",
         "choices": [
           "Unless",
           "Although",
@@ -3924,7 +3924,7 @@
         ],
         "answer": 3,
         "ko": "티켓이 모두 팔렸는데도 주최 측은 두 번째 공연을 추가하지 않기로 했다.",
-        "explain": "(D) having sold는 동명사구이고 매진에도 두 번째 공연을 추가하지 않았으므로 양보의 전치사가 필요하다. (A) Unless는 실제 매진에도 이어진 결과가 아니라 부정 조건을 나타낸다 / (B) Although 뒤에는 여기서 매진 사실을 밝히는 절이 필요하다 / (C) Because는 접속사라 이 동명사구를 받지 못한다. 핵심 표현은 ‘despite ~에도 불구하고’.",
+        "explain": "“the complete sellout”은 표가 전부 팔렸다는 뜻이다. 그럼에도 회차를 늘리지 않았으므로 명사구와 함께 양보를 나타내는 (D) Despite가 맞다. (A) Unless는 부정 조건, (B) Although는 양보 절, (C) Because는 원인 절을 이끈다. 이 문장에서 세 접속사 모두 the complete sellout만을 받을 수 없다.",
         "choiceOrder": [
           3,
           1,
@@ -4933,7 +4933,7 @@
           },
           {
             "type": "detail",
-            "q": "What will be available from 10:30?",
+            "q": "What becomes available at 10:30?",
             "choices": [
               "A replacement laptop",
               "Coffee in the foyer",
@@ -4942,7 +4942,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "10시 30분부터 이용할 수 있는 것은 무엇인가?",
+              "q": "10시 30분부터 새로 이용할 수 있게 되는 것은 무엇인가?",
               "choices": [
                 "교체용 노트북",
                 "로비의 커피",
@@ -5015,7 +5015,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "오전 7시 30분 전에 가든 룸에서 이용할 수 있는 조식은 무엇인가?",
+              "q": "오전 7시 30분 전에 가든 룸에서 이용할 수 있는 유일한 조식 선택지는 무엇인가?",
               "choices": [
                 "조식 봉투",
                 "주문 요리",
@@ -5740,7 +5740,7 @@
                 "[4]"
               ]
             },
-            "explain": "“The change removed 18,000 bottles from its waste in the first year”에서 바로 그 감소량을 받는 [1]이 알맞아 (A)다. (B) [2]는 물맛과 필터, (C) [3]은 빌려주는 유리병, (D) [4]는 투자비 회수를 다룬다. reduction in waste는 폐기물 발생량의 감소다."
+            "explain": "“removed 18,000 bottles from its waste in the first year” 바로 뒤인 (A) [1]에서 That reduction이 그만큼의 플라스틱 감소를 받는다. (B) [2]는 물맛과 필터, (C) [3]은 빌려주는 유리병을 다룬다. (D) [4]의 14개월은 투자비 회수 기간이다. reduction in waste는 폐기물량 감소다."
           }
         ]
       },
@@ -5878,7 +5878,7 @@
             ],
             "body": [
               "Bay Point Boat Hire has single and double kayaks and small rowing boats for use on the sheltered water inside the bay. Buoyancy aids, paddles, and a waterproof map are supplied with every boat, and a short safety talk is given before you leave the shore. A small shop at the jetty sells waterproof phone cases and sun hats.",
-              "Half day, up to four hours: $45. Full day, up to eight hours: $70. Evening, after 5:00 P.M. and up to three hours: $38.",
+              "Half day, up to four hours: $45. Full day, up to eight hours: $70. Late afternoon (April to September only), starting at 2:30 P.M. or later and up to three hours: $38.",
               "A deposit of $50 per boat is taken at collection and returned when the boat comes back on time and undamaged. A lost paddle is charged at $35 and a lost buoyancy aid at $28; these amounts are taken from the deposit.",
               "Boats must be back at the jetty 30 minutes before the office closes. The office closes at 6:00 P.M. from April to September and at 4:30 P.M. in October. Groups hiring six boats or more receive 15 percent off the hire charge; the deposit is not reduced.",
               "If the wind rises above 20 knots, the office will not let boats out, and any payment already made is returned in full. A booking is held for 20 minutes after the agreed time; after that the boat may be given to another customer."
@@ -5935,7 +5935,7 @@
             ],
             "body": [
               "베이 포인트 보트 대여는 만 안쪽 잔잔한 물에서 쓸 1인승·2인승 카약과 작은 노 젓는 배를 갖추고 있습니다. 모든 배에 구명조끼와 노, 방수 지도를 제공하며, 출발 전에 짧은 안전 교육을 합니다. 부두의 작은 상점에서는 방수 휴대전화 케이스와 모자를 판매합니다.",
-              "반나절, 최대 4시간: 45달러. 종일, 최대 8시간: 70달러. 저녁, 오후 5시 이후 최대 3시간: 38달러.",
+              "반나절, 최대 4시간: 45달러. 종일, 최대 8시간: 70달러. 늦은 오후, 4~9월 오후 2시 30분부터 최대 3시간: 38달러.",
               "배를 찾을 때 배 한 척당 50달러의 보증금을 받고, 제시간에 손상 없이 돌아오면 돌려드립니다. 노를 잃어버리면 35달러, 구명조끼를 잃어버리면 28달러를 받으며 이 금액은 보증금에서 차감합니다.",
               "배는 사무실이 닫기 30분 전까지 부두로 돌아와야 합니다. 사무실은 4월부터 9월까지 오후 6시, 10월에는 오후 4시 30분에 닫습니다. 배를 여섯 척 이상 빌리는 단체는 대여료에서 15퍼센트를 할인받으며 보증금은 줄지 않습니다.",
               "바람이 20노트를 넘으면 사무실은 배를 내보내지 않으며 이미 낸 금액은 전액 돌려드립니다. 예약은 약속한 시각에서 20분간 유지되며, 그 뒤에는 다른 고객에게 배가 배정될 수 있습니다."
@@ -6321,7 +6321,7 @@
             ],
             "body": [
               "Dear Ms. Marchetti,",
-              "We are happy with the quotation and will send the deposit this week. Two changes, please.",
+              "We are happy with the quotation and will send the deposit this week. A few changes, please.",
               "Our chief executive will now speak at the end of the evening, and her speech is likely to run until midnight. Please keep the crew until she has finished.",
               "We would also prefer the equipment to be collected on the morning of 13 June rather than on the night of the launch, so that our staff can take their time clearing the showroom.",
               "Finally, we will not need the second screen after all.",
@@ -6370,7 +6370,7 @@
             ],
             "body": [
               "마르케티 씨께,",
-              "견적에 만족하며 이번 주에 예약금을 보내겠습니다. 두 가지를 변경하고자 합니다.",
+              "견적에 만족하며 이번 주에 예약금을 보내겠습니다. 몇 가지를 변경하고자 합니다.",
               "대표이사가 이제 저녁 마지막에 연설하며, 연설은 자정까지 이어질 것 같습니다. 연설이 끝날 때까지 작업 인력을 남겨 주십시오.",
               "또한 행사 당일 밤이 아니라 6월 13일 아침에 장비를 수거해 주시면 좋겠습니다. 직원들이 쇼룸을 천천히 정리할 수 있도록 하기 위해서입니다.",
               "마지막으로 두 번째 스크린은 결국 필요하지 않게 되었습니다.",
@@ -6702,18 +6702,18 @@
             "q": "What is not covered by the pass?",
             "choices": [
               "General entry to the Harbour Museum",
-              "Entry for children under 16",
+              "General entry for children under 16 accompanied by an adult pass holder",
               "Special exhibitions",
-              "The Botanical Glasshouse"
+              "General entry to the Botanical Glasshouse"
             ],
             "answer": 2,
             "ko": {
               "q": "패스에 포함되지 않는 것은?",
               "choices": [
                 "하버 박물관 일반 입장",
-                "16세 미만 어린이 입장",
+                "패스를 가진 성인과 함께 온 만 16세 미만 어린이의 일반 입장",
                 "특별전",
-                "식물 온실"
+                "식물 온실 일반 입장"
               ]
             },
             "explain": "“Not special exhibitions, which are ticketed separately”라고 했으므로 (C)다. (A) 하버의 일반 입장은 적용 대상이고, (B) 만 16세 미만은 패스를 가진 성인과 함께 무료로 들어가며, (D) 식물 온실도 표의 제휴 시설이다. ticketed separately는 별도 입장권이 필요하다는 뜻이다."

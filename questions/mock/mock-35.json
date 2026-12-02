@@ -7,11 +7,11 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "street",
-        "alt": "남자가 난간 앞에 서서 두 손으로 지도를 펼쳐 들고 있다.",
+        "alt": "난간 앞에 서 있는 남자가 선이 그려진 큰 종이를 두 손으로 몸 앞에 들고 있다.",
         "choices": [
           "He's rolling up a large map.",
           "He's putting a map into his backpack.",
-          "He's holding an open map on the street.",
+          "He's holding a large sheet of paper in front of him.",
           "He's sitting on a bench with a map."
         ],
         "answer": 2,
@@ -19,7 +19,7 @@
           "choices": [
             "남자가 큰 지도를 말아 올리고 있다.",
             "남자가 지도를 배낭에 넣고 있다.",
-            "남자가 거리에서 지도를 펼치고 있다.",
+            "남자가 큰 종이 한 장을 몸 앞에 들고 있다.",
             "남자가 벤치에 앉아 지도를 보고 있다."
           ]
         },
@@ -28,7 +28,7 @@
           "action",
           "position"
         ],
-        "explain": "(C) 'holding an open map'는 펼친 지도를 들고 있다는 뜻이다. 길이 그려진 종이를 두 손으로 펼쳐 몸 앞에 들고 있다. (A)는 지도는 말리지 않고 평평하게 펼쳐져 있다, (B)는 남자가 배낭을 들고 있지 않다, (D)는 남자는 앉지 않고 두 발로 서 있다.",
+        "explain": "남자가 선이 그려진 큰 종이를 두 손으로 몸 앞에 들고 있어 (C)다. (A) 종이는 말려 있지 않고 (B) 남자는 배낭에 넣지 않는다. (D) 벤치에 앉지 않고 두 발로 서 있다. in front of는 어떤 대상의 앞에라는 뜻이다.",
         "id": "m-p1-35-01",
         "test": 35,
         "image": "images/mock/m1-35-1-v2.webp"
@@ -37,9 +37,9 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "restaurant",
-        "alt": "조리대 뒤에 여자가 서 있다. 조리대에는 빵이 든 바구니와 그 왼쪽에 포갠 접시들이 놓여 있다.",
+        "alt": "여자가 조리대 뒤에 서 있다. 조리대에는 둥근 물건을 담은 바구니와 포개 놓은 접시들이 놓여 있다.",
         "choices": [
-          "A basket of bread is on the counter.",
+          "A basket is on the counter beside a stack of plates.",
           "She's taking bread out of an oven.",
           "She's clearing the plates from the table.",
           "The basket is empty on the table."
@@ -47,7 +47,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "조리대 위에 빵이 담긴 바구니가 놓여 있다.",
+            "조리대 위에 바구니와 접시 여러 장을 포갠 것이 나란히 놓여 있다.",
             "여자가 오븐에서 빵을 꺼내고 있다.",
             "여자가 테이블에서 접시를 치우고 있다.",
             "테이블 위 바구니가 비어 있다."
@@ -58,7 +58,7 @@
           "action",
           "position"
         ],
-        "explain": "(A) 'a basket of bread'는 빵이 담긴 바구니다. 바구니는 조리대에 놓였고 그 안에 둥근 빵이 여러 개 있다. (B)는 빵을 꺼내는 오븐이 보이지 않는다, (C)는 왼쪽 접시는 쌓인 채 있다, (D)는 바구니 안에 빵이 보인다.",
+        "explain": "조리대 위 바구니의 왼쪽에 접시가 여러 장 포개져 있어 (A)다. (B) 오븐에서 꺼내는 모습은 없고, (C) 여자는 접시를 집지 않는다. (D) 바구니 안에는 둥근 물건이 들어 있다. a stack of plates는 여러 장 겹쳐 놓은 접시를 뜻한다.",
         "id": "m-p1-35-02",
         "test": 35,
         "image": "images/mock/m1-35-2-v2.webp"
@@ -71,16 +71,16 @@
         "choices": [
           "He's reading a book on the floor.",
           "He's carrying a box of books upstairs.",
-          "The shelves have been emptied completely.",
-          "He's packing books into a cardboard box."
+          "Several books are standing upright on a shelf next to the box.",
+          "An open box is sitting on the table in front of the man."
         ],
         "answer": 3,
         "ko": {
           "choices": [
             "남자가 바닥에 앉아 책을 읽고 있다.",
             "남자가 책이 든 상자를 위층으로 나르고 있다.",
-            "책장이 완전히 비워져 있다.",
-            "남자가 책을 종이 상자에 담고 있다."
+            "상자 옆 선반에 책 몇 권이 세워져 있다.",
+            "남자 앞 탁자 위에 열린 상자가 놓여 있다."
           ]
         },
         "trap": [
@@ -88,7 +88,7 @@
           "action",
           "position"
         ],
-        "explain": "(D) 'packing books into a cardboard box'는 종이 상자에 책을 넣는 동작이다. 남자의 손에 든 책은 탁자 위 열린 상자의 입구에 있다. (A)는 남자는 바닥에 앉아 책을 읽지 않는다, (B)는 상자는 계단을 오르는 손에 들려 있지 않다, (C)는 탁자 위에 놓인 책을 다루는 장면으로 선반을 비우는 모습이 없다.",
+        "explain": "남자가 서 있는 자리 바로 앞의 탁자에 뚜껑이 열린 상자가 놓여 있어 (D)다. (A) 바닥에 앉아 읽지 않고, (B) 상자를 들고 계단을 오르지도 않는다. (C) 책은 상자 옆 선반에 서 있지 않고 탁자에 포개져 있다. open box는 뚜껑이 열린 상자다.",
         "id": "m-p1-35-03",
         "test": 35,
         "image": "images/mock/m1-35-3-v2.webp"
@@ -97,20 +97,20 @@
         "difficulty": 3,
         "photoType": "group",
         "place": "transport",
-        "alt": "두 사람이 차 옆에 서 있다. 왼쪽 사람이 차 옆면에 있는 작은 흠집 쪽으로 팔을 뻗고 있다.",
+        "alt": "두 사람이 나란히 차 옆에 서 있다. 왼쪽 남자는 손을 차 옆면 쪽으로 뻗고 있다.",
         "choices": [
           "They're washing the car with a hose.",
-          "They're inspecting a car for damage.",
+          "Two people are standing beside the same car.",
           "They're loading bags into the trunk.",
-          "The car is parked inside a garage."
+          "The car is raised off the ground."
         ],
         "answer": 1,
         "ko": {
           "choices": [
             "두 사람이 호스로 차를 씻고 있다.",
-            "두 사람이 차의 손상 여부를 살피고 있다.",
+            "두 사람이 같은 차 옆에 서 있다.",
             "두 사람이 트렁크에 가방을 싣고 있다.",
-            "차가 차고 안에 주차되어 있다."
+            "차가 지면에서 들어 올려져 있다."
           ]
         },
         "trap": [
@@ -118,7 +118,7 @@
           "action",
           "position"
         ],
-        "explain": "(B) 'inspecting a car for damage'는 자동차의 손상 여부를 살피는 동작이다. 왼쪽 남자가 차체 옆의 짧은 흠집 쪽으로 손을 내밀었다. (A)는 차에 물을 뿌리는 호스가 없다, (C)는 가방을 트렁크에 넣는 자세가 아니다, (D)는 차 옆에 열린 차고 문이 보이지 않는다.",
+        "explain": "두 사람이 같은 차 옆에 서 있으므로 (B)다. (A) 물을 뿌리는 호스가 없고 (C) 열린 트렁크에 짐을 넣는 중도 아니다. (D) 자동차의 바퀴는 지면에 닿아 있다. beside는 어떤 것의 옆에라는 뜻이다.",
         "id": "m-p1-35-04",
         "test": 35,
         "image": "images/mock/m1-35-4-v2.webp"
@@ -159,7 +159,7 @@
         "place": "restaurant",
         "alt": "가로 막대에 손잡이가 달린 프라이팬 네 개가 걸려 있다. 아래 조리대에는 둥근 화구 두 개와 손잡이가 달린 냄비가 있다.",
         "choices": [
-          "Pots and pans are hanging above a stove.",
+          "Four pans are hanging from a rail.",
           "A cook is taking a pan off the rack.",
           "The pans have been stacked on the counter.",
           "The stove is being cleaned by a worker."
@@ -167,10 +167,10 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "냄비와 프라이팬이 가스레인지 위에 매달려 있다.",
+            "프라이팬 네 개가 가로 막대에 걸려 있다.",
             "요리사가 걸이에서 프라이팬을 내리고 있다.",
             "프라이팬들이 조리대 위에 쌓여 있다.",
-            "작업자가 가스레인지를 닦고 있다."
+            "작업자가 조리 기구를 닦고 있다."
           ]
         },
         "trap": [
@@ -178,7 +178,7 @@
           "position",
           "being"
         ],
-        "explain": "(A) 'pans are hanging above a stove'는 팬들이 조리 기구 위에 매달려 있다는 뜻이다. 둥근 팬 네 개가 가로 막대에서 화구 쪽으로 매달려 있다. (B)는 팬을 빼는 사람이 없다, (C)는 팬들은 조리대 위로 쌓여 있지 않다, (D)는 화구를 닦는 손이 없다.",
+        "explain": "손잡이가 달린 프라이팬 네 개가 벽 쪽 가로 막대에 매달려 있어 (A)다. (B) 프라이팬을 내려 주는 사람은 없으며 (C) 프라이팬은 조리대 위에 쌓이지 않았다. (D) 조리 기구를 닦는 사람도 없다. hang from은 어떤 것에 매달려 있다는 뜻이다.",
         "id": "m-p1-35-06",
         "test": 35,
         "image": "images/mock/m1-35-6-v2.webp"
@@ -1088,7 +1088,7 @@
           },
           {
             "s": "M2",
-            "t": "They need two hours, so yes, if we send the file in the next thirty minutes."
+            "t": "They need about ninety minutes, so yes, if we send the file in the next fifteen minutes."
           },
           {
             "s": "M",
@@ -1112,7 +1112,7 @@
           "스무 개나요? 인쇄소가 작년 파일을 쓴 게 틀림없어요.",
           "서식만 맞으면 오늘 밤에 다시 인쇄할 수 있어요. 인쇄소는 8시에 닫아요.",
           "지금이 6시인데 아침 전에 끝낼 수 있을까요?",
-          "두 시간 걸리니까 30분 안에 파일을 보내면 가능해요.",
+          "한 시간 반 정도 걸리니, 15분 안에 파일을 보내면 가능해요.",
           "제가 서식을 고치고 이름을 모두 확인할게요. 파란 목걸이를 그대로 쓸까요?",
           "새것은 초록색이에요. 후원사가 지난달에 초록색을 요청했어요.",
           "그럼 창고에서 초록색 목걸이를 가져올게요.",
@@ -1992,7 +1992,7 @@
           },
           {
             "s": "M",
-            "t": "One table is outdoors, and the other is beside the door, where it's noisy."
+            "t": "One table is outdoors, and the other is by the bar near the door, where it's noisy."
           },
           {
             "s": "W",
@@ -2007,7 +2007,7 @@
           "7시에 여섯 명 예약이 있는데 한 분이 휠체어를 쓰셔서 테이블 주변에 공간이 필요해요.",
           "코너 테이블은 7시에 비어 있지만 8시까지만 쓸 수 있어요.",
           "저녁 식사로는 부족하네요. 다른 자리는 어떤가요?",
-          "한 테이블은 야외이고, 다른 하나는 문 옆이라 시끄러워요.",
+          "한 테이블은 야외에 있고 다른 하나는 문 근처 바 옆이라 시끄러워요.",
           "그러면 야외 테이블로 하죠. 옆에 난로를 놓아 주실 수 있나요? 그리고 홀이 다 차기 전에 주문하고 싶어요.",
           "물론이죠. 일찍 끝나면 코너 테이블을 대안으로 쓸 수 있게 해 둘게요."
         ],
@@ -3903,13 +3903,13 @@
         "q": "The store's return policy is more generous than ------- of its competitors.",
         "choices": [
           "that",
-          "those",
+          "it",
           "this",
           "them"
         ],
         "answer": 0,
         "ko": "그 매장의 반품 정책은 경쟁사들의 정책보다 관대하다.",
-        "explain": "“more generous than” 뒤에 경쟁사 측 반품 규정을 하나의 정책으로 받아 (A) that이다. (B) those는 앞 명사가 복수일 때 받고, (C) this는 현재 가리키는 단일 대상을 말한다. (D) them은 앞의 경쟁사가 가진 정책과 비교하는 데 쓰지 않는다. return policy는 상품을 돌려주거나 교환받는 규정이다.",
+        "explain": "“more generous than” 뒤에서 앞의 단수 명사 return policy를 반복하지 않고 비교하기 위해 (A) that of its competitors를 쓴다. (B) it과 (D) them은 이 자리의 of 구를 받아 다른 사람의 정책을 나타내지 못한다. (C) this는 가리키는 대상을 지시하며 이 비교의 대용 표현과 다르다. return policy는 반품 규정이다.",
         "choiceOrder": [
           3,
           1,
@@ -4140,7 +4140,7 @@
         "test": 35,
         "type": "vocab",
         "difficulty": 2,
-        "q": "Shoppers who join the loyalty program receive ------- offers by email each month.",
+        "q": "The monthly email includes offers ------- to members, which other shoppers cannot claim.",
         "choices": [
           "exclusive",
           "excessive",
@@ -4148,8 +4148,8 @@
           "expensive"
         ],
         "answer": 0,
-        "ko": "적립 프로그램에 가입한 손님은 매달 이메일로 독점 혜택을 받는다.",
-        "explain": "(A) 회원만 받을 수 있는 전용이라는 뜻의 exclusive가 맞다. (B) excessive는 과도한, (C) expressive는 표현력 있는, (D) expensive는 비싼이라는 뜻이다. exclusive offers는 특정 회원에게만 제공하는 혜택이나 할인이다."
+        "ko": "월간 이메일에는 회원 전용 혜택이 담겨 있으며, 다른 구매자는 그 혜택을 받을 수 없다.",
+        "explain": "“which other shoppers cannot claim”이라고 해 다른 손님은 혜택을 이용할 수 없다. 회원에게만 허용된다는 (A) exclusive to가 맞다. (B) excessive는 지나치게 많거나 큰, (C) expressive는 표현력 있는, (D) expensive는 비싸다는 뜻으로 이용 대상을 제한하지 않는다."
       },
       {
         "id": "m-p5-35-28",
@@ -4449,12 +4449,12 @@
         "paragraphs": [
           "Thank you for confirming the winter window scheme. Our team will install the mountain scene in your three street-facing windows on November 17. We will {1} the work at 7 A.M. so that the windows are ready before the store opens.",
           "The largest window needs a wooden platform, which we will build on site. Please make sure the {2} to the service lift is clear that morning. We will bring all materials in one van. By the time we arrive on November 17, the facilities team {3} the area for the new platform and removed the autumn display. Two of our installers will use ladders from the pavement, which will be closed to pedestrians for the morning. {4}",
-          "The store's security team has agreed to keep the side door open for us."
+          "The store's security team has agreed to keep the side door open for us. This will let us reach that staff corridor without going through the sales floor."
         ],
         "paragraphsKo": [
           "겨울 진열창 계획을 확정해 주셔서 감사합니다. 저희 팀은 11월 17일에 거리 쪽으로 난 진열창 세 곳에 산 풍경을 설치합니다. 매장이 문을 열기 전에 진열창이 준비되도록 오전 7시에 작업을 {1} 시작하겠습니다.",
           "가장 큰 진열창에는 나무 플랫폼이 필요하며, 현장에서 만들겠습니다. 그날 아침 서비스용 엘리베이터로 통하는 {2}가 비어 있는지 확인해 주십시오. 모든 자재는 차량 한 대로 가져가겠습니다. 11월 17일에 저희가 도착할 때쯤이면 시설팀이 새 플랫폼을 놓을 공간을 {3} 비워 두고 가을 장식을 철거해 둔 상태일 것입니다. 설치 기사 두 명은 오전 동안 보행자 통행이 통제되는 보도에 사다리를 놓고 작업합니다. {4}",
-          "매장 보안팀이 저희를 위해 옆문을 열어 두기로 했습니다."
+          "매장 보안팀이 저희를 위해 옆문을 열어 두기로 했습니다. 덕분에 매장을 지나지 않고 그 직원 통로로 갈 수 있습니다."
         ],
         "questions": [
           {
@@ -4493,7 +4493,7 @@
                 "들어가는"
               ]
             },
-            "explain": "“the service lift is clear that morning”을 문장에 자연스럽게 넣으려면 작업자가 장비를 들여갈 승강기 앞 통로를 명사로 가리키는 (B) entry가 필요하다. (A) enter는 들어가다, (C) entered는 들어갔다는 과거 형태다. (D) entering은 들어가는 동작으로 입구를 가리키지 못한다. service lift는 직원이 물품이나 장비를 나르는 승강기다.",
+            "explain": "“to the service lift is clear that morning” 앞에서 비워 두라고 한 대상은 승강기로 통하는 곳이다. 명사 (B) entry가 맞다. (A) enter는 동사 원형, (C) entered는 과거형이고 (D) entering은 들어가는 동작이다. service lift는 물품이나 장비를 나르는 승강기다.",
             "blank": 2,
             "answer": 1
           },
@@ -4533,7 +4533,7 @@
                 "새 장식에는 천이 약 40미터 사용됩니다."
               ]
             },
-            "explain": "다음 문장의 “Keep the side door open for us”는 직원 통로로 들어와야 한다는 요청을 뒷받침하므로 (A)다. (B) 이전 진열물의 보관 장소와 (C) 작업자의 안전 장구는 출입문을 열 이유가 아니고, (D) 천의 길이도 출입 안내와 연결되지 않는다. access to는 공간에 들어가거나 이용할 수 있음이다.",
+            "explain": "“This will let us reach that staff corridor”의 that staff corridor는 앞에서 소개한 통로를 받는다. 직원 통로로 가야 한다는 (A)가 맞다. (B)는 지난 진열물의 보관, (C)는 사다리 작업자의 안전대, (D)는 천 길이라 직원 통로를 소개하지 않는다. staff corridor는 직원이 사용하는 통로다.",
             "blank": 4,
             "answer": 0
           }
@@ -5308,7 +5308,7 @@
           },
           {
             "type": "not-true",
-            "q": "What is NOT stated about the closure?",
+            "q": "What is NOT stated in the notice?",
             "choices": [
               "Loyalty stamps remain valid.",
               "Customers with meeting bookings were offered the Garden Room.",
@@ -5317,7 +5317,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "휴업에 관해 언급되지 않은 것은?",
+              "q": "공지에서 언급되지 않은 것은 무엇인가?",
               "choices": [
                 "로열티 스탬프는 계속 유효하다.",
                 "회의 예약 고객에게 가든 룸을 대체 장소로 제안했다.",
@@ -5325,7 +5325,7 @@
                 "4층은 쇼핑객에게 폐쇄된다."
               ]
             },
-            "explain": "문을 닫는 것은 4층 카페뿐이라 해당 층 전체를 닫는다는 (D)가 지문에 없다. (A) “Loyalty stamps … remain valid”이고, (B) 회의 고객에게 가든 룸을 제안했으며, (C) 카페는 새 메뉴와 함께 다시 연다. remain valid는 계속 사용할 수 있다는 뜻이다."
+            "explain": "공지에는 4층의 테라스 카페가 닫는다고 했으며 4층 전체를 닫는다는 (D)는 없다. “Loyalty stamps collected at the cafe remain valid”는 (A)의 근거다. (B)의 회의 예약 고객에게는 가든 룸을 제안했고, (C) 재개점 때 새 메뉴를 선보인다. remain valid는 계속 유효하다는 뜻이다."
           }
         ]
       },
@@ -6775,7 +6775,7 @@
             "type": "email",
             "title": "E-mail",
             "heading": [
-              "To: events@glenmarabotanical.example",
+              "To: Mr. and Mrs. Davenant",
               "From: Wedding Office",
               "Date: February 3",
               "Subject: Your enquiry for 12 September"
@@ -6842,7 +6842,7 @@
           {
             "title": "이메일",
             "heading": [
-              "수신: events@glenmarabotanical.example",
+              "수신: 데이브넌트 부부",
               "발신: 웨딩 사무실",
               "날짜: 2월 3일",
               "제목: 9월 12일 문의 건"

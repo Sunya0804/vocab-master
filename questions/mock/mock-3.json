@@ -141,7 +141,7 @@
         "ko": {
           "choices": [
             "빈 카트들이 벽 옆에 줄지어 있다.",
-            "모든 카트에 장바구니가 가득 차 있다.",
+            "모든 카트에 쇼핑 봉투가 가득 차 있다.",
             "매트가 말려 있다.",
             "카트가 문을 막고 있다."
           ]
@@ -987,7 +987,7 @@
           }
         ],
         "scriptKo": [
-          "이 커피 분쇄기를 온라인 판매점에 반송하려고요. 사각 코드를 이메일로 보냈는데 집에 프린터가 없어요.",
+          "이 커피 분쇄기를 온라인 판매점에 반송하려고요. 판매점에서 사각 코드를 이메일로 보내 줬는데 집에 프린터가 없어요.",
           "택배 창구에서 휴대전화로 코드를 보여 주시면 돼요. 여기서 읽고 운송장을 인쇄해 드려요.",
           "다행이네요. 원래 포장에 넣어야 하나요? 상자는 아직 있어요.",
           "손상이 없으면 그 상자를 쓰고 옛 운송장을 가리세요. 판매점 반품 지침에 동봉할 부속품이 나와 있어요.",
@@ -1010,9 +1010,9 @@
               "q": "남자가 말한 문제는 무엇인가?",
               "choices": [
                 "집에 프린터가 없다.",
-                "분쇄기를 잃어버려서",
-                "잘못된 휴대전화를 주문해서",
-                "배송료를 두 번 내서"
+                "분쇄기를 잃어버렸다.",
+                "잘못된 휴대전화를 주문했다.",
+                "배송료를 두 번 냈다."
               ]
             },
             "explain": "“I don't have a printer at home”은 집에 프린터가 없다는 뜻이라 (A)다. (B)의 분쇄기는 이미 포장했으므로 잃지 않았고, (C)의 휴대전화는 코드를 보여 줄 도구다. (D)의 중복 배송료가 아니라 창구에서 운송장을 인쇄하는 방법을 설명한다. parcel counter는 택배 접수 창구다."
@@ -1873,7 +1873,7 @@
                 "예산을 재무 관리자 검토 없이 처리할 수 있다."
               ]
             },
-            "explain": "“I checked the agency invoices against the contracted-services total”은 외부 업체 청구서를 용역 합계와 대조했다는 뜻이다. 수치가 일치하므로 누락된 비용도 이번에 반영됐다는 (A)가 맞다. (B)는 대조한 계정을 급여로 바꾸고, (C)는 일치하는 합계가 더 많다고 한다. (D)와 달리 재무 검토는 예정돼 있다."
+            "explain": "“I checked the agency invoices against the contracted-services total”은 외부 업체 청구서를 용역 합계와 대조했다는 뜻이다. 두 값이 일치해 누락됐던 비용이 반영된 (A)가 맞다. (B)는 대조 대상을 급여로 바꾸고, (C)는 합계가 업체 청구액보다 크다고 하며, (D)와 달리 재무 관리자에게 보낼 예정이다. reconcile은 두 장부의 수치를 대조해 맞추다라는 뜻이다."
           },
           {
             "type": "detail",
@@ -2650,7 +2650,7 @@
                 "열쇠와 정비 기록"
               ]
             },
-            "explain": "“both sets of keys ... along with the service booklet”는 열쇠 두 벌과 정비 기록 수첩을 준비하라는 뜻으로 (D)다. (A)의 주유 영수증과 (C)의 지원서는 요구하지 않고, (B)의 청소는 계약에 포함되며 사진은 수거 기사 쪽에서 찍는다. service booklet은 차량 정비 이력을 적는 수첩이다."
+            "explain": "“Please have both sets of keys ready”에 이어 “the service booklet showing the maintenance completed during the lease”도 요구하므로 (D)다. (A) 주유 영수증이나 (C) 새 운전자 신청서는 필요 없다. (B)의 청소는 계약에 포함되고 사진은 수거 기사가 찍는다. service booklet은 정비 이력 수첩이다."
           }
         ]
       },
@@ -3089,7 +3089,7 @@
                 "모든 카메라를 밖에 두어야 한다"
               ]
             },
-            "explain": "“the prototype must not appear in any pictures”는 시제품이 사진에 찍혀서는 안 된다는 뜻이다. 공개 전 설계를 가려야 하므로 (A)다. (B)처럼 직원만 촬영할 수 있다는 말이 아니고, (C)의 풍동 자체는 찍어도 된다. (D)처럼 카메라를 전부 밖에 둘 필요도 없다."
+            "explain": "“the prototype must not appear in any pictures”는 시제품이 사진에 찍히면 안 된다는 뜻이다. 공개 전 설계를 보호하는 (A)가 맞다. (B) 직원에게만 촬영을 허용하지는 않고, (C) 풍동은 촬영할 수 있으며, (D) 카메라를 전부 밖에 둘 필요도 없다. prototype은 제품의 시제품이다."
           }
         ]
       },
@@ -3179,7 +3179,7 @@
                 "의심스러운 메시지의 번호를 이용한다"
               ]
             },
-            "explain": "“using a number already in the company directory”는 사내 명부에 기존 등록된 번호를 이용하라는 뜻이므로 (A)다. (B)의 답장과 (D)의 메시지 속 번호는 사칭한 사람에게 연결될 수 있다. (C)의 은행은 그 메시지를 실제 내부 담당자가 보낸 것인지 확인해 주는 곳이 아니다."
+            "explain": "“using a number already in the company directory”는 사내 명부에 등록된 번호를 써야 한다는 뜻이므로 (A)다. (B)의 답장과 (D)의 메시지 속 번호는 사칭한 사람에게 연결될 수 있다. (C)의 은행은 그 메시지를 보낸 내부 담당자를 인증하는 곳이 아니다. supposed sender는 발신자로 표시된 사람이다."
           },
           {
             "type": "intention",
@@ -3430,7 +3430,7 @@
                 "공급업체 전표를 폐기했다"
               ]
             },
-            "explain": "“has checked every bin twice”는 모든 보관 칸을 두 번 확인했다는 뜻이라 (A)다. 수량이 전산 기록과 맞아 (B)처럼 재고를 바꿀 필요가 없고, (C)의 재주문 전에 봉지 속 자재를 확인한다. (D)와 달리 공급업체 전표를 읽어 코드를 찾았다. bin은 재고를 담는 보관 칸이다."
+            "explain": "“has checked every bin twice”는 보관 칸 전부를 두 번 확인했다는 뜻이라 (A)다. 실제 수량이 전산 기록과 같아 (B)처럼 재고를 바꾸지 않았다. (C)의 재주문이 아니라 미확인 봉지에 든 부품을 식별하는 중이고, (D)의 전표는 참조 번호를 읽는 데 썼다. bin은 재고를 담는 보관 칸이다."
           },
           {
             "type": "graphic",
@@ -3610,7 +3610,7 @@
         ],
         "answer": 3,
         "ko": "차를 따를 때 분리형 거름망이 티백에 넣지 않은 찻잎을 걸러 잎이 컵에 들어가지 않게 한다.",
-        "explain": "'catches loose tea leaves'는 물을 따를 때 흩어진 찻잎을 걸러 낸다는 뜻이다. 탈착할 수 있는 거름망을 가리키는 (D) strainer가 맞다. (A)는 입구를 막는 마개, (B)는 손잡이, (C)는 컵 밑에 까는 받침으로 찻잎을 걸러 주는 물건이 아니다."
+        "explain": "“catches loose tea leaves”는 차를 따를 때 티백에 들어 있지 않은 찻잎을 받는다는 뜻이다. 잎만 걸러 내는 (D) strainer가 맞다. (A)는 입구를 막는 마개, (B)는 손잡이, (C)는 컵 받침이라 찻잎을 걸러 내지 않는다. loose tea leaves는 낱잎 상태의 찻잎이다."
       },
       {
         "id": "m-p5-3-09",
@@ -4140,7 +4140,7 @@
                 "처리를 마쳤을 것이다"
               ]
             },
-            "explain": "'Your bank now shows the resulting deposit'는 은행에 결과 입금이 이미 표시되어 있다는 뜻이다. 최근 정산 묶음을 처리했고 결과가 현재 남아 있으므로 (A) has processed가 맞다. (B)는 과거의 예정, (C)는 과거의 관점에서 본 미래나 가정, (D)는 미래까지의 완료다."
+            "explain": "“Your bank now shows the resulting deposit”은 은행에 이미 정산금이 입금돼 있음을 뜻한다. 최근 묶음의 처리가 끝났고 그 결과가 남아 (A) has processed가 맞다. (B)는 과거 예정, (C)는 과거 관점에서 본 미래나 가정, (D)는 미래 시점까지의 완료다. settlement batch는 한꺼번에 정산하는 거래 묶음이다."
           },
           {
             "blank": 3,
@@ -4180,7 +4180,7 @@
                 "순입금액에는 다음 달에 예정된 환불 자금이 포함된다."
               ]
             },
-            "explain": "'check its processing date'에 따르면 빠진 것처럼 보이는 환불부터 처리 날짜를 확인해야 한다. 환불별 처리 날짜와 금액이 항목별로 기록된다는 (C)가 이 지시를 뒷받침한다. (A)는 환불을 차감하는 대신 더하고 (B)는 판매일을 기준으로 삼으며 (D)는 다음 달 환불을 이번 입금에 포함한다."
+            "explain": "“check its processing date”에 따라 누락처럼 보이는 환불의 처리일을 먼저 확인한다. 환불별 날짜와 금액을 기록하는 (C)가 그래서 맞다. (A)는 환불을 차감하지 않고 더하고, (B)는 처리일을 판매일로 바꾸며, (D)는 다음 달 환불까지 이번에 넣는다. itemize는 항목별로 적다라는 뜻이다."
           }
         ]
       },
@@ -4268,7 +4268,7 @@
                 "남은 미판매 도서는 먼저 구매하지 않고도 반송할 수 있다."
               ]
             },
-            "explain": "'their return will reduce the stock held at your shop'은 책을 반송하면 위탁 재고가 줄어든다는 뜻이다. 매입 없이 미판매 책을 반송할 수 있다는 (D)가 이어진다. (A)는 미판매 책을 모두 사라고 하고 (B)는 반품을 신규 판매로 처리하며 (C)는 애초 매입하지 않은 책의 구매가 환불을 약속한다."
+            "explain": "“Their return will reduce the stock held at your shop”은 책을 돌려주면 위탁 재고가 줄어든다는 뜻이다. 미판매 도서를 사들이지 않고 반송할 수 있다는 (D)가 이어진다. (A)는 매입을 강제하고, (B)는 반송을 신규 판매로 잡으며, (C)는 지불한 적 없는 매입가의 환불을 약속한다. consignment는 판매를 맡기고 팔리기 전에는 소유권을 유지하는 위탁이다."
           },
           {
             "blank": 4,
@@ -4334,7 +4334,7 @@
                 "그렇지 않으면"
               ]
             },
-            "explain": "'when rooms are empty'에는 불필요한 가동을 줄이고 사람이 많이 모일 때에는 신선한 공기를 더 넣는다. 인원이 적을 때와 많을 때를 대비시키는 (A) Conversely가 맞다. (B)는 이전 시점, (C)는 그동안 진행되는 일, (D)는 앞 조건을 만족하지 못할 경우를 잇는다."
+            "explain": "“reducing unnecessary operation when rooms are empty”는 빈 방에서의 불필요한 가동을 줄인다는 말이다. 뒤에서는 사람이 많을 때 공기 공급을 늘려 반대 조건의 조치를 잇는 (A) Conversely, 즉 ‘반대로’가 맞다. (B)는 이전 시점, (C)는 다른 일이 진행되는 동안, (D)는 앞 조건이 충족되지 않을 때를 말한다."
           },
           {
             "blank": 2,
@@ -4394,7 +4394,7 @@
                 "작동할 것이었다"
               ]
             },
-            "explain": "'She watched the fan speed change'에 따르면 지난 월요일 관리자가 있는 동안 자동 조절이 작동하고 있었다. 그 과거 시점에 지속 중인 상황이므로 (B) was operating이 맞다. (A)는 방문 전 중단됐다는 말이고 (C)와 (D)는 각각 현재와 과거에서 본 미래의 작동을 나타낸다."
+            "explain": "“She watched the fan speed change”에 따르면 지난 월요일 관리자 방문 중에도 장비가 작동하는 모습을 보았다. 그 과거 시점에 이어지던 일이라 (B) was operating이 맞다. (A)는 방문 전에 멈췄다는 말이며 (C)와 (D)는 각각 현재와 과거 기준으로 이후 작동을 말한다. automatic adjustment는 자동 조절이다."
           }
         ]
       }
@@ -4546,7 +4546,7 @@
                 "전용 양식을 제출한다."
               ]
             },
-            "explain": "'Submit the completed form to Plan Administration'에 따라 수익자 변경 전용 서식을 제출해야 하므로 (D)다. (A)의 기존 명세서 수정과 (B)의 발행일 변경은 수익자 변경 절차에 없다. (C)의 주가 차이 신고 역시 급여 공제액에 관한 이의 제기와 다른 문제다."
+            "explain": "“Submit the completed form to Plan Administration”에 따라 (D) 변경 서식을 운영팀에 제출한다. (A)의 명세서 편집과 (B)의 발행일 변경은 수익자를 바꾸는 절차가 아니다. (C) 차이 신고의 대상은 급여 공제액이며 주가나 수익자가 아니다. beneficiary는 적립금 등을 받도록 지정된 수익자다."
           }
         ]
       },
@@ -4807,7 +4807,7 @@
                 "공급업체가 선호하는 개정 번호"
               ]
             },
-            "explain": "'the information it contributes'는 이미지가 전달하는 정보를 설명에 적으라는 말이므로 (C)가 맞다. (A)의 파일명과 (B)의 제작 소프트웨어만으로는 어떤 정보인지 전달할 수 없다. (D)의 개정 번호는 접근성 수정과 운전 지침 변경을 구별하는 별도 항목이다."
+            "explain": "“the information it contributes”는 그림이 전달하는 내용을 적으라는 뜻으로 (C)다. (A)의 파일명이나 (B)의 제작 프로그램은 그림이 전달하는 내용을 설명하지 못한다. (D)의 개정 번호는 본문 정정의 종류를 구분할 때 쓴다. text description은 이미지 내용을 글로 옮긴 설명이다."
           },
           {
             "type": "inference",
@@ -5262,7 +5262,7 @@
               "벨트라나 기업 보장 — 예시 약관 안내"
             ],
             "body": [
-              "여기서 설명하는 영업 중단 제도에서는 보장 대상 장비 고장으로 가입한 업무가 중단되어야 소득 손실 급여가 시작될 수 있습니다. 중단 시작부터 48시간의 대기 기간이 있습니다. 수리가 훨씬 오래 걸리더라도 이 조항은 그 기간의 손실을 지급하지 않습니다. [1]",
+              "이 영업 중단 보험에서는 보장 대상 장비 고장으로 피보험 사업이 멈춰야 소득 손실 보장이 시작될 수 있습니다. 중단 시점부터 48시간의 대기 기간이 있습니다. 수리가 훨씬 오래 걸리더라도 이 조항에 따라 대기 기간 중의 손실에는 보험금이 지급되지 않습니다. [1]",
               "대기 기간은 모든 지급액에서 빼는 금액이 아니라 시간 기준입니다. 기간이 지나면 계약 한도와 조건에 따라 적격 손실을 평가합니다. 수요 약세만으로 매출이 잠시 감소한 것은 장비 중단에 해당하지 않습니다. 모든 휴업이 보장된다고 생각하기 전에 보장 사건 목록을 읽으십시오.",
               "청구를 뒷받침하려면 업무 중단 시각, 고장 장비, 정상 업무 재개 시각을 기록하십시오. [2] 비교 가능한 운영 기간의 매출 기록은 원래 얻었을 소득을 평가자가 추정하는 데 도움이 됩니다. 고장이 없어도 수행할 수 없었던 주문 가치까지 대신 지급하겠다는 약속은 아닙니다.",
               "중단을 줄이기 위해 든 추가 비용은 청구팀이 승인하면 별도로 검토할 수 있습니다. [3] 예를 들어 임시 기계 대여는 계약하기 전에 논의해야 합니다. 팀은 단순한 편리함이 아니라 보장 손실을 줄일 비용인지 고려합니다. [4] 이 안내는 예시 제도만 설명하며 고객별 실제 선택 조건은 서명한 명세서에 표시됩니다."
@@ -5331,7 +5331,7 @@
                 "비교 매출 기록을 모두 제거한다."
               ]
             },
-            "explain": "'discussed before a commitment is made'에 따르면 장비 임대를 결정하기 전에 보험금 청구 담당팀과 논의해야 하므로 (C)다. (A)의 손실 주문 평가 완료나 (B)의 수리 업체를 통한 약관 변경은 요구하지 않고 (D)의 매출 기록은 손실을 추정하는 자료다."
+            "explain": "“Hiring a temporary machine, for example, should be discussed before a commitment is made”에 따라 대여를 결정하기 전에 보험금 청구팀과 논의하는 (C)가 맞다. (A)의 모든 주문 평가를 기다리거나 (B) 수리 업체에 약관 수정을 요청하지 않는다. (D)의 비교 매출 자료는 손실 평가에 쓴다. commitment는 계약 등으로 확정한 약속이다."
           },
           {
             "type": "insertion",
@@ -5373,7 +5373,7 @@
               "Rovalen Glassworks has connected its furnace cooling system to a neighboring laundry. Heat that was previously released through roof equipment now warms water used to wash commercial linen. The glassworks earns a modest service payment, while the laundry purchases less fuel for its own boilers. Neither business has changed its principal product. [1]",
               "The connection was feasible because the laundry requires hot water during the same hours that the furnaces operate. A proposed connection to an office building was rejected: that building needed most of its heat on winter mornings, while furnace heat was available throughout the year. Matching annual energy totals would have concealed this difference in timing.",
               "Before the pipe was installed, engineers measured temperatures and demand at both sites for several weeks. [2] Construction began only after the records showed a consistent overlap between usable supply and demand. A separate exchanger keeps the two businesses' water systems physically apart, so water from the factory never enters the laundry's wash tanks.",
-              "The published savings figure is based on fuel the laundry no longer buys, with the electricity used by the new pumps deducted. [3] It is not the total heat leaving the furnace. During periods when the laundry is closed, unused heat still goes through the original cooling system. [4] Project manager Tera Velsin says the arrangement is successful precisely because its limits were measured before anyone promised a year-round market for every unit of waste heat."
+              "The published cost savings are calculated by subtracting the cost of electricity used by the new pumps from the amount the laundry saves on fuel. [3] The figure does not measure the total heat leaving the furnace. During periods when the laundry is closed, unused heat still goes through the original cooling system. [4] Project manager Tera Velsin says the arrangement is successful precisely because its limits were measured before anyone promised a year-round market for every unit of waste heat."
             ]
           }
         ],
@@ -5388,7 +5388,7 @@
               "로발렌 유리 공장은 용해로 냉각 시스템을 이웃 세탁업체에 연결했다. 지붕 설비로 버리던 열이 이제 상업용 리넨 세탁수를 데운다. 공장은 소액 서비스 대금을 받고 세탁업체는 보일러 연료 구매를 줄인다. 어느 기업도 주력 제품을 바꾸지는 않았다. [1]",
               "세탁업체가 용해로 가동 시간과 같은 시간에 온수를 필요로 하여 연결이 가능했다. 사무용 건물 연결안은 거절했다. 그 건물의 열 수요는 겨울 아침에 몰렸지만 용해로 열은 연중 발생했다. 연간 에너지 총량만 맞췄다면 이 시간 차이를 놓쳤을 것이다.",
               "배관 설치 전에 엔지니어는 몇 주간 두 현장의 온도와 수요를 측정했다. [2] 기록에서 사용 가능한 공급과 수요가 일관되게 겹친다는 사실을 확인한 뒤에야 공사를 시작했다. 별도 열교환기로 두 기업의 물 계통을 물리적으로 분리하므로 공장 물이 세탁조에 들어가지는 않는다.",
-              "발표한 절감 수치는 세탁업체가 덜 산 연료에서 새 펌프의 전력 사용을 뺀 기준이다. [3] 용해로에서 나오는 열 전체가 아니다. 세탁업체가 쉬는 동안 쓰지 않는 열은 여전히 기존 냉각 계통으로 간다. [4] 프로젝트 책임자 테라 벨신은 버려지는 열 전량의 연중 수요를 약속하기 전에 한계를 측정했기 때문에 이 방식이 성공했다고 말한다."
+              "발표한 비용 절감액은 세탁업체가 절약한 연료비에서 새 펌프가 사용한 전기의 비용을 빼 계산한다. [3] 이 수치는 용해로에서 나오는 열 전체를 나타내지 않는다. 세탁업체가 쉬는 동안 쓰지 않는 열은 여전히 기존 냉각 계통으로 간다. [4] 프로젝트 책임자 테라 벨신은 버려지는 열 전량을 연중 사용할 수 있다고 약속하기 전에 이 방식의 한계를 측정했기 때문에 성공했다고 말한다."
             ]
           }
         ],
@@ -5412,7 +5412,7 @@
                 "용광로 가동 전에 모든 열이 필요했다."
               ]
             },
-            "explain": "'during the same hours that the furnaces operate'에 따르면 세탁소가 온수를 쓰는 시간과 유리 용광로의 가동 시간이 겹치므로 (A)다. (B)의 유리 생산은 유리 공장 몫이고 (C)와 달리 물 계통은 열교환기로 분리한다. (D)는 열 수요의 시간이 겹친다는 설명과 어긋난다."
+            "explain": "“during the same hours that the furnaces operate”에 따라 세탁업체가 온수를 쓰는 시간이 용해로 가동 시간과 겹쳐 (A)다. (B)의 유리 생산은 유리 공장 몫이며, (C)의 물 계통은 별도 열교환기로 분리한다. (D)는 두 시간대가 겹친다는 사실과 반대다. feasible은 실행할 수 있는이라는 뜻이다."
           },
           {
             "type": "synonym",
@@ -5443,22 +5443,22 @@
             "type": "detail",
             "q": "What is deducted when calculating the reported savings?",
             "choices": [
-              "The electricity consumed by the new circulation pumps",
+              "The cost of electricity used by the new circulation pumps",
               "The price of the laundry's linen",
               "All heat released during furnace operation",
               "The glassworks' total production costs"
             ],
             "answer": 0,
             "ko": {
-              "q": "발표한 절감량 계산에서 무엇을 빼는가?",
+              "q": "발표한 비용 절감액을 계산할 때 무엇을 빼는가?",
               "choices": [
-                "새 순환 펌프가 사용한 전력량",
+                "새 순환 펌프가 사용한 전기의 비용",
                 "세탁업체 리넨 가격",
                 "용광로 가동 중 방출된 열 전체",
                 "유리 공장의 총생산비"
               ]
             },
-            "explain": "'with the electricity used by the new pumps deducted'는 절약한 연료비에서 새 펌프의 전력 사용분을 빼 계산한다는 뜻이므로 (A)다. (B)의 리넨 가격과 (D)의 제조비는 계산에서 거론되지 않는다. (C)의 전체 폐열량은 보고된 절약액의 기준이 아니다."
+            "explain": "“subtracting the cost of electricity used by the new pumps”는 절약한 연료비에서 새 펌프 전기료를 뺀다는 (A)의 근거다. (B)의 리넨 가격과 (D)의 유리 제조비는 이 세탁업체의 에너지 비용 계산과 무관하다. (C)의 폐열 총량은 금액이 아니다. subtract는 빼다라는 뜻이다."
           },
           {
             "type": "insertion",
@@ -5628,7 +5628,7 @@
                 "예약할 때마다 새 장애 티켓을 열어야 한다"
               ]
             },
-            "explain": "'S2 authorizes normal booking to resume while analysis of the cause may continue'에 따라 예약은 재개하되 추가 원인 분석은 이어질 수 있으므로 (A)다. (B)는 지켜보라는 S1에 가깝고 (C)의 월별 회의는 개선 요청용이다. (D)의 추가 개별 티켓도 같은 장애는 기존 티켓에 모으라는 지침에 어긋난다.",
+            "explain": "“S2 authorizes normal booking to resume while analysis of the cause may continue”에 따라 예약은 다시 받되 원인 분석은 이어질 수 있어 (A)다. (B)는 추가 관찰을 요구하는 S1에 가깝고 (C)의 회의는 개선 기능 요청용이다. (D)처럼 같은 장애에 새 티켓을 만들지 않는다. resume은 중단했던 일을 재개하다라는 뜻이다.",
             "crossRef": true
           },
           {
@@ -6019,7 +6019,7 @@
                 "1,520킬로미터"
               ]
             },
-            "explain": "'the reporting year begins in February'라서 첫 분기는 2월부터 4월까지다. 취소 항공편을 빼고 3월 철도 620에 4월 항공 900을 더한 1,520킬로미터인 (D)가 맞다. (A)는 3월 예약 두 건만, (B)는 철도만, (C)는 취소된 800까지 더한 값이다.",
+            "explain": "“the first report covers the first three months”이고 보고 연도는 2월에 시작하므로 4월도 포함된다. 취소 항공편을 빼면 3월 철도 620과 4월 항공 900을 더한 (D) 1,520킬로미터다. (A)는 3월 예약 두 건만, (B)는 철도만, (C)는 취소된 800까지 더했다. reporting quarter는 보고 기준의 3개월 기간이다.",
             "crossRef": true
           },
           {
@@ -6230,7 +6230,7 @@
                 "팀 공유 공간에 남는다"
               ]
             },
-            "explain": "'project files, which remain in the team workspace'에 따라 좌석을 재배정해도 파일은 팀 공유 공간에 남으므로 (D)다. (A)처럼 퇴사자에게만 보내거나 (C)처럼 지우지 않으며 (B)의 별도 유료 구독으로 바뀌는 것도 아니다."
+            "explain": "“project files, which remain in the team workspace”에 따라 사용권을 재배정해도 자료는 공유 공간에 남아 (D)다. (A) 프로젝트를 떠나는 직원에게만 보내지 않고, (C) 자동 삭제되지 않는다. (B) 새 구독이 생기는 것이 아니라 기존 사용권의 담당자가 바뀐다. reassign은 다른 사람에게 다시 배정하다라는 뜻이다."
           },
           {
             "type": "inference",

@@ -10,20 +10,20 @@
         "photoType": "single",
         "place": "store",
         "image": "images/mock/m1-38-1-v2.webp",
-        "alt": "여자가 탁자 위 상자 양쪽에 손을 대고 윗면에 펼친 얇은 포장지를 정리하고 있다. 오른쪽에 가느다란 도구가 놓여 있다.",
+        "alt": "여자가 탁자 뒤에 서서 윗면이 흰 상자 양옆에 손을 대고 있다. 오른쪽 뒤에는 화분이 있다.",
         "choices": [
-          "She's opening a package from a customer.",
+          "The box is being lifted off the table.",
           "She's cutting paper with scissors.",
           "She's wearing a paper hat.",
-          "She's wrapping a box with paper."
+          "The woman has her hands on either side of a box."
         ],
         "answer": 3,
         "ko": {
           "choices": [
-            "여자가 고객이 보낸 소포를 열고 있다.",
+            "상자가 탁자에서 들어 올려지고 있다.",
             "여자가 가위로 종이를 자르고 있다.",
             "여자가 종이 모자를 쓰고 있다.",
-            "여자가 상자를 포장지로 싸고 있다."
+            "여자가 상자 양옆에 손을 대고 있다."
           ]
         },
         "trap": [
@@ -31,7 +31,7 @@
           "action",
           "wearing"
         ],
-        "explain": "(D) 'wrapping a box with paper'는 종이로 상자를 감싸는 동작이다. 여자의 양손이 포장지가 펼쳐진 상자 양쪽에 있다. (A)는 손님에게서 소포를 받아 여는 장면이 없다, (B)는 가위로 종이를 자르고 있지 않다, (C)는 여자의 머리에 종이로 접은 모자가 없다."
+        "explain": "(D) 여자는 탁자 위 상자의 왼쪽과 오른쪽에 손을 대고 있다. on either side of a box는 상자 양옆이라는 뜻이다. (A) 상자는 탁자에 닿아 있어 들어 올려진 상태가 아니고, (B) 가위를 들고 종이를 자르지 않으며, (C) 머리에는 모자가 없다."
       },
       {
         "id": "m-p1-38-02",
@@ -70,9 +70,9 @@
         "photoType": "group",
         "place": "office",
         "image": "images/mock/m1-38-3-v2.webp",
-        "alt": "두 사람이 탁자 뒤에 서서 펼쳐진 큰 도면의 양쪽에 손을 내밀고 있다.",
+        "alt": "두 사람이 탁자 뒤에 서서 탁자 위에 펼쳐 둔 큰 종이 양쪽에 손을 대고 있다.",
         "choices": [
-          "A floor plan is spread out on the table between two people.",
+          "A large sheet of paper is spread out on the table between two people.",
           "They're folding up a large document.",
           "They're hanging a picture on the wall.",
           "The rolled plans are lying on the floor."
@@ -80,7 +80,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "두 사람 사이의 탁자 위에 평면도가 펼쳐져 있다.",
+            "두 사람 사이의 탁자 위에 큰 종이 한 장이 펼쳐져 있다.",
             "두 사람이 큰 문서를 접고 있다.",
             "두 사람이 벽에 그림을 걸고 있다.",
             "말린 도면들이 바닥에 눕혀져 있다."
@@ -91,7 +91,7 @@
           "association",
           "position"
         ],
-        "explain": "(A) 'a floor plan is spread out'는 평면도가 펼쳐져 있다는 뜻이다. 방의 구획선이 그려진 큰 종이가 작업대 위에 넓게 놓여 있다. (B)는 큰 종이를 접지 않았다, (C)는 액자는 벽에 걸려 있지 않다, (D)는 도면이 바닥이 아니라 탁자 위에 있다."
+        "explain": "(A) 남자와 여자 사이 탁자 위에 큰 종이 한 장이 넓게 놓여 있다. spread out은 종이 등을 넓게 펼친 상태를 나타낸다. (B) 종이는 접히지 않고 탁자 위에 평평하게 놓여 있으며, (C) 두 사람은 벽에 그림을 걸고 있지 않고, (D) 바닥에는 말린 도면이 보이지 않는다."
       },
       {
         "id": "m-p1-38-04",
@@ -100,11 +100,11 @@
         "photoType": "group",
         "place": "store",
         "image": "images/mock/m1-38-4-v2.webp",
-        "alt": "두 사람이 각각 물건이 놓인 진열대의 왼쪽과 오른쪽에 서 있다.",
+        "alt": "남자와 여자가 물건이 놓인 선반의 왼쪽과 오른쪽에 한 명씩 서 있다.",
         "choices": [
           "Some customers are trying on shoes.",
           "Some shoes are being put into boxes.",
-          "Two people are standing on either side of a display shelf.",
+          "Two people are standing on opposite sides of a shelving unit.",
           "The man is tying his shoelaces."
         ],
         "answer": 2,
@@ -112,7 +112,7 @@
           "choices": [
             "손님 몇 명이 신발을 신어 보고 있다.",
             "신발 몇 켤레가 상자에 담기고 있다.",
-            "두 사람이 진열대 양옆에 서 있다.",
+            "두 사람이 선반 양옆에 서 있다.",
             "남자가 신발 끈을 묶고 있다."
           ]
         },
@@ -121,7 +121,7 @@
           "being",
           "action"
         ],
-        "explain": "(C) 'on either side of a display shelf'는 진열대의 서로 반대쪽에 있다는 뜻이다. 물건이 올려진 선반 양옆에 한 사람씩 있다. (A)는 신발을 신어 보는 사람이 없다, (B)는 신발을 넣는 상자가 없다, (D)는 남자는 발을 향해 몸을 숙이지 않고 서 있다."
+        "explain": "(C) 선반을 사이에 두고 왼쪽에 남자, 오른쪽에 여자가 서 있다. on opposite sides of는 같은 대상의 서로 반대쪽에 있다는 뜻이다. (A) 두 사람은 새 신발을 신어 보고 있지 않고, (B) 신발을 상자에 담는 동작이 없으며, (D) 남자는 발 쪽으로 손을 뻗지 않고 서 있다."
       },
       {
         "id": "m-p1-38-05",
@@ -165,7 +165,7 @@
           "A bench is occupied by waiting passengers.",
           "Some travelers are getting on a bus.",
           "A timetable has been posted on the panel.",
-          "A bus shelter stands empty beside the sidewalk."
+          "An empty bench stands under a roof."
         ],
         "answer": 3,
         "ko": {
@@ -173,7 +173,7 @@
             "벤치에 기다리는 승객이 앉아 있다.",
             "여행객 몇 명이 버스에 타고 있다.",
             "시간표가 판에 붙어 있다.",
-            "보도 옆 버스 정류장 쉼터가 비어 있다."
+            "지붕 아래에 빈 벤치가 있다."
           ]
         },
         "trap": [
@@ -181,7 +181,7 @@
           "absent",
           "position"
         ],
-        "explain": "(D) 'a bus shelter stands empty'는 버스 정류장의 쉼터 안이 비어 있다는 뜻이다. 지붕 아래 벤치에 아무도 앉아 있지 않다. (A)는 벤치에 기다리는 승객이 없다, (B)는 버스에 타는 모습이 없다, (C)는 표지판은 화살표만 보이며 시간표가 없다."
+        "explain": "(D) 기둥이 받치는 지붕 아래에 벤치가 있고 아무도 앉아 있지 않다. under a roof는 지붕으로 덮인 아래쪽이라는 뜻이다. (A) 벤치에 승객이 없고, (B) 사람이나 버스가 보이지 않으며, (C) 오른쪽의 작은 표지판에는 시간표가 보이지 않는다."
       }
     ],
     "2": [
@@ -698,7 +698,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "“I'll order a new cartridge”는 토너가 떨어진 프린터에 새 카트리지를 주문한다는 답이라 (A)다. (B) 지난해 도색은 소모품 부족을 해결하지 않고, (C) 층수는 복사실 위치다. out of toner는 토너가 다 떨어진 것이다.",
+        "explain": "“I'll order a new cartridge”는 토너가 떨어진 프린터에 새 카트리지를 주문하겠다는 말이라 (A)다. (B) 지난봄에 방을 칠한 일은 토너 부족을 해결하지 못하고, (C) 3층은 복사실이 있는 위치다. out of toner는 토너가 다 떨어졌다는 뜻이다.",
         "test": 38,
         "id": "m-p2-38-17"
       },
@@ -1765,7 +1765,7 @@
           },
           {
             "s": "M",
-            "t": "We can't file without the originals. Can a courier wait at her office?"
+            "t": "We need the originals to file in person. Can a courier wait at her office?"
           },
           {
             "s": "W",
@@ -1791,7 +1791,7 @@
         "scriptKo": [
           "항소장을 내일 4시까지 모번 법원에 접수해야 해요.",
           "서명본이 아직 고객사에 있어요. 오늘 오전에 보내 주겠다고 했는데요.",
-          "원본 없이는 접수할 수 없어요. 택배 기사가 고객사 사무실에서 기다릴 수 있을까요?",
+          "법원에 직접 제출하려면 원본이 필요해요. 배송 기사에게 의뢰인 사무실에서 기다려 달라고 할 수 있을까요?",
           "2시로 한 명 배정할게요. 그 시간을 놓치면 문제가 생겨요.",
           "다른 방법도 있어요. 법원은 자정까지 전자 접수를 받는데, 서명면을 스캔한 경우만 돼요.",
           "스캔한 서명도 효력이 있나요?",
@@ -2270,7 +2270,7 @@
           },
           {
             "s": "W",
-            "t": "We'll use her for the final presentation instead. Please book the other two."
+            "t": "We'll use her for the final presentation instead. Please book the two based in Northcliff."
           }
         ],
         "scriptKo": [
@@ -2280,7 +2280,7 @@
           "노스클리프에 있는 두 명은 월요일부터 가능한데, 한 명은 오전만 일해요.",
           "고객사 현장은 8시에 열어서 오전 근무도 괜찮아요.",
           "그럼 그 두 명이 맡을 수 있어요. 선임 컨설턴트는 수요일부터만 가능해요.",
-          "그분은 마지막 발표에 쓰고, 나머지 두 명을 예약해 주세요."
+          "선임 컨설턴트는 최종 발표에 참여하게 하죠. 노스클리프 소속 두 명에게 일정을 잡아 주세요."
         ],
         "graphic": {
           "title": "Consultant Availability",
@@ -3754,7 +3754,7 @@
         "test": 38,
         "type": "prep-conj",
         "difficulty": 2,
-        "q": "The policy covers the contents of the home ------- they are listed in the inventory.",
+        "q": "The insurer only accepts claims for possessions on file. The policy covers the contents of the home ------- they are listed in the inventory.",
         "choices": [
           "even",
           "provided",
@@ -3762,8 +3762,8 @@
           "despite"
         ],
         "answer": 1,
-        "ko": "그 보험은 가정 내 물품이 목록에 기재되어 있는 경우에만 보장한다.",
-        "explain": "“they are listed in the inventory”라는 조건에서 가재도구를 보장하므로 (B) provided가 맞다. (A) even만으로는 조건절을 이끌지 못하고, (C) unless를 넣으면 기록되지 않은 것만 보장하는 셈이다. (D) despite는 완전한 절 대신 불리한 사정을 명사구로 받는다. inventory는 보유 물품을 정리한 목록이다."
+        "ko": "보험사는 등록된 소지품에 대해서만 보험금 청구를 받는다. 가재도구는 물품 목록에 올라 있는 경우에 보장된다.",
+        "explain": "“The insurer only accepts claims for possessions on file”에서 목록에 있는 물건만 청구할 수 있으므로 조건을 이끄는 (B) provided가 맞다. (A) even만으로는 접속사로 쓸 수 없고, (C) unless는 목록에 있는 물건을 보장에서 빼는 뜻이 되며, (D) despite 뒤에는 주어와 동사를 갖춘 절이 바로 오지 않는다. inventory는 보유 물품의 목록이다."
       },
       {
         "id": "m-p5-38-04",
@@ -3854,12 +3854,12 @@
         "choices": [
           "assess",
           "assessed",
-          "assessing",
+          "assessor",
           "assessment"
         ],
         "answer": 3,
         "ko": "그 은행의 합병 평가는 양쪽 자산 구성에 대한 신중한 검토를 바탕으로 했다.",
-        "explain": "“based on a careful review of both portfolios”인 것은 두 회사의 합병에 대한 평가이므로 (D) assessment다. (A) assess는 평가하다라는 동사고, (B) assessed는 평가된 대상을 꾸민다. (C) assessing은 평가하는 동작에 초점을 둔 분사이며 명사처럼 쓰려면 보통 합병 대상을 바로 이어 쓴다. assessment는 여러 근거를 살핀 평가다."
+        "explain": "“Was based on a careful review of both portfolios”의 주어는 두 포트폴리오를 검토한 결과로 얻은 평가이므로 (D) assessment가 맞다. (A) assess는 평가한다는 동사이고, (B) assessed는 과거형이나 과거분사다. (C) assessor는 평가를 수행하는 사람이라 검토 결과 자체를 가리키지 않는다. assessment는 근거를 살펴 내린 평가라는 뜻이다."
       },
       {
         "id": "m-p5-38-10",
@@ -3933,13 +3933,13 @@
         "q": "------- the terms of the policy, the deductible applies to each incident separately.",
         "choices": [
           "In advance of",
-          "In spite of",
+          "On behalf of",
           "Instead of",
           "According to"
         ],
         "answer": 3,
         "ko": "보험 약관에 따르면 자기부담금은 사고마다 별도로 적용된다.",
-        "explain": "(D) 사고 건별 자기부담금 규칙의 출처가 보험 약관이므로 According to를 쓴다. (A) In advance of는 사전에라는 시간 표현이다 / (B) In spite of는 내용과 반대되는 상황을 나타낸다 / (C) Instead of는 다른 선택으로 대체한다는 뜻이다. according to the terms는 계약에 명시된 조건에 따르면이라는 뜻이다."
+        "explain": "“The terms of the policy”는 건별로 적용하는 자기부담금 규칙의 출처이므로 (D) According to가 맞다. (A) In advance of는 무언가에 앞선 때를, (B) On behalf of는 대신하거나 대표하는 대상을, (C) Instead of는 대체되는 것을 나타낸다. according to the terms는 명시된 약관이나 계약 조건에 따른다는 뜻이다."
       },
       {
         "id": "m-p5-38-15",
@@ -4896,7 +4896,7 @@
                 "노스클리프 부동산이 다른 구매자에게 팔린다는 뜻이다."
               ]
             },
-            "explain": "“I can write the report tomorrow morning if I have seen both properties today”라며 오후로 바꿔도 일정이 된다는 (C)가 맞다. (A) 평가를 취소하지 않는 대신 다시 가고, (B) 보고서는 내일 작성할 수 있으며, (D) 다른 매수자 얘기는 없다. return this afternoon은 오늘 오후에 다시 온다는 뜻이다."
+            "explain": "“The owner there has already waited two weeks”라고 한 뒤 오늘 오후에 돌아가겠다고 하므로 대기 기간이 몇 시간 길어져도 큰 문제가 없다는 (C)다. (A) 노스클리프 감정을 취소하지 않고 오후에 돌아가며, (B) 감정서 제출 기한을 미룬다는 말은 없고, (D) 노스클리프의 매수자가 바뀐다는 말도 없다. return this afternoon은 오늘 오후에 다시 온다는 뜻이다."
           }
         ]
       },
@@ -6410,7 +6410,7 @@
               "Nothing, because the removal firm's cover is enough.",
               "Insure the building itself for the day.",
               "Ask the management office to extend its policy.",
-              "Add cover for equipment valued above $20,000."
+              "Increase the removal firm's cover to include the full declared value."
             ],
             "answer": 3,
             "ko": {
@@ -6419,10 +6419,10 @@
                 "이사 업체의 보상으로 충분하므로 아무것도 하지 않는다",
                 "당일 건물 자체를 보험에 든다",
                 "관리사무소에 보험 확대를 요청한다",
-                "2만 달러를 넘는 장비에 대한 보상을 추가한다"
+                "이사 업체의 보장 한도를 전체 신고 가액까지 높인다."
               ]
             },
-            "explain": "“Insurance cover up to $20,000”이고 장비 가치가 34,000달러이므로 (D)다. (A) 기본액은 장비 가치에 부족하고, (B) 건물 보험이 장비를 더 보장하지 않으며, (C) 이삿짐 업체 견적 자체에서 추가 담보를 살 수 있다. declared value는 보험에 신고한 장비 가치다.",
+            "explain": "“Insurance cover up to $20,000”에 더해 신고 가액이 더 높으면 추가 가입할 수 있고, 계획서에 적힌 장비 총액은 34,000달러다. 따라서 (D)처럼 이사 업체의 보장 한도를 올려야 한다. (A) 기본 한도로는 14,000달러가 모자란다. (B) 건물 보험과 (C) 관리사무소 보험은 이사 업체가 제공하는 장비 보장 한도를 바꾸는 방법이 아니다. declared value는 보험에 신고하는 물품 가액이다.",
             "crossRef": true
           },
           {

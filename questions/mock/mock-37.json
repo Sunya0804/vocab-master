@@ -40,12 +40,12 @@
         "photoType": "single",
         "place": "street",
         "image": "images/mock/m1-37-2-v2.webp",
-        "alt": "남자가 유리문 옆에 서서 세로 손잡이에 손을 대고 있다.",
+        "alt": "남자가 문 앞에 서서 세로 손잡이에 손을 대고 있다. 오른쪽에는 화분이 놓여 있다.",
         "choices": [
           "He's riding a motorcycle down the street.",
           "He's mailing a letter at a postbox.",
           "He's sitting on a bench outside.",
-          "He's holding the handle of a glass door."
+          "A man is touching a vertical handle on a door."
         ],
         "answer": 3,
         "ko": {
@@ -53,7 +53,7 @@
             "남자가 길에서 오토바이를 타고 가고 있다.",
             "남자가 우체통에 편지를 넣고 있다.",
             "남자가 밖의 벤치에 앉아 있다.",
-            "남자가 유리문 손잡이를 잡고 있다."
+            "남자가 문의 세로 손잡이에 손을 대고 있다."
           ]
         },
         "trap": [
@@ -61,7 +61,7 @@
           "association",
           "position"
         ],
-        "explain": "(D) 'holding the handle of a glass door'는 유리문의 손잡이를 잡고 있다는 뜻이다. 남자가 문 앞에서 세로 손잡이에 손을 댔다. (A)는 길에서 오토바이를 타고 있지 않다, (B)는 벽에 달린 우편함에 편지를 넣지 않는다, (C)는 남자는 벤치에 앉지 않고 문 앞에 서 있다."
+        "explain": "(D) 문 앞에 선 남자의 손이 문에 붙은 세로 손잡이에 닿아 있다. a vertical handle은 세로로 긴 손잡이다. (A) 오토바이를 타고 있지 않고, (B) 우체통에 편지를 넣는 동작이 없으며, (C) 벤치에 앉지 않고 문 앞에 서 있다."
       },
       {
         "id": "m-p1-37-03",
@@ -70,9 +70,9 @@
         "photoType": "single",
         "place": "transport",
         "image": "images/mock/m1-37-3-v2.webp",
-        "alt": "남자가 탁자 뒤에 서서 종이 묶음을 두 손으로 펼쳐 들고 내려다본다. 탁자에는 스탠드와 종이가 놓여 있다.",
+        "alt": "남자가 탁자 뒤에 서서 두 손으로 흰 종이 한 장을 들고 있다. 탁자 위에는 스탠드 조명과 종이가 놓여 있다.",
         "choices": [
-          "He's reading through some documents.",
+          "The man is holding a sheet of paper over the table.",
           "He's staring out the window.",
           "He's putting a bag on the overhead rack.",
           "The seat across from him is occupied."
@@ -80,7 +80,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "남자가 서류를 넘겨 읽고 있다.",
+            "남자가 탁자 위로 종이 한 장을 들어 올리고 있다.",
             "남자가 창밖을 내다보고 있다.",
             "남자가 머리 위 선반에 가방을 올리고 있다.",
             "남자 맞은편 좌석에 사람이 앉아 있다."
@@ -91,7 +91,7 @@
           "action",
           "position"
         ],
-        "explain": "(A) 'reading through some documents'는 서류를 들고 살펴본다는 뜻이다. 남자가 두 손으로 펼친 종이 쪽으로 시선을 내리고 있다. (B)는 창밖을 향하고 있지 않다, (C)는 높은 선반에 가방을 올리지 않는다, (D)는 맞은편에 앉은 사람이 없다."
+        "explain": "(A) 남자는 탁자 뒤에 서서 탁자 위로 흰 종이 한 장을 들고 있다. a sheet of paper는 종이 한 장이라는 뜻이다. (B) 남자는 창밖을 응시하지 않고, (C) 가방을 올리는 선반이 없으며, (D) 남자 맞은편에 앉은 사람도 없다."
       },
       {
         "id": "m-p1-37-04",
@@ -163,7 +163,7 @@
         "alt": "빈 선반 두 개 사이에 짐을 싣지 않은 손수레 한 대가 서 있다. 오른쪽 선반 뒤로 서랍장이 보인다.",
         "choices": [
           "The shelves are filled with cartons of produce.",
-          "A hand truck is standing empty in the aisle.",
+          "An empty hand truck is standing between two shelving units.",
           "Some boxes are being carried down the aisle.",
           "Every shelf is completely full."
         ],
@@ -171,7 +171,7 @@
         "ko": {
           "choices": [
             "선반이 농산물 상자로 가득 차 있다.",
-            "통로에 빈 손수레가 서 있다.",
+            "빈 손수레가 선반 두 개 사이에 서 있다.",
             "상자 몇 개가 통로로 운반되고 있다.",
             "모든 선반이 완전히 가득 차 있다."
           ]
@@ -181,7 +181,7 @@
           "being",
           "position"
         ],
-        "explain": "(B) 'a hand truck is standing empty'는 짐이 실리지 않은 손수레가 서 있다는 뜻이다. 바퀴 달린 손수레의 받침판에 물건이 없다. (A)는 선반에 농산물 상자가 보이지 않는다, (C)는 상자를 들고 지나가는 사람이 없다, (D)는 선반의 여러 칸이 비어 있다."
+        "explain": "(B) 선반 두 개 사이에 서 있는 손수레의 아래 받침에 짐이 없다. a hand truck은 바퀴가 달린 짐 운반용 손수레다. (A) 선반에는 농산물 상자가 없고, (C) 상자를 들고 지나가는 사람이 없으며, (D) 선반 칸들이 비어 있다."
       }
     ],
     "2": [
@@ -1917,7 +1917,7 @@
           "그럼 현재 업체로 확정되었다고 알릴게요.",
           "그렇게 해 주세요. 오늘 오후에 최종 일정을 보내 드릴게요.",
           "다른 업체를 고려하지 않은 이유도 언급할까요?",
-          "네, 다만 짧게 하세요. 초점은 출시에 맞춰야 해요."
+          "네, 다만 짧게 하세요. 설문을 시작하는 데 초점을 맞춰야 해요."
         ],
         "graphic": null,
         "questions": [
@@ -2126,7 +2126,7 @@
           },
           {
             "s": "W",
-            "t": "Is there a way to add the second visit without moving to premium?"
+            "t": "Plus covers the reports and visits within their budget. Could we also quote an extra visit on Standard for comparison?"
           },
           {
             "s": "M",
@@ -2134,7 +2134,7 @@
           },
           {
             "s": "W",
-            "t": "Let's offer that. Please put the numbers in a short comparison."
+            "t": "Let's show both options. Please put the numbers in a short comparison."
           },
           {
             "s": "M",
@@ -2146,9 +2146,9 @@
           "저희 표준 패키지에는 보고서가 포함되지만 방문은 한 번뿐이에요.",
           "지점장용 핫라인도 요청했는데, 그건 선택 사항일 수 있어요.",
           "고객 예산 한도는 월 6,000달러예요. 프리미엄은 핫라인과 주간 보고서를 제공하지만 그 금액을 크게 넘어요.",
-          "프리미엄으로 올리지 않고 두 번째 방문을 추가할 방법이 있을까요?",
+          "플러스면 예산 안에서 보고서와 방문 횟수를 맞출 수 있어요. 비교할 수 있게 스탠더드에 방문을 한 번 더 넣은 견적도 줄 수 있을까요?",
           "추가 방문 비용을 따로 청구할 수 있어요. 그러면 기본료는 그대로 유지돼요.",
-          "그렇게 제안하죠. 숫자를 간단한 비교표로 정리해 주세요.",
+          "두 가지 안을 모두 보여 주죠. 비용을 간단한 비교표로 정리해 주세요.",
           "목요일 이사회 전에 보내 드릴게요."
         ],
         "graphic": {
@@ -3958,7 +3958,7 @@
           "refuses"
         ],
         "answer": 2,
-        "ko": "질문에 답하기를 거부한 피고인의 태도는 법정에 기록되었다.",
+        "ko": "재판부는 피고인이 질문에 답하기를 거부했다는 사실을 기록했다.",
         "explain": "(C) 소유격 defendant's가 꾸미는 명사 자리이고 뒤의 to answer가 거부한 행동을 나타내므로 refusal이 맞다. (A) refuse는 거부하다라는 동사원형이다 / (B) refused는 과거형 또는 과거분사다 / (D) refuses는 단수 주어의 현재 동사이며 소유격 뒤 명사 자리에 쓸 수 없다. refusal to answer는 요청받은 질문에 답하는 것을 거절하는 일이다."
       },
       {
@@ -3982,7 +3982,7 @@
         "test": 37,
         "type": "pronoun",
         "difficulty": 3,
-        "q": "The two insurers blamed each other for the delay, but ------- was willing to compensate the client.",
+        "q": "Both insurers declined to cover the loss, and the client received no payment because ------- was willing to accept responsibility.",
         "choices": [
           "either",
           "neither",
@@ -3990,8 +3990,8 @@
           "any"
         ],
         "answer": 1,
-        "ko": "두 보험사는 지연에 대해 서로 탓했지만, 어느 쪽도 고객에게 보상하려 하지 않았다.",
-        "explain": "보험사 두 곳이 서로 탓하면서도 고객에게 배상하려는 곳이 없으므로 (B) neither다. (A) either는 둘 중 어느 한 곳, (C) both는 두 곳 모두라는 뜻이다. (D) any는 이 자리에서 두 회사 모두의 의향을 부정하지 못한다. compensate the client는 고객이 입은 손해를 보상하다라는 뜻이다."
+        "ko": "두 보험사는 모두 손실 보상을 거절했고, 어느 쪽도 책임을 지려 하지 않아 고객은 보상금을 받지 못했다.",
+        "explain": "“Both insurers declined to cover the loss”라고 했으므로 두 곳 중 어느 쪽도 책임을 지려 하지 않았다는 (B) neither가 맞다. (A) either는 두 곳 중 어느 한 곳이 책임을 진다는 뜻으로 읽히고, (C) both는 두 곳 모두를 가리키며 복수형 were와 어울린다. (D) any는 자체로 두 곳 모두를 부정하는 말이 아니다. accept responsibility는 어떤 일에 대해 책임을 인정한다는 뜻이다."
       },
       {
         "id": "m-p5-37-16",
@@ -4094,7 +4094,7 @@
         "test": 37,
         "type": "verb",
         "difficulty": 2,
-        "q": "The accounting department ------- the revised figures by the end of this week.",
+        "q": "The accounting department ------- the revised figures by next Friday.",
         "choices": [
           "will submit",
           "were submitted",
@@ -4102,8 +4102,8 @@
           "has submitted"
         ],
         "answer": 0,
-        "ko": "회계 부서는 이번 주말까지 수정된 수치를 제출할 것이다.",
-        "explain": "(A) 회계 부서가 이번 주말까지 수정 수치를 제출할 예정이므로 능동형 will submit을 쓴다. (B) were submitted는 과거 수동으로 시간과 주체가 다르다 / (C) submitted는 완료한 과거 사실이다 / (D) has submitted는 이미 끝났다는 현재완료다. revised figures는 다시 검토하여 고친 수치다."
+        "ko": "회계 부서는 다음 주 금요일까지 수정된 수치를 제출할 것이다.",
+        "explain": "“By next Friday”로 앞으로 지킬 제출 기한을 제시하고 주어인 회계 부서가 제출하므로 (A) will submit이 맞다. (B) were submitted는 제출되는 대상을 주어로 두는 과거 수동형이고, (C) submitted는 과거에 제출한 일을, (D) has submitted는 지금까지 이미 끝낸 제출을 나타낸다. revised figures는 재검토해서 고친 수치다."
       },
       {
         "id": "m-p5-37-23",
@@ -5360,7 +5360,7 @@
                 "더 이상 집계하지 않는다."
               ]
             },
-            "explain": "“The number of people waiting more than ten minutes has fallen by half”라서 (A)다. (B) 두 배로 는 것이 아니라 줄었고, (C) 넷은 일반 거래에 걸리는 약 4분이고, (D) 대기 인원이 얼마나 감소했는지 집계했다. fall by half는 원래 수의 절반이 줄어든 것이다."
+            "explain": "“The number of people waiting more than ten minutes has fallen by half”이므로 (A) 대기 인원이 절반으로 줄었다. (B) 두 배로 증가했다는 말과 반대이고, (C) 4는 일반 거래에 걸리는 약 4분을 가리키며, (D) 은행은 10분 넘게 기다린 사람 수의 변화를 집계했다. fall by half는 처음 수치의 절반만큼 감소한다는 뜻이다."
           },
           {
             "type": "synonym",
@@ -5406,7 +5406,7 @@
             "body": [
               "Dear Ms. Blackwood,",
               "Thank you for your letter of 27 January concerning the delayed delivery of the two molding machines.",
-              "We have now reviewed the purchase agreement and the delivery schedule attached to it. [1] The agreement sets a delivery window of 14 to 21 March, and your client's machines arrived on 2 April. Our client accepts that this was outside the window.",
+              "We have now reviewed the purchase agreement and the delivery schedule attached to it. [1] The agreement sets a delivery window of 14 to 21 January, and your client's machines arrived on 24 January. Our client accepts that this was outside the window.",
               "The agreement does not, however, provide for a penalty. Clause 9 allows the buyer to claim the extra cost of hiring replacement equipment, provided the cost is reasonable and supported by invoices. [2] If your client rented equipment during the delay, we will consider those costs.",
               "We do not accept the claim for lost production. [3] The schedule shows that the machines were to be installed during a planned shutdown, and your client's own production records for that period show no fall in output. The claim also assumes that every hour of lost output would have been sold, which the records do not support.",
               "We would prefer to settle this without proceedings. [4] Please send any hire invoices by 24 February, and we will respond with a proposal within ten days.",
@@ -5426,7 +5426,7 @@
             "body": [
               "블랙우드 씨께,",
               "1월 27일자로 성형기 두 대의 납품 지연에 관해 보내신 서한에 감사드립니다.",
-              "저희는 매매 계약서와 첨부된 납품 일정을 검토했습니다. [1] 계약서는 납품 기한을 3월 14일부터 21일로 정했는데, 귀 고객의 기계는 4월 2일에 도착했습니다. 저희 의뢰인은 이가 기한을 벗어났음을 인정합니다.",
+              "저희는 매매 계약서와 첨부된 납품 일정을 검토했습니다. [1] 계약서는 1월 14일부터 21일까지 납품하도록 정했는데, 귀 의뢰인의 기계는 1월 24일에 도착했습니다. 저희 의뢰인은 납품이 기한을 넘겼음을 인정합니다.",
               "그러나 계약서에는 위약금 규정이 없습니다. 제9조는 구매자가 대체 장비를 임차한 추가 비용을 청구할 수 있게 하되, 그 비용이 합리적이고 영수증으로 입증되어야 한다고 정합니다. [2] 귀 고객이 지연 기간에 장비를 임차했다면 그 비용은 검토하겠습니다.",
               "생산 손실 청구는 인정하지 않습니다. [3] 일정표를 보면 기계는 계획된 가동 중단 기간에 설치될 예정이었고, 그 기간 귀 고객의 생산 기록에도 생산량 감소가 나타나지 않습니다. 이 청구는 생산에 차질이 빚어진 동안 만들 수 있었던 제품이 전부 팔렸을 것이라고 가정하지만, 기록은 그 가정을 뒷받침하지 않습니다.",
               "저희는 소송 없이 해결하기를 바랍니다. [4] 임차 영수증이 있으면 2월 24일까지 보내 주시면 10일 안에 제안을 드리겠습니다.",
@@ -5476,7 +5476,7 @@
                 "지연이 하루뿐이었기 때문이다."
               ]
             },
-            "explain": "“Your client's own production records for that period show no fall in output”이라서 (A)다. (B) 설치는 계획 휴업 중에 하기로 했고, (C) 의뢰인의 기록을 근거로 삼았으며, (D) 3월 21일 기한과 4월 2일 도착은 하루 차이가 아니다. fall in output은 생산량이 감소한 것이다."
+            "explain": "“Your client's own production records for that period show no fall in output”이라고 했으므로 (A)다. (B) 설치는 계획된 가동 중단 기간에 할 예정이었고, (C) 구매자의 생산 기록은 실제로 검토했으며, (D) 기계는 1월 21일 기한에서 사흘 지난 24일에 도착했다. fall in output은 생산량의 감소다."
           },
           {
             "type": "inference",
@@ -6015,7 +6015,7 @@
                 "택시비"
               ]
             },
-            "explain": "“Taxi fares are reimbursed only when a journey begins before 7 A.M. or ends after 9 P.M.” 또는 무거운 장비를 실을 때다. 오후 2시 10분의 일반 택시인 (D)는 조건에서 빠지고, (A) 열차는 여행 데스크에서 예약, (B) 28달러 식사 영수증 첨부, (C) 호텔은 협약 요금이다. reimbursed는 지출액을 돌려받는다는 뜻이다.",
+            "explain": "“Taxi fares are reimbursed only when a journey begins before 7 A.M. or ends after 9 P.M.”이라는 조건이나 대중교통으로 옮기기 어려운 장비를 실은 경우에만 택시비를 받는다. 오후 2시 10분에 장비 없이 고객 현장으로 간 (D)는 조건을 충족하지 않는다. (A) 열차는 출장 데스크에서 예약했고, (B) 점심은 35달러 한도 이내이고 항목별 영수증이 있으며, (C) 호텔은 협약 요금이다. reimburse는 직원이 낸 비용을 돌려준다는 뜻이다.",
             "crossRef": true
           },
           {
@@ -6247,7 +6247,7 @@
                 "6월 15일이 시작되는 주",
                 "이사회 전인 6월 2일",
                 "5월 20일부터 2주 안",
-                "성수기가 끝나는 7월 말"
+                "성수기가 끝나는 7월에"
               ]
             },
             "explain": "“We would prefer the first site visit in the week beginning 15 June”이므로 (A)다. (B) 6월 2일은 이사회 서명일이고, (C) 2주는 서명 후 기준이지 이메일 발송일부터가 아니며, (D) 성수기는 6월 14일 끝난다. the week beginning은 적은 날짜부터 시작하는 주다."
@@ -6347,7 +6347,7 @@
             ],
             "body": [
               "오크리지 코트의 건물 보험은 5월 1일 연간 보험료 19,600달러로 갱신되었으며 지난해보다 8퍼센트 올랐습니다. 관리회사는 이 비용을 호실별로 나누는 방식을 바꾸었습니다.",
-              "올해까지는 각 호실이 전용면적을 기준으로 분담했습니다. 이번 갱신부터는 각 호실의 보험가액을 건물 전체 보험가액으로 나눈 비율만큼 보험료를 분담합니다. 보험가액은 3월에 보험사 감정사가 정했으며 아래 명세에 나와 있습니다. 감정사는 모든 호실을 실측하고 현재 재건축 비용을 적용했으며, 이 수치는 지난 세 차례 갱신에 쓰인 값을 대체합니다.",
+              "이번 갱신 전까지는 각 호실이 바닥 면적을 기준으로 분담했습니다. 이번 갱신부터는 각 호실의 보험가액을 건물 전체 보험가액으로 나눈 비율만큼 보험료를 분담합니다. 보험가액은 3월에 보험사 감정사가 정했으며 아래 명세에 나와 있습니다. 감정사는 모든 호실을 실측하고 현재 재건축 비용을 적용했으며, 이 수치는 지난 세 차례 갱신에 쓰인 값을 대체합니다.",
               "식품 조리를 하는 호실은 화재와 수해 위험이 더 크므로 산정된 분담액보다 15퍼센트를 더 냅니다. 이 가산은 주방 설비 가액에만 붙는 것이 아니라 분담액 전체에 적용됩니다.",
               "분담금은 7월 1일에 납부하며, 그 날 관리 대장에 등재된 소유주가 부담합니다. 소유주는 세 번의 월 분납이 가능하며 총액에 2퍼센트의 행정 수수료가 붙습니다. 보험 증서는 관리사무소에서 열람할 수 있습니다."
             ]
@@ -6391,7 +6391,7 @@
               ]
             ],
             "body": [
-              "보험가액은 건물 구조와 소유주가 제공한 설비를 포함합니다. 입주자의 장비나 재고는 포함되지 않습니다. 2호실에는 대형 오븐 두 대와 발효기가 있습니다. 이 명세는 안내문과 함께 모든 소유주에게 발송되었습니다."
+              "보험가액은 건물 구조와 소유주가 제공한 설비를 포함합니다. 입주자의 장비나 재고는 포함되지 않습니다. 2호실에서는 데크 오븐 두 대와 발효기를 사용합니다."
             ]
           },
           {
@@ -6571,7 +6571,7 @@
             ],
             "body": [
               "Dear Mr. Grafton,",
-              "I am remortgaging the shop, and the bank has asked for a valuation before its credit meeting on 18 June. The unit has a sales area of 410 square metres and a workshop behind it. The bank has said it will not accept a report without a visit, because this is the first commercial mortgage I have taken out.",
+              "I am arranging a commercial mortgage on the shop, and the bank has asked for a valuation before its credit meeting on 18 June. The unit has a sales area of 410 square metres and a workshop behind it. The bank has said it will not accept a report without a visit, because this is the first commercial mortgage I have taken out.",
               "My insurer also needs a rebuilding figure before the policy renews on 30 June, so I would like both reports from you. I do not need printed copies.",
               "Please send the invoice to my office rather than to the shop.",
               "Regards,",
@@ -6619,7 +6619,7 @@
             ],
             "body": [
               "그래프턴 씨께,",
-              "저는 점포를 담보로 재대출을 받으려 하며, 은행이 6월 18일 신용 심의 전에 감정을 요청했습니다. 공간은 매장 410제곱미터에 뒤쪽 작업장이 있습니다. 상업용 담보대출이 처음이라 은행은 방문 없는 보고서는 받지 않는다고 했습니다.",
+              "점포를 담보로 상업용 대출을 받으려 하는데, 은행이 6월 18일 여신 심의 전에 감정평가를 요청했습니다. 매장은 410제곱미터이며 뒤에 작업장이 있습니다. 제가 처음 받는 상업용 담보대출이라 은행은 현장 방문 없이 작성한 보고서는 받지 않는다고 했습니다.",
               "보험사도 6월 30일 보험 갱신 전에 재건축가가 필요하다고 하여 두 보고서를 모두 부탁드리려 합니다. 인쇄본은 필요하지 않습니다.",
               "청구서는 점포가 아니라 제 사무실로 보내 주십시오.",
               "감사합니다.",
