@@ -270,7 +270,7 @@
         "choices": [
           "Sometime in early spring.",
           "Behind the loading bays.",
-          "It expanded last year."
+          "The break room is upstairs."
         ],
         "answer": 0,
         "ko": {
@@ -278,14 +278,14 @@
           "choices": [
             "이른 봄쯤이요.",
             "하역장 뒤쪽에서요.",
-            "작년에 확장했어요."
+            "휴게실은 위층에 있어요."
           ]
         },
         "trap": [
           "wh-mismatch",
           "repeat-word"
         ],
-        "explain": "(A) “Sometime in early spring”은 창고 증축 착공 시점이 이른 봄쯤이라는 답입니다. (B)는 적재장 뒤라는 장소이고 (C)는 작년에 있었던 확장입니다. break ground는 ‘공사를 착공하다’입니다.",
+        "explain": "(A) “Sometime in early spring”은 창고 증축 착공 시점이 이른 봄쯤이라는 답입니다. (B)는 하역장 뒤라는 장소이고 (C)는 휴게실의 위치입니다. 둘 다 착공 시기를 알려 주지 않습니다. break ground는 ‘공사를 착공하다’입니다.",
         "test": 24,
         "id": "m-p2-24-04"
       },
@@ -433,7 +433,7 @@
           "q": "없어진 팔레트는 어떻게 신고하나요?",
           "choices": [
             "팔레트는 나무로 만들어요.",
-            "빈 자리를 스캔하고 보고서를 작성하세요.",
+            "빈 자리를 스캔하고 보고서를 제출하세요.",
             "지난주에 없어졌어요."
           ]
         },
@@ -503,7 +503,7 @@
         "q": "Did the power outage affect the cold storage room?",
         "choices": [
           "The power bill is due.",
-          "Yes, the room is cold.",
+          "The room has two windows.",
           "The backup kicked in right away."
         ],
         "answer": 2,
@@ -511,7 +511,7 @@
           "q": "정전이 냉장 보관실에 영향을 줬나요?",
           "choices": [
             "전기 요금 납부일이에요.",
-            "네, 그 방은 추워요.",
+            "그 방에는 창문이 두 개 있어요.",
             "예비 전원이 바로 들어왔어요."
           ]
         },
@@ -519,7 +519,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "(C) “The backup kicked in right away”는 비상 전원이 즉시 켜져 냉장실을 지켰다는 뜻입니다. (A)의 납부 기한과 (B)의 추운 실내라는 말로는 정전의 영향을 판단할 수 없습니다. kick in은 ‘작동하기 시작하다’입니다.",
+        "explain": "(C) “The backup kicked in right away”는 비상 전원이 즉시 켜져 냉장실을 지켰다는 뜻입니다. (A)는 요금 납부 기한, (B)는 창문 수라 정전의 영향을 알려 주지 않습니다. kick in은 ‘작동하기 시작하다’입니다.",
         "test": 24,
         "id": "m-p2-24-13"
       },
@@ -686,7 +686,7 @@
         "choices": [
           "The labels are red.",
           "Sure, hand them over.",
-          "I shipped them yesterday."
+          "The shipping desk has a new chair."
         ],
         "answer": 1,
         "ko": {
@@ -694,14 +694,14 @@
           "choices": [
             "라벨은 빨간색이에요.",
             "물론이죠, 이리 주세요.",
-            "어제 발송했어요."
+            "발송 데스크에 새 의자가 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "(B) “Sure, hand them over”는 배송 라벨 스캔을 수락하며 라벨을 건네 달라는 말입니다. (A)는 라벨 색으로 답하고, (C)는 물건을 어제 발송했다는 말입니다. hand over는 ‘건네주다’입니다.",
+        "explain": "(B) “Sure, hand them over”는 배송 라벨 스캔을 수락하며 라벨을 건네 달라는 말입니다. (A)는 라벨 색을 말하고 (C)는 발송 데스크의 새 의자를 말할 뿐, 두 답 모두 스캔 부탁에 응하지 않습니다. hand over는 ‘건네주다’입니다.",
         "test": 24,
         "id": "m-p2-24-20"
       },
@@ -738,7 +738,7 @@
         "choices": [
           "Count to ten.",
           "I'll ask, but the night crew keeps changing.",
-          "The count was correct."
+          "The packing tape is in the top drawer."
         ],
         "answer": 1,
         "ko": {
@@ -746,14 +746,14 @@
           "choices": [
             "열까지 세어 보세요.",
             "물어보긴 할 건데, 야간조가 자꾸 바뀌어요.",
-            "수량은 맞았어요."
+            "포장 테이프는 맨 위 서랍에 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "(B) “I'll ask, but the night crew keeps changing”에서 수량이 어긋난 이유를 야간조에 물어보겠다고 합니다. (A)는 열까지 숫자를 세라는 말이고, (C)는 수치가 맞았다고 해 조사를 약속하지 않습니다. the count is off는 ‘집계가 맞지 않다’입니다.",
+        "explain": "(B) “I'll ask, but the night crew keeps changing”에서 수량이 어긋난 이유를 야간조에 물어보겠다고 합니다. (A)는 열까지 숫자를 세라는 말이고, (C)는 포장 테이프 위치만 알려 줘 수량 오차에 답하지 않습니다. the count is off는 ‘집계가 맞지 않다’입니다.",
         "test": 24,
         "id": "m-p2-24-22"
       },
@@ -1206,7 +1206,7 @@
           }
         ],
         "scriptKo": [
-          "배전반 교체 일정은 잡혔는데, 전원 차단 시간대를 아직 정하지 못했어요.",
+          "배전반 개선 공사 일정은 잡혔는데, 전원 차단 시간대를 아직 정하지 못했어요.",
           "전력 회사는 새 전원을 연결하는 동안 건물 전체를 정전시켜야 하고, 그건 일요일에 해야 한대요.",
           "일요일이 생산량이 가장 적으니 우리에게는 맞아요. 정전은 얼마나 길죠?",
           "여섯 시간 정도예요. 비상 발전기로 냉장 보관은 돌릴 수 있지만 포장 라인은 안 돼요.",
@@ -1232,7 +1232,7 @@
                 "새 조명 시스템",
                 "미납 전기 요금",
                 "발전기 고장",
-                "배전반 교체"
+                "배전반 개선 공사"
               ]
             },
             "explain": "(D) “The electrical panel upgrade is scheduled”는 배전반을 개선하는 공사가 예정됐다는 뜻입니다. (A) 조명 설치, (B) 미납 요금, (C) 발전기 고장이 아니라 새 전원 연결을 위한 정전 시간을 논의합니다. electrical panel은 ‘배전반’입니다."
@@ -2359,7 +2359,7 @@
                 "행사용 발전기 임대"
               ]
             },
-            "explain": "(D) “The outdoor ceremony needs at least forty-five kilowatts”는 야외 행사에 최소 45kW가 필요하다는 뜻입니다. (A) 정전 보고, (B) 고장 수리, (C) 연료 구매보다 조건을 충족할 발전기를 예약하는 것이 주제입니다. output은 ‘출력’입니다."
+            "explain": "(D) “The outdoor ceremony needs at least forty-five kilowatts”는 야외 행사에 최소 45kW가 필요하다는 뜻입니다. (A) 정전 보고, (B) 고장 수리, (C) 연료 배송보다 조건을 충족할 발전기를 예약하는 것이 주제입니다. output은 ‘출력’입니다."
           },
           {
             "type": "graphic",
@@ -2547,7 +2547,7 @@
         "scriptKo": [
           "안녕하세요, 그리브 씨. 케스트렐레 비계의 브램이에요. 드레이콧 현장 장비 건으로 전화드렸어요.",
           "프레임 40개와 발판 60개를 주문하셨는데, 저희 야드에서는 목요일에 프레임 30개만 상차할 수 있어요.",
-          "나머지는 월요일에 이어서 보내고, 추가된 날만큼 임대료는 그대로 유지했어요.",
+          "나머지는 월요일에 보내고, 추가 임대 기간에도 같은 단가를 적용합니다.",
           "발판은 모두 준비되어 있어서, 첫 배송만으로도 작업팀이 서쪽 벽부터 시작할 수 있어요.",
           "현장 주소와 게이트 담당자 이름, 그리고 바뀌었다면 출입 코드도 필요해요.",
           "서류를 미리 준비할 수 있게 오늘 그 정보를 보내 주시겠어요?"
@@ -2586,7 +2586,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "공급업체는 임대료에 대해 무엇이라고 말하는가?",
+              "q": "공급업체는 임대 단가에 대해 무엇이라고 말하는가?",
               "choices": [
                 "그대로 유지된다",
                 "월요일에 두 배가 된다",
@@ -3648,14 +3648,14 @@
         "difficulty": 3,
         "q": "This year's warranty claims were ------- than last year's.",
         "choices": [
-          "less",
+          "few",
           "fewer",
           "least",
           "little"
         ],
         "answer": 1,
         "ko": "올해 보증 청구 건수는 작년보다 적었다.",
-        "explain": "(B) 셀 수 있는 복수 명사 claims의 건수를 than으로 비교해 fewer를 씁니다. (A) less는 양, (D) little은 적은 양이며, (C) least는 비교급이 아니라 최상급입니다. warranty claim은 ‘보증 수리 청구’입니다."
+        "explain": "(B) 셀 수 있는 복수 명사 claims의 건수를 than으로 비교해 fewer를 씁니다. (A) few는 비교급이 아니고, (D) little은 적은 양이며, (C) least는 비교급이 아니라 최상급입니다. warranty claim은 ‘보증 수리 청구’입니다."
       },
       {
         "id": "m-p5-24-08",
@@ -3715,11 +3715,11 @@
           "although",
           "despite",
           "because of",
-          "during"
+          "beneath"
         ],
         "answer": 1,
         "ko": "조립 라인은 간헐적인 센서 오류에도 불구하고 원활하게 돌아간다.",
-        "explain": "(B) 센서 오류가 가끔 있어도 라인은 원활하게 돈다는 양보를 despite가 나타냅니다. (A) although 뒤에는 절이 필요하고, (C)는 원인을, (D)는 사건이 지속되는 시간을 붙입니다. occasional은 ‘가끔 생기는’입니다."
+        "explain": "(B) 센서 오류가 가끔 있어도 라인은 원활하게 돈다는 양보를 despite가 나타냅니다. (A) although 뒤에는 절이 필요하고, (C)는 원인을, (D)는 물리적으로 아래에 있다는 위치를 나타냅니다. occasional은 ‘가끔 생기는’입니다."
       },
       {
         "id": "m-p5-24-12",
@@ -4614,7 +4614,7 @@
                 "청구된다"
               ]
             },
-            "explain": "(C) “must bring their own safety harness and boots; helmets and tools are supplied”에서 안전벨트와 장화는 지참품이지만 헬멧과 공구는 업체가 제공합니다. (A)는 필요, (B)는 반납, (D)는 요금 청구를 뜻합니다. supplied는 ‘제공되는’입니다."
+            "explain": "(C) “must bring their own safety harness and boots; helmets and tools are supplied”에서 안전 하네스와 안전화는 직접 가져와야 하지만 헬멧과 공구는 업체가 제공합니다. (A)는 필요, (B)는 반납, (D)는 요금 청구를 뜻합니다. supplied는 ‘제공되는’입니다."
           },
           {
             "type": "detail",
@@ -4790,7 +4790,7 @@
             "q": "What is the problem with the route?",
             "choices": [
               "The road is closed for repairs.",
-              "The load exceeds a bridge limit.",
+              "The trailer and its cargo together exceed the bridge's weight limit.",
               "The customer's gate is locked.",
               "The bypass is blocked by traffic."
             ],
@@ -4799,7 +4799,7 @@
               "q": "경로의 문제는 무엇인가?",
               "choices": [
                 "도로가 보수로 폐쇄되었다.",
-                "화물이 다리 제한 중량을 넘는다.",
+                "트레일러와 화물의 합계가 다리의 제한 중량을 넘는다.",
                 "고객사 정문이 잠겨 있다.",
                 "우회로가 정체로 막혀 있다."
               ]
@@ -5186,12 +5186,12 @@
               "q": "타워와 함께 제공된 것은 무엇인가?",
               "choices": [
                 "예비 연료 필터",
-                "운전자",
+                "장비 운용 인력",
                 "상시 전원",
                 "가득 찬 연료 탱크와 타이머"
               ]
             },
-            "explain": "(D) “arrived with full fuel tanks and were fitted with timers”에서 연료가 찬 상태로 타이머가 달려 왔습니다. (A) 연료 필터는 고친 부품이고, (B) 기사는 고장 때 왔으며, (C) 상시 전력 없는 현장에서 임대했습니다. be fitted with는 ‘~이 장착되다’입니다."
+            "explain": "(D) “arrived with full fuel tanks and were fitted with timers”에서 연료가 찬 상태로 타이머가 달려 왔습니다. (A) 연료 필터는 고친 부품이고, (B) 운용 인력은 대여에 포함되지 않았고 고장 뒤 수리 기술자가 왔으며, (C) 상시 전력 없는 현장에서 임대했습니다. be fitted with는 ‘~이 장착되다’입니다."
           },
           {
             "type": "detail",
@@ -5639,7 +5639,7 @@
                 "중등학교에만 판매된다."
               ]
             },
-            "explain": "(A) “two units can be stacked”라고 하며 지붕 보강형이면 교실 두 개를 위아래로 놓을 수 있습니다. (B) 조립은 공장, (C) 8주는 제작 기간이고 설치는 3영업일입니다. (D) 중등학교만의 상품도 아닙니다. reinforced roof는 ‘보강 지붕’입니다."
+            "explain": "(A) “two units can be stacked”라고 하며 지붕 보강형이면 교실 두 개를 위아래로 놓을 수 있습니다. (B) 조립은 공장, (C) 8주는 제작 기간이고 배송과 설치를 합쳐 3영업일이 걸립니다. (D) 중등학교만의 상품도 아닙니다. reinforced roof는 ‘보강 지붕’입니다."
           },
           {
             "type": "detail",
@@ -5989,7 +5989,7 @@
               "옴브렉스 조명 — 산업 현장 업그레이드 제안"
             ],
             "body": [
-              "오래된 형광등을 저희 LED 제품으로 교체하면 조명 전력 사용량을 약 60퍼센트 줄일 수 있습니다. 표준 등기구는 철거와 안전한 폐기를 포함해 설치비 78달러입니다. 냉장실과 기타 습한 구역에는 밀폐형을 써야 하며 설치비는 96달러입니다.",
+              "오래된 형광등을 저희 LED 제품으로 교체하면 조명 전력 사용량을 약 60퍼센트 줄일 수 있습니다. 표준형은 등기구와 설치, 기존 등기구의 철거와 안전한 폐기를 포함해 78달러입니다. 냉장실과 기타 습한 구역에는 밀폐형을 써야 하며 등기구와 설치를 포함해 96달러입니다.",
               "저희는 5년간 조명 요금의 최소 30퍼센트 절감을 보증합니다. 절감액이 그보다 적으면 매년 말에 차액을 환급합니다. 이 보증은 현장 조사에서 기존 등기구의 연간 가동 시간이 2,000시간 이상으로 확인된 경우에만 적용됩니다.",
               "설치는 주말이나 귀사의 근무 시간 외에 진행하므로 생산이 중단되지 않습니다. 40개 이상 주문은 배송이 무료이며, 그보다 적으면 배송비 250달러가 붙습니다.",
               "브람웰에서 50킬로미터 이내 현장에는 무료 현장 조사를 제공합니다. 조사에서는 구역별 조도와 기존 등기구의 가동 시간을 기록합니다. 가격은 조사일로부터 60일간 유지됩니다."
@@ -6079,7 +6079,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "냉장실 등기구의 설치 비용은 얼마인가?",
+              "q": "설치를 포함한 냉장실 등기구 가격은 얼마인가?",
               "choices": [
                 "936달러",
                 "1,152달러",
@@ -6506,8 +6506,8 @@
             "q": "In the web page, the word \"graded\" in paragraph 2 is closest in meaning to",
             "choices": [
               "rated",
-              "marked",
-              "sorted",
+              "photographed",
+              "repaired",
               "counted"
             ],
             "answer": 0,
@@ -6515,12 +6515,12 @@
               "q": "웹페이지 둘째 문단에 있는 “graded”와 뜻이 가장 가까운 것은 무엇인가?",
               "choices": [
                 "등급이 매겨졌다",
-                "표시되었다",
-                "분류되었다",
+                "사진에 찍혔다",
+                "수리되었다",
                 "집계되었다"
               ]
             },
-            "explain": "(A) “Damage is graded on a three-level scale”은 손상의 심각도를 세 단계로 평가한다는 뜻입니다. (B) marked는 표시, (C) sorted는 정렬이나 분류, (D) counted는 수량을 셈입니다. rated는 ‘정해진 기준으로 등급을 매긴’입니다.",
+            "explain": "(A) “Damage is graded on a three-level scale”은 손상의 심각도를 세 단계로 평가한다는 뜻입니다. (B) photographed는 촬영, (C) repaired는 수리, (D) counted는 수량을 셈입니다. rated는 ‘정해진 기준으로 등급을 매긴’입니다.",
             "ref": {
               "passage": 0,
               "paragraph": 1
