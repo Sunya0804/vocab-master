@@ -88,7 +88,7 @@
           "action",
           "position"
         ],
-        "explain": "(C) 'holding the handle of a pump'는 ‘펌프 손잡이를 잡고 있다’는 뜻이다. 남자의 손은 자전거 옆에 세운 펌프의 가로 손잡이를 잡고 있다. (A)는 뒷바퀴가 이미 달려 있어 교체 중인 장면이 아니다. (B)는 자전거를 고정할 거치대가 보이지 않는다. (D)는 남자가 자전거에서 내려와 옆에 서 있다.",
+        "explain": "(C) 'holding the handle of a pump'는 ‘펌프 손잡이를 잡고 있다’는 뜻이다. 남자의 손은 자전거 옆에 세운 펌프의 가로 손잡이를 잡고 있다. (A)는 뒷바퀴가 이미 달려 있어 교체 중인 장면이 아니다. (B)는 자전거를 고정할 거치대가 보이지 않는다. (D)는 남자가 타고 있는 대신 자전거 옆에 서 있다.",
         "id": "m-p1-30-03",
         "test": 30,
         "image": "images/mock/m1-30-3-v2.webp"
@@ -605,15 +605,15 @@
         "q": "Have the reviewers returned their comments on the thesis?",
         "choices": [
           "The thesis is ninety pages.",
-          "One of them asked for an extension.",
+          "One of them still needs more time.",
           "The defense is scheduled for June."
         ],
         "answer": 1,
         "ko": {
-          "q": "심사자들이 논문 의견을 돌려줬나요?",
+          "q": "심사위원들이 논문 심사 의견을 보내왔나요?",
           "choices": [
             "논문은 구십 장이에요.",
-            "한 명이 기한 연장을 요청했어요.",
+            "한 명은 아직 시간이 더 필요하대요.",
             "논문 구두 심사는 6월로 잡혔어요."
           ]
         },
@@ -621,7 +621,7 @@
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(B) “One of them asked for an extension”이라 심사자 한 명이 기간을 더 달라고 해 의견이 모두 오지 않았습니다. (A)는 논문 분량, (C)는 구두 심사가 열리는 달입니다. ask for an extension은 ‘기한 연장을 요청하다’입니다.",
+        "explain": "(B) “One of them still needs more time”이라 심사위원 한 명이 아직 의견을 내지 않았음을 알 수 있습니다. (A)는 논문 분량, (C)는 구두 심사 일정으로, 서면 의견을 모두 받았는지는 알려 주지 않습니다. need more time은 ‘시간이 더 필요하다’입니다.",
         "test": 30,
         "id": "m-p2-30-15",
         "choiceOrder": [
@@ -1307,11 +1307,11 @@
           },
           {
             "s": "W",
-            "t": "Good. And check the fridge as well; the insulin boxes have shorter dates than the shelf stock."
+            "t": "Good. And check the fridge as well; some of the insulin boxes expire sooner than the products on the shelves."
           },
           {
             "s": "M",
-            "t": "I'll start with the fridge so nothing expires while we count the shelves."
+            "t": "I'll start with the fridge and pull anything that's past its use-by date."
           }
         ],
         "scriptKo": [
@@ -1321,8 +1321,8 @@
           "세 병은 개봉되어 있는데 그건 어떻게 하나요?",
           "그것들은 현장에서 폐기하고 직원 두 명이 입회해야 해요. 제가 한 명으로 서명할게요.",
           "그럼 따로 두고 영업 전에 폐기 대장을 작성할게요.",
-          "좋아요. 냉장고도 확인하세요. 인슐린 상자가 선반 재고보다 유효기간이 짧아요.",
-          "선반을 세는 동안 만료되는 일이 없도록 냉장고부터 시작할게요."
+          "좋아요. 냉장고도 확인하세요. 일부 인슐린 상자는 선반에 있는 제품보다 사용 기한이 먼저 돌아와요.",
+          "냉장고부터 확인하고 사용 기한이 지난 제품은 모두 빼 둘게요."
         ],
         "graphic": null,
         "questions": [
@@ -3676,13 +3676,13 @@
         "q": "The hospital decided to ------- the old imaging equipment with a newer model.",
         "choices": [
           "donate",
+          "remove",
           "replace",
-          "upgrade",
           "inspect"
         ],
         "answer": 2,
         "ko": "그 병원은 낡은 영상 장비를 최신 모델로 교체하기로 결정했다.",
-        "explain": "(B) 기존 영상 장비를 새 모델로 교체하므로 replace A with B가 맞습니다. (A) donate는 장비를 기증하는 일입니다. (C) remove는 장비를 치우는 일이고, (D) inspect는 상태를 점검하는 일이라 with a newer model로 교체할 대상을 이어 줄 수 없습니다. replace는 ‘교체하다’입니다.",
+        "explain": "(C) “the old imaging equipment with a newer model”에서 뒤에 나오는 더 최신 모델은 기존 장비를 대신해 들어옵니다. (A) donate는 장비를 기증할 때, (B) remove는 장비를 치울 때, (D) inspect는 상태를 점검할 때 쓰며 세 동사 모두 with 뒤에 교체품을 이어 주지 못합니다. replace는 ‘교체하다’입니다.",
         "choiceOrder": [
           0,
           2,
@@ -3736,7 +3736,7 @@
         ],
         "answer": 3,
         "ko": "갑작스러운 정전으로 시험이 중단됐을 때, 기사들은 두 시간째 장비를 시험하고 있었다.",
-        "explain": "“a sudden power failure cut the test short”는 정전 당시 시험이 이미 진행 중이었음을 뜻한다. 그 시점까지 두 시간 동안 계속된 작업이므로 (D) had been testing이 맞다. (A) testing은 분사라 단독으로 주어의 유한 서술어가 되지 않는다. (B) have tested는 현재까지를 기준으로 삼으므로 정전이 난 과거보다 앞선 진행을 설명하지 못한다. (C) were tested는 기사들이 시험을 받는 수동형이라 장비를 목적어로 받을 수 없다."
+        "explain": "“a sudden power failure cut the test short”는 정전 당시 시험이 이미 진행 중이었음을 뜻한다. 그 시점까지 두 시간 동안 계속된 작업이므로 (D) had been testing이 맞다. (A) testing은 분사라 단독으로 주어의 유한 서술어가 되지 않는다. (B) have tested는 현재까지를 기준으로 삼으므로 정전이 난 과거보다 앞선 진행을 설명하지 못한다. (C) were tested는 기사들이 시험을 받는 수동형이라 장비를 목적어로 받을 수 없다. cut a test short는 ‘시험을 예정보다 일찍 중단하다’이다."
       },
       {
         "id": "m-p5-30-05",
@@ -4316,7 +4316,7 @@
                 "전화해 왔다"
               ]
             },
-            "explain": "“Since the campaign was announced on September 22”부터 현재까지 300명 넘게 전화했다는 누적 수치이므로 (D) have called가 맞다. (A) calling은 분사라 조동사 없이 주민들의 행동을 서술할 수 없다. (B) call은 주로 일반적 행동이나 반복을 표현한다. (C) will call은 미래의 전화여서 이미 확인한 집계에 맞지 않는다.",
+            "explain": "“Since the campaign was announced on September 22”부터 현재까지 300명 넘게 전화했다는 누적 수치이므로 (D) have called가 맞다. (A) calling은 분사라 조동사 없이 주민들의 행동을 서술할 수 없다. (B) call은 주로 일반적 행동이나 반복을 표현한다. (C) will call은 미래의 전화여서 이미 확인한 집계에 맞지 않는다. eligibility는 ‘이용 자격’이다.",
             "blank": 2,
             "answer": 3
           },
@@ -4420,7 +4420,7 @@
                 "함께 쓴다"
               ]
             },
-            "explain": "“Ever since the evening section began” 이후 지금도 두 반이 실습실을 나눠 쓰고 수업 사이에 장비를 청소한다. 따라서 시작과 현재를 잇는 (B) has shared가 맞다. (A) will share는 미래의 공유다. (C) sharing만으로는 it의 시제가 있는 서술어가 되지 않는다. (D) share는 단수 주어 it에 맞는 일반 현재형이 아니다.",
+            "explain": "“Ever since the evening section began” 이후 지금도 두 반이 실습실을 나눠 쓰고 수업 사이에 장비를 청소한다. 따라서 시작과 현재를 잇는 (B) has shared가 맞다. (A) will share는 미래의 공유다. (C) sharing만으로는 it의 시제가 있는 서술어가 되지 않는다. (D) share는 단수 주어 it에 맞는 일반 현재형이 아니다. share a workshop은 ‘실습실을 함께 쓰다’이다.",
             "blank": 2,
             "answer": 1
           },
@@ -4485,12 +4485,12 @@
         ],
         "paragraphs": [
           "Beginning March 3, prescriptions for the north district will leave the Corran store at 1 P.M. instead of 3 P.M. The earlier departure lets drivers reach the retirement homes before their afternoon medication round. Drivers should {1} the printed route sheet waiting at the counter before leaving, because the order of stops has changed.",
-          "The new timing has one consequence for the dispensary. Ever since the change was agreed in January, the packing team {2} north district orders before any other district each morning, and the store's opening checks now begin thirty minutes earlier.",
+          "The dispensary is already preparing for the new schedule. Ever since the change was agreed in January, the packing team {2} orders for the north district ahead of orders for all other districts each morning, and the store's opening checks now begin thirty minutes earlier.",
           "The two retirement homes must be served first to meet their 2 P.M. deadline. No other stop has a set delivery time. {3}, the remaining stops can be completed in any order. {4}"
         ],
         "paragraphsKo": [
           "3월 3일부터 북부 지역 처방약은 코런 매장에서 오후 3시가 아니라 1시에 출발합니다. 출발이 앞당겨져 기사들이 오후 투약 시간 전에 요양원에 도착할 수 있습니다. 경유지 순서가 바뀌었으므로 기사는 출발 전에 접수대에 준비된 인쇄 경로표를 {1}.",
-          "새 시간은 조제실에도 영향을 줍니다. 1월에 변경이 합의된 뒤로 포장팀은 매일 아침 다른 어떤 지역보다 북부 지역 주문을 먼저 {2}, 매장의 개점 점검도 30분 일찍 시작됩니다.",
+          "조제실은 이미 새 일정에 대비하고 있습니다. 1월에 일정 변경을 결정한 뒤로 포장팀은 매일 아침 다른 지역 주문보다 북부 지역 주문을 먼저 {2}, 매장의 개점 전 점검도 30분 일찍 시작합니다.",
           "두 요양원에는 오후 2시까지 배달해야 하므로 먼저 들러야 합니다. 다른 경유지에는 정해진 배송 시각이 없습니다. {3}, 나머지 경유지는 순서와 관계없이 처리할 수 있습니다. {4}"
         ],
         "questions": [
@@ -4530,7 +4530,7 @@
                 "포장된다"
               ]
             },
-            "explain": "“Ever since the change was agreed in January”부터 포장팀이 매일 아침 북부 지역 주문을 우선 처리해 왔으므로 (B) has packed가 맞다. (A) will pack은 앞으로 시작할 작업을 말한다. (C) packing은 조동사 없이는 주어의 유한 서술어가 되지 않는다. (D) is packed는 포장팀을 포장되는 대상으로 만들고 north district orders를 목적어로 받지도 못한다.",
+            "explain": "“Ever since the change was agreed in January”부터 포장팀이 매일 아침 북부 지역 주문을 우선 처리해 왔으므로 (B) has packed가 맞다. (A) will pack은 앞으로 시작할 작업을 말한다. (C) packing은 조동사 없이는 주어의 유한 서술어가 되지 않는다. (D) is packed는 포장팀을 포장되는 대상으로 만들고 orders for the north district를 목적어로 받지도 못한다. opening checks는 ‘개점 전 점검’이다.",
             "blank": 2,
             "answer": 1
           },
@@ -5855,7 +5855,7 @@
                 "마켓 로 주차장 옆"
               ]
             },
-            "explain": "(B) “on the first floor”가 보건센터 내 새 의원의 층입니다. (A) ground floor는 한 층 아래이고, (C) 코란 지점은 영향 없으며, (D) 마켓 로는 이전할 주소입니다. first floor는 여기서 ‘지상층 위층’입니다."
+            "explain": "(B) “on the first floor”가 보건센터 내 새 의원의 층입니다. (A) ground floor는 한 층 아래이고, (C) 코란 지점은 영향 없으며, (D) 마켓 로는 이전 전 주소입니다. first floor는 여기서 ‘지상층 위층’입니다."
           },
           {
             "type": "inference",
@@ -6111,7 +6111,7 @@
             "body": [
               "A regional research ethics committee received 200 new applications last year and returned 82 of them before they reached a meeting. In most cases the office found missing or out-of-date documents. Ethical objections were rare. The committee meets eleven times a year and reviews between 15 and 25 applications at each meeting, including applications resubmitted with corrections.",
               "The most common problem was a consent form that did not match the version named in the protocol. Others included a missing supervisor signature and a protocol summary longer than the two pages the committee allows. A summary over that length is returned without review, however good the study is.",
-              "The committee meets on the second Friday of each month except August, and papers close ten working days before the meeting, counting only Monday through Friday. Applications that arrive after that date wait for the following month.",
+              "The committee meets on the second Friday of each month except August, and papers close ten working days before the meeting, counting only Monday through Friday. Applications that arrive after that date wait for the next scheduled meeting.",
               "The committee's secretary advises researchers to read the checklist as carefully as the guidance notes, because the checklist, not the notes, decides whether an application is accepted for the agenda. Most applications that are corrected are approved at a later meeting."
             ]
           },
@@ -6183,7 +6183,7 @@
             "body": [
               "한 지역 연구 윤리 위원회가 지난해 신규 신청 200건을 받아 그중 82건을 회의에 오르기 전에 반송했습니다. 사유는 대부분 윤리적 문제가 아닌 서류 누락이나 오래된 서류였습니다. 위원회는 1년에 11번 회의를 열고, 보완 후 재제출된 신청을 포함해 회의마다 15건에서 25건을 심의합니다.",
               "가장 흔한 문제는 동의서가 연구계획서에 적힌 판본과 일치하지 않는 것이었습니다. 지도교수 서명 누락과 위원회가 허용하는 두 쪽을 넘는 연구계획 요약도 있었습니다. 요약이 그 길이를 넘으면 연구가 아무리 좋아도 심사 없이 반송됩니다.",
-              "위원회는 8월을 제외한 매달 둘째 금요일에 회의를 열고, 서류는 회의 10영업일 전에 마감하며 월요일부터 금요일까지만 셉니다. 그 날짜 이후에 도착한 신청은 다음 달로 넘어갑니다.",
+              "위원회는 8월을 제외한 매달 둘째 금요일에 회의를 열고, 서류는 회의 10영업일 전에 마감하며 월요일부터 금요일까지만 셉니다. 그 날짜 이후에 도착한 신청은 다음에 예정된 회의로 넘어갑니다.",
               "위원회 간사는 안내문만큼 점검표를 주의 깊게 읽으라고 권합니다. 신청이 안건으로 접수되는지는 안내문이 아니라 점검표가 결정하기 때문입니다. 문제를 보완한 신청은 대부분 다음 회의에서 승인됩니다."
             ]
           },
