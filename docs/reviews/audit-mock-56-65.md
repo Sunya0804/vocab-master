@@ -161,27 +161,27 @@
 | m-p7-60-08 4번 | critical | 해설이 `That date`가 가리킨다고 한 접수일은 [1] 뒤에 나온다. [1] 앞에는 날짜가 붙은 통지문만 있어 작성일로 읽힌다. | 영어·한국어 지문에서 [1]을 첫 문단 마지막 문장인 `The desk records the date the notice arrives, which may differ from the date on the notice itself.` 바로 뒤로 옮긴다.<br>**다르게 반영: [1]을 옮기고 바로 앞 문장 마지막에 접수일이 오도록 재배치** |
 | m-p7-60-10 2번 | high | 영어 지문에 `thespacing`이 붙어 있어 단어 경계가 깨졌다. | `since the spacing of the rows changes between machines`로 고친다.<br>**반영** |
 | m-p7-60-13 1번 | high | 해설은 원래 영수증 제출 조건이 웹페이지 마지막 문장에 나온다고 하지만 둘째 문단 마지막에 나온다. | 해설을 `웹페이지 둘째 문단 마지막에서 원래 시식 영수증을 제시하면 이후 주문 금액에서 시식료를 차감할 수 있다고 안내한다.`로 고친다.<br>**반영** |
-| m-p1-61-01 | critical | 단말기처럼 보이는 장치에 손이 닿아 있지만 객실 키카드를 활성화한다는 근거가 없다. 안내문에 적힌 장부와 수화기도 확인되지 않는다. | 정답을 `A man is standing behind a counter with one hand on a device.` / `남자가 카운터 뒤에 서서 기기 위에 한 손을 얹고 있다.`로 고친다. alt에도 같은 자세를 설명한다. |
-| m-p1-61-02 | critical | 사진에는 수건 더미에 손을 얹은 한 사람만 있다. 수건이 카트에서 들린 상태가 아니고 alt의 두 번째 직원도 없다. | 정답을 `A stack of folded towels is resting on a cart.` / `접힌 수건 더미가 카트 위에 놓여 있다.`로 바꾼다. alt를 `카트 옆 직원 한 명이 수건 더미 위에 손을 얹고 있다.`로 고친다. |
-| m-p1-61-03 | high | alt에는 접시가 아직 없다고 적었지만 탁자 오른쪽 천 옆에 작은 접시 모양의 물체가 보인다. 벽 쪽에 포개 놓은 의자도 보이지 않는다. | alt를 `두 사람이 탁자 뒤에 서서 탁자 위에 놓인 줄무늬 천을 각각 잡고 있다.`로 고친다. |
-| m-p1-61-04 | critical | 조리사가 접시 위에 손을 가져다 댔지만 집게와 고명, 스테이크를 식별할 수 없어 무엇을 놓는지 알 수 없다. | 정답을 `A man is holding a utensil above a plate.` / `남자가 접시 위에 조리 도구를 들고 있다.`로 바꾼다. alt의 스테이크와 접시 세 개 서술을 삭제한다. |
-| m-p1-61-05 | high | 사진에 수건은 3장이 포개져 있고 한 장이 옆에 놓여 있다. alt는 네 장이 포개졌고 바구니와 건조기가 있다고 한다. | alt를 `탁자 위에 접힌 수건 세 장이 쌓여 있고 옆에 접힌 수건 한 장이 놓여 있다.`로 바꾼다. |
-| m-p1-61-06 | high | 사진에는 좌석 하나와 접힌 파라솔처럼 보이는 물체가 있다. alt가 묘사한 라운지 체어 세 개와 수건, 수영장 수면은 확인되지 않는다. | 정답을 `A folded umbrella is beside a seat.` / `접힌 파라솔이 좌석 옆에 있다.`로 바꾸고 alt도 `난간 앞 좌석 옆에 접힌 파라솔 하나가 세워져 있다.`로 맞춘다. |
-| m-p1-61-01~06 | medium | 6장 모두 무채색 3D 렌더로, 수건과 좌석을 제외한 작은 도구와 손동작이 뚜렷하지 않다. | 호텔 프런트·연회장·객실에서 실제 장면을 촬영한다. 4번의 원래 보기 내용을 유지하려면 집게와 고명이 접시 위에서 구분되도록 한다. |
-| m-p2-61-07 | critical | 한 계산서인지 따로인지를 묻는데 (A)는 따로 계산, (C)는 한 계산서가 편하다고 답한다. `Yes`가 붙어 있어도 (C)의 선호는 분명하다. | (C)를 `The room numbers are on the receipts.` / `영수증에 객실 번호가 적혀 있어요.`로 교체한다. |
-| m-p2-61-10 | high | `service animals`는 안내견만을 뜻하지 않는다. 한국어 보기가 허용 범위를 좁혔다. | 정답 번역을 `죄송하지만 장애인 보조 동물만 출입할 수 있어요.`로 바꾼다. |
-| m-p3-61-03 2번 | high | 호텔은 최대 25달러를 부담한다. 현재 영어 질문은 실제 택시 요금의 지원액을 물어 요금이 25달러 이하면 전액도 성립한다. | 영어 질문을 `What is the maximum amount the hotel will pay toward the taxi fare?`로 고친다. 해설에 `상한액은 25달러다.`라고 적는다. |
-| m-p3-61-07 1번 | high | 대본은 프로젝터가 깜빡이는 것이 문제이며 램프는 추정 원인이라고 한다. 표시 정답은 램프 고장을 확정한다. | 질문을 `What problem does the woman report with the projector?`로 고치고 정답을 `Its image keeps flickering.` / `영상이 계속 깜빡인다.`로 바꾼다. |
-| m-p3-61-10 2번 | high | 직원은 센서가 이동을 기록했을 수 있다고 추정한다. 손님은 한 병만 옮겼는데 두 병이 청구된 이유는 확인되지 않았다. | 질문을 `What does the clerk suggest may have triggered a soda charge?`로 고치고 정답을 `The sensor may have registered a bottle that was moved and put back.`으로 바꾼다. |
-| m-p4-61-04 2번 | medium | 남자 화자는 여성 진행자의 말을 소개한다. 질문의 `the speaker`는 인용문을 말한 사람과 안내를 읽는 사람을 구별하지 않는다. | 질문을 `Why does the host say, “The terrace is closed, but the view is not”?` / `진행자는 왜 “테라스는 닫혔지만 전망은 그대로입니다”라고 말하는가?`로 고친다. |
-| m-p4-61-08 1번 | medium | Part 4 대본은 화자 한 명의 설명이지만 영어·한국어 질문은 여러 화자를 지칭한다. | 질문을 `Why does the speaker plan to skip the fountain stop?` / `화자는 왜 분수 정차 지점을 빼려고 하는가?`로 바꾼다. |
-| m-p5-61-06 | high | 영어는 고객에게 지도를 건네고 출구를 가리켰는데, 한국어는 지도도 말로 알려 주었다고 묶어 번역했다. | 번역을 `컨시어지는 그들에게 호텔 지도를 건네고 가장 가까운 출구를 가리켰다.`로 고친다. |
-| m-p5-61-16 | critical | 현재 일반 조건 `explained`와 과거에 설명했으면 지금 항의가 줄어든다는 혼합가정 `had explained`가 모두 가능하다. | `had explained`를 `has explained`로 바꾸고 지문 끝에 `under the current booking process`를 넣는다. 해설은 `현재 예약 절차를 가정하는 문장이다.`로 고친다. |
-| m-p5-61-27 | high | `before they ask`의 주체는 요청하는 손님이다. 번역이 요청 주체를 직원으로 바꾸었다. | 번역을 `이 호텔 레스토랑은 손님이 요청하기 전에 필요한 것을 알아채는 직원들의 흠잡을 데 없는 서비스로 명성을 얻었다.`로 고친다. |
-| m-p6-61-03 3번 | critical | 객실을 매일 한 차례 돈다는 `daily round of the rooms`과 매일 순회 점검한다는 `daily rounds of the rooms`가 모두 자연스럽다. | `round`를 `roundly`로 교체하고 해설에 `daily rounds는 객실을 차례로 돌아보는 정기 점검이다.`라고 적는다. |
-| m-p6-61-04 3번 | critical | `will remove the old floor by March 11`과 `will have removed the old floor by March 11` 모두 3월 11일까지 철거를 끝낸다는 뜻이다. | `will remove`를 `will have been removed`로 교체한다. 해설에 `시공업체가 바닥을 철거하는 주체이며 3월 11일까지 완료할 예정이다.`라고 적는다. |
-| m-p7-61-12 3번 | high | 직접 예약한 호텔 투숙객은 시술료가 10% 할인된다. 예약 확인서로는 두 사람의 투숙 여부를 알 수 없어 415달러가 확정되지 않는다. | 예약 확인서 표에 `Hotel stay \| None (day guests)` / `호텔 투숙 \| 없음(당일 이용객)`을 추가한다. |
-| m-p7-61-14 5번 | critical | 약관은 개봉하지 않은 미니바 품목 중 프런트에 반납한 것만 청구서에서 뺀다고 한다. (D)가 반납 조건을 빠뜨려 (C) 외에 사실과 다른 선택지가 생겼다. | (D)를 `Unopened minibar items returned to the front desk are removed from the bill.` / `개봉하지 않은 미니바 품목을 프런트에 반납하면 청구서에서 뺀다.`로 바꾼다. |
+| m-p1-61-01 | critical | 단말기처럼 보이는 장치에 손이 닿아 있지만 객실 키카드를 활성화한다는 근거가 없다. 안내문에 적힌 장부와 수화기도 확인되지 않는다. | 정답을 `A man is standing behind a counter with one hand on a device.` / `남자가 카운터 뒤에 서서 기기 위에 한 손을 얹고 있다.`로 고친다. alt에도 같은 자세를 설명한다.<br>**사진 워커 담당** |
+| m-p1-61-02 | critical | 사진에는 수건 더미에 손을 얹은 한 사람만 있다. 수건이 카트에서 들린 상태가 아니고 alt의 두 번째 직원도 없다. | 정답을 `A stack of folded towels is resting on a cart.` / `접힌 수건 더미가 카트 위에 놓여 있다.`로 바꾼다. alt를 `카트 옆 직원 한 명이 수건 더미 위에 손을 얹고 있다.`로 고친다.<br>**사진 워커 담당** |
+| m-p1-61-03 | high | alt에는 접시가 아직 없다고 적었지만 탁자 오른쪽 천 옆에 작은 접시 모양의 물체가 보인다. 벽 쪽에 포개 놓은 의자도 보이지 않는다. | alt를 `두 사람이 탁자 뒤에 서서 탁자 위에 놓인 줄무늬 천을 각각 잡고 있다.`로 고친다.<br>**사진 워커 담당** |
+| m-p1-61-04 | critical | 조리사가 접시 위에 손을 가져다 댔지만 집게와 고명, 스테이크를 식별할 수 없어 무엇을 놓는지 알 수 없다. | 정답을 `A man is holding a utensil above a plate.` / `남자가 접시 위에 조리 도구를 들고 있다.`로 바꾼다. alt의 스테이크와 접시 세 개 서술을 삭제한다.<br>**사진 워커 담당** |
+| m-p1-61-05 | high | 사진에 수건은 3장이 포개져 있고 한 장이 옆에 놓여 있다. alt는 네 장이 포개졌고 바구니와 건조기가 있다고 한다. | alt를 `탁자 위에 접힌 수건 세 장이 쌓여 있고 옆에 접힌 수건 한 장이 놓여 있다.`로 바꾼다.<br>**사진 워커 담당** |
+| m-p1-61-06 | high | 사진에는 좌석 하나와 접힌 파라솔처럼 보이는 물체가 있다. alt가 묘사한 라운지 체어 세 개와 수건, 수영장 수면은 확인되지 않는다. | 정답을 `A folded umbrella is beside a seat.` / `접힌 파라솔이 좌석 옆에 있다.`로 바꾸고 alt도 `난간 앞 좌석 옆에 접힌 파라솔 하나가 세워져 있다.`로 맞춘다.<br>**사진 워커 담당** |
+| m-p1-61-01~06 | medium | 6장 모두 무채색 3D 렌더로, 수건과 좌석을 제외한 작은 도구와 손동작이 뚜렷하지 않다. | 호텔 프런트·연회장·객실에서 실제 장면을 촬영한다. 4번의 원래 보기 내용을 유지하려면 집게와 고명이 접시 위에서 구분되도록 한다.<br>**사진 워커 담당** |
+| m-p2-61-07 | critical | 한 계산서인지 따로인지를 묻는데 (A)는 따로 계산, (C)는 한 계산서가 편하다고 답한다. `Yes`가 붙어 있어도 (C)의 선호는 분명하다. | (C)를 `The room numbers are on the receipts.` / `영수증에 객실 번호가 적혀 있어요.`로 교체한다.<br>**반영** |
+| m-p2-61-10 | high | `service animals`는 안내견만을 뜻하지 않는다. 한국어 보기가 허용 범위를 좁혔다. | 정답 번역을 `죄송하지만 장애인 보조 동물만 출입할 수 있어요.`로 바꾼다.<br>**반영** |
+| m-p3-61-03 2번 | high | 호텔은 최대 25달러를 부담한다. 현재 영어 질문은 실제 택시 요금의 지원액을 물어 요금이 25달러 이하면 전액도 성립한다. | 영어 질문을 `What is the maximum amount the hotel will pay toward the taxi fare?`로 고친다. 해설에 `상한액은 25달러다.`라고 적는다.<br>**반영** |
+| m-p3-61-07 1번 | high | 대본은 프로젝터가 깜빡이는 것이 문제이며 램프는 추정 원인이라고 한다. 표시 정답은 램프 고장을 확정한다. | 질문을 `What problem does the woman report with the projector?`로 고치고 정답을 `Its image keeps flickering.` / `영상이 계속 깜빡인다.`로 바꾼다.<br>**반영** |
+| m-p3-61-10 2번 | high | 직원은 센서가 이동을 기록했을 수 있다고 추정한다. 손님은 한 병만 옮겼는데 두 병이 청구된 이유는 확인되지 않았다. | 질문을 `What does the clerk suggest may have triggered a soda charge?`로 고치고 정답을 `The sensor may have registered a bottle that was moved and put back.`으로 바꾼다.<br>**반영** |
+| m-p4-61-04 2번 | medium | 남자 화자는 여성 진행자의 말을 소개한다. 질문의 `the speaker`는 인용문을 말한 사람과 안내를 읽는 사람을 구별하지 않는다. | 질문을 `Why does the host say, “The terrace is closed, but the view is not”?` / `진행자는 왜 “테라스는 닫혔지만 전망은 그대로입니다”라고 말하는가?`로 고친다.<br>**반영** |
+| m-p4-61-08 1번 | medium | Part 4 대본은 화자 한 명의 설명이지만 영어·한국어 질문은 여러 화자를 지칭한다. | 질문을 `Why does the speaker plan to skip the fountain stop?` / `화자는 왜 분수 정차 지점을 빼려고 하는가?`로 바꾼다.<br>**반영** |
+| m-p5-61-06 | high | 영어는 고객에게 지도를 건네고 출구를 가리켰는데, 한국어는 지도도 말로 알려 주었다고 묶어 번역했다. | 번역을 `컨시어지는 그들에게 호텔 지도를 건네고 가장 가까운 출구를 가리켰다.`로 고친다.<br>**반영** |
+| m-p5-61-16 | critical | 현재 일반 조건 `explained`와 과거에 설명했으면 지금 항의가 줄어든다는 혼합가정 `had explained`가 모두 가능하다. | `had explained`를 `has explained`로 바꾸고 지문 끝에 `under the current booking process`를 넣는다. 해설은 `현재 예약 절차를 가정하는 문장이다.`로 고친다.<br>**다르게 반영: 현재 예약 화면에 대한 앞 문장을 추가해 지금 바꿀 수 있는 절차라는 단서를 분명히 함** |
+| m-p5-61-27 | high | `before they ask`의 주체는 요청하는 손님이다. 번역이 요청 주체를 직원으로 바꾸었다. | 번역을 `이 호텔 레스토랑은 손님이 요청하기 전에 필요한 것을 알아채는 직원들의 흠잡을 데 없는 서비스로 명성을 얻었다.`로 고친다.<br>**반영** |
+| m-p6-61-03 3번 | critical | 객실을 매일 한 차례 돈다는 `daily round of the rooms`과 매일 순회 점검한다는 `daily rounds of the rooms`가 모두 자연스럽다. | `round`를 `roundly`로 교체하고 해설에 `daily rounds는 객실을 차례로 돌아보는 정기 점검이다.`라고 적는다.<br>**반영** |
+| m-p6-61-04 3번 | critical | `will remove the old floor by March 11`과 `will have removed the old floor by March 11` 모두 3월 11일까지 철거를 끝낸다는 뜻이다. | `will remove`를 `will have been removed`로 교체한다. 해설에 `시공업체가 바닥을 철거하는 주체이며 3월 11일까지 완료할 예정이다.`라고 적는다.<br>**반영** |
+| m-p7-61-12 3번 | high | 직접 예약한 호텔 투숙객은 시술료가 10% 할인된다. 예약 확인서로는 두 사람의 투숙 여부를 알 수 없어 415달러가 확정되지 않는다. | 예약 확인서 표에 `Hotel stay \| None (day guests)` / `호텔 투숙 \| 없음(당일 이용객)`을 추가한다.<br>**반영** |
+| m-p7-61-14 5번 | critical | 약관은 개봉하지 않은 미니바 품목 중 프런트에 반납한 것만 청구서에서 뺀다고 한다. (D)가 반납 조건을 빠뜨려 (C) 외에 사실과 다른 선택지가 생겼다. | (D)를 `Unopened minibar items returned to the front desk are removed from the bill.` / `개봉하지 않은 미니바 품목을 프런트에 반납하면 청구서에서 뺀다.`로 바꾼다.<br>**반영** |
 | m-p1-62-01 | critical | 가방은 이미 벨트 위에 세워져 있다. 남자가 올리는 중인지 내리는 중인지 사진으로 알 수 없고 두 손으로 들고 있다는 alt도 맞지 않는다. | 정답을 `A suitcase is standing upright on the conveyor belt.` / `여행 가방이 컨베이어 벨트 위에 똑바로 서 있다.`로 바꾸고 alt와 해설을 이 자세에 맞춘다. |
 | m-p1-62-02 | high | 여행 가방 세 개가 모두 서 있는데 alt는 둘이 누워 있다고 적었다. | alt를 `수하물 컨베이어 위에 여행 가방 세 개가 손잡이를 위로 향한 채 서 있다.`로 바꾼다. |
 | m-p1-62-03 | critical | 수레를 움직이는 동작은 식별하기 어렵고 alt에 등장하는 여행자 두 명과 열차가 보이지 않는다. | 정답을 `Two suitcases are on a luggage cart.` / `수하물 카트 위에 여행 가방 두 개가 놓여 있다.`로 교체하고 alt에서도 카트 옆 사람 한 명만 설명한다. |
