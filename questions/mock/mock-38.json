@@ -51,7 +51,7 @@
         "ko": {
           "choices": [
             "여자가 손으로 편지를 쓰고 있다.",
-            "여자가 탁자 위에서 종이 한 장을 들고 있다.",
+            "여자가 종이 한 장을 탁자 위쪽에 들고 있다.",
             "여자가 가게에서 식료품 값을 치르고 있다.",
             "봉투 더미가 봉해지고 있다."
           ]
@@ -419,7 +419,7 @@
           "repeat-word",
           "wh-mismatch"
         ],
-        "explain": "“Not until the finance team signs off”에서 재무팀 승인 뒤에 보내야 해서 (A)다. (B) 견적이 다시 올랐다는 말은 발송 시점이 아니고, (C) 이메일은 전달 방식이다. sign off는 검토한 내용을 승인하는 것이다.",
+        "explain": "“Not until the finance team signs off”에서 재무팀 승인 뒤에 보내야 해서 (A)다. (B) 분기 추정 수치가 다시 올랐다는 말은 발송 시점이 아니고, (C) 이메일은 전달 방식이다. sign off는 검토한 내용을 승인하는 것이다.",
         "test": 38,
         "id": "m-p2-38-08",
         "choiceOrder": [
@@ -621,7 +621,7 @@
         "choices": [
           "The consultation room is upstairs.",
           "No, the first hour is free.",
-          "We charged them last week."
+          "We updated the appointment calendar last week."
         ],
         "answer": 1,
         "ko": {
@@ -629,14 +629,14 @@
           "choices": [
             "상담실은 위층에 있어요.",
             "네, 첫 한 시간은 무료예요.",
-            "우리는 지난주에 그들에게 비용을 청구했어요."
+            "지난주에 예약 일정표를 갱신했어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“No, the first hour is free”에서 첫 상담에 요금을 받지 않는다고 확인해 (B)다. (A) 위층은 상담 장소이고, (C) 지난주 청구는 이번 첫 상담의 무료 여부에 관한 답이 아니다. initial consultation은 업무를 맡기기 전 첫 상담이다.",
+        "explain": "“No, the first hour is free”에서 첫 상담의 첫 한 시간은 무료라고 확인해 (B)다. (A) 위층은 상담실의 위치를 말한다. (C) 지난주에 예약 일정표를 갱신했다는 말로는 요금 부과 여부를 알 수 없다. initial consultation은 업무를 맡기기 전 첫 상담이다.",
         "test": 38,
         "id": "m-p2-38-15",
         "choiceOrder": [
@@ -766,7 +766,7 @@
         "choices": [
           "IT is setting up their accounts now.",
           "The drive is almost full.",
-          "Yes, the interns started on Monday."
+          "The interns attended orientation on Monday."
         ],
         "answer": 0,
         "ko": {
@@ -774,14 +774,14 @@
           "choices": [
             "IT팀이 지금 계정을 만들고 있어요.",
             "드라이브가 거의 꽉 찼어요.",
-            "네, 인턴들은 월요일에 시작했어요."
+            "인턴들은 월요일에 오리엔테이션에 참석했어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "“IT is setting up their accounts now”에서 인턴들의 계정을 만드는 중이라 (A)다. (B) 저장 공간이 얼마나 남았는지는 사용 권한과 별개이고, (C) 월요일에 출근했다고 권한이 생긴 것은 아니다. have access to는 특정 자료나 시스템을 이용할 권한이 있다는 뜻이다.",
+        "explain": "“IT is setting up their accounts now”에서 계정이 아직 준비 중이라 권한을 쓸 수 없는 상태인 (A)가 맞다. (B) 드라이브에 공간이 얼마나 남았는지는 사용 권한과 별개다. (C) 오리엔테이션에 참석했다는 말은 계정의 준비 여부를 알려 주지 않는다. have access to는 자료나 시스템을 이용할 권한이 있다는 뜻이다.",
         "test": 38,
         "id": "m-p2-38-20",
         "choiceOrder": [
@@ -1327,7 +1327,7 @@
           "출시 전에 엔지니어 세 명을 더 뽑아야 해요. 좋은 사람은 값이 싸지 않죠.",
           "그 급여는 이미 예측에 반영되어 있어요. 더 어려운 문제는 기업 가치예요.",
           "창업자들은 시범 계약 두 건을 근거로 8백만 달러를 요구하고 있어요.",
-          "그건 두 계약이 올해 모두 유료 고객이 된다고 가정한 거예요.",
+          "두 시범 사업에 참여한 고객사가 올해 모두 유료 고객으로 전환될 거라고 가정한 거예요.",
           "두 고객사 모두 정식 견적을 요청했는데, 그건 강한 신호예요.",
           "그래도 저는 단일 금액보다 범위를 제시하겠어요.",
           "기술도 특허가 등록되어 있어서 더 높은 가치를 뒷받침할 수 있어요.",
@@ -1363,7 +1363,7 @@
             "choices": [
               "The engineers have been hired",
               "Salaries will be paid later",
-              "The hiring cost is already budgeted",
+              "The new engineers' salaries are already included in the projections",
               "The forecast is inaccurate"
             ],
             "answer": 2,
@@ -1372,11 +1372,11 @@
               "choices": [
                 "엔지니어를 이미 채용했다",
                 "급여를 나중에 지급한다",
-                "채용 비용이 이미 예산에 들어 있다",
+                "새 엔지니어들의 급여가 이미 재무 전망에 반영되어 있다",
                 "예측이 부정확하다"
               ]
             },
-            "explain": "“I'd show the hiring costs separately so investors see the full picture”에서 이미 반영된 채용비를 따로 표시하므로 (C)다. (A) 기술자는 아직 더 필요하고, (B) 지급일을 설명하는 말은 아니며, (D) 예산 전망이 틀렸다기보다 기업 가치가 논점이다. in the forecast는 미래 수치의 추정에 포함됐다는 뜻이다."
+            "explain": "“Their salaries are already in the forecast”는 앞으로 뽑을 엔지니어들의 급여를 예상 비용에 이미 넣어 두었다는 말이므로 (C)다. (A) 엔지니어는 앞으로 세 명 더 채용해야 한다. (B) 이 말은 지급일과 무관하다. (D) 남자가 어렵다고 한 것은 기업 가치 산정이다. forecast는 앞으로의 수입이나 지출 등을 추정한 전망치다."
           },
           {
             "type": "suggest",
@@ -1558,10 +1558,10 @@
         ],
         "scriptKo": [
           "어제 고객사 수표를 입금했는데 일부만 사용할 수 있네요.",
-          "확인해 볼게요. 수표는 9천 달러이고 5천 달러가 입금 처리됐어요.",
+          "확인해 볼게요. 수표 금액은 9천 달러이고, 그중 5천 달러를 지금 사용하실 수 있어요.",
           "나머지는 왜 보류되나요? 그 고객사는 전에도 결제한 적이 있어요.",
           "저희 은행에 새로 만든 계좌에서 5천 달러를 넘는 수표에는 보류가 적용돼요.",
-          "남은 4천 달러는 언제 정리되나요?",
+          "남은 4천 달러는 언제 사용할 수 있나요?",
           "보통 영업일 기준 사흘이에요. 금요일이 되겠네요.",
           "서면으로 확인해 주실 수 있나요? 공급업체에 입금 증명이 필요해요.",
           "물론이죠. 지금 확인서를 인쇄해 드릴게요."
@@ -1584,7 +1584,7 @@
                 "은행이 작성했다",
                 "새 계좌에서 발행됐다",
                 "금액이 잘못됐다",
-                "이미 전액 입금됐다"
+                "이미 전액을 사용할 수 있다"
               ]
             },
             "explain": "“The hold applies to cheques over five thousand from a new account with us”이고 이 수표에 보류가 있어 (B)다. (A) 고객이 준 수표이고, (C) 액수가 틀렸다는 말은 없으며, (D) 일부만 사용할 수 있다. on hold는 금액이 아직 출금 가능하지 않다는 뜻이다."
@@ -1889,7 +1889,7 @@
           },
           {
             "s": "M",
-            "t": "Ninety thousand euros. A one-percent move changes our cost by about nine hundred dollars."
+            "t": "Ninety thousand euros. A one-cent change in the dollar price of a euro changes our cost by nine hundred dollars."
           },
           {
             "s": "W",
@@ -1909,7 +1909,7 @@
           "선도 계약을 알아봤나요? 지금 환율을 고정할 수 있어요.",
           "알아봤는데 유로가 계속 떨어지고 있어요. 오늘 고정하면 손해일 수 있어요.",
           "환율이 반대로 움직이면 예산을 지켜 줄 수도 있어요. 대금이 얼마죠?",
-          "9만 유로예요. 1퍼센트 변동에 비용이 9백 달러쯤 달라져요.",
+          "9만 유로예요. 유로당 달러 환율이 1센트 움직이면 비용이 900달러 달라져요.",
           "총액에 비하면 적네요. 외화 매입을 나누는 게 어떨까요?",
           "절반은 오늘 환율로, 나머지 절반은 3주 뒤에 사자는 거죠?",
           "네. 한 환율에 전부 걸지 않으면서 어느 정도 확실성을 얻을 수 있어요."
@@ -1956,7 +1956,7 @@
                 "9만 달러"
               ]
             },
-            "explain": "“Ninety thousand euros”라고 해 (C)다. (A) 약 900은 1% 변동 시 비용 차이인데 달러로 말했고, (B) 6은 납부까지 남은 주 수이며, (D) 90,000의 통화는 유로다. a one-percent move는 환율이 1% 움직이는 것이다."
+            "explain": "“Ninety thousand euros”가 공급업체에 지불할 금액이므로 (C)다. (A) 900은 유로당 달러 가격이 1센트 움직일 때의 비용 차이이며 단위도 달러다. (B) 6은 지급까지 남은 주 수다. (D) 90,000은 금액은 같지만 통화가 다르다. dollar price of a euro는 1유로를 사는 데 드는 달러 금액이다."
           },
           {
             "type": "suggest",
@@ -2175,7 +2175,7 @@
         "questions": [
           {
             "type": "graphic",
-            "q": "Look at the graphic. How much is the fee that will not change?",
+            "q": "Look at the graphic. What is the amount listed as a fixed fee?",
             "choices": [
               "$180",
               "$450",
@@ -2184,7 +2184,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "표를 보세요. 변하지 않는 비용은 얼마인가?",
+              "q": "표를 보세요. 정액으로 표시된 수수료는 얼마인가?",
               "choices": [
                 "180달러",
                 "450달러",
@@ -2192,7 +2192,7 @@
                 "7,200달러"
               ]
             },
-            "explain": "“The title search is fixed”에 해당하는 표의 등기 권리 조사비가 $450여서 (B)다. (A) $180은 표의 조사 비용이 아니고, (C) $900는 대출액에 따라 바뀐다. (D) $7,200는 등기할 페이지 수로 산정한다. title search는 부동산에 붙은 권리와 제한 사항을 조사하는 일이다."
+            "explain": "“The title search is fixed”라는 말과 표의 Fixed 표시가 모두 조사비 450달러를 가리켜 (B)다. (A) 180달러는 표에 없다. (C) 900달러는 대출금에 따라, (D) 7,200달러는 등기 문서의 페이지 수에 따라 산정한다. title search는 부동산의 소유권과 권리 제한을 조사하는 일이다."
           },
           {
             "type": "detail",
@@ -2555,7 +2555,7 @@
           },
           {
             "s": "W",
-            "t": "So the rule is not to keep whatever might be useful, but to keep what the law or the contract requires."
+            "t": "Follow the retention schedule and keep any records our legal team has flagged for preservation."
           },
           {
             "s": "W",
@@ -2563,7 +2563,7 @@
           },
           {
             "s": "W",
-            "t": "Please review your department's shared drive this month and delete anything past its date."
+            "t": "Please review your department's shared drive this month and ask the records manager to approve deletion of any expired records."
           }
         ],
         "scriptKo": [
@@ -2571,9 +2571,9 @@
           "계약서는 종료 후 7년간 보관해야 하고, 입사 지원서는 6개월 뒤 폐기합니다.",
           "모든 것을 보관하는 게 신중해 보이지만 두 가지 문제가 생깁니다. 보관 비용과, 더 심각하게는 소송에서의 자료 제출입니다.",
           "더 이상 필요 없는 문서라도 남아 있으면 상대방이 제출을 요구할 수 있습니다.",
-          "그래서 원칙은 쓸모 있어 보이는 것을 다 보관하는 게 아니라, 법이나 계약이 요구하는 것만 보관하는 것입니다.",
+          "보관 기간표를 따르되, 법무팀이 별도 보존 대상으로 표시한 기록은 보관하세요.",
           "배포한 자료의 일정표에 기록 유형별 보관 기간이 나와 있습니다.",
-          "이번 달에 각 부서 공유 드라이브를 점검하고 기한이 지난 것은 삭제해 주세요."
+          "이번 달에 각 부서 공유 드라이브를 검토하고, 보관 기한이 지난 기록을 삭제하기 전에 기록 관리자의 승인을 받으세요."
         ],
         "graphic": null,
         "questions": [
@@ -2638,7 +2638,7 @@
                 "공유 드라이브를 점검하고 정리한다"
               ]
             },
-            "explain": "“Please review your department's shared drive this month and delete anything past its date”라서 (D)다. (A) 다음 교육에 참석하라는 안내가 아니고, (B) 부서가 직접 정리하며, (C) 계약서는 일정 기간 보관할 뿐 전부 인쇄하지 않는다. past its date는 정해진 기한을 넘겼다는 뜻이다."
+            "explain": "“Please review your department's shared drive this month”라고 한 뒤 기한이 지난 기록을 삭제하기 전에 승인을 받으라고 하므로 (D)다. (A) 추가 교육 일정은 안내하지 않는다. (B) 이미 기록 관리자가 있어 삭제 승인을 요청한다. (C) 계약서는 유형별 보관 기간을 따르며 인쇄하라는 지시는 없다. expired records는 정해진 보관 기한이 지난 기록이다."
           }
         ]
       },
@@ -2901,8 +2901,8 @@
         ],
         "scriptKo": [
           "월요일에 새 변호사가 한 명 들어오는데, 네 팀이 그 사람의 시간을 달라고 합니다.",
-          "논쟁하기 전에, 첫 석 달은 주로 교육이고 청구 업무가 아니라는 점을 기억합시다.",
-          "송무팀은 아직 여덟 주 남은 스태퍼드 재판에 그를 넣고 싶어 합니다.",
+          "논의를 시작하기 전에, 첫 석 달은 의뢰인에게 비용을 청구하는 실무보다 교육이 중심이라는 점을 기억합시다.",
+          "송무팀은 그 신입 변호사를 아직 여덟 주 남은 스태퍼드 재판에 투입하고 싶어 합니다.",
           "부동산팀은 15일까지 끝내야 하는 임대차 검토에 도움이 필요합니다.",
           "저는 기한이 분명하고 지도 변호사가 확실한 사건에서 배우게 하고 싶습니다.",
           "임대차 검토는 두 조건을 모두 갖췄고, 고객도 이미 우리 요율을 받아들였습니다.",
@@ -3842,8 +3842,8 @@
           "confirm"
         ],
         "answer": 0,
-        "ko": "보험료가 60일 넘게 납입되지 않으면 보험사는 그 증권을 취소할 수 있다.",
-        "explain": "(A) 보험 계약을 무효로 한다는 뜻의 cancel이 맞다. (B) conceal은 숨기다, (C) conclude는 끝내다, (D) confirm은 확인하다는 뜻이다. cancel a policy는 이미 맺은 보험 계약을 해지하다라는 뜻이다."
+        "ko": "보험료가 60일 동안 납부되지 않으면 보험사는 그 보험 계약을 해지할 수 있다.",
+        "explain": "“The premium remains unpaid for sixty days”는 보험료가 60일 동안 미납된 상황이다. 보험 계약을 해지할 수 있다는 (A) cancel이 맞다. (B) conceal은 계약을 숨긴다는 뜻이다. (C) conclude a policy는 보험 계약을 체결한다는 뜻으로 읽히므로 미납에 대한 조치에 맞지 않는다. (D) confirm은 계약 내용을 확인한다는 뜻이다. cancel a policy는 기존 보험 계약을 해지하는 것이다."
       },
       {
         "id": "m-p5-38-09",
@@ -3875,7 +3875,7 @@
         ],
         "answer": 2,
         "ko": "전기 시스템이 인증될 때까지 사무실은 계속 문을 닫을 것이다.",
-        "explain": "“the electrical system has been certified”라는 확인이 날 때까지 사무실 문을 닫으므로 (C) until이다. (A) while은 인증이 진행되는 시간과 폐쇄를 겹치게 하고, (B) during은 명사구로 기간을 받는다. (D) by는 끝내야 하는 마감점을 명사구로 붙인다. be certified는 점검을 거쳐 기준을 충족했다고 공식 확인되다라는 뜻이다."
+        "explain": "“The electrical system has been certified”는 인증이 완료된 상태를 뜻한다. 그 시점을 사무실 폐쇄의 끝으로 삼으므로 (C) until이 맞다. (A) while은 두 상태나 일이 겹치는 기간을 말하므로 폐쇄가 언제 끝나는지 나타내지 않는다. (B) during과 (D) by는 이 형태로 주어와 동사를 갖춘 절을 바로 받을 수 없다. be certified는 기준을 충족했다고 공식 확인받는 것이다."
       },
       {
         "id": "m-p5-38-11",
@@ -3980,14 +3980,14 @@
         "difficulty": 3,
         "q": "The consultant ------- the client for over an hour when the fire alarm rang.",
         "choices": [
-          "briefed",
+          "briefing",
           "briefs",
           "has briefed",
           "had been briefing"
         ],
         "answer": 3,
         "ko": "소방경보가 울렸을 때 컨설턴트는 한 시간 넘게 고객에게 설명하고 있었다.",
-        "explain": "“for over an hour when the fire alarm rang”에서 경보가 울리기 전부터 한 시간 넘게 설명하고 있었으므로 (D) had been briefing이다. (A) briefed는 기준점까지 이어지던 기간을 표시하지 않고, (B) briefs는 현재의 습관이다. (C) has briefed는 지금을 기준으로 한다. brief a client는 고객에게 필요한 정보를 간결하게 설명하다라는 뜻이다."
+        "explain": "“For over an hour when the fire alarm rang”에서 경보가 울릴 때까지 한 시간 넘게 진행된 브리핑을 나타내므로 (D) had been briefing이 맞다. (A) briefing만으로는 주절의 서술어를 만들 수 없다. (B) briefs는 현재의 습관에, (C) has briefed는 현재를 기준으로 한 완료에 쓰므로 경보가 울린 과거 시점에 맞지 않는다. brief a client는 고객에게 필요한 정보를 설명하는 것이다."
       },
       {
         "id": "m-p5-38-18",
@@ -4026,7 +4026,7 @@
         "test": 38,
         "type": "vocab",
         "difficulty": 2,
-        "q": "The bank ------- a higher interest rate for loans without collateral.",
+        "q": "The bank ------- a higher interest rate to its customers' loans when they provide no collateral.",
         "choices": [
           "pays",
           "applies",
@@ -4034,8 +4034,8 @@
           "spends"
         ],
         "answer": 1,
-        "ko": "그 은행은 담보가 없는 대출에 더 높은 이자율을 적용한다.",
-        "explain": "무담보 대출에 더 높은 금리를 적용하는 (B) applies가 맞다. (A) pays라면 은행이 금리를 지급하는 쪽이고, (C) costs는 어떤 대상을 얻는 데 비용이 든다는 뜻이며, (D) spends는 돈이나 시간을 소비하는 것이다. apply a rate는 정해진 금리를 거래에 적용하는 것이다."
+        "ko": "고객이 담보를 제공하지 않으면 은행은 해당 고객의 대출에 더 높은 금리를 적용한다.",
+        "explain": "“To its customers' loans”에서 은행은 대출을 해 주는 쪽이다. 고객이 담보를 내지 않을 때 높은 금리를 적용하므로 (B) applies가 맞다. (A) pays는 은행이 금리를 부담한다는 뜻이 되어 여기서 은행의 역할에 맞지 않는다. (C) costs는 비용이 든다는 뜻이며, (D) spends는 시간이나 돈을 소비한다는 뜻이다. apply a rate to a loan은 대출에 금리를 적용하는 것이다."
       },
       {
         "id": "m-p5-38-21",
@@ -4079,11 +4079,11 @@
           "adapted",
           "admitted",
           "adopted",
-          "advanced"
+          "adjusted"
         ],
         "answer": 2,
         "ko": "그 컨설턴트의 권고안은 아무런 수정 없이 이사회에서 채택되었다.",
-        "explain": "(C) 제안을 그대로 받아들인다는 뜻의 adopted가 맞다. (A) adapted는 적응시키다, (B) admitted는 인정하다, (D) advanced는 발전시키다는 뜻이다. adopt recommendations는 제안받은 방침을 채택하여 따르다라는 뜻이다."
+        "explain": "“Without any changes”는 이사회가 권고안을 그대로 받아들였다는 단서여서 (C) adopted가 맞다. (A) adapted는 목적이나 상황에 맞추어 바꾸었음을 뜻한다. (B) admitted는 사실을 인정하거나 사람의 입장을 허가하는 뜻으로 쓰여 권고안을 채택한다는 의미에 맞지 않는다. (D) adjusted는 조정했다는 뜻이어서 수정이 없었다는 말과 충돌한다. adopt recommendations는 권고안을 공식적으로 채택하는 것이다."
       },
       {
         "id": "m-p5-38-24",
@@ -4326,7 +4326,7 @@
         ],
         "paragraphsKo": [
           "{1} 라크스퍼 하우스 지하 주차장은 바닥 공사로 7월 14일부터 18일까지 폐쇄됩니다. 평소 2층에 주차하시는 임차인은 그 주간에 앨더 스트리트의 지상 주차장을 이용해 주십시오.",
-          "지상 주차장에는 40개의 주차 공간이 있으며 임차인에게 추가 비용 없이 {2}. 출입 카드는 앨더 스트리트 출입구에서 작동합니다. 그 출입구의 카드 판독기는 소프트웨어 업데이트 이후로 {3} 문제가 있어, 첫 이틀 아침에는 직원이 그곳에 배치될 것입니다. 지정 주차 공간이 {4} 필요한 임차인은 7월 7일까지 관리 사무소로 연락해 주십시오."
+          "지상 주차장에는 40개의 주차 공간이 있으며, 임차인은 이를 추가 비용 없이 {2}. 출입 카드는 앨더 스트리트 출입구에서 작동합니다. 그 출입구의 카드 판독기는 소프트웨어 업데이트 이후로 {3}. 그래서 첫 이틀 아침에는 직원이 그곳에 배치됩니다. {4} 사정으로 지정 주차 공간이 필요한 임차인은 7월 7일까지 관리 사무소로 연락해 주십시오."
         ],
         "questions": [
           {
@@ -4359,10 +4359,10 @@
             ],
             "ko": {
               "choices": [
-                "피할 수 있는",
-                "이용 가능한",
-                "귀중한",
-                "변동이 심한"
+                "피할 수 있습니다",
+                "이용할 수 있습니다",
+                "소중하게 여길 수 있습니다",
+                "바꿀 수 있습니다"
               ]
             },
             "explain": "임차인이 추가 요금 없이 주차할 수 있다는 (B) available이 맞다. (A) avoidable은 피할 수 있다는 뜻이고, (C) valuable은 가치가 있으며, (D) variable은 값이나 상태가 바뀔 수 있다는 뜻이다. available to tenants는 임차인이 사용할 수 있다는 뜻이다.",
@@ -4372,20 +4372,20 @@
           {
             "type": "tense",
             "choices": [
-              "had",
-              "have",
+              "having",
+              "has",
               "have had",
               "will have"
             ],
             "ko": {
               "choices": [
-                "있었다",
-                "있다",
-                "있어 왔다",
-                "있을 것이다"
+                "문제가 있으면서",
+                "문제가 있습니다",
+                "계속 문제가 있었습니다",
+                "문제가 생길 것입니다"
               ]
             },
-            "explain": "“Since the software update” 이후 카드 판독기 문제가 지금까지 이어져 (C) have had가 맞다. (A) had는 끝난 과거, (B) have는 현재 상태만, (D) will have는 앞으로 생길 일을 말한다. have trouble은 문제가 있어 제대로 작동하기 어려운 상태다.",
+            "explain": "“Since the software update”부터 지금까지 이어진 판독기 문제를 나타내므로 (C) have had가 맞다. (A) having만으로는 주어의 서술어가 되지 않는다. (B) has는 복수 주어 The card readers와 일치하지 않는다. (D) will have는 앞으로 생길 문제를 나타내므로 이미 시작된 장애를 설명할 수 없다. have trouble은 정상적으로 작동하는 데 문제가 있다는 뜻이다.",
             "blank": 3,
             "answer": 2
           },
@@ -4429,7 +4429,7 @@
         ],
         "paragraphsKo": [
           "라치몬트 법률사무소의 의뢰인들은 모든 업무를 15분 단위로 올림해 청구한 계산서를 받곤 했습니다. 3분짜리 통화가 15분으로 표시되었고, 전자우편 몇 통이 한 시간으로 늘어나기도 했습니다. 지난봄 이 사무소는 오래 거래해 온 의뢰인 여러 명이 불만을 제기한 뒤 청구 방식을 {1}.",
-          "새 제도에서는 시간이 6분 단위로 기록되며, 쓰지 않은 단위의 나머지는 버립니다. 사무소는 또한 모든 청구 항목에 짧은 설명을 {2}, 의뢰인이 그 시간에 무엇을 지불했는지 볼 수 있습니다. 그 설명을 준비하려면 변호사들의 시간이 더 들지만, 파트너들은 그 {3} 값어치가 있다고 판단했습니다.",
+          "새 제도에서는 시간을 6분 단위로 기록하고 단위에 못 미치는 시간은 버립니다. 사무소는 모든 청구 항목에 짧은 설명을 {2}. 의뢰인은 청구된 시간이 어떤 업무에 쓰였는지 확인할 수 있습니다. 그 설명을 작성하려면 변호사들의 시간이 더 들지만, 파트너들은 그 {3}를 감수할 만하다고 판단했습니다.",
           "이제 과거보다 더 많은 청구 대상 업무를 기록하므로 총수입은 줄지 않았습니다. 그러나 의뢰인들은 이제 항목별로 따라갈 수 있는 계산서를 받습니다. {4}"
         ],
         "questions": [
@@ -4539,7 +4539,7 @@
         ],
         "paragraphsKo": [
           "배송 밴 수리 비용이 처음 견적보다 높아질 것입니다. 정비소가 214호 차량의 앞 차축을 분해한 결과, 첫 사진에서는 보이지 않던 손상을 발견했습니다. 차축과 바퀴 베어링 두 개를 교체하면 청구 금액에 3,400달러가 더해집니다.",
-          "정비소는 첨부 파일에 손상 부품에 대한 {1} 설명을 제공했습니다. 2022년에 차축을 한 번 교체한 적이 있기 때문에, 정비소는 재생 부품이 아니라 새 부품을 {2}. 차축이 고장 났을 때 밴은 4만 킬로미터밖에 {3}, 정비소는 제조사에 비용 일부를 부담해 달라고 요청했습니다.",
+          "정비소는 첨부 파일에 손상 부품에 대한 {1} 설명을 제공했습니다. 2022년에 차축을 한 번 교체한 적이 있기 때문에, 정비소는 재생 부품이 아니라 새 부품을 {2}. 차축이 고장 났을 때 밴은 4만 킬로미터밖에 {3}. 그래서 정비소는 제조사에 비용 일부를 부담해 달라고 요청했습니다.",
           "부품을 주문할 수 있도록 승인 여부를 회신해 주십시오. {4}"
         ],
         "questions": [
@@ -4587,19 +4587,19 @@
             "type": "tense",
             "choices": [
               "has driven",
-              "drove",
+              "driving",
               "drives",
               "had driven"
             ],
             "ko": {
               "choices": [
                 "운행해 왔다",
-                "운행했다",
+                "주행하는 중인",
                 "운행한다",
                 "운행했었다"
               ]
             },
-            "explain": "“when the axle failed”라는 과거 고장 시점까지 주행한 누적 거리를 말해 (D) had driven이다. (A) has driven은 지금까지의 거리를 말하고, (B) drove는 고장 이전까지 쌓인 거리를 분명히 나타내지 않는다. (C) drives는 현재의 일반적인 동작이다. axle은 차량 바퀴를 지지하거나 움직이는 차축이다.",
+            "explain": "“When the axle failed”라는 과거 시점까지 쌓인 주행 거리이므로 (D) had driven이 맞다. (A) has driven은 현재까지의 거리를 나타낸다. (B) driving은 조동사 없이 이 문장의 서술어가 될 수 없다. (C) drives는 현재의 일반적 운행을 말하므로 과거 고장 시점에 맞지 않는다. axle은 차량 바퀴를 지지하거나 움직이는 차축이다.",
             "blank": 3,
             "answer": 3
           },
@@ -4807,7 +4807,7 @@
         "passages": [
           {
             "type": "text",
-            "title": "Two valuations before noon",
+            "title": "Rescheduling two valuations",
             "lines": [
               {
                 "time": "10:12 A.M.",
@@ -4844,7 +4844,7 @@
         ],
         "passagesKo": [
           {
-            "title": "정오 전에 끝내야 하는 두 건의 감정",
+            "title": "감정평가 두 건의 일정 조정",
             "lines": [
               "아직 노스클리프 현장에 있습니다. 집주인 대리인이 열쇠를 가지고 20분 늦게 와서 감정은 11시가 넘어야 시작됩니다.",
               "오크리지 하우스의 입주자는 정오까지만 출입을 허용할 수 있습니다. 그 뒤에는 제가 측정해야 하는 방에서 직원 회의가 시작됩니다.",
@@ -5081,7 +5081,7 @@
             "heading": [],
             "body": [
               "Fairmont Advisory and Hillingdon Partners will combine their operations on 1 July. The combined firm will trade as Fairmont Hillingdon and will keep offices in Kingsport and Morven.",
-              "Clients will keep their current advisers. Billing arrangements, engagement letters, and contact details will not change before the end of the year, and no client needs to sign a new agreement. Invoices issued after 1 July will carry the new firm's name, but the bank details will remain the same.",
+              "Clients will keep their current advisers. Billing arrangements, engagement letters, telephone numbers, and email addresses will not change before the end of the year, and no client needs to sign a new agreement. Invoices issued after 1 July will carry the new firm's name, but the bank details will remain the same.",
               "The two firms have different strengths. Fairmont is known for corporate tax work, while Hillingdon advises family businesses on succession. The partners expect the combination to attract clients that need both services, particularly manufacturers whose owners are preparing to retire.",
               "A series of client meetings will be held in June. Invitations will be sent next week, and recordings will be available for those who cannot attend. The firm's website address will also change in September."
             ]
@@ -5093,7 +5093,7 @@
             "heading": [],
             "body": [
               "페어몬트 어드바이저리와 힐링던 파트너스가 7월 1일 사업을 통합합니다. 통합 회사는 페어몬트 힐링던이라는 이름으로 영업하며 킹스포트와 모번에 사무소를 유지합니다.",
-              "고객은 현재의 담당 자문역을 그대로 유지합니다. 청구 방식, 위임 계약서, 연락처는 연말까지 바뀌지 않으며, 고객이 새 계약서에 서명할 필요도 없습니다. 7월 1일 이후 발행되는 청구서에는 새 회사 이름이 들어가지만 은행 계좌 정보는 그대로입니다.",
+              "고객은 현재의 담당 자문역을 그대로 유지합니다. 청구 방식, 위임 계약서, 전화번호, 이메일 주소는 연말까지 바뀌지 않으며, 고객이 새 계약서에 서명할 필요도 없습니다. 7월 1일 이후 발행되는 청구서에는 새 회사 이름이 들어가지만 은행 계좌 정보는 그대로입니다.",
               "두 회사는 강점이 다릅니다. 페어몬트는 법인세 업무로 알려져 있고, 힐링던은 가족 기업의 승계를 자문합니다. 파트너들은 이번 통합으로 두 서비스가 모두 필요한 고객, 특히 은퇴를 준비하는 제조업체 대표를 유치할 수 있기를 기대합니다.",
               "6월에는 일련의 고객 설명회가 열립니다. 초대장은 다음 주에 발송되며, 참석할 수 없는 고객을 위해 녹화본이 제공됩니다. 회사 웹사이트 주소도 9월에 바뀝니다."
             ]
@@ -5972,24 +5972,24 @@
           },
           {
             "type": "detail",
-            "q": "What does the form say about Unit 13?",
+            "q": "What does the form explicitly state about Unit 13?",
             "choices": [
-              "It is smaller than Unit 12.",
+              "It is the same size as Unit 12.",
               "It is occupied until 30 September.",
               "It needs building work before use.",
               "It is reserved for the studio's client."
             ],
             "answer": 1,
             "ko": {
-              "q": "양식은 13호실에 관해 무엇이라고 하는가?",
+              "q": "양식은 13호실에 관해 무엇을 명시하는가?",
               "choices": [
-                "12호실보다 작다",
+                "12호실과 크기가 같다",
                 "9월 30일까지 사용 중이다",
                 "사용 전에 공사가 필요하다",
                 "스튜디오의 고객을 위해 예약되어 있다"
               ]
             },
-            "explain": "“Unit 13 is occupied until 30 September”이라서 (B)다. (A) 두 호실 합계 면적을 제시했고 13호가 작다고 말하지 않으며, (C) 공사는 입주 지연 사유가 아니고, (D) 현재 점유자가 스튜디오 고객이라는 말은 없다. occupied until은 해당 날짜까지 사용하는 사람이 있다는 뜻이다."
+            "explain": "“Unit 13 is occupied until 30 September”이라는 안내가 있어 (B)다. (A) 표는 12호실의 개별 면적과 두 호실의 통합 면적을 표시하며 같은 크기라는 설명은 없다. (C) 공사가 필요하다는 말이 없고, (D) 현재 사용자가 스튜디오의 고객이라고 밝히지도 않는다. occupied until은 해당 날짜까지 누군가 사용한다는 뜻이다."
           }
         ]
       },
