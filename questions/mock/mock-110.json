@@ -86,7 +86,7 @@
             "두 사람이 칼로 빵을 자르고 있다."
           ]
         },
-        "explain": "(A) “One person is holding a plate”는 두 사람 중 여자가 양손으로 작은 접시를 들고 있다는 뜻이다. (B) 두 사람 다 카운터 뒤에 서 있다, (C) 접시를 캐비닛에 넣는 동작이 아니다, (D) 남자는 칼이 아니라 집게를 들었다. plate는 ‘접시’이다.",
+        "explain": "(A) “One person is holding a plate”는 두 사람 중 여자가 양손으로 작은 접시를 들고 있다는 뜻이다. (B) 두 사람 다 카운터 뒤에 서 있다, (C) 쟁반은 카운터 위에 놓여 있고 캐비닛으로 옮기지 않는다, (D) 남자는 칼이 아니라 집게를 들었다. plate는 ‘접시’이다.",
         "trap": [
           "position",
           "action",
@@ -130,7 +130,7 @@
         "photoType": "object",
         "place": "street",
         "image": "images/mock/m1-110-5.webp",
-        "alt": "기둥 앞 바닥에 모래주머니 세 개가 한 줄로 놓여 있고 뒤쪽에 외바퀴 손수레가 있다.",
+        "alt": "기둥 앞 바닥에 자루 세 개가 한 줄로 놓여 있고 뒤쪽에 외바퀴 손수레가 있다.",
         "choices": [
           "Some sacks have been stacked against a fence.",
           "All the sacks are in the wheelbarrow.",
@@ -140,13 +140,13 @@
         "answer": 2,
         "ko": {
           "choices": [
-            "주머니 몇 개를 울타리에 기대어 쌓았다.",
-            "주머니가 모두 외바퀴 손수레 안에 있다.",
-            "주머니 세 개가 줄지어 놓여 있다.",
+            "자루 몇 개를 울타리에 기대어 쌓았다.",
+            "자루가 모두 외바퀴 손수레 안에 있다.",
+            "자루 세 개가 줄지어 놓여 있다.",
             "기둥 옆에서 외바퀴 손수레가 뒤집혀 있다."
           ]
         },
-        "explain": "(C) “Three sacks are arranged in a row”는 세 개의 모래주머니가 기둥 앞에 한 줄로 놓여 있다는 뜻이다. (A) 울타리에 겹쳐 쌓여 있지 않다, (B) 손수레는 모래주머니들 뒤에 놓여 있다, (D) 손수레는 뒤집혀 있지 않다. in a row는 ‘한 줄로’이다.",
+        "explain": "(C) “Three sacks are arranged in a row”는 자루 세 개가 기둥 앞에 한 줄로 놓여 있다는 뜻이다. (A) 울타리에 겹쳐 쌓여 있지 않다, (B) 손수레는 자루들 뒤에 놓여 있다, (D) 손수레는 뒤집혀 있지 않다. in a row는 ‘한 줄로’이다.",
         "trap": [
           "position",
           "position",
@@ -298,7 +298,7 @@
         "choices": [
           "The vent opens automatically.",
           "Wood was used to make the frame.",
-          "Sure, I'll slide it toward the wall."
+          "Sure, I'll move it to the other side of the room."
         ],
         "answer": 2,
         "ko": {
@@ -306,10 +306,10 @@
           "choices": [
             "환기구는 자동으로 열려요.",
             "틀은 나무로 만들었어요.",
-            "네, 벽 쪽으로 밀어 놓을게요."
+            "네, 방 반대쪽으로 옮길게요."
           ]
         },
-        "explain": "(C) “Sure, I'll slide it toward the wall”는 환기구에서 떨어지도록 목재 상자를 벽 쪽으로 밀겠다고 답한다. (A) 환기구가 열리는 방식이다, (B) 틀을 만드는 데 쓴 재료다. slide는 ‘밀어서 움직이다’이다.",
+        "explain": "(C) “Sure, I'll move it to the other side of the room”은 환기구 부근의 상자를 방 반대쪽으로 옮기겠다는 수락이다. (A) 환기구가 열리는 방식이다, (B) 틀을 만드는 데 쓴 재료다. vent는 ‘환기구’이다.",
         "trap": [
           "repeat-word",
           "related-word"
@@ -530,7 +530,7 @@
         "type": "statement",
         "q": "The presentation date on the flyers is one week early.",
         "choices": [
-          "We sent an early draft to the printer.",
+          "We printed the flyers on recycled paper.",
           "The presenter is a landscape architect.",
           "I'll ask the distributor to hold those copies."
         ],
@@ -538,12 +538,12 @@
         "ko": {
           "q": "전단에 적힌 발표 날짜가 일주일 너무 일러요.",
           "choices": [
-            "이른 단계의 초안을 인쇄소에 보냈어요.",
+            "전단을 재생 용지에 인쇄했어요.",
             "발표자는 조경 설계사예요.",
             "배포 담당자에게 그 인쇄물은 나눠 주지 말라고 할게요."
           ]
         },
-        "explain": "(C) “I'll ask the distributor to hold those copies”는 발표 날짜가 일주일 빠르게 적힌 전단을 유통 담당자에게 일단 보류해 달라고 하겠다는 말이다. (A) 초안을 보낸 일을 말하지만 배포를 멈추지 않는다, (B) 발표자의 직종만 말한다. hold는 ‘보류하다’이다.",
+        "explain": "(C) “I'll ask the distributor to hold those copies”는 발표 날짜가 일주일 빠르게 적힌 전단을 유통 담당자에게 일단 보류해 달라고 하겠다는 말이다. (A) 재생 용지를 썼다는 말로, 발표 날짜 오류와 관계없다, (B) 발표자의 직종만 말한다. hold는 ‘보류하다’이다.",
         "trap": [
           "related-word",
           "repeat-word"
@@ -606,7 +606,7 @@
         "test": 110,
         "difficulty": 2,
         "type": "yesno",
-        "q": "Does the lobby clock show the same time as reception?",
+        "q": "Does the lobby clock show the same time as the clock at reception?",
         "choices": [
           "We clock out at six today.",
           "No, it's running five minutes fast.",
@@ -788,22 +788,22 @@
         "test": 110,
         "difficulty": 2,
         "type": "statement",
-        "q": "The backlight makes this display difficult to read.",
+        "q": "There's too much light behind the display for me to read it from here.",
         "choices": [
           "The back entrance is on the left.",
           "The display model comes with two cables.",
-          "Let's put it on the wall beside the window."
+          "Let's turn the display so the light is behind us."
         ],
         "answer": 2,
         "ko": {
-          "q": "뒤쪽 빛 때문에 이 표시를 읽기 어려워요.",
+          "q": "표시판 뒤에서 들어오는 빛이 너무 강해 여기서는 읽기 어려워요.",
           "choices": [
             "뒤쪽 출입구는 왼쪽에 있어요.",
             "전시 모델에는 케이블 두 개가 포함돼 있어요.",
-            "창 옆 벽 쪽으로 옮기죠."
+            "빛이 우리 뒤쪽에서 들어오게 표시판 방향을 돌리죠."
           ]
         },
-        "explain": "(C) “Let's put it on the wall beside the window”는 뒤에서 오는 빛 때문에 전시가 잘 보이지 않으니 창 옆 벽으로 옮기자는 제안이다. (A) 뒤쪽 출입구 위치다, (B) 전시 모델에 딸린 케이블 수량이다. backlight는 ‘뒤에서 비추는 빛’이다.",
+        "explain": "표시판 뒤에서 들어오는 빛 때문에 글을 읽기 어렵다는 말에 (C)는 빛을 등지고 표시판을 읽을 수 있도록 방향을 바꾸자고 답한다. (A)는 뒤쪽 출입구의 위치만 알려 준다. (B)는 케이블의 개수를 말하며 빛의 방향과 관계없다. behind us는 ‘우리 뒤쪽에’라는 뜻이다.",
         "trap": [
           "related-word",
           "repeat-word"
@@ -871,7 +871,7 @@
         "scriptKo": [
           "운동 스튜디오용 수건 배송품이 있나요? 탈의실 옆 상자에는 전부 마사지 클리닉 이름이 적혀 있어요.",
           "운전기사가 상자에 방 번호가 없어 서비스 창구에 뒀어요. 어느 게 스튜디오 건인지 알려 드릴게요.",
-          "작은 손수건만 주문했어요. 클리닉은 더 큰 수건을 쓰니 같은 상자에 담으면 안 돼요.",
+          "손을 닦는 작은 수건만 주문했어요. 클리닉은 더 큰 수건을 쓰니 같은 상자에 담으면 안 돼요.",
           "스튜디오 상자 두 개는 열려 있어요. 위층으로 가져가시기 전에 안을 보고 뚜껑 두 곳에 방 번호를 쓰세요.",
           "지금 크기를 확인할게요. 그 뒤에 마커를 빌릴 수 있을까요?",
           "물론이죠. 배송 서류판 옆에 있어요."
@@ -897,7 +897,7 @@
                 "탈의실 열쇠를 보관할 상자"
               ]
             },
-            "explain": "(C) “I ordered only the small hand towels”는 헬스 공간에서 쓸 작은 손수건 크기의 수건만 주문했다는 말이다. (A) 큰 수건은 마사지 시설에서 쓴다, (B) 표시용 펜은 나중에 빌릴 물건이다, (D) 상자는 수건을 담는 포장이다. hand towel은 ‘손을 닦는 작은 수건’이다."
+            "explain": "(C) “I ordered only the small hand towels”는 헬스 공간에서 쓸 손을 닦는 작은 수건만 주문했다는 말이다. (A) 큰 수건은 마사지 시설에서 쓴다, (B) 표시용 펜은 나중에 빌릴 물건이다, (D) 상자는 수건을 담는 포장이다. hand towel은 ‘손을 닦는 작은 수건’이다."
           },
           {
             "type": "reason",
@@ -1546,7 +1546,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "남자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "남자가 “교체품마다 원래 자리 옆에 공간을 남겨 주세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "더 이상 쓰지 않는 번호를 모두 삭제한다.",
                 "수정할 기존 기록 가까이에 자리를 남긴다.",
@@ -1763,7 +1763,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "여자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "여자가 “벽에 대 볼 만한 걸 드리죠”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "온라인 이미지를 전시장에 걸겠다고 제안한다.",
                 "고객에게 설치를 완료하는 지침을 준다.",
@@ -1865,7 +1865,7 @@
               "It does not match the new light fixtures.",
               "It is too far from the rooftop seating.",
               "It is marked with the wrong date.",
-              "It keeps a cabinet door from opening fully."
+              "It prevents the cabinet door from opening far enough for inspection."
             ],
             "answer": 3,
             "ko": {
@@ -1874,7 +1874,7 @@
                 "새 조명 기구와 어울리지 않기 때문이다.",
                 "옥상 좌석과 너무 멀기 때문이다.",
                 "잘못된 날짜가 표시돼 있기 때문이다.",
-                "캐비닛 문이 끝까지 열리지 않게 하기 때문이다."
+                "캐비닛 문을 점검에 필요한 만큼 열 수 없게 하기 때문이다."
               ]
             },
             "explain": "(D) “move a support so his switch cabinet can open far enough”는 차단기 함 문을 점검할 만큼 열도록 난간 지지대를 옮기라는 뜻이다. (A) 조명과 외관이 어울리는지가 원인이 아니다, (B) 옥상 좌석과의 거리를 조정하지 않는다, (C) 지지대에 적힌 날짜 때문이 아니다. clearance는 ‘작업에 필요한 여유 공간’이다."
@@ -1992,7 +1992,7 @@
                 "N 구역"
               ]
             },
-            "explain": "(D) “the motor should remain directly above the base” 및 “avoid the storage spaces with damp air”에서 똑바로 세울 수 있는 건조한 구역을 고른다. (A) 옆으로 눕혀야 하고 습하다, (B) 건조하나 옆으로 눕혀야 한다, (C) 똑바로 세울 수 있지만 습하다. damp는 ‘습한’이다."
+            "explain": "(D) “the motor should remain directly above the base” 및 “avoid the storage spaces with damp air”에서 똑바로 세울 수 있는 건조한 N 구역을 고른다. (A) 옆으로 눕혀야 하고 습하다, (B) 건조하나 옆으로 눕혀야 한다, (C) 똑바로 세울 수 있지만 습하다. damp는 ‘습한’이다."
           },
           {
             "type": "suggest",
@@ -2050,7 +2050,7 @@
           },
           {
             "s": "M",
-            "t": "They're both forty-six centimeters long. We have to leave a two-centimeter gap between them so the edges don't rub."
+            "t": "They're both forty-six centimeters long. We have to lay them end to end and leave a two-centimeter gap between them so the edges don't rub."
           },
           {
             "s": "W2",
@@ -2075,7 +2075,7 @@
         ],
         "scriptKo": [
           "자료실이 닫히기 전에 극장 지붕 도면을 담은 폴더 두 개를 옮겨야 해요. 바닥에 뉘면 각각 길이가 얼마나 되나요?",
-          "둘 다 길이가 46센티미터예요. 모서리가 마찰하지 않도록 사이에 2센티미터 간격을 둬야 해요.",
+          "둘 다 길이가 46센티미터예요. 두 폴더를 길이 방향으로 일렬로 놓고 모서리가 쓸리지 않도록 사이에 2센티미터를 띄워야 해요.",
           "뒷방 카트를 쓰세요. 안내 데스크 쪽은 저녁 수업에 주기로 이미 약속했어요.",
           "선반 하나만 쓰면 되고 폴더가 끝 밖으로 튀어나오면 안 돼요. 문에 걸리지 않았으면 해요.",
           "지금 맞는 카트를 가져올게요. 떠나기 전에 탁자 위의 낱장 도면을 말아 주세요.",
@@ -2154,7 +2154,7 @@
                 "M31"
               ]
             },
-            "explain": "(B) “both forty-six centimeters long” 및 “a two-centimeter gap” 및 “a cart from the back room”에서 합계 94센티미터 이상이며 뒷방에 있는 카트를 찾는다. (A) 길이는 충분하지만 안내 창구의 카트다, (C) 78센티미터이며 안내 창구에 있다, (D) 뒷방에 있지만 80센티미터라 짧다. hang out은 ‘밖으로 튀어나오다’이다."
+            "explain": "(B) “both forty-six centimeters long” 및 “a two-centimeter gap” 및 “a cart from the back room”에서 길이 방향으로 일렬로 놓는 데 46 + 2 + 46 = 94센티미터가 필요하므로 뒷방의 N22가 맞다. (A) 길이는 충분하지만 안내 창구의 카트다, (C) 78센티미터이며 안내 창구에 있다, (D) 뒷방에 있지만 80센티미터라 짧다. hang out은 ‘밖으로 튀어나오다’이다."
           },
           {
             "type": "next",
@@ -2212,7 +2212,7 @@
         ],
         "scriptKo": [
           "오후 시연에 쓸 모르타르 견본을 하나 주문해야 해요. 배관을 다시 연결하기까지 교육실에서 수도꼭지를 쓸 수 없어요.",
-          "주방에서 물을 가져올 수 있는데 강사가 직원이 있는 사무실로는 작은 물병 하나만 가져가라고 했어요.",
+          "주방에서 물을 가져올 수 있는데 강사가 사람이 근무 중인 사무실을 지나갈 때는 작은 물병 하나만 들고 가라고 했어요.",
           "그러면 물이 적게 들어가는 선택지 중 하나를 고르세요. 또한 참가자들이 사용 전에 재료에 대해 논의할 시간이 있었으면 해요.",
           "오래 두어야 하는 견본을 고르면 그 시간에 이야기할 수 있어요. 표를 확인한 뒤 어느 것을 쓸지 강사에게 알려 줄게요.",
           "감사합니다. 나중에 씻는 데 쓸 물병이 하나 더 필요한지 물어보세요.",
@@ -2311,7 +2311,7 @@
                 "M 배합"
               ]
             },
-            "explain": "(C) “mixed with less water” 및 “The sample that has to stand longer”에서 적은 물을 쓰며 사용 전 대기 시간이 긴 재료를 고른다. (A) 물을 많이 쓰고 대기 시간이 짧다, (B) 대기는 길지만 물이 많이 필요하다, (D) 물은 적게 쓰나 대기 시간이 짧다. stand는 ‘그대로 두다’이다."
+            "explain": "(C) “mixed with less water” 및 “The sample that has to stand longer”에서 적은 물을 쓰며 사용 전 대기 시간이 긴 O 배합을 고른다. (A) 물을 많이 쓰고 대기 시간이 짧다, (B) 대기는 길지만 물이 많이 필요하다, (D) 물은 적게 쓰나 대기 시간이 짧다. stand는 ‘그대로 두다’이다."
           }
         ]
       }
@@ -2688,7 +2688,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “약속한 사항이 보이도록 해 주세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "고객에게 광고 전단에 서명하라고 한다.",
                 "서비스 요금을 더 큰 글씨로 인쇄한다.",
@@ -2890,7 +2890,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “처음 설명은 머릿속에 담아 갈 수 있을 만큼 짧게 하세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "참가자가 기억해서 곧바로 해볼 수 있는 단계부터 시작한다.",
                 "워크숍 전체 시간을 줄인다.",
@@ -3040,7 +3040,7 @@
           },
           {
             "s": "W",
-            "t": "The trolley is our waiting room. Packages left there before they are weighed make it hard for the technician to use the far end."
+            "t": "The trolley is our waiting room. Packages left on the scale bench before they are weighed make it hard for the technician to use the far end."
           },
           {
             "s": "W",
@@ -3092,7 +3092,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “이 카트를 검사 대기 장소로 생각해 주세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "카트를 작업장 창문 가까이 옮긴다.",
                 "확인받을 때까지 포장을 카트에 둔다.",
@@ -3100,7 +3100,7 @@
                 "답을 기다리면서 작업대 옆에 선다."
               ]
             },
-            "explain": "(B) “Packages left there before they are weighed” 및 “hard for the technician to use the far end”에서 계량 전 물품을 저울 작업대에 두면 방해되므로 접수 카트에 두고 점검을 기다리라는 뜻이다. (A) 카트를 창가로 옮기지 않는다, (C) 환기 지시가 아니다, (D) 답변은 입구 직원에게 묻는다. weigh는 ‘무게를 재다’이다."
+            "explain": "(B) “Packages left on the scale bench before they are weighed” 및 “hard for the technician to use the far end”에서 계량 전 물품을 저울 작업대에 두면 방해되므로 접수 카트에 두고 점검을 기다리라는 뜻이다. (A) 카트를 창가로 옮기지 않는다, (C) 환기 지시가 아니다, (D) 답변은 입구 직원에게 묻는다. weigh는 ‘무게를 재다’이다."
           },
           {
             "type": "detail",
@@ -3231,7 +3231,7 @@
                 "540"
               ]
             },
-            "explain": "(C) “the dispatch number for this task” 및 “Map frame”은 회사 대표 번호 대신 지도 틀 작업에 배정한 내선 번호로 전화하라는 뜻이다. (A) 차양 도르래 담당이다, (B) 안뜰 배수구 담당이다, (D) 같은 목재 회사지만 사물함 벤치 작업 담당이다. dispatch extension은 ‘작업 배정 담당 내선 번호’이다."
+            "explain": "(C) “the dispatch number for this task” 및 “Map frame”은 회사 대표 번호 대신 지도 틀 작업에 배정한 내선 번호 410으로 전화하라는 뜻이다. (A) 차양 도르래 담당이다, (B) 안뜰 배수구 담당이다, (D) 같은 목재 회사지만 사물함 벤치 작업 담당이다. dispatch extension은 ‘작업 배정 담당 내선 번호’이다."
           },
           {
             "type": "suggest",
@@ -3388,7 +3388,7 @@
                 "O"
               ]
             },
-            "explain": "(A) “whose accepted count rose at every weekly review”는 매주 재사용 승인 수가 늘어난 등급을 고르라는 뜻이다. 표에서 11, 12, 13으로 늘어나는 등급이 맞다. (B) 18에서 14, 12로 줄었다, (C) 19에서 17로 한 번 줄었다, (D) 처음 두 주가 14로 같다. rise는 ‘증가하다’이다."
+            "explain": "(A) “whose accepted count rose at every weekly review”는 매주 재사용 승인 수가 늘어난 등급을 고르라는 뜻이다. 표에서 11, 12, 13으로 늘어나는 N 등급이 맞다. (B) 18에서 14, 12로 줄었다, (C) 19에서 17로 한 번 줄었다, (D) 처음 두 주가 14로 같다. rise는 ‘증가하다’이다."
           }
         ]
       }
@@ -3455,7 +3455,7 @@
           "rescind"
         ],
         "answer": 2,
-        "ko": "마지막 임차인은 전시 부스를 더 이상 필요로 하지 않아 임대인이 다음 주부터 계약하는 사람에게 재배정한다.",
+        "ko": "이전 임차인은 전시 부스를 더 이상 필요로 하지 않아 임대인이 다음 주부터 계약하는 사람에게 재배정한다.",
         "explain": "(C) 기존 임차인이 더 이상 전시 부스를 필요로 하지 않아 건물주가 새 임차인에게 그 자리를 다시 배정한다. (A) 지출한 돈을 갚아 주는 뜻이다, (B) 공연을 연습한다는 뜻이다, (D) 계약 등을 취소하는 것이지 다른 사람에게 배정하지 않는다. lease는 ‘임대 계약’이다."
       },
       {
@@ -3691,12 +3691,12 @@
         "choices": [
           "entering",
           "entered",
-          "enters",
+          "to enter",
           "enter"
         ],
         "answer": 3,
         "ko": "현장 관리자는 시공업체에 보내기 전에 요청 건마다 허가 번호를 반드시 입력해야 한다.",
-        "explain": "(D) It is essential that은 일을 꼭 하라는 요구를 나타낸다. that절에서 단수 주어여도 동사 원형을 쓰는 가정법 형태가 온다. (A) 현재분사만으로 절의 동사를 만들지 못한다, (B) 과거형은 실행 요구를 나타내지 않는다, (C) 단수 현재형으로 요구를 나타내는 형태가 아니다. essential은 ‘필수적인’이다."
+        "explain": "(D) It is essential that은 일을 꼭 하라는 요구를 나타낸다. that절에서 단수 주어여도 동사 원형을 쓰는 가정법 형태가 온다. (A) 현재분사만으로 절의 동사를 만들지 못한다, (B) 과거형은 실행 요구를 나타내지 않는다, (C) to enter는 that절 속 주어 다음에 필요한 서술 동사 자리를 채우지 못한다. essential은 ‘필수적인’이다."
       },
       {
         "id": "m-p5-110-20",
@@ -4218,7 +4218,7 @@
         ],
         "paragraphsKo": [
           "행사팀이 전시대를 칠하는 동안 깨지기 쉬운 전시물을 큰 홀 밖으로 옮깁니다. 일부 케이스는 폭이 넓어 옆 건물 화물 승강기에 들어가지 않습니다. 복도를 지나기 전에 옆 부속품까지 포함해 케이스에서 {1} 지점의 폭을 확인하세요.",
-          "지난 주말 이전에는 실내 하역실을 썼습니다. 이번 주말에는 자재를 바깥에 보관할 수 없는 도장 작업팀에 그 방을 배정했습니다. 도장 직원이 작업을 준비할 때 예비 장비를 새 보관 장소로 가져갔으며 도착하면 해당 장소 열쇠를 받으실 겁니다. 교대 시간 사이에 케이스를 새 보관 장소에 {2}. {3} 다음 날 아침에 잠금을 풀 때 봉인이 그대로인지 확인하세요.",
+          "지난 주말에 전시물을 옮길 때는 실내 하역실을 썼습니다. 이번 주말에는 자재를 바깥에 보관할 수 없는 도장 작업팀에 그 방을 배정했습니다. 도장 직원이 작업을 준비할 때 예비 장비를 새 보관 장소로 가져갔으며 도착하면 해당 장소 열쇠를 받으실 겁니다. 교대 시간 사이에 케이스를 새 보관 장소에 {2}. {3} 다음 날 아침에 잠금을 풀 때 봉인이 그대로인지 확인하세요.",
           "포장에 손상이 있는 경우 담당자가 원래 있던 자리에서 기록할 수 있게 전시물을 옮기기 {4} 신고하세요."
         ],
         "questions": [
@@ -4395,7 +4395,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 11시 15분에 머번트 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오전 11시 15분에 머번트 씨가 “그 차이부터 해결해야 해요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "관리자는 큰 상자를 카드에 적힌 가격으로 팔아야 한다.",
                 "가격을 확인할 때까지 직원들은 큰 상자를 팔지 말아야 한다.",
@@ -5210,7 +5210,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "오후 4시 14분에 네리지 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오후 4시 14분에 네리지 씨가 “그분이 선택을 바꿀 여지를 주세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "주문을 넣기 전에 임차인이 마감을 선택하게 한다.",
                 "임차인이 일하는 동안 다른 탁자를 구매한다.",
@@ -5403,7 +5403,7 @@
             ],
             "body": [
               "We make foldable tabletop signs for shops that need to show pricing at midday and reservations in the evening. The printed face can be replaced without ordering another stand. Customers who want to retain an older stand should record its inner width rather than its size across the front of the folded legs.",
-              "For a stand of less than 25 centimeters, choose a narrow insert. For a larger stand, choose a wide insert. The stock paper is fine for a sign that stays indoors, but use laminated inserts if the sign goes outside. Select the width before the finish so the order form will show the correct product variations.",
+              "For a stand of less than 25 centimeters, choose a narrow insert. For a stand 25 centimeters wide or wider, choose a wide insert. The stock paper is fine for a sign that stays indoors, but use laminated inserts if the sign goes outside. Select the width before the finish so the order form will show the correct product variations.",
               "A picture of the empty stand will help us find the right clip if your current one has been lost. We may ask you for a close-up to make sure the feet are fixed securely. We normally send inserts in a flat envelope. A completed order may be collected at the counter once the customer receives a confirmation message. Please bring that message so we know which envelope is yours."
             ]
           },
@@ -5416,7 +5416,7 @@
               "Subject: Two changes to our display order"
             ],
             "body": [
-              "We are moving the menu signs to tables in front of the door during the late summer. I measured one of the old stands as you advised. The inside is 22 centimeters wide, although the two feet are nearly 30 centimeters apart when they are folded out. The stand is still in good condition and I would like to use it again.",
+              "We are moving the menu signs to outdoor tables in front of the door during the late summer. I measured one of the old stands as you advised. The inside is 22 centimeters wide, although the two feet are nearly 30 centimeters apart when they are folded out. The stand is still in good condition and I would like to use it again.",
               "I will collect the inserts next Thursday if they are ready. Could you print each one with a single menu on one side? We no longer switch the stand around for private reservations."
             ]
           }
@@ -5441,7 +5441,7 @@
               "제목: 안내판 주문의 변경 두 건"
             ],
             "body": [
-              "늦여름 동안 메뉴 안내판을 문 앞의 탁자들로 옮길 예정입니다. 안내하신 대로 기존 받침 하나를 쟀습니다. 내부 폭은 22센티미터지만 발을 펼치면 둘 사이가 거의 30센티미터입니다. 받침 상태는 여전히 좋아 다시 쓰고 싶습니다.",
+              "늦여름 동안 메뉴 안내판을 문 밖에 있는 야외 탁자로 옮길 예정입니다. 안내하신 대로 기존 받침 하나를 쟀습니다. 내부 폭은 22센티미터지만 발을 펼치면 둘 사이가 거의 30센티미터입니다. 받침 상태는 여전히 좋아 다시 쓰고 싶습니다.",
               "준비된다면 다음 목요일에 삽입판을 찾으러 가겠습니다. 각각 한 면에 메뉴 하나만 인쇄해 주실 수 있나요? 이제 개별 예약 때 반대쪽으로 뒤집어 쓰지 않습니다."
             ]
           }
@@ -5470,7 +5470,7 @@
           },
           {
             "type": "detail",
-            "q": "What features does Ms. Ogdenmere want to keep?",
+            "q": "What does Ms. Ogdenmere want to keep using?",
             "choices": [
               "The stands she already owns",
               "The tables next to the old doorway",
@@ -5929,7 +5929,7 @@
                 "N-76"
               ]
             },
-            "explain": "(D) “a photograph of the completed work on the cover” 및 “Entrance after the new lighting” 및 “Public use”에서 완공 뒤의 입구 사진으로 대중에게 배포할 수 있는 파일을 고른다. (A) 공개 가능하지만 도색 전 거리 사진이다, (B) 도색 후 거리 사진이고 내부용이다, (C) 조명 교체 전 입구 사진이고 내부용이다. cover는 ‘표지’이다.",
+            "explain": "(D) “a photograph of the completed work on the cover” 및 “Entrance after the new lighting” 및 “Public use”에서 완공 뒤의 입구 사진으로 대중 배포 허가가 등록된 N-76을 고른다. (A) 공개 가능하지만 도색 전 거리 사진이다, (B) 도색 후 거리 사진이고 내부용이다, (C) 조명 교체 전 입구 사진이고 내부용이다. cover는 ‘표지’이다.",
             "crossRef": true
           },
           {
@@ -5951,7 +5951,7 @@
                 "노런 베일 홍보팀"
               ]
             },
-            "explain": "(A) “an older photograph of the same entrance” 및 “obtain a written release from the owner”는 내부용인 옛 입구 사진을 대중에게 배포하려면 표에 적힌 소유 업체의 서면 동의가 필요하다는 뜻이다. (B) 거리 사진들을 소유한다, (C) 현재 입구 사진을 소유한다, (D) 자료를 관리하지만 소유주는 아니다. release는 ‘사용 동의서’이다.",
+            "explain": "(A) “an older photograph of the same entrance” 및 “obtain a written release from the owner”는 내부용인 옛 입구 사진을 대중에게 배포하려면 M-81을 소유한 모른웰 스튜디오의 서면 동의가 필요하다는 뜻이다. (B) 거리 사진들을 소유한다, (C) 현재 입구 사진을 소유한다, (D) 자료를 관리하지만 소유주는 아니다. release는 ‘사용 동의서’이다.",
             "crossRef": true
           },
           {
@@ -5990,7 +5990,7 @@
               "Morleston Training Offices"
             ],
             "body": [
-              "The property office has opened a temporary delivery desk while the freight bay floor is being sealed. Incoming supplies should still carry a label with the name of the intended department. Hand the paperwork to the person at the front entrance before looking for the room where your supplies will be used. During this period, suppliers must take empty pallets back with them. There is no temporary storage for materials left behind. If a driver needs help finding the right entrance, call the property office before arriving rather than stopping in the bus lane.",
+              "The property office has opened a temporary delivery desk while the freight bay floor is being sealed. Incoming supplies should still carry a label with the name of the intended department. Show the paperwork to the person at the front entrance, then take it with you to the correct check-in window. During this period, suppliers must take empty pallets back with them. There is no temporary storage for materials left behind. If a driver needs help finding the right entrance, call the property office before arriving rather than stopping in the bus lane.",
               "We have four check-in windows. Use the workshop window for items that need a test before they can be accepted. Drivers carrying chilled stock should use the kitchen window. Take payment documents alone to accounts. Use the program window for all other items going into a training room. Visitors may proceed only when the clerk has stamped the delivery slip."
             ]
           },
@@ -6052,7 +6052,7 @@
               "몰러스턴 교육 사무실"
             ],
             "body": [
-              "화물 접수 구역 바닥에 밀봉제를 바르는 동안 자산 관리팀에서 임시 배송 창구를 열었다. 들어오는 자재에는 목적 부서의 이름을 표기한다. 사용할 방을 찾기 전에 앞 출입구 담당자에게 서류를 건넨다. 이 기간에는 공급업체가 빈 팔레트를 돌려 가져가야 한다. 두고 간 자재를 임시 보관할 곳이 없다. 출입구를 찾는 데 도움이 필요하면 버스 차로에 정차하는 대신 도착 전에 자산 관리 사무실로 전화한다.",
+              "화물 접수 구역 바닥에 밀봉제를 바르는 동안 자산 관리팀에서 임시 배송 창구를 열었다. 들어오는 자재에는 목적 부서의 이름을 표기한다. 정문 담당자에게 서류를 보여 준 뒤 담당 접수 창구로 가지고 간다. 이 기간에는 공급업체가 빈 팔레트를 돌려 가져가야 한다. 두고 간 자재를 임시 보관할 곳이 없다. 출입구를 찾는 데 도움이 필요하면 버스 차로에 정차하는 대신 도착 전에 자산 관리 사무실로 전화한다.",
               "접수 창구가 네 개 있다. 수령 전 검사가 필요한 물품은 작업장 창구를 쓴다. 냉장 재고를 배송하는 기사는 주방 창구를 이용한다. 결제 서류만 가져왔을 때는 회계팀에 전달한다. 그 밖의 교육실 배송품은 프로그램 창구를 쓴다. 직원이 배송 전표에 도장을 찍은 뒤에만 내부로 이동한다."
             ]
           },
@@ -6167,7 +6167,7 @@
                 "나이얼 메린"
               ]
             },
-            "explain": "(C) “deliver the rest directly to the room without retesting” 및 “Use the program window”에서 재시험 없는 교육용 물품이므로 프로그램 창구의 담당자를 고른다. (A) 검사가 필요한 물품의 작업장 창구다, (B) 대금 서류만 가져갈 때 이용하는 회계 창구다, (D) 냉장 물품을 받는 주방 창구다. retest는 ‘다시 시험하다’이다.",
+            "explain": "(C) “deliver the rest directly to the room without retesting” 및 “Use the program window”에서 재시험 없는 교육용 물품이므로 프로그램 창구의 담당자 우나 놀리스에게 서류를 제출한다. (A) 검사가 필요한 물품의 작업장 창구다, (B) 대금 서류만 가져갈 때 이용하는 회계 창구다, (D) 냉장 물품을 받는 주방 창구다. retest는 ‘다시 시험하다’이다.",
             "crossRef": true
           },
           {
@@ -6415,7 +6415,7 @@
                 "M-52"
               ]
             },
-            "explain": "(C) “take direct afternoon sun” 및 “below fifty centimeters when fully grown”에서 오후 직사광을 견디고 성숙 높이가 50센티미터 미만인 품목을 찾는다. (A) 반그늘용이고 높이가 50센티미터다, (B) 직사광용이지만 60센티미터다, (D) 35센티미터지만 반그늘용이다. mature height는 ‘다 자랐을 때의 높이’이다.",
+            "explain": "(C) “take direct afternoon sun” 및 “below fifty centimeters when fully grown”에서 오후 직사광을 견디고 성숙 높이가 45센티미터인 N-30을 고른다. (A) 반그늘용이고 높이가 50센티미터다, (B) 직사광용이지만 60센티미터다, (D) 35센티미터지만 반그늘용이다. mature height는 ‘다 자랐을 때의 높이’이다.",
             "crossRef": true
           },
           {
