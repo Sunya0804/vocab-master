@@ -238,7 +238,7 @@
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(A) “A copy of their transcript”에 따라 유학생이 입학처에 낼 서류는 성적 증명서 사본입니다. (B)의 8월은 유학생이 도착하는 달이고, (C)의 “Yes”는 입학처가 열려 있는지에 대한 응답이라 제출 서류를 알려 주지 않습니다.",
+        "explain": "(A) “A copy of their transcript”에 따라 유학생이 입학처에 낼 서류는 성적 증명서 사본입니다. (B)의 8월은 유학생이 도착하는 달이고, 제출할 서류의 종류를 묻는 의문사 질문에는 (C)처럼 Yes로 답할 수 없습니다. transcript는 ‘성적 증명서’입니다.",
         "test": 29,
         "id": "m-p2-29-02",
         "choiceOrder": [
@@ -848,7 +848,7 @@
         "q": "The new laser printer jams whenever we use thick paper.",
         "choices": [
           "I'll ask the technician to look at it.",
-          "The paper is recycled.",
+          "The box is made of recycled cardboard.",
           "Yes, the printer is new."
         ],
         "answer": 0,
@@ -856,7 +856,7 @@
           "q": "새 레이저 프린터는 두꺼운 종이만 쓰면 걸려요.",
           "choices": [
             "기사에게 점검을 부탁할게요.",
-            "그 종이는 재생지예요.",
+            "상자는 재생 판지로 만들었어요.",
             "네, 프린터는 새것이에요."
           ]
         },
@@ -864,7 +864,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "(A) “I'll ask the technician to look at it”은 두꺼운 종이를 넣을 때 걸리는 프린터의 점검을 요청하겠다는 말입니다. (B)는 종이 재질, (C)는 프린터의 연식이라 장애 대응이 아닙니다. jam은 ‘용지가 걸리다’입니다.",
+        "explain": "(A) “I'll ask the technician to look at it”은 두꺼운 종이를 넣을 때 걸리는 프린터의 점검을 요청하겠다는 말입니다. (B)는 포장 상자 재질이라 용지 걸림과 무관하고, (C)는 프린터가 새것이라는 사실만 되풀이합니다. jam은 ‘용지가 걸리다’입니다.",
         "test": 29,
         "id": "m-p2-29-23",
         "choiceOrder": [
@@ -1960,7 +1960,7 @@
           },
           {
             "type": "next",
-            "q": "What will the man do?",
+            "q": "What will the first man do?",
             "choices": [
               "Hang the signs on Tuesday",
               "Borrow a hammer drill",
@@ -1969,7 +1969,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "남자는 무엇을 할 것인가?",
+              "q": "첫 번째 남자는 무엇을 할 것인가?",
               "choices": [
                 "화요일에 안내판을 단다",
                 "해머 드릴을 빌린다",
@@ -1977,7 +1977,7 @@
                 "개관 행사 날짜를 옮긴다"
               ]
             },
-            "explain": "(C) “I'll confirm the anchor order and send you the invoice”라 남자는 고정구 주문을 확정합니다. (A) 화요일은 설치 일정이고, (B) 드릴 대여를 제안한 사람은 두 번째 남자입니다. (D) 공개 행사는 그대로입니다. anchor order는 ‘고정구 주문’입니다."
+            "explain": "(C) “I'll confirm the anchor order and send you the invoice”라 첫 번째 남자는 고정구 주문을 확정합니다. (A) 화요일은 설치 일정이고, (B) 드릴 대여를 제안한 사람은 두 번째 남자입니다. (D) 공개 행사는 그대로입니다. anchor order는 ‘고정구 주문’입니다."
           }
         ]
       },
@@ -2326,7 +2326,7 @@
         "questions": [
           {
             "type": "graphic",
-            "q": "Look at the graphic. Which supplier meets the laboratory's needs?",
+            "q": "Look at the graphic. Which supplier delivers on Tuesday and includes cold boxes in its quoted price?",
             "choices": [
               "Dunsmere",
               "Corvida",
@@ -2335,7 +2335,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "그래픽을 보시오. 실험실 조건을 충족하는 공급업체는 어디인가?",
+              "q": "그래픽을 보시오. 화요일에 배송하고 견적가에 냉장 상자를 포함한 공급업체는 어디인가?",
               "choices": [
                 "던스미어",
                 "코르비다",
@@ -2901,8 +2901,8 @@
             "q": "What is the announcement about?",
             "choices": [
               "A new library building",
-              "A temporary closure of a collection",
-              "A change in opening hours",
+              "A temporary closure of the rare books room",
+              "Extended opening hours for the library",
               "A digitization fee"
             ],
             "answer": 1,
@@ -2910,12 +2910,12 @@
               "q": "공지는 무엇에 관한 것인가?",
               "choices": [
                 "새 도서관 건물",
-                "소장 자료의 일시적 이용 중단",
-                "운영 시간 변경",
+                "희귀 도서실의 일시 폐쇄",
+                "도서관 운영 시간 연장",
                 "디지털화 비용"
               ]
             },
-            "explain": "(B) “The rare books room … will be closed from the fifth to the twentieth”라 희귀본을 촬영하는 동안 일시 폐쇄합니다. (A) 건물 신축이나 (C) 일상 운영 시간 조정이 아니고, (D) 디지털화 수수료도 부과하지 않습니다. rare book은 ‘희귀본’입니다."
+            "explain": "(B) “The rare books room … will be closed from the fifth to the twentieth”라 희귀본을 촬영하는 동안 일시 폐쇄합니다. (A) 건물 신축은 언급하지 않습니다. (C) 운영 시간 연장과 달리 일정 기간 열람실 문을 닫습니다. (D) 자료 촬영 안내에는 별도 수수료가 나오지 않습니다. rare book은 ‘희귀본’입니다."
           },
           {
             "type": "detail",
@@ -3221,7 +3221,7 @@
         "questions": [
           {
             "type": "topic",
-            "q": "Why is the speaker calling?",
+            "q": "What is the main reason the speaker is calling?",
             "choices": [
               "To request medical records",
               "To discuss a patient transfer",
@@ -3230,7 +3230,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "화자는 왜 전화하는가?",
+              "q": "화자가 전화한 주된 이유는 무엇인가?",
               "choices": [
                 "의무 기록을 요청하려고",
                 "환자 전원을 논의하려고",
@@ -3238,7 +3238,7 @@
                 "예약을 확인하려고"
               ]
             },
-            "explain": "(B) “calling about the transfer of Mr. Oren from your clinic”이라 환자를 다른 병원으로 옮기는 일을 조율합니다. (A) 임상 요약은 이송 준비에 필요하고, (C) 수술 일정과 (D) 기존 예약을 확인하는 전화가 아닙니다. patient transfer는 ‘환자 이송’입니다."
+            "explain": "(B) “calling about the transfer of Mr. Oren from your clinic”이라 환자를 다른 병원으로 옮기는 일을 조율합니다. (A) 임상 요약 요청은 전원에 필요한 보험 심사를 준비하기 위한 것이고, (C) 수술 일정과 (D) 기존 예약을 확인하는 전화가 아닙니다. patient transfer는 ‘환자 이송’입니다."
           },
           {
             "type": "intention",
@@ -3771,11 +3771,11 @@
           "rejected",
           "delayed",
           "published",
-          "translated"
+          "calibrated"
         ],
         "answer": 2,
         "ko": "그 연구 결과는 지난달 주요 의학 학술지에 게재되었다.",
-        "explain": "(C) 연구 결과가 지난달 주요 의학 학술지에 실렸으므로 published가 맞습니다. (A) 거절, (B) 연기, (D) 번역은 글이 학술지에 게재됐음을 나타내지 않습니다. findings는 ‘연구 결과’입니다."
+        "explain": "(C) 연구 결과가 지난달 주요 의학 학술지에 실렸으므로 published가 맞습니다. (A) 거절은 학술지를 가리킬 때 보통 by와 쓰이고, (B) 연기되는 것은 결과 자체가 아니라 게재 일정입니다. (D) 보정하는 것은 측정 도구나 측정값입니다. findings는 ‘연구 결과’입니다."
       },
       {
         "id": "m-p5-29-09",
@@ -4159,17 +4159,17 @@
               "close",
               "expire",
               "meet",
-              "open"
+              "are available"
             ],
             "ko": {
               "choices": [
-                "닫히다",
-                "만료되다",
-                "모이다",
-                "열리다"
+                "닫을",
+                "만료될",
+                "모일",
+                "이용할"
               ]
             },
-            "explain": "(D) 정해진 수업 시간이 없어 밤낮으로 열리는 온라인 모듈이라는 뜻으로 open을 씁니다. (A) close는 문을 닫고, (B) expire는 만료되며, (C) meet는 참가자가 일정한 시각에 모이는 뜻입니다. around the clock은 ‘24시간 내내’입니다.",
+            "explain": "(D) 정해진 수업 시간 없이 모듈을 언제든 이용할 수 있으므로 are available이 맞습니다. (A) close는 문을 닫고, (B) expire는 만료되며, (C) meet는 참가자가 일정한 시각에 모이는 뜻입니다. around the clock은 ‘24시간 내내’입니다.",
             "blank": 1,
             "answer": 3
           },
@@ -4253,12 +4253,12 @@
           "제목: 동쪽 병동 보수 공사 2월 2일 시작"
         ],
         "paragraphs": [
-          "The east ward will close for renovation on February 2 and reopen in early April. During that period, the 22 patients now on the ward will be moved to the north wing, which has been {1} for this purpose since December. Preparatory work began on January 5, and the service corridor closed that day.",
+          "The east ward will close for renovation on February 2 and reopen in early April. During that period, the 22 patients now on the ward will be moved to the north wing, which has been {1} for this purpose since December. Its beds are being held for these patients until the move. Preparatory work began on January 5, and the service corridor closed that day.",
           "The work includes new flooring, wider doorways, and a second nurses' station. Since the corridor closed, deliveries to the pharmacy {2} a longer route through the south entrance, and they will keep using it until April. Staff who park in the east lot should move their cars to the north lot by February 1.",
           "Two temporary sinks will be installed in the north wing so that staff do not have to walk to the east ward. {3} {4}, the pharmacy will keep its usual opening hours throughout the renovation and will deliver prescriptions as before."
         ],
         "paragraphsKo": [
-          "동쪽 병동은 2월 2일 보수를 위해 문을 닫고 4월 초에 다시 엽니다. 그 기간에 현재 병동에 있는 환자 22명은 12월부터 이 목적으로 {1} 북쪽 별관으로 옮겨집니다. 준비 작업은 1월 5일에 시작되었고, 그날 서비스 통로가 폐쇄되었습니다.",
+          "동쪽 병동은 2월 2일 보수를 위해 문을 닫고 4월 초에 다시 엽니다. 그 기간에 현재 병동에 있는 환자 22명은 12월부터 이 목적으로 {1} 북쪽 별관으로 옮겨집니다. 환자들이 옮겨올 때까지 별관 병상을 이들을 위해 비워 둡니다. 준비 작업은 1월 5일에 시작되었고, 그날 서비스 통로가 폐쇄되었습니다.",
           "공사에는 새 바닥재, 더 넓은 출입구, 두 번째 간호사 스테이션이 포함됩니다. 통로가 폐쇄된 뒤로 약국 배송은 남쪽 출입구를 지나는 더 긴 경로를 {2}, 4월까지 그 경로를 계속 이용할 것입니다. 동쪽 주차장에 차를 두는 직원은 2월 1일까지 북쪽 주차장으로 옮겨야 합니다.",
           "직원들이 동쪽 병동까지 걸어가지 않도록 북쪽 별관에 임시 세면대 두 개가 설치됩니다. {3} {4}, 약국은 보수 기간 내내 평소 영업시간을 유지하고 처방약도 이전과 같이 배송합니다."
         ],
@@ -4363,12 +4363,12 @@
           "제목: 제품 D-204의 새 캡슐 껍질 공급업체"
         ],
         "paragraphs": [
-          "Our current supplier of capsule shells will stop production in July, so we must qualify a second source before then. The new shells are made from the same grade of gelatin and meet the same size standard. On our own pilot line next week, we will {1} a trial batch of 5,000 finished capsules using the new shells.",
+          "Our current supplier of capsule shells will stop production in July, so we must qualify a second source before then. The new shells are made from the same grade of gelatin and meet the same size standard. We have not made any finished capsules with the new shells yet. On our own pilot line next week, we will {1} a trial batch of 5,000 finished capsules using the new shells.",
           "The trial batch will be packed in the same blister format used for commercial orders, and the sealing temperature will be {2} at three levels to find the most reliable setting. Results from the three runs will be compared before the packing line is switched over.",
           "Because the change affects a regulated product, the new supplier must pass a full audit before the first commercial shipment. The company {3} three audits for other products since 2019, all without a major finding. Our quality team has reviewed the supplier's documentation as well and found no gaps. {4}"
         ],
         "paragraphsKo": [
-          "현재 캡슐 껍질 공급업체가 7월에 생산을 중단하므로 그 전에 두 번째 공급처를 검증해야 합니다. 새 껍질은 같은 등급의 젤라틴으로 만들어지고 같은 크기 기준을 충족합니다. 다음 주에 자체 시험 라인에서 새 캡슐 껍질을 써 완제품 5,000개를 시험 생산분으로 {1}.",
+          "현재 캡슐 껍질 공급업체가 7월에 생산을 중단하므로 그 전에 두 번째 공급처를 검증해야 합니다. 새 껍질은 같은 등급의 젤라틴으로 만들어지고 같은 크기 기준을 충족합니다. 새 껍질로 완성한 캡슐은 아직 없습니다. 다음 주에 자체 시험 라인에서 새 캡슐 껍질을 써 완제품 5,000개를 시험 생산분으로 {1}.",
           "시험 생산분은 상용 주문품과 같은 블리스터 포장 방식으로 포장되며, 가장 안정적인 설정을 찾기 위해 밀봉 온도를 세 수준으로 {2}. 세 차례의 결과는 포장 라인을 전환하기 전에 비교됩니다.",
           "이 변경은 규제 대상 제품에 영향을 주기 때문에, 새 공급업체는 첫 상업 출하 전에 정식 감사를 통과해야 합니다. 그 회사는 2019년 이후 다른 제품으로 세 차례 감사를 {3}, 모두 중대한 지적 없이 마쳤습니다. 우리 품질팀도 공급업체 문서를 검토했고 문제를 발견하지 못했습니다. {4}"
         ],
@@ -4399,17 +4399,17 @@
               "reduced",
               "copied",
               "varied",
-              "measured"
+              "converted"
             ],
             "ko": {
               "choices": [
                 "낮아진다",
                 "복사된다",
                 "달리 설정된다",
-                "측정된다"
+                "환산한다"
               ]
             },
-            "explain": "(C) 가장 안정적인 포장 조건을 찾으려 온도를 세 수준으로 바꾸므로 varied가 맞습니다. (A)는 일방적으로 낮추고, (B)는 값을 복제하며, (D)는 측정만 합니다. at three levels는 ‘세 수준으로’입니다.",
+            "explain": "(C) 가장 안정적인 포장 조건을 찾으려 온도를 세 수준으로 바꾸므로 varied가 맞습니다. (A)는 일방적으로 낮추고, (B)는 값을 복제하며, (D)는 같은 온도를 다른 단위로 표현할 때 쓰는 말입니다. at three levels는 ‘세 수준으로’입니다.",
             "blank": 2,
             "answer": 2
           },
@@ -6101,7 +6101,7 @@
                 "9달러"
               ]
             },
-            "explain": "(B) “Addresses beyond five kilometres are charged $5 per delivery”라 7km인 요양원은 5달러를 냅니다. (A) 무료는 5km 이내이고, (C) 4달러는 40달러 미만 주문입니다. (D) 두 요금을 더하지 않습니다. beyond는 ‘~을 넘어’입니다.",
+            "explain": "(B) “Addresses beyond five kilometres are charged $5 per delivery”라 7km인 요양원은 5달러를 냅니다. (A) 무료는 5km 이내 주소에 보내는 40달러 초과 주문에 적용되고, (C) 4달러는 40달러 미만 주문입니다. (D) 두 요금을 더하지 않습니다. beyond는 ‘~을 넘어’입니다.",
             "crossRef": true,
             "choiceOrder": [
               0,
@@ -6316,7 +6316,7 @@
           },
           {
             "type": "inference",
-            "q": "How many 240-litre bins does the new renal unit need for its own waste?",
+            "q": "What is the minimum number of 240-litre bins the new renal unit needs for its own waste?",
             "choices": [
               "Four",
               "Six",
@@ -6611,7 +6611,7 @@
                 "510개"
               ]
             },
-            "explain": "(C) “Boxes that must stay at −80°C will be collected by our storage supplier”라 기록을 보완하면 F-01 160개와 F-04 140개가 해당합니다. (A)는 F-04 누락, (B)는 임시 보관분, (D)는 네 묶음 전체입니다. storage supplier는 ‘보관 업체’입니다.",
+            "explain": "(C) “Boxes that must stay at −80°C will be collected by our storage supplier”라 기록을 보완하면 F-01 160개와 F-04 140개가 해당합니다. (A)는 F-04 140개를 뺀 수입니다. (B) 230개는 표의 해당 묶음에서 나오지 않으며, 임시 보관실에는 F-02와 F-03을 합한 210개가 갑니다. (D)는 네 묶음 전체입니다. storage supplier는 ‘보관 업체’입니다.",
             "crossRef": true,
             "choiceOrder": [
               2,
@@ -6639,7 +6639,7 @@
                 "4,080달러"
               ]
             },
-            "explain": "(C) 외부 보관분 300개에 “$8 per box per week”를 곱해 2,400달러입니다. (A)는 약 절반만, (B)는 230개를, (D)는 현장 보관 상자까지 510개로 계산합니다. minimum charge는 ‘최소 청구액’입니다.",
+            "explain": "(C) 외부 보관분 300개에 “$8 per box per week”를 곱해 2,400달러입니다. (A)는 150개에 대해서만 계산한 금액이고, (B)는 230개를, (D)는 현장 보관 상자까지 510개로 계산합니다. minimum charge는 ‘최소 청구액’입니다.",
             "crossRef": true
           },
           {
@@ -6865,7 +6865,7 @@
                 "4,250달러"
               ]
             },
-            "explain": "(C) “4 percent of monthly collections”라 매달 85,000달러를 회수하면 3,400달러입니다. (A)는 1.2%를 혼동했고, (B)는 1,200건에 2달러를 계산한 값이며, (D)는 5%입니다. collections는 ‘회수한 대금’입니다.",
+            "explain": "(C) “4 percent of monthly collections”라 매달 85,000달러를 회수하면 3,400달러입니다. (A)의 1,020달러는 건당 1.20달러인 청구 검토 단가를 1.2%로 잘못 적용한 값입니다. (B)의 2,400달러는 월 수금액에 4%를 곱한 값과 다르고, (D)의 4,250달러는 5%를 적용한 값입니다. collections는 ‘회수한 대금’입니다.",
             "crossRef": true,
             "choiceOrder": [
               0,
