@@ -11,6 +11,7 @@
 | 29회 | 200 | 14 | 16 | 4 |
 | 30회 | 200 | 11 | 18 | 6 |
 | 31회 | 200 | 9 | 26 | 6 |
+| 32회 | 200 | 9 | 25 | 5 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -338,3 +339,42 @@
 | m-p7-31-14 4번 | high | 공지에서 3월 3일을 월요일로 지정하면 14일은 금요일인데 문자는 토요일이라고 한다. 조식 6:30이 첫 셔틀보다 이르다는 문자도 매일 5:40 첫차와 충돌한다. | 3박 일정은 `Wednesday the 12th to Saturday the 15th`로, 샤워실 기간은 3월 10~15일로 수정한다. 조식은 `before your 7:15 shuttle`로 쓴다. |
 | m-p7-31-15 3번 | critical | 와인 두 병의 콜키지 $36을 ‘1인당 얼마를 내는가’의 계산에서 누락했다. 전액에 12%를 더하면 $(22×75+36)×1.12÷22=$85.83으로 보기에 없다. | 콜키지를 포함하고 총액을 균등 분담하는 조건을 질문에 적은 뒤 D를 `$85.83`으로 고치고 계산에 22인과 와인 두 병을 반영한다. |
 | m-p7-31-15 4번 | critical | 연도 없이 4월 마지막 금요일이 26일이라는 근거가 없고, 28~30일이면 휴무 뒤다. 5월로 옮겨도 개인실 계단은 그대로여서 휠체어 손님의 요구가 해결되지 않는다. | 이메일에 `Friday, April 26, 2024`를 명시하고 기사에 길과 메인 홀 사이에 계단이 없다고 쓴다. B를 `A step-free table for 22 in the main dining room after April 27`로 바꾸고 C의 중복을 제거한다. |
+| 32회 Part 1 | medium | 1~6번 회색 3D 모형에서 재질과 동작 방향이 구분되기 어렵다. | 정답 행동과 사물을 분명히 보여 주는 실사 사진으로 교체한다. |
+| m-p1-32-01 | high | 사진의 가방은 탁자 위 기기에 놓여 있다. 대체 텍스트의 바닥 저울·노란 태그·컨베이어 벨트는 보이지 않으며 들어 올리는 중인지도 불분명하다. | B를 `A suitcase is resting on a scale on the counter.`(카운터의 저울 위에 가방이 놓여 있다)로 고치고 대체 텍스트를 일치시킨다. |
+| m-p1-32-02 | critical | 여자는 직사각형 탁자 뒤에서 접힌 천을 잡고 있다. D의 베갯잇 입구와 그 안으로 들어가는 베개가 구별되지 않고, B와 D의 반대 동작을 정지 사진에서 판별할 수 없다. | D를 `A woman is standing behind a table with folded linens on it.`(여자가 접힌 리넨이 놓인 탁자 뒤에 서 있다)로 바꾸고 침대와 협탁 묘사를 삭제한다. |
+| m-p1-32-03 | high | 사진에는 가이드로 보이는 사람 외에 두 사람만 보이며, 대체 텍스트의 관광객 다섯 명·가방 끈·분수대가 보이지 않는다. | ‘한 사람이 표지 막대를 들고 있고 그 옆에 두 사람이 서 있다’로 수정한다. |
+| m-p1-32-04 | critical | 사진은 말린 매트에 손을 뻗는 장면으로 A의 말기와 C의 펼치기를 구별하기 어렵다. 대체 텍스트·해설의 발로 밟고 고정하는 동작도 보이지 않는다. | C를 `A long mat is partly rolled up on the ground.`(긴 매트가 바닥에 일부 말린 채 놓여 있다)로 바꾸고 A를 `They are carrying the mat away.`로 교체한다. |
+| m-p1-32-05 | high | 빈 트레이는 낮은 운반차 위에 쌓여 있다. 대체 텍스트가 말하는 검색대 문·벨트는 확인되지 않아 B의 장소를 특정하기 어렵다. | B를 `Empty trays are stacked on a cart beside a shelving unit.`(빈 쟁반이 선반 옆 운반차에 쌓여 있다)로 고치고 검색대 묘사를 뺀다. |
+| m-p1-32-06 | high | 벽면에는 평행 곡선이 있는 판이 보이지만 지도임을 보여 주는 국경선이나 압정이 없다. 탁자의 말린 지도와 돋보기도 보이지 않는다. | D를 `A panel with several curved lines is mounted on the wall.`(여러 곡선이 그려진 판이 벽에 붙어 있다)로 수정한다. |
+| m-p2-32-18 | high | `clearance items`를 ‘정품 할인 상품’으로 번역했다. 정품 여부는 나오지 않는다. | ‘재고 정리 할인 상품’으로 수정한다. |
+| m-p2-32-22 | high | `counting the register drawer`는 서랍 안의 현금 확인이다. 한국어는 ‘금전 등록기 서랍을 세어’로 옮겨 서랍의 개수를 세는 것으로 읽힌다. | ‘문 열기 전에 계산대 서랍의 현금을 세어 주시겠어요?’로 수정한다. |
+| m-p3-32-02 3번 | high | 남자 화자가 둘인데 질문이 `the man`이라고만 한다. 학부모에게 연락하겠다고 한 사람은 첫 번째 남자다. | `What will the first man do next?`(첫 번째 남자는 다음에 무엇을 할 것인가?)로 수정한다. |
+| m-p3-32-06 1~3번 | high | 손님 화자는 여성 W로 되어 있고 질문도 `the woman`이라고 지칭하지만 직원은 그 손님을 `Mr. Fontaine`이라고 부른다. | 호칭을 `Ms. Fontaine`으로 고치고 영문 대본과 음성의 화자도 일치시킨다. |
+| m-p3-32-07 1번 | high | 남자는 이번 구매로 열 번째 도장이 될 줄 알았고 실제로는 아홉 개다. A는 이미 열 개를 모았다고 답한다. | A를 `He thinks his tenth stamp makes today's drink free.`(열 번째 도장을 받는 오늘 음료가 무료라고 생각한다)로 고친다. |
+| m-p3-32-08 2~3번 | high | 수위 저하가 다리 아래 통과를 막는 이유로 수심이 설명되지 않는다. ‘9시 전’은 남자가 맡은 웹사이트 갱신에만 붙고 여자에게는 적용되지 않는다. | 첫 대사에 `It's too shallow under the old stone bridge for the boat to pass.`를 붙인다. 3번은 `What does the woman say she will do?`로 고친다. |
+| m-p3-32-09 1~3번 | high | 24일이 월요일이면 원래 배송일 21일은 금요일이다. 해당 지역은 월·목요일에만 배송한다는 대사와 맞지 않는다. | 원래 배송일을 20일 목요일로 바꾼다. |
+| m-p3-32-11 3번 | high | 영문 `by six`는 6시 정각 도착을 포함하지만 한국어에서 ‘6시 전에’라고 한 대사는 A3(6:00)를 제외한다. | ‘6시까지 도착하는 직행편이 두 개 있어요’로 수정한다. |
+| m-p3-32-12 2번 | high | 해설은 11시 출발 성 투어를 ‘오후’ 후보라고 했다가 곧바로 오전이라고 하며, 11:00~14:00이 18:00 저녁과 겹친다고 잘못 계산했다. | ‘성 투어는 오후가 아닌 11:00에 출발한다. 13:30 출발하는 프랑스어 시장 산책은 15:00에 끝난다’로 수정한다. |
+| m-p4-32-01 1~3번 | critical | 2번 질문은 토요일에 이용할 수 없는 곳을 묻는데 A 성 투어(금요일 오전만 운영)와 C 포도밭(토요일 폐쇄)이 모두 해당한다. 자유 오후를 원한 손님에게 일요일 오전을 비워 뒀다는 별도 모순도 있다. | 2번을 `What is closed on Saturday for a private event?`로 바꾸고, 1번은 단수 `the speaker`로 쓴다. 자유 시간은 토요일 오후로 지정한다. |
+| m-p4-32-02 2번 | high | 유리나 코르크 조각 검사를 통과하지 못한 병에서 나온 와인을 요리 수업에 쓴다고 해 사실적인 품질 관리 절차로 읽히기 어렵다. | 대사를 `Bottles that fail inspection are removed from the line and their contents are discarded.`로 바꾸고 D·번역·해설을 맞춘다. |
+| m-p4-32-03 3번 | medium | 해설의 ‘다른 업체 주문은 가능성으로만 언급되지 않았다’는 문장이 모순된다. | ‘시장에서 사 올 가능성은 언급하지만 다른 업체에 주문한다고 말하지는 않는다’로 수정한다. |
+| m-p4-32-08 1번 | medium | 한 화자의 독백인데 `speakers`라고 묻는다. | `What is the speaker trying to decide?`로 바꾼다. |
+| m-p5-32-19 | critical | 편한 좌석과 충전 시설이 있는 대기실은 `special`, `spacious`, `spectacular`로 모두 묘사할 수 있다. 원문은 공간의 크기를 제한하지 않는다. | B `special`을 `spaciously`, D `spectacular`를 `spaciousness`로 교체하고 넓이를 구체화하는 문구를 덧붙인다. |
+| m-p5-32-23 | high | `By the end of the tour`만으로 투어가 과거라고 확정할 수 없어 `has covered`도 방금 끝난 투어를 소개할 때 가능하다. | `When we reached the final stop last Friday, the group had already covered more than sixty kilometers on foot.`에 맞춰 과거 기준점과 `already`를 추가한다. |
+| m-p5-32-28 | high | `creativity of local ingredients`는 식재료의 창의성으로 읽힌다. 한국어는 셰프가 식재료를 창의적으로 썼다고 옮겼다. | `The chef's ------- in using local ingredients earned the restaurant a place in the guidebook.`로 수정한다. |
+| m-p5-32-30 | medium | 렌터카를 인수하는 것은 승객 전원이 아니라 계약자인데 주어가 `Each passenger`다. | `The renter ------- to show photo ID when collecting the car.`(대여자는 차량 인수 시 사진 신분증을 제시해야 한다)로 고친다. |
+| m-p6-32-01 3~4번 | high | 한국어 `{3} 안내대`, `{4} 모아 둘`이 정답 뜻을 빈칸 옆에 그대로 제공한다. | ‘저울 옆에 작은 {3}을 두었습니다’, ‘그때까지 회사는 6개월치 자료를 {4}, 1월에 …’로 바꾼다. |
+| m-p6-32-02 1~3번 | critical | 8명이 6실을 쓰려면 두 쌍이 방을 공유해야 한다. 빈칸 정답 A는 두 명만 공유한다고 해 여전히 7실이 필요하다. `{1} 예약해`, `{2} 넘긴 상태`도 한국어에서 답을 준다. | A를 `Four of the eight have offered to share two rooms in pairs, so six rooms will be enough.`로 수정한다. 앞 문단의 조건도 ‘두 쌍이 함께 쓴다면’으로 맞추고 두 번역 힌트를 뺀다. |
+| m-p6-32-03 1~3번 | high | 한국어 `{1} 점검`과 `{3} 보유`가 첫째·셋째 답을 노출한다. | ‘이용 후 자전거마다 {1}, 그래서 …’, ‘1998년 당시 매장은 자전거를 열두 대만 {3}’로 수정한다. |
+| m-p6-32-04 1~3번 | high | 8월 19일 행사에 이틀 먼저 구매한다면 8월 17일인데, 주문 완료 기준이 메뉴 확정일 8월 12일보다도 앞선 8월 10일이라고 한다. 한국어 빈칸 옆에 제공·씌우다·완료 의미가 중복된다. | 최종 인원과 공급업체 기준을 8월 17일로 맞추고 한국어를 ‘… 식사를 {1} 수 있습니다’, ‘… 흰 리넨으로 {2} 예정입니다’, ‘… 공급업체에 주문을 {3} 것이므로’로 고친다. |
+| m-p7-32-01 1번 | critical | 큰 보관함에 넣을 수 있는 것을 묻기 때문에 D 자전거 외에 더 작은 C 어깨 가방도 들어간다. | `Which item is specifically listed for the large lockers?`(가장 큰 보관함의 용도로 명시된 물건은 무엇인가?)로 바꾼다. |
+| m-p7-32-02 1~2번 | high | 창가 테이블이 열 명을 받을 수 있는 유일한 탁자라고 했다가 최대 여덟 명이라 한다. 뒷방은 9시까지 빈다는 말과 8:30 시음도 충돌하며, ‘it’을 무슨 행사로 읽어야 할지 불명확하다. | 창가 탁자를 ‘가장 큰 탁자’로, 뒷방 사용 가능 시각을 8:30 전으로 바꾸고 `let's seat the Alderley party on the terrace`로 대상을 명시한다. |
+| m-p7-32-08 4번 | critical | 해설은 2:11의 초기 우려로 조명이 완성되지 않는다고 답하지만 2:22에 ‘4시까지 도착하면 연장 작업을 요청’하기로 했다. 결과를 확정할 근거가 없다. | `What will Ms. Fontaine ask the lighting contractor to do if the crates arrive by four?`로 바꾸고 A를 `Stay on site after 6 P.M.`으로 수정한다. |
+| m-p7-32-09 3번 | high | 문장의 주어는 `shelves`이므로 `become vacant`도 진열대가 빈다는 뜻으로 성립한다. `sell out`으로 바꾸려면 실제로 다 팔리는 농산물을 주어로 써야 한다. | 본문을 `Field Picks produce often sells out by Saturday.`로 쓰고 표적 단어를 `sells out`, 정답을 `is all sold`로 수정한다. |
+| m-p7-32-10 2번 | medium | 해설에 `요금 included 여부`라는 혼용 표기가 남았다. | ‘최소 지출액 포함 여부’로 수정한다. |
+| m-p7-32-11 4~5번 | high | 5층 스탠더드가 9실 있다고 적고 같은 단락에서 스위트 3실만 사용한다고 한다. 5번도 3층 일부 객실에서 초콜릿을 빼므로 객실의 기본 구성을 묻는다고 한정해야 한다. | 5층에 스위트 3실만 사용한다고 통일하고 5번을 `Which item is not part of the standard executive welcome tray?`로 고친다. |
+| m-p7-32-12 3번 | high | 별도 비용을 묻지만 후기에는 마이크 외에 주차료도 나온다. 과거 후기의 요금이 새 예약에도 확정됐다고 서술한다. | `According to the review, which requested piece of equipment is charged separately?`(후기에 따르면 요청 장비 중 어떤 것에 별도 요금이 붙는가?)로 고친다. |
+| m-p7-32-13 2번 | critical | 이틀 일정이며 채식 점심 ‘6인분’이 매일 6인분인지 총 6인분인지 구분되지 않아 B 12와 D 6이 모두 가능하다. | 신청서·답신을 `six vegetarian lunches each day`로 바꾸고 문항에 `per day`를 추가한다. |
+| m-p7-32-14 3번 | critical | 정답과 해설은 2인실만 써서 5실을 계산하지만 회사는 객실 수를 최소화하며, 본문에 4인 가족실이 있다. 가족실 두 개와 1인실 하나면 세 객실로 9명을 수용한다. | 가족실 두 개와 1인실 한 개를 같은 객차에 배정할 수 있다고 답신에 명시하고 B 3개를 정답으로 바꾼다. |
+| m-p7-32-14 4번 | high | 해설은 1인당 두 개를 단체 전체에 합산하는 것을 가정한다. 왕복 양식인데 질문은 한 방향만인지도 묻지 않는다. | 편지에 단체는 짐 허용량을 합산할 수 있고 개당 $12는 편도마다 청구한다고 밝힌다. 질문을 `How much will the club pay for extra luggage on the outward journey?`로 수정한다. |
+| m-p7-32-15 4~5번 | high | 표는 우편 발송일과 같은 날 접수됐고 가스 증명서도 동봉됐다고 하나 문자는 증명서를 별도 이메일로 보냈다. 네 자리 중 빈 자리도 확인되지 않는다. 한국어는 `How much longer`를 ‘얼마나 긴가’로 옮겼다. | 표에 `Received March 3`과 `Gas certificate received later by e-mail`을 쓰고 문자에 빈 모퉁이 자리가 하나 있음을 추가한다. 질문은 ‘작년보다 얼마나 길어졌나요?’로 수정한다. |
