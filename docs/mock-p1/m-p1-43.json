@@ -1,0 +1,182 @@
+[
+  {
+    "id": "m-p1-43-01",
+    "test": 43,
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "warehouse",
+    "image": "images/mock/m1-43-1-v2.webp",
+    "alt": "남자가 작업대 뒤에서 여러 겹으로 감긴 케이블을 두 손으로 받쳐 들고 있다. 케이블 끝은 아래쪽 오른편으로 늘어져 있다.",
+    "choices": [
+      "He's plugging a cable into a socket.",
+      "A man is holding several loops of cable.",
+      "He's opening a large metal case.",
+      "He's pushing a cart full of equipment."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "남자가 케이블을 콘센트에 꽂고 있다.",
+        "남자가 여러 겹으로 감긴 케이블을 들고 있다.",
+        "남자가 큰 금속 상자를 열고 있다.",
+        "남자가 장비가 실린 수레를 밀고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "absent"
+    ],
+    "explain": "(B) ‘several loops of cable’는 고리 모양으로 여러 겹 감긴 케이블이다. 남자는 둥글게 감긴 케이블을 두 손으로 받치고 있다. (A)는 벽면 콘센트에 연결된 끝이 없다, (C)는 금속 케이스를 열고 있지 않다, (D)는 바퀴 달린 장비 수레를 밀고 있지 않다."
+  },
+  {
+    "id": "m-p1-43-02",
+    "test": 43,
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "outdoor-work",
+    "image": "images/mock/m1-43-2-v2.webp",
+    "alt": "여자가 문이 열린 설비함 앞에서 단자 쪽으로 케이블을 내밀고 있다.",
+    "choices": [
+      "She's painting the door of a cabinet.",
+      "She's reading a meter on the wall.",
+      "She's connecting a cable inside an equipment cabinet.",
+      "She's locking a cabinet with a key."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "여자가 설비함 문에 페인트를 칠하고 있다.",
+        "여자가 벽의 계량기를 읽고 있다.",
+        "여자가 설비함 안에서 케이블을 연결하고 있다.",
+        "여자가 열쇠로 설비함을 잠그고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "association",
+      "action"
+    ],
+    "explain": "(C) ‘connecting a cable inside an equipment cabinet’는 설비함 안에서 케이블을 연결하는 동작이다. 열린 함 안에 단자가 보이고 여자가 잡은 케이블의 끝이 그쪽을 향한다. (A)는 여자가 붓을 들어 칠하지 않는다, (B)는 벽에 달린 계량기를 읽는 자세가 아니다, (D)는 설비함 문은 열려 있고 열쇠를 들지 않았다."
+  },
+  {
+    "id": "m-p1-43-03",
+    "test": 43,
+    "difficulty": 3,
+    "photoType": "single",
+    "place": "transport",
+    "image": "images/mock/m1-43-3-v2.webp",
+    "alt": "여자가 탁자 위 스캐너의 평평한 유리판 위에 짙은 여권을 올려놓고 손을 대고 있다.",
+    "choices": [
+      "A woman is placing a passport on a scanner.",
+      "A woman is lifting her suitcase onto a belt.",
+      "A woman is printing a boarding pass at a kiosk.",
+      "A woman is showing her ticket to an agent."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "여자가 여권을 스캐너 위에 올려놓고 있다.",
+        "여자가 여행 가방을 벨트 위로 들어 올리고 있다.",
+        "여자가 키오스크에서 탑승권을 출력하고 있다.",
+        "여자가 직원에게 항공권을 보여 주고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "association",
+      "absent"
+    ],
+    "explain": "(A) ‘placing a passport on a scanner’는 스캐너에 여권을 올려놓는 동작이다. 여자의 손 아래 작은 여권 표지가 평평한 유리판 위에 놓여 있다. (B)는 벨트나 여행 가방을 들어 올리는 모습이 없다, (C)는 키오스크에서 출력되는 종이가 없다, (D)는 여자가 표를 보여 줄 직원이 없다."
+  },
+  {
+    "id": "m-p1-43-04",
+    "test": 43,
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "lab",
+    "image": "images/mock/m1-43-4-v2.webp",
+    "alt": "두 사람이 탁자 위 열린 컴퓨터 케이스 양쪽에 서 있다. 케이스 안에는 기판과 냉각 팬이 보인다.",
+    "choices": [
+      "They're disconnecting a computer from a monitor.",
+      "One of them is soldering a circuit board.",
+      "They're packing a computer into a box.",
+      "Two people are standing beside an open computer case."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "두 사람이 컴퓨터에서 모니터를 분리하고 있다.",
+        "한 사람이 회로 기판을 납땜하고 있다.",
+        "두 사람이 컴퓨터를 상자에 포장하고 있다.",
+        "두 사람이 열린 컴퓨터 케이스 옆에 서 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "action",
+      "action"
+    ],
+    "explain": "(D) ‘an open computer case’는 열린 컴퓨터 본체 케이스다. 안쪽 기판과 팬이 드러난 본체 양쪽에 두 사람이 서 있다. (A)는 모니터에서 선을 뽑지 않는다, (B)는 인두를 들어 기판을 납땜하지 않는다, (C)는 본체를 포장 상자 안에 넣고 있지 않다."
+  },
+  {
+    "id": "m-p1-43-05",
+    "test": 43,
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "lab",
+    "image": "images/mock/m1-43-5-v2.webp",
+    "alt": "휴대전화 네 대가 작업대 위 받침대에 세로로 나란히 놓여 있다. 화면마다 짧은 줄이 보인다.",
+    "choices": [
+      "Some phones are being tested by a technician.",
+      "Several phones have been set up on stands in a row.",
+      "All of the phones are lying flat on a shelf.",
+      "The cables have been coiled and put in a drawer."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "기술자가 휴대전화 몇 대를 시험하고 있다.",
+        "휴대전화 여러 대가 받침대에 나란히 세워져 있다.",
+        "모든 휴대전화가 선반 위에 납작하게 놓여 있다.",
+        "케이블이 감겨 서랍에 들어가 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "position"
+    ],
+    "explain": "(B) ‘set up on stands in a row’는 받침에 올려 줄지어 설치돼 있다는 뜻이다. 작업대 위 네 전화기가 화면을 세운 채 각각의 받침 위에 있다. (A)는 전화기를 시험하는 사람이 없다, (C)는 전화기가 납작하게 누워 있지 않다, (D)는 서랍에 정리된 케이블이 보이지 않는다."
+  },
+  {
+    "id": "m-p1-43-06",
+    "test": 43,
+    "difficulty": 1,
+    "photoType": "object",
+    "place": "home",
+    "image": "images/mock/m1-43-6-v2.webp",
+    "alt": "벽 선반 위에 렌즈와 스트랩이 달린 가상현실 헤드셋이 놓여 있다. 오른쪽에 컨트롤러 두 개가 있다.",
+    "choices": [
+      "A headset is being worn by someone in the room.",
+      "Some controllers are lying on the floor.",
+      "A virtual reality headset is resting on a shelf.",
+      "A television has been placed under the shelf."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "방 안의 누군가가 헤드셋을 쓰고 있다.",
+        "컨트롤러 몇 개가 바닥에 놓여 있다.",
+        "가상 현실 헤드셋이 선반 위에 놓여 있다.",
+        "텔레비전이 선반 아래에 놓여 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "absent"
+    ],
+    "explain": "(C) ‘a virtual reality headset’는 가상현실 헤드셋이다. 두 렌즈와 머리띠가 보이는 장비가 벽 선반에 놓여 있다. (A)는 장비를 쓰는 사람이 없다, (B)는 컨트롤러는 바닥이 아니라 선반 위에 있다, (D)는 선반 아래에 텔레비전이 없다."
+  }
+]
