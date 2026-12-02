@@ -216,24 +216,24 @@
         "difficulty": 2,
         "q": "Did the auditor finish reviewing our expense records?",
         "choices": [
-          "We replaced the keyboards last week.",
+          "The records go back five years.",
           "Not yet—she's still waiting on the bank statements.",
-          "The new cups arrived this morning."
+          "The auditor's office is on the fourth floor."
         ],
         "answer": 1,
         "ko": {
           "q": "회계 감사관이 우리 비용 기록 검토를 끝냈나요?",
           "choices": [
-            "키보드는 지난주에 교체했어요.",
+            "기록이 5년치나 돼요.",
             "아직이요. 은행 거래 내역서를 기다리는 중이에요.",
-            "새 컵은 오늘 아침에 도착했어요."
+            "감사관 사무실은 4층에 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "wh-mismatch"
         ],
-        "explain": "“She's still waiting on the bank statements”라서 감사인이 아직 검토를 끝내지 못한 (B)가 맞다. (A)는 키보드를 교체한 시점을 말하고, (C)는 새 컵이 도착한 시점을 말한다. wait on은 필요한 자료가 오기를 기다리는 것이다.",
+        "explain": "“She's still waiting on the bank statements”라서 감사인이 아직 검토를 끝내지 못한 (B)가 맞다. (A) 5년은 기록의 기간이고, (C) 4층은 감사인 사무실 위치다. wait on은 필요한 자료가 오기를 기다리는 것이다.",
         "test": 36,
         "id": "m-p2-36-02",
         "choiceOrder": [
@@ -248,7 +248,7 @@
         "q": "Who's handling the title search for the Larkspur property?",
         "choices": [
           "It usually takes about two weeks.",
-          "A new shelf was delivered to the mailroom.",
+          "We closed on it last month.",
           "A firm called Merton Title."
         ],
         "answer": 2,
@@ -256,7 +256,7 @@
           "q": "라크스퍼 부동산의 소유권 조사는 누가 맡고 있나요?",
           "choices": [
             "보통 2주쯤 걸려요.",
-            "우편실에 새 선반이 도착했어요.",
+            "우리는 지난달에 계약을 마쳤어요.",
             "Merton Title이라는 회사요."
           ]
         },
@@ -264,7 +264,7 @@
           "wh-mismatch",
           "related-word"
         ],
-        "explain": "“A firm called Merton Title”이라며 담당 회사를 지목해 (C)다. (A) 약 2주는 조사 기간이고, (B)는 우편실에 새 선반이 들어왔다는 말이다. title search는 부동산의 권리 관계를 조사하는 일이다.",
+        "explain": "“A firm called Merton Title”이라며 담당 회사를 지목해 (C)다. (A) 약 2주는 조사 기간이고, (B) 지난달은 거래를 마무리한 때다. title search는 부동산의 권리 관계를 조사하는 일이다.",
         "test": 36,
         "id": "m-p2-36-03",
         "choiceOrder": [
@@ -423,7 +423,7 @@
         "difficulty": 2,
         "q": "Should we pay the premium monthly or annually?",
         "choices": [
-          "There's paper in the printer.",
+          "The annual figure is on page two.",
           "The insurer is based in Morven.",
           "Monthly works better for our cash flow."
         ],
@@ -431,7 +431,7 @@
         "ko": {
           "q": "보험료를 매달 낼까요, 아니면 1년치를 한꺼번에 낼까요?",
           "choices": [
-            "프린터에 종이가 들어 있어요.",
+            "연간 금액은 2쪽에 있어요.",
             "보험사는 모르번에 있어요.",
             "매달 내는 게 우리 현금 흐름에 더 나아요."
           ]
@@ -440,7 +440,7 @@
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "“Monthly works better for our cash flow”에서 현금 흐름을 이유로 월납을 고르므로 (C)다. (A)는 프린터에 종이가 있다는 말이고, (B) 보험사가 있는 도시는 결제 주기와 무관하다. cash flow는 돈이 들어오고 나가는 흐름이다.",
+        "explain": "“Monthly works better for our cash flow”에서 현금 흐름을 이유로 월납을 고르므로 (C)다. (A) 연납액이 적힌 곳만 알려 주고, (B) 보험사가 있는 도시는 결제 주기와 무관하다. cash flow는 돈이 들어오고 나가는 흐름이다.",
         "test": 36,
         "id": "m-p2-36-09"
       },
@@ -720,7 +720,7 @@
         "choices": [
           "Travel and lodging, but not meals.",
           "The consultant was very helpful.",
-          "The window in the corridor was repaired."
+          "About six weeks, I believe."
         ],
         "answer": 0,
         "ko": {
@@ -728,14 +728,14 @@
           "choices": [
             "교통비와 숙박비는 되고 식사는 안 돼요.",
             "그 컨설턴트는 아주 도움이 됐어요.",
-            "복도 창문은 수리했어요."
+            "6주 정도 걸릴 거예요."
           ]
         },
         "trap": [
           "repeat-word",
           "wh-mismatch"
         ],
-        "explain": "“Travel and lodging, but not meals”에서 출장과 숙박은 포함되고 식사는 빠져 (A)다. (B) 자문가가 유능했다는 평은 수수료 항목이 아니고, (C)는 복도 창문을 수리했다는 말이다. lodging은 출장 중 머물 숙소 또는 그 비용이다.",
+        "explain": "“Travel and lodging, but not meals”에서 출장과 숙박은 포함되고 식사는 빠져 (A)다. (B) 자문가가 유능했다는 평은 수수료 항목이 아니고, (C) 약 6주는 기간이다. lodging은 출장 중 머물 숙소 또는 그 비용이다.",
         "test": 36,
         "id": "m-p2-36-19",
         "choiceOrder": [
@@ -781,7 +781,7 @@
         "q": "Could you look over the lease before I sign it?",
         "choices": [
           "I signed mine last year.",
-          "There are three meeting rooms on this floor.",
+          "It's a standard two-year term.",
           "Send it over—I'll check the clauses."
         ],
         "answer": 2,
@@ -789,7 +789,7 @@
           "q": "제가 서명하기 전에 계약서를 한번 봐 주시겠어요?",
           "choices": [
             "저는 작년에 제 계약서에 서명했어요.",
-            "이 층에는 회의실이 세 개 있어요.",
+            "표준 2년 조건이에요.",
             "보내 주세요. 조항을 확인해 볼게요."
           ]
         },
@@ -797,7 +797,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“Send it over—I'll check the clauses”라며 임대차 계약의 조항을 검토하겠다고 해 (C)다. (A) 자기 계약에 서명한 경험은 이번 검토를 대신하지 못하고, (B)는 해당 층의 회의실 수를 말한다. look over는 문서를 살펴보는 것이다.",
+        "explain": "“Send it over—I'll check the clauses”라며 임대차 계약의 조항을 검토하겠다고 해 (C)다. (A) 자기 계약에 서명한 경험은 이번 검토를 대신하지 못하고, (B) 2년 약정이라는 사실만으로는 모든 조항을 확인할 수 없다. look over는 문서를 살펴보는 것이다.",
         "test": 36,
         "id": "m-p2-36-21"
       },
@@ -837,7 +837,7 @@
         "difficulty": 3,
         "q": "The client's wire transfer arrived two days late.",
         "choices": [
-          "The chairs in the break room are new.",
+          "Their account balance is still positive.",
           "I'll ask them to cover the interest charge.",
           "The wire is made of copper."
         ],
@@ -845,7 +845,7 @@
         "ko": {
           "q": "고객의 전신 송금이 이틀 늦게 도착했어요.",
           "choices": [
-            "휴게실 의자는 새것이에요.",
+            "고객 계좌 잔액은 아직 플러스예요.",
             "이자 비용을 부담해 달라고 요청할게요.",
             "그 전선은 구리로 만들어졌어요."
           ]
@@ -854,7 +854,7 @@
           "similar-sound",
           "related-word"
         ],
-        "explain": "“I'll ask them to cover the interest charge”에서 송금 지연으로 생긴 이자를 고객에게 부담시키려 해 (B)다. (A)는 휴게실 의자가 새것이라고 말하고, (C) 구리선은 은행 송금에서 wire의 뜻이 아니다. wire transfer는 은행 계좌 간 전신 송금이다.",
+        "explain": "“I'll ask them to cover the interest charge”에서 송금 지연으로 생긴 이자를 고객에게 부담시키려 해 (B)다. (A) 잔액이 양수라는 말은 지연에 대응하지 않고, (C) 구리선은 은행 송금에서 wire의 뜻이 아니다. wire transfer는 은행 계좌 간 전신 송금이다.",
         "test": 36,
         "id": "m-p2-36-23",
         "choiceOrder": [
