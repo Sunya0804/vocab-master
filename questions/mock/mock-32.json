@@ -409,7 +409,7 @@
         "choices": [
           "I ordered it online.",
           "Let's put up a sign pointing to the elevators.",
-          "The second floor has blue walls."
+          "The second floor opens at ten."
         ],
         "answer": 1,
         "ko": {
@@ -417,14 +417,14 @@
           "choices": [
             "온라인으로 주문했어요.",
             "엘리베이터로 안내하는 표지판을 붙여요.",
-            "2층 벽은 파란색이에요."
+            "2층은 10시에 열어요."
           ]
         },
         "trap": [
           "similar-sound",
           "repeat-word"
         ],
-        "explain": "(B) 에스컬레이터가 “out of order again”이라고 했으므로 엘리베이터를 가리키는 표지판을 설치하자는 제안이 문제에 대응합니다. (A)는 order를 주문한다는 뜻으로 썼고, (C)는 2층 벽의 색을 말해 고장에 대한 대응과 관계가 없습니다.",
+        "explain": "(B) 에스컬레이터가 “out of order again”이라고 했으므로 엘리베이터를 가리키는 표지판을 설치하자는 제안이 문제에 대응합니다. (A)는 order를 주문한다는 뜻으로 썼고, (C)는 2층이 열리는 시각을 말해 이동 경로를 안내하지 않습니다.",
         "test": 32,
         "id": "m-p2-32-08"
       },
@@ -697,24 +697,24 @@
         "difficulty": 2,
         "q": "The clearance items aren't eligible for gift wrapping, are they?",
         "choices": [
-          "I left my umbrella by the door.",
+          "I wrapped it myself.",
           "Right, but we can still bag them nicely.",
-          "The office is on the third floor."
+          "The clearance sale ended yesterday."
         ],
         "answer": 1,
         "ko": {
           "q": "재고 정리 할인 상품은 선물 포장이 안 되죠?",
           "choices": [
-            "우산을 문 옆에 두고 왔어요.",
+            "제가 직접 포장했어요.",
             "맞아요, 그래도 예쁘게 봉투에 담아 드릴 수 있어요.",
-            "사무실은 3층에 있어요."
+            "재고 정리 할인은 어제 끝났어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “aren't eligible for gift wrapping, are they?”는 재고 정리 상품의 포장 제외를 확인하는 말입니다. “Right”로 맞다고 하고 예쁘게 봉투에 담는 대안을 제안합니다. (A)는 우산을 둔 곳이고, (C)는 사무실 위치여서 선물 포장 가능 여부와 관계가 없습니다. be eligible for는 ‘~을 받을 수 있다’입니다.",
+        "explain": "(B) “aren't eligible for gift wrapping, are they?”는 재고 정리 상품의 포장 제외를 확인하는 말입니다. “Right”로 맞다고 하고 예쁘게 봉투에 담는 대안을 제안합니다. (A)는 직접 포장한 경험이고, (C)는 정리 행사의 종료일에 답합니다. be eligible for는 ‘~을 받을 수 있다’입니다.",
         "test": 32,
         "id": "m-p2-32-18",
         "choiceOrder": [
@@ -729,7 +729,7 @@
         "q": "Where should I put the returned items that need inspection?",
         "choices": [
           "On the cart behind the counter.",
-          "We received six deliveries today.",
+          "The inspection checklist has three pages.",
           "Because the supplier asked."
         ],
         "answer": 0,
@@ -737,7 +737,7 @@
           "q": "점검이 필요한 반품은 어디에 두면 되나요?",
           "choices": [
             "계산대 뒤 카트에 두세요.",
-            "오늘 배송 물건을 여섯 건 받았어요.",
+            "점검표는 세 쪽이에요.",
             "공급업체가 요청해서요."
           ]
         },
@@ -745,7 +745,7 @@
           "repeat-word",
           "wh-mismatch"
         ],
-        "explain": "(A) “Where should I put”은 점검이 필요한 반품 물건을 둘 장소를 묻고, 계산대 뒤 카트를 지목한 답이 맞습니다. (B)는 오늘 받은 배송 건수를 알려 줄 뿐이고, (C)는 공급업체의 요청이라는 이유라서 둘 곳을 알려 주지 않습니다.",
+        "explain": "(A) “Where should I put”은 점검이 필요한 반품 물건을 둘 장소를 묻고, 계산대 뒤 카트를 지목한 답이 맞습니다. (B)는 점검표의 분량을 말하고, (C)는 공급업체의 요청이라는 이유라서 둘 곳을 알려 주지 않습니다.",
         "test": 32,
         "id": "m-p2-32-19",
         "choiceOrder": [
@@ -847,7 +847,7 @@
         "difficulty": 3,
         "q": "The sign outside still shows last year's opening hours.",
         "choices": [
-          "The stockroom key is in my bag.",
+          "The sign was expensive.",
           "We opened a new branch in June.",
           "I'll ask the print shop to make a new one."
         ],
@@ -855,7 +855,7 @@
         "ko": {
           "q": "밖에 있는 간판이 아직 작년 영업시간을 보여 주고 있어요.",
           "choices": [
-            "창고 열쇠는 제 가방에 있어요.",
+            "그 간판은 비쌌어요.",
             "6월에 새 지점을 열었어요.",
             "인쇄소에 새로 만들어 달라고 할게요."
           ]
@@ -864,7 +864,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "(C) 표지판에 “last year's opening hours”가 남아 있으므로 인쇄소에 새것을 주문하겠다는 답이 문제를 바로잡는 행동입니다. (A)는 창고 열쇠를 둔 곳을 알려 주며, (B)의 6월 신규 지점 개설은 현재 표지판과 다른 일입니다. opening hours는 ‘영업시간’입니다.",
+        "explain": "(C) 표지판에 “last year's opening hours”가 남아 있으므로 인쇄소에 새것을 주문하겠다는 답이 문제를 바로잡는 행동입니다. (A)의 제작비는 낡은 안내를 고치는 방법이 아니며, (B)의 6월 신규 지점 개설은 현재 표지판과 다른 일입니다. opening hours는 ‘영업시간’입니다.",
         "test": 32,
         "id": "m-p2-32-23"
       },
@@ -905,7 +905,7 @@
         "q": "Did the mall management approve our sidewalk sale permit?",
         "choices": [
           "They haven't gotten back to us yet.",
-          "The replacement ink cartridges arrived.",
+          "The sidewalk is being repaved.",
           "Last year's sale drew a large crowd."
         ],
         "answer": 0,
@@ -913,7 +913,7 @@
           "q": "쇼핑몰 측에서 노점 판매 허가를 승인했나요?",
           "choices": [
             "아직 회신이 없어요.",
-            "교체용 잉크 카트리지가 도착했어요.",
+            "보도가 다시 포장되고 있어요.",
             "지난해 할인 판매에는 손님이 많이 왔어요."
           ]
         },
@@ -921,7 +921,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "(A) “approve … permit?”은 쇼핑몰 관리실이 보도 판매를 허가했는지 묻습니다. “haven't gotten back to us yet”은 회신이 아직 없다는 뜻입니다. (B)의 잉크 카트리지 입고와 (C)의 지난해 행사 방문객 수는 허가 신청에 대한 답변이 아닙니다.",
+        "explain": "(A) “approve … permit?”은 쇼핑몰 관리실이 보도 판매를 허가했는지 묻습니다. “haven't gotten back to us yet”은 회신이 아직 없다는 뜻입니다. (B)의 보도 재포장과 (C)의 지난해 행사 방문객 수는 허가 신청에 대한 답변이 아닙니다.",
         "test": 32,
         "id": "m-p2-32-25",
         "choiceOrder": [
