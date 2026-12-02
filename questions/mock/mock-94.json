@@ -73,7 +73,7 @@
         "choices": [
           "One person is cutting the stems with scissors.",
           "Both people are seated at a flower stand.",
-          "Both people are standing behind the bucket.",
+          "Both people are carrying separate buckets.",
           "A metal bucket is between the two people."
         ],
         "answer": 3,
@@ -81,7 +81,7 @@
           "choices": [
             "한 사람이 가위로 꽃줄기를 자르고 있다.",
             "두 사람이 모두 꽃 매대에 앉아 있다.",
-            "두 사람이 모두 양동이 뒤쪽에 서 있다.",
+            "두 사람이 저마다 다른 양동이를 들고 나르고 있다.",
             "두 사람 사이에 금속 양동이가 있다."
           ]
         },
@@ -90,7 +90,7 @@
           "action",
           "position"
         ],
-        "explain": "(D) “A metal bucket is between the two people”가 근거다. 꽃줄기 아래의 금속 양동이가 두 사람 사이에 놓였다. (B)와 달리 둘 다 서 있고 (A)의 가위는 보이지 않는다. (C)와 달리 양동이를 사이에 두고 서로 마주 본다. metal bucket 금속 양동이.",
+        "explain": "(D) “A metal bucket is between the two people”가 근거다. 꽃줄기 아래의 금속 양동이가 두 사람 사이에 놓였다. (B)와 달리 둘 다 서 있고 (A)의 가위는 보이지 않는다. (C)와 달리 양동이는 하나뿐이고 두 사람은 그 양옆에 서 있다. metal bucket 금속 양동이.",
         "image": "images/mock/m1-94-3.webp"
       },
       {
@@ -1024,7 +1024,7 @@
               ],
               "q": "정원 견학은 어디에서 시작하는가?"
             },
-            "explain": "(B) “starts on a paved path by the side gate”가 출발 지점이다. (C)는 강변 견학의 위치, (D)의 집은 남자가 가는 길과 관련되며 (A)는 표를 바꿀 곳이다. paved 포장된."
+            "explain": "(B) “starts on a paved path by the side gate”가 출발 지점이다. (C)는 강변 견학의 위치, (D)의 안내자 집은 언급하지 않으며 (A)는 표를 바꿀 곳이다. paved 포장된."
           },
           {
             "type": "suggest",
@@ -1726,7 +1726,7 @@
           "모든 화살표를 더 굵게 할 수 있어요.",
           "방문객이 멈춰 설 곳에서 읽어 보세요.",
           "바닥에 시험본을 테이프로 붙이고 문 바로 안쪽에 서 볼게요.",
-          "바닥 담당자에게 옆 입구에서도 봐 달라고 하세요. 양쪽에서 다 읽을 수 있어야 해요.",
+          "현장 관리자에게 옆 입구에서도 봐 달라고 하세요. 양쪽에서 다 읽을 수 있어야 해요.",
           "화살표를 고치기 전에 그분의 의견을 기다릴게요. 인쇄가 시작되기까지 이틀 남았어요."
         ],
         "graphic": null,
@@ -1786,13 +1786,13 @@
             "ko": {
               "choices": [
                 "안내 책자의 글을 쓴 사람",
-                "현장 바닥 구역을 관리하는 사람",
+                "행사 현장을 관리하는 사람",
                 "인쇄소 소유자",
                 "처음 도착하는 방문객"
               ],
               "q": "남자는 누구에게 추가 의견을 물어야 하는가?"
             },
-            "explain": "(B) “Ask the floor manager to look from the side entrance”가 요청이다. (D)의 방문객은 서는 위치 기준이고 (A)의 책 저자나 (C)의 인쇄소 주인은 옆에서 확인을 부탁할 사람으로 지목되지 않는다. floor manager 현장 구역 관리자."
+            "explain": "(B) “Ask the floor manager to look from the side entrance”가 요청이다. (D)의 방문객은 서는 위치 기준이고 (A)의 책 저자나 (C)의 인쇄소 주인은 옆에서 확인을 부탁할 사람으로 지목되지 않는다. floor manager 현장 운영 관리자."
           }
         ]
       },
@@ -2366,7 +2366,7 @@
               ],
               "q": "자료를 보라. 여자는 어느 커버를 주문해야 하는가?"
             },
-            "explain": "(B)는 “twenty-eight centimeters high”인 책을 담고 한 손으로 늘려 여는 잠금부가 있다. (A)는 높이는 맞아도 단추이고 (C)는 상자가 낮다. (D)는 높이가 모자라고 단추형이다. stretch 당기면 늘어나다."
+            "explain": "(B)는 “twenty-eight centimeters high”인 책을 담고 한 손으로 늘려 여는 잠금부가 있다. (A)는 높이는 맞아도 단추이고 (C)는 커버 높이가 25cm로 부족하다. (D)는 높이가 모자라고 단추형이다. stretch 당기면 늘어나다."
           },
           {
             "type": "reason",
@@ -3725,7 +3725,7 @@
         ],
         "answer": 2,
         "ko": "위층 선반에는 거리 쪽 문의 더 긴 선반과 똑같은 수의 상자를 올려놓을 수 있다.",
-        "explain": "(C) 가산명사 복수 boxes는 as many boxes as로 수량이 같음을 표현한다. (D)의 much는 불가산명사와 쓰며 (B)는 than을 더 붙여 중복되고 (A)의 최상급은 뒤의 as에 이어지지 않는다. just as 꼭 같은."
+        "explain": "(C) 가산명사 복수 boxes는 as many boxes as로 수량이 같음을 표현한다. (D)의 much는 불가산명사와 쓰며 (B)를 넣으면 more boxes than 뒤에 문장의 as가 남아 비교 구조가 성립하지 않고 (A)의 최상급은 뒤의 as에 이어지지 않는다. just as 꼭 같은."
       },
       {
         "id": "m-p5-94-14",
@@ -3885,7 +3885,7 @@
         ],
         "answer": 1,
         "ko": "감독자는 소포를 밴에 싣기 전에 주소를 직접 확인했다.",
-        "explain": "(B) herself는 감독자 본인이 직접 했다는 점을 강조하는 용법이다. (D)는 소유, (A)는 주격, (C)는 명사 없이 소유 대상을 가리키므로 확인한 주체를 강조할 수 없다. by oneself 혼자서."
+        "explain": "(B) herself는 감독자 본인이 직접 했다는 점을 강조하는 용법이다. (D)는 소유, (A)는 주격, (C)는 명사 없이 소유 대상을 가리키므로 확인한 주체를 강조할 수 없다. herself (강조 용법) 본인이 직접."
       },
       {
         "id": "m-p5-94-24",
@@ -4570,7 +4570,7 @@
               ],
               "q": "카트를 가지고 온 방문객은 무엇을 해야 하는가?"
             },
-            "explain": "(A) “wait beside the tall post outside the hall”이어야 통로 확인 뒤 직원이 문을 열어 준다. (C)의 좁은 문은 일반 방문객용이고 (D)의 문 제거를 요청하지 않는다. (B)의 넓은 정문은 복원 중이다. porter 짐 옮기는 직원."
+            "explain": "(A) “wait beside the tall post outside the hall”이어야 통로 확인 뒤 직원이 문을 열어 준다. (C)의 승강기는 좁은 문 옆에 있을 뿐 카트가 들어갈 곳으로 안내되지 않고 (D)의 문 제거를 요청하지 않는다. (B)의 넓은 정문은 복원 중이다. porter 짐 옮기는 직원."
           },
           {
             "type": "detail",
@@ -4660,7 +4660,7 @@
               ],
               "q": "광고는 다른 사람을 교육하기 전에 무엇을 하라고 하는가?"
             },
-            "explain": "(C) “Ask the clerk for a copy of the quick guide”가 나중에 교육할 때의 조언이다. (B)의 다른 매대, (A)의 라벨 떼기, (D)의 날짜 추가 없이 설명을 참고할 수 있다. quick guide 간단 안내서."
+            "explain": "(C) “Ask the clerk for a copy of the quick guide”가 나중에 교육할 때의 조언이다. (B)처럼 다른 매대에서 저울을 켜거나 (A)처럼 케이스의 라벨을 뗄 필요는 없다. (D)의 둘째 날 대여도 안내서를 받는 조건이 아니다. quick guide 간단 안내서."
           }
         ]
       },
@@ -5478,7 +5478,7 @@
           },
           {
             "type": "detail",
-            "q": "Why does Mr. Irwin ask Ms. Grey not to move the bowls?",
+            "q": "Why does Mr. Irwin ask Ms. Grey not to move the bowls closer together?",
             "choices": [
               "The cook needs room to move something.",
               "The photographer has finished with the table.",
@@ -5493,7 +5493,7 @@
                 "첫 시연이 취소됐다.",
                 "그릇은 사진가 소유다."
               ],
-              "q": "어윈 씨는 왜 그레이 씨에게 그릇을 옮기지 말라고 하는가?"
+              "q": "어윈 씨는 왜 그레이 씨에게 그릇을 서로 더 가깝게 옮기지 말라고 하는가?"
             },
             "explain": "(A) “needs that space to turn the large tray”라 조리 공간을 남겨야 한다. (D)는 소유 이유가 아니고 (B)의 촬영과 (C)의 시연은 아직 예정된 일이다. turn 돌리다."
           },
@@ -5593,7 +5593,7 @@
               ],
               "q": "큰 배터리는 어디에 두어야 하는가?"
             },
-            "explain": "(D) “leave any large battery outside the booth in the marked cabinet”라는 지시다. (C)의 매트와 싱크대는 활동 유형이고 (A)의 폴더에는 예약서를 넣는다. (B)의 데스크는 인쇄 안내를 찾을 곳이다. marked 표시된."
+            "explain": "(D) “leave any large battery outside the booth in the marked cabinet”라는 지시다. (C)의 매트 위는 배터리 보관 장소로 지정되지 않았고 (A)의 폴더에는 예약서를 넣는다. (B)의 데스크는 인쇄 안내를 찾을 곳이다. marked 표시된."
           },
           {
             "type": "detail",
@@ -6546,7 +6546,7 @@
               ],
               "q": "사진을 제출하면 어느 판을 보증에 따라 일반 수거할 수 있는가?"
             },
-            "explain": "(D) 웹페이지는 “Boards made from a single sheet”를 일반 수거하며 이메일상 농산물 통로와 제과 코너 판은 “six months ago”에 샀고 재도색하지 않았다. 표의 G71만 그중 한 판이다. (A)는 경첩식, (B)는 재도색, (C)는 2년을 넘겼다. guarantee 보증.",
+            "explain": "(D) 웹페이지는 “Boards made from a single sheet”를 일반 수거하며 이메일상 농산물 통로와 제과 코너 판은 “six months ago”에 샀고 재도색하지 않았다. 두 판 중 표에서 한 판 구조인 것은 G71뿐이다. (A)는 경첩식, (B)는 재도색, (C)는 2년을 넘겼다. guarantee 보증.",
             "crossRef": true
           },
           {
