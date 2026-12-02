@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "warehouse",
+    "alt": "식품 포장 작업장에서 여자가 봉투의 윗부분을 탁상형 밀봉기 사이에 대고 한 손으로 기계의 긴 덮개를 잡고 있다.",
+    "choices": [
+      "She's scooping grain from a bowl into a pouch.",
+      "She's positioning a pouch in a sealing machine.",
+      "She's lifting a tray onto the upper shelf.",
+      "She's pouring the contents out of a bag."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "여자가 그릇에서 곡물을 퍼 봉투에 담고 있다.",
+        "여자가 밀봉기에 봉투의 위치를 맞추고 있다.",
+        "여자가 쟁반을 위쪽 선반으로 들어 올리고 있다.",
+        "여자가 봉투의 내용물을 쏟아 내고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "action"
+    ],
+    "explain": "여자는 봉투 윗부분을 밀봉기 사이에 놓고 다른 손으로 긴 덮개를 잡고 있다. 작은 삽과 쟁반은 작업대에 놓여 있어 퍼 담거나 들어 옮기는 동작은 없다.",
+    "id": "m-p1-10-01",
+    "test": 10,
+    "image": "images/mock/m1-10-1.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "lab",
+    "alt": "전자 작업대에서 보안경을 쓴 남자가 거치대에 고정된 회로 기판에 인두 끝과 가느다란 납선을 대고 있다.",
+    "choices": [
+      "He's working on a circuit board held in a stand.",
+      "He's trimming a wire with the pliers.",
+      "He's placing a finished board in a storage bin.",
+      "He's removing his safety glasses with both hands."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "남자가 거치대에 고정된 회로 기판을 납땜하고 있다.",
+        "남자가 펜치로 선을 잘라 다듬고 있다.",
+        "남자가 완성된 기판을 보관통에 넣고 있다.",
+        "남자가 양손으로 보안경을 벗고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "action"
+    ],
+    "explain": "(A) ‘a circuit board held in a stand’는 거치대에 고정된 회로 기판이다. 남자는 인두와 납선을 기판에 대고 있고, (B)의 펜치는 작업대 위에 있으며, (C)와 달리 기판은 보관통에 들어가지 않았고, (D)의 보안경은 쓰고 있다.",
+    "id": "m-p1-10-02",
+    "test": 10,
+    "image": "images/mock/m1-10-2.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "group",
+    "place": "office",
+    "alt": "실내 행사 공간에서 두 남자가 리본의 양 끝을 잡고 가운데 여자는 리본에 벌린 가위를 대고 있다.",
+    "choices": [
+      "The woman is tying the ribbon around a plant.",
+      "One man is cutting a strip of fabric.",
+      "The three people are opening the double doors.",
+      "Two men are holding opposite ends of a ribbon."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "여자가 식물 주위에 리본을 묶고 있다.",
+        "남자 한 명이 천 조각을 자르고 있다.",
+        "세 사람이 양쪽 문을 열고 있다.",
+        "두 남자가 리본의 양 끝을 잡고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "action"
+    ],
+    "explain": "양쪽 남자들이 각각 리본 한쪽 끝을 잡고 있다. 가위를 든 사람은 여자이며 뒤쪽 문은 닫혀 있다.",
+    "id": "m-p1-10-03",
+    "test": 10,
+    "image": "images/mock/m1-10-3.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "restaurant",
+    "alt": "조리 작업장에서 남자는 수동 분쇄기의 손잡이를 잡고 여자는 배출구 아래에서 금속 그릇을 받치고 있다.",
+    "choices": [
+      "The man is scooping food from the bowl.",
+      "The woman is turning the grinder's handle.",
+      "The woman is supporting a bowl beneath an outlet.",
+      "The man is fastening the ties of his apron."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "남자가 그릇에서 음식을 퍼내고 있다.",
+        "여자가 분쇄기의 손잡이를 돌리고 있다.",
+        "여자가 배출구 아래에서 그릇을 받치고 있다.",
+        "남자가 앞치마의 끈을 매고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "action",
+      "wearing"
+    ],
+    "explain": "여자는 분쇄기 배출구에서 나오는 음식 아래에 금속 그릇을 받치고 있다. 손잡이를 잡은 사람은 남자이며 앞치마는 이미 착용했다.",
+    "id": "m-p1-10-04",
+    "test": 10,
+    "image": "images/mock/m1-10-4.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "transport",
+    "alt": "공항 보관함 구역에서 위아래 보관함 두 칸의 문이 열려 빈 내부가 보이고 앞에는 여행 가방과 벤치가 있다.",
+    "choices": [
+      "Two storage compartments have been left open.",
+      "A suitcase is being placed inside a locker.",
+      "The bench is positioned above the lower compartments.",
+      "Luggage has been stacked inside the open lockers."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "보관 공간 두 칸이 열린 상태로 남아 있다.",
+        "여행 가방이 보관함 안에 넣어지고 있다.",
+        "벤치가 아래쪽 보관 공간들 위에 놓여 있다.",
+        "짐이 열린 보관함들 안에 쌓여 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "position",
+      "position"
+    ],
+    "explain": "위아래 두 칸의 문이 열려 있고 내부는 비어 있다. 여행 가방은 보관함 밖 바닥에 세워져 있으며 넣는 사람은 없다.",
+    "id": "m-p1-10-05",
+    "test": 10,
+    "image": "images/mock/m1-10-5.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "warehouse",
+    "alt": "창고 천장 아래로 금속 지지대에 매달린 원통형 환기 덕트가 뻗어 있고 아래에는 닫힌 셔터와 작은 나무 상자가 있다.",
+    "choices": [
+      "Sections of ductwork have been stacked on the floor.",
+      "Metal ducts are suspended from overhead supports.",
+      "A shutter is being raised beneath the pipes.",
+      "A wooden crate blocks the center of the doorway."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "환기 덕트 부분들이 바닥에 쌓여 있다.",
+        "금속 덕트들이 위쪽 지지대에 매달려 있다.",
+        "배관 아래의 셔터가 올려지고 있다.",
+        "나무 상자가 출입구 중앙을 막고 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "being",
+      "position"
+    ],
+    "explain": "원통형 금속 덕트가 천장의 지지대에 매달려 있어 suspended가 맞다. 셔터는 닫혀 있고 작은 상자는 출입구 중앙이 아닌 옆 벽에 놓여 있다.",
+    "id": "m-p1-10-06",
+    "test": 10,
+    "image": "images/mock/m1-10-6.webp"
+  }
+]
