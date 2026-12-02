@@ -11,7 +11,9 @@ let passed = 0;
 const test = (name, fn) => { fn(); passed++; console.log('ok', name); };
 const COUNTS = {1:6, 2:25, 3:13, 4:10, 5:30, 6:4, 7:15};
 
-const files = Array.from({length:Core.mockTestCount}, (_, i) => [i + 1, `questions/mock/mock-${i + 1}.json`]);
+// MOCK_RANGE=66-75 checks only those drafts (before Core.mockTestCount is raised).
+const [lo, hi] = (process.env.MOCK_RANGE || `1-${Core.mockTestCount}`).split('-').map(Number);
+const files = Array.from({length:hi - lo + 1}, (_, i) => [lo + i, `questions/mock/mock-${lo + i}.json`]);
 files.push([1, 'test/fixtures/mock-1.json']);
 
 const publishedPhotos = new Set();
