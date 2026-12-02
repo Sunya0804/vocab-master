@@ -7,6 +7,7 @@
 | 25회 | 200 | 8 | 21 | 1 |
 | 26회 | 200 | 15 | 19 | 3 |
 | 27회 | 200 | 13 | 17 | 3 |
+| 28회 | 200 | 14 | 19 | 5 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -186,3 +187,41 @@
 | m-p7-27-12 4번 | critical | 15근무일은 권장 처리 기간이고 10근무일 미만은 개강 전 처리를 보장하지 않는 기준이다. 무엇을 기준으로 한 ‘가장 늦은 날짜’인지 문항에 없다. | `Using the publisher's recommended 15-working-day processing period, what is the latest date to submit the form? Count Monday through Friday and assume no public holidays.`로 고치고 학기 시작일을 `Monday, September 22`로 적는다. |
 | m-p7-27-14 3번 | high | 기존 견적은 직장 응급처치와 재교육 두 과정을 포함하지만 자체 가격표의 과정당 예약비를 한 번만 부과한다. | 기존 견적의 예약비를 `Booking fee (two courses) / 2 / $120 / $240`으로, 총액을 `$1,530`으로 바꾸고 수정 견적 해설의 비교 금액도 맞춘다. |
 | m-p7-27-14 5번 | high | `figures`는 편지 첫째 본문 문단에 있는데 질문이 둘째 문단을 지목한다. | `paragraph 1` / `첫째 문단`으로 고친다. |
+| 28회 Part 1 | medium | 1~6번의 단색 3D 모형에서 동작과 유리·고무·비닐 등의 재질 단서가 희미하다. | 실제 사진으로 교체하고 정답과 세 오답의 관찰 근거를 다시 맞춘다. |
+| m-p1-28-01 | high | alt·해설에는 종이컵과 커피 기계가 등장하지만 사진에는 손잡이 달린 컵과 뚜껑 같은 원형 물체가 보인다. | B를 `Several cups are lined up on the table.` / `컵 여러 개가 탁자 위에 줄지어 있다.`로, alt·해설을 `한 사람이 컵들이 놓인 탁자 뒤에 서 있다.`로 고친다. |
+| m-p1-28-02 | critical | 정지 화면에서 전구의 탈착이나 전원 조작 여부를 확인할 수 없다. alt의 소파·새 전구 상자도 보이지 않는다. | C를 `A man is standing behind a table lamp.` / `남자가 탁상 조명 뒤에 서 있다.`로 바꾸고 A는 `The lamp is lying on the floor.` / `조명이 바닥에 눕혀져 있다.`로 바꾼다. |
+| m-p1-28-03 | high | 뚜껑이 열린 쓰레기통과 손잡이 달린 물체는 보이나 봉투를 넣는지 꺼내는지는 알 수 없다. alt의 벤치와 바닥 컵도 없다. | D를 `A woman is standing beside an open bin.` / `여자가 뚜껑 열린 쓰레기통 옆에 서 있다.`로, B를 `Both bin lids are closed.` / `쓰레기통 두 개의 뚜껑이 닫혀 있다.`로 고친다. |
+| m-p1-28-04 | critical | 가느다란 줄은 보이지만 유리관과 고무관의 연결 동작, 보호안경, 스탠드 집게는 확인할 수 없다. | A를 `Two people are standing behind a counter.` / `두 사람이 카운터 뒤에 서 있다.`로, D를 `The counter is empty.` / `카운터 위가 비어 있다.`로 바꾸고 alt에 상판의 장치와 가느다란 줄을 적는다. |
+| m-p1-28-05 | critical | 사진에는 낮은 바퀴 달린 받침 두 대 위에 물건이 쌓여 있어 D가 참으로 읽힌다. 정답 B의 비닐과 해설의 세 팔레트·빈 손수레는 보이지 않는다. | B를 `Two stacks of boxes are on wheeled platforms.` / `상자 두 더미가 바퀴 달린 받침 위에 놓여 있다.`로, D를 `Both wheeled platforms are empty.` / `바퀴 달린 받침 두 대가 모두 비어 있다.`로 바꾼다. |
+| m-p1-28-06 | critical | 막대에는 짧은 소매 상의가 걸려 있으며 정답 C의 긴 코트와 벽 고리는 보이지 않는다. 사진의 낮은 받침도 비어 있다. | C를 `A garment is hanging from the horizontal rail.` / `옷 한 벌이 가로 막대에 걸려 있다.`로, D를 `Several pairs of shoes are under the rail.` / `막대 아래에 신발 여러 켤레가 놓여 있다.`로 고친다. |
+| m-p2-28-06 | high | 두 독립절을 쉼표 하나로 연결했다. | `Ask the records office. They keep backups.`으로 고친다. |
+| m-p2-28-23 | medium | `The new textbooks arrived with the wrong edition`은 교재가 다른 판본을 지니고 도착했다는 어색한 구조다. | `We received the wrong edition of the new textbooks.` / `새 교재가 다른 판본으로 배송됐어요.`로 고친다. |
+| m-p3-28-03 3번 | critical | 남자는 처음에 스티커를, 이후 코팅 카드를 각각 제안한다. 무엇을 제안했는지 포괄적으로 물어 C도 성립한다. | 질문을 `What does the man suggest using instead of stickers?` / `남자는 스티커 대신 무엇을 쓰자고 하는가?`로 고친다. |
+| m-p3-28-06 3번 | high | `take her Thursday chemistry session`은 교환 맥락상 수업을 대신 맡는다는 뜻인데 대본 번역은 ‘대신 들어도’라고 한다. | 대본에서 `도움이 된다면 제가 그분의 목요일 화학 수업을 대신 맡을게요.`로 고친다. |
+| m-p3-28-07 3번 | high | `while you finish the booklets`을 ‘제가 문제지 마무리하는 동안’으로 옮겨 문제지와 답안지 담당을 섞었다. | `문제지를 마무리하시는 동안 저는 여분 답안지를 세어 둘게요.`로 고친다. |
+| m-p3-28-09 3번 | high | 기존과 거의 같은 새 정류장 탑승 시간은 오전 7시보다 이르다. 도서관은 7시에 열어 어둠 속 대기 문제를 해결하지 못한다. | `The library opens its lobby at five thirty, so the children can wait inside for the first bus.` / `도서관 로비가 5시 30분에 열려 아이들이 첫 버스를 실내에서 기다릴 수 있어요.`로 고친다. |
+| m-p3-28-10 3번 | high | 변환에 1시간이 걸리지만 20분밖에 없다고 한 뒤 두 버전을 9시까지 준비한다고 한다. | `Converting the whole file takes an hour, but I can convert three sample slides in ten minutes.` / `파일 전체 변환에는 한 시간이 걸리지만 예시 세 장은 10분 안에 변환할 수 있어요.`를 넣고 B를 `Prepare two sample versions` / `비교용 버전 두 가지를 준비한다`로 고친다. |
+| m-p3-28-11 2번 | critical | 대본은 같은 층에서 네 명 이상 앉을 수 있는 방 두 개를 요구한다. 3층엔 3석인 3번과 6석인 4번뿐으로 조건을 충족하는 방 두 개가 없다. | `Only the exam room needs four seats. The room next door can be used for the examiners' notes.`를 대본에 넣고 `Which room will they reserve for the examination itself?` / `시험 자체는 어느 방에서 치르는가?`로 묻는다. |
+| m-p3-28-12 1번 | high | 대본에서 두꺼운 표지의 스프링 제본을 수요일 오후까지 끝낸다고 하는데 표의 해당 D안은 목요일 준비다. | 마지막 발화를 `I can finish by Thursday morning.` / `목요일 오전까지 마칠 수 있어요.`로 고친다. |
+| m-p3-28-13 3번 | high | 11월 8일 평가는 상담일인 11월 15일 기술 수업과 겹치지 않는다. 해설에서 10월 평가 수업을 반드시 들어야 한다고 단정할 근거가 없다. | 남자에게 `I also have a staff meeting on November 8, so I can't take the November assessment session.` / `11월 8일에도 교직원 회의가 있어 11월 평가 워크숍에는 못 가요.`라는 말을 추가한다. |
+| m-p4-28-01 1번 | medium | 한 사람이 시험 결과를 말하는데 질문은 복수 화자를 가리킨다. | `What is the speaker discussing?` / `화자는 무엇을 이야기하는가?`로 고친다. |
+| m-p4-28-02 3번 | critical | 무거운 것을 위에 쌓지 말라는 D 외에 60상자가 없을 경우 40상자만 보내 달라는 C도 배송에 관한 요청이다. | `What does the speaker ask the driver to do with the cartons?` / `화자는 기사에게 상자를 어떻게 다뤄 달라고 하는가?`로 좁힌다. |
+| m-p4-28-06 1번 | medium | 단독 발표인데 질문이 `the speakers`를 가리킨다. | `What is the speaker discussing?` / `화자는 무엇을 이야기하는가?`로 고친다. |
+| m-p4-28-07 3번 | high | 마지막 권고는 직원이 기기 사용법을 배울 시간이 있는지 확인하라는 것이다. A는 수업 계획 시간 확인으로 바꿔 놓았다. | A를 `Check whether staff have time to learn to use the devices.` / `직원들이 기기 사용법을 배울 시간이 있는지 확인한다.`로 고친다. |
+| m-p5-28-02 | critical | `administration staff`도 명사가 명사를 수식해 행정 직원을 뜻한다. A와 B 모두 성립한다. | A `administration`을 `administered`로 바꾸고 두 용어가 모두 수식어가 될 수 있다는 일반화는 피한다. |
+| m-p5-28-04 | critical | 학회 프로그램처럼 예정된 일정은 `The research team presents … at next month's conference`라고도 쓸 수 있다. | D `presents`를 `presenting`으로 바꾸고, 해설은 다음 달 발표 예정에 맞는 완전한 동사구라고 설명한다. |
+| m-p5-28-06 | high | `board-certified`를 약사의 분야별 자격이 아니라 의사의 ‘전문의 자격’으로 옮겼다. | `그 처방전을 작성한 약사는 소아 진료 분야 전문 자격을 갖추고 있다.`로 고친다. |
+| m-p6-28-01 1번 | high | 등록 목표는 120명인데 정답은 남은 36명의 선별 검사만 요구한다. 선별을 한다고 전원이 적격 판정을 받아 등록되는 것은 아니다. | C를 `enrolled` / `등록되어야`로 바꾸고 해설에는 120명 중 84명이 등록되어 36명을 더 등록해야 한다고 쓴다. |
+| m-p6-28-02 1번 | critical | 사물함에 두어야 한다는 `belong`과 열람 중 계속 사물함에 있어야 한다는 `remain` 모두 안내문 맥락에서 자연스럽다. | C `remain`을 `occur`로 교체한다. |
+| m-p6-28-04 4번 | high | `Each course has 14 participants`는 실제 수강 인원인데 한국어는 각 과정 정원이 14명이라고 옮겼다. | `각 과정에 현재 14명이 등록했고, 교육실은 16명까지만 수용할 수 있습니다.`로 고친다. |
+| m-p7-28-03 2번 | critical | 메일은 방문 전까지 자료를 달라고만 한다. 질문의 5월 9일 마감은 본문에 없다. | `What must the site send before the monitoring visit?` / `시험기관은 모니터링 방문 전에 무엇을 보내야 하는가?`로 고친다. |
+| m-p7-28-06 2번 | high | `A response letter for each comment`는 의견마다 별도 답변서를 뜻할 수 있다. 지문은 의견 전부를 한 통에 정리하라고 한다. | A를 `One response letter addressing all the reviewers' comments.` / `심사 의견을 모두 다룬 답변서 한 통.`으로 고친다. |
+| m-p7-28-10 1번 | high | 첫 문단은 모든 과정이 새 플랫폼에서 제공된다고 하지만 둘째 문단은 실시간 수업이 새 시스템으로 옮겨지지 않는다고 한다. | 첫 문장을 `From 1 September, course materials and learner records will move to the new learning platform.` / `9월 1일부터 수업 자료와 학습자 기록을 새 플랫폼으로 옮깁니다.`로 고친다. |
+| m-p7-28-11 4번 | critical | 2월 12일에서 21일 후는 평년에는 3월 5일, 윤년에는 3월 4일이다. 지문에 연도가 없고 두 날짜가 A와 B에 있다. | 표 제목을 `Manuscript tracking — as of February 19, 2025` / `원고 진행 현황 — 2025년 2월 19일 기준`으로 고친다. |
+| m-p7-28-12 1번 | high | 발신자와 서명은 셀마 야로인데 답장의 인사말과 1·5번 질문은 스탠호프를 부른다. | 답장의 `Dear Ms. Stanhope`를 `Dear Ms. Yarrow`로, 두 질문과 관련 한국어 해설의 성도 `Yarrow` / `야로`로 통일한다. |
+| m-p7-28-12 2번 | high | 1 g/L와 1 kg/m³는 값이 같은 단위다. 표기 불일치는 있지만 지문과 해설의 ‘두 단위는 동등하지 않다’는 진술은 틀렸다. | `Although 1 g/L equals 1 kg/m³, the figure should use the same unit notation as the text.` / `1g/L와 1kg/m³는 같은 값이지만 그림과 본문의 단위 표기를 통일해야 합니다.`로 고친다. |
+| m-p7-28-12 3번 | critical | 공동 저자가 3월 16일 복귀하고 그림 마감이 3월 20일이므로 4월 재쇄가 가능할 수 있다. ‘최소 일주일’은 본문에서 수치를 재구성하는 경우다. | `Dr. Fenwick cannot send me the original data before March 24.` / `펜윅 박사는 3월 24일 전에는 원본 데이터를 보내 줄 수 없습니다.`를 답장에 넣는다. |
+| m-p7-28-13 2번 | high | 보건기관의 `bank staff`를 ‘은행 직원’으로 오역했다. | 본문과 해설을 `파견 직원 및 등록된 대체 근무 인력`으로 고친다. |
+| m-p7-28-14 3번 | high | 11월 기탁에 할증이 붙지만 공지는 할증이 연간 보관료에 적용되는지 별도 수수료인지 설명하지 않는다. | `Deposits in other months incur a one-time surcharge of 10 percent of the first year's storage fee.` / `다른 달에 기탁하면 첫해 보관료의 10%를 한 번 추가 청구합니다.`로 명시한다. |
+| m-p7-28-14 5번 | critical | 정답 B는 일부를 4월까지 보류할 수 있는지 묻지만 보낸 사람은 전량을 한꺼번에 맡기고 4월까지 기다리지 않겠다고 한다. | 질문을 `What does Mr. Carmichael say about the deposit date?`로, B를 `He prefers to deposit all the samples in November rather than wait until April.` / `4월까지 기다리기보다 11월에 전량 기탁하고 싶어 한다.`로 바꾼다. |
+| m-p7-28-15 1번 | medium | `What information does … provide?`는 정보의 내용을 묻는데 보기 전부가 목적을 나타내는 `To …` 구조다. | `What is the purpose of the webpage?` / `웹페이지의 목적은 무엇인가?`로 고친다. |
