@@ -99,7 +99,7 @@
         "difficulty": 2,
         "photoType": "group",
         "place": "store",
-        "alt": "두 사람이 매장 창 안쪽에 서 있다. 여자는 유리에 투명한 흡착판을 대고 남자는 천을 손에 들고 있다.",
+        "alt": "두 사람이 매장 창 안쪽에 서 있다. 여자는 유리에 투명한 원형 물체를 대고 남자는 천을 손에 들고 있다.",
         "choices": [
           "Both people are wiping the glass with cloths.",
           "One person is pressing something against the glass.",
@@ -120,7 +120,7 @@
           "position",
           "action"
         ],
-        "explain": "(B) “pressing something against the glass”처럼 여자는 투명 흡착판을 유리에 누른다. (A)의 남자는 천만 들었고 (C)와 달리 둘 다 창을 본다. (D)의 화분을 들고 나가는 사람은 없다. press against ~에 대고 누르다.",
+        "explain": "(B) “pressing something against the glass”처럼 여자는 투명한 원형 물체를 유리에 대고 누른다. (A)의 남자는 천만 들었고 (C)와 달리 둘 다 창을 본다. (D)의 화분을 들고 나가는 사람은 없다. press against ~에 대고 누르다.",
         "image": "images/mock/m1-90-4.webp"
       },
       {
@@ -159,7 +159,7 @@
         "difficulty": 3,
         "photoType": "object",
         "place": "street",
-        "alt": "자갈길 양쪽에 나무 벤치가 하나씩 놓여 서로 마주 보고 있다. 뒤쪽에 가로등 하나가 보인다.",
+        "alt": "자갈길 양쪽에 나무 벤치가 하나씩 놓여 있다. 뒤쪽에 가로등 하나가 보인다.",
         "choices": [
           "Two lampposts stand between the benches.",
           "Benches have been placed on opposite sides of a path.",
@@ -170,7 +170,7 @@
         "ko": {
           "choices": [
             "가로등 두 개가 벤치 사이에 서 있다.",
-            "길 양쪽에 벤치가 서로 마주 보게 놓여 있다.",
+            "길 양쪽에 벤치가 하나씩 놓여 있다.",
             "두 벤치가 모두 울타리에 붙어 나란히 놓여 있다.",
             "길이 나무 벤치로 가로막혀 있다."
           ]
@@ -297,14 +297,14 @@
         "q": "Whose handwriting is on the package card?",
         "choices": [
           "That was written by Irene Grundt.",
-          "I wrote the date at the top of the form.",
+          "I wrote the date at the top of the inventory form.",
           "The card isn't inside the package."
         ],
         "answer": 0,
         "ko": {
           "choices": [
             "이레네 그룬트가 썼어요.",
-            "제가 양식 맨 위에 날짜를 썼어요.",
+            "제가 재고 양식 맨 위에 날짜를 썼어요.",
             "카드는 소포 안에 없어요."
           ],
           "q": "소포 카드에 적힌 글씨는 누구 것인가요?"
@@ -313,7 +313,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "(A) “That was written by Irene Grundt”가 포장 카드에 글을 쓴 사람을 특정한다. (B)는 다른 양식에 쓴 날짜이고 (C)는 카드의 위치로 필체가 누구 것인지 알려 주지 않는다. handwriting 필체."
+        "explain": "(A) “That was written by Irene Grundt”가 포장 카드에 글을 쓴 사람을 특정한다. (B)는 재고 양식에 쓴 날짜이고 (C)는 카드의 위치로 필체가 누구 것인지 알려 주지 않는다. handwriting 필체."
       },
       {
         "id": "m-p2-90-06",
@@ -1869,7 +1869,7 @@
             "choices": [
               "To oppose changing the way the tabletop moves",
               "To confirm another drawer will fit unchanged",
-              "To make room for the tabletop by shallowing the drawer",
+              "To suggest making the drawer shallower to leave room for the tabletop",
               "To recommend increasing the width of the staff doorway"
             ],
             "answer": 2,
@@ -3676,12 +3676,12 @@
         "choices": [
           "be",
           "being",
-          "is",
-          "was"
+          "to be",
+          "been"
         ],
         "answer": 0,
         "ko": "위원회는 상자를 열 때 맨 위에 조립 안내서 사본이 있도록 하라고 권한다.",
-        "explain": "(A) be는 권고 동사 recommends 뒤의 that절에서 쓰는 동사 원형이다. (B)의 분사, (C)의 현재형, (D)의 과거형은 첫 물품이 조립 안내서여야 한다는 권고의 가정법을 구성하지 않는다. assembly guide 조립 안내서."
+        "explain": "(A) be는 권고 동사 recommends 뒤의 that절에서 쓰는 동사 원형이다. (B)의 현재분사, (C)의 to부정사, (D)의 과거분사는 that절의 주어 뒤에서 홀로 절을 완성하지 못한다. assembly guide 조립 안내서."
       },
       {
         "id": "m-p5-90-10",
@@ -3867,13 +3867,13 @@
         "q": "Goldfern Outfitters ordered a ------- cover for the outdoor display so the goods could still be seen through it.",
         "choices": [
           "transparency",
-          "transparenting",
+          "to be transparent",
           "transparently",
           "transparent"
         ],
         "answer": 3,
         "ko": "골드펀 아웃피터스는 바깥 진열 상품을 덮은 채로도 볼 수 있도록 투명 덮개를 주문했다.",
-        "explain": "(D) transparent가 cover의 성질을 나타내며 안의 상품을 보이게 하는 투명 덮개라고 한다. (A)는 투명성이라는 명사, (B)는 형용사 자리에 맞지 않는 동사형, (C)는 부사다. see through 꿰뚫어 보다."
+        "explain": "(D) transparent가 cover의 성질을 나타내며 안의 상품을 보이게 하는 투명 덮개라고 한다. (A)는 투명성이라는 명사, (B)는 관사 뒤에서 cover를 바로 수식할 수 없는 to부정사, (C)는 부사다. see through ~을 통해 보다."
       },
       {
         "id": "m-p5-90-22",
@@ -3946,14 +3946,14 @@
         "difficulty": 3,
         "q": "After agreeing on the final layout yesterday, the designers ------- the guide to the printer before leaving the office.",
         "choices": [
-          "would have sent",
+          "were sent",
           "send",
           "sent",
           "have sent"
         ],
         "answer": 2,
         "ko": "디자이너들은 어제 최종 배치에 합의한 뒤 사무실을 나가기 전에 안내서를 인쇄사에 넘겼다.",
-        "explain": "(C) sent가 어제 최종 배치를 정한 뒤 사무실을 떠나기 전에 실제 인쇄사로 보낸 일을 나타낸다. (A)의 과거 반사실, (B)의 현재, (D)의 현재완료는 특정 과거의 완료된 사건을 이 자리에 맞게 표현하지 않는다. layout 배치."
+        "explain": "(C) sent가 어제 최종 배치를 정한 뒤 사무실을 떠나기 전에 실제 인쇄사로 보낸 일을 나타낸다. (A)는 디자이너가 보내지는 수동태여서 안내서를 인쇄사에 보냈다는 뜻이 되지 않는다. (B)의 현재와 (D)의 현재완료는 어제로 특정된 과거의 서술에 맞지 않는다. layout 배치."
       },
       {
         "id": "m-p5-90-27",
@@ -4016,7 +4016,7 @@
           "retain"
         ],
         "answer": 2,
-        "ko": "고객이 빠진 나사를 견본에 추가한 후 진열대를 다시 주문했으니 예전 주문을 취소하고 이 주문만 남겨 주세요.",
+        "ko": "견본에 빠졌던 나사가 보충된 뒤 고객이 진열대를 다시 주문했으니 예전 주문을 취소하고 이 주문만 남겨 주세요.",
         "explain": "(C) cancel로 기존 주문을 취소해야 다시 주문한 새 건만 남는다. (A)의 등록이나 (B)의 발송으로는 옛 건이 처리될 수 있고 (D)는 그 건을 그대로 유지한다는 뜻이다. reorder 다시 주문하다."
       }
     ],
@@ -5689,7 +5689,7 @@
               ],
               "q": "직원 중 더 긴 설명회가 필요한 두 사람은 누구인가?"
             },
-            "explain": "(D)의 할로는 여행용 케이스를 넣어 보고 그룬트는 촬영해 둘 다 오후 시간이 필요하다. (A)와 (B)의 힐슨은 보기만 하고 (B)와 (C)의 그레스트는 색상 질문만 하므로 오전으로 충분하다. attendee 참가자.",
+            "explain": "(D)의 할로는 오후에 “try putting items from their own store inside it”에 해당하고 그룬트는 “a filmed demonstration”이 필요하므로 두 사람 모두 오후에 참석한다. (A)와 (B)의 힐슨은 보기만 하고 (B)와 (C)의 그레스트는 색상 질문만 하므로 오전으로 충분하다. attendee 참가자.",
             "crossRef": true
           },
           {
@@ -6094,7 +6094,7 @@
               ],
               "q": "폭이 큰 쟁반 주문 중 일반에 공개되는 행사에 쓸 주문은 어느 것인가?"
             },
-            "explain": "(B) I19의 헤일은 폭이 넓은 쟁반을 금요일 공개 행사에 쓴다. (A)의 아이비도 공개 행사지만 좁은 쟁반이며 (C)도 좁고 재고 보충용이다. (D)는 폭이 넓어도 비공개 시식이다. public event 공개 행사.",
+            "explain": "(B) I19는 표에서 넓은 쟁반이며 헤일 지점은 “supplying a public event on Friday”라고 이메일에 명시되어 있다. (A)의 아이비도 공개 행사지만 좁은 쟁반이며 (C)도 좁고 재고 보충용이다. (D)는 폭이 넓어도 비공개 시식이다. public event 공개 행사.",
             "crossRef": true
           },
           {
@@ -6188,7 +6188,7 @@
               "Subject: Notes for the new help section"
             ],
             "body": [
-              "All four candidates refer to the same display rack. Two customers ask whether the side shelf can be removed: the writers behind H27 and H83. Another asks if the full rack will fit inside a car; that's G34. I51 asks about the width of the taller shelves. I would like to use the original wording for one answer about the side shelf. The sidebar will cover the two other issues: width and transport in a car.",
+              "All four candidates refer to the same display rack. Two customers ask whether the side shelf can be removed: the writers behind H27 and H83. Another asks if the full rack will fit inside a car; that's G34. I51 asks about the width of the taller shelves. I would like to quote one of the questions about the side shelf in our answer. The sidebar will cover the two other issues: width and transport in a car.",
               "The rack is currently out of stock, but the supplier has agreed to send us an exact date for the next shipment tomorrow. I will wait until then to tell the service desk what estimate to give customers. Meanwhile, you can send me the first draft of the shelf answer. I want to check that it mentions the small catch below the shelf."
             ]
           }
@@ -6253,7 +6253,7 @@
               "제목: 새 도움말 구역을 위한 메모"
             ],
             "body": [
-              "후보 네 건 모두 같은 진열대를 가리킵니다. H27과 H83을 쓴 고객 두 분이 측면 선반을 뗄 수 있는지 물었습니다. 다른 분의 G34는 진열대 전체가 자동차에 들어가는지 묻습니다. I51은 높이가 더 높은 선반의 폭을 묻습니다. 측면 선반에 관한 답변 하나에는 고객이 쓴 원래 질문을 쓰고 싶습니다. 보조 칸에서는 나머지 두 주제인 폭과 자동차 운반을 다룰 것입니다.",
+              "후보 네 건 모두 같은 진열대를 가리킵니다. H27과 H83을 쓴 고객 두 분이 측면 선반을 뗄 수 있는지 물었습니다. 다른 분의 G34는 진열대 전체가 자동차에 들어가는지 묻습니다. I51은 높이가 더 높은 선반의 폭을 묻습니다. 측면 선반에 관한 답변에는 두 질문 중 한 건의 원문을 인용하고 싶습니다. 보조 칸에서는 나머지 두 주제인 폭과 자동차 운반을 다룰 것입니다.",
               "현재 진열대의 재고가 없지만 공급업체가 정확한 다음 배송일을 내일 알려 주기로 했습니다. 그때까지 서비스 창구에 고객에게 안내할 예정일을 알려 주지는 않겠습니다. 그동안 선반에 관한 답변 초안을 보내 주세요. 선반 아래 작은 걸쇠를 언급하는지 확인하고 싶습니다."
             ]
           }
@@ -6342,7 +6342,7 @@
               ],
               "q": "보조 칸에 올리려면 어느 질문의 문구를 바꿔야 하는가?"
             },
-            "explain": "(B) I51은 보조란의 너비 문의이고 허락 칸이 비어 다시 써야 한다. (A)의 운반 문의는 설문·허락 요건을 충족한다. (C)와 (D)는 둘 다 보조란이 아닌 옆 선반에 관한 질문이다. sidebar 보조란.",
+            "explain": "(B) I51은 보조란의 너비 문의다. 표의 “Permission box”에 “Blank”라고 되어 있어 원문 인용 대신 문구를 새로 써야 한다. (A)의 운반 문의는 설문·허락 요건을 충족한다. (C)와 (D)는 둘 다 보조란이 아닌 옆 선반에 관한 질문이다. sidebar 보조란.",
             "crossRef": true
           },
           {
@@ -6564,7 +6564,7 @@
               ],
               "q": "헤일 씨가 찾으러 올 견본은 어느 것인가?"
             },
-            "explain": "(A) I90은 가벼운 종이에 두 번 접혀 바닥과 옆 주름을 모두 갖춘 채 창구에서 찾는다. (B)는 한 번만 접혔고 (C)와 (D)는 둘 다 접지 않은 견본이라 봉투 시험에 맞지 않는다. crease 접힌 선.",
+            "explain": "(A) I90은 가벼운 종이에 두 번 접힌 견본이다. “a crease on both the bottom and the side”가 필요하고 접힌 견본은 매장에서 받아야 한다. (B)는 한 번만 접혔고 (C)와 (D)는 둘 다 접지 않은 견본이라 봉투 시험에 맞지 않는다. crease 접힌 선.",
             "crossRef": true
           },
           {
