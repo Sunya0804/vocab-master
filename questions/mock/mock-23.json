@@ -849,7 +849,7 @@
           },
           {
             "s": "W",
-            "t": "The spec calls for twenty-millimeter stone. Anything larger won't drain fast enough through the fabric."
+            "t": "The spec calls for twenty-millimeter stone for this narrow trench."
           },
           {
             "s": "M",
@@ -874,7 +874,7 @@
         ],
         "scriptKo": [
           "엘름베리 차고의 배수 트렌치에 자갈이 필요한데, 공급업체가 세 가지 규격을 취급해요.",
-          "사양서에는 20밀리미터 석재로 되어 있어요. 그보다 크면 직물을 통과해 배수되는 속도가 부족해요.",
+          "이 좁은 배수 트렌치에는 시방서에서 20밀리미터 자갈을 쓰도록 했어요.",
           "지난번 작업에는 40밀리미터를 썼는데 잘 됐어요.",
           "그건 트렌치가 더 넓은 다른 설계였어요. 이번 건은 수로가 좁아요.",
           "알겠어요. 몇 톤이 필요하죠?",
@@ -1259,7 +1259,7 @@
               "She has already booked a test.",
               "She thinks the boiler is new.",
               "She opposes testing the boiler while people are inside.",
-              "She wants to postpone the inspection."
+              "She wants to test a different valve."
             ],
             "answer": 2,
             "ko": {
@@ -1268,10 +1268,10 @@
                 "이미 시험을 예약했다.",
                 "보일러가 새것이라고 생각한다.",
                 "사람이 있는 상태에서 보일러를 시험하는 데 반대한다.",
-                "점검을 미루고 싶다."
+                "다른 밸브를 시험하고 싶다."
               ]
             },
-            "explain": "(C) “with the building occupied?”에서 여자는 사람이 있는 건물에서 시험하는 것을 꺼립니다. (A) 시험은 아직 예약 전이며, (B) 보일러가 새것인지는 쟁점이 아닙니다. (D) 시험을 취소하거나 미루기보다 빈 토요일로 잡습니다. occupied는 ‘사람이 들어와 있는’입니다."
+            "explain": "“with the building occupied?”에서 여자는 사람이 있는 건물에서 보일러 시험을 하는 데 반대하므로 (C)가 맞습니다. (A) 시험은 아직 예약 전이고, (B) 보일러의 연식은 언급하지 않습니다. (D) 토요일에 시험할 대상은 처음 지적된 안전밸브입니다."
           },
           {
             "type": "next",
@@ -1613,7 +1613,7 @@
               "Buy new coolant",
               "Clean the storage area",
               "Stop the machines",
-              "Measure the drums"
+              "Measure the coolant in the drums"
             ],
             "answer": 3,
             "ko": {
@@ -1622,7 +1622,7 @@
                 "새 냉각수를 산다",
                 "보관 구역을 청소한다",
                 "기계를 멈춘다",
-                "드럼의 양을 측정한다"
+                "드럼에 든 냉각액의 양을 잰다"
               ]
             },
             "explain": "(D) “I'll dip them this afternoon”에서 남자는 드럼의 액면을 재 수거업체에 양을 알립니다. (A)는 새 냉각제 구매, (B)는 창고 청소이고, (C) 기계 정지를 결정한 것이 아니라 드럼이 넘치기 전에 수거를 예약합니다. dip은 ‘막대를 담가 액면을 재다’입니다."
@@ -1669,7 +1669,7 @@
           "교통 당국은 학기 중에는 그 노선에서 야간 통제만 허용해요.",
           "야간 작업이면 추가 조명과 교통 관리 인력 두 명이 필요해요. 비용이 1,800달러쯤 더 들어요.",
           "그래도 방학까지 기다리는 것보다는 싸요. 교통 관리 계획은 준비됐나요?",
-          "기사가 어제 마쳤어요. 인력 배치만 추가하면 돼요.",
+          "엔지니어가 어제 마쳤어요. 인력 배치만 추가하면 돼요.",
           "그럼 오늘 제출해요. 심사에 근무일 닷새 걸려요.",
           "오후에 보내고 확인 전화를 달라고 할게요."
         ],
@@ -2624,7 +2624,7 @@
           },
           {
             "s": "M",
-            "t": "The cloudiness is only trapped air and is not harmful, but let it run for a few minutes before use."
+            "t": "If the water looks cloudy after the work, run the cold tap for a few minutes and check whether it clears."
           },
           {
             "s": "M",
@@ -2639,7 +2639,7 @@
           "안녕하십니까. 브램웰 주민과 사업체를 위한 던할 워터의 자동 안내입니다.",
           "수요일 오전 9시부터 정오까지 밀 스트리트의 소화전을 세척하고 동시에 밸브도 점검합니다.",
           "작업 중에는 인근 건물의 수압이 떨어지고 물이 약간 흐려 보일 수 있습니다.",
-          "흐림은 갇힌 공기 때문일 뿐 해롭지 않지만, 사용 전에 몇 분간 물을 틀어 두십시오.",
+          "작업이 끝난 뒤 물이 뿌옇다면 냉수를 몇 분간 틀어 맑아지는지 확인해 주십시오.",
           "밀 스트리트의 카페와 식당은 1시까지 큰 용기에 물을 받지 마십시오.",
           "저녁까지 물이 맑아지지 않으면 서비스 센터로 전화해 주십시오. 기술자를 보내 드리겠습니다."
         ],
@@ -2685,7 +2685,7 @@
                 "짠맛이 날 수 있다"
               ]
             },
-            "explain": "(B) “the water may look slightly cloudy”는 수돗물이 약간 뿌옇게 보일 수 있다는 말입니다. (A) 염소 냄새와 (D) 짠맛 대신 갇힌 공기가 원인이고, (C) 단수가 아니라 수압이 낮아질 수 있습니다. cloudy는 여기서 ‘뿌연’입니다."
+            "explain": "(B) “the water may look slightly cloudy”는 작업 중 수돗물이 약간 뿌옇게 보일 수 있다는 말입니다. (A) 염소 냄새나 (D) 짠맛은 안내에 나오지 않습니다. (C) 작업의 영향으로 수압이 낮아질 수 있다고 했으며 하루 단수는 예고하지 않았습니다."
           },
           {
             "type": "suggest",
@@ -2832,7 +2832,7 @@
           },
           {
             "s": "W",
-            "t": "The tensile tests on your bolts passed, but the mill certificate lists a batch number that does not match the bars we received."
+            "t": "The tensile tests on your bolts passed, but the mill certificate lists a batch number that does not match the bolts we received."
           },
           {
             "s": "W",
@@ -2850,7 +2850,7 @@
         "scriptKo": [
           "안녕하세요, 제솝 씨. 벨모라 컴포넌츠 품질팀의 오데트이에요. 마지막 출하분을 보류해야 해요.",
           "저희 감사관 말대로 \"서류는 철강과 맞아야\" 하는데, 오늘은 그렇지 않아요.",
-          "볼트의 인장 시험은 통과했지만, 제강소 증명서의 배치 번호가 저희가 받은 봉재와 맞지 않아요.",
+          "볼트의 인장 시험은 통과했지만, 제강소 증명서의 배치 번호가 저희가 받은 볼트와 맞지 않아요.",
           "제강소가 올바른 번호를 서면으로 확인해 주기 전까지는 부품을 고객에게 보낼 수 없어요.",
           "케스트리아에 있는 그쪽 사무실에는 이미 메일을 보냈고, 수요일까지 답을 주겠다고 했어요.",
           "공급업체에 그 확인서를 저에게도 직접 보내 달라고 요청해 주시겠어요?"
@@ -2876,7 +2876,7 @@
                 "서류가 실제 자재와 일치해야 한다"
               ]
             },
-            "explain": "(D) “a batch number that does not match the bars we received”는 증명서 번호가 받은 봉재와 다르다는 뜻입니다. (A) 서류 길이나 (B) 고객용 견본의 문제가 아니며, (C) 인장 시험은 이미 실시해 통과했습니다. batch number는 ‘생산 묶음 번호’입니다."
+            "explain": "(D) “a batch number that does not match the bolts we received”는 증명서 번호가 받은 볼트와 다르다는 뜻입니다. (A) 서류 길이나 (B) 고객용 견본의 문제가 아니며, (C) 인장 시험은 이미 실시해 통과했습니다. batch number는 ‘생산 묶음 번호’입니다."
           },
           {
             "type": "detail",
@@ -2894,7 +2894,7 @@
                 "배치 번호가 맞지 않는다",
                 "볼트가 인장 시험에서 떨어졌다",
                 "고객이 주문을 취소했다",
-                "부품이 케스트리아로 잘못 갔다"
+                "부품을 케스트리아로 보냈다"
               ]
             },
             "explain": "(A) “the mill certificate lists a batch number that does not match”는 제철소 증명서에 적힌 번호가 실제 제품과 다르다는 말입니다. (B) 볼트는 시험을 통과했고 (C) 주문은 취소가 아니라 보류입니다. (D) 케스트리아에는 문의를 보냈습니다. mill certificate는 ‘제철소 시험성적서’입니다."
@@ -3585,14 +3585,14 @@
         "difficulty": 2,
         "q": "The contractors blamed ------- for the delay in the concrete delivery.",
         "choices": [
-          "them",
+          "himself",
           "their",
           "themselves",
           "they"
         ],
         "answer": 2,
         "ko": "계약업자들은 콘크리트 납품 지연을 자기들 탓으로 돌렸다.",
-        "explain": "(C) 책임을 묻는 주체와 책임을 지는 대상이 같은 시공사들이므로 themselves를 씁니다. (A) them은 다른 사람, (B) their 뒤에는 명사가 필요하고 (D) they는 주격입니다. blame oneself는 ‘자기 탓으로 돌리다’입니다."
+        "explain": "(C) 책임을 묻는 주체와 책임을 지는 대상이 같은 시공사들이므로 themselves를 씁니다. (A) himself는 단수 재귀대명사라 복수 주어와 맞지 않습니다. (B) their 뒤에는 명사가 필요하고 (D) they는 주격입니다. blame oneself는 ‘자기 탓으로 돌리다’입니다."
       },
       {
         "id": "m-p5-23-06",
@@ -4140,7 +4140,7 @@
         "paragraphsKo": [
           "케스트리아 주문용으로 생산할 브래킷에는 새 고정구가 필요합니다. 공구실에는 도면은 있지만 재료가 없습니다. {1} 7월 9일 시험 가동 전까지 고정구를 완성해 주시기 바랍니다.",
           "고정구는 구멍 두 개를 뚫는 동안 브래킷을 15도 각도로 잡아 주어야 합니다. 각도에 작은 {2}이 생기면 구멍이 공차를 벗어나므로, 클램프에는 손나사 대신 고정 스톱이 필요합니다.",
-          "시험 가동은 지난주에 7월 2일에서 7월 9일로 옮겨졌습니다. 고객사 검사원은 하루 전에 도착합니다. 가동이 시작될 때쯤이면 공구실은 검사원이 측정할 시제품 브래킷 세 개를 {3} 것입니다.",
+          "시험 가동은 지난주에 7월 2일에서 7월 9일로 옮겨졌습니다. 고객사 검사원은 하루 전에 도착합니다. 가동이 시작될 때쯤이면 공구실은 검사원이 측정할 시제품 브래킷 세 개를 {3}.",
           "스톱은 진동을 견딜 만큼 {4} 상태여야 하고, 고정구를 청소할 때는 쉽게 분리할 수 있어야 합니다."
         ],
         "questions": [
@@ -4150,17 +4150,17 @@
               "The order was won after a long negotiation with the customer.",
               "Brackets are packed in returnable plastic trays.",
               "Two operators have been trained on the older fixture.",
-              "A block of tool steel is in the rack beside the band saw."
+              "A block of tool steel has been set aside for your team in the materials store."
             ],
             "ko": {
               "choices": [
                 "그 주문은 고객과의 긴 협상 끝에 수주되었다.",
                 "브래킷은 반환용 플라스틱 트레이에 포장된다.",
                 "작업자 두 명이 기존 고정구 교육을 받았다.",
-                "띠톱 옆 선반에 공구강 블록이 있다."
+                "자재 창고에 귀 작업반 몫으로 공구강 블록을 따로 두었다."
               ]
             },
-            "explain": "(D) 재료가 없다는 말 뒤에 “A block of tool steel is in the rack”이라고 소재 위치를 알려 주면 고정구 제작 요청이 이어집니다. (A)는 수주 협상, (B)는 완성품 포장, (C)는 기존 장비 교육입니다. tool steel은 ‘공구강’입니다.",
+            "explain": "(D) 공구실에 재료가 없다는 말 다음에 자재 창고에 공구강을 따로 두었다고 알려 주면 재료를 구할 수 있어 고정구를 완성하라는 요청으로 이어집니다. (A) 수주 과정과 (B) 납품용 포장은 지금 필요한 공구강의 소재를 알려 주지 않습니다. (C) 기존 고정구 교육으로는 새 고정구에 쓸 재료를 확보할 수 없습니다.",
             "blank": 1,
             "answer": 3
           },
@@ -4245,13 +4245,13 @@
         ],
         "paragraphs": [
           "Turbine 4 at the Norvale ridge site has been running with a slight vibration since May. Last week the maintenance team {1} an oil sample from the gearbox and sent it to the laboratory.",
-          "The laboratory report will reach us on Friday. Since the sample was taken, the turbine {2} at reduced output to limit wear on the bearing. Normal output will resume once the oil analysis is complete.",
+          "The laboratory report will reach us on Friday. In the days since the sample was taken, the turbine {2} at reduced output to limit wear on the bearing. Normal output will resume once the oil analysis is complete.",
           "A full {3} of the gearbox is scheduled for the next maintenance window, when the blades will also be cleaned. Technicians should bring the spare seals from the store, because the current ones may be replaced at the same time.",
           "Please log the daily output figure at the end of each shift. {4} The site manager will review the figures before the laboratory report arrives."
         ],
         "paragraphsKo": [
           "노베일 능선 단지의 4번 터빈은 5월부터 약간의 진동과 함께 가동되어 왔습니다. 지난주 정비팀이 기어박스에서 오일 시료를 {1}, 연구소로 보냈습니다.",
-          "연구소 보고서는 금요일에 도착합니다. 시료를 채취한 이후로 터빈은 베어링 마모를 줄이기 위해 출력을 낮추어 {2}. 오일 분석이 끝나면 정상 출력으로 돌아갑니다.",
+          "연구소 보고서는 금요일에 도착합니다. 시료를 채취한 뒤 지난 며칠 동안 터빈은 베어링 마모를 줄이기 위해 출력을 낮추어 {2}. 오일 분석이 끝나면 정상 출력으로 돌아갑니다.",
           "다음 정비 기간에는 기어박스 {3}이 예정되어 있으며, 그때 블레이드도 함께 세척합니다. 현재 실이 교체될 수 있으므로 기술자는 창고에서 예비 실을 가져와야 합니다.",
           "교대가 끝날 때마다 일일 발전량을 기록해 주십시오. {4} 단지 관리자는 연구소 보고서가 도착하기 전에 그 수치를 검토할 것입니다."
         ],
@@ -4292,7 +4292,7 @@
                 "가동될 것이다"
               ]
             },
-            "explain": "(C) 시료 채취 후 지금까지 출력을 낮춰 가동해 왔으므로 has run을 씁니다. (A)는 과거 가동만 말하고, (B)는 반복적인 현재, (D)는 앞으로의 가동입니다. at reduced output은 ‘출력을 낮춰’입니다.",
+            "explain": "(C) “In the days since the sample was taken”은 시료를 채취한 때부터 현재까지를 가리키므로 그동안 감산해 가동해 온 has run이 맞습니다. (A) ran은 끝난 과거의 가동만, (B) runs는 평소의 가동 방식을 말합니다. (D) will run은 앞으로 가동한다는 뜻으로 이미 지난 기간과 맞지 않습니다.",
             "blank": 2,
             "answer": 2
           },
@@ -5102,7 +5102,7 @@
                 "기사가 수집을 거부했다."
               ]
             },
-            "explain": "(C) “two loads were rejected at delivery”는 적재 당시 영하 9도였던 화물 두 건이 인도 단계에서 거절됐다는 뜻입니다. (A) 오배송, (B) 출력물 분실, (D) 기사의 수거 거절이 아니라 냉동 온도 문제였습니다. reject a load는 ‘화물 인수를 거부하다’입니다."
+            "explain": "(C) “two loads were rejected at delivery”는 상차 당시 트레일러 내부 온도가 영하 9도여서 인도 단계에서 화물 두 건의 인수를 거부했다는 뜻입니다. (A) 오배송, (B) 출력물 분실, (D) 기사의 수거 거절이 아니라 냉동 온도 문제였습니다. reject a load는 ‘화물 인수를 거부하다’입니다."
           }
         ]
       },
@@ -5823,7 +5823,7 @@
             "body": [
               "From 1 July, powered tools and measuring instruments must be booked through the tool crib before use. Hand tools and consumables such as drill bits, gloves, and tape do not need a booking, although the attendant will still record what is taken.",
               "Tools must be returned to the crib by 4:00 P.M. on the day they are taken. A tool that is still out at 4:30 P.M. is recorded as overdue and the borrower's supervisor is informed. Tools may be kept overnight only with a permit signed by the maintenance manager, and the permit must be handed to the attendant when the tool is collected. A tool with this permit is recorded as overdue only if it is still out after the deadline on the permit.",
-              "Damage must be reported when the tool is returned. A tool that comes back without a report and is found damaged later is treated as damaged by the last borrower. The crib is open from 6:30 A.M. to 5:00 P.M., Monday to Friday, and no tools are issued in the last thirty minutes of the day, so that every item is back on the shelf before the attendant closes the shutters."
+              "Damage must be reported when the tool is returned. A tool that comes back without a report and is found damaged later is treated as damaged by the last borrower. The crib is open from 6:30 A.M. to 5:00 P.M., Monday to Friday, and no tools are issued in the last thirty minutes of the day, so the attendant has time to process returns before closing."
             ]
           },
           {
@@ -5859,7 +5859,7 @@
                 "Greta Ulvaeus",
                 "9:20 A.M.",
                 "—",
-                "Overnight permit signed"
+                "Overnight permit signed — due Fri, 4 P.M."
               ],
               [
                 "Pipe cutter P-8",
@@ -5883,7 +5883,7 @@
             "body": [
               "7월 1일부터 전동 공구와 측정 기기는 사용 전에 공구실을 통해 예약해야 합니다. 드릴 비트, 장갑, 테이프 같은 수공구와 소모품은 예약이 필요 없지만, 무엇을 가져가는지는 관리원이 기록합니다.",
               "공구는 가져간 당일 오후 4시까지 공구실에 반납해야 합니다. 오후 4시 30분까지 나가 있으면 반납 지연으로 기록되고 대여자의 상사에게 통보됩니다. 공구를 밤새 보관하려면 정비 관리자가 서명한 허가증이 있어야 하며, 공구를 가져갈 때 허가증을 관리원에게 제출해야 합니다. 허가받은 공구는 허가서에 적힌 기한까지 반납하지 않을 때 연체로 기록합니다.",
-              "손상은 공구를 반납할 때 알려야 합니다. 신고 없이 반납된 뒤 나중에 손상이 발견되면 마지막 대여자의 손상으로 처리됩니다. 공구실은 평일 오전 6시 30분부터 오후 5시까지 열며, 폐장 30분 전에는 공구를 대여하지 않습니다. 관리원이 셔터를 내리기 전에 모든 공구가 선반에 돌아와 있어야 하기 때문입니다."
+              "손상은 공구를 반납할 때 알려야 합니다. 신고 없이 반납된 뒤 나중에 손상이 발견되면 마지막 대여자의 손상으로 처리됩니다. 공구실은 평일 오전 6시 30분부터 오후 5시까지 열며, 폐장 30분 전에는 공구를 대여하지 않습니다. 폐장 전에 관리원이 반납을 처리할 시간을 확보하기 위해서입니다."
             ]
           },
           {
@@ -5918,7 +5918,7 @@
                 "그레타 울바이어스",
                 "오전 9:20",
                 "—",
-                "야간 보관 허가 서명됨"
+                "서명된 야간 대여 허가 — 금요일 오후 4시까지"
               ],
               [
                 "파이프 커터 P-8",
@@ -6017,7 +6017,7 @@
                 "상사가 예약했다."
               ]
             },
-            "explain": "(B) 대장의 “Overnight permit signed”는 서명된 야간 대여 허가가 있다는 뜻입니다. (A) 반납 열은 비어 있고, (C) 전원 사용 여부는 연체 조건이 아닙니다. (D) 관리자는 허가서에 서명하는 역할입니다. overnight permit은 ‘야간 대여 허가서’입니다.",
+            "explain": "(B) 표의 “Overnight permit signed — due Fri, 4 P.M.”에 따라 레이저 수평계는 금요일 오후 4시까지 보관해도 됩니다. (A) 반납란의 줄표는 목요일 폐장 때까지 반납되지 않았다는 뜻이고, (C) 전동 여부는 반납 기한의 기준이 아닙니다. (D)의 정비 관리자는 대여 예약자가 아니라 허가서에 서명한 사람입니다.",
             "crossRef": true
           },
           {
@@ -6513,7 +6513,7 @@
               "Re: Keeping the warranty valid"
             ],
             "body": [
-              "The warranty on chiller CH-2, installed in April two years ago, runs for five years provided that the unit is serviced by an approved contractor every six months. Each service must be entered in the log kept in the plant room, and an entry without the contractor's signature is not accepted.",
+              "The warranty on chiller CH-2, installed in April last year, runs for five years provided that the unit is serviced by an approved contractor every six months. Each service must be entered in the log kept in the plant room, and an entry without the contractor's signature is not accepted.",
               "The warranty covers the compressor and the control board. It does not cover damage caused by low refrigerant pressure, by dirty condenser coils, or by work carried out by a contractor who is not on our approved list.",
               "If a service is more than eight weeks late, the warranty lapses and can be restored only by a full inspection by the manufacturer, which is charged at $600. Please check the log before you call a contractor, so that we do not pay for an inspection that is not needed. The manufacturer's inspection takes a full day, and the chiller cannot run during it, so we would have to move stock to the cold store at Norvale."
             ]
@@ -6587,8 +6587,8 @@
               "제목: 보증 유지 방법"
             ],
             "body": [
-              "2년 전 4월에 설치된 칠러 CH-2의 보증은 승인된 업체가 6개월마다 정비할 경우 5년간 유지됩니다. 정비는 모두 기계실에 있는 정비 일지에 기록해야 하며, 업체 서명이 없는 기록은 인정되지 않습니다.",
-              "보증은 압축기와 제어반을 포함합니다. 냉매 압력 저하, 응축기 코일 오염, 승인 목록에 없는 업체의 작업으로 생긴 손상은 보증하지 않습니다.",
+              "작년 4월에 설치된 칠러 CH-2의 보증은 승인된 업체가 6개월마다 정비할 경우 5년간 유지됩니다. 정비는 모두 기계실에 있는 정비 일지에 기록해야 하며, 업체 서명이 없는 기록은 인정되지 않습니다.",
+              "보증은 압축기와 제어 보드을 포함합니다. 냉매 압력 저하, 응축기 코일 오염, 승인 목록에 없는 업체의 작업으로 생긴 손상은 보증하지 않습니다.",
               "정비가 8주를 넘겨 늦어지면 보증이 소멸하며, 제조사의 전면 점검으로만 복원할 수 있고 비용은 600달러입니다. 불필요한 점검비를 내지 않도록 업체를 부르기 전에 일지를 확인하십시오. 제조사 점검은 하루 종일 걸리고 그동안 칠러를 가동할 수 없어 재고를 노베일 냉장고로 옮겨야 합니다."
             ]
           },
@@ -6643,7 +6643,7 @@
             ],
             "body": [
               "안녕하세요.",
-              "월요일에 칠러가 멈췄습니다. 제어반에 저압 고장이 표시되고, 옆 제과점에서 날린 밀가루 먼지가 응축기 코일에 심하게 엉겨 있습니다. 승인된 정비업체는 냉매 압력 저하가 고장 원인임을 확인했습니다. 그 뒤로 장치는 가동하지 않았습니다.",
+              "월요일에 칠러가 멈췄습니다. 제어 보드에 저압 고장이 표시되고, 옆 제과점에서 날린 밀가루 먼지가 응축기 코일에 심하게 엉겨 있습니다. 승인된 정비업체는 냉매 압력 저하가 고장 원인임을 확인했습니다. 그 뒤로 장치는 가동하지 않았습니다.",
               "일지는 기계실에 있습니다. 업체가 11월 2일에 코일을 청소했지만 서명을 잊었고, 이번 주에 서명본을 보내겠다고 했습니다.",
               "수리가 보증 대상인가요? 압축기는 20개월밖에 되지 않았고 교체 비용이 4,800달러라 올해 예산으로는 감당하기 어렵습니다. 포장 라인이 이 칠러에 의존하고 있으니 가능한 한 빨리 답변해 주십시오."
             ]
@@ -6709,7 +6709,7 @@
               "choices": [
                 "응축기 코일",
                 "냉매",
-                "압축기와 제어반",
+                "압축기와 제어 보드",
                 "모든 업체의 공임"
               ]
             },
