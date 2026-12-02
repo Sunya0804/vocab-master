@@ -11,6 +11,7 @@
 | 40 | 200 | 13 | 20 | 4 |
 | 41 | 200 | 16 | 22 | 3 |
 | 42 | 200 | 13 | 28 | 3 |
+| 43 | 200 | 21 | 20 | 4 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -412,3 +413,48 @@
 | m-p7-42-12 3번 | critical | 요청서는 참가자 12명과 과제 4개를 적었는데, Extended는 15명과 8개라고만 적혀 있다. 해설이 전제하는 상한 표기가 원문에 없다. | 광고의 인원과 과제 수 전부에 “up to” / “최대”를 명시한다. |
 | m-p7-42-13 2번 | high | 후기는 각 부품이 도착할 때 두 조각이었다고 해 접합 작업이 완료되지 않은 것으로 읽힌다. 광고와 해설은 손으로 접합된 부품에 선이 남았다는 내용이다. | 후기 문장을 “Ionix printed each housing in two sections and joined them before delivery, but the seam is still visible under paint.”로 고친다. |
 | m-p7-42-14 2번 | critical | 공지의 “charged to the next program's slot”은 다음 예약 시간을 침범한다는 뜻인지 다음 프로그램에 금액을 청구한다는 뜻인지 모호하다. D의 다음 프로그램에 비용 청구는 본문으로 확정할 수 없다. | “A session that runs over takes time away from the next program's booking.”으로 고치고 D를 “The next program loses part of its booked time.” / “다음 프로그램이 예약 시간 일부를 잃는다.”로 바꾼다. |
+| 43회 Part 1 | medium | 6장 모두 회색 3D 렌더다. 사각 장비와 손의 접점, 단자, 화면 세부가 생략되어 서로 다른 행동과 장비를 확인하기 어렵다. | 손의 움직임과 장비 용도가 구분되는 실사 사진 6장으로 교체한다. |
+| m-p1-43-01 | high | 남자는 작업대 뒤에서 이미 여러 겹 감긴 케이블을 가슴 높이로 들고 있다. 사진에 대체텍스트의 바닥으로 풀린 케이블과 닫힌 큰 장비함은 없다. | “남자가 작업대 뒤에서 케이블 여러 겹을 팔로 받치고 있다. 케이블 끝이 몸 오른쪽으로 나와 있다.”로 대체텍스트를 고치고, 감는 동작을 보여 주려면 한 손과 아직 풀린 케이블이 보이는 사진으로 교체한다. |
+| m-p1-43-02 | critical | 여자가 실내 선반 위 장비의 선 쪽으로 손을 뻗고 있으나 연결 포트에 꽂는 동작이 보이지 않는다. 보도, 문이 달린 설비함, 쪼그린 자세·조끼·안전 원뿔도 대체텍스트에만 있다. | 열린 설비함 앞에 쪼그려 앉아 단자에 플러그를 꽂는 손이 보이는 사진으로 교체한다. |
+| m-p1-43-03 | critical | 카운터 뒤 사람이 소형 장비 위로 손을 뻗고 있으나 여권의 형태나 스캔 유리면이 구분되지 않는다. 종이처럼 보이는 물체가 카운터 오른쪽에 있고 여행 가방이나 키오스크는 확인되지 않는다. | 여권 표지와 스캐너 유리가 동시에 보이도록 촬영하고 종이 출력물이 없어 A와 C를 구별할 수 있게 한다. |
+| m-p1-43-04 | critical | 두 사람 사이의 큰 케이스 바깥 면만 보이며 케이스 안에서 부품을 끼운다는 D를 확인할 수 없다. 대체텍스트의 가로로 눕힌 열린 본체, 기판 홈, 나사와 포장도 보이지 않는다. | 본체 옆판을 완전히 열고 한 사람이 케이스를 잡는 동안 다른 사람이 메모리 모듈을 기판 슬롯에 장착하는 사진으로 교체한다. |
+| m-p1-43-05 | high | 사진에서 받침대에 선 기기는 네 대이며 화면에 줄무늬가 보인다. 대체텍스트와 해설의 다섯 대·빈 받침대·꺼진 화면·케이블은 확인되지 않는다. | 대체텍스트를 “네 대의 휴대전화가 작업대 위 받침대에 세로로 나란히 놓여 있다. 화면마다 짧은 줄이 보인다.”로 바꾸고 해설에서 케이블을 빼고 위치와 방향을 근거로 쓴다. |
+| m-p1-43-06 | critical | 위 선반에 손잡이 달린 네모난 상자처럼 보이는 물체가 있으나 렌즈·안면 쿠션·헤드 스트랩이 없어 C의 헤드셋이라고 식별하기 어렵다. 컨트롤러 두 대도 구분되지 않는다. | 안면 쿠션·렌즈와 헤드 스트랩이 보이는 가상현실 헤드셋을 선반에 놓고, 컨트롤러가 선반 위에 있음을 확인할 수 있는 실사로 교체한다. |
+| m-p2-43-02 | high | sometime next week는 다음 주 중 날짜나 시각을 모른다는 뜻이다. 번역 ‘다음 주쯤’은 해당 주 자체가 불확실하거나 그 앞뒤일 수 있다. | A를 “다음 주 중일 것 같아요.”로 바꾼다. |
+| m-p2-43-05 | critical | 파일 변환 방법 질문에 B도 답이고 A ‘이미 PDF예요’도 변환할 필요가 없음을 알려 주는 자연스러운 간접 응답이다. | A를 “The file is too large to email.” / “메일로 보내기에는 파일이 너무 커요.”로 교체하고 해설에서 A는 파일 크기를 설명한다고 한다. |
+| m-p2-43-09 | high | “on the shared drive under Marketing”에서 Marketing은 공유 드라이브 안 폴더다. ‘마케팅 폴더의 공유 드라이브’는 계층을 뒤집는다. | C를 “공유 드라이브의 마케팅 폴더에 있어요.”로 바꾼다. |
+| m-p2-43-24 | critical | 공휴일에 스튜디오를 예약했다는 사실은 운영 여부를 걱정하는 적절한 응답이 될 수 있다. 해설은 공휴일을 예약과 무관하다고 단정한다. | C를 “The studio has two microphones.” / “스튜디오에는 마이크가 두 개 있어요.”로 바꾼다. |
+| m-p2-43-25 | critical | 지난주에 막 마쳤다는 B도 완전히 새 로고를 원한다는 소식에 놀람을 표현하는 자연스러운 응답이다. | B를 “The logo file is a vector graphic.” / “로고 파일은 벡터 이미지예요.”로 바꾸고 파일 형식만 언급한다고 설명한다. |
+| m-p3-43-01 2번 | high | “I'll tell the client what to expect on Thursday”는 고객에게 목요일에 무엇이 제공되는지 안내한다는 뜻으로 읽힌다. 번역은 누군가에게 ‘고객에게 어떻게 안내할지’ 말하는 것으로 바뀌었다. | “좋아요. 목요일에 어떤 기능을 받게 될지 고객에게 알려 줄게요.”로 수정하고 필요하면 영어를 “I'll tell the client what will be in Thursday's release.”로 명확하게 쓴다. |
+| m-p3-43-02 1번 | high | 주소 불일치는 보통의 사유이며 두 번째 남자는 옛 이름이 남았을 가능성을 제기했다. 질문과 A는 확정된 거부 사유로 적었다. | “Why was the porting request most likely rejected?” / “번호 이전 요청이 거부된 가장 가능성 높은 이유는 무엇인가?”로 바꾼다. |
+| m-p3-43-10 3번 | high | “we'd pay for another full render”에서 다시 비용을 지불한다는 조건이 한국어 대본에서 빠져 B를 뒷받침하는 직접 단서가 없어졌다. | “그리고 고객이 카메라 각도를 또 바꾸면 전체 렌더링 비용을 한 번 더 내야 해요.”로 고친다. |
+| m-p3-43-11 2번 | high | 이사회 조건은 최대 4시간이다. 정답 보기의 ‘네 시간 응답’은 정확히 4시간으로 읽히며 한 시간도 실제 제한을 충족한다. | B를 “A maximum response time of four hours” / “최대 네 시간의 응답 시간”으로 바꾼다. |
+| m-p3-43-12 2번 | critical | 필요 수치는 색역 범위 99%지만 표는 Color Accuracy를 제시한다. 화면 27인치도 대각선 크기인데 대본은 책상에 들어가는 실제 너비 27인치로 비교한다. | 표의 “Color Accuracy”와 대사를 모두 “Color Gamut Coverage”로 바꾸고, 대사를 “Only monitors with a diagonal screen size of 27 inches or less fit our mounting frames.”로 수정한다. |
+| m-p3-43-12 3번 | high | 여자는 남자에게 모니터 두 대를 주문해 달라고 한다. 질문은 여자가 직접 하는 일로 묻는다. | “What does the woman ask the man to order first?”로 바꾸고 A를 “Two monitors for the proofing room”으로 쓴다. |
+| m-p3-43-13 3번 | high | 가격 조건은 분당 $1.50 미만인데 해설은 ‘이하’로 표시한다. 또한 24시간 제한은 대본에 명시되지 않았다. | “24시간 내 납품이 필요하다”는 대사를 추가하고 해설의 요금 조건을 “분당 $1.50 미만”으로 바꾼다. |
+| m-p4-43-01 2번 | critical | 본문은 링크를 누른 후 기대와 다른 도착 페이지를 봤기 때문에 클릭이 적었다고 한다. 도착 후 보는 페이지는 최초 클릭의 원인을 직접 설명하지 못한다. | 대사의 “low click rate”를 “low purchase rate”로, 문항을 “Why did few visitors make a purchase after opening the shop page?”로 고친다. |
+| m-p4-43-03 2번 | medium | “What is included in the first month?”에 “No charge”라고 답하면 제공 항목을 묻는 질문과 비용 답이 맞물리지 않는다. | “What is said about the first month of service?”와 “Customers are not charged for it.”로 바꾼다. |
+| m-p4-43-04 2번 | high | 영어·한국어 질문은 금요일 전에 제출하라고 하지만 대본은 금요일 퇴근 전이라 금요일 근무 시간도 포함한다. | “What should users do before leaving work on Friday?” / “사용자들은 금요일 퇴근 전에 무엇을 해야 하는가?”로 바꾼다. |
+| m-p4-43-09 2번 | critical | 대본은 네 곳 모두 $30,000 이하이고 두 곳만 소프트웨어 고객을 보유한다고 하지만 표는 $31,000 한 곳, 고객 수가 1 이상인 곳 네 곳이다. 조건을 그대로 쓰면 할든도 노바라도 남는다. 해설은 노바라 납기를 5월 8일에서 3월 8일로 바꿨다. | 대본을 “One quote exceeds our $30,000 ceiling. We require at least three software clients.”로 수정하고 해설을 노바라 “5월 8일·$29,500·3곳”, 할든 “고객 2곳”으로 맞춘다. |
+| m-p4-43-10 3번 | critical | 표는 녹음기 한 대가 이미 재고에 있고 삼각대와 조명도 지금 가능하다고 한다. 질문은 화요일에 받아 갈 수 있는 물품을 묻기에 D 외에도 삼각대 또는 녹음기 한 대가 가능하다. | 질문을 “Which of the required items can the team collect in the full quantity on Tuesday?”로 바꾼다. 촬영일을 목요일 오후로 수정하거나 수요일에 필요한 녹음기 두 대를 준비할 대안을 명시한다. |
+| m-p5-43-03 | high | 해설은 whether가 반드시 or not을 동반해야 한다고 단정한다. 오답 이유는 빈칸에 필요한 30일 후라는 시간 의미를 만들지 못하는 데 있다. | “whether는 여부나 양보를 나타내며 이 문장에서 30일 경과라는 삭제 시점을 설정하지 못한다.”로 고친다. |
+| m-p5-43-04 | critical | 문맥에 따라 단순 과거 worked도 ‘정전이 되었을 때 새 인터페이스 작업을 했다’는 문장으로 성립한다. | A의 worked를 “were worked”로 교체하고 D가 정전 당시 진행 중이던 작업을 나타낸다고 설명한다. |
+| m-p5-43-07 | high | 해설의 “which는 뒤에 완전한 절이 와야 한다”는 규칙이 반대다. 이 문장의 stores its backups는 동사와 목적어가 이미 있고 장소 성분이 빠져 있다. | “관계대명사 which만으로는 여기서 장소 전치사 역할을 할 수 없다. where는 in which와 같은 역할을 한다.”로 고친다. |
+| m-p5-43-13 | critical | 위원회가 설명을 unconvincing하다고 보고 증빙을 요구할 수도 있고, 설명을 unavailable 상태로 보고 증빙 자료를 요구할 수도 있다. | C의 unavailable을 “perishable”로 바꾸고 “설명에 쓸 수 없는 ‘부패하기 쉬운’이라는 뜻이다.”로 해설한다. |
+| m-p5-43-24 | critical | 현재의 일반적인 절차이면 receives, 이미 입사한 직원의 첫날을 묘사하면 received가 가능하며 단수 주어와 둘 다 호응한다. | “Under the standing policy, each new employee always ------- a security briefing on the first day.”로 고치고 D의 received를 “have received”로 교체한다. |
+| m-p5-43-27 | critical | “Should the server fail again” 뒤에 예상되는 실제 대응이면 will be transferred, 조심스럽게 설명하는 가상 시나리오이면 would be transferred도 가능하다. | A를 “would have transferred”로 교체하고, 자동으로 전송되는 데이터에 수동태가 필요하다고 해설한다. |
+| m-p6-43-01 1번 | high | 지문은 단말기 31대가 캐비닛에 있고 장부에는 19대라고 한 직후 장부에서 빠진 단말기가 공급업체나 직원 집에 있어 캐비닛 밖이라고 설명한다. | 첫 문장을 “The tracking sheet lists only nineteen of the thirty-one test handsets. Some of the unlisted devices are in the fourth-floor cabinet.”로 바꾸고 대조 지시는 “reconcile every handset's location with the tracking sheet”로 고친다. |
+| m-p6-43-01 2번 | critical | 첫 절은 구체적 과거 시점의 went back이고 같은 시점의 다른 사건을 연결하므로 were borrowed도 자연스럽다. 현재 사용 중이라는 말은 과거형을 배제하지 않는다. | A를 “were borrowing”으로 교체해 주어가 단말기인 수동 문맥에서는 C만 성립하게 한다. |
+| m-p6-43-01 3번 | critical | 기록 완료 전에 기기를 빼지 않는 것은 정확성을 높이는 구체적 행동이므로 Therefore뿐 아니라 For example로도 이어진다. | C를 “Regardless of”로 바꾼 뒤 “뒤에 명사구를 요구하므로 쉼표와 독립 문장을 이끌지 못한다.”라고 설명한다. |
+| m-p7-43-02 2번 | medium | prorated를 화면의 첫 문단 둘째 줄로 지정하지만 화면 폭에 따라 위치가 달라진다. 06 세트 3번 vetted와 09 세트 3번 flagged도 같은 유형이다. | 세 문항의 줄 번호를 없애고 문단 번호와 대상 단어만 지정한다. |
+| m-p7-43-03 2번 | high | 사무실 인터넷에 영향이 없다는 문장은 셋째 문단인데 해설은 둘째 문단으로 안내한다. 데이터베이스와 공유 드라이브의 제한은 원격 근무자에게 적용된다. | “셋째 문단은 리버몬트 사무실의 인터넷이 유지된다고 한다. 첫 문단에서 원격 직원은 공유 드라이브와 데이터베이스에 접속하지 못한다고 했다.”로 고친다. |
+| m-p7-43-05 2번 | critical | 질문은 범위 전체를 묻지만 연장 대상은 원래 12개 영상이다. 항공 촬영분 A 외에 출처 표시 B 역시 연장의 대상이 아닌 조건이고, 방송 범위 C도 명시되지 않는다. | “Which footage is explicitly excluded from the extension?” / “연장 대상에서 명시적으로 제외된 영상은 무엇인가?”로 고치고 B·C를 “Clips from the original factory interview” 및 “Factory footage listed in the first request”로 바꾼다. |
+| m-p7-43-06 1번 | high | “cancels within 48 hours of the session”은 세션 직전 48시간 이내에 취소한다는 뜻인데 한국어는 ‘48시간 전까지’로 옮겨 그 시점보다 일찍 취소한 경우로 뒤집었다. | 지문과 해설을 “세션을 48시간도 남기지 않고 취소하는 참가자는 다른 사람으로 교체합니다.”로 고친다. |
+| m-p7-43-07 2번 | high | 둘째 문단은 새 세트의 각 아이콘에 라벨을 붙였다고 하지만, 셋째 문단은 홈과 뒤로 가기에는 필요 없었다고 설명한다. | “The new set adds short labels to icons that users previously found confusing.” / “새 세트는 사용자가 헷갈렸던 아이콘에 짧은 이름표를 붙입니다.”로 통일한다. |
+| m-p7-43-08 4번 | medium | 별도 문장에서 Browsers can view products라고 쓰고 있다. 상품을 보는 주체는 소프트웨어가 아니라 방문자다. | “Visitors can browse products, and we will keep the old checkout until the new one passes.”로 수정한다. |
+| m-p7-43-09 2번 | critical | 이전 버전을 보관하는 이유는 본문 어디에도 없고 4번에서 삽입할 문장에만 있다. 2번이 4번의 삽입 단서를 미리 노출하기도 한다. | 2번을 “What should designers add to the names of files still in progress?” / “진행 중인 파일 이름에는 무엇을 덧붙여야 하는가?”로 바꾸고 C를 “The word ‘working’.”으로 쓴다. |
+| m-p7-43-10 2번 | high | 부서 담당자가 깨진 링크를 고칠 시간을 확보한다고 한 바로 다음에 부서에 링크를 편집하지 말고 신고하라고 한다. | “That period gives section owners time to report broken links and Web Operations time to correct them.”로 수정하고 B와 번역을 “To allow broken links to be reported and fixed” / “깨진 링크를 신고하고 수정할 시간을 확보하기 위해”로 맞춘다. |
+| m-p7-43-12 3번 | critical | 표 합계 445개라 현재 기준은 $810이지만, 본문은 도시계획부가 두 상자를 더 제출할 예정이라고 한다. 최종 과금액을 물으면 447개 기준 $846도 가능하다. | 질문에 “Based only on the boxes listed in the May 26 table” / “5월 26일 표에 기재된 상자만 기준으로”를 넣는다. |
+| m-p7-43-12 5번 | high | 정답 보기는 보관 후 무조건 폐기된다고 적었고 원문에는 서면 반환 요청 예외가 있다. 해설의 해당 위치도 마지막 문단이 아니라 넷째 문단이다. | A를 “It is stored for six months and then destroyed unless its return is requested in writing.”로 바꾸고 해설을 넷째 문단으로 고친다. |
+| m-p7-43-14 3번 | critical | 해설은 이중 바닥이 없으면 덕트가 필요하다는 근거를 댔지만 키 C는 이중 바닥 자체다. 기술 노트에 따르면 전동 댐퍼도 반드시 필요하며 기존 설치 여부는 모른다. | 질문을 “Which air-distribution feature is needed if Mr. Eriksson's building keeps its existing floor?”로 좁히고 C를 “Ducting” / “공기 분배 덕트”로 교체한다. |
+| m-p7-43-15 4번 | high | ‘이동비를 포함한 총액’만으로는 선택 장비를 제외하는지 모호하다. 채팅은 모니터 후드 네 개 견적도 요청하고 구매 여부는 확정하지 않았다. | 질문을 “How much will the Production suite and the travel fees for its three scheduled visits cost?”로 바꿔 $1,720의 범위를 명확히 한다. |
