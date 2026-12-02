@@ -8,6 +8,7 @@
 | 48 | 200 | 20 | 18 | 3 |
 | 49 | 200 | 13 | 18 | 5 |
 | 50 | 200 | 14 | 14 | 5 |
+| 51 | 200 | 15 | 22 | 3 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -230,3 +231,43 @@
 | m-p7-50-14 4번 | critical | 자체평가 78점은 공식 심사 점수가 아니다. 방문을 제안한 이메일은 심사위원에게 전달되었다고만 한다. 정답 C의 ‘because its score is above the threshold’를 입증하는 자료가 없다. | 이메일에 ‘The two reviewers gave your application a final score of 76, so it qualifies for a site visit.’와 대응 번역을 추가하고 해설에 공식 점수 76을 쓴다. |
 | m-p7-50-15 1번 | high | ‘lantern-making workshop’이 예약 양식과 A 번역에서 ‘초등 만들기 워크숍’으로 잘못 표시된다. | 예약 양식을 ‘등불 만들기 워크숍을 연 뒤 함께 식사하려 합니다’, A를 ‘등불 만들기 워크숍을 광고하기 위해’로 바꾼다. |
 | m-p7-50-15 3번 | critical | 채팅에서 30분 추가 이용을 허용하지만 요금 여부가 불명확하고, 할인 규칙은 개인 주민 대상이어서 단체 할인 적용 여부도 명확하지 않다. 따라서 162달러를 유일하게 확정할 수 없다. | 접수 직원에게 ‘The extra half hour is free, and your association qualifies for the 10 percent resident discount.’를 말하게 하고, 질문을 ‘How much will the association pay in hire charges, excluding the refundable deposit?’로 고친다. |
+| 51회 Part 1 사진 | medium | 사진 여섯 장 모두 단색의 각진 3D 장면이며 피펫 끝, 케이블, 스팀 완드, 롤러 등 주요 사물과 손의 접촉부가 흐리다. | 손과 기구를 가리지 않는 각도에서 촬영한 사진으로 교체하고 각 보기의 근거가 화면 크기에서 식별되는지 확인한다. |
+| m-p1-51-01 | critical | 정답 A는 피펫으로 바이알에 액체를 옮긴다고 하나 끝이 바이알 입구에 닿거나 액체가 이동하는 모습이 보이지 않는다. | A를 ‘A person is holding an instrument beside a row of vials.’로 바꾸고 한국어·해설도 보이는 동작에 맞춘다. |
+| m-p1-51-03 | high | 케이블을 건네는 두 사람은 보이지만 대체 텍스트와 해설의 탁자 밑 세 번째 사람, 영사기 카트, 연결된 멀티탭과 의자 네 개는 식별되지 않는다. | 대체 텍스트와 해설에 서 있는 두 사람이 케이블을 건네는 모습만 기술한다. |
+| m-p1-51-04 | critical | 정답 B의 스팀 완드를 닦는 동작이 보이지 않고, 두 사람의 손도 완드로 보이는 부품에 닿아 있지 않다. | B를 ‘Two people are standing behind a counter.’로 바꾸고 해설에서 닦기, 대기 손님 및 거꾸로 놓인 컵을 삭제한다. |
+| m-p1-51-05 | high | 해설과 대체 텍스트의 열차 승강장, 가방 꼬리표, 쓰레기통을 사진에서 확인할 수 없다. | 벤치 아래에 바퀴 달린 가방 네 개가 나란히 놓여 있다는 설명으로 바꾼다. |
+| m-p1-51-06 | high | 롤러는 손잡이가 아래로 늘어졌는데 해설은 손잡이가 위쪽이라고 설명하고, 트레이와 페인트 통도 확인되지 않는다. | ‘페인트 롤러 다섯 개가 손잡이를 아래로 향한 채 타공판에 걸려 있다’로 바꾼다. |
+| m-p2-51-06 | high | ‘Not until the network team finishes’는 미래의 연결 조건인데 한국어 ‘끝날 때까지는 안 됐어요’는 지난 결과처럼 읽힌다. | ‘아직요. 네트워크 팀의 작업이 끝나야 연결돼요.’로 바꾼다. |
+| m-p2-51-10 | high | 물을 줄 수 있냐는 부탁에 대한 ‘Not at all, I’ll do it now’의 번역 첫마디가 ‘전혀요’라서 거절처럼 들린다. | ‘물론이죠. 지금 물 줄게요.’로 바꾼다. |
+| m-p3-51-01 2번 | high | 문제는 커피 기계를 관리하는 회사를 묻는데 대화는 소유 회사만 밝힌다. | ‘Which company owns the coffee machine?’ 및 ‘커피 기계를 소유한 회사는 어디인가?’로 바꾼다. |
+| m-p3-51-07 1번 | high | 품목별 영수증으로 모임에 누가 참석했는지 확인한다는 대사는 자료의 기능과 맞지 않는다. | ‘We need the itemized receipt to verify what was ordered.’로 바꾸고 ‘무엇을 주문했는지 확인해야 한다’로 번역한다. |
+| m-p3-51-08 2번 | high | 대화는 24명을 확정한 뒤 최소 25명이 필요한 채식 플래터가 적합하다고 한다. | 여성의 대사를 ‘Four people did. Let’s order twenty-four individual boxes, including four vegetarian ones.’로 바꾸고 번역도 맞춘다. |
+| m-p3-51-08 3번 | critical | 화면 정답은 C 할인 요청이다. 여성은 업체에 일찍 배달할 수 있는지 묻겠다고 하며 해설 본문도 같은 행동을 가리킨다. | 화면 D ‘Request an earlier delivery time’을 정답으로 지정하고 해설의 정답 문자도 D로 바꾼다. |
+| m-p3-51-13 3번 | high | 가격이 이 표에 있다는 대사와 달리 제시된 메뉴표에는 가격이나 추가 비용 항목이 없다. | ‘Can you mark both meals on the order?’ ‘Yes, I’ll mark both.’로 바꾸고 번역도 맞춘다. |
+| m-p4-51-01 3번 | high | 3시 전 전화는 주소가 바뀌었을 때만 필요한데 질문이 조건 없이 묻는다. | ‘What should Mr. Delacroix do before three if the delivery address has changed?’로 바꾸고 번역에 같은 조건을 넣는다. |
+| m-p4-51-03 3번 | medium | 방송에서 ‘After filling’은 물을 병에 채우는 단계 뒤인데 발문은 상자 자체를 채웠다고 표현한다. | ‘What happens to each case after the bottles are filled?’와 ‘병에 물을 채운 뒤 각 상자는 어떻게 처리되는가?’로 바꾼다. |
+| m-p4-51-04 1번 | high | 해설은 결제 문의가 증가하지 않았다고 단정한다. 방송은 비밀번호 재설정 문의가 가장 빠르게 증가했다고만 한다. | ‘결제 문의 증가 여부는 언급되지 않았다’로 고친다. |
+| m-p4-51-09 1번 | high | 영어는 5시 정각을 포함하고 유류할증료 포함 단가를 제한한다. 한국어는 ‘5시 이후’이며 표의 단가는 유류할증료 포함 여부가 없다. | 한국어를 ‘오후 5시 정각 또는 그 이후’로 쓰고 표의 열 제목을 ‘Rate per parcel (including fuel surcharge)’로 명시한다. |
+| m-p5-51-04 | critical | 감사가 시작됐을 때부터 3주 동안 이체했다고 읽으면 A ‘transferred’도 문법과 의미에 맞는다. | ‘By the time the audit began in April’로 시작하고 ‘for the previous three weeks’로 기간을 명시한다. |
+| m-p5-51-05 | high | 해설은 주어와 목적어가 같아서 ‘herself’를 쓴다고 설명한다. 목적어는 전시 부스이며 ‘herself’는 주어의 강조 용법이다. | ‘herself는 주어가 직접 했음을 강조하며 빼도 문장이 성립한다’로 바꾼다. |
+| m-p5-51-16 | critical | 화면 D ‘refund’ 외에 ‘recommend that’ 절에 직설법을 허용하는 영어 용법에서는 A ‘refunds’도 성립한다. [코퍼스 연구](https://dokumenty.osu.cz/ff/journals/ostravajournal/6-2/2014_2_Krejcova.pdf) | A를 ‘to refund’, B를 ‘been refunded’, C를 ‘being refunded’로 바꿔 능동 mandative 절에 D만 남긴다. |
+| m-p5-51-20 | critical | ‘recover the repair costs’도 보험사가 수리비를 제삼자에게 회수한다는 뜻으로 성립한다. | 단서를 ‘so the customer would not have to pay the shop’으로 추가해 보험사가 비용을 부담한다는 상황을 확정한다. |
+| m-p5-51-22 | critical | ‘owing to a second valuation’은 이미 받은 평가의 결과로, ‘pending a second valuation’은 후속 평가를 기다리는 중으로 각각 문장이 성립한다. | 평가 뒤에 ‘which has yet to be carried out’를 넣어 대기 중임을 명시한다. |
+| m-p5-51-24 | high | 해설은 ‘awkward’를 목적격 보어라고 설명하지만 ‘briefing’ 앞에서 수식하며 실제 목적격 보어는 ‘even more uncomfortable’이다. | ‘awkward는 명사 briefing을 앞에서 수식한다’로 설명을 고친다. |
+| m-p6-51-01 4번 | high | ‘unclaimed’가 이름이나 소속을 확인할 수 없는 명찰이라고 하는 해설은 수령 여부를 뜻하는 지문과 다르다. | ‘신청자가 아직 수령하지 않은 명찰’로 바꾼다. |
+| m-p6-51-02 3번 | critical | ‘are limited’와 ‘have been limited’ 모두 해당 주차 공간의 현행 두 시간 제한을 나타낼 수 있다. 한국어 본문에는 두 시간도 빠져 있다. | 정답 외 동사구를 ‘limit’, ‘will limit’, ‘have limited’로 교체한다. 한국어는 ‘그 구역에서는 주차 시간이 두 시간으로 {3} 단속 담당자가 매일 오후 확인합니다’로 쓰고 정답 보기 ‘제한되며’를 넣는다. |
+| m-p6-51-03 3번 | critical | 정답 C는 ‘60 meals’라는 수량이 커피 휴식과 이틀의 점심을 포괄한다고 하고, 한국어는 수량을 ‘그 금액’으로 바꾼다. | C를 ‘That allows for thirty boxed lunches on each day.’ 및 ‘그러면 이틀 동안 하루에 도시락 30개씩 제공할 수 있습니다.’로 바꾼다. |
+| m-p6-51-04 3번 | high | ‘vans’를 한국어 본문에서 트럭으로 바꿨고, 정답 ‘편안한’을 넣으면 ‘승차감을 더 편안한 만들었다’가 된다. | 차량을 ‘밴’으로 통일하고 빈칸 문장을 ‘더 {3} 주행 환경을 만들었다’로 바꾼다. |
+| m-p7-51-02 1번 | medium | 공기 필터 청구서 번역의 ‘상자가당’은 오타다. | ‘상자당 24달러가 아닌 18달러’로 바꾼다. |
+| m-p7-51-03 1번 | high | 대화는 인원 마감이 오후 4시라고 한 뒤, 회의실 보류 기한이 제시되지 않았는데 정오에 놓친다고 단정한다. | 첫 발화에 ‘The hotel will hold the room only until 11 A.M., and the caterer needs a provisional count by four.’를 넣는다. |
+| m-p7-51-03 2번 | high | 한국어 문제는 식기 추가를 인용하지만 해당 영어 문항은 케이터링 업체에 잠정 12명을 알린다는 발화를 인용한다. | 인용구를 ‘일단 열두 명이라고 케이터링 업체에 알릴게요’로 맞춘다. |
+| m-p7-51-04 1번 | high | 기술자가 현장을 떠나기 전 항상 전송한다는 설명과 오프라인 상태에서 연결될 때까지 저장한다는 설명이 충돌한다. | ‘연결이 가능한 즉시 결과를 사무실에 전송한다’로 두 언어를 맞춘다. |
+| m-p7-51-06 1번 | critical | 9명을 수용할 수 있는 방을 묻는 발문에 A 알더와 C 신더가 모두 좌석 수를 충족한다. | ‘Which room is available for a nine-person meeting on Tuesday from 2 to 4 P.M.?’로 시간과 이용 가능 조건을 명시한다. |
+| m-p7-51-06 3번 | critical | 정답 A 외에 C의 월요일 9~11시 교육도 신더 회의실 예약표에 있다. | C를 ‘It is scheduled for noon on Monday.’로 교체하고 한국어에도 정오로 표기한다. |
+| m-p7-51-07 2번 | critical | 출하 후 조치에는 C의 이차 검수 도입과 D의 올바른 라벨 롤 장착이 모두 포함된다. | 발문을 ‘What new inspection step did the company introduce?’로 변경하고 한국어도 신규 검수 절차로 범위를 좁힌다. |
+| m-p7-51-09 4번 | critical | 한 발화에서 두 폴더의 이름을 각각 바꾸겠다고 한 직후 오래된 폴더를 그대로 둔다고 해 후속 행동을 하나로 확정할 수 없다. | 마지막 문장을 ‘I’ll leave the older folder’s contents as they are.’로 바꾸고 한국어에도 ‘내용은 그대로’라고 쓴다. |
+| m-p7-51-11 5번 | high | 본사로 폐기 확인증을 보내 달라는 요청을 묻는 보기 C의 영어 ‘addressed to’는 본사 명의로 작성하는 뜻으로도 읽힌다. | ‘Whether the certificate can be sent to the head office.’ 및 ‘확인증을 본사로 보내 줄 수 있는지’로 맞춘다. |
+| m-p7-51-12 3번 | critical | 목요일 신청을 ‘the following Friday’에 보냈다는 표현은 바로 다음 날 또는 그다음 주 금요일로 읽혀 5영업일 기한의 충족 여부가 달라진다. | 응시자가 날짜를 확정할 수 있도록 ‘the next morning, Friday’처럼 제출일을 명시하고 한국어 기한도 일치시킨다. |
+| m-p7-51-12 4번 | high | 해설은 고객 방문에 25달러가 적용된다고 하나 지문에는 출장 수당 액수가 없다. | ‘출장 수당은 가능하나 금액은 나와 있지 않다’라고 설명한다. |
+| m-p7-51-14 5번 | critical | 보증금을 돌려받기 전 지급액을 물으면 대여료 480달러와 보증금 200달러를 더한 680달러가 된다. 정답 D는 480달러다. | ‘What is the equipment rental fee, excluding the refundable deposit?’로 발문을 바꾸고 한국어에도 제외 조건을 쓴다. |
+| m-p7-51-15 4번 | high | S2 맥스의 표준 배송 기간은 8영업일이지만 주문 확정일과 원거리 여부가 없고 지문은 원거리 예외를 밝힌다. | ‘What is the listed standard delivery time for the model the firm needs?’로 바꾸고 한국어에도 표준 기간임을 명시한다. |
