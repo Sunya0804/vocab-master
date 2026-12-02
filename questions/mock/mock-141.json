@@ -1038,7 +1038,7 @@
           }
         ],
         "scriptKo": [
-          "안내 데스크에 방문하는 제빵사에게서 전화가 왔어요. 판매대 열쇠를 받기 전에 접이식 테이블을 내려놓고 싶대요.",
+          "방문 예정인 제빵사가 안내 데스크로 전화했어요. 판매대 열쇠를 받기 전에 접이식 테이블을 내려놓고 싶대요.",
           "실내 배송 접수처에서 맡아 주는 게 좋겠어요. 바깥 지붕이 있는 공간은 오전 판매자들의 상자로 가득 찼거든요.",
           "거기에 테이블을 몇 분 이상 둘 수 있나요? 등록 내용을 확인하는 데 시간이 걸릴 수도 있어요.",
           "네. 저희 주황색 끈을 손잡이에 둘러 묶고 이름표를 부착해 달라고 하세요.",
@@ -2817,7 +2817,7 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What tends to happen when a worker lifts a wide tray from knee height onto the cart?",
+            "q": "What tends to happen when a worker loads a wide tray onto the bottom shelf?",
             "choices": [
               "It tends to tip to one side.",
               "It becomes stuck beneath the boxes.",
@@ -2831,10 +2831,10 @@
                 "선반 위 문에 부딪힌다.",
                 "카트를 뒤로 민다."
               ],
-              "q": "폭이 넓은 쟁반을 무릎 높이에서 카트로 들어 올리면 어떤 일이 생기기 쉬운가?"
+              "q": "직원이 폭이 넓은 쟁반을 맨 아래 선반에 실을 때 어떤 일이 생기기 쉬운가?"
             },
             "answer": 0,
-            "explain": "(A)가 맞다. “the larger ones tend to tilt”는 큰 쟁반이 기울기 쉽다는 말이다. (C)는 문, (D)는 카트 자체의 움직임, (B)는 아래 선반에 둘 빈 상자의 위치와 혼동했다. tend to는 ~하기 쉽다이다."
+            "explain": "(A)가 맞다. “the wider ones tend to tilt”는 직원이 낮은 선반에 쟁반을 밀어 넣을 때 폭이 넓은 쟁반이 기울기 쉽다는 뜻이다. (C)는 문, (D)는 카트 자체의 움직임, (B)는 아래 선반에 둘 빈 상자의 위치와 혼동했다. tend to는 ~하기 쉽다이다."
           },
           {
             "type": "intention",
@@ -2876,7 +2876,7 @@
               "q": "화자는 기사에게 무엇을 해 달라고 할 예정인가?"
             },
             "answer": 2,
-            "explain": "(C)가 맞다. “ask a driver to load the cart”라고 한다. (A)는 선반 측정이 아니며, (B)는 빈 상자를 옮기지 않고, (D)는 보유 쟁반으로 배치를 시험한다. load는 짐을 싣다이다."
+            "explain": "(C)가 맞다. “ask a driver to load the cart”라고 한다. (A)는 선반 측정이 아니며, (B)는 빈 배송 상자를 교체하는 대신 맨 아래 선반에 둔다, (D)는 보유 쟁반으로 배치를 시험한다. load는 짐을 싣다이다."
           }
         ],
         "talkType": "meeting",
@@ -2887,7 +2887,7 @@
           },
           {
             "s": "M",
-            "t": "However, the bottom surface of the cart is quite high. If people lift a tray from their knees to the cart, the larger ones tend to tilt."
+            "t": "However, the bottom shelf is well below waist height. When people bend down to slide a tray onto it, the wider ones tend to tilt."
           },
           {
             "s": "M",
@@ -2904,7 +2904,7 @@
         ],
         "scriptKo": [
           "웩셀 급식 서비스에서는 새 쟁반을 두는 방법 세 가지를 시험했습니다. 배송 직원은 중간 선반을 비워 둘 수 있는 아래 선반을 선호합니다.",
-          "하지만 카트 바닥이 꽤 높습니다. 무릎 높이에서 카트로 들어 올리면 큰 쟁반은 기울기 쉽습니다.",
+          "하지만 맨 아래 선반은 허리보다 훨씬 낮습니다. 허리를 굽혀 쟁반을 선반에 밀어 넣을 때 넓은 쟁반은 기울기 쉽습니다.",
           "무거운 물건은 허리 높이에서 다루도록 하십시오.",
           "다음 시험에서는 폭이 가장 넓은 쟁반을 중간 선반으로 옮깁시다. 빈 배송 상자는 아래에 두십시오.",
           "배송 기사에게 카트에 쟁반을 실어 달라고 하고 우리가 각각 얼마나 기우는지 보겠습니다."
@@ -3054,7 +3054,7 @@
                 "책상을 독립 작업대 형태로 배치해야 한다.",
                 "콘센트를 다른 벽으로 옮겨야 한다."
               ],
-              "q": "화자는 “각 짝이 다시 독립 작업대를 쓸 수 있게 해 주실래요”라는 말로 무엇을 뜻하는가?"
+              "q": "화자는 “각 짝에게 다시 ‘섬’을 하나씩 마련해 주실래요”라는 말로 무엇을 뜻하는가?"
             },
             "answer": 2,
             "explain": "(C)가 맞다. 학생 두 명이 쟁반을 공유하도록 “a single line”으로 놓인 책상을 지난달 배치로 돌리려 한다. (A)는 공구 쟁반 공유를 포기하고 (D)는 이미 쓸 수 있는 콘센트, (B)는 이미 연결할 수 있는 기계다. island는 떨어져 배치한 작업대를 뜻한다."
@@ -3107,7 +3107,7 @@
         "scriptKo": [
           "이베트 님, 안녕하세요. 의복 제작 과정의 잰더 인입니다. 옆쪽 벽 공사가 끝났고 학생용 기계를 다시 평소 쓰던 콘센트에 연결할 수 있습니다.",
           "기사가 콘센트를 시험하면서 책상을 한 줄로 돌려 놓았더군요. 수리는 그렇게 할 수 있었지만 짝을 이룬 사람들은 그 배치로는 공구 쟁반을 공유할 수 없습니다.",
-          "각 짝이 다시 독립 작업대를 쓸 수 있게 해 주실래요?",
+          "각 짝에게 다시 ‘섬’을 하나씩 마련해 주실래요?",
           "높은 수납장 안쪽에 붙인 그림에 지난달 방 배치가 나옵니다.",
           "폭이 넓은 기계가 있는 책상을 옮기기 전에 전화해 주세요. 두 시에 와서 도울 수 있습니다."
         ],
@@ -4007,7 +4007,7 @@
               ]
             },
             "answer": 2,
-            "explain": "(C)가 맞다. 지난 학기와 달라진 방식은 “is supplying two meters this week”와 실습 시간표 조정 뒤 실행한다. (D)는 지금까지 실행, (B)는 실현되지 않은 가정, (A)는 과거에 진행 중인 일이 된다. follow a schedule은 일정에 따르다이다.",
+            "explain": "(C)가 맞다. “Starting next Monday”는 새 일정의 시작일이 미래임을 명시한다. 이번 주에 계측기 두 대를 받아 새 일정에 대비한다. (D)는 지금까지 실행, (B)는 실현되지 않은 가정, (A)는 과거에 진행 중인 일이 된다. follow a schedule은 일정에 따르다이다.",
             "blank": 2
           },
           {
@@ -4060,12 +4060,12 @@
         ],
         "paragraphs": [
           "Last term, teachers assessed the noise in each kitchen at the start of the day. All the ovens and mixers were switched off for those tests. A student later pointed out that the room sounded quite different when several classes were using the equipment. {1}",
-          "Tests in the east kitchen {2} a different schedule. The electrician is supplying two meters this week, and the class timetable has been adjusted so that one set of readings can be taken during practical work. The quiet reading will still be taken first.",
+          "Starting next Monday, tests in the east kitchen {2} a different schedule. The electrician is supplying two meters this week, and the class timetable has been adjusted so that one set of readings can be taken during practical work. The quiet reading will still be taken first.",
           "Put the two meters on separate benches {3} the instructor can compare readings from different parts of the room. Record each location {4} before turning on any of the kitchen equipment."
         ],
         "paragraphsKo": [
           "지난 학기에 교사들은 하루가 시작될 때 각 주방의 소음을 평가했습니다. 그 시험에서는 모든 오븐과 혼합기를 꺼 두었습니다. 이후 한 수강생이 여러 반에서 장비를 쓸 때는 주방에서 나는 소리가 꽤 다르다고 지적했습니다. {1}",
-          "동쪽 주방의 시험은 다른 일정을 {2}. 전기 기사가 이번 주에 계측기 두 대를 제공하며 실습 중 한 번 측정할 수 있게 수업 시간표를 조정했습니다. 조용한 상태의 측정은 여전히 먼저 합니다.",
+          "다음 월요일부터 동쪽 주방의 시험은 다른 일정을 {2}. 전기 기사가 이번 주에 계측기 두 대를 제공하며 실습 중 한 번 측정할 수 있게 수업 시간표를 조정했습니다. 조용한 상태의 측정은 여전히 먼저 합니다.",
           "강사가 주방의 서로 다른 부분에서 나온 측정값을 비교할 수 {3} 계측기 두 대를 다른 조리대에 두십시오. 어떤 주방 장비도 켜기 전에 각 위치를 {4} 기록하십시오."
         ],
         "id": "m-p6-141-02",
@@ -4171,7 +4171,7 @@
         ],
         "paragraphsKo": [
           "수강생들은 녹음 인터뷰 두 개를 비교하는 과제로 방금 바꾸었습니다. 개인 헤드폰을 쓸 수 있지만 교실에는 책상마다 연결 단자가 하나뿐입니다. {1} 두 명이 각자 헤드폰을 동시에 연결하지 못합니다.",
-          "도서관은 금요일까지 조용한 방을 쓰라고 했습니다. 미디어 보조 직원이 어제 단자 분배기를 가져왔고 첫 두 조는 점심 뒤 인터뷰를 들었습니다. 수강생들은 그 순서부터 이 과제에 그 방을 {2}. 지금 두 조가 더 그 방에 있으며 내일이 끝나면 네 조가 모두 과제를 마칠 것입니다.",
+          "도서관은 금요일까지 조용한 방을 쓰라고 했습니다. 미디어 보조 직원이 어제 단자 분배기를 가져왔고 첫 두 조는 점심 뒤 인터뷰를 들었습니다. 수강생들은 그 세션 이후 이 과제에 그 방을 {2}. 지금 두 조가 더 그 방에 있으며 내일이 끝나면 네 조가 모두 과제를 마칠 것입니다.",
           "금요일 이후에 {3} 이용이 필요하면 도서관에 알려 주세요. 입구 옆에 {4} 예약 양식을 사용하십시오."
         ],
         "id": "m-p6-141-03",
@@ -4230,9 +4230,9 @@
             ],
             "ko": {
               "choices": [
-                "이용할 수 있는",
+                "이용하게 하다",
                 "제공되는",
-                "이용 가능 상태인",
+                "이용 가능성",
                 "이용할 수 있게"
               ]
             },
@@ -4965,7 +4965,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which position does the following sentence belong? “Before you judge the stability of the walkway, see that the boards form a continuous surface in that first section.”",
+            "q": "In which position does the following sentence belong? “The stability check described next is meaningful only if the boards just laid on the east side form a continuous surface.”",
             "choices": [
               "[1]",
               "[2]",
@@ -4979,10 +4979,10 @@
                 "[3]",
                 "[4]"
               ],
-              "q": "다음 문장이 들어갈 위치는 어디인가? “보행판의 안정성을 판단하기 전에 첫 구간에서 판자들이 끊기지 않는 표면을 이루는지 확인하세요.”"
+              "q": "다음 문장이 들어갈 위치는 어디인가? “동쪽에 방금 깐 판자가 끊김 없이 이어져 있어야 아래의 안정성 점검이 의미가 있습니다.”"
             },
             "answer": 2,
-            "explain": "(C)가 맞다. “Lay those boards along the east side”를 보면, “that first section”은 직전의 동쪽 위치를 가리키고 뒤 문장이 안정성 평가 기준을 준다. (A)는 자를 판자를 소개하기 전이다. (B)는 판자를 잘랐지만 어디에 깔지 아직 말하지 않아 that first section의 지시 대상이 없다. (D)는 안정성 평가의 기준을 이미 제시한 뒤라 검사 순서가 늦다. continuous는 끊기지 않는이라는 뜻이다."
+            "explain": "(C)가 맞다. “Lay those boards along the east side”를 보면, 동쪽에 깐 판자가 선행사이고 “the stability check described next”가 뒤에서 설명할 흔들림 점검을 예고한다. (A)는 자를 판자를 소개하기 전이다. (B)는 판자를 잘랐지만 동쪽에 깔라는 지시가 아직 나오지 않았다. (D)의 바로 뒤에는 남은 자재를 보관하라는 지시가 나오며 안정성 조건은 이미 앞에서 설명했다. continuous는 끊기지 않는이라는 뜻이다."
           }
         ],
         "setType": "single",
