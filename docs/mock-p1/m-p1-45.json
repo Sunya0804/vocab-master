@@ -1,0 +1,182 @@
+[
+  {
+    "id": "m-p1-45-01",
+    "test": 45,
+    "difficulty": 3,
+    "photoType": "single",
+    "place": "lab",
+    "image": "images/mock/m1-45-1-v2.webp",
+    "alt": "여자가 실험대 위 현미경 옆에 서서 접안렌즈 쪽을 내려다보고 있다. 오른쪽에는 작은 시료병이 있다.",
+    "choices": [
+      "She's cleaning the lens of a camera.",
+      "She's putting a slide into a box.",
+      "A woman is standing next to a microscope.",
+      "She's writing results in a notebook."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "여자가 카메라 렌즈를 닦고 있다.",
+        "여자가 슬라이드를 상자에 넣고 있다.",
+        "여자가 현미경 옆에 서 있다.",
+        "여자가 공책에 결과를 적고 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "action",
+      "absent"
+    ],
+    "explain": "(C) ‘next to a microscope’는 현미경 옆이라는 뜻이다. 여자는 실험대의 받침과 원통형 접안렌즈가 있는 장비 옆에 서 있다. (A)는 카메라 렌즈를 천으로 닦지 않는다, (B)는 손에 든 슬라이드를 상자에 넣지 않는다, (D)는 여자가 노트에 글을 쓰고 있지 않다."
+  },
+  {
+    "id": "m-p1-45-02",
+    "test": 45,
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "store",
+    "image": "images/mock/m1-45-2-v2.webp",
+    "alt": "남자가 수리대 위에 놓인 휴대전화의 화면을 작은 흡착 도구로 들어 올리고 있다. 옆에는 공구들이 놓여 있다.",
+    "choices": [
+      "A man is repairing a phone at a counter.",
+      "A man is selling a phone to a customer.",
+      "A man is taking a photo with a phone.",
+      "A man is charging a phone on a stand."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "남자가 카운터에서 휴대전화를 수리하고 있다.",
+        "남자가 손님에게 휴대전화를 팔고 있다.",
+        "남자가 휴대전화로 사진을 찍고 있다.",
+        "남자가 거치대에서 휴대전화를 충전하고 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "action",
+      "association"
+    ],
+    "explain": "(A) ‘repairing a phone’는 휴대전화를 수리하는 동작이다. 남자의 손 아래 흡착 도구가 전화기 본체에서 벌어진 화면에 붙어 있다. (B)는 전화기를 사는 손님은 없다, (C)는 전화기를 들어 촬영하는 모습이 없다, (D)는 전화기 본체는 충전 받침대가 아닌 탁자에 놓여 있다."
+  },
+  {
+    "id": "m-p1-45-03",
+    "test": 45,
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "restaurant",
+    "image": "images/mock/m1-45-3-v2.webp",
+    "alt": "남자가 두 손으로 든 휴대전화를 탁자 위 접시의 음식 쪽 아래로 기울이고 있다.",
+    "choices": [
+      "A man is reading a menu on a tablet.",
+      "A man is taking a picture of a dish with his phone.",
+      "A man is paying for a meal with a card.",
+      "A man is carrying a tray to a table."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "남자가 태블릿으로 메뉴를 읽고 있다.",
+        "남자가 휴대전화로 음식 사진을 찍고 있다.",
+        "남자가 카드로 식사 값을 치르고 있다.",
+        "남자가 쟁반을 들고 테이블로 가고 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "absent",
+      "action"
+    ],
+    "explain": "(B) ‘taking a picture of a dish’는 접시에 담긴 음식의 사진을 찍는다는 뜻이다. 남자가 들어 올린 휴대전화의 카메라 쪽이 음식 접시를 향한다. (A)는 크기가 큰 태블릿 메뉴가 없다, (C)는 결제 카드나 받아 가는 사람이 없다, (D)는 접시는 쟁반에 실려 이동하지 않고 탁자에 놓여 있다."
+  },
+  {
+    "id": "m-p1-45-04",
+    "test": 45,
+    "difficulty": 3,
+    "photoType": "group",
+    "place": "office",
+    "image": "images/mock/m1-45-4-v2.webp",
+    "alt": "여자가 옆에 선 남자 셔츠의 어깨 가까이에 손을 대고 있다. 손 바로 아래 작은 마이크와 가는 선이 보인다.",
+    "choices": [
+      "A woman is tying a necktie for a man.",
+      "A woman is measuring a man's shoulders.",
+      "They're listening to music on headphones.",
+      "A woman is attaching a microphone to a man's shirt."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "여자가 남자의 넥타이를 매 주고 있다.",
+        "여자가 남자의 어깨 치수를 재고 있다.",
+        "두 사람이 헤드폰으로 음악을 듣고 있다.",
+        "여자가 남자의 셔츠에 마이크를 달고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "association",
+      "absent"
+    ],
+    "explain": "(D) ‘attaching a microphone to a man's shirt’는 남자의 셔츠에 마이크를 부착하는 동작이다. 여자의 손이 남자 셔츠 위 작은 집게형 마이크에 닿아 있다. (A)는 여자가 매는 넥타이가 없다, (B)는 어깨를 잴 줄자가 없다, (C)는 두 사람 모두 헤드폰을 쓰고 있지 않다."
+  },
+  {
+    "id": "m-p1-45-05",
+    "test": 45,
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "office",
+    "image": "images/mock/m1-45-5-v2.webp",
+    "alt": "두 사람이 나란히 서서 탁자에 펼쳐진 인쇄물을 내려다보고 있다.",
+    "choices": [
+      "They're folding posters into envelopes.",
+      "Two people are looking at printed sheets on a table.",
+      "They're hanging a large poster on the wall.",
+      "One of them is cutting paper with a knife."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "두 사람이 포스터를 접어 봉투에 넣고 있다.",
+        "두 사람이 탁자 위 인쇄물을 살펴보고 있다.",
+        "두 사람이 큰 포스터를 벽에 걸고 있다.",
+        "한 사람이 칼로 종이를 자르고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "position",
+      "action"
+    ],
+    "explain": "(B) ‘printed sheets on a table’는 탁자 위에 펼쳐진 인쇄물이라는 뜻이다. 두 사람 모두 탁자 위 종이 쪽을 보고 있다. (A)는 종이를 접어 넣을 봉투가 보이지 않는다, (C)는 벽에는 포스터가 걸려 있지 않다, (D)는 칼로 종이를 자르는 손동작이 없다."
+  },
+  {
+    "id": "m-p1-45-06",
+    "test": 45,
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "transport",
+    "image": "images/mock/m1-45-6-v2.webp",
+    "alt": "바퀴와 발판, 세로 조향대가 달린 전동 킥보드 세 대가 서 있다. 각 킥보드 가까이에 충전 거치대와 케이블이 보인다.",
+    "choices": [
+      "Some scooters are being ridden along the sidewalk.",
+      "A row of bicycles has been chained to a fence.",
+      "Several scooters are parked at a charging rack.",
+      "The scooters have been laid flat on the ground."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "킥보드 몇 대가 보도를 따라 달리고 있다.",
+        "자전거 여러 대가 울타리에 묶여 있다.",
+        "킥보드 여러 대가 충전 거치대에 세워져 있다.",
+        "킥보드들이 바닥에 눕혀져 있다."
+      ]
+    },
+    "trap": [
+      "being",
+      "association",
+      "position"
+    ],
+    "explain": "(C) ‘parked at a charging rack’는 충전 거치대에 세워 두었다는 뜻이다. 킥보드 세 대가 바퀴를 바닥에 댄 채 케이블로 거치대에 연결돼 있다. (A)는 킥보드에 올라타서 움직이는 사람이 없다, (B)는 거치대 옆에 자전거가 없다, (D)는 발판이 바닥에 눕거나 킥보드가 쓰러져 있지 않다."
+  }
+]
