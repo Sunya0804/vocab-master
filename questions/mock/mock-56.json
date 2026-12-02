@@ -490,7 +490,7 @@
           "q": "배관공이 주방 누수를 고쳤나요?",
           "choices": [
             "주방은 아래층에 있어요.",
-            "네, 배관을 막았어요.",
+            "네, 배관에서 새는 부분을 막았어요.",
             "배관공은 시간당 요금을 받아요."
           ]
         },
@@ -498,7 +498,7 @@
           "wh-mismatch",
           "related-word"
         ],
-        "explain": "“He sealed the pipe”(배관을 밀봉했다)는 (B)가 누수를 수리했는지 확인할 근거다. (A)는 주방의 위치, (C)는 배관공의 요금 계산 방식을 말한다. seal the pipe는 배관을 밀봉하다라는 뜻이다.",
+        "explain": "“He sealed the pipe”(배관에서 새는 부분을 막았다)는 (B)가 누수를 수리했는지 확인할 근거다. (A)는 주방의 위치, (C)는 배관공의 요금 계산 방식을 말한다. seal the pipe는 배관을 밀봉해 새지 않게 하다라는 뜻이다.",
         "test": 56,
         "id": "m-p2-56-12"
       },
@@ -637,7 +637,7 @@
         "difficulty": 3,
         "q": "The new interns don't need a parking permit, do they?",
         "choices": [
-          "Permits are free for interns.",
+          "Parking maps are free for interns.",
           "Interns start on Monday.",
           "Actually, they do for the garage."
         ],
@@ -645,7 +645,7 @@
         "ko": {
           "q": "새 인턴들은 주차증이 필요 없죠?",
           "choices": [
-            "인턴에게 주차증은 무료예요.",
+            "인턴에게 주차장 지도는 무료예요.",
             "인턴은 월요일에 시작해요.",
             "사실 주차장에는 필요해요."
           ]
@@ -654,7 +654,7 @@
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "“They do for the garage”(주차장에서는 허가증이 필요하다)라는 (C)는 허가증이 필요 없을 것이라는 추측을 바로잡는다. (A)는 허가증이 무료인지, (B)는 인턴이 언제 일을 시작하는지 말한다. parking permit은 주차 허가증이다.",
+        "explain": "“They do for the garage”(주차장에서는 허가증이 필요하다)라는 (C)는 허가증이 필요 없을 것이라는 추측을 바로잡는다. (A)는 주차장 지도의 요금을, (B)는 인턴이 언제 일을 시작하는지 말한다. parking permit은 주차 허가증이다.",
         "test": 56,
         "id": "m-p2-56-18"
       },
@@ -893,7 +893,7 @@
             "q": "Where is the adapter that works kept?",
             "choices": [
               "In the projector box",
-              "In the desk drawer",
+              "In the laptop bag",
               "In the blue case",
               "With the HDMI cable"
             ],
@@ -902,12 +902,12 @@
               "q": "작동하는 어댑터는 어디에 보관되어 있는가?",
               "choices": [
                 "프로젝터 상자 안",
-                "책상 서랍 안",
+                "노트북 가방 안",
                 "파란 케이스 안",
                 "HDMI 케이블과 함께"
               ]
             },
-            "explain": "“The silver one in the blue case should work”(파란 케이스의 은색 제품이라면 작동할 것이다)에서 정답은 (C)다. (A)의 프로젝터는 신호 상태를 표시하고, (B)의 서랍에는 구형용 검은색 제품이 있으며, (D)의 HDMI 케이블은 회의실에 있지만 노트북 포트와 맞지 않는다. case는 여기서 수납 케이스다."
+            "explain": "“The silver one in the blue case should work”(파란 케이스의 은색 제품이라면 작동할 것이다)에서 정답은 (C)다. (A)의 프로젝터는 신호 상태를 표시하고, (B)의 노트북 가방은 보관 장소로 언급되지 않으며, (D)의 HDMI 케이블은 회의실에 있지만 노트북 포트와 맞지 않는다. case는 여기서 수납 케이스다."
           },
           {
             "type": "reason",
@@ -1445,7 +1445,7 @@
           },
           {
             "s": "M2",
-            "t": "I can take notes and send a summary to anyone who can't attend."
+            "t": "I can turn your notes into a summary for anyone who can't attend."
           },
           {
             "s": "W",
@@ -1462,7 +1462,7 @@
           "네, 바뀌었어요. 새 플랫폼 때문에 주최 측이 어제 인원을 줄였대요.",
           "그럼 누를 보낼까요? 영업팀이 제품을 제일 잘 알죠.",
           "영업 담당 두 명에 저요. 채팅 창으로 들어오는 질문은 제가 처리할게요.",
-          "제가 메모를 해서 못 듣는 분들께 요약을 보낼게요.",
+          "참석하시는 분들의 메모를 받아 못 듣는 분들께 요약을 보낼게요.",
           "좋아요. 녹화도 가능할까요? 동부 지점에서 사본을 요청했거든요.",
           "녹화가 허용되는지 확인해 볼게요. 되면 금요일에 링크를 공유할게요."
         ],
@@ -1993,7 +1993,7 @@
                 "부서별로 나눠 낸다"
               ]
             },
-            "explain": "“Let’s hold the payment until then”(그때까지 지급을 보류하자)이라고 하므로 (C)다. (A)와 달리 청구일이 28일까지 남았고, (B)처럼 취소하기 전에 유효한 구매인지 확인한다. (D)의 부서 간 분할보다 카드 사용자를 먼저 확인한다. hold payment는 지급을 보류하다이다."
+            "explain": "“Let’s hold the payment until then”(그때까지 지급을 보류하자)이라고 하므로 (C)다. (A)와 달리 지급 기한은 28일이고, (B)처럼 취소하기 전에 유효한 구매인지 확인한다. (D)의 부서 간 분할보다 카드 사용자를 먼저 확인한다. hold payment는 지급을 보류하다이다."
           }
         ]
       },
@@ -2709,7 +2709,7 @@
             "q": "Why is the workshop kept cool?",
             "choices": [
               "For the visitors' comfort",
-              "To protect the lubricants",
+              "To keep the lubricants behaving consistently",
               "To speed up the demonstration",
               "To keep the master clock running"
             ],
@@ -2718,7 +2718,7 @@
               "q": "작업실을 서늘하게 유지하는 이유는 무엇인가?",
               "choices": [
                 "방문객의 편의를 위해서",
-                "윤활유를 보호하려고",
+                "윤활유의 특성을 일정하게 유지하려고",
                 "시연을 빨리 진행하려고",
                 "기준 시계를 작동시키려고"
               ]
@@ -2731,7 +2731,7 @@
             "choices": [
               "To advertise the watches in the display room",
               "To explain why the workshop is cool",
-              "To justify the slow, careful assembly",
+              "To explain why the assembly is done so carefully",
               "To request a new measuring tool"
             ],
             "answer": 2,
@@ -2740,7 +2740,7 @@
               "choices": [
                 "전시실의 시계를 광고하려고",
                 "작업실이 서늘한 이유를 설명하려고",
-                "느리고 꼼꼼한 조립 방식을 정당화하려고",
+                "왜 조립을 그렇게 꼼꼼히 하는지 설명하려고",
                 "새 측정 도구를 요청하려고"
               ]
             },
@@ -3204,7 +3204,7 @@
           }
         ],
         "scriptKo": [
-          "안녕하세요, 알든 씨, 윌로우벤드 통역의 테사 미로입니다. 화요일 공급업체 방문 건으로 걸어오신 전화를 받았습니다.",
+          "안녕하세요, 알든 씨, 윌로우벤드 통역의 테사 미로입니다. 화요일 공급업체 방문 건으로 전화 주셔서 다시 연락드립니다.",
           "기술 용어를 다룰 수 있는 분을 요청하셨는데, 저희에게 고객사 공장에서 일한 경험이 있는 통역사가 있습니다.",
           "다만 그분은 스페인어가 아니라 포르투갈어를 하시므로 보내주신 일정을 한 번 확인해야 할 것 같습니다.",
           "'언어는 유연하게 생각하고 있다'라고 말씀하셨을 때, 오후 세션까지 포함된 건지 확실하지 않았습니다.",
@@ -4014,7 +4014,7 @@
         ],
         "answer": 1,
         "ko": "지원자는 채용 대상으로 고려되기 전에 온라인 신청서를 모두 작성해야 한다.",
-        "explain": "채용 검토 대상이 되기 전에 양식 제출을 마쳐야 하므로 (B)가 맞다. (A)는 검토받지 않는 경우만을 조건으로 만든다. (C)는 양보를 나타내고, (D)는 검토될지 여부와 상관없다는 의미가 된다. be considered for는 ~의 후보로 검토되다이다."
+        "explain": "채용 검토 대상이 되기 전에 양식 작성을 마쳐야 하므로 (B)가 맞다. (A)는 검토받지 않는 경우만을 조건으로 만든다. (C)는 양보를 나타내고, (D)는 검토될지 여부와 상관없다는 의미가 된다. be considered for는 ~의 후보로 검토되다이다."
       },
       {
         "id": "m-p5-56-29",
@@ -4898,20 +4898,20 @@
           },
           {
             "type": "detail",
-            "q": "What must accompany a card worth more than fifty units?",
+            "q": "What must be attached to the file entry for a card worth more than fifty units?",
             "choices": [
               "A receipt from the central store",
               "A note left in the envelope",
-              "The director's attached approval",
+              "The regional director's signed approval",
               "The team leader's business reason"
             ],
             "answer": 2,
             "ko": {
-              "q": "50단위를 넘는 카드에는 무엇이 함께 있어야 하는가?",
+              "q": "50단위를 넘는 카드의 고객 파일 기록에 무엇을 첨부해야 하는가?",
               "choices": [
                 "중앙 보관소의 영수증이다.",
                 "봉투에 남긴 메모이다.",
-                "이사가 첨부한 승인이다.",
+                "지역 이사가 서명한 승인서이다.",
                 "팀장이 적은 업무 이유이다."
               ]
             },
@@ -4936,7 +4936,7 @@
                 "반납된"
               ]
             },
-            "explain": "“Approval depends on the value”라는 문맥에서 팀장이 한도 이하 카드를 cleared한다고 했으므로 (B)의 승인했다가 맞다. (A)는 개수를 세다, (C)는 카드를 건네다, (D)는 미사용 카드를 돌려보내다이다. clear는 이 문맥에서 사용을 승인하다이다.",
+            "explain": "“Approval depends on the value”라는 문맥에서 한도 이하 카드가 팀장에게 승인된다고 했으므로 (B)의 ‘승인된’이 맞다. (A)는 개수를 세다, (C)는 카드를 건네다, (D)는 미사용 카드를 돌려보내다이다. clear는 이 문맥에서 사용을 승인하다이다.",
             "ref": {
               "passage": 0,
               "paragraph": 1
@@ -5038,7 +5038,7 @@
             ],
             "body": [
               "측정값은 사무실에 있는 휴대용 온도계가 아니라 문에 부착된 계기판에서 읽습니다. 허용 범위를 벗어난 값이 나오면 다음 측정 전에 마지막 열에 적힌 조치를 실행해야 하며, 근무 종료 시에 메모만 남기는 것으로는 부족합니다. 휴대용 온도계는 조치 이후에 결과를 확인할 때만 사용합니다.",
-              "기준 범위를 벗어난 측정이 두 번 나온 배송 차례는 담당자가 기록지에 서명할 때까지 물류 센터에 보류됩니다. 각 항목은 측정한 사람의 이니셜을 적습니다. 칸이 비어 있으면 측정을 하지 않았다는 뜻이며 범위 초과와 같이 취급합니다. 문의 계기판은 비교할 수 있도록 항상 같은 지점에서 읽습니다. 배송 전표에서 베껴 적은 값은 계기판 수치와 같아도 인정되지 않습니다. 위 수치는 5월 11일의 마지막 측정 이후 출발할 예정인 배송편의 기록입니다."
+              "기준 범위를 벗어난 측정이 두 번 나온 배송 차례는 감독자가 기록지에 서명할 때까지 물류 센터에 보류됩니다. 각 항목은 측정한 사람의 이니셜을 적습니다. 칸이 비어 있으면 측정을 하지 않았다는 뜻이며 범위 초과와 같이 취급합니다. 문의 계기판은 비교할 수 있도록 항상 같은 지점에서 읽습니다. 배송 전표에서 베껴 적은 값은 계기판 수치와 같아도 인정되지 않습니다. 위 수치는 5월 11일의 마지막 측정 이후 출발할 예정인 배송편의 기록입니다."
             ]
           }
         ],
@@ -5104,7 +5104,7 @@
                 "담당자 서명 없이는 출발할 수 없었다."
               ]
             },
-            "explain": "“A run with two out-of-range readings is held at the depot until a supervisor signs”라는 규칙이 5°C와 0°C가 기록된 배송에 적용돼 (D)다. (A)의 정기 측정은 문 계기판으로 했고, (B)의 오후 6시는 재측정 지시다. (C)와 달리 측정자가 항목마다 이니셜을 남긴다. out of range는 허용 범위를 벗어난이다."
+            "explain": "“A run with two out-of-range readings is held at the depot until a supervisor signs”라는 규칙이 5°C와 0°C가 기록된 배송에 적용돼 (D)다. (A)의 정기 측정은 문 계기판으로 했고, (B)의 오후 6시는 재측정 지시다. (C)와 달리 기록지는 근무 조장이 작성한다. out of range는 허용 범위를 벗어난이다."
           }
         ]
       },
@@ -5287,7 +5287,7 @@
                 "기록하는"
               ]
             },
-            "explain": "두 지표를 한 게시판에 둬 한쪽을 개선하려고 다른 쪽을 sacrificing할 수 없다는 문맥이어서 (C)가 맞다. (A)는 단순히 무시하다, (B)는 값을 측정하다, (D)는 측정값을 기록하다이다. sacrifice one figure는 지표 하나를 희생하다이다.",
+            "explain": "“a team cannot improve one figure by sacrificing the other”는 한 지표의 개선을 위해 다른 지표를 포기해서는 안 된다는 뜻이므로 (C)가 맞다. (A)는 단순히 무시하다, (B)는 값을 측정하다, (D)는 측정값을 기록하다이다. sacrifice one figure는 지표 하나를 희생하다이다.",
             "ref": {
               "passage": 0,
               "paragraph": 2
@@ -5333,7 +5333,7 @@
                 "[4]"
               ]
             },
-            "explain": "“This pattern”은 무언가 확인하고 연락하겠다고 한 뒤 재문의가 많았다는 바로 앞의 관찰을 받는다. 이어 고객이 회신 시각을 안내받지 못한 이유를 설명하므로 (B)다. (A)는 반복 통화를 정의하기 전, (C)는 문구를 바꾼 후, (D)는 통화 시간이 줄었다는 결과 뒤다. point to a gap은 빠진 부분을 가리키다이다."
+            "explain": "“many callbacks followed a promise”는 확인 후 연락하겠다는 약속 뒤에 재문의가 많았다는 내용이다. 삽입문의 This pattern이 이 관찰을 받는다. 이어 고객이 회신 시각을 안내받지 못한 이유를 설명하므로 (B)다. (A)는 반복 통화를 정의하기 전, (C)는 문구를 바꾼 후, (D)는 통화 시간이 줄었다는 결과 뒤다. point to a gap은 빠진 부분을 가리키다이다."
           }
         ]
       },
@@ -5743,7 +5743,7 @@
           },
           {
             "type": "inference",
-            "q": "Which delivery can be unloaded as soon as it arrives?",
+            "q": "Which delivery can be unloaded as soon as it arrives without needing a quality inspection?",
             "choices": [
               "Northline Foods",
               "Bramble Dairy",
@@ -5753,7 +5753,7 @@
             "answer": 0,
             "crossRef": true,
             "ko": {
-              "q": "어느 화물이 도착하자마자 하역될 수 있는가?",
+              "q": "어느 화물이 별도의 품질 검사 없이 도착하자마자 하역될 수 있는가?",
               "choices": [
                 "노스라인 푸즈",
                 "브램블 데어리",
@@ -5761,7 +5761,7 @@
                 "세 화물 모두 아니다"
               ]
             },
-            "explain": "노스라인은 오전 8시 20분에 오고 현장 측정치가 4도여서 지정 시간과 온도 기준을 함께 만족하므로 (A)다. (B)의 7도는 검사 대상, (C)의 오전 10시 30분은 하역 시간 밖이다. (D)와 달리 노스라인만 즉시 가능하다. set aside는 별도로 떼어 두다이다."
+            "explain": "“the reading from our depot probe was also 4 degrees”에서 오전 8시 20분에 도착한 노스라인의 현장 측정치는 4도여서 지정 시간과 온도 기준을 함께 만족하므로 (A)다. (B)의 7도는 검사 대상, (C)의 오전 10시 30분은 하역 시간 밖이다. (D)와 달리 노스라인만 추가 품질 검사 없이 즉시 하역할 수 있다. set aside는 별도로 떼어 두다이다."
           },
           {
             "type": "inference",
@@ -6923,7 +6923,7 @@
           },
           {
             "type": "inference",
-            "q": "Which supply will be covered by a standard case?",
+            "q": "Which supply can now be ordered in a standard case without waiting for another reply?",
             "choices": [
               "Tape",
               "Labels",
@@ -6933,7 +6933,7 @@
             "answer": 2,
             "crossRef": true,
             "ko": {
-              "q": "어느 품목이 표준 케이스로 주문될 것인가?",
+              "q": "추가 회신을 기다리지 않고 지금 표준 상자 단위로 주문할 수 있는 품목은 무엇인가?",
               "choices": [
                 "테이프",
                 "라벨",
