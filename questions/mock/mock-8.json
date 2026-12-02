@@ -459,7 +459,7 @@
           "q": "임대한 프레스의 소유권은 언제 우리에게 넘어오나요?",
           "choices": [
             "프레스 무게는 2톤이 넘어요.",
-            "이전 양식에는 참조 번호가 있어요.",
+            "소유권 이전 양식에는 참조 번호가 있어요.",
             "마지막 할부금을 지급한 후에요."
           ]
         },
@@ -467,7 +467,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "“After the final installment is paid”는 최종 할부금이 지급된 뒤 임차 장비의 소유권이 넘어온다는 (C)다. (A)의 2톤은 장비 무게이고 (B)의 참조 번호는 이전 서류를 식별할 때 쓴다.",
+        "explain": "“After the final installment is paid”는 최종 할부금이 지급된 뒤 임차 장비의 소유권이 넘어온다는 (C)다. (A)의 2톤은 장비 무게이고 (B)의 참조 번호는 소유권 이전 양식을 식별할 뿐 언제 소유권이 넘어가는지는 알려 주지 않는다.",
         "test": 8,
         "id": "m-p2-8-11"
       },
@@ -918,7 +918,7 @@
                 "여자의 회원 카드에서"
               ]
             },
-            "explain": "'the model number printed inside the arm of your glasses'는 모델 번호가 안경 다리 안쪽에 인쇄돼 있다는 뜻이므로 (A)다. (B)의 영수증과 (D)의 회원증을 요구하지 않고 (C)의 차광판 포장은 아직 주문 전이다."
+            "explain": "'the model number printed inside the arm of your glasses'는 모델 번호가 안경 다리 안쪽에 인쇄돼 있다는 뜻이므로 (A)다. (B)의 영수증과 (D)의 회원증을 요구하지 않고 (C)의 차광판은 매장에 없어 그 포장에서 번호를 찾는 상황이 아니다."
           },
           {
             "type": "detail",
@@ -1151,7 +1151,7 @@
                 "고용주가 상세 구매 내역을 요구한다."
               ]
             },
-            "explain": "“My office needs an itemized receipt”에서 itemized는 구입 내역이 항목별로 나온다는 뜻이므로 (D)다. (A)의 가격 비교 대신 회사 비용을 증빙하려는 것이고 (B)와 달리 친구는 따로 결제한다. (C)의 서명을 받는 카드 전표만으로는 회사가 원하는 내역을 보여 주지 못한다."
+            "explain": "“My office needs an itemized receipt”에서 itemized는 구입 내역이 항목별로 나온다는 뜻이므로 (D)다. (A)의 가격 비교 대신 회사 비용을 증빙하려는 것이고 (B)와 달리 친구는 따로 결제한다. (C)의 식당 서명 요구는 나오지 않는다. 회사는 카드 결제 전표에 없는 품목별 내역이 필요하다."
           }
         ]
       },
@@ -2514,7 +2514,7 @@
                 "새 설명 카드"
               ]
             },
-            "explain": "'please remove the old vouchers from the reception drawer'라고 했으므로 월요일부터 단말기가 받지 않는 예전 할인권을 치우는 (C)가 맞다. (A)의 방문 기록부에는 새 안내 카드를 두고 (B)의 단말기나 (D)의 새 카드를 없애지 않는다."
+            "explain": "'please remove the old vouchers from the reception drawer'라고 했으므로 월요일부터 단말기가 받지 않는 예전 할인권을 치우는 (C)가 맞다. (A)의 방문객 서명부 옆에는 새 카드를 세워 둔다. (B)의 결제기 화면과 (D)의 새 카드는 치우라는 대상이 아니다."
           }
         ]
       },
@@ -3481,7 +3481,7 @@
         "test": 8,
         "type": "verb",
         "difficulty": 2,
-        "q": "The series of guided demonstrations on lock repair ------- attracted more locksmiths than the organizer expected.",
+        "q": "This series of guided demonstrations on lock repair ------- attracted more locksmiths than the organizer expected.",
         "choices": [
           "has",
           "have",
@@ -3489,8 +3489,8 @@
           "were"
         ],
         "answer": 0,
-        "ko": "잠금장치 수리에 관한 일련의 안내 시연은 주최자의 예상보다 많은 열쇠 기술자를 끌어모았다.",
-        "explain": "'the series of guided demonstrations'의 중심은 단수 series이고 시연들이 자물쇠 기술자를 끌어모은 결과를 나타낸다. attracted와 결합하는 (A) has가 맞다. (B)는 복수 주어에 쓰고 (C)와 (D)의 수동태로는 뒤의 기술자를 attracted의 목적어로 둘 수 없다."
+        "ko": "잠금장치 수리를 안내하는 이 시연 시리즈는 주최자의 예상보다 많은 열쇠 기술자를 끌어모았다.",
+        "explain": "'This series of guided demonstrations'에서 this는 하나의 시리즈를 가리킨다. 이 단수 주어와 과거분사 attracted를 잇는 현재완료는 (A) has attracted다. (B)의 have는 복수 주어에 맞고 (C)의 are와 (D)의 were를 쓰면 수동형이 되어 뒤의 locksmiths를 목적어로 받을 수 없다."
       },
       {
         "id": "m-p5-8-05",
@@ -3553,8 +3553,8 @@
           "as long as"
         ],
         "answer": 1,
-        "ko": "세라믹 세면대는 배수구 부품을 충격에서 보호하기 위해 완충재로 포장된다.",
-        "explain": "'protect the drain fitting from impact'는 싱크대를 완충재로 싸는 목적이며 그 뒤에 동사 원형이 온다. 목적을 나타내는 (B) in order to가 맞다. (A)와 (D)는 주어, 동사가 있는 절을 요구하고 (C)는 명사구 앞에서 원인을 나타낸다."
+        "ko": "세라믹 세면대는 배수구 부품을 충격에서 보호하기 위해 발포 완충재로 포장된다.",
+        "explain": "'protect the drain fitting from impact'는 싱크대를 발포 완충재로 싸는 목적이다. 빈칸 바로 뒤에는 동사 원형 protect가 온다. 목적을 나타내는 (B) in order to가 맞다. (A)와 (D)는 주어, 동사가 있는 절을 요구하고 (C)는 명사구 앞에서 원인을 나타낸다."
       },
       {
         "id": "m-p5-8-09",
@@ -3874,7 +3874,7 @@
         ],
         "answer": 3,
         "ko": "교정용 추는 표면에 흠집이 생기지 않도록 일반 작업장 공구와 따로 보관한다.",
-        "explain": "'stored separately ------- ordinary workshop tools'는 계량용 추를 일반 공구와 따로 두어 긁히지 않게 한다는 뜻이다. 분리 대상을 잇는 (D) from이 맞다. (A)는 수단, (B)는 내부로의 방향, (C)는 선을 따른 이동이나 위치를 뜻한다."
+        "explain": "'stored separately ------- ordinary workshop tools'는 측정 기기를 교정하는 추를 일반 공구와 따로 두어 긁히지 않게 한다는 뜻이다. 분리 대상을 잇는 (D) from이 맞다. (A)는 수단, (B)는 내부로의 방향, (C)는 선을 따른 이동이나 위치를 뜻한다."
       },
       {
         "id": "m-p5-8-29",
@@ -3906,7 +3906,7 @@
         ],
         "answer": 1,
         "ko": "정비사는 바퀴 베어링을 교체한 뒤 쇼핑 카트가 자유롭게 굴러가는지 확인하려고 가볍게 밀었다.",
-        "explain": "'to check that it rolled freely'는 바퀴 축을 갈고 수레가 잘 굴러가는지 시험했다는 뜻이다. 'give it a push'에서처럼 밀어 보는 동작인 (B)가 맞다. (A)는 환불, (C)는 임대차, (D)는 견적이나 인용이다."
+        "explain": "'to check that it rolled freely'는 바퀴 베어링을 교체하고 수레가 잘 굴러가는지 시험했다는 뜻이다. 'give it a push'에서처럼 밀어 보는 동작인 (B)가 맞다. (A)는 환불, (C)는 임대차, (D)는 견적이나 인용이다."
       }
     ],
     "6": [
@@ -3928,13 +3928,13 @@
         ],
         "paragraphs": [
           "We have received the dark green fabric proposed for the stage backdrop. {1} Please bring a second piece treated in the same way as the finished backdrop, rather than another untreated sample.",
-          "The treatment may {2} the appearance of the fabric under strong stage lights. Our lighting team has been comparing the two available shades since Monday. The team {3} the comparison. A decision is still pending, and both shades remain on the stage for further examination.",
+          "The treatment may {2} the appearance of the fabric under strong stage lights. Our lighting team has been comparing the two available shades since Monday. The team {3} the comparison. A final check under the third lighting setting is still needed to compare the two shades. A decision is still pending, and both shades remain on the stage for further examination.",
           "Once the treated sample arrives, we will view it alongside the original material. Please {4} the two pieces clearly so that nobody confuses them during the lighting session. We will choose a shade only after seeing how the treatment affects it; the color shown in the supplier's printed booklet is not enough."
         ],
         "paragraphsKo": [
           "무대 배경막으로 제안한 짙은 초록색 천을 받았습니다. {1} 처리하지 않은 견본을 또 보내지 마시고 완성 배경막과 같은 처리를 한 두 번째 천을 가져와 주십시오.",
-          "처리 과정 때문에 강한 무대 조명 아래에서 천의 외관이 {2} 달라질 수 있습니다. 조명팀은 월요일부터 가능한 두 색조를 비교해 오고 있습니다. 팀은 비교를 {3} 아직 끝내지 않았습니다. 결정은 아직 나지 않았으며 추가 검토를 위해 두 색조가 모두 무대에 남아 있습니다.",
-          "처리한 견본이 도착하면 원래 천과 나란히 보겠습니다. 조명 검토 중 혼동하지 않도록 두 천에 분명히 {4} 표시해 주십시오. 처리로 어떻게 달라지는지 본 후에만 색조를 결정하며 공급업체의 인쇄 책자에 나온 색상만으로는 부족합니다."
+          "처리 과정 때문에 강한 무대 조명 아래에서 천의 외관을 {2} 수 있습니다. 조명팀은 월요일부터 가능한 두 색조를 비교해 오고 있습니다. 팀은 비교를 {3}. 세 번째 조명 설정에서 두 색조를 대조하는 마지막 단계가 남아 있습니다. 결정은 아직 나지 않았으며 추가 검토를 위해 두 색조가 모두 무대에 남아 있습니다.",
+          "처리한 견본이 도착하면 원래 천과 나란히 보겠습니다. 조명 검토 중 혼동하지 않도록 두 천에 분명히 {4}해 주십시오. 처리로 어떻게 달라지는지 본 후에만 색조를 결정하며 공급업체의 인쇄 책자에 나온 색상만으로는 부족합니다."
         ],
         "id": "m-p6-8-01",
         "questions": [
@@ -3996,7 +3996,7 @@
                 "이미 끝냈을 것이다"
               ]
             },
-            "explain": "'a decision is still pending'에서 두 색조를 더 살피고 있어 비교가 끝나지 않았음을 알 수 있다. 현재까지의 미완료를 나타내는 (C) has not yet finished가 맞다. (A)와 (B)는 각각 현재 및 과거 기준의 완료이고 (D)는 미래까지 완료를 나타낸다."
+            "explain": "'A final check under the third lighting setting is still needed'라고 해서 같은 비교 작업에 마지막 조명 시험이 남아 있다. 현재까지의 미완료를 나타내는 (C) has not yet finished가 맞다. (A)와 (B)는 각각 현재와 앞선 과거 시점에 비교를 끝냈다는 뜻이다. (D)는 어떤 미래 시점까지 끝낼 일을 나타낸다."
           },
           {
             "blank": 4,
@@ -4035,8 +4035,8 @@
           "A few customers initially assumed that a darker color meant stronger growth. {3}, the supplier added a plain-language explanation to each trial bag. {4} The bags still carry the usual variety names, so customers need not memorize the color system when placing an order."
         ],
         "paragraphsKo": [
-          "랄베스 종자 공급사는 육안으로 거의 구별하기 힘든 여러 잔디 품종을 판매한다. 회사는 포장 직원이 봉지에 넣기 전에 품종을 {1} 구별할 수 있도록 무해한 유색 코팅을 시험하고 있다. 색은 품종만 나타내며 종자의 품질이나 심는 계절을 뜻하지 않는다. 시험은 5월에 시작되어 중단 없이 계속되었다. 기술자들은 그때부터 코팅을 {2} 시험해 오고 있다. 여전히 습한 공기에 노출한 견본을 비교하고 있으며 최종 배합은 선택되지 않았다.",
-          "처음에 일부 고객은 짙은 색이 더 강한 성장을 뜻한다고 생각했다. {3} 그 결과 공급업체는 시험용 봉지마다 쉬운 말로 쓴 설명을 추가했다. {4} 봉지에는 기존의 품종명도 계속 표시되므로 고객은 주문할 때 색 체계를 외울 필요가 없다."
+          "랄베스 종자 공급사는 육안으로 거의 구별하기 힘든 여러 잔디 품종을 판매한다. 회사는 포장 직원이 봉지에 넣기 전에 품종을 {1}할 수 있도록 무해한 유색 코팅을 시험하고 있다. 색은 품종만 나타내며 종자의 품질이나 심는 계절을 뜻하지 않는다. 시험은 5월에 시작되어 중단 없이 계속되었다. 기술자들은 그때부터 코팅을 {2}. 여전히 습한 공기에 노출한 견본을 비교하고 있으며 최종 배합은 선택되지 않았다.",
+          "처음에 일부 고객은 짙은 색이 더 강한 성장을 뜻한다고 생각했다. {3} 공급업체는 시험용 봉지마다 쉬운 말로 쓴 설명을 추가했다. {4} 봉지에는 기존의 품종명도 계속 표시되므로 고객은 주문할 때 색 체계를 외울 필요가 없다."
         ],
         "id": "m-p6-8-02",
         "questions": [
@@ -4139,10 +4139,10 @@
           "Two cartons were damaged during Monday's trial move. The crew {4} the pallet. The supervisor stopped them, and they put it down immediately. They rearranged the outer row before resuming the move. Future trial moves will use the same inspection procedure."
         ],
         "paragraphsKo": [
-          "적재된 팔레트에 랩을 감기 전에 네 변을 따라 위에서 수직으로 내려다보십시오. 상자의 어느 부분도 나무 받침 밖으로 나오면 안 됩니다. 반대편의 돌출부가 적재물에 가릴 수 있으므로 한쪽에서 하는 {1} 시각적 확인만으로는 부족합니다.",
-          "적재팀은 랩을 감기 전에 튀어나온 상자의 위치를 {2} 조정해야 합니다. 랩을 팽팽하게 감으면 받쳐지지 않은 모서리도 보호될 것이라 생각하지 마십시오.",
+          "적재된 팔레트에 랩을 감기 전에 네 변을 따라 위에서 수직으로 내려다보십시오. 상자의 어느 부분도 나무 받침 밖으로 나오면 안 됩니다. 반대편의 돌출부가 적재물에 가릴 수 있으므로 한쪽에서 하는 {1} 확인만으로는 부족합니다.",
+          "적재팀은 랩을 감기 전에 튀어나온 상자를 {2}해야 합니다. 랩을 팽팽하게 감으면 받쳐지지 않은 모서리도 보호될 것이라 생각하지 마십시오.",
           "{3} 작은 돌출부도 팔레트를 옮기는 동안 옆 적재물에 부딪힐 수 있습니다. 그러면 손상된 모서리가 위의 무게를 견디지 못하고 내려앉을 수 있습니다.",
-          "월요일 시험 이동에서 상자 두 개가 손상되었습니다. 작업반은 팔레트를 {4} 옮기고 있었습니다. 감독자가 멈추게 하자 즉시 내려놓았습니다. 바깥 줄을 다시 배치한 뒤 이동을 재개했습니다. 앞으로의 시험 이동에도 같은 검사 절차를 사용합니다."
+          "월요일 시험 이동에서 상자 두 개가 손상되었습니다. 작업반은 팔레트를 {4}. 감독자가 멈추게 하자 즉시 내려놓았습니다. 바깥 줄을 다시 배치한 뒤 이동을 재개했습니다. 앞으로의 시험 이동에도 같은 검사 절차를 사용합니다."
         ],
         "id": "m-p6-8-03",
         "questions": [
@@ -4250,9 +4250,9 @@
           "Please keep those pauses {3} throughout the book. A three-second gap in one place and a ten-second gap in another would suggest that some audio is missing. {4} We can then assess the transition without having to replay an entire chapter, and you can apply the agreed timing to the remaining files."
         ],
         "paragraphsKo": [
-          "시험 청취자들은 어느 지점에서 한 장이 끝나고 다음 장이 시작되는지 알 수 없었습니다. 낭독자는 장 제목을 {1} 읽지 않았습니다. 지난 화요일 녹음에서 본문은 읽었으나 각 제목을 건너뛴 것입니다. 빠진 말을 보충하기 위해 짧은 추가 녹음을 잡았습니다.",
-          "제목을 넣으면 각 장을 구분할 수 있습니다. {2} 또한 이전 문단이 이어지는 것이 아니라 경계라는 점을 알 수 있게 각 제목 앞에 짧은 침묵이 필요합니다.",
-          "책 전체에서 그 쉼의 길이를 {3} 일정하게 유지해 주십시오. 한 곳은 3초, 다른 곳은 10초이면 일부 음성이 빠진 것으로 들릴 수 있습니다. {4} 그러면 한 장 전체를 다시 듣지 않고 전환을 평가할 수 있으며 합의한 간격을 나머지 파일에 적용할 수 있습니다."
+          "시험 청취자들은 어느 지점에서 한 장이 끝나고 다음 장이 시작되는지 알 수 없었습니다. 낭독자는 장 제목을 {1}. 지난 화요일 녹음에서 본문은 읽었으나 각 제목을 건너뛴 것입니다. 빠진 말을 보충하기 위해 짧은 추가 녹음을 잡았습니다.",
+          "제목을 넣으면 각 장을 구분할 수 있습니다. {2} 이전 문단이 이어지는 것이 아니라 경계라는 점을 알 수 있게 각 제목 앞에 짧은 침묵이 필요합니다.",
+          "책 전체에서 그 쉼의 길이를 {3} 유지해 주십시오. 한 곳은 3초, 다른 곳은 10초이면 일부 음성이 빠진 것으로 들릴 수 있습니다. {4} 그러면 한 장 전체를 다시 듣지 않고 전환을 평가할 수 있으며 합의한 간격을 나머지 파일에 적용할 수 있습니다."
         ],
         "id": "m-p6-8-04",
         "questions": [
@@ -4386,7 +4386,7 @@
                 "사진을 인쇄하지 않아서"
               ]
             },
-            "explain": "'some tests require the entire sample to be cut or pulled apart'에 따르면 시료를 통째로 자르거나 당겨서 해체하므로 돌아오지 않을 수 있어 (B)다. (A)의 송장 분실이나 (D)의 사진 인쇄는 사유가 아니고 (C)의 여분은 사전에 별도로 정한다."
+            "explain": "'some tests require the entire sample to be cut or pulled apart'에 따르면 시료를 통째로 자르거나 당겨서 해체하므로 돌아오지 않을 수 있어 (B)다. (A)의 양식 분실이나 (D)의 사진 인쇄는 사유가 아니고 (C)의 여분은 사전에 별도로 정한다."
           },
           {
             "type": "detail",
@@ -4860,7 +4860,7 @@
                 "$80"
               ]
             },
-            "explain": "'multiply that rate by the quantity, then add the one-time setup charge'에 따라 20개에 3달러씩인 60에 준비비 20을 더하면 80달러인 (D)다. (A)는 준비비를 빼고 (B)는 준비비만 있으며 (C)는 표의 단가와 준비비의 합보다 20달러 많다."
+            "explain": "'multiply that rate by the quantity, then add the one-time setup charge'에 따라 20개에 3달러씩인 60에 준비비 20을 더하면 80달러인 (D)다. (A)는 준비비를 빼고 (B)는 준비비만 있으며 (C)는 앞치마 20장의 적용료와 준비비를 더한 금액보다 20달러 많다."
           },
           {
             "type": "detail",
@@ -5075,7 +5075,7 @@
                 "외형 치수"
               ]
             },
-            "explain": "“Belnari did not change the light source or the lamp's outer dimensions”에 따라 바깥 치수가 같은 (D)가 맞다. (A)의 스위치는 덮개 뒤로 옮겨 접근하기 쉬워졌고, (B)의 수리 순서는 달라졌다. (C)처럼 본체 틀을 분리할 필요도 없다. outer dimensions는 제품의 바깥쪽 치수다."
+            "explain": "“Belnari did not change the light source or the lamp's outer dimensions”에 따라 바깥 치수가 같은 (D)가 맞다. 새 모델에서는 덮개를 열어 스위치에 접근한다. (A)처럼 구형과 스위치 위치가 같다고 한 적은 없다. (B)의 수리 순서는 달라졌다. (C)처럼 본체 틀을 분리할 필요도 없다. outer dimensions는 제품의 바깥쪽 치수다."
           },
           {
             "type": "inference",
@@ -5736,7 +5736,7 @@
           },
           {
             "type": "detail",
-            "q": "What should be kept out of the customer's package?",
+            "q": "Which item does the sender ask the team to set aside after cooling?",
             "choices": [
               "A pastry intended for employees",
               "The paid delivery receipt",
@@ -5745,7 +5745,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "고객 포장에서 빼 두어야 하는 것은 무엇인가?",
+              "q": "발신자는 식힌 뒤 어떤 품목을 따로 두라고 요청하는가?",
               "choices": [
                 "직원용 페이스트리",
                 "지불 배송 영수증",
@@ -5753,7 +5753,7 @@
                 "트레이 라벨"
               ]
             },
-            "explain": "'the almond tray contains one extra piece for staff tasting'이라서 직원 시식용 아몬드 한 개를 주문에서 빼야 하므로 (A)다. (B)의 영수증, (C)의 주소, (D)의 쟁반 표지는 따로 빼라고 지정한 음식이 아니다."
+            "explain": "'the almond tray contains one extra piece for staff tasting'이라서 직원 시식용 아몬드 페이스트리 한 개를 주문에서 빼야 하므로 (A)다. (B)의 영수증과 (C)의 기사용 주소표는 식힌 뒤 따로 두라는 지시와 관계없다. (D)의 트레이 라벨은 두 차례 수거분을 구분하는 데 쓰인다."
           }
         ],
         "crossRefValidation": [
