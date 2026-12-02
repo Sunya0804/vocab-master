@@ -1,0 +1,182 @@
+[
+  {
+    "difficulty": 2,
+    "photoType": "single",
+    "place": "restaurant",
+    "alt": "식당 주방 조리대 앞에 앞치마를 두른 남자 요리사 한 명이 서서 왼손으로 금속 그릇을 잡고 오른손의 거품기로 그릇 안을 젓고 있다. 조리대 위에 달걀 껍데기 몇 개와 계량컵이 있고, 뒤쪽 가스레인지 위에 빈 프라이팬 하나가 놓여 있다. 남자 뒤쪽의 냉장고 문은 닫혀 있고 개수대는 비어 있다.",
+    "choices": [
+      "He's cracking an egg into a pan.",
+      "He's opening a refrigerator.",
+      "He's washing a bowl in the sink.",
+      "A frying pan has been placed on the stove."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "남자가 프라이팬에 달걀을 깨 넣고 있다.",
+        "남자가 냉장고를 열고 있다.",
+        "남자가 개수대에서 그릇을 씻고 있다.",
+        "가스레인지 위에 프라이팬이 놓여 있다."
+      ]
+    },
+    "trap": [
+      "association",
+      "action",
+      "action"
+    ],
+    "explain": "배경의 가스레인지 위에 프라이팬이 놓여 있다. 남자는 그릇 안을 거품기로 젓고 있을 뿐 달걀을 팬에 깨거나 냉장고를 열지 않는다.",
+    "id": "m-p1-17-01",
+    "test": 17,
+    "image": "images/mock/m1-17-1.webp"
+  },
+  {
+    "difficulty": 1,
+    "photoType": "single",
+    "place": "lab",
+    "alt": "실험실 작업대 앞에 흰 가운을 입고 장갑을 낀 여자 한 명이 서서, 뚜껑이 열린 원심분리기 안에 작은 시험관을 하나씩 꽂고 있다. 왼쪽 거치대에 시험관 몇 개가 더 꽂혀 있고, 오른쪽 벽 선반에 유리병들이 줄지어 있다. 작업대 위에 바인더나 필기구는 없다. 옆의 캐비닛 문은 닫혀 있다.",
+    "choices": [
+      "She's placing tubes into a machine.",
+      "She's putting on a pair of gloves.",
+      "She's closing the door of a cabinet.",
+      "She's writing notes in a binder."
+    ],
+    "answer": 0,
+    "ko": {
+      "choices": [
+        "여자가 기계 안에 시험관을 넣고 있다.",
+        "여자가 장갑을 끼는 중이다.",
+        "여자가 캐비닛 문을 닫고 있다.",
+        "여자가 바인더에 메모를 적고 있다."
+      ]
+    },
+    "trap": [
+      "wearing",
+      "action",
+      "absent"
+    ],
+    "explain": "여자가 열린 기계 안에 시험관을 꽂고 있다. 장갑은 이미 낀 상태이고 바인더는 사진에 없다.",
+    "id": "m-p1-17-02",
+    "test": 17,
+    "image": "images/mock/m1-17-2.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "single",
+    "place": "store",
+    "alt": "모자 가게 안 벽 거울 앞에 셔츠 차림의 남자 한 명이 서서 두 손으로 챙 있는 모자를 머리 위에 얹고 있다(손이 아직 챙을 잡고 있어 막 써 보는 순간). 남자는 목도리나 스카프를 두르지 않았다. 남자 옆 진열대의 나무 받침 여섯 개 위에 모자가 하나씩 놓여 있고, 진열대 앞에 다른 사람은 없다. 뒤쪽 계산대에는 아무도 없다.",
+    "choices": [
+      "He's paying for a hat at the register.",
+      "Some hats are being arranged on a display.",
+      "He's trying on some headwear.",
+      "He's wearing a scarf around his neck."
+    ],
+    "answer": 2,
+    "ko": {
+      "choices": [
+        "남자가 계산대에서 모자 값을 치르고 있다.",
+        "모자 몇 개가 진열대에 정리되고 있다.",
+        "남자가 모자를 써 보는 중이다.",
+        "남자가 목에 스카프를 두르고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "being",
+      "absent"
+    ],
+    "explain": "남자가 거울 앞에서 모자를 써 보는 중이며 모자를 상위어 headwear로 바꿔 말했다. 진열대를 정리하는 사람은 없고 계산대는 비어 있으며 스카프는 사진에 없다.",
+    "id": "m-p1-17-03",
+    "test": 17,
+    "image": "images/mock/m1-17-3.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "group",
+    "place": "transport",
+    "alt": "버스 앞문이 열려 있고 맨 앞 승객 한 명이 계단에 발을 올린 채 버스 안을 향한다. 뒤의 두 사람은 인도에 서서 기다리고 있고, 왼쪽 정류장 벤치는 비어 있다.",
+    "choices": [
+      "The passengers are getting off a bus.",
+      "A passenger is stepping onto a bus.",
+      "Several people are waiting on a bench.",
+      "A driver is opening the luggage compartment."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "승객들이 버스에서 내리고 있다.",
+        "승객 한 명이 버스 계단을 오르고 있다.",
+        "몇 사람이 벤치에서 기다리고 있다.",
+        "기사가 짐칸을 열고 있다."
+      ]
+    },
+    "trap": [
+      "action",
+      "position",
+      "action"
+    ],
+    "explain": "(B) ‘stepping onto a bus’는 버스에 오르는 동작이다. 맨 앞 승객만 계단에 발을 올렸고 버스 안을 향하므로 (A)의 내리는 모습과 다르다. (C)의 벤치는 비어 있고 (D)의 기사는 운전석에 앉아 있다.",
+    "id": "m-p1-17-04",
+    "test": 17,
+    "image": "images/mock/m1-17-4.webp"
+  },
+  {
+    "difficulty": 2,
+    "photoType": "object",
+    "place": "office",
+    "alt": "사무실 구석에 서랍 네 칸짜리 금속 서류 캐비닛이 있고, 그 위에 잎이 무성한 화분 하나가 올려져 있다. 서랍은 모두 닫혀 있다. 캐비닛 옆 책상 앞에 빈 회전의자 하나가 책상에서 떨어져 바깥쪽을 향해 있고, 책상 위에는 꺼진 모니터와 머그잔이 있다. 캐비닛 반대편의 외투 걸이는 비어 있다. 사람은 없다.",
+    "choices": [
+      "One of the drawers has been pulled out.",
+      "A chair has been pushed under the desk.",
+      "Some coats are hanging on a stand.",
+      "A plant has been set on top of a cabinet."
+    ],
+    "answer": 3,
+    "ko": {
+      "choices": [
+        "서랍 하나가 열려 있다.",
+        "의자가 책상 밑으로 밀어 넣어져 있다.",
+        "외투 몇 벌이 걸이에 걸려 있다.",
+        "화분 하나가 캐비닛 위에 놓여 있다."
+      ]
+    },
+    "trap": [
+      "position",
+      "position",
+      "absent"
+    ],
+    "explain": "화분이 서류 캐비닛 위에 놓여 있다. 서랍은 모두 닫혀 있고 의자는 책상에서 떨어져 있으며 외투 걸이는 비어 있다.",
+    "id": "m-p1-17-05",
+    "test": 17,
+    "image": "images/mock/m1-17-5.webp"
+  },
+  {
+    "difficulty": 3,
+    "photoType": "object",
+    "place": "street",
+    "alt": "도로 한쪽 차선에 뚜껑이 열린 맨홀이 있고, 그 주위를 주황색 바리케이드 네 개가 사각형으로 둘러싸고 있다. 맨홀 뚜껑은 바리케이드 안쪽 바닥에 비스듬히 따로 놓여 있다. 막힌 차선은 비어 있고 옆의 두 차선에 승용차가 한 대씩 지나가고 있다. 보도 가장자리에 공구 가방 하나가 놓여 있다. 사람은 없다.",
+    "choices": [
+      "Some workers are climbing out of a manhole.",
+      "Part of the road has been blocked off with barriers.",
+      "A car is parked inside the barriers.",
+      "A manhole cover has been put back in place."
+    ],
+    "answer": 1,
+    "ko": {
+      "choices": [
+        "작업자들이 맨홀에서 올라오고 있다.",
+        "도로 일부가 차단물로 막혀 있다.",
+        "바리케이드 안쪽에 차 한 대가 주차되어 있다.",
+        "맨홀 뚜껑이 제자리에 다시 덮여 있다."
+      ]
+    },
+    "trap": [
+      "absent",
+      "position",
+      "position"
+    ],
+    "explain": "바리케이드가 맨홀 주위 차선을 막고 있다. 사람은 없고, 바리케이드 안에는 차가 없으며 맨홀 뚜껑은 옆에 따로 놓여 있다.",
+    "id": "m-p1-17-06",
+    "test": 17,
+    "image": "images/mock/m1-17-6.webp"
+  }
+]
