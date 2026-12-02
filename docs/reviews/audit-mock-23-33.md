@@ -5,6 +5,7 @@
 | 23회 | 200 | 7 | 30 | 6 |
 | 24회 | 200 | 10 | 21 | 2 |
 | 25회 | 200 | 8 | 21 | 1 |
+| 26회 | 200 | 15 | 19 | 3 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -114,3 +115,40 @@
 | m-p7-25-13 3번 | high | A동의 압축 공기 정지가 가드레일 용접에 문제라고 묻지만 용접이 압축 공기를 쓰는지는 지문이 밝히지 않는다. | `What restriction must contractors in Building A plan for on 7 May?` / `5월 7일 A동 작업자는 어떤 제한에 대비해야 하는가?`로 고친다. |
 | m-p7-25-14 3번 | high | 해설은 4월 10일을 파일 도착일로 단정하지만 발신 메일은 보낸 날짜만 말한다. 시료 시험이 심사 기간과 겹친다는 기준도 없다. | 인증 기관 메일에 `We received the complete file on 10 April. Sample testing runs within the 20-working-day assessment if the sample arrives by 23 April.` / `완전한 파일은 4월 10일에 받았습니다. 시료가 4월 23일까지 도착하면 20영업일의 심사 기간 안에 시료 시험도 진행합니다.`를 넣는다. |
 | m-p7-25-15 3번 | critical | 3주는 주문 확정일부터 계산하는데, 질문은 주문 제출 기한을 묻는다. 당일 확정과 6월 2일 작업 전 도착이 보장되지 않는다. | 안내문을 `Orders are confirmed on the day they are placed and delivered by 8:00 A.M. exactly three weeks later.`로, 메일을 `The first run starts at 10:00 A.M. on 2 June.`로 고친다. 번역에도 당일 확정과 두 시각을 넣는다. |
+| 26회 Part 1 | medium | 1~6번 모두 단색 3D 렌더로 액체, 작업 도구, 의류 같은 세부 단서를 판별하기 어렵다. | 각 세트에 실제 작업과 물품이 식별되는 사진을 연결하고 보기와 alt를 함께 대조한다. |
+| m-p1-26-01 | high | 피펫처럼 보이는 도구와 둥근 접시는 있지만, 투명 액체나 방울과 도구의 버튼 조작은 확인되지 않는다. | C를 `She's holding a tool over a shallow dish.` / `여자가 얕은 접시 위로 도구를 들고 있다.`로, alt와 해설을 `탁자 뒤 여자가 둥근 접시 위로 가는 도구를 들고 있고 옆에는 작은 용기들이 세워져 있다.`로 바꾼다. |
+| m-p1-26-02 | critical | 종이가 슬롯 앞에 있는 정지 장면에서 투입과 꺼내기를 구별할 수 없으며 장비가 코팅기인지 프린터인지 결정할 표시가 없다. | A를 `A sheet of paper protrudes from a machine.` / `기계에서 종이 한 장이 삐져나와 있다.`로, C를 `The machine is on the floor.` / `기계가 바닥에 놓여 있다.`로 고친다. alt·해설은 사람이 카운터 위 기계의 슬롯에 나온 종이에 손을 댄 모습을 적는다. |
+| m-p1-26-03 | critical | 사진의 평평한 탁자 위 재료에서 셔츠와 비닐을 확인할 수 없다. alt와 해설의 옷걸이와 걸이대도 보이지 않는다. | B를 `Two people are standing behind a worktable.` / `두 사람이 작업대 뒤에 서 있다.`로 고친다. alt·해설은 `두 사람이 작업대 위에 겹쳐 놓인 물건 쪽으로 각각 손을 내밀고 있다.`로 쓴다. |
+| m-p1-26-04 | critical | 카펫이 부분적으로 말려 있어 새로 까는 A와 걷는 D가 구분되지 않는다. | D를 `A rug is partly rolled up on the floor.` / `카펫이 바닥에서 일부 말려 있다.`로, A를 `Two rugs are hanging on the wall.` / `카펫 두 장이 벽에 걸려 있다.`로 바꾼다. alt에서 소파와 청소기를 빼고 뒤쪽 의자 한 개를 적는다. |
+| m-p1-26-05 | critical | 사진에는 낮은 직사각형 물체와 오른쪽 작은 병이 있으나, 유리 시험관이 나무 받침틀에 꽂혀 있는 모습은 찾을 수 없다. | A를 `A small bottle is standing at one end of the table.` / `탁자 한쪽 끝에 작은 병이 세워져 있다.`로 바꾸고 다른 보기도 명확히 거짓인 탁자 장면으로 바꾼다. alt는 `탁자 위 가운데에 긴 직사각형 용기가 있고 오른쪽 끝에 병이 서 있다.`로 쓴다. |
+| m-p1-26-06 | high | 위 선반에는 서류철 다섯 개가 보일 뿐 내용물이 보고서인지 확인되지 않는다. 바닥 상자와 천도 보이지 않는다. | C를 `Binders are lined up on the upper shelf.` / `서류철들이 위 선반에 나란히 세워져 있다.`로 바꾼다. D를 `A chair is placed beside the shelving unit.` / `선반 옆에 의자가 놓여 있다.`로 바꾸고 alt는 빈 아래 칸과 양옆 서랍장을 묘사한다. |
+| m-p2-26-12 | high | `a kit for each technician`의 technician을 택배 기사와 같은 ‘기사’로 옮겼다. | C 번역을 `검사실 기술자마다 한 세트씩이요.`로 고친다. |
+| m-p3-26-01 3번 | high | 대본에서 여자는 가장 오래 기다린 환자부터 연락하겠다고 한다. 해설이 뒤에 예약한 나머지 환자 연락을 여자의 일로 확정한다. | B를 `Start calling the patients who have waited longest.` / `가장 오래 기다린 환자부터 전화한다.`로 바꾸고, 해설은 여자의 `I'll start with the ones who have waited longest`를 근거로 쓴다. |
+| m-p3-26-03 2번 | high | 대본은 기록 유실로 시료를 사용할 수 없다고만 하며 다른 냉장고로 옮기는 방안도 언급한다. 반드시 폐기한다는 결정은 없다. | 질문을 `Why can't the samples be used for the study?` / `이 연구에 시료를 사용할 수 없는 이유는 무엇인가?`로 고친다. |
+| m-p3-26-04 3번 | critical | 여성이 두 명이다. 첫 여성은 파일을 이메일로 보내고 둘째 여성은 의자를 A실로 옮긴다고 하므로 A와 B가 성립한다. | 질문을 `What will the first woman do next?` / `첫 번째 여자는 다음에 무엇을 할 것인가?`로 고친다. |
+| m-p3-26-07 3번 | high | 내일 오후 마지막 시연 후 반송해야 하는 장비가 오늘 오후 출발하고 택배는 오늘 밤 예약한다는 대본이 서로 충돌한다. | 마지막 말을 `Tomorrow's pickup is at four thirty, after the clinic visit, so it should leave tomorrow.` / `내일 방문이 끝난 뒤인 오후 4시 30분에 수거하니, 내일 출발할 수 있어요.`로 고친다. |
+| m-p3-26-10 1번 | high | `leaves for a conference`는 학회에 참석하러 떠난다는 뜻인데 번역은 학회를 떠난다고 한다. | `일요일에 학회에 참석하러 떠나시는데, 열흘 전에 주문하셨거든요.`로 바꾼다. |
+| m-p3-26-12 2번 | critical | 정답 D를 고르는 데 필요한 ‘절반 이상의 공간’ 조건이 해설에만 있다. 회화와 표만으로는 장비 2·3·4 중 무엇이 필요한지 고를 수 없다. | 재고 비교에 필요한 공간 조건을 대본에 명시하거나, 질문을 `Which unit has the most free space?` / `어느 장비에 빈 공간이 가장 많은가?`로 바꾸고 해설은 표의 55%를 근거로 든다. |
+| m-p3-26-13 1번 | critical | 사무원은 한 번에 한 명씩만 떠날 수 있지만, 정답의 단일 수업에 세 명을 함께 보낸다는 대본과 `first group` 질문이 충돌한다. | `Only one clerk can attend the afternoon hygiene session on Thursday; the rest can attend on later dates.`를 대본에 넣고 질문을 `Which session will the first clerk attend?` / `첫 번째 사무원은 어느 수업을 듣는가?`로 고친다. |
+| m-p4-26-02 1번 | medium | 대본에서 말하는 사람은 한 명인데 질문이 `the speakers`라고 한다. | `What is the speaker mainly discussing?` / `화자는 주로 무엇을 이야기하는가?`로 고친다. |
+| m-p4-26-02 3번 | critical | 화자는 홀로웨이에게 과거 서점 반응을 물을 뿐 나빴다고 말하지 않는다. 할로웨이의 응답도 없다. | B를 `They have been used before.` / `전에 사용한 적이 있다.`로 바꾸고 `you handled slips before`를 해설 근거로 든다. |
+| m-p4-26-03 3번 | critical | `a short walk`는 두 창구가 멀리 떨어져 있다는 A와 뜻이 다르며, 남은 보기도 모두 근거가 없다. | A를 `Patients may need to visit two separate counters.` / `환자가 서로 다른 창구 두 곳에 들러야 할 수 있다.`로 바꾼다. |
+| m-p4-26-06 3번 | high | 해설의 ‘하역 구역은 안전상 피해야 하는 곳으로만 언급된다’는 문장은 대본에 없는 사실을 덧붙인다. | `화자는 견학을 교정실에서 마친다고 한다. 하역 구역과 출하장은 언급하지 않는다.`로 고친다. |
+| m-p4-26-07 3번 | high | 인용 표현은 보도 진행자가 전한 원장의 말이다. `What does … mean by [명사구]`인데 보기는 모두 목적을 나타내는 `To …` 형태이고, `avoid clinics`는 일부러 피한다는 의미를 더한다. | `What does the clinic director mean by “the people who never make it through the door”?`로 묻고 보기를 모두 사람을 나타내는 명사구로 바꾼다. B는 `People who rarely receive care at a clinic` / `진료소에서 진료받을 기회가 거의 없는 사람들`로 쓴다. |
+| m-p4-26-08 1번 | high | `Ms. Thorne`을 ‘손 대표님’으로 옮겨 밝혀지지 않은 대표 직함을 붙였다. | `안녕하세요, 손 씨. 코르비다 다이어그노스틱스의 로르칸입니다.`로 고친다. |
+| m-p4-26-09 1번 | medium | 한 사람이 예약 관련 상황을 발표하지만 질문은 `the speakers`라고 한다. | `What is the speaker mainly discussing?` / `화자는 주로 무엇을 이야기하는가?`로 바꾼다. |
+| m-p5-26-02 | critical | `will be complete`와 `will be completed` 모두 3월 말까지 건물이 완공된다는 뜻이다. | B `complete`를 `completes`로 바꾸고 해설에서 B는 3인칭 단수 동사형이라고 쓴다. |
+| m-p5-26-08 | critical | 몇 시간 내 증상이 사라진다는 단서만으로 증상이 심한 경우를 배제할 수 없다. 해설이 정도와 지속 시간을 혼동한다. | B를 `progressive`로 교체하고 `신체 활동을 방해하지 않고 몇 시간 안에 저절로 사라진다`는 뜻의 `without interfering with normal activities and usually disappearing within a few hours`를 문장에 넣는다. |
+| m-p5-26-10 | critical | `while being placed`도 샘플을 넣는 동안 동시에 라벨을 붙인다는 절차를 나타낸다. | B를 `while they`로 교체하고, 해설은 라벨 부착과 보관의 순서를 설명한다. |
+| m-p5-26-13 | high | 원문의 `returned the grant application`을 ‘검토 없이 반려했다’로 옮겨 검토하지 않았다고 단정한다. | `위원회는 연구비 신청서가 상당히 미비해 돌려보냈다.`로 고친다. |
+| m-p5-26-28 | high | 해설이 보기에 없는 `confusion`을 설명하고 실제 보기 `clarify`를 설명하지 않는다. | `clarity는 명사, clearly는 부사, clarify는 동사이므로 주격 보어인 형용사 clear가 필요하다.`로 고친다. |
+| m-p6-26-04 3번 | critical | 메일 날짜는 6월 5일인데 6월 30일 카펫 교체와 이후 이틀 휴실을 이미 끝난 일로 설명해 표시 정답 B의 시제가 시간축과 모순된다. | 메일 날짜를 `July 2` / `7월 2일`로, 휴실 문장을 `The room remained closed on July 1 and will reopen on July 3.` / `7월 1일에는 교실이 계속 닫혀 있었으며 7월 3일에 다시 엽니다.`로 고친다. |
+| m-p7-26-05 1번 | high | 첫 본문의 `Participants should wear flat shoes … recent record` 문장이 한국어 본문에서 통째로 빠졌다. | 첫 단락 끝에 `평평한 신발을 신고 진료소 신분증을 가져오십시오. 평가에는 최근 기록을 바탕으로 한 짧은 사례 토론이 포함됩니다.`를 넣는다. |
+| m-p7-26-07 2번 | high | 전날 저녁의 두 번째 문자와 ‘24시간 전에 미확인이면 재배정’ 규칙을 함께 적용하면 당일 오전 예약자는 두 번째 문자를 받기 전에 자리를 잃을 수 있다. | 두 번째 알림을 `two days before` / `이틀 전`으로 바꾸고, 규정상 24시간 전까지 확인을 기다린다고 명시한다. |
+| m-p7-26-08 4번 | high | 삽입문은 `Printed labels`가 이미 키트에 들어 있다고 하면서 같은 라벨을 인쇄하기 전에 포털에서 작성하라고 해 문장 내부가 모순된다. | 삽입문을 `Enter these details in the portal before printing the outer label.` / `겉면 라벨을 인쇄하기 전에 이 정보를 포털에 입력하십시오.`로 고친다. `these details`가 바로 앞의 표시 항목을 받도록 해설을 바꾼다. |
+| m-p7-26-09 2번 | high | 두 사람에게 보내진 그룹 메시지에는 들라크루아에게만 정보가 필요하다는 말이 없고, 실제 답변은 에인스워스가 한다. | 질문을 `What information does Ms. Grimaldi ask the group to provide?` / `그리말디는 대화 참여자들에게 어떤 정보를 알려 달라고 하는가?`로 고친다. |
+| m-p7-26-11 3번 | critical | 방문 교육은 에스털린 30km 이내 출장비만 포함한다. 던무어 의원과의 거리가 없으므로 총액 $540을 결정할 수 없다. | 의원 메일에 `Our clinic is 24 kilometres from Esterlyn.` / `저희 의원은 에스털린에서 24km 떨어져 있습니다.`를 넣는다. |
+| m-p7-26-13 3번 | critical | 요청 편지는 5월 2일인데 표의 3월 12·19·26일과 4월 2일이 모두 이미 지났다. 선택할 수 있는 미래 일정이 없다. | 편지 날짜를 `February 20` / `2월 20일`로 바꾼다. |
+| m-p7-26-14 3번 | high | 40개 단위로 계산한 B는 용량 기준 최소 상자 수다. 샘플 무게가 없어 상자당 4kg까지 함께 충족한다고 확정할 수 없다. | `Based on the number of tubes each box can hold, what is the minimum number of boxes the clinic needs?` / `상자당 시험관 수를 기준으로, 적어도 몇 상자가 필요한가?`로 고친다. |
+| m-p7-26-14 4번 | high | 11시에 준비되는 시료를 오전에 이미 병원에 가는 기사에게 맡길 수 있는지가 불명확하고, 실제 운송 승인 여부도 확정되지 않았다. | 메일을 `Our own driver leaves for the hospital at 11:30 A.M. on Friday. We plan to send the urgent samples with him.`로 쓰고 질문의 `will`을 `does the clinic plan to`로 고친다. |
+| m-p7-26-15 3번 | high | 의원은 ‘다음 날 오전’이라고만 했지만 야간 요금제는 ‘다음 근무일 오전’에 반환한다. 금요일 오후 제출도 토요일 오전에 필요한지 지문에 없다. | 의원의 메일을 `The reports must be ready by 8:00 A.M. on the next working day.` / `보고서는 다음 근무일 오전 8시까지 준비되어야 합니다.`로 고친다. |
