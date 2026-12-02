@@ -2974,7 +2974,7 @@
           },
           {
             "type": "detail",
-            "q": "What is required of the car's charge?",
+            "q": "What is the minimum battery charge required when the car is returned?",
             "choices": [
               "It must be completely full",
               "It must be charged at the airport",
@@ -2983,7 +2983,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "차량 충전 상태에 대한 요구 사항은 무엇인가?",
+              "q": "차량 반납 시 배터리 충전량은 최소 얼마여야 하는가?",
               "choices": [
                 "완전히 충전되어야 한다",
                 "공항에서 충전해야 한다",
@@ -4937,9 +4937,9 @@
                 "t": "If he isn't here by twenty past, I'll take a taxi and ask the company for a refund."
               },
               {
-                "time": "5:21 P.M.",
+                "time": "5:20 P.M.",
                 "name": "Elsa Vint",
-                "t": "I'll tell him to call you when he turns onto the street. His name is Dorian Meek, and the car is dark blue."
+                "t": "The driver has just pulled up outside. His name is Dorian Meek, and the car is dark blue."
               }
             ]
           }
@@ -4953,7 +4953,7 @@
               "오후 5시 16분, 탬신 난드: 기차가 6시에 출발해서 너무 오래 기다릴 수 없습니다. 역이 먼가요?",
               "오후 5시 18분, 엘사 빈트: 차로 8분 거리입니다. 기사가 이 시간대에 더 빠른 강변 도로로 갈 것입니다.",
               "오후 5시 19분, 탬신 난드: 20분까지 오지 않으면 택시를 타고 회사에 환불을 요청하겠습니다.",
-              "오후 5시 21분, 엘사 빈트: 기사가 거리로 들어오면 전화하라고 전하겠습니다. 이름은 도리언 미크이고 차는 진한 파란색입니다."
+              "오후 5시 20분, 엘사 빈트: 기사가 방금 호텔 앞에 도착했습니다. 이름은 도리언 미크이고 차는 진한 파란색입니다."
             ]
           }
         ],
@@ -5050,7 +5050,7 @@
             ],
             "body": [
               "Standard tickets are valid only on the train shown. Flexible tickets may be used on any service that day. For both ticket types, a seat reservation is required on the 8:15 A.M. departure and on all services after 4 P.M. Reservations are free at the ticket office but cost 3 units online.",
-              "Bicycles are carried free on the 6:55 A.M. and 11:40 A.M. trains; on other services a bicycle needs a space booked in advance. The 8:15 A.M. train has a quiet car at the front, and passengers in that car should not take calls.",
+              "Bicycles are carried free without a booking on the 6:55 A.M. and 11:40 A.M. trains; on other services a bicycle needs a space booked in advance. The 8:15 A.M. train has a quiet car at the front, and passengers in that car should not take calls.",
               "The station café opens at 6 A.M. and closes at 6 P.M. Trains to Salt Harbour leave from platform 2, except the 11:40 A.M. service, which uses platform 4 because of track work.",
               "Passengers who miss a connection because of a delayed Cranmore service may use their ticket on the next available train without paying again. This does not apply to delays caused by another operator."
             ]
@@ -5098,7 +5098,7 @@
             ],
             "body": [
               "일반 승차권은 표에 적힌 기차에서만 유효합니다. 유연 승차권은 당일 어떤 열차든 탈 수 있습니다. 두 종류의 승차권 모두 오전 8시 15분 출발편과 오후 4시 이후 모든 열차에서는 좌석 예약이 필요합니다. 예약은 매표소에서는 무료이지만 온라인에서는 3단위가 듭니다.",
-              "자전거는 오전 6시 55분과 11시 40분 기차에서 무료로 실을 수 있습니다. 다른 열차는 자전거 공간을 미리 예약해야 합니다. 오전 8시 15분 기차 앞칸에는 조용한 칸이 있으며, 그 칸의 승객은 통화를 하지 말아야 합니다.",
+              "자전거는 오전 6시 55분과 11시 40분 기차에서 예약 없이 무료로 실을 수 있습니다. 다른 열차는 자전거 공간을 미리 예약해야 합니다. 오전 8시 15분 기차 앞칸에는 조용한 칸이 있으며, 그 칸의 승객은 통화를 하지 말아야 합니다.",
               "역 카페는 오전 6시에 열어 오후 6시에 닫습니다. 솔트 하버행 열차는 2번 승강장에서 출발하지만, 선로 공사 때문에 오전 11시 40분 열차는 4번 승강장을 사용합니다.",
               "크랜모어 열차 지연으로 환승을 놓친 승객은 추가 요금 없이 다음 열차에 승차권을 사용할 수 있습니다. 다른 운영사의 지연에는 이 규정이 적용되지 않습니다."
             ]
@@ -5145,7 +5145,7 @@
                 "정오 이후 모든 기차"
               ]
             },
-            "explain": "“Bicycles are carried free on the 6:55 A.M. and 11:40 A.M. trains”(6시 55분과 11시 40분 편은 자전거를 무료로 싣는다)라 (A)다. (B) 8시 15분과 (C) 4시 40분은 자리를 미리 잡아야 하고, 두 무료 편 모두 오전이라 (D)도 틀리다. in advance는 미리라는 뜻이다."
+            "explain": "“Bicycles are carried free without a booking on the 6:55 A.M. and 11:40 A.M. trains”(6시 55분과 11시 40분 편은 예약 없이 자전거를 무료로 싣는다)라 (A)다. (B) 8시 15분과 (C) 4시 40분은 자리를 미리 잡아야 하고, 두 무료 편 모두 오전이라 (D)도 틀리다. in advance는 미리라는 뜻이다."
           },
           {
             "type": "inference",
@@ -5470,7 +5470,7 @@
               "choices": [
                 "업체가 주선하지 않은 택시 요금은 환불되지 않기 때문이다.",
                 "공항에서 택시를 탈 수 없기 때문이다.",
-                "호텔이 택시를 탈 만큼 가깝지 않기 때문이다.",
+                "호텔이 너무 가까워 택시를 탈 필요가 없기 때문이다.",
                 "기사가 유일한 차를 가지고 있기 때문이다."
               ]
             },
@@ -7182,7 +7182,7 @@
               "저희 8일 도보 투어는 포설로에서 셀코브까지 북부 해안을 따라갑니다. 단체는 최대 14명이며 지역 가이드가 매일 함께 걷습니다. 숙박은 가족이 운영하는 게스트하우스에서 하고 짐은 밴으로 미리 옮겨 줍니다. 투어는 5월부터 9월까지 매달 한 번 출발합니다.",
               "가격에는 7박 숙박, 매일 아침 조식, 저녁 식사 6회, 짐 운송, 정해진 시간의 공항 교통편, 공원 입장료, 모든 가이드 도보가 포함됩니다. 점심, 여행자 보험, 선택 관광인 씰 아일랜드 보트 투어는 포함되지 않습니다. 공항 교통편은 셀코브 공항과 첫 게스트하우스 사이를 운행하며 다른 공항으로 오는 손님은 직접 이동해야 합니다.",
               "1인실 추가 요금은 240달러입니다. 트윈 룸을 함께 쓰는 데 동의하는 참가자는 추가 요금을 내지 않습니다. 보트 투어는 55달러이며 출발 전에 예약해야 합니다. 객실에는 개인 욕실이 있고 대부분의 게스트하우스에는 젖은 옷을 말리는 건조실이 있습니다. 게스트하우스는 소박하지만 편안하고 대부분 코스에서 걸어갈 수 있는 거리에 있습니다.",
-              "보증금 400달러로 자리를 확보하며 잔액은 출발 45일 전까지 납부해야 합니다. 출발 60일 전보다 일찍 취소하면 행정 수수료 50달러를 뺀 금액을 전액 환불합니다. 출발 30일에서 60일 전에 취소하면 계약금은 돌려주지 않으며 나머지 납부금은 환불됩니다. 출발 30일 전보다 늦게 취소하면 총액의 50퍼센트는 돌려주지 않습니다. 환불은 14일 안에 원래 결제 수단으로 지급됩니다.",
+              "계약금 400달러로 자리를 확보하며 잔액은 출발 45일 전까지 납부해야 합니다. 출발 60일 전보다 일찍 취소하면 행정 수수료 50달러를 뺀 금액을 전액 환불합니다. 출발 30일에서 60일 전에 취소하면 계약금은 돌려주지 않으며 나머지 납부금은 환불됩니다. 출발 30일 전보다 늦게 취소하면 총액의 50퍼센트는 돌려주지 않습니다. 환불은 14일 안에 원래 결제 수단으로 지급됩니다.",
               "코스는 하루 12에서 16킬로미터이며 길이 고르지 않고 가파른 오르막이 여러 번 있습니다. 배낭을 멜 수 있어야 하고 방수 의류를 준비해야 합니다. 지원 밴이 물과 구급 용품을 싣고 점심때 단체와 만납니다."
             ]
           },
@@ -7234,7 +7234,7 @@
             "body": [
               "안녕하세요.",
               "죄송하지만 5월 20일 출발 예약을 취소해야 합니다. 가족 문제가 생겨 여행할 수 없게 되었습니다. 언니가 작년에 이 코스를 걸었고 추천해 주어서 다음 기회에는 꼭 참가하고 싶습니다.",
-              "보증금은 3월 3일에, 1인실 추가 요금은 3월 28일에 납부했습니다. 잔액은 내지 않았습니다. 예약할 때 보트 투어를 신청했지만 아직 그 비용은 내지 않았습니다. 청구서에 나온 대로 카드로 결제했습니다.",
+              "계약금은 3월 3일에, 1인실 추가 요금은 3월 28일에 납부했습니다. 잔액은 내지 않았습니다. 예약할 때 보트 투어를 신청했지만 아직 그 비용은 내지 않았습니다. 청구서에 나온 대로 카드로 결제했습니다.",
               "카드로 얼마가 환불되며 언제 입금되는지 확인해 주시겠습니까? 따로 가입한 보험이 영향을 받는지도 알고 싶습니다.",
               "감사합니다.",
               "코린 세즈윅"
