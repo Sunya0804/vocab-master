@@ -10,9 +10,9 @@
         "photoType": "single",
         "place": "store",
         "image": "images/mock/m1-50-1-v2.webp",
-        "alt": "여자가 집게를 사용해 빵 한 개를 카운터 위 열린 종이 봉투 쪽으로 가져가고 있다. 카운터 옆과 뒤쪽에도 빵이 놓여 있다.",
+        "alt": "여자가 둥근 용기 위쪽에서 빵을 들고 있다. 탁자 오른쪽과 뒤편 선반에도 빵이 놓여 있다.",
         "choices": [
-          "She's putting bread into a paper bag.",
+          "A woman is holding a bread roll over a container.",
           "She's slicing a loaf of bread.",
           "She's wiping crumbs off a counter.",
           "The display case behind her is empty."
@@ -20,7 +20,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "여자가 빵을 종이 봉투에 담고 있다.",
+            "여자가 용기 위에서 빵 한 개를 들고 있다.",
             "여자가 빵 한 덩이를 썰고 있다.",
             "여자가 카운터의 부스러기를 닦고 있다.",
             "여자 뒤의 진열대가 비어 있다."
@@ -31,7 +31,7 @@
           "action",
           "position"
         ],
-        "explain": "(A) ‘putting bread into a paper bag’는 종이 봉투에 빵을 넣는 동작이다. 집게 끝의 빵이 열린 봉투 입구에 들어가 있다. (B)는 빵을 자를 칼이 없다, (C)는 여자의 손에 닦는 천이 없다, (D)는 뒤쪽 진열 선반에도 빵이 놓여 있다."
+        "explain": "(A) bread roll은 ‘둥글고 작은 빵’이다. 여자가 둥근 용기 위쪽에 빵 한 개를 들고 있다. (B)의 칼이나 (C)의 탁자를 닦는 천은 없고 (D)와 달리 뒤편 선반에 빵이 더 놓여 있다."
       },
       {
         "id": "m-p1-50-02",
@@ -70,10 +70,10 @@
         "photoType": "single",
         "place": "outdoor-work",
         "image": "images/mock/m1-50-3-v2.webp",
-        "alt": "사다리 위 남자가 한 손을 높이 들어 나뭇가지에 달린 사과를 잡고 있다.",
+        "alt": "남자가 사다리 위에 서서 나뭇가지에 달린 둥근 열매 가까이 손을 뻗고 있다.",
         "choices": [
           "He's climbing down from a ladder.",
-          "He's picking apples from a tree.",
+          "A man on a ladder is reaching toward fruit on a tree.",
           "He's tying a branch to a support.",
           "The baskets on the ground are full of leaves."
         ],
@@ -81,7 +81,7 @@
         "ko": {
           "choices": [
             "남자가 사다리에서 내려오고 있다.",
-            "남자가 나무에서 사과를 따고 있다.",
+            "사다리 위에 선 남자가 나무에 달린 열매 쪽으로 손을 뻗고 있다.",
             "남자가 가지를 지지대에 묶고 있다.",
             "바닥의 바구니들이 낙엽으로 가득 차 있다."
           ]
@@ -91,7 +91,7 @@
           "action",
           "position"
         ],
-        "explain": "(B) ‘picking apples from a tree’는 나무에서 사과를 딴다는 뜻이다. 사다리 위의 남자가 가지에 달린 사과에 손을 댔다. (A)는 남자가 사다리 아래쪽으로 움직이는 모습이 없다, (C)는 가지를 받침에 묶을 줄을 들고 있지 않다, (D)는 낙엽이 가득 담긴 바구니가 없다."
+        "explain": "(B) reach toward는 ‘… 쪽으로 손을 뻗다’라는 뜻이다. 남자가 사다리에 선 채 나무에 달린 열매를 향해 손을 올리고 있다. (A)처럼 사다리에서 내려오지 않고, (C)의 묶는 줄이나 (D)의 낙엽 바구니는 보이지 않는다."
       },
       {
         "id": "m-p1-50-04",
@@ -100,12 +100,12 @@
         "photoType": "group",
         "place": "home",
         "image": "images/mock/m1-50-4-v2.webp",
-        "alt": "두 사람이 벽에 댄 액자의 양쪽에 서서 액자 가장자리를 잡고 있다.",
+        "alt": "벽 앞에 액자에 든 풍경화가 있고 양옆에 남자와 여자가 한 사람씩 서 있다.",
         "choices": [
           "They're carrying a framed picture down the stairs.",
           "A picture is being wrapped in paper.",
           "The wall behind them is covered with paintings.",
-          "Two people are holding a framed picture against the wall."
+          "Two people are standing beside a framed picture."
         ],
         "answer": 3,
         "ko": {
@@ -113,7 +113,7 @@
             "두 사람이 계단에서 액자를 옮기고 있다.",
             "액자가 종이로 포장되고 있다.",
             "두 사람 뒤의 벽이 그림으로 가득 차 있다.",
-            "두 사람이 벽에 댄 액자를 들고 있다."
+            "두 사람이 액자에 든 그림 옆에 서 있다."
           ]
         },
         "trap": [
@@ -121,7 +121,7 @@
           "being",
           "position"
         ],
-        "explain": "(D) ‘against the wall’는 벽에 닿도록 댄 상태라는 뜻이다. 두 사람은 액자 그림을 벽 앞에 세워 놓고 양쪽에서 잡고 있다. (A)는 계단에서 그림을 나르는 모습이 없다, (B)는 그림에 종이를 감싸고 있지 않다, (C)는 벽 앞에는 액자 그림이 한 점 있다."
+        "explain": "(D) framed picture는 ‘액자에 든 그림’이다. 남자와 여자가 벽 앞 풍경화의 양옆에 한 명씩 서 있다. (A)의 계단이나 (B)의 포장지는 보이지 않고, (C)와 달리 벽 앞에 그림 한 점만 있다."
       },
       {
         "id": "m-p1-50-05",
@@ -134,7 +134,7 @@
         "choices": [
           "They're setting plates on a long table.",
           "A table is being folded and put away.",
-          "The chairs have been pushed against the wall.",
+          "Four chairs are lined up along the wall.",
           "Some glasses are being filled at a counter."
         ],
         "answer": 2,
@@ -142,7 +142,7 @@
           "choices": [
             "두 사람이 긴 테이블 위에 접시를 놓고 있다.",
             "테이블이 접혀 치워지고 있다.",
-            "의자들이 벽 쪽으로 밀려 있다.",
+            "의자 네 개가 벽을 따라 한 줄로 놓여 있다.",
             "카운터에서 잔 몇 개에 음료가 채워지고 있다."
           ]
         },
@@ -151,7 +151,7 @@
           "being",
           "absent"
         ],
-        "explain": "(C) ‘pushed against the wall’는 벽 쪽까지 밀어 붙여 놓인 상태다. 등받이를 벽 쪽으로 한 의자 네 개가 줄지어 있다. (A)는 접시를 놓을 탁자가 보이지 않는다, (B)는 탁자를 접는 사람이 없다, (D)는 유리잔에 음료를 붓는 사람이 없다."
+        "explain": "(C) lined up along the wall은 ‘벽을 따라 줄지어 놓인’ 상태다. 의자 네 개가 등받이를 벽 쪽으로 하고 나란히 놓여 있다. (A)의 접시가 놓이는 탁자나 (B)의 접어 치울 탁자는 없으며, (D)처럼 잔에 음료를 따르는 사람도 없다."
       },
       {
         "id": "m-p1-50-06",
@@ -160,10 +160,10 @@
         "photoType": "object",
         "place": "store",
         "image": "images/mock/m1-50-6-v2.webp",
-        "alt": "축구공 여러 개가 든 그물 자루가 콘크리트 바닥에 놓여 있다.",
+        "alt": "콘크리트 바닥 위 그물망 용기에 축구공 여러 개가 들어 있다.",
         "choices": [
           "Some balls are being inflated with a pump.",
-          "A net bag of soccer balls is sitting on the floor.",
+          "A mesh container holding soccer balls is on the floor.",
           "The balls have been stacked on a high shelf.",
           "A player is kicking a ball across the store."
         ],
@@ -171,7 +171,7 @@
         "ko": {
           "choices": [
             "공 몇 개에 펌프로 바람이 들어가고 있다.",
-            "축구공이 담긴 그물 자루가 바닥에 놓여 있다.",
+            "축구공이 든 그물망 용기가 바닥에 놓여 있다.",
             "공들이 높은 선반 위에 쌓여 있다.",
             "선수가 매장을 가로질러 공을 차고 있다."
           ]
@@ -181,7 +181,7 @@
           "position",
           "absent"
         ],
-        "explain": "(B) ‘a net bag of soccer balls’는 축구공이 들어 있는 그물 자루다. 무늬가 있는 공들이 망 안에서 바닥 가까이에 모여 있다. (A)는 펌프로 공에 바람을 넣는 사람이 없다, (C)는 공은 높이 있는 선반에 놓여 있지 않다, (D)는 공을 발로 차는 사람이 없다."
+        "explain": "(B) mesh container는 ‘그물망 용기’다. 축구공 여러 개가 바닥에 놓인 그물망 안에 있다. (A)의 공기 주입 펌프는 없고, (C)처럼 공이 높은 선반에 놓여 있지 않다. (D)의 공을 차는 사람도 없다."
       }
     ],
     "2": [
@@ -1936,7 +1936,7 @@
                 "방송 기간이 너무 짧았다"
               ]
             },
-            "explain": "“The phone lines were down for three hours on Saturday”에서 남자는 토요일에 전화 회선이 세 시간 끊겨 기부 약정을 덜 받았을 가능성이 있다고 본다. 정답은 (B)다. (A) 청취자가 방송을 싫어했다는 말이 없고, (C) 대응 기금은 약정 시점에만 제한이 있으며, (D) 모금 기간이 너무 짧았다고 하지 않는다. 핵심 표현은 be down(작동이 중단되다)이다."
+            "explain": "“The phone lines were down for three hours on Saturday”에서 남자는 토요일에 전화 회선이 세 시간 끊겨 기부 약정을 덜 받았을 가능성이 있다고 본다. 정답은 (B)다. (A) 청취자가 방송을 싫어했다는 말이 없고, (C) 매칭 지원금은 약정 시점에만 제한이 있으며, (D) 모금 기간이 너무 짧았다고 하지 않는다. 핵심 표현은 be down(작동이 중단되다)이다."
           },
           {
             "type": "next",
@@ -2276,7 +2276,7 @@
           "수질 검사팀이 7시 30분에 상류 유역으로 갈 차량이 필요해요.",
           "1번 밴은 7시에 식재팀과 출발해요. 2번 밴은 8시 30분까지 정비 중이라 7시 30분에는 쓸 수 없어요.",
           "승용차를 쓸 수 있을까요? 10시까지는 비어 있어요.",
-          "승용차에는 루프랙이 없고, 시료 냉장고와 긴 막대 두 개를 실어야 해요.",
+          "승용차에는 루프랙이 없고, 시료 보냉통와 긴 막대 두 개를 실어야 해요.",
           "그러면 트럭이 유일한 선택이에요. 9시까지는 아무 일정이 없어요.",
           "트럭에는 북쪽 밭용 울타리 말뚝이 실려 있어요. 오늘 밤에 내려야 해요.",
           "식재팀이 1번 밴에 말뚝을 함께 실어 가게 하면 어떨까요?",
@@ -2418,7 +2418,7 @@
           "연례 만찬에 세 업체가 입찰서를 보냈는데, 손님은 여든 명이에요.",
           "1인당 가격이 가장 싼 곳이 총액도 가장 싼 건 아니에요. 서비스 요금은 얼마인가요?",
           "차이가 꽤 커요. 합계를 계산해 볼게요.",
-          "요금에 인력이 포함되는지도 확인하세요. 작년에는 서버 두 명 값을 따로 냈어요.",
+          "요금에 인력이 포함되는지도 확인하세요. 작년에는 서빙 직원 두 명의 인건비을 따로 냈어요.",
           "필드스톤의 서비스 요금에는 직원 인건비가 포함되고, 나머지 두 업체는 추가로 받아요.",
           "그러면 결정하기 전에 인력 포함 총액으로 비교해 봐요. 정리 비용도 포함되는지 물어보세요.",
           "그것까지 모두 표로 만들어서 오늘 밤 이사회에 보낼게요."
@@ -2477,7 +2477,7 @@
           },
           {
             "type": "graphic",
-            "q": "Look at the graphic. What is the total cost for 80 guests at Fieldstone Catering?",
+            "q": "Look at the graphic. What do the per-person price and service fee total for 80 guests at Fieldstone Catering?",
             "choices": [
               "$2,240",
               "$2,390",
@@ -2486,7 +2486,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "그래픽을 보라. 필드스톤 케이터링에서 손님 80명의 총비용은 얼마인가?",
+              "q": "표를 보라. 필드스톤 케이터링에 손님 80명의 1인당 요금과 서비스료를 합쳐 얼마를 내야 하는가?",
               "choices": [
                 "2,240달러",
                 "2,390달러",
@@ -2923,7 +2923,7 @@
               "The board has cancelled the contract.",
               "The stadium is losing money.",
               "Visitors want cheaper tickets.",
-              "Service quality matters more than profit this year."
+              "Service quality matters more than the stadium’s share of food sales this year."
             ],
             "answer": 3,
             "ko": {
@@ -2932,7 +2932,7 @@
                 "이사회가 계약을 취소했다.",
                 "경기장이 적자를 내고 있다.",
                 "방문객들이 더 싼 입장권을 원한다.",
-                "올해는 이익보다 서비스 질이 더 중요하다."
+                "올해는 경기장이 받는 매점 매출 배분금보다 서비스 질이 더 중요하다."
               ]
             },
             "explain": "“visitor satisfaction rather than income”에서 입찰을 결정할 때 올해는 수입보다 손님이 만족할 서비스와 운영을 더 중시한다는 뜻이다. 정답은 (D)다. (A) 계약을 취소하지 않았고, (B) 경기장 손실을 말했다고 볼 수 없으며, (C) 경기 입장권 가격은 논의하지 않는다. 핵심 표현은 visitor satisfaction(방문객 만족도)이다."
@@ -4302,12 +4302,12 @@
         ],
         "paragraphs": [
           "Rainier Cycle Works began as a volunteer scheme that repaired donated bicycles and gave them to residents without a car. For six years the workshop depended on grants, and every winter it worried about paying its rent. Then a retired mechanic offered to teach a Saturday class in bike maintenance, and the scheme found a steady {1}.",
-          "Ten places are offered each month at forty dollars, and they sell out within a week. {2} The workshop now repairs about sixty donated bicycles a year, twice as many as before.",
+          "Ten places are offered each month at forty dollars each, and they sell out within a week. {2} The workshop now repairs about sixty donated bicycles a year, twice as many as before.",
           "Not every class member becomes a regular customer, and that is fine. The workshop's aim is to keep bicycles on the road rather than in sheds. Since the classes began, the shop {3} three volunteers who first came as students. {4} the next step is a course for e-bike batteries, which few local mechanics will touch."
         ],
         "paragraphsKo": [
           "레이니어 자전거 공방은 기증받은 자전거를 고쳐 차가 없는 주민에게 주는 자원봉사 사업으로 시작했습니다. 육 년 동안 공방은 지원금에 의존했고, 겨울마다 임대료를 걱정했습니다. 그러던 중 은퇴한 정비사가 토요일 자전거 정비 수업을 가르치겠다고 나섰고, 사업은 안정적인 {1}을(를) 얻었습니다.",
-          "매달 40달러에 열 자리를 내놓는데, 일주일 안에 마감됩니다. {2} 공방은 이제 해마다 기증 자전거 예순 대를 고치며, 이는 예전의 두 배입니다.",
+          "매달 1인당 40달러에 열 자리를 내놓는데, 일주일 안에 마감됩니다. {2} 공방은 이제 해마다 기증 자전거 예순 대를 고치며, 이는 예전의 두 배입니다.",
           "모든 수업 참가자가 단골이 되는 것은 아니며, 그래도 괜찮습니다. 공방의 목표는 자전거를 창고가 아니라 도로 위에 두는 것입니다. 수업이 시작된 뒤 공방은 처음에 학생으로 온 자원봉사자 세 명을 {3}. {4} 다음 단계는 지역 정비사들이 거의 다루지 않는 전기자전거 배터리 과정입니다."
         ],
         "questions": [
@@ -4417,7 +4417,7 @@
         ],
         "paragraphsKo": [
           "목요일자 수정 주문을 보내 주셔서 감사합니다. 보라색 바질은 다음 주까지 준비되지 않아 제외하고, 목록의 나머지는 모두 공급할 수 있습니다. 기사는 보통 6시에 하역장에 도착하지만, 룩레인의 다리가 8월까지 보수로 통제됩니다. 우회로로 20분쯤 더 걸려서 이제 평소보다 {1} 늦게 도착할 것으로 봅니다.",
-          "상자도 바꾸었습니다. 새 상자는 쌓을 수 있고 무게가 3분의 1가량 가벼워 하역이 더 빨라질 것입니다. 5월부터 우리는 나무 상자를 {2}, 고객 중 다시 달라고 한 곳은 없습니다.",
+          "상자도 바꾸었습니다. 새 상자는 쌓을 수 있고 무게가 3분의 1가량 가벼워 하역이 더 빨라질 것입니다. 5월부터 우리는 나무 상자를 {2} 고객 중 다시 달라고 한 곳은 없습니다.",
           "새 상자는 부피가 기존 상자와 같고 귀사의 팔레트 규격에도 맞습니다. {3} 무게가 가벼워 냉장실에 두 단으로 쌓을 수 있습니다. {4}"
         ],
         "questions": [
@@ -4446,18 +4446,18 @@
             "choices": [
               "phase",
               "have phased",
-              "has phased",
+              "had phased",
               "will phase"
             ],
             "ko": {
               "choices": [
-                "단계적으로 없앤다",
-                "단계적으로 없애 왔다",
-                "단계적으로 없애 왔다",
-                "단계적으로 없앨 것이다"
+                "단계적으로 없애며",
+                "단계적으로 없애 왔으며",
+                "단계적으로 이미 없앴으며",
+                "단계적으로 없앨 것이며"
               ]
             },
-            "explain": "“Since May we … the old wooden crates out of use”에서 5월부터 오래된 상자의 사용을 단계적으로 중단했고 지금도 새 상자를 쓰므로 have phased가 알맞다. 정답은 (B)다. (A) 단순현재는 완료된 변화를 나타내지 않고, (C) has phased는 we와 수가 맞지 않으며, (D) 미래형은 이미 바뀐 상황과 어긋난다. 핵심 표현은 phase out of use(사용을 단계적으로 중단하다)이다.",
+            "explain": "“Since May we … the old wooden crates out of use”에서 5월부터 오래된 상자의 사용을 단계적으로 중단했고 지금도 새 상자를 쓰므로 have phased가 알맞다. 정답은 (B)다. (A) 단순현재는 완료된 변화를 나타내지 않고, (C) had phased를 쓰려면 그 뒤의 과거 기준점이 필요하며, (D) 미래형은 이미 바뀐 상황과 어긋난다. 핵심 표현은 phase out of use(사용을 단계적으로 중단하다)이다.",
             "blank": 2,
             "answer": 1
           },
@@ -4527,7 +4527,7 @@
         ],
         "paragraphsKo": [
           "우리 엔지니어들이 4월 9일에 옥상 패널 마흔 장을 점검했습니다. 패널 자체는 상태가 좋지만, 고정 브래킷 두 개가 겨울 폭풍에 헐거워졌습니다. 브래킷이 헐거우면 강풍에 패널이 움직여 아래의 케이블을 {1} 수 있습니다.",
-          "브래킷 두 개는 오전 한나절이면 교체할 수 있습니다. 작업을 하려면 직원 휴게실 위의 옥상 해치로 올라가야 하므로, 그 방은 세 시간 정도 쓸 수 없습니다. 도서관이 휴관하는 4월 28일 월요일에 방문하고자 합니다. 예보는 그 주 내내 건조한 날씨를 {2}, 다만 이렇게 먼 시점의 예보는 늘 확실하지는 않습니다.",
+          "브래킷 두 개는 오전 한나절이면 교체할 수 있습니다. 작업을 하려면 직원 휴게실 위의 옥상 해치로 올라가야 하므로, 그 방은 세 시간 정도 쓸 수 없습니다. 도서관이 휴관하는 4월 28일 월요일에 방문하고자 합니다. 예보는 그 주 내내 건조한 날씨를 {2} 이렇게 먼 시점의 예보는 확실하지 않습니다.",
           "패널은 설치된 이후 건물 전력의 5분의 1가량을 생산해 왔고, 흐린 달에도 {3}은(는) 꾸준했습니다. 교체용 브래킷과 처음 사용한 것과 같은 실링재를 가져가겠습니다. {4}"
         ],
         "questions": [
@@ -4561,10 +4561,10 @@
             ],
             "ko": {
               "choices": [
-                "예상하는",
-                "보여 줄 것이다",
-                "예상하고 있다",
-                "보여 준다"
+                "예상하는 중이나",
+                "예고할 것이나",
+                "예상하고 있으나",
+                "예고하지만"
               ]
             },
             "explain": "“The forecast ------- dry weather”에서 현재 확인할 수 있는 예보가 건조한 날씨를 예상한다는 뜻이므로 단수 주어에 suggests를 쓴다. 정답은 (D)다. (A) suggesting만으로 서술어가 되지 않고, (B) 미래형은 이미 나온 예보를 설명하지 않으며, (C) are suggesting은 단수 주어와 호응하지 않는다. 핵심 표현은 suggest dry weather(건조한 날씨를 예고하다)이다.",
@@ -5029,7 +5029,7 @@
             "body": [
               "Dear project leads,",
               "All grants made in this round require a final report within twelve months of the award date. The report should describe what was achieved, not only what was spent. Please include the number of people who took part and any changes you made to the original plan.",
-              "Financial information should be entered in the budget table on page 4 of the form. Receipts are not needed for amounts under 50 dollars, but larger items must be listed with their dates.",
+              "Financial information should be entered in the budget table on page 4 of the form. List the date of each expense of 50 dollars or more and include its receipt. No receipt is needed for an expense under 50 dollars.",
               "If your project is delayed, send a short progress note at the six-month point rather than waiting for the final report. We can then agree a new date. Organisations that submit late reports will not be considered for the next round until the report is received."
             ]
           }
@@ -5046,7 +5046,7 @@
             "body": [
               "프로젝트 담당자 여러분,",
               "이번 차수의 모든 보조금은 지원 결정일로부터 12개월 안에 최종 보고서를 제출해야 합니다. 보고서에는 지출만이 아니라 무엇을 이루었는지를 적어야 합니다. 참여 인원과 원래 계획에서 변경한 사항을 포함해 주십시오.",
-              "재무 정보는 양식 4쪽의 예산표에 입력해야 합니다. 50달러 미만 금액은 영수증이 필요 없지만, 그보다 큰 항목은 날짜와 함께 기재해야 합니다.",
+              "재무 정보는 양식 4쪽의 예산표에 입력해야 합니다. 50달러 이상 지출은 날짜를 적고 영수증을 첨부해야 합니다. 50달러 미만 지출은 영수증이 필요 없습니다.",
               "사업이 지연되면 최종 보고서를 기다리지 말고 6개월 시점에 짧은 진행 보고를 보내 주십시오. 그러면 새 일정을 합의할 수 있습니다. 보고서를 늦게 제출한 단체는 보고서가 접수될 때까지 다음 차수 심사에서 제외됩니다."
             ]
           }
@@ -5623,7 +5623,7 @@
               "지난봄 홈통 수리용 사다리를 빌리려고 언더우드 공구 도서관에 가입했다. 도서관은 약 400점의 공구를 보유하며 모두 기부받거나 보조금으로 구입한 것으로, 최대 일주일까지 대여한다. [1]",
               "취지는 단순하다. 대부분의 가정은 전동 공구를 1년에 20분 쓰고 나서 10년 동안 보관한다. 공유는 그 낭비를 없애고, 구입비를 정당화하기 어려운 장비를 쓸 수 있게 해 준다. 연회비는 30달러이며 대여료를 낸 적은 없다.",
               "도서관에도 어려움이 있었다. 작은 부품이 없어지고, 내가 반납한 톱은 빌릴 때보다 더러웠다. 이제 자원봉사자 두 명이 접수대에서 모든 물품을 확인하고 태블릿에 상태를 기록한다. [2]",
-              "다음 단계는 수리 작업대다. 회원은 고장 난 공구를 반납하는 대신 가져와 자원봉사자의 도움을 받아 고칠 수 있게 된다. 조정자 제노 크로퍼드는 이 작업대가 은퇴한 기술자들에게도 방문할 이유를 줄 것이라고 말한다. [3] 그것만으로도 나는 회원을 갱신할 것이다. [4]"
+              "다음 단계는 수리 작업대다. 회원은 고장 난 공구를 반납하는 대신 가져와 자원봉사자의 도움을 받아 고칠 수 있게 된다. 조정자 제노 크로퍼드는 이 작업대가 은퇴한 기술자들에게도 방문할 이유를 줄 것이라고 말한다. [3] 그것만으로도 나는 회원권을 갱신할 것이다. [4]"
             ]
           }
         ],
@@ -6323,7 +6323,7 @@
               "Dear Panel Members,",
               "I am writing to request support for our autumn studio programme, which will provide free printmaking and ceramics workshops for young people aged twelve to eighteen. We are asking for $18,000 toward a total project cost of $24,000. The remaining amount will come from workshop fees paid by two local schools and from our own reserves.",
               "Our self-assessment gives the project 78 points: 32 for community need, 24 for feasibility, and 22 for partnerships. We have run a smaller version of the programme for two years, and last year 96 young people took part. Our partners include Valecrest Secondary School and the Yarrowdale library, which will host an exhibition of the work in December.",
-              "The grant would pay for two kilns, a printing press, and materials. It would also cover the salary of a part-time workshop coordinator, which is $3,200, or 18 percent of the amount requested. Our board has approved the project and is ready to begin as soon as funding is confirmed.",
+              "The grant would pay for two kilns, a printing press, and materials. It would also cover the salary of a part-time workshop coordinator, which is $3,200, or about 18 percent of the amount requested. Our board has approved the project and is ready to begin as soon as funding is confirmed.",
               "Yours sincerely,",
               "Katarina Ueda"
             ]
@@ -6372,7 +6372,7 @@
               "위원 여러분께,",
               "12세에서 18세 청소년에게 무료 판화와 도예 워크숍을 제공하는 가을 스튜디오 프로그램 지원을 신청합니다. 총사업비 24,000달러 중 18,000달러를 요청합니다. 나머지는 지역 학교 두 곳이 내는 워크숍 참가비와 저희 적립금으로 마련합니다.",
               "자체 평가 점수는 78점으로, 지역 필요성 32점, 실행 가능성 24점, 협력 관계 22점입니다. 더 작은 규모로 2년간 프로그램을 운영했고 작년에는 청소년 96명이 참여했습니다. 협력 기관으로 베일크레스트 중학교와 야로데일 도서관이 있으며, 도서관은 12월에 작품 전시를 열 예정입니다.",
-              "지원금은 가마 두 대와 인쇄기, 재료비로 사용됩니다. 또한 시간제 워크숍 코디네이터 인건비 3,200달러도 포함되며, 이는 요청 금액의 18퍼센트입니다. 이사회가 사업을 승인했고 지원이 확정되는 대로 시작할 준비가 되어 있습니다.",
+              "지원금은 가마 두 대와 인쇄기, 재료비로 사용됩니다. 또한 시간제 워크숍 코디네이터 인건비 3,200달러도 포함되며, 이는 요청 금액의 약 18퍼센트입니다. 이사회가 사업을 승인했고 지원이 확정되는 대로 시작할 준비가 되어 있습니다.",
               "감사합니다.",
               "카타리나 우에다"
             ]
@@ -6386,7 +6386,7 @@
               "제목: 신청서 관련"
             ],
             "body": [
-              "우에다 사장님께,",
+              "우에다 님께,",
               "가을 스튜디오 프로그램 신청서를 보내 주셔서 감사합니다. 모든 항목이 갖추어졌는지 확인했고, 심사위원 두 명이 심사를 마쳤습니다. 이 신청은 최종 76점을 받아 현장 방문 대상이 되었습니다.",
               "6월 12일 오후 2시에 스튜디오를 방문해 공간을 보고 워크숍 코디네이터를 만나고 싶습니다. 이사회 명단과 건물 임대 계약서, 가마 보험 증서를 준비해 주십시오. 방문은 약 한 시간 걸릴 것입니다.",
               "저희 위원회는 9월 말에 회의하며, 회의 후에 편지를 드리겠습니다.",
