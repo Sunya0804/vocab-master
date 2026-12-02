@@ -1465,24 +1465,24 @@
           },
           {
             "type": "reason",
-            "q": "Why does the man mention calibration?",
+            "q": "What possible problem with the sensor does the man mention?",
             "choices": [
               "It is required by the city every month.",
-              "Calibration drift can cause repeated readings.",
+              "Its calibration may have drifted.",
               "It was done incorrectly in June.",
               "It is cheaper than cleaning."
             ],
             "answer": 1,
             "ko": {
-              "q": "남자는 왜 보정을 언급하는가?",
+              "q": "남자는 센서에 어떤 문제가 있을 수 있다고 말하는가?",
               "choices": [
                 "시에서 매달 요구하기 때문이다.",
-                "보정값이 어긋나면 같은 측정값이 반복될 수 있기 때문이다.",
+                "센서의 교정 상태가 기준에서 벗어났을 수 있다.",
                 "6월에 잘못 되었기 때문이다.",
                 "청소보다 저렴하기 때문이다."
               ]
             },
-            "explain": "“the calibration has drifted”에서 같은 값이 계속 나오면 흡입구 막힘이나 보정이 틀어진 경우를 의심한다. 정답은 (B)다. (A) 시에서 정한 보정 주기가 아니다, (C) 6월은 예비 장비 인증 만료 시점이다, (D) 세척 비용이 아니라 측정 문제에 관한 진단이다. 핵심 표현은 calibration drift(교정 상태가 벗어남)이다."
+            "explain": "“the calibration has drifted”는 남자가 흡입구 막힘과 함께 언급한 진단 후보다. 정답은 (B)다. (A)의 시 당국 월간 교정 규정은 나오지 않는다. (C)의 6월은 예비 장비 인증이 만료된 때다. (D)처럼 교정과 세척 비용을 비교하지 않는다. calibration drift는 교정 상태가 기준에서 서서히 벗어나는 현상이다."
           },
           {
             "type": "suggest",
@@ -3874,7 +3874,7 @@
         "test": 47,
         "type": "verb",
         "difficulty": 2,
-        "q": "If the frost ------- earlier than forecast tomorrow night, the crew will cover the young vines with cloth.",
+        "q": "Tomorrow night, if the frost ------- earlier than forecast, the crew will cover the young vines with cloth.",
         "choices": [
           "will arrive",
           "have arrived",
