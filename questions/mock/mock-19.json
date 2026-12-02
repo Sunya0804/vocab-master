@@ -28,7 +28,7 @@
           "association",
           "action"
         ],
-        "explain": "남자가 망치로 말뚝을 땅에 박고 있다. 삽은 없고 줄자는 땅에 놓여 있으며 나머지 말뚝도 땅에 눕혀져 있다.",
+        "explain": "남자가 망치로 말뚝을 땅에 박고 있다. 삽은 없고 줄자는 땅에 놓여 있으며 나머지 말뚝도 땅에 눕혀져 있다. hammer a stake into the ground는 ‘망치로 말뚝을 땅에 박다’이다.",
         "id": "m-p1-19-01",
         "test": 19,
         "image": "images/mock/m1-19-1.webp"
@@ -37,12 +37,12 @@
         "difficulty": 1,
         "photoType": "single",
         "place": "store",
-        "alt": "슈퍼마켓 진열대 앞에 앞치마를 두른 남자 직원 한 명이 서서, 바닥의 열린 상자에서 꺼낸 통조림을 진열대 가운데 칸에 한 줄로 세워 놓고 있다. 통조림 라벨에 글자는 없다. 통로 바닥에 빈 장바구니 하나가 놓여 있다. 손님은 없고 계산대와 냉장 진열장은 보이지 않는다.",
+        "alt": "슈퍼마켓 진열대 앞에 앞치마를 두른 남자 직원 한 명이 서서, 한 손에 통조림을 들고 다른 손을 진열대 가운데 칸의 통조림 쪽으로 뻗고 있다. 발치에 통조림이 든 상자가 열려 있다. 통조림 라벨에 글자는 없다. 통로 바닥에 빈 장바구니 하나가 놓여 있다. 손님은 없고 계산대와 냉장 진열장은 보이지 않는다.",
         "choices": [
           "He's paying at a checkout counter.",
           "He's carrying a shopping basket.",
           "He's opening a refrigerator door.",
-          "He's putting cans on a shelf."
+          "He's reaching toward some cans on a shelf."
         ],
         "answer": 3,
         "ko": {
@@ -50,7 +50,7 @@
             "남자가 계산대에서 값을 치르고 있다.",
             "남자가 장바구니를 들고 가고 있다.",
             "남자가 냉장고 문을 열고 있다.",
-            "남자가 진열대에 통조림을 놓고 있다."
+            "남자가 진열대의 통조림 쪽으로 손을 뻗고 있다."
           ]
         },
         "trap": [
@@ -58,7 +58,7 @@
           "action",
           "absent"
         ],
-        "explain": "남자가 상자에서 꺼낸 통조림을 진열대에 놓고 있다. 장바구니는 바닥에 있고 계산대와 냉장고는 사진에 없다.",
+        "explain": "남자가 한 손으로 통조림을 들고 다른 손을 진열대에 줄지어 있는 통조림 쪽으로 뻗고 있다. 장바구니는 바닥에 있고 계산대와 냉장고는 사진에 없다. reach toward는 ‘~쪽으로 손을 뻗다’이다.",
         "id": "m-p1-19-02",
         "test": 19,
         "image": "images/mock/m1-19-2.webp"
@@ -67,10 +67,10 @@
         "difficulty": 2,
         "photoType": "group",
         "place": "lab",
-        "alt": "실험실에서 흰 가운을 입은 여자 두 명이 마주 서 있다. 한 여자가 작은 유리병 여러 개가 꽂힌 플라스틱 받침을 두 손으로 내밀고, 다른 여자가 두 손으로 그것을 받고 있다. 옆 작업대 위에 덮개를 씌운 현미경 한 대와 아무도 만지지 않는 열린 노트북 한 대가 있다. 벽의 냉장고 문은 닫혀 있다.",
+        "alt": "실험실에서 흰 가운을 입은 여자 두 명이 마주 서 있다. 두 여자가 작은 유리병 여러 개가 꽂힌 플라스틱 받침의 양쪽을 잡고 있다. 옆 작업대 위에 덮개를 씌운 현미경 한 대와 아무도 만지지 않는 열린 노트북 한 대가 있다. 벽의 냉장고 문은 닫혀 있다.",
         "choices": [
           "They're looking through a microscope.",
-          "One woman is passing a rack of vials to the other.",
+          "Two women are holding a rack of vials.",
           "One of them is typing on a laptop.",
           "They're taking off their lab coats."
         ],
@@ -78,7 +78,7 @@
         "ko": {
           "choices": [
             "두 사람이 현미경을 들여다보고 있다.",
-            "한 여자가 다른 여자에게 유리병 받침을 건네고 있다.",
+            "두 여자가 작은 유리병이 꽂힌 받침을 함께 들고 있다.",
             "한 사람이 노트북으로 타자를 치고 있다.",
             "두 사람이 실험 가운을 벗는 중이다."
           ]
@@ -88,7 +88,7 @@
           "action",
           "wearing"
         ],
-        "explain": "한 여자가 유리병이 꽂힌 받침을 다른 여자에게 건네고 있다. 현미경은 덮여 있고 노트북은 아무도 쓰지 않으며 가운은 입은 상태다.",
+        "explain": "두 여자가 유리병이 꽂힌 받침의 양쪽을 잡고 있다. 현미경은 덮여 있고 노트북은 아무도 쓰지 않으며 가운은 입은 상태다. a rack of vials는 ‘작은 유리병들을 꽂은 받침’이다.",
         "id": "m-p1-19-03",
         "test": 19,
         "image": "images/mock/m1-19-3.webp"
@@ -118,7 +118,7 @@
           "association",
           "being"
         ],
-        "explain": "배경의 의자 등받이에 재킷이 걸쳐져(draped) 있다. 두 사람은 악수를 하고 있어 명함 교환이나 서명은 없고, 화분에 물을 주는 사람도 없다.",
+        "explain": "사진 앞쪽 의자 등받이에 재킷이 걸쳐져(draped) 있다. 두 사람은 악수를 하고 있어 명함 교환이나 서명은 없고, 화분에 물을 주는 사람도 없다.",
         "id": "m-p1-19-04",
         "test": 19,
         "image": "images/mock/m1-19-4.webp"
@@ -148,7 +148,7 @@
           "position",
           "being"
         ],
-        "explain": "가방들이 컨베이어 벨트 위에 놓여 있다. 사람은 없고 카트는 비어 있는 채 서 있다.",
+        "explain": "가방들이 컨베이어 벨트 위에 놓여 있다. 사람은 없고 카트는 비어 있는 채 서 있다. conveyor belt는 ‘운반용 벨트’이다.",
         "id": "m-p1-19-05",
         "test": 19,
         "image": "images/mock/m1-19-5.webp"
@@ -207,7 +207,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "“Sure, I'll be at my desk”는 자리에서 대신 소포를 받겠다는 뜻으로 (A)다. (B)의 sign은 입구에 있는 표지판이고, (C)는 점심 메뉴 변경이라 서명해서 수령해 달라는 부탁에 답하지 않는다.",
+        "explain": "“Sure, I'll be at my desk”는 자리에서 대신 소포를 받겠다는 뜻으로 (A)다. (B)의 sign은 입구에 있는 표지판이고, (C)는 점심 메뉴 변경이라 서명해서 수령해 달라는 부탁에 답하지 않는다. sign for는 ‘수령 서명하다’이다.",
         "test": 19,
         "id": "m-p2-19-01"
       },
@@ -233,7 +233,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "“Business formal, I believe”는 정장 차림이라고 생각한다는 뜻이라 (C)다. (A)는 작년 수상 사실이고, (B)는 초대장에 적힌 주소다. 어느 쪽도 행사에서 어떤 옷을 입을지 말하지 않는다.",
+        "explain": "“Business formal, I believe”는 정장 차림이라고 생각한다는 뜻이라 (C)다. (A)는 작년 수상 사실이고, (B)는 초대장에 적힌 주소다. 어느 쪽도 행사에서 어떤 옷을 입을지 말하지 않는다. dress code는 ‘복장 규정’이다.",
         "test": 19,
         "id": "m-p2-19-02"
       },
@@ -363,7 +363,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "“Take Route 9 north for two miles”는 9번 도로로 북쪽 2마일을 가라는 뜻이라 (B)다. (A)는 창고가 크다는 묘사이고, (C)는 어제 어떤 물건을 받았다는 말이라 찾아가는 방향이 아니다.",
+        "explain": "“Take Route 9 north for two miles”는 9번 도로로 북쪽 2마일을 가라는 뜻이라 (B)다. (A)는 창고가 크다는 묘사이고, (C)는 어제 어떤 물건을 받았다는 말이라 찾아가는 방향이 아니다. take Route 9 north는 ‘9번 도로를 타고 북쪽으로 가다’이다.",
         "test": 19,
         "id": "m-p2-19-07"
       },
@@ -389,7 +389,7 @@
           "similar-sound",
           "similar-sound"
         ],
-        "explain": "“I can take half of them tomorrow”는 내일 지원서 절반을 맡을 수 있다는 뜻이다. 검토할 일이 너무 많을 때 도움을 제안하는 (A)다. (B)의 apply는 물감을 칠하는 동작이고, (C)의 view는 풍경이다.",
+        "explain": "“I can take half of them tomorrow”는 내일 지원서 절반을 맡을 수 있다는 뜻이다. 검토할 일이 너무 많을 때 도움을 제안하는 (A)다. (B)의 apply는 물감을 칠하는 동작이고, (C)의 view는 풍경이다. take half는 여기서 ‘절반을 맡다’라는 뜻이다.",
         "test": 19,
         "id": "m-p2-19-08"
       },
@@ -519,7 +519,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "“I've only just heard about that myself”는 본인도 방금 그 반송을 들었다는 뜻이다. 사유를 아직 모른다는 (C)다. (A)는 일반 반품 기한이고, (B)는 시카고가 더 춥다는 말이지 실제 반송 사유가 아니다.",
+        "explain": "“I've only just heard about that myself”는 본인도 방금 그 반송을 들었다는 뜻이다. 사유를 아직 모른다는 (C)다. (A)는 일반 반품 기한이고, (B)는 시카고가 더 춥다는 말이지 실제 반송 사유가 아니다. shipment는 ‘발송한 화물’이다.",
         "test": 19,
         "id": "m-p2-19-13"
       },
@@ -753,7 +753,7 @@
           "similar-sound",
           "similar-sound"
         ],
-        "explain": "“In the top drawer of my desk”는 책상 맨 위 서랍에라는 뜻으로 (A)다. (B)의 keyboard는 컴퓨터 자판이다. (C)의 spared no expense는 비용을 아끼지 않았다는 말로 여분 열쇠와 관계없다.",
+        "explain": "“In the top drawer of my desk”는 책상 맨 위 서랍에라는 뜻으로 (A)다. (B)의 keyboard는 컴퓨터 자판이다. (C)의 spared no expense는 비용을 아끼지 않았다는 말로 여분 열쇠와 관계없다. spare key는 ‘여분의 열쇠’이다.",
         "test": 19,
         "id": "m-p2-19-22"
       },
@@ -927,7 +927,7 @@
           },
           {
             "type": "detail",
-            "q": "What will the man receive if he provides his address?",
+            "q": "What will the man receive if he provides his e-mail address?",
             "choices": [
               "E-mail updates on the delivery",
               "A discount on his next shipment",
@@ -936,7 +936,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "남자가 주소를 알려 주면 무엇을 받게 되는가?",
+              "q": "남자가 이메일 주소를 알려 주면 무엇을 받게 되는가?",
               "choices": [
                 "배송 진행 상황 이메일",
                 "다음 배송 할인",
@@ -944,7 +944,7 @@
                 "무료 봉투"
               ]
             },
-            "explain": "“get e-mail updates if you give me your address”는 주소를 주면 배송 상황을 이메일로 받는다는 뜻이라 (A)다. (B) 다음 배송 할인이나 (D) 무료 봉투를 주지 않고, (C) 계약서 사본이 아니라 추적 정보를 보낸다."
+            "explain": "“get e-mail updates if you give me your address”는 이메일 주소를 주면 배송 상황을 이메일로 받는다는 뜻이라 (A)다. (B) 다음 배송 할인이나 (D) 무료 봉투를 주지 않고, (C) 계약서 사본이 아니라 추적 정보를 보낸다. tracking number는 ‘배송 추적 번호’이다."
           }
         ]
       },
@@ -1388,7 +1388,7 @@
                 "공유 파일에 연락처 정보를 정리한다"
               ]
             },
-            "explain": "“put the leads into the shared spreadsheet”는 상담 연락처를 공유 시트에 넣는다는 뜻이다. 냉장 관련 행도 표시하는 (D)다. (A) 기술 상담 연락은 하나가 맡고, (B) 신입 배정이나 (C) 인쇄 작업은 예고하지 않았다."
+            "explain": "“put the leads into the shared spreadsheet”는 상담 연락처를 공유 시트에 넣는다는 뜻이다. 냉장 관련 행도 표시하는 (D)다. (A) 기술 상담 연락은 하나가 맡고, (B) 신입 배정이나 (C) 인쇄 작업은 예고하지 않았다. lead는 여기서 ‘잠재 고객 연락처’이다."
           }
         ]
       },
@@ -1700,7 +1700,7 @@
                 "IT팀에 주문했다."
               ]
             },
-            "explain": "“returned when the design team got new ones”는 디자인팀이 새 기기를 받아 기존 제품을 반납했다는 뜻이다. 다른 팀이 이미 쓴 (C)다. (A) 배터리 고장은 없고, (B) 영상 편집용은 새로 산다. (D) 예전 제품은 창고에 있다."
+            "explain": "“returned when the design team got new ones”는 디자인팀이 새 기기를 받아 기존 제품을 반납했다는 뜻이다. 다른 팀이 이미 쓴 (C)다. (A) 새 배터리가 필요하다는 말은 없고, (B) 영상 편집용은 새로 산다. (D) 예전 제품은 창고에 있다. video editing은 ‘영상 편집’이다."
           },
           {
             "type": "suggest",
@@ -1790,7 +1790,7 @@
                 "관리자 교육 과정"
               ]
             },
-            "explain": "“organizing a sales conference”는 영업 담당자 회의를 준비한다는 뜻이라 (A)다. (B) 호텔은 객실을 예약하는 곳이다. (C) 신제품 발표회나 (D) 수업 과정이 아니라 지역 영업 직원이 모이는 행사다."
+            "explain": "“organizing a sales conference”는 영업 담당자 회의를 준비한다는 뜻이라 (A)다. (B) 호텔은 객실을 예약하는 곳이다. (C) 신제품 발표회나 (D) 수업 과정이 아니라 지역 영업 직원이 모이는 행사다. corporate rate는 ‘기업 고객 요금’이다."
           },
           {
             "type": "detail",
@@ -1832,7 +1832,7 @@
                 "기한을 더는 늘릴 수 없다."
               ]
             },
-            "explain": "“I can hold the rooms until the twenty-second”는 22일까지 방을 잡아 두겠다는 뜻이다. 더 연장할 수 없다는 (D)다. (A) 객실 재고나 (B) 가격 협상 이야기가 아니다. (C) 숙박하는 사흘은 그대로다."
+            "explain": "“I can hold the rooms until the twenty-second”는 22일까지 방을 잡아 두겠다는 뜻이다. 더 연장할 수 없다는 (D)다. (A) 객실 재고나 (B) 가격 협상 이야기가 아니다. (C) 숙박하는 사흘은 그대로다. as far as I can go는 여기서 ‘내가 제공할 수 있는 최대한’이라는 의미이다."
           }
         ]
       },
@@ -2194,7 +2194,7 @@
                 "음식을 다른 냉동고로 옮겼다"
               ]
             },
-            "explain": "“I've moved everything to freezer one”은 식품을 전부 1번 냉동고로 옮겼다는 뜻으로 (D)다. (A) 문 패킹은 내일 고친다. (B) 알람이 울렸다는 말만 있고, (C) 공급사 전화는 이제 요청받는다."
+            "explain": "“I've moved everything to freezer one”은 식품을 전부 1번 냉동고로 옮겼다는 뜻으로 (D)다. (A) 문 패킹은 내일 고친다. (B) 알람이 울렸다는 말만 있고, (C) 공급사 전화는 이제 요청받는다. door seal은 ‘문 밀폐재’이다."
           },
           {
             "type": "suggest",
@@ -2301,10 +2301,10 @@
                 "창고 재고를 세야 한다.",
                 "카운터 직원이 아프다.",
                 "카운터가 평소보다 늦게 연다.",
-                "큰 고객이 주문품을 찾으러 온다."
+                "주요 거래처가 주문품을 찾으러 온다."
               ]
             },
-            "explain": "“A large customer is collecting orders on Saturday”는 큰 고객이 토요일에 직접 수령하러 온다는 뜻이라 (D)다. (A) 재고 조사나 (B) 병가 대체가 아니고, (C) 창고는 늦게 열지 않고 7시에 연다."
+            "explain": "“A large customer is collecting orders on Saturday”는 주요 거래처가 토요일에 직접 수령하러 온다는 뜻이라 (D)다. (A) 재고 조사나 (B) 병가 대체가 아니고, (C) 창고는 늦게 열지 않고 7시에 연다. collect orders는 ‘주문한 물품을 수령하다’의 뜻이다."
           },
           {
             "type": "detail",
@@ -2518,7 +2518,7 @@
                 "노트북을 빌리려고"
               ]
             },
-            "explain": "“confirm the details for your talk”는 발표의 세부 사항을 확인한다는 뜻이라 (B)다. (A) 발표 초대가 이미 수락된 상태이고, (C) 장소를 바꾸지 않는다. (D) 발표자의 노트북을 빌려 달라는 전화가 아니다."
+            "explain": "“confirm the details for your talk”는 발표의 세부 사항을 확인한다는 뜻이라 (B)다. (A) 발표 초대가 이미 수락된 상태이고, (C) 장소를 바꾸지 않는다. (D) 발표자의 노트북을 빌려 달라는 전화가 아니다. arrangements는 ‘준비 사항’이다."
           },
           {
             "type": "detail",
@@ -2560,7 +2560,7 @@
                 "온라인으로 포럼에 등록한다"
               ]
             },
-            "explain": "“e-mail your slides to me by Wednesday”는 수요일까지 발표 자료를 메일로 보낸다는 뜻으로 (C)다. (A) 주차권은 별도 요청 사항이고, (B) 기술자는 목요일에 만난다. (D) 온라인 등록을 재촉하지 않는다."
+            "explain": "“e-mail your slides to me by Wednesday”는 수요일까지 발표 자료를 메일로 보낸다는 뜻으로 (C)다. (A) 주차권은 별도 요청 사항이고, (B) 기술자는 목요일에 만난다. (D) 온라인 등록을 재촉하지 않는다. slides는 ‘발표용 슬라이드’이다."
           }
         ]
       },
@@ -2666,7 +2666,7 @@
                 "스포츠 대회"
               ]
             },
-            "explain": "“the outdoor food festival at Riverside Park”는 공원에서 열리는 야외 음식 축제라는 뜻으로 (A)다. (B) 페리는 오늘 저녁 지연될 수 있고, (C) 다음 방송은 교통 소식이다. (D) 운동 경기가 열린다고 하지 않았다."
+            "explain": "“the outdoor food festival at Riverside Park”는 공원에서 열리는 야외 음식 축제라는 뜻으로 (A)다. (B) 페리는 오늘 저녁 지연될 수 있고, (C) 다음 방송은 교통 소식이다. (D) 운동 경기가 열린다고 하지 않았다. take place는 ‘열리다’이다."
           }
         ]
       },
@@ -2751,7 +2751,7 @@
                 "저장된 음성 메시지를 확인한다"
               ]
             },
-            "explain": "“listen to any saved messages and write down anything important”는 저장 통화를 들어 중요한 내용을 적으라는 뜻이다. 이전되지 않는 메시지를 정리하는 (D)다. (A) 번호는 그대로고, (B) 교육은 수요일이다. (C) 기존 수화기 반납 요청은 없다."
+            "explain": "“listen to any saved messages and write down anything important”는 저장 통화를 들어 중요한 내용을 적으라는 뜻이다. 이전되지 않는 메시지를 정리하는 (D)다. (A) 번호는 그대로고, (B) 교육은 수요일이다. (C) 기존 수화기 반납 요청은 없다. extension number는 ‘내선 번호’이다."
           },
           {
             "type": "detail",
@@ -2942,7 +2942,7 @@
                 "일반 가정"
               ]
             },
-            "explain": "“sheets and towels for thirty hotels”는 호텔 30곳의 침대보와 수건이라는 뜻이다. 고객은 숙박업체인 (A)다. (B) 병원, (C) 식당, (D) 가정에서 나온 빨래라고 소개하지 않는다."
+            "explain": "“sheets and towels for thirty hotels”는 호텔 30곳의 침대보와 수건이라는 뜻이다. 고객은 숙박업체인 (A)다. (B) 병원, (C) 식당, (D) 가정에서 나온 빨래라고 소개하지 않는다. commercial laundry는 ‘사업체가 맡긴 세탁물을 처리하는 업체’이다."
           },
           {
             "type": "reason",
@@ -3729,7 +3729,7 @@
         ],
         "answer": 1,
         "ko": "그 회사의 지속 가능성 보고서는 매년 4월에 발간된다.",
-        "explain": "“every year in April”은 해마다 4월이라는 반복 시점이다. 보고서가 발행을 받는 단수 주어라 (B) 현재 수동형이다. (A)와 (D)는 보고서를 발행 주체로 둔 능동형이고, (C)는 분사만 있다."
+        "explain": "“every year in April”은 해마다 4월이라는 반복 시점이다. 보고서가 발행을 받는 단수 주어라 (B) 현재 수동형이다. (A)와 (D)는 보고서를 발행 주체로 둔 능동형이고, (C)는 분사만 있다. sustainability report는 ‘지속 가능성 보고서’이다."
       },
       {
         "id": "m-p5-19-18",
@@ -3809,7 +3809,7 @@
         ],
         "answer": 1,
         "ko": "정부는 제조업체의 재생 에너지 투자를 장려하기 위해 새 세제 혜택을 도입할 계획이다.",
-        "explain": "“to encourage manufacturers to invest”는 제조업체의 투자를 장려하려는 뜻이다. 새 세제 혜택을 도입하는 (B) introduce다. (A)는 침입, (C)는 억제, (D)는 문의라 시행할 정책에 어울리지 않는다."
+        "explain": "“to encourage manufacturers to invest”는 제조업체의 투자를 장려하려는 뜻이다. 새 세제 혜택을 도입하는 (B) introduce다. (A)는 침입, (C)는 억제, (D)는 문의라 시행할 정책에 어울리지 않는다. tax incentive는 ‘세제 혜택’이다."
       },
       {
         "id": "m-p5-19-23",
@@ -3979,7 +3979,7 @@
                 "끊다"
               ]
             },
-            "explain": "“take detailed messages, and pass them on within minutes”는 상세한 메모를 받아 바로 전달한다는 뜻이다. 전화를 처리하는 (C) handle이 맞다. (A) 금지, (B) 간과, (D) 연결을 끊는 동작은 응대와 맞지 않는다.",
+            "explain": "“take detailed messages, and pass them on within minutes”는 상세한 메모를 받아 바로 전달한다는 뜻이다. 전화를 처리하는 (C) handle이 맞다. (A) 금지, (B) 간과, (D) 연결을 끊는 동작은 응대와 맞지 않는다. take a message는 ‘전할 말을 받아 적다’이다.",
             "blank": 1,
             "answer": 2
           },
@@ -4019,7 +4019,7 @@
                 "모든 전화는 자동 음성 시스템이 받는다."
               ]
             },
-            "explain": "“Urgent calls can also be transferred directly”는 급한 전화를 바로 연결할 수 있다는 뜻이다. 무엇이 긴급인지 고객이 정하는 (C)가 자연스럽다. (A) 고객사 이름으로 받고, (B) 문자도 보내며, (D) 상담원은 실제 사람이다.",
+            "explain": "“Urgent calls can also be transferred directly”는 급한 전화를 바로 연결할 수 있다는 뜻이다. 무엇이 긴급인지 고객이 정하는 (C)가 자연스럽다. (A) 고객사 이름으로 받고, (B) 문자도 보내며, (D) 상담원은 실제 사람이다. transfer a call은 ‘전화를 연결하다’이다.",
             "blank": 3,
             "answer": 2
           },
@@ -4039,7 +4039,7 @@
                 "하지만"
               ]
             },
-            "explain": "“businesses that receive only a few calls”는 전화 건수가 적은 기업이라는 뜻이다. 일반적인 월정액과 달리 건별을 고르는 (D) However다. (A) 월정액의 결과나 (B) 그 예가 아니고, (C) 같은 가격 방식을 설명하지 않는다.",
+            "explain": "“businesses that receive only a few calls”는 전화 건수가 적은 기업이라는 뜻이다. 일반적인 월정액과 달리 건별을 고르는 (D) However다. (A) 월정액의 결과나 (B) 그 예가 아니고, (C) 같은 가격 방식을 설명하지 않는다. per call은 ‘통화 한 건당’이다.",
             "blank": 4,
             "answer": 3
           }
@@ -4087,7 +4087,7 @@
                 "온전함"
               ]
             },
-            "explain": "“which has reorganized its afternoon routes”는 배송사가 오후 경로를 재편했다는 뜻이다. 결정이 전적으로 배송사에 의해 이뤄졌다고 꾸미는 부사 (B)다. (A)는 전체의라는 형용사, (C)와 (D)는 전체 또는 완전함을 뜻하는 명사다.",
+            "explain": "“which has reorganized its afternoon routes”는 배송사가 오후 경로를 재편했다는 뜻이다. 결정이 전적으로 배송사에 의해 이뤄졌다고 꾸미는 부사 (B)다. (A)는 전체의라는 형용사, (C)와 (D)는 전체 또는 완전함을 뜻하는 명사다. entirely는 ‘전적으로’라는 뜻이다.",
             "blank": 1,
             "answer": 1
           },
@@ -4147,7 +4147,7 @@
                 "이제 부서별로 소포를 가져오기 전에 배송 라벨을 직접 출력해야 한다."
               ]
             },
-            "explain": "“bring parcels to the mailroom by 2:30 P.M.”은 오후 2시 반까지 가져오라는 뜻이라 일찍 포장하는 (A)다. (B) 4시 반은 마감 후다. (C) 당일 배송에는 추가 요금이 있고, (D) 라벨은 우편실에서 출력한다.",
+            "explain": "“bring parcels to the mailroom by 2:30 P.M.”은 오후 2시 반까지 가져오라는 뜻이라 일찍 포장하는 (A)다. (B) 4시 반은 마감 후다. (C) 당일 배송에는 추가 요금이 있고, (D) 라벨은 우편실에서 출력한다. same-day courier는 ‘당일 배송 기사 또는 서비스’이다.",
             "blank": 4,
             "answer": 0
           }
@@ -4217,7 +4217,7 @@
                 "다시 말해"
               ]
             },
-            "explain": "“stored free of charge”는 기한 안에 도착한 상자를 무료 보관한다는 뜻이다. 늦은 것은 유료라 역접 (C)가 맞다. (A) 처리가 같지 않고, (B) 무료 보관의 결과로 돈이 생기지 않는다. (D) 같은 내용을 다시 말하지 않는다.",
+            "explain": "“stored free of charge”는 기한 안에 도착한 상자를 무료 보관한다는 뜻이다. 늦은 것은 유료라 역접 (C)가 맞다. (A) 처리가 같지 않고, (B) 무료 보관의 결과로 돈이 생기지 않는다. (D) 같은 내용을 다시 말하지 않는다. handling fee는 ‘취급 수수료’이다.",
             "blank": 2,
             "answer": 2
           },
@@ -4347,7 +4347,7 @@
                 "고려하다"
               ]
             },
-            "explain": "“once an order reaches 100 licenses”는 주문이 100개에 이르면이라는 뜻이다. 가격이 상당히 낮아진다고 비교급 lower를 꾸미는 부사 (A)다. (B)는 형용사, (C)는 고려라는 명사, (D)는 고려한다는 동사다.",
+            "explain": "“once an order reaches 100 licenses”는 주문이 100개에 이르면이라는 뜻이다. 가격이 상당히 낮아진다고 비교급 lower를 꾸미는 부사 (A)다. (B)는 형용사, (C)는 고려라는 명사, (D)는 고려한다는 동사다. volume discount는 ‘대량 구매 할인’이다.",
             "blank": 3,
             "answer": 0
           },
@@ -4452,7 +4452,7 @@
                 "6월에 지급된다."
               ]
             },
-            "explain": "“claims approved after that date will be paid in June”은 5월 20일 이후 승인된 청구가 6월에 처리된다는 뜻이라 (D)다. (A) 27일은 명세서 공개일이고, (B) 늦게 승인돼도 거절하지 않는다. (C) 직원에게 반환할 이유도 없다."
+            "explain": "“claims approved after that date will be paid in June”은 5월 20일 이후 승인된 청구가 6월에 처리된다는 뜻이라 (D)다. (A) 27일은 명세서 공개일이고, (B) 늦게 승인돼도 거절하지 않는다. (C) 직원에게 반환할 이유도 없다. expense claim은 ‘경비 지급 청구’이다."
           }
         ]
       },
@@ -4935,7 +4935,7 @@
                 "모든 층을 동시에"
               ]
             },
-            "explain": "“one level at a time”은 주차장을 한 층씩 맡아 칠한다는 뜻이라 (B)다. (A) 주말만 공사하거나 (C) 밤에만 칠한다고 하지 않았다. (D) 모든 층을 같이 닫으면 대부분을 열어 두겠다는 계획과 충돌한다."
+            "explain": "“one level at a time”은 주차장을 한 층씩 맡아 칠한다는 뜻이라 (B)다. (A) 주말만 공사하거나 (C) 밤에만 칠한다고 하지 않았다. (D) 모든 층을 같이 닫으면 대부분을 열어 두겠다는 계획과 충돌한다. one level at a time은 ‘한 번에 한 층씩’이다."
           },
           {
             "type": "synonym",
@@ -4981,7 +4981,7 @@
                 "옥상층 지도"
               ]
             },
-            "explain": "“telling you which roof space to use”는 옥상에서 쓸 임시 자리를 알려 준다는 뜻이다. 전 금요일 메일로 받는 (B)다. (A) 할인이나 (C) 새 허가증을 받는 게 아니고, (D) 옥상 전체 지도를 제공한다는 말도 없다."
+            "explain": "“telling you which roof space to use”는 옥상에서 쓸 임시 자리를 알려 준다는 뜻이다. 전 금요일 메일로 받는 (B)다. (A) 할인이나 (C) 새 허가증을 받는 게 아니고, (D) 옥상 전체 지도를 제공한다는 말도 없다. roof space는 여기서 ‘옥상 주차 자리’이다."
           }
         ]
       },
@@ -5037,7 +5037,7 @@
                 "건물 운영 시간에 맞추려고"
               ]
             },
-            "explain": "“prepare outgoing parcels before couriers arrive”는 운송 기사가 오기 전에 나갈 소포를 준비한다는 뜻이라 (C)다. (A) 인건비 절감이나 (B) 운송사의 도착 시간을 당기는 계획은 아니다. (D) 건물 운영 시간에 맞추는 변경도 아니다."
+            "explain": "“prepare outgoing parcels before couriers arrive”는 운송 기사가 오기 전에 나갈 소포를 준비한다는 뜻이라 (C)다. (A) 인건비 절감이나 (B) 운송사의 도착 시간을 당기는 계획은 아니다. (D) 건물 운영 시간에 맞추는 변경도 아니다. outgoing parcel은 ‘보낼 소포’이다."
           },
           {
             "type": "detail",
@@ -5058,7 +5058,7 @@
                 "온라인으로 양식을 작성해야 한다."
               ]
             },
-            "explain": "“a customs form, which must be completed online”은 세관 서류를 온라인에서 먼저 작성하라는 뜻이라 (D)다. (A) 종이 양식은 더는 없다. (B) 큰 물량을 받는 경우에만 카트를 잡고, (C) 사전 계량 조건은 제시하지 않는다."
+            "explain": "“a customs form, which must be completed online”은 세관 서류를 온라인에서 먼저 작성하라는 뜻이라 (D)다. (A) 종이 양식은 더는 없다. (B) 큰 물량을 받는 경우에만 카트를 잡고, (C) 사전 계량 조건은 제시하지 않는다. customs form은 ‘세관 신고 양식’이다."
           },
           {
             "type": "inference",
@@ -5340,7 +5340,7 @@
                 "소규모 업체와 신생 기업"
               ]
             },
-            "explain": "“Small firms and start-ups have been the main buyers”는 소기업과 신생 회사가 주로 샀다는 뜻으로 (D)다. (A) 직원이나 (B) 가구 판매점이 아니라 구매 기업이며, (C) 대기업은 오히려 되파는 쪽에 포함된다."
+            "explain": "“Small firms and start-ups have been the main buyers”는 소기업과 신생 회사가 주로 샀다는 뜻으로 (D)다. (A) 직원이나 (B) 가구 판매점이 아니라 구매 기업이며, (C) 사무실을 옮기는 기업은 가구를 반납하는 고객으로 소개되며, 대기업이 주요 구매층이라는 말은 없다. refurbished는 ‘수리하고 상태를 개선한’이다."
           },
           {
             "type": "insertion",
@@ -5465,7 +5465,7 @@
                 "고객 혼자 점검한다."
               ]
             },
-            "explain": "“the same rate as weekday work for projects of more than five days”는 5일 초과 공사만 주말과 평일 단가가 같다는 뜻이다. 3일은 주말이 비쌀 수 있어 (A)다. (B) 예약금은 20%이고, (C) 점포도 가능하다. (D) 현장 점검에는 관리자가 동행한다."
+            "explain": "“the same rate as weekday work for projects of more than five days”는 5일 초과 공사만 주말과 평일 단가가 같다는 뜻이다. 3일은 주말이 비쌀 수 있어 (A)다. (B) 예약금은 20%이고, (C) 점포도 가능하다. (D) 현장 점검에는 관리자가 동행한다. at the same rate는 ‘같은 요율로’라는 뜻이다."
           },
           {
             "type": "insertion",
@@ -6768,7 +6768,7 @@
                 "교육일 일정표"
               ]
             },
-            "explain": "“I have attached the details for the remaining two”는 식사 조건이 남은 두 사람의 내용을 보냈다는 뜻이라 (C)다. (A) 확정 인원은 메일에 적었고, (B) 강사는 영사기 시험을 요청한다. (D) 시간표를 첨부한 것은 아니다."
+            "explain": "“I have attached the details for the remaining two”는 식사 조건이 남은 두 사람의 내용을 보냈다는 뜻이라 (C)다. (A) 확정 인원은 메일에 적었고, (B) 강사는 영사기 시험을 요청한다. (D) 시간표를 첨부한 것은 아니다. dietary requirements는 ‘식사 제한이나 요청 사항’이다."
           }
         ],
         "crossRefValidation": [
