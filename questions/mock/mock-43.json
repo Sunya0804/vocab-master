@@ -207,7 +207,7 @@
           "wh-mismatch",
           "related-word"
         ],
-        "explain": "편집 담당자를 이름으로 답했어요. (A)는 장소, (C)는 영상 길이라 Who가 아니에요.",
+        "explain": "“Freya, from the design team”이 제품 영상을 편집하는 사람과 소속을 알려 주므로 (B)다. (A)는 작업하는 곳이고, (C)는 영상의 길이를 말한다. edit a video는 촬영한 영상을 잘라 붙이는 등의 편집을 하다라는 뜻이다.",
         "test": 43,
         "id": "m-p2-43-01"
       },
@@ -224,7 +224,7 @@
         "ko": {
           "q": "카탈로그 사진 촬영은 언제인가요?",
           "choices": [
-            "다음 주쯤인 것 같아요.",
+            "다음 주 중일 것 같아요.",
             "북쪽 스튜디오에서요.",
             "50부를 주문했어요."
           ]
@@ -233,7 +233,7 @@
           "wh-mismatch",
           "related-word"
         ],
-        "explain": "촬영 시점을 다음 주로 답했어요. (B)는 장소, (C)는 주문 수량이라 When에 맞지 않아요.",
+        "explain": "“Sometime next week, I think”라 정확한 날은 몰라도 다음 주에 촬영한다고 답한 (A)다. (B)는 촬영할 스튜디오의 위치이고, (C)는 주문한 인쇄물의 부수다. sometime은 정확한 시점을 특정하지 않을 때 쓰는 ‘언젠가’다.",
         "test": 43,
         "id": "m-p2-43-02"
       },
@@ -259,7 +259,7 @@
           "yes-no-to-wh",
           "wh-mismatch"
         ],
-        "explain": "저장 위치를 바로 답했어요. (A)는 Yes/No, (B)는 파일 개수라 Where가 아니에요.",
+        "explain": "“In the shared design folder”가 로고 파일을 저장한 위치를 알려 주므로 (C)다. (A)의 Yes는 작업이 끝났는지 확인할 때 쓸 답으로 저장 위치가 빠져 있다. (B)의 스무 개는 파일의 수다. shared folder는 여러 사람이 접근할 수 있는 공유 폴더다.",
         "test": 43,
         "id": "m-p2-43-03"
       },
@@ -285,7 +285,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "재인쇄 이유를 색상 오류로 설명했어요. (B)는 배송 시점, (C)는 주문 수량이라 이유가 아니에요.",
+        "explain": "“The printer used the wrong shade of blue”라 인쇄에 다른 푸른색을 써 다시 찍는다는 (A)다. (B)의 월요일은 납품된 시기이고, (C)의 2,000부는 이미 주문한 양으로 재인쇄 이유를 설명하지 않는다. shade는 색의 명암이나 미세하게 다른 색조다.",
         "test": 43,
         "id": "m-p2-43-04"
       },
@@ -294,7 +294,7 @@
         "difficulty": 2,
         "q": "How do I convert this file to PDF?",
         "choices": [
-          "It's already a PDF.",
+          "The file is too large to email.",
           "Use the export option in the file menu.",
           "Yes, the file is new."
         ],
@@ -302,7 +302,7 @@
         "ko": {
           "q": "이 파일은 어떻게 PDF로 바꾸나요?",
           "choices": [
-            "이미 PDF예요.",
+            "메일로 보내기에는 파일이 너무 커요.",
             "파일 메뉴의 내보내기를 쓰세요.",
             "네, 새 파일이에요."
           ]
@@ -311,7 +311,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "변환 방법을 메뉴 경로로 알려 줬어요. (A)는 이미 PDF라는 사실, (C)는 Yes/No 응답이에요.",
+        "explain": "“Use the export option in the file menu”가 PDF로 변환할 메뉴를 알려 주므로 (B)다. (A)는 이메일로 보내기에는 용량이 크다는 말이다. (C)는 Yes로 파일이 새것이라고 확인할 뿐 변환 절차를 알려 주지 않는다. export는 파일을 다른 형식으로 내보내다라는 뜻이다.",
         "test": 43,
         "id": "m-p2-43-05"
       },
@@ -337,7 +337,7 @@
           "wh-mismatch",
           "repeat-word"
         ],
-        "explain": "고객 반응을 구체적으로 전했어요. (A)는 회의 시각, (B)는 색 개수라 반응이 아니에요.",
+        "explain": "“She loved it but wants a darker blue”는 전체 조합을 좋아하지만 파란색은 더 진하길 원한다는 평가로 (C)다. (A)는 회의 시각이며, (B)는 사용한 색의 개수다. color scheme은 디자인에 사용한 색의 조합이다.",
         "test": 43,
         "id": "m-p2-43-06"
       },
@@ -363,7 +363,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "아직 승인 대기 중이라고 돌려 답한 간접 응답이에요. (B)는 단 구성, (C)는 발송 시점이라 승인자와 무관해요.",
+        "explain": "“It's still with the marketing director”는 마케팅 책임자의 최종 결재를 기다리는 중이라 아직 승인자가 없음을 암시해 (A)다. (B)는 레이아웃의 열 수이며, (C)는 초안을 보낸 요일이다. sign off on은 최종 결과물에 공식적으로 승인하다라는 뜻이다.",
         "test": 43,
         "id": "m-p2-43-07"
       },
@@ -389,7 +389,7 @@
           "similar-sound",
           "related-word"
         ],
-        "explain": "마감 시점을 목요일로 답했어요. (A)는 artist를 비튼 함정, (C)는 작품 성격이라 기한이 아니에요.",
+        "explain": "“By Thursday at the latest”가 도안을 보내야 할 최종 시한이므로 (B)다. (A)는 작업자의 지역, (C)는 작품의 종류를 알려 줘 마감일을 확인할 수 없다. at the latest는 ‘아무리 늦어도’라는 뜻이다.",
         "test": 43,
         "id": "m-p2-43-08"
       },
@@ -408,14 +408,14 @@
           "choices": [
             "3월에 업데이트됐어요.",
             "디자이너에게 메일을 보낼게요.",
-            "마케팅 폴더의 공유 드라이브에요."
+            "공유 드라이브의 마케팅 폴더에 있어요."
           ]
         },
         "trap": [
           "wh-mismatch",
           "related-word"
         ],
-        "explain": "보관 위치를 공유 드라이브로 답했어요. (A)는 수정 시점, (B)는 담당자 안내라 위치가 아니에요.",
+        "explain": "“On the shared drive under Marketing”이 작년 지침 파일의 위치를 알려 주어 (C)다. (A)는 지침을 갱신한 달이며, (B)는 디자이너에게 연락하겠다는 말로 찾을 곳을 직접 알려 주지 않는다. brand guidelines는 로고나 색상 등을 일관되게 쓰기 위한 브랜드 사용 지침이다.",
         "test": 43,
         "id": "m-p2-43-09"
       },
@@ -441,7 +441,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "원인을 낮은 해상도로 짚었어요. (A)는 장수, (C)는 발표 시점이라 이유가 아니에요.",
+        "explain": "“They were saved at a low resolution”이라고 해 발표 슬라이드에서 이미지가 깨져 보이는 이유를 답하는 (B)다. (A)의 12는 슬라이드 수, (C)의 어제는 발표를 한 시점이다. pixelated는 확대된 픽셀이 보여 이미지가 네모지거나 깨진 듯한 상태다.",
         "test": 43,
         "id": "m-p2-43-10"
       },
@@ -467,7 +467,7 @@
           "repeat-word",
           "wh-mismatch"
         ],
-        "explain": "횟수를 숫자로 답했어요. (B)는 revise를 반복한 함정, (C)는 보관 상태라 수량이 아니에요.",
+        "explain": "“Three, I believe”라고 하므로 계약에 허용된 수정 횟수로 (A)다. (B)는 작업을 얼마나 신중히 했는지, (C)는 계약서를 보관하고 있다는 사실만 말한다. revision은 피드백을 받은 뒤 작업물을 손보는 한 차례의 수정이다.",
         "test": 43,
         "id": "m-p2-43-11"
       },
@@ -493,7 +493,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "Yes로 확인하고 시안 위치를 알려 줬어요. (A)는 printer 반복 함정, (B)는 부수라 도착 여부가 아니에요.",
+        "explain": "“Yes, it's on your desk”라 어제 인쇄소가 교정쇄를 보냈음을 확인하고 위치까지 알려 줘 (C)다. (A)는 인쇄 장비 또는 업체가 새롭다는 말이고, (B)는 필요한 인쇄 수량이다. proof는 본 인쇄 전에 색과 배치 등을 확인하는 교정쇄다.",
         "test": 43,
         "id": "m-p2-43-12"
       },
@@ -519,7 +519,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "바로 답하지 않고 조건을 확인해야 한다고 돌려 답했어요. (B)는 글꼴 인상, (C)는 인쇄소 위치라 허가 여부가 아니에요.",
+        "explain": "“I'd have to check the license terms”라 상업적 이용 가능 여부는 허가 조건을 읽어야 안다는 (A)다. (B)는 글자의 인상, (C)는 인쇄기가 있는 층을 말할 뿐 사용권을 확인하지 않는다. commercial use는 상품이나 광고처럼 상업적 목적으로 사용하는 것이다.",
         "test": 43,
         "id": "m-p2-43-13"
       },
@@ -545,7 +545,7 @@
           "repeat-word",
           "wh-mismatch"
         ],
-        "explain": "아직 올리지 않았다고 이유와 함께 답했어요. (A)는 포털 일정, (B)는 고객 소재지라 업로드 여부가 아니에요.",
+        "explain": "“Not yet—I'm checking the colors first”는 색을 확인한 뒤 업로드하겠다는 (C)다. (A)는 포털 개발 일정이 늦었다는 뜻이고, (B)는 Yes 뒤에 고객의 지역만 말해 업로드 여부를 확인하지 않는다. client portal은 고객이 파일을 주고받는 온라인 공간이다.",
         "test": 43,
         "id": "m-p2-43-14"
       },
@@ -571,7 +571,7 @@
           "related-word",
           "wrong-subject"
         ],
-        "explain": "조건을 붙여 사용 가능하다고 답했어요. (A)는 촬영 시점, (C)는 광고 기간이라 사용 허가와 무관해요.",
+        "explain": "“Only if we credit the photographer”라 촬영자의 이름을 표시해야 온라인 광고에 쓸 수 있다는 (B)다. (A)는 사진 촬영일, (C)는 광고 기간으로 이용 허가 조건과 다르다. credit는 영상이나 사진의 출처 또는 제작자 이름을 표기하다라는 뜻이다.",
         "test": 43,
         "id": "m-p2-43-15"
       },
@@ -597,7 +597,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "Yes로 동의하며 이유를 덧붙였어요. (B)는 배너 위치, (C)는 비용이라 해상도 문제와 무관해요.",
+        "explain": "“Yes, it looks blurry when enlarged”라 크게 보면 흐려 더 높은 해상도가 필요하다고 확인하는 (A)다. (B)는 배너가 걸린 위치이고, (C)는 비싸다는 말만 하므로 선명도를 판단할 수 없다. when enlarged는 크기를 더 크게 했을 때라는 뜻이다.",
         "test": 43,
         "id": "m-p2-43-16"
       },
@@ -623,7 +623,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "이미 잘랐다고 Yes로 정정했어요. (A)는 이미지 크기, (B)는 렌즈 종류라 작업 여부가 아니에요.",
+        "explain": "“Yes, I cropped it this morning”이라고 하니 아직 안 했느냐는 확인에 이미 잘랐다고 바로잡는 (C)다. (A)는 이미지 크기, (B)는 촬영 렌즈에 관한 말이며 편집 여부를 밝히지 않는다. crop은 이미지 가장자리 일부를 잘라 구도를 바꾸다라는 뜻이다.",
         "test": 43,
         "id": "m-p2-43-17"
       },
@@ -649,7 +649,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "두 서체 중 산세리프체를 골랐어요. (A)는 제목 길이, (C)는 Yes/No라 선택에 답하지 못했어요.",
+        "explain": "“Sans-serif reads better online”이라며 화면에서 읽기 쉽다는 이유로 두 글꼴 중 하나를 고르는 (B)다. (A)는 제목의 길이를 말하고, (C)의 bold는 글자 굵기라 글꼴의 계열을 선택하지 않는다. sans-serif는 글자 획의 끝에 장식이 없는 서체다.",
         "test": 43,
         "id": "m-p2-43-18"
       },
@@ -675,7 +675,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "두 방향 중 세로를 골라 이유를 붙였어요. (B)는 영상 길이, (C)는 시청 여부라 선택이 아니에요.",
+        "explain": "“Vertical, for social media”라고 가로와 세로 가운데 세로를 골라 (A)다. (B)의 9분은 재생 길이이며, (C)는 영상을 봤는지에 대한 대답이다. landscape는 화면의 가로 길이가 더 긴 가로 방향을 뜻한다.",
         "test": 43,
         "id": "m-p2-43-19"
       },
@@ -701,7 +701,7 @@
           "repeat-word",
           "wrong-subject"
         ],
-        "explain": "요청을 수락하고 바로 조정하겠다고 했어요. (A)는 배경 설명, (C)는 촬영 방식이라 요청 수행이 아니에요.",
+        "explain": "“Sure, I'll adjust it now”는 사진 배경을 지금 더 밝게 조정하겠다는 (B)다. (A)는 배경에 벽이 있다는 설명이고, (C)는 플래시를 사용한 촬영 방식이지 지금 밝게 해 주겠다는 말이 아니다. brighten은 사진이나 공간을 더 밝게 하다라는 뜻이다.",
         "test": 43,
         "id": "m-p2-43-20"
       },
@@ -727,7 +727,7 @@
           "repeat-word",
           "wrong-subject"
         ],
-        "explain": "바로 보내지 않고 조건을 달아 미룬 간접 응답이에요. (A)는 시안 길이, (B)는 고객 전화라 발송 여부가 아니에요.",
+        "explain": "“I'd rather wait until the colors are approved”라 오늘 곧바로 보내기보다 색 승인을 기다리겠다는 (C)다. (A)는 초안의 분량만 평하고, (B)는 고객이 전화한 시각을 알려 준다. I'd rather는 여러 행동 중 자신이 더 원하는 쪽을 밝히는 표현이다.",
         "test": 43,
         "id": "m-p2-43-21"
       },
@@ -753,7 +753,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "수락하고 필요한 정보를 되물었어요. (B)는 웹사이트 상태, (C)는 감상이라 요청과 무관해요.",
+        "explain": "“No problem—what width do you need?”는 요청을 수락한 뒤 웹에서 쓸 너비를 묻는 (A)다. (B)는 사이트 상태를 말해 이미지 편집 여부와 다르고, (C)는 이미지가 아름답다는 평가다. resize는 이미지의 가로·세로 크기를 변경하다라는 뜻이다.",
         "test": 43,
         "id": "m-p2-43-22"
       },
@@ -779,7 +779,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "현상을 설명해 주는 답이에요. (A)는 화면 상태, (B)는 종이 주문이라 색 차이와 무관해요.",
+        "explain": "“That's normal with uncoated stock”은 코팅하지 않은 용지에서 화면과 색이 달라질 수 있다는 (C)다. (A)는 화면이 더럽다는 말로 인쇄 색 차이를 설명하지 못하고, (B)는 종이 납품 사실에 그친다. uncoated stock은 표면에 코팅하지 않은 인쇄용 종이다.",
         "test": 43,
         "id": "m-p2-43-23"
       },
@@ -790,7 +790,7 @@
         "choices": [
           "The studio is on Elm Street.",
           "Did the sound engineer confirm?",
-          "Yes, Friday is a holiday."
+          "The studio has two microphones."
         ],
         "answer": 1,
         "ko": {
@@ -798,14 +798,14 @@
           "choices": [
             "스튜디오는 엘름가에 있어요.",
             "사운드 엔지니어는 확인했어요?",
-            "네, 금요일은 공휴일이에요."
+            "스튜디오에는 마이크가 두 개 있어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "예약 소식에 필요한 확인 사항을 되물었어요. (A)는 위치, (C)는 공휴일이라 예약과 무관해요.",
+        "explain": "“Did the sound engineer confirm?”은 장소를 빌린 뒤 녹음에 필요한 인력도 가능한지 확인하는 (B)다. (A)는 스튜디오의 주소를 말하며, (C)는 비치된 마이크 개수를 설명할 뿐 예약 후 필요한 확인을 하지 않는다. sound engineer는 녹음이나 음향 장비를 담당하는 기술자다.",
         "test": 43,
         "id": "m-p2-43-24"
       },
@@ -815,7 +815,7 @@
         "q": "The client wants a completely different logo.",
         "choices": [
           "The logo is in the header.",
-          "We just finished it last week.",
+          "The logo file is a vector graphic.",
           "Let's set up a call to discuss the direction."
         ],
         "answer": 2,
@@ -823,7 +823,7 @@
           "q": "고객이 완전히 다른 로고를 원해요.",
           "choices": [
             "로고는 헤더에 있어요.",
-            "지난주에 막 끝냈어요.",
+            "로고 파일은 벡터 이미지예요.",
             "방향을 논의할 통화를 잡죠."
           ]
         },
@@ -831,7 +831,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "상황을 듣고 다음 행동을 제안했어요. (A)는 위치, (B)는 완성 시점이라 대응이 아니에요.",
+        "explain": "“Let's set up a call to discuss the direction”은 고객이 전혀 다른 로고를 원하니 원하는 방향부터 새로 논의하자는 (C)다. (A)는 현재 배치 위치이고, (B)는 파일의 벡터 형식이라 둘 다 바뀐 요구에 대응하지 않는다. design direction은 작업이 나아갈 시각적 방향이다.",
         "test": 43,
         "id": "m-p2-43-25"
       }
@@ -873,7 +873,7 @@
           },
           {
             "s": "W",
-            "t": "Good. I'll tell the client what to expect on Thursday."
+            "t": "Good. I'll tell the client what will be in Thursday's release."
           }
         ],
         "scriptKo": [
@@ -884,7 +884,7 @@
           "네, 기능 플래그로 할 수 있어요. 한 시간쯤 걸려요.",
           "숨기고 출시 설명에 안내 문구를 넣어 주세요.",
           "남은 캘린더 작업도 다음 스프린트 보드로 옮길게요.",
-          "좋아요. 목요일에 고객에게 어떻게 안내할지 말해 둘게요."
+          "좋아요. 목요일에 배포될 버전에 어떤 기능이 들어가는지 고객에게 알려 줄게요."
         ],
         "graphic": null,
         "questions": [
@@ -907,7 +907,7 @@
                 "고객 계약을 바꾸는 일"
               ]
             },
-            "explain": "캘린더 기능을 다음 스프린트로 미루고 이번 출시 범위를 줄이는 논의이므로 (B)이다. 계약 변경이나 인력 채용은 나오지 않는다."
+            "explain": "캘린더 시간대 기능에 시험이 더 필요하자 “The release can go out without it”이라고 하므로 출시 범위를 줄이는 (B)다. (A) 테스터를 추가로 뽑지 않고, (C) 새로 캘린더를 설계하는 대신 다음 작업 주기로 넘긴다. (D) 고객 계약서를 고치는 얘기는 아니다. release는 사용자에게 공개하는 소프트웨어 버전이다."
           },
           {
             "type": "detail",
@@ -928,7 +928,7 @@
                 "모바일 앱"
               ]
             },
-            "explain": "고객의 주된 요청이 공유 작업 목록이었다고 했으므로 (C)이다. 캘린더 화면은 이번에 미루는 기능이다.",
+            "explain": "“The client's main request was the shared task list”이고 그 기능은 완료됐으므로 (C)다. (A) 캘린더는 다음 주기로 미루며, (B) 필요한 시험은 로딩 속도가 아닌 시간대 계산이다. (D) 고객이 모바일 전용 앱을 주문했다는 말은 없다. task list는 해야 할 일과 상태를 모아 둔 목록이다.",
             "choiceOrder": [
               0,
               1,
@@ -955,7 +955,7 @@
                 "다시 시험한다"
               ]
             },
-            "explain": "다음 스프린트까지 버튼을 숨길 수 있냐고 했으므로 (A)이다. 영구 삭제나 위치 이동은 이야기되지 않았다."
+            "explain": "“until the next sprint”라 다음 개발 주기까지만 메뉴에 보이지 않도록 하는 (A)다. (B) 버튼을 영구 삭제하지 않고, (C) 이미 메뉴에 들어 있어서 다른 곳으로 옮길 필요는 없다. (D) 시험이 더 필요한 것은 밑의 시간대 계산 기능이다. sprint는 계획한 작업을 진행하는 짧은 개발 기간이다."
           }
         ]
       },
@@ -1012,24 +1012,24 @@
         "questions": [
           {
             "type": "detail",
-            "q": "Why was the porting request rejected?",
+            "q": "Why was the porting request most likely rejected?",
             "choices": [
               "The bill was unpaid.",
               "The lines were already moved.",
               "The provider lost the form.",
-              "The address did not match the records."
+              "The address probably did not match the records."
             ],
             "answer": 3,
             "ko": {
-              "q": "번호 이전 요청이 왜 거부됐는가?",
+              "q": "번호 이전 요청이 거부된 이유로 가장 가능성이 큰 것은 무엇인가?",
               "choices": [
                 "요금이 미납됐다.",
                 "회선이 이미 이전됐다.",
                 "통신사가 신청서를 잃어버렸다.",
-                "주소가 기록과 일치하지 않았다."
+                "주소가 등록 기록과 일치하지 않았을 가능성이 크다."
               ]
             },
-            "explain": "신청서 주소가 전화 회사 기록과 맞지 않아 거부됐을 수 있다고 했으므로 (D)이다. 미납이나 신청서 분실은 언급되지 않았다.",
+            "explain": "“Our building was renamed last year”라고 해 신청한 주소와 기존 계정에 남은 이름이 다를 수 있는 (D)다. (A) 요금이 미납됐다는 말이 없고, (B) 회선은 이전까지 계속 살아 있다. (C) 양식을 잃어버린 게 아니라 요청이 거부됐다. porting은 기존 전화번호를 새 통신사로 옮기는 일이다.",
             "choiceOrder": [
               3,
               1,
@@ -1056,7 +1056,7 @@
                 "새 전화기"
               ]
             },
-            "explain": "현재 주소가 적힌 최근 공과금 고지서를 한 시간 안에 보내겠다고 했으므로 (C)이다. 계약서나 내선 목록은 요청되지 않았다.",
+            "explain": "현재 주소가 나오는 “a recent utility bill”을 남자가 요구하자 여자가 한 시간 안에 보낸다고 해 (C)다. (A) 계약서 서명은 요구하지 않고, (B) 스무 회선의 내선 목록이 아니라 주소 증빙이 필요하다. (D) 전화 기기를 보낼 일은 아니다. utility bill은 전기나 수도 같은 공공요금 청구서다.",
             "choiceOrder": [
               2,
               1,
@@ -1083,7 +1083,7 @@
                 "예전 통신사에서 전화가 온다."
               ]
             },
-            "explain": "금요일에는 청구만 바뀌고 회선은 이전이 확정될 때까지 유지된다고 했으므로 (C)이다. 번호가 바로 끊기지는 않는다.",
+            "explain": "“Only the billing changes on Friday”라며 번호 이전이 확정되기 전까지 기존 회선은 그대로라고 해 (C)다. (A) 대표 번호는 계속 쓰고, (B) 그날 접수처가 문을 닫는다는 얘기는 없다. (D) 이전 통신사가 통화하는 날도 아니다. billing은 요금을 부과하고 청구서를 보내는 일을 뜻한다.",
             "choiceOrder": [
               0,
               2,
@@ -1163,7 +1163,7 @@
                 "새 컴퓨터를 사는 일"
               ]
             },
-            "explain": "웹사이트용 서체의 상업용 라이선스 비용과 대안을 논의하므로 (A)이다. 로고나 인력 채용 이야기는 나오지 않는다.",
+            "explain": "“the commercial license is separate”라며 5만 조회 한도와 대체 글꼴을 비교하므로 (A)다. (B) 로고의 모양을 새로 그리지 않고, (C) 광고 문구를 쓸 사람을 구하지 않는다. (D) 우선 비교할 대상은 컴퓨터가 아닌 요금표 글꼴이다. commercial license는 상업용으로 사용할 수 있게 하는 허가다.",
             "choiceOrder": [
               2,
               1,
@@ -1190,7 +1190,7 @@
                 "월 페이지 조회 5만 회"
               ]
             },
-            "explain": "월 페이지 조회 5만 회까지만 커버한다고 했으므로 (D)이다. 200달러는 연 비용이고, 조회 수 제한이 핵심이다."
+            "explain": "연 $200인 기본 사용권의 범위가 “only covers fifty thousand page views per month”여서 (D)다. (A) 조회 수는 제한돼 있고, (B) 새 웹사이트에 쓰려는 사용권이다. (C) 1년은 사용권 비용을 지불하는 단위이지 지원 서비스의 약속이 아니다. page view는 웹페이지가 열린 횟수 한 건이다."
           },
           {
             "type": "suggest",
@@ -1211,7 +1211,7 @@
                 "확장 라이선스를 산다"
               ]
             },
-            "explain": "비슷하게 생긴 오픈소스 서체를 쓰자고 했으므로 (B)이다. 확장 라이선스 구매는 비용이 들어 대안을 찾는 상황이다.",
+            "explain": "“Let's compare both on the pricing table before we decide”라고 해 비슷한 오픈소스 서체를 시험하자는 (B)다. (A) 허가 없이 원래 서체를 출시하자는 게 아니며, (C) 캠페인 규모를 줄이진 않는다. (D) $800 확장 사용권은 비교 대상인 대안이다. open-source는 정해진 조건에서 원본을 공개하고 사용할 수 있게 한 것을 뜻한다.",
             "choiceOrder": [
               0,
               2,
@@ -1291,7 +1291,7 @@
                 "8시 10분"
               ]
             },
-            "explain": "인터뷰 시간이 7시 40분으로 옮겨졌다고 했으므로 (C)이다. 8시 10분은 원래 시간이고 6시 30분은 출발 시간이다.",
+            "explain": "“the slot moved from eight ten to seven forty”라 새 시각은 (C)다. (A) 6시 30분은 집에서 출발하기로 한 시각이고, (B) 7시는 주차장이 열릴 때다. (D) 8시 10분은 바꾸기 전의 시간이다. slot은 방송 등에서 배정된 시간대다.",
             "choiceOrder": [
               0,
               1,
@@ -1318,7 +1318,7 @@
                 "주차할 곳을 찾지 못한다."
               ]
             },
-            "explain": "리버몬트에서 40분 걸려 온다고 했으므로 (A)이다. 주차장은 있지만 7시에 열 뿐이고, 다른 인터뷰는 언급되지 않았다.",
+            "explain": "여자는 “I'm coming from Rivermont, which is forty minutes away”라며 일찍 출발해야 하는 이유를 밝혀 (A)다. (B) 다른 인터뷰와 겹치지 않고, (C) 방송국이 닫혀 있어서가 아니다. (D) 주차할 곳은 있으나 7시에 문을 연다. forty minutes away는 이동에 40분쯤 걸리는 거리라는 뜻이다.",
             "choiceOrder": [
               2,
               1,
@@ -1345,7 +1345,7 @@
                 "휴대전화를 켜 둔다"
               ]
             },
-            "explain": "여자는 휴대전화를 켜 두고 일찍 출발하겠다고 했고, 늦어지면 진행자가 전화하기로 했으므로 (D)이다. 인터뷰 취소나 숙박은 선택하지 않았다.",
+            "explain": "지체되면 “he'll call you if you're delayed”라고 하므로 여자는 전화를 받을 수 있게 휴대전화를 켜 두는 (D)다. (A) 늦으면 전화 인터뷰도 가능하고, (B) 근처에서 묵을 생각은 없다. (C) 여자가 진행자에게 먼저 전화하는 게 아니라 진행자가 건다. be delayed는 교통 등으로 예정 시각보다 늦어지다라는 뜻이다.",
             "choiceOrder": [
               3,
               1,
@@ -1425,7 +1425,7 @@
                 "주문 정책을 바꾸는 일"
               ]
             },
-            "explain": "데이터 이전 작업 시간과 전환 일정을 조율하고 있으므로 (B)이다. 새 서버 구매나 주문 정책 변경은 논의되지 않았다.",
+            "explain": "“copy most of the data in advance, then finish the switch on Sunday”라며 주문 시스템을 다른 데이터베이스로 넘길 일정과 방법을 정해 (B)다. (A) 새 서버를 구입하는 얘기는 없고, (C) 별도 보안 감사 인력을 채용하지 않는다. (D) 주문 처리 규칙보다 기존 자료 보존이 쟁점이다. migration은 데이터를 다른 시스템으로 옮기는 작업이다.",
             "choiceOrder": [
               0,
               3,
@@ -1452,7 +1452,7 @@
                 "경비원"
               ]
             },
-            "explain": "데이터 복사와 전환, 되돌리기 절차를 준비한다고 하므로 데이터베이스 관리자 (B)이다.",
+            "explain": "“the copy runs continuously until we stop the old system”이라며 전환과 복구 절차를 설명하는 남자는 (B)다. (A) 판매 실적을 관리하지 않고, (C) 창고의 상품을 옮기는 일을 설명하는 것도 아니다. (D) 물리적 출입 통제보다 데이터 작업을 한다. rollback은 문제가 생겼을 때 이전 상태로 되돌리는 절차다.",
             "choiceOrder": [
               0,
               3,
@@ -1479,7 +1479,7 @@
                 "되돌리기 절차를 시험한다."
               ]
             },
-            "explain": "수요일에 미리 복사하기로 했으므로 (A)이다. 전환은 일요일 자정에 하고, 되돌리기 시험은 그 전에 별도로 한다."
+            "explain": "“the advance copy on Wednesday and the switch on Sunday at midnight”라고 두 날짜를 나눠 (A)다. (B) 기존 시스템 중지는 일요일 전환 때이고, (C) 평일 주문은 계속 반영된다. (D) 되돌리기 시험은 일요일 전에 하라지만 수요일로 잡지 않는다. in advance는 정해진 일보다 앞서 미리라는 뜻이다."
           }
         ]
       },
@@ -1553,7 +1553,7 @@
                 "브랜드 가이드라인을 적용하는 일"
               ]
             },
-            "explain": "새 지점의 외벽과 실내 색을 브랜드 규정에 맞춰 정하는 대화이므로 (D)이다. 로고 변경이나 인력 채용은 나오지 않는다."
+            "explain": "“Every new location now follows the same palette”라며 신설 지점에 기존 규정의 색을 어떻게 적용할지 정해 (D)다. (A) 지점을 여는 절차가 주제는 아니고, (B) 현지 디자이너를 뽑지 않는다. (C) 로고는 표준을 그대로 따른다. palette는 디자인에 정해 놓은 색상 모음이다."
           },
           {
             "type": "intention",
@@ -1574,7 +1574,7 @@
                 "간판이 실수로 설치됐다는 뜻이다."
               ]
             },
-            "explain": "가이드라인 이전에 만든 간판이라 현재 규정의 예로 쓸 수 없다는 맥락이므로 (C)이다. 간판 재도색을 요구하거나 규정이 적용되지 않는다는 뜻은 아니다."
+            "explain": "“Every new location now follows the same palette”라 실버데일 간판의 다른 색이 지금의 예외 근거가 될 수 없다는 (C)다. (A) 그 간판을 다시 칠하라는 지시는 없고, (B) 새 간판은 표준을 따라야 한다. (D) 예전 설치가 실수였던 게 아니라 지침보다 먼저였다. predate는 어떤 일보다 먼저 생기다라는 뜻이다."
           },
           {
             "type": "suggest",
@@ -1595,7 +1595,7 @@
                 "계획서를 보낸다"
               ]
             },
-            "explain": "계획서를 보내면 어느 벽까지 바꿀 수 있는지 확인해 주겠다고 했으므로 (D)이다. 로고 교체나 외벽 전체 도색은 허용되지 않는다.",
+            "explain": "“I'll confirm which walls can change”라고 하면서 남자의 도색안을 받아 보겠다고 해 (D)다. (A) 로고는 바꾸지 않고, (B) 실버데일은 예전 간판의 사례다. (C) 외벽 전체가 아니라 입구 안쪽에 포인트 색을 쓸 수 있는지 본다. accent wall은 다른 색으로 강조한 벽이다.",
             "choiceOrder": [
               3,
               1,
@@ -1675,7 +1675,7 @@
                 "무역 박람회 주최자"
               ]
             },
-            "explain": "직원들의 출장과 요금제 가입을 챙기고 있으므로 여행 담당자 (A)이다. 무역 박람회는 출장 목적지로만 나온다.",
+            "explain": "출장 직원마다 날짜가 달라 “Can his package start on a different date?”라고 묻고 안내문을 직원들에게 전달하려 하므로 (A)다. (B) 회선 설계 대신 여행 요금 가입을 챙긴다. (C) 숙소를 운영하는 얘기가 아니고, (D) 박람회는 직원들이 참석할 행사다. activate는 새 요금제를 이용할 수 있게 활성화하다라는 뜻이다.",
             "choiceOrder": [
               1,
               0,
@@ -1702,7 +1702,7 @@
                 "35달러"
               ]
             },
-            "explain": "1인당 35달러라고 했으므로 (D)이다. 10은 패키지에 포함된 데이터 용량(기가바이트)이다.",
+            "explain": "남자는 “a ten-gigabyte package for thirty-five dollars per person”이라고 알려 주어 (D)다. (A)의 10은 한 명당 받을 데이터의 기가바이트 수이고, (B) $20과 (C) $30은 이 상품의 가격으로 언급되지 않는다. per person은 인당이라는 뜻이다.",
             "choiceOrder": [
               0,
               1,
@@ -1729,7 +1729,7 @@
                 "호텔 목록"
               ]
             },
-            "explain": "한 장짜리 안내문을 오늘 오후에 이메일로 보내겠다고 했으므로 (A)이다. 휴대전화나 호텔 목록은 나오지 않는다.",
+            "explain": "“I'll email a one-page guide this afternoon”이라며 각자 앱에서 활성화하는 절차를 보내 주어 (A)다. (B) 여행 중 기존 휴대전화를 계속 쓰고, (C) 안내 자료는 요금 청구서가 아니다. (D) 숙소를 추천하는 대신 통신 상품을 설명한다. forward는 받은 메일을 다른 사람에게 전달하다라는 뜻이다.",
             "choiceOrder": [
               3,
               1,
@@ -1809,7 +1809,7 @@
                 "정오"
               ]
             },
-            "explain": "화요일 9시까지 보도 금지가 걸려 있다고 했으므로 (C)이다. 자정은 편집장이 원하는 게재 시간이다.",
+            "explain": "“schedule it for nine”이 가능하다고 한 것은 기사 공개 제한이 화요일 아홉 시에 풀려서 (C)다. (A) 자정은 편집장이 원했던 이른 일정이고, (B) 여덟 시는 이미지를 보낼 때다. (D) 정오는 공개 시각으로 제시되지 않는다. an embargo lifts는 보도 제한이 풀리다라는 뜻이다.",
             "choiceOrder": [
               2,
               1,
@@ -1836,7 +1836,7 @@
                 "엔지니어 이름"
               ]
             },
-            "explain": "가격과 협력사 목록은 아직 공개되지 않았다고 했으므로 (B)이다. 기술 사양은 이미 웹사이트에 있다.",
+            "explain": "첫째 남자에게 “the specifications are already on our website, but the price and the partner list are not”이라고 답해 (B)다. (A) 기술 사양은 이미 게시했고, (C) 사진은 오전 8시에 보내기로 한다. (D) 엔지니어는 인용할 발언의 출처다. specifications는 제품의 성능과 구성 등 상세한 사양이다.",
             "choiceOrder": [
               1,
               0,
@@ -1863,7 +1863,7 @@
                 "엔지니어의 인용문"
               ]
             },
-            "explain": "수석 엔지니어의 말씀 두 문장을 넣겠다고 했으므로 (D)이다. 협력사 목록은 공개 전이라 넣지 않는다.",
+            "explain": "수석 엔지니어의 말을 넣어 달라는 요청에 여자는 “I'll add two sentences from her”라고 답해 (D)다. (A) 동영상은 넣지 않고, (B) 이미지 발송은 다른 화자가 이미 약속했다. (C) 협력사 명단은 공개 제한이 걸린 정보이며 추가 요청은 인용문이다. quote는 다른 사람의 말을 그대로 가져온 구절이다.",
             "choiceOrder": [
               3,
               1,
@@ -1943,7 +1943,7 @@
                 "파일 내보내기를 준비하는 일"
               ]
             },
-            "explain": "퇴사 직원이 요청한 파일 사본을 어떻게 내보낼지 논의하므로 (D)이다. 계정 복구나 저장 서비스 변경은 나오지 않는다."
+            "explain": "전 직원의 자료 요청에 “We'll send a secure link that expires in seventy-two hours”라며 파일 전달을 준비해 (D)다. (A) 퇴사자의 계정을 복구하지 않고, (B) 새 직원 채용을 논의하지 않는다. (C) 저장 서비스를 바꾸는 일도 아니다. export는 시스템에 든 자료를 별도로 전달할 수 있는 파일로 내보내다라는 뜻이다."
           },
           {
             "type": "inference",
@@ -1964,7 +1964,7 @@
                 "종이로만 보관돼 있다."
               ]
             },
-            "explain": "파일에 다른 팀원들의 의견이 들어 있다고 했으므로 (A)이다. 법무팀은 참조 대상일 뿐 파일 소유자가 아니다.",
+            "explain": "“the files also contain comments by other team members”라 내보내기 전에 지우거나 허락을 받아야 하는 의견이 들어 있어 (A)다. (B) 파일이 삭제된 상태가 아니라 내보낼 수 있고, (C) 법무팀은 이메일을 참조할 뿐이다. (D) 보안 링크로 공유할 디지털 파일이다. comment는 여기서 공동 작업 문서에 달아 둔 의견이다.",
             "choiceOrder": [
               1,
               0,
@@ -1991,7 +1991,7 @@
                 "링크 기간을 늘린다"
               ]
             },
-            "explain": "법무팀에도 메시지를 참조해 달라고 했으므로 (C)이다. 링크 기간은 72시간으로 이미 정해졌다."
+            "explain": "자료 내보내기를 시작하고 “copy our legal team on the message”라고 해 (C)다. (A) 파일 전체가 아니라 다른 직원의 의견을 지울 수 있고, (B) 전달 수단은 전화가 아닌 보안 링크다. (D) 링크의 72시간 기한을 늘려 달라고 하진 않는다. copy someone on a message는 상대에게 메시지 사본을 참조로 보내다라는 뜻이다."
           }
         ]
       },
@@ -2039,7 +2039,7 @@
           "그래서 화요일로 온라인 렌더 팜을 예약했어요. 한 번에 스무 프레임을 처리할 수 있거든요.",
           "그 팜은 대기열에서 기다린 시간까지 분 단위로 요금을 매겨요.",
           "장면을 오늘 밤 올려 두면 빈자리가 나는 대로 시작할 수 있어요.",
-          "그리고 고객이 카메라 각도를 또 바꾸면 렌더링을 처음부터 다시 해야 해요.",
+          "그리고 고객이 카메라 각도를 또 바꾸면 전체 렌더링 비용을 한 번 더 내야 해요.",
           "그게 위험이죠. 파일을 보내기 전에 카메라를 확정하고 싶어요.",
           "월요일까지 고객에게 스토리보드를 승인받도록 하죠.",
           "카메라 관련 메모와 함께 오늘 보낼게요."
@@ -2065,7 +2065,7 @@
                 "스무 시간"
               ]
             },
-            "explain": "프레임당 여섯 시간이 걸린다고 했으므로 (C)이다. 스무 프레임은 렌더 팜이 한 번에 처리하는 양이다.",
+            "explain": "현재 장비가 “taking six hours per frame on our machines”라 스튜디오 장비 기준 (C)다. (A)의 1시간과 (B)의 2시간은 프레임당 소요 시간으로 나오지 않고, (D)의 20은 외부 장비가 동시에 처리할 프레임 수다. per frame은 영상 한 장면의 이미지 한 장당이라는 뜻이다.",
             "choiceOrder": [
               0,
               2,
@@ -2092,7 +2092,7 @@
                 "한 개"
               ]
             },
-            "explain": "한 번에 스무 프레임을 처리할 수 있다고 했으므로 (A)이다. 여섯은 스튜디오 장비의 프레임당 처리 시간이다.",
+            "explain": "외부 렌더 팜은 “It can process twenty frames at once”라서 (A)다. (B)의 6은 자체 장비가 한 프레임을 처리하는 시간이다. (C) 2개와 (D) 1개는 외부 장비의 동시 처리량에 못 미친다. at once는 여기서 동시에라는 뜻이다.",
             "choiceOrder": [
               2,
               1,
@@ -2119,7 +2119,7 @@
                 "장면이 너무 복잡해 렌더링할 수 없다는 뜻이다."
               ]
             },
-            "explain": "고객이 각도를 바꾸면 렌더링 비용을 다시 내야 한다는 바로 앞말을 받은 것이므로 (B)이다. 예약 취소나 장면 복잡도 문제가 아니다."
+            "explain": "“we'd pay for another full render”에 동의하고 각도를 미리 확정하자고 해 재작업하면 비용이 또 든다는 (B)다. (A) 렌더 팜의 예약 취소나 (C) 지금 고객의 불만을 말한 것이 아니다. (D) 복잡도보다 완료 후 각도를 바꿀 가능성이 문제다. lock the camera는 이 문맥에서 카메라의 위치와 각도를 확정하다라는 뜻이다."
           }
         ]
       },
@@ -2228,7 +2228,7 @@
                 "온사이트"
               ]
             },
-            "explain": "밤과 주말 전화 지원, 네 시간 이내 응답, 월 600달러 이하를 모두 만족하는 것은 480달러의 비즈니스뿐이다. 프라이오리티는 예산을 넘고 온사이트는 주말 전화가 안 된다.",
+            "explain": "“a four-hour maximum”과 야간·주말 전화, $600 한도에 맞는 상품은 표의 4시간, 24시간, $480인 (A)다. (B)는 평일에 한정되며 응답도 하루가 걸린다. (C)는 $900로 예산을 넘고, (D)는 $1,100에 평일 전화만 된다. round-the-clock은 하루 24시간 내내라는 뜻이다.",
             "choiceOrder": [
               3,
               1,
@@ -2241,7 +2241,7 @@
             "q": "What does the board require?",
             "choices": [
               "A one-hour response",
-              "A four-hour response",
+              "A maximum response time of four hours",
               "On-site visits",
               "Unlimited calls"
             ],
@@ -2250,12 +2250,12 @@
               "q": "이사회가 요구하는 것은 무엇인가?",
               "choices": [
                 "한 시간 응답",
-                "네 시간 응답",
+                "최대 네 시간의 응답 시간",
                 "현장 방문",
                 "무제한 통화"
               ]
             },
-            "explain": "이사회가 최대 네 시간 응답을 원한다고 했으므로 (B)이다. 한 시간은 프라이오리티의 응답 시간이다."
+            "explain": "“The board wants a four-hour maximum”이라 늦어도 네 시간 안에 응답해야 하는 (B)다. (A) 한 시간은 Priority의 응답 시간이고, (C) 현장 방문을 꼭 요구하진 않는다. (D) 통화 건수의 상한이 아니라 응답까지 걸리는 시간의 상한이다. response time은 연락을 받은 뒤 답하는 데 걸리는 시간이다."
           },
           {
             "type": "reason",
@@ -2276,7 +2276,7 @@
                 "이미 예약돼 있다."
               ]
             },
-            "explain": "프라이오리티가 900달러로 600달러 한도를 넘는다고 했으므로 (A)이다. 응답 속도는 오히려 가장 빠르다.",
+            "explain": "“it's nine hundred, which is above our six hundred dollar limit”이라 (A)다. (B) 전화는 24시간 가능하며, (C) 표에서 한 시간으로 가장 빠르게 응답한다. (D) 이미 다른 고객이 예약했다는 말은 없다. above the limit은 정해 둔 상한을 넘는다는 뜻이다.",
             "choiceOrder": [
               3,
               1,
@@ -2298,11 +2298,11 @@
           },
           {
             "s": "W",
-            "t": "Our current monitors cover only about ninety percent of the color range. For print work we need ninety-nine."
+            "t": "Our current monitors cover only about ninety percent of the color gamut. For print work we need at least ninety-nine percent."
           },
           {
             "s": "M",
-            "t": "The desks are also small, so anything wider than twenty-seven inches won't fit."
+            "t": "Only monitors with a diagonal screen size of twenty-seven inches or less fit our mounting frames."
           },
           {
             "s": "W",
@@ -2310,7 +2310,7 @@
           },
           {
             "s": "M",
-            "t": "The Lumen 27 is cheaper, but its accuracy is ninety-seven percent."
+            "t": "The Lumen 27 is cheaper, but its color gamut coverage is ninety-seven percent."
           },
           {
             "s": "W",
@@ -2323,10 +2323,10 @@
         ],
         "scriptKo": [
           "카스텔리 씨, 색상 시안이 디자이너들이 화면에서 보는 것과 계속 다르게 보여요.",
-          "지금 모니터는 색 영역을 90퍼센트 정도만 커버해요. 인쇄 작업에는 99퍼센트가 필요해요.",
-          "책상도 작아서 27인치보다 넓은 건 안 들어가요.",
+          "지금 모니터의 색역 범위는 약 90퍼센트에 그쳐요. 인쇄 작업에는 최소 99퍼센트가 필요해요.",
+          "화면 대각선 크기가 27인치 이하인 모니터만 설치 프레임에 맞아요.",
           "그리고 책상당 예산은 600달러예요.",
-          "루멘 27은 더 싸지만 색 정확도가 97퍼센트예요.",
+          "루멘 27이 더 저렴하지만 색역 범위는 97퍼센트예요.",
           "그러면 세 조건을 모두 만족하는 모델은 하나뿐이네요. 먼저 시안 작업실에 두 대를 주문해 주세요.",
           "이번 주에 보내 드릴 테니 나머지를 교체하기 전에 시험해 보세요."
         ],
@@ -2336,8 +2336,8 @@
           "rows": [
             [
               "Model",
-              "Size",
-              "Color Accuracy",
+              "Diagonal screen size",
+              "Color gamut coverage",
               "Price"
             ],
             [
@@ -2386,7 +2386,7 @@
                 "너무 비싸다."
               ]
             },
-            "explain": "현재 모니터가 색 영역을 90퍼센트만 커버한다고 했으므로 (B)이다. 크기는 새 모니터의 설치 조건으로만 나온다.",
+            "explain": "“only about ninety percent of the color gamut”가 인쇄에 필요한 99%에 못 미쳐 (B)다. (A) 크기는 새 모델이 거치대에 맞는지의 문제고, (C) 화면이 깜빡이지는 않는다. (D) 기존 모니터 가격이 아니라 새 장비의 예산 한도를 확인한다. color gamut은 화면이 표현할 수 있는 색의 범위다.",
             "choiceOrder": [
               0,
               2,
@@ -2413,7 +2413,7 @@
                 "비스타 27"
               ]
             },
-            "explain": "27인치 이하, 색 정확도 99퍼센트, 600달러 이하를 모두 만족하는 것은 540달러의 비스타 27이다. 루멘 32는 가격과 크기가, 루멘 27은 정확도가 조건에 맞지 않는다.",
+            "explain": "표의 “Vista 27 / 27 in / 99% / $540”가 27인치 이하와 99% 이상, $600 이내를 만족해 (D)다. (A) 비스타 24는 95%, (B) 루멘 27은 97%로 기준에 미달한다. (C) 루멘 32는 99%라도 32인치에 $720이다. diagonal screen size는 화면의 대각선 길이다.",
             "choiceOrder": [
               0,
               3,
@@ -2423,24 +2423,24 @@
           },
           {
             "type": "next",
-            "q": "What will the woman do first?",
+            "q": "What does the woman ask the man to order first?",
             "choices": [
-              "Replace every monitor",
-              "Call the printer",
-              "Return the proofs",
-              "Order two monitors"
+              "Monitors for every workstation",
+              "New proofs from the printer",
+              "Replacement mounting frames",
+              "Two monitors for the proofing room"
             ],
             "answer": 3,
             "ko": {
-              "q": "여자는 먼저 무엇을 할 것인가?",
+              "q": "여자는 남자에게 무엇을 먼저 주문하라고 하는가?",
               "choices": [
-                "모든 모니터를 교체한다",
-                "인쇄소에 전화한다",
-                "시안을 반송한다",
-                "모니터 두 대를 주문한다"
+                "모든 작업대용 모니터",
+                "인쇄소의 새 시안",
+                "교체용 설치 프레임",
+                "시안 작업실용 모니터 두 대"
               ]
             },
-            "explain": "여자가 시안 작업실에 두 대를 먼저 주문해 달라고 했으므로 (D)이다. 전체 교체는 시험 후에 결정한다.",
+            "explain": "“so you can test before replacing the rest”라는 답은 먼저 교정실에 모니터 두 대를 들이려는 요청이어서 (D)다. (A) 모든 작업장에 들일지 시험으로 결정하고, (B) 인쇄 교정본을 새로 주문하는 게 아니다. (C) 거치대는 크기 제한의 이유이며 교체하지 않는다. proofing은 인쇄에 앞서 색이나 레이아웃을 비교하는 과정이다.",
             "choiceOrder": [
               3,
               1,
@@ -2462,7 +2462,7 @@
           },
           {
             "s": "W",
-            "t": "Mr. Nakamura, that's a tight deadline. Accuracy matters too, because we'll quote these interviews in the report."
+            "t": "Mr. Nakamura, we'll need delivery within twenty-four hours. Accuracy matters too, because we'll quote these interviews in the report."
           },
           {
             "s": "M",
@@ -2491,7 +2491,7 @@
         ],
         "scriptKo": [
           "인터뷰가 40시간 분량이고, 연구팀이 목요일까지 녹취록을 필요로 해요.",
-          "나카무라 씨, 일정이 빠듯하네요. 보고서에 인터뷰를 인용할 거라서 정확도도 중요해요.",
+          "나카무라 씨, 24시간 안에 납품받아야 해요. 보고서에 인터뷰를 인용할 거라 정확도도 중요해요.",
           "99퍼센트 아래는 받아들일 수 없고, 요금도 분당 1.5달러 아래여야 해요.",
           "퀵스크립트는 12시간 만에 주지만 정확도가 96퍼센트뿐이에요.",
           "워드웍스는 정확하고 저렴하지만 48시간이라 목요일에는 늦어요.",
@@ -2555,7 +2555,7 @@
                 "10시간"
               ]
             },
-            "explain": "인터뷰가 40시간 분량이라고 했으므로 (A)이다. 10시간은 시험 삼아 먼저 보내기로 한 분량이다.",
+            "explain": "“We have forty hours of interviews”라고 해 총 녹음 분량은 (A)다. (B) 24시간은 최대 납기이고, (C) 12시간은 QuickScript의 납기다. (D) 10시간은 시험으로 먼저 보낼 분량이다. transcript는 녹음된 말을 글로 옮긴 전사본이다.",
             "choiceOrder": [
               2,
               1,
@@ -2582,7 +2582,7 @@
                 "예약이 꽉 찼다."
               ]
             },
-            "explain": "워드웍스는 48시간이 걸려 목요일까지 필요한 일정에 늦다고 했으므로 (C)이다. 정확도와 요금은 오히려 조건을 만족한다.",
+            "explain": "“forty-eight hours is too late for Thursday”라고 해 목요일 일정에 늦는 (C)다. (A) 정확도 99%는 조건을 충족하고, (B) 분당 $1.20는 $1.50보다 작다. (D) 예약이 꽉 찼다는 얘기는 없다. turnaround는 의뢰하고 결과를 받기까지 걸리는 시간이다.",
             "choiceOrder": [
               2,
               1,
@@ -2609,7 +2609,7 @@
                 "워드웍스"
               ]
             },
-            "explain": "정확도 99퍼센트 이상, 24시간 이내, 분당 1.5달러 이하를 모두 만족하는 것은 클리어보이스다. 워드웍스는 48시간이 걸리고, 사운드노츠는 정확도가 97퍼센트다."
+            "explain": "“can't accept anything below ninety-nine percent”에 24시간과 분당 $1.50 미만을 맞춘 표의 업체는 99%, 24시간, $1.45의 (C)다. (A)는 정확도 96%, (B)는 97%라 기준 미달이다. (D)는 정확해도 48시간 걸린다. rate per minute은 녹음 분량 1분당 부과하는 금액이다."
           }
         ]
       }
@@ -2627,7 +2627,7 @@
           },
           {
             "s": "M",
-            "t": "The open rate was eighteen percent, which is above our usual twelve, but only two hundred readers clicked through to the shop."
+            "t": "The open rate was eighteen percent, above our usual twelve, but very few of the readers who clicked through to the shop bought anything."
           },
           {
             "s": "M",
@@ -2635,7 +2635,7 @@
           },
           {
             "s": "M",
-            "t": "So people arrived expecting advice and found a catalogue, which explains the low click rate."
+            "t": "So people arrived expecting advice and found a catalogue, which explains the low purchase rate."
           },
           {
             "s": "M",
@@ -2648,9 +2648,9 @@
         ],
         "scriptKo": [
           "다음 캠페인을 기획하기 전에 이번 뉴스레터 성과를 먼저 보죠.",
-          "열람률은 18퍼센트로 평소 12퍼센트보다 높았지만, 쇼핑 페이지로 넘어간 사람은 200명뿐이었어요.",
+          "열람률은 18퍼센트로 평소 12퍼센트보다 높았지만 쇼핑 페이지에 들어온 독자 중 구매한 사람은 거의 없었어요.",
           "제목은 모니터 고르는 법 안내를 약속했는데, 도착한 페이지는 그냥 제품 목록이었어요.",
-          "조언을 기대하고 온 사람들이 카탈로그를 본 셈이라 클릭률이 낮은 게 설명돼요.",
+          "조언을 기대하고 방문한 사람들에게 제품 목록만 보여 주었으니 구매율이 낮았던 거예요.",
           "5월 캠페인에서는 같은 페이지에 짧은 글을 넣고 그 아래에 제품을 배치하고 싶어요.",
           "그러면 지금은 시간이 없는 원고를 써야 하니, 발송을 일주일 미룰지 오늘 정해야 해요."
         ],
@@ -2675,11 +2675,11 @@
                 "직원 설문"
               ]
             },
-            "explain": "뉴스레터의 열람률과 클릭률을 보고 있으므로 이메일 캠페인이다. 따라서 (B)이다."
+            "explain": "“The open rate was eighteen percent”와 클릭 뒤 구매율을 점검하는 것으로 보아 이메일 뉴스레터 성과를 보는 (B)다. (A) 가격이나 (C) TV 광고 효과를 비교하는 건 아니다. (D) 직원 설문이 아니라 독자가 메일을 열고 구매했는지 살핀다. open rate는 수신자가 메일을 열어 본 비율이다."
           },
           {
             "type": "reason",
-            "q": "Why did few readers click through?",
+            "q": "Why did few visitors make a purchase after opening the shop page?",
             "choices": [
               "The email arrived late.",
               "The shop page was closed.",
@@ -2688,7 +2688,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "왜 클릭한 독자가 적었는가?",
+              "q": "쇼핑 페이지에 들어온 방문자 중 구매한 사람이 적은 이유는 무엇인가?",
               "choices": [
                 "이메일이 늦게 도착했다.",
                 "쇼핑 페이지가 닫혀 있었다.",
@@ -2696,7 +2696,7 @@
                 "페이지가 제목의 약속과 달랐다."
               ]
             },
-            "explain": "제목은 안내 글을 약속했는데 실제 페이지는 제품 목록이었다고 했으므로 (D)이다."
+            "explain": "제목은 모니터 선택 방법을 약속했는데 “the page they reached was simply our product list”이므로 (D)다. (A) 늦게 받은 게 아니라 클릭하고 기대하던 글을 못 봤다. (B) 페이지에는 상품이 표시됐고, (C) 제목은 구체적이었지만 연결된 내용이 달랐다. click through는 링크를 눌러 다른 페이지에 가다라는 뜻이다."
           },
           {
             "type": "suggest",
@@ -2717,7 +2717,7 @@
                 "새 제품 카탈로그"
               ]
             },
-            "explain": "같은 페이지에 짧은 글을 넣고 제품을 그 아래에 두자고 했으므로 (A)이다."
+            "explain": "“a short article on the same page, with the products placed underneath it”을 요청해 (A)다. (B) 짧게 쓰려는 것은 기사이고, (C) 구독자 할인은 제안하지 않는다. (D) 상품 목록만 다시 만드는 대신 모니터를 고르는 글을 그 위에 둔다. copy는 광고나 기사에 넣는 글을 뜻한다."
           }
         ]
       },
@@ -2781,7 +2781,7 @@
                 "발표를 취소하려고"
               ]
             },
-            "explain": "주문한 것과 다른 헤드셋이 왔다고 알리므로 (C)이다."
+            "explain": "주문과 달리 “the boxes contain the basic version”이라며 맞는 모델을 보내 달라고 해 (C)다. (A) 기존 주문의 내용대로 교환하는 건이고, (B) 가격이 아니라 상품이 잘못 왔다. (D) 금요일 발표에 쓰려는 물건이므로 발표를 취소하지 않는다. basic version은 부가 기능이 빠진 기본형이다."
           },
           {
             "type": "detail",
@@ -2802,7 +2802,7 @@
                 "케이블이 없다."
               ]
             },
-            "explain": "소음 차단 마이크가 있는 모델을 주문했는데 기본형이 왔다고 했으므로 (A)이다."
+            "explain": "주문 모델과 달리 “the basic model picks up every sound in the studio”라 소음 차단 마이크가 없어 (A)다. (B) 색이 다르다는 말이 없고, (C) 물건은 오늘 아침에 받았다. (D) 케이블 누락 대신 마이크 기능의 차이를 지적한다. pick up은 마이크가 소리를 포착하다라는 뜻이다."
           },
           {
             "type": "detail",
@@ -2823,7 +2823,7 @@
                 "금요일에 직접 방문해서"
               ]
             },
-            "explain": "새 제품을 가져오는 같은 택배로 돌려보낸다고 했으므로 (C)이다."
+            "explain": "“with the same courier who brings the new ones”라고 해 교환품을 가져오는 배달원 편에 반송하는 (C)다. (A) 추가 배송료 없이 돌려보내고, (B) 동네 매장을 거치지 않는다. (D) 금요일은 발표일이며 직접 가져다주는 날짜가 아니다. courier는 물품을 배달하는 사람이나 업체다."
           }
         ]
       },
@@ -2887,28 +2887,28 @@
                 "컴퓨터 지원"
               ]
             },
-            "explain": "컴퓨터와 네트워크, 프린터를 유지해 주는 서비스이므로 (D)이다."
+            "explain": "“keeps your computers, network, and printers running”이라 직원이 기술 문제를 겪을 때 지원하는 (D)다. (A) 건물을 청소하거나 (B) 새 프린터를 파는 업체가 아니다. (C) 웹사이트가 아닌 사무실 장비의 작동이 대상이다. flat monthly fee는 이용량과 무관하게 매월 내는 고정 요금이다."
           },
           {
             "type": "detail",
-            "q": "What is included in the first month?",
+            "q": "What is said about the first month of service?",
             "choices": [
-              "A free printer",
-              "No charge",
-              "Two engineer visits",
-              "Extended hours"
+              "Customers receive a free printer.",
+              "Customers are not charged for it.",
+              "Customers receive two visits.",
+              "Customers get extended service hours."
             ],
             "answer": 1,
             "ko": {
-              "q": "첫 달에는 무엇이 포함되는가?",
+              "q": "서비스 첫 달에 대해 무엇이라고 하는가?",
               "choices": [
-                "무료 프린터",
-                "비용 없음",
-                "엔지니어 방문 두 번",
-                "연장 운영 시간"
+                "고객은 프린터를 무료로 받는다.",
+                "고객은 첫 달 요금을 내지 않는다.",
+                "고객은 기사 방문 서비스를 두 번 받는다.",
+                "고객은 연장 운영 시간에 서비스를 받을 수 있다."
               ]
             },
-            "explain": "첫 달은 비용이 없다고 했으므로 (B)이다."
+            "explain": "“There is no charge for the first month”라 비용 없이 업체의 지원을 경험하는 (B)다. (A) 공짜 프린터를 제공하진 않고, (C) 필요하면 방문하지만 두 번을 포함한다는 말은 없다. (D) 첫 달이라고 영업시간을 늘리지 않는다. commit은 여기서 장기적으로 서비스를 이용하겠다고 결정하다라는 뜻이다."
           },
           {
             "type": "detail",
@@ -2929,7 +2929,7 @@
                 "일주일 이내"
               ]
             },
-            "explain": "베이 지역 어디든 두 시간 안에 도착한다고 했으므로 (B)이다. 10분은 전화 응답 시간이다."
+            "explain": "방문이 필요하면 “an engineer reaches any address in Bay within two hours”라고 해 (B)다. (A) 10분은 전화에 응답할 때의 기준이다. (C) 다음 날까지나 (D) 일주일은 현장 도착을 약속한 두 시간보다 길다. reach는 사람이 목적지에 도착하다라는 뜻이다."
           }
         ]
       },
@@ -2993,11 +2993,11 @@
                 "관리자 교육"
               ]
             },
-            "explain": "서버 이전으로 앱을 쓸 수 없는 시간을 안내하므로 (A)이다."
+            "explain": "“the app will be unavailable”인 시간이 토요일 밤 9시부터 일요일 새벽까지로, 서버를 옮기는 계획된 중단인 (A)다. (B) 비용 정산 규칙을 바꾸지 않고, (C) 지원 창구 번호를 새로 알리지 않는다. (D) 관리자는 노트북에서 승인할 수 있다. unavailable은 일시적으로 이용할 수 없다는 뜻이다."
           },
           {
             "type": "suggest",
-            "q": "What should users do before Friday?",
+            "q": "What should users do before leaving work on Friday?",
             "choices": [
               "Change their passwords",
               "Download a new version",
@@ -3006,7 +3006,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "사용자들은 금요일 전에 무엇을 해야 하는가?",
+              "q": "사용자들은 금요일 퇴근 전에 무엇을 해야 하는가?",
               "choices": [
                 "비밀번호를 바꾼다",
                 "새 버전을 내려받는다",
@@ -3014,7 +3014,7 @@
                 "대기 중인 청구를 승인한다"
               ]
             },
-            "explain": "아직 내지 않은 영수증을 금요일 퇴근 전에 제출하라고 했으므로 (C)이다."
+            "explain": "“submit any receipts you still have outstanding”을 금요일 퇴근 전에 하라고 해 (C)다. (A) 기존 비밀번호로 다시 로그인하면 되고, (B) 새 앱을 설치하라는 말은 없다. (D) 대기 청구서 승인은 관리자가 하며 이동 전에 끝낼 필수 작업은 아니다. outstanding receipts는 아직 제출하지 않은 영수증이다."
           },
           {
             "type": "suggest",
@@ -3035,7 +3035,7 @@
                 "헬프데스크에 연락한다"
               ]
             },
-            "explain": "새 계정을 만들지 말고 헬프데스크에 연락하라고 했으므로 (D)이다."
+            "explain": "월요일에 로그인할 수 없으면 “contact the help desk rather than creating a second account”라고 해 (D)다. (A) 계정을 새로 만들지 말라는 설명이고, (B) 일요일 새벽은 복구 예상 시점이다. (C) 상사가 아니라 기술 지원 창구에 문의한다. sign in은 계정 정보로 시스템에 로그인하다라는 뜻이다."
           }
         ]
       },
@@ -3099,7 +3099,7 @@
                 "수리점"
               ]
             },
-            "explain": "기판에 납땜 페이스트를 인쇄하고 오븐에서 굽는 과정을 안내하므로 (B)이다."
+            "explain": "“how a bare board becomes a finished unit”이라며 납땜과 검사, 가열 순서로 제조 현장을 안내해 (B)다. (A) 소프트웨어를 개발하는 곳은 아니고, (C) 설계 수업을 듣는 곳도 아니다. (D) 고장품을 고치는 대신 새 회로 기판을 만든다. bare board는 부품이 붙기 전의 기판이다."
           },
           {
             "type": "detail",
@@ -3120,7 +3120,7 @@
                 "페이스트가 고르지 않으면 접속이 불량해진다."
               ]
             },
-            "explain": "페이스트가 고르지 않으면 나중에 접속이 불량해진다고 했으므로 (D)이다."
+            "explain": "청소하지 않으면 “the paste becomes uneven and the connections fail later”라고 해 (D)다. (A) 열을 가하는 것은 다음 단계의 오븐이고, (B) 카메라는 부품 배치를 확인한다. (C) 20장마다 청소하는 규칙이지 매주 교체하는 규칙은 아니다. solder paste는 부품을 납땜할 때 쓰는 반죽 형태의 재료다."
           },
           {
             "type": "detail",
@@ -3141,7 +3141,7 @@
                 "증기로 세척한다."
               ]
             },
-            "explain": "한 번에 가열하지 않고 단계별로 데운다고 했으므로 (B)이다."
+            "explain": "“which prevents the parts from cracking”이라고 한 방식이 여러 단계로 온도를 올리는 (B)다. (A) 한 번에 열을 올리는 방법을 피하며, (C) 빠르게 냉각하는 과정이 아니다. (D) 스팀으로 씻는 대신 열을 가한다. in stages는 여러 단계로 나누어라는 뜻이다."
           }
         ]
       },
@@ -3205,7 +3205,7 @@
                 "휴대전화 요금 인상"
               ]
             },
-            "explain": "여섯 마을에 광케이블망을 놓는 공사가 시작됐다는 소식이므로 (C)이다."
+            "explain": "“a fibre network that will reach six villages east of Rivermont”의 공사가 시작돼 (C)다. (A) 폭풍 때 주문이 끊긴 가게를 소개하지만 폐업하지 않는다. (B) 의회는 공사비를 지원하며, (D) 월 통신 요금은 아직 알리지 않았다. fibre network는 광섬유를 사용하는 통신망이다."
           },
           {
             "type": "detail",
@@ -3226,7 +3226,7 @@
                 "3월까지"
               ]
             },
-            "explain": "파이버론이 첫 주택은 8월까지 연결될 것이라고 밝혔으므로 (A)이다."
+            "explain": "“the first homes should be connected by August”라고 해 첫 연결 목표는 (A)다. (B) 6월과 (D) 3월은 시작 시점으로 제시되지 않는다. (C) 연내 여섯 마을까지 확대하지만 첫 연결을 12월까지 기다리지 않는다. be connected는 가정까지 통신망이 연결된 상태가 되다라는 뜻이다."
           },
           {
             "type": "intention",
@@ -3247,7 +3247,7 @@
                 "배송 시간이 불규칙하다."
               ]
             },
-            "explain": "폭풍 때마다 끊기는 구리 회선을 쓰던 상황과 이어지므로, 잦은 장애로 영업 손실을 봤다는 뜻이다. 따라서 (A)이다."
+            "explain": "주민들이 “slow copper lines that fail during storms”에 의지하던 상황이므로 끊기는 통신이 가게 매출에 피해를 줬다는 (A)다. (B) 창고를 늘릴 문제는 아니고, (C) 가게를 닫을 계획은 내놓지 않는다. (D) 주문을 잃은 얘기라 상품 배송의 신뢰성과 다르다. fail은 여기서 통신 설비가 작동을 멈추다라는 뜻이다."
           }
         ]
       },
@@ -3311,7 +3311,7 @@
                 "미대 입학 지원자"
               ]
             },
-            "explain": "주니어 디자이너를 위한 포트폴리오 워크숍이라고 했으므로 (A)이다."
+            "explain": "“Choose three pieces that show different skills”라며 작품을 고르고 정리하는 실습을 안내해 (A)다. (B) 잡지를 편집하거나 (C) 인쇄용 물품을 공급하는 사람들이 아니며, (D) 예술 대학에 지원하려는 과정도 아니다. portfolio는 자신의 실력을 보여 주는 작업물 모음이다."
           },
           {
             "type": "intention",
@@ -3332,7 +3332,7 @@
                 "고객은 익숙한 스타일을 선호한다."
               ]
             },
-            "explain": "가장 좋은 작품을 거의 빼 버릴 뻔했다는 사례와 동료에게 기억나는 작품을 물어보라는 조언으로 이어지므로 (B)이다."
+            "explain": "“her best work was the piece she almost left out”이라는 예는 디자이너 스스로 작품의 장점을 놓치기 쉽다는 (B)다. (A) 단순히 수를 줄이자는 말이 아니고, (C) 가운데 있으면 오히려 눈에 잘 띄지 않는다. (D) 고객이 익숙한 디자인을 선호한다는 뜻도 아니다. leave out은 작품을 목록 등에서 빼다라는 뜻이다."
           },
           {
             "type": "next",
@@ -3353,7 +3353,7 @@
                 "선별한 작품을 배치한다"
               ]
             },
-            "explain": "한 시간 동안 선별한 작품을 배치한다고 했으므로 (D)이다."
+            "explain": "“spend the next hour arranging your selections”에 따라 고른 작품의 순서를 잡아 (D)다. (A) 손님이 강연하는 대신 진행자가 점심 전에 개별 의견을 준다. (B) 갤러리로 가지 않고, (C) 출력할 것이 아니라 어떤 작품을 어디에 둘지 정한다. arrange는 일정한 순서로 배치하다라는 뜻이다."
           }
         ]
       },
@@ -3417,7 +3417,7 @@
                 "실제로 지킬 수 있는 날짜를 말하는 편이다."
               ]
             },
-            "explain": "지킬 수 없는 약속은 하지 않겠다며 어길지도 모르는 날짜보다 확실한 날짜를 말한다는 맥락이므로 (D)이다."
+            "explain": "“I would rather repeat that than give you a date I might miss”라 지키기 어려운 약속 대신 가능한 시점을 전하는 (D)다. (A) 테스트는 통과했어도 최종 승인이 남았고, (B) 운영 관리자에게 같은 내용을 알렸다. (C) 더 빨리 배포하겠다는 뜻은 아니다. realistic은 실제로 실행할 수 있을 법하다는 뜻이다."
           },
           {
             "type": "reason",
@@ -3438,7 +3438,7 @@
                 "바코드 기능이 삭제됐다."
               ]
             },
-            "explain": "릴리스 담당자가 월요일까지 휴가이고 최종 승인은 그분만 할 수 있다고 했으므로 (C)이다."
+            "explain": "“only she can approve the final version”인 출시 책임자가 월요일까지 휴가라 (C)다. (A) 시험은 이미 통과했고, (B) 고객이 요구 사항을 바꾼 것이 아니다. (D) 창고팀은 새 바코드 기능을 기다리고 있다. on leave는 정식으로 휴가 중이라는 뜻이다."
           },
           {
             "type": "detail",
@@ -3459,7 +3459,7 @@
                 "내일 창고를 방문한다"
               ]
             },
-            "explain": "관리자 두 분께 먼저 접근 권한을 주겠다고 했으므로 (C)이다."
+            "explain": "“so they can start training”할 수 있게 감독자 두 명을 먼저 들여보내겠다는 (C)다. (A) 계약서를 보내는 제안이 아니며, (B) 교육을 앞당기려는 것이다. (D) 내일까지 필요한 것은 상대의 답변이다. early access는 정식 출시 전에 기능을 먼저 쓸 수 있는 권한이다."
           }
         ]
       },
@@ -3475,15 +3475,15 @@
           },
           {
             "s": "W",
-            "t": "We need the new identity before the trade fair in June, so any agency that cannot deliver a final logo by May is out."
+            "t": "We need the new identity before the trade fair in June, so the final logo must be ready by May thirty-first."
           },
           {
             "s": "W",
-            "t": "The board has also set a ceiling of thirty thousand dollars, which none of the four exceeds."
+            "t": "One quote exceeds the board's thirty-thousand-dollar ceiling."
           },
           {
             "s": "W",
-            "t": "Two agencies have worked with software companies before; the other two have mainly done retail packaging."
+            "t": "We also require at least three software clients in an agency's portfolio."
           },
           {
             "s": "W",
@@ -3496,9 +3496,9 @@
         ],
         "scriptKo": [
           "리브랜딩 제안서를 디자인 대행사 네 곳이 보내 왔고, 비교표가 화면에 떠 있어요.",
-          "6월 무역 박람회 전에 새 아이덴티티가 필요하니, 5월까지 최종 로고를 내지 못하는 곳은 제외예요.",
-          "이사회가 3만 달러 상한도 정했는데, 네 곳 모두 그 금액을 넘지는 않아요.",
-          "두 곳은 소프트웨어 회사와 일한 경험이 있고, 나머지 두 곳은 주로 유통 포장을 했어요.",
+          "6월 무역 박람회 전에 새 브랜드를 써야 하므로 5월 31일까지 최종 로고가 준비되어야 합니다.",
+          "한 곳의 견적이 이사회가 정한 3만 달러 상한을 초과합니다.",
+          "업체의 실적에는 소프트웨어 고객이 최소 세 곳 있어야 합니다.",
           "일정이 빠듯하더라도 우리 시장을 이해하는 곳에 조금 더 쓰고 싶어요.",
           "그러면 제안 한 곳만 남는데, 오늘 오후에 그곳에 추천 의뢰를 요청할게요."
         ],
@@ -3558,7 +3558,7 @@
                 "내년 예산"
               ]
             },
-            "explain": "리브랜딩 제안서 네 건을 비교하고 있으므로 (B)이다."
+            "explain": "“Four design agencies have sent proposals for our rebrand”이고 납품일과 업체 실적을 비교해 (B)다. (A) 박람회 일정은 로고의 시한을 정하는 배경이다. (C) 소프트웨어는 관련 고객 경험의 분야다. (D) 이미 정한 예산으로 후보를 고른다. rebrand는 회사나 제품의 브랜드 정체성을 새롭게 만드는 일이다."
           },
           {
             "type": "graphic",
@@ -3579,7 +3579,7 @@
                 "마르케티 디자인"
               ]
             },
-            "explain": "5월까지 로고 완성, 3만 달러 이내, 소프트웨어 고객 보유를 모두 만족하는 곳은 노바라 크리에이티브(3월 8일·2만 9,500달러·3곳)뿐이다. 마르케티는 예산을 넘고 페트로프는 6월이다."
+            "explain": "“at least three software clients”에 5월 31일까지와 $30,000 이하를 적용하면 세 곳, 5월 8일, $29,500인 (C)다. (A)는 해당 고객이 두 곳이고, (B)는 한 곳에 6월 2일 납품이다. (D)는 $31,000으로 한도를 넘긴다. portfolio는 여기서 대행사가 예전에 수행한 프로젝트의 자료다."
           },
           {
             "type": "detail",
@@ -3600,7 +3600,7 @@
                 "2만 달러"
               ]
             },
-            "explain": "이사회가 3만 달러 상한을 정했다고 했으므로 (A)이다."
+            "explain": "“the board's thirty-thousand-dollar ceiling”이라 (A)다. (B) $24,000는 페트로프 앤 리의 견적이고, (C) $31,000는 이미 상한을 넘은 마르케티 견적이다. (D) $20,000를 지출 상한으로 정했다는 말은 없다. ceiling은 지출 등에서 허용되는 최대 금액이다."
           }
         ]
       },
@@ -3624,7 +3624,7 @@
           },
           {
             "s": "M",
-            "t": "The documentary team needs two sound recorders and one lighting set for a shoot that starts on Wednesday."
+            "t": "The documentary team needs two sound recorders and one lighting set for a shoot that starts on Thursday afternoon."
           },
           {
             "s": "M",
@@ -3639,7 +3639,7 @@
           "안녕하십니까, 오비탈리스 미디어 사무실 여러분.",
           "장비 데스크가 연례 재고 점검을 마쳤고, 결과는 로비 화면에 나와 있습니다.",
           "카메라 키트 세 대는 아직 실버데일 촬영팀에 있어서 돌아올 때까지 대여할 수 없습니다.",
-          "다큐멘터리 팀은 수요일에 시작하는 촬영을 위해 녹음기 두 대와 조명 세트 하나가 필요합니다.",
+          "다큐멘터리 팀은 목요일 오후에 시작하는 촬영에 녹음기 두 대와 조명 세트 하나가 필요합니다.",
           "조명은 전부 사용할 수 있지만, 화요일에 반납되는 녹음기는 다시 나가기 전에 하루 점검을 거쳐야 합니다.",
           "그러니 다큐멘터리 팀은 화요일에 조명을, 목요일 아침에 녹음기를 받아 가면 됩니다."
         ],
@@ -3699,7 +3699,7 @@
                 "카메라 키트 배송"
               ]
             },
-            "explain": "재고 점검 결과를 바탕으로 어떤 장비를 언제 받을 수 있는지 안내하므로 (C)이다."
+            "explain": "“The equipment desk has finished its annual stock check”라 재고와 반납 시점을 기준으로 장비 수령 가능 시간을 알려 주므로 (C)다. (A) 실버데일은 이미 촬영 중인 장소이고, (B) 직원의 근무표가 바뀌지 않는다. (D) 카메라는 구매한 물건의 배송이 아닌 외부 팀의 반납을 기다린다. stock check는 물품의 보유 수량과 상태를 확인하는 점검이다."
           },
           {
             "type": "detail",
@@ -3720,11 +3720,11 @@
                 "촬영팀의 승인을 받아야 한다."
               ]
             },
-            "explain": "화요일에 반납되는 녹음기는 다시 나가기 전에 하루 점검을 거쳐야 한다고 했으므로 (B)이다."
+            "explain": "“must be tested for a day before they go out again”에서 돌아온 녹음기는 하루 시험해야 (B)다. (A) 청소하거나 (C) 상자에 넣는 걸 요구하지 않는다. (D) 촬영팀의 승인이 아니라 장비실의 작동 시험이다. issue는 관리 중인 장비를 이용할 사람에게 내주다라는 뜻이다."
           },
           {
             "type": "graphic",
-            "q": "Look at the graphic. Which item can the team collect on Tuesday?",
+            "q": "Look at the graphic. Which of the required items can the team collect in the full quantity on Tuesday?",
             "choices": [
               "Camera kits",
               "Sound recorders",
@@ -3733,7 +3733,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "시각 자료를 보라. 팀이 화요일에 받아 갈 수 있는 물품은 무엇인가?",
+              "q": "표를 보시오. 팀이 화요일에 필요한 수량을 모두 받아 갈 수 있는 물품은 무엇인가?",
               "choices": [
                 "카메라 키트",
                 "녹음기",
@@ -3741,7 +3741,7 @@
                 "조명 세트"
               ]
             },
-            "explain": "팀에 필요한 것은 녹음기와 조명이고, 표에서 녹음기는 화요일 반납 후 목요일에 준비되고 조명은 바로 사용 가능하다. 따라서 조명 세트이다."
+            "explain": "표의 “Lighting sets / 4 / - / Now”로 조명 한 세트를 바로 받을 수 있어 (D)다. (A) 카메라 키트는 현재 재고가 없고 필요 장비에도 없다. (B) 녹음기는 한 대만 보유해 나머지는 목요일까지 시험을 기다려야 한다. (C) 삼각대는 남지만 팀이 요청하지 않았다. in stock은 지금 내줄 수 있는 재고가 있다는 뜻이다."
           }
         ]
       }
@@ -3761,7 +3761,7 @@
         ],
         "answer": 1,
         "ko": "그 소식지는 다가오는 제품 변경에 관한 유용한 정보를 제공한다.",
-        "explain": "형용사 useful의 수식을 받고 전치사 about이 따르는 명사 자리이므로 information이 맞다. inform은 동사, informative는 형용사, informatively는 부사다."
+        "explain": "(B) 형용사 useful의 수식을 받고 전치사 about이 따르는 명사 자리이므로 information이 맞다. (A) inform은 동사, (C) informative는 형용사, (D) informatively는 부사다. provide information about는 특정 주제에 관한 정보를 제공하다라는 뜻이다."
       },
       {
         "id": "m-p5-43-02",
@@ -3777,7 +3777,7 @@
         ],
         "answer": 2,
         "ko": "그 대행사는 소셜 미디어 채널 전반에서 출시를 홍보하기 위해 고용되었다.",
-        "explain": "제품 출시를 알리고 홍보한다는 promote가 맞다. prohibit는 금지하다, postpone은 연기하다, predict는 예측하다라는 뜻이다."
+        "explain": "(C) 제품 출시를 알리고 홍보한다는 promote가 맞다. (A) prohibit는 금지하다, (B) postpone은 연기하다, (D) predict는 예측하다라는 뜻이다. promote a launch는 더 많은 사람에게 제품 출시를 홍보하다라는 뜻이다."
       },
       {
         "id": "m-p5-43-03",
@@ -3793,7 +3793,7 @@
         ],
         "answer": 0,
         "ko": "30일이 지난 후 그 파일은 자동으로 삭제된다.",
-        "explain": "절을 이끌며 '~한 후에'를 뜻하는 접속사 after가 맞다. during과 despite는 전치사이고 whether는 or not 없이 이런 부사절을 만들지 못한다."
+        "explain": "(A) 파일은 30일이 지난 뒤 자동 삭제된다. after는 뒤의 절이 가리키는 사건보다 주절의 사건이 나중에 일어난다고 나타낸다. (B) during은 기간을 나타내는 명사구를 받는다 / (C) despite 뒤에는 이 형태의 절을 바로 붙이지 못한다 / (D) whether는 여부나 양보를 나타내며 30일 경과를 삭제 시점으로 설정하지 못한다. after thirty days have passed는 30일이 지난 뒤에라는 뜻이다."
       },
       {
         "id": "m-p5-43-04",
@@ -3802,14 +3802,14 @@
         "difficulty": 2,
         "q": "The design team ------- on the new interface when the power went out.",
         "choices": [
-          "worked",
+          "were worked",
           "has worked",
           "will work",
           "was working"
         ],
         "answer": 3,
         "ko": "정전이 되었을 때 디자인팀은 새 인터페이스 작업을 하고 있었다.",
-        "explain": "과거의 한 시점에 진행 중이던 일이므로 과거진행 was working이 맞다. worked는 단순 과거, has worked는 현재완료, will work는 미래다."
+        "explain": "(D) 디자인 팀이 새 인터페이스를 작업하던 중 전기가 나갔다. 정전이라는 과거 사건이 일어난 순간에 진행 중이던 작업을 was working으로 나타낸다. (A) were worked는 팀이 직접 작업한다는 능동 의미를 나타내지 못한다 / (B) has worked는 현재완료라 정전이 난 구체적 과거 시점과 어울리지 않는다 / (C) will work는 미래형이다. the power went out은 전기 공급이 끊겨 정전이 났다는 뜻이다."
       },
       {
         "id": "m-p5-43-05",
@@ -3825,7 +3825,7 @@
         ],
         "answer": 1,
         "ko": "디자이너들은 고객 회의 전에 각자의 스케치를 검토했다.",
-        "explain": "own 앞에는 소유격이 필요하고 designers를 받는 their가 맞다. they는 주격, them은 목적격, theirs는 소유대명사라 own과 함께 명사를 꾸미지 못한다."
+        "explain": "(B) own 앞에는 소유격이 필요하고 designers를 받는 their가 맞다. (A) they는 주격, (C) them은 목적격, (D) theirs는 소유대명사라 own과 함께 명사를 꾸미지 못한다. their own sketches는 다른 사람이 만든 것이 아닌 그들 자신의 스케치다."
       },
       {
         "id": "m-p5-43-06",
@@ -3841,7 +3841,7 @@
         ],
         "answer": 0,
         "ko": "그 업데이트는 캘린더 앱의 오래된 버그 여러 개를 해결할 것으로 예상된다.",
-        "explain": "문제를 해결한다는 resolve가 맞다. reserve는 예약하다, restore는 복원하다, resist는 저항하다라는 뜻이라 bug와 어울리지 않는다."
+        "explain": "(A) 문제를 해결한다는 resolve가 맞다. (B) reserve는 예약하다, (C) restore는 복원하다, (D) resist는 저항하다라는 뜻이라 bug와 어울리지 않는다. resolve a bug는 소프트웨어의 오류를 해결하다라는 뜻이다."
       },
       {
         "id": "m-p5-43-07",
@@ -3857,7 +3857,7 @@
         ],
         "answer": 2,
         "ko": "그 회사가 백업을 보관하는 데이터 센터는 실버데일에 있다.",
-        "explain": "장소를 나타내는 선행사 data center 뒤에서 '그곳에'라는 의미를 담은 관계부사 where가 맞다. which는 뒤에 완전한 절이 와야 하고 whose 뒤에는 명사가 필요하다."
+        "explain": "“the company stores its backups”는 주어와 목적어가 다 있어 장소를 보충하는 (C) where가 맞다. (A) which만으로는 장소 역할을 하지 못하고, (B) whose 뒤에는 소유되는 명사가 필요하다. (D) what은 별도의 선행사가 없는 관계사다. 장소를 받는 where는 그곳에서라는 뜻의 in which 역할을 한다."
       },
       {
         "id": "m-p5-43-08",
@@ -3873,7 +3873,7 @@
         ],
         "answer": 1,
         "ko": "그 앱의 성능은 캐시가 얼마나 자주 갱신되는지에 달려 있다.",
-        "explain": "소유격과 동사 depends의 주어가 되는 명사 자리이므로 performance가 맞다. perform은 동사이고 performing과 performed는 준동사·분사다."
+        "explain": "“depends on how often the cache is refreshed”는 갱신 빈도에 따라 달라지는 앱의 성능을 뜻하므로 (B) performance다. (A) perform은 실행하다라는 동사이고, (C) performing은 실행하는 동작에 중점을 둔다. (D) performed는 동작이 이루어졌다는 형태다. refresh the cache는 임시 저장 자료를 최신 정보로 바꾸다라는 뜻이다."
       },
       {
         "id": "m-p5-43-09",
@@ -3889,7 +3889,7 @@
         ],
         "answer": 3,
         "ko": "세션이 끝나기 전에 설문지를 작성해 마쳐라.",
-        "explain": "설문지를 작성해 마친다는 complete가 맞다. complain은 불평하다, compare는 비교하다, compete는 경쟁하다라는 뜻이다."
+        "explain": "(D) 설문지를 작성해 마친다는 complete가 맞다. (A) complain은 불평하다, (B) compare는 비교하다, (C) compete는 경쟁하다라는 뜻이다. complete a questionnaire는 설문지의 모든 문항을 작성해 마치다라는 뜻이다."
       },
       {
         "id": "m-p5-43-10",
@@ -3905,7 +3905,7 @@
         ],
         "answer": 0,
         "ko": "지난주가 끝날 무렵 그 팀은 오래된 드라이버를 모두 교체해 두었다.",
-        "explain": "과거의 기준 시점보다 앞선 완료를 나타내므로 과거완료 had replaced가 맞다. replaces는 현재, will replace는 미래, is replacing은 현재진행이다."
+        "explain": "(A) 과거의 기준 시점보다 앞선 완료를 나타내므로 과거완료 had replaced가 맞다. (B) replaces는 현재, (C) will replace는 미래, (D) is replacing은 현재진행이다. outdated driver는 현재 시스템에서 쓰기에 낡은 장치 제어 프로그램이다."
       },
       {
         "id": "m-p5-43-11",
@@ -3921,7 +3921,7 @@
         ],
         "answer": 2,
         "ko": "최소 4기가바이트의 메모리만 갖추면 그 소프트웨어는 어느 기기에서든 작동한다.",
-        "explain": "조건을 나타내며 절을 이끄는 as long as가 맞다. in spite of와 because of는 전치사이고 even though는 양보를 나타낸다."
+        "explain": "(C) 조건을 나타내며 절을 이끄는 as long as가 맞다. (B) in spite of와 (D) because of는 전치사이고 (A) even though는 양보를 나타낸다. as long as는 조건이 충족되는 한이라는 뜻이다."
       },
       {
         "id": "m-p5-43-12",
@@ -3937,7 +3937,7 @@
         ],
         "answer": 1,
         "ko": "그 회사의 상업적 성공은 빠른 배송에 달려 있다.",
-        "explain": "명사 success를 꾸미는 형용사 자리이므로 commercial이 맞다. commerce는 명사, commercially는 부사, commercialize는 동사다."
+        "explain": "(B) 명사 success를 꾸미는 형용사 자리이므로 commercial이 맞다. (A) commerce는 명사, (C) commercially는 부사, (D) commercialize는 동사다. commercial success는 상품의 판매나 수익 사업에서 거둔 성공이다."
       },
       {
         "id": "m-p5-43-13",
@@ -3948,12 +3948,12 @@
         "choices": [
           "unconvincing",
           "inexpensive",
-          "unavailable",
-          "unnecessary"
+          "perishable",
+          "unanimous"
         ],
         "answer": 0,
         "ko": "위원회는 업체의 설명이 설득력이 없다고 보고 증빙 서류를 요구했다.",
-        "explain": "설명이 믿기 어렵다는 unconvincing이 맞다. inexpensive는 저렴한, unavailable은 이용할 수 없는, unnecessary는 불필요한이라는 뜻이라 증빙 요구와 이어지지 않는다."
+        "explain": "(A) 위원회는 업체의 설명이 충분히 설득력 있지 않다고 판단해 증빙을 요청했다. unconvincing은 상대를 납득시키지 못한다는 뜻이다. (B) inexpensive는 가격이 저렴하다는 뜻이다 / (C) perishable은 식품 등이 쉽게 상한다는 뜻이다 / (D) unanimous는 모두가 같은 의견이라는 뜻이다. an unconvincing explanation은 근거 등이 충분하지 않아 설득력이 떨어지는 설명이다."
       },
       {
         "id": "m-p5-43-14",
@@ -3969,7 +3969,7 @@
         ],
         "answer": 3,
         "ko": "새 프로세서는 이전 것보다 두 배나 빠르다.",
-        "explain": "twice as + 원급 + as 구문이므로 fast가 맞다. faster와 fastest는 as ... as 사이에 올 수 없고 more fast는 잘못된 비교급이다."
+        "explain": "배수를 비교하는 “twice as … as” 사이에는 원급이 들어가므로 (D) fast다. (A) faster는 자체가 비교급이라 여기서는 겹치고, (B) fastest는 여러 개 중 가장 빠른 경우에 쓴다. (C) fast의 비교급은 more fast가 아닌 faster다. twice as fast as는 ‘~보다 두 배 빠른’을 뜻한다."
       },
       {
         "id": "m-p5-43-15",
@@ -3985,7 +3985,7 @@
         ],
         "answer": 1,
         "ko": "사토 씨는 작업장의 도움 없이 혼자서 그 시제품을 만들었다.",
-        "explain": "주어와 같은 사람임을 강조하는 재귀대명사 herself가 맞다. her는 목적격·소유격, hers는 소유대명사, she는 주격이라 강조를 나타내지 못한다."
+        "explain": "(B) 주어와 같은 사람임을 강조하는 재귀대명사 herself가 맞다. (A) her는 목적격·소유격, (C) hers는 소유대명사, (D) she는 주격이라 강조를 나타내지 못한다. built the prototype herself는 다른 사람에게 맡기지 않고 직접 시제품을 만들었다는 뜻이다."
       },
       {
         "id": "m-p5-43-16",
@@ -4001,7 +4001,7 @@
         ],
         "answer": 2,
         "ko": "두 계획을 비교해 보면 더 저렴한 쪽에 지원이 빠져 있다는 것을 알 수 있다.",
-        "explain": "관사 A와 전치사 of 사이의 명사 자리이므로 comparison이 맞다. compare는 동사, comparable은 형용사, comparatively는 부사다."
+        "explain": "“of the two plans” 앞에서 두 요금제를 대조한 결과를 주어로 삼으므로 (C) comparison이 맞다. (A) compare는 비교하다라는 동사이며, (B) comparable은 비교할 수 있다는 형용사다. (D) comparatively는 상대적으로라는 부사여서 주어를 만들지 못한다. a comparison of는 ‘~을 서로 대조하는 것’이다."
       },
       {
         "id": "m-p5-43-17",
@@ -4017,7 +4017,7 @@
         ],
         "answer": 0,
         "ko": "브라우저는 방문 사이에 사용자의 설정을 유지하기 위해 쿠키를 저장한다.",
-        "explain": "설정을 계속 보관한다는 retain이 맞다. refuse는 거절하다, remove는 제거하다, repair는 수리하다라는 뜻이라 문맥과 반대이거나 무관하다."
+        "explain": "(A) 설정을 계속 보관한다는 retain이 맞다. (B) refuse는 거절하다, (C) remove는 제거하다, (D) repair는 수리하다라는 뜻이라 문맥과 반대이거나 무관하다. retain preferences는 사용자가 고른 설정을 이후에도 저장해 두다라는 뜻이다."
       },
       {
         "id": "m-p5-43-18",
@@ -4033,7 +4033,7 @@
         ],
         "answer": 3,
         "ko": "관리자는 전문 디자이너에게 그 발표 자료를 디자인하게 했다.",
-        "explain": "have + 목적어 + 과거분사로 '목적어가 ~되게 하다'를 나타내므로 designed가 맞다. design은 능동의 의미가 되어 발표 자료가 직접 디자인한다는 뜻이 되고 to design도 이 구조에 오지 않는다."
+        "explain": "“by a professional designer”가 실제로 디자인한 사람을 밝히므로 발표 자료가 작업을 받는 (D) designed가 맞다. (A) design 같은 원형은 사람이 작업을 하는 구조에 쓰며, (B) designing이면 발표 자료가 직접 디자인하는 셈이다. (C) have는 이 문형에서 to부정사를 쓰지 않는다. have something done은 어떤 일을 남에게 맡겨 처리하다라는 뜻이다."
       },
       {
         "id": "m-p5-43-19",
@@ -4049,7 +4049,7 @@
         ],
         "answer": 2,
         "ko": "그 워크숍은 그 도구를 한 번도 써 본 적 없는 신입 사원을 위한 것이다.",
-        "explain": "be intended for는 '~을 위한 것이다'라는 뜻이므로 for가 맞다. to는 동사원형과 함께 쓰이고 with와 of는 이 표현을 만들지 못한다."
+        "explain": "“new employees who have never used the tool”은 교육을 받을 대상이므로 (C) for다. (A) to는 뒤에 교육의 목적을 동사로 쓸 때 어울리고, (B) with는 동반 대상을 나타낸다. (D) of는 소속이나 관계를 나타내며 대상자 앞에 쓰지 않는다. be intended for는 특정 사람을 대상으로 마련됐다는 뜻이다."
       },
       {
         "id": "m-p5-43-20",
@@ -4065,7 +4065,7 @@
         ],
         "answer": 0,
         "ko": "두 플랫폼의 통합은 공급업체가 약속한 것보다 오래 걸렸다.",
-        "explain": "관사 The와 전치사 of 사이의 명사 자리이므로 integration이 맞다. integrate는 동사이고 integrated와 integrative는 형용사다."
+        "explain": "“The … of the two platforms”가 합치는 작업을 뜻하며 took의 주어라 (A) integration이다. (B) integrate는 합치는 행위를 나타내는 동사이고, (C) integrated는 합쳐진 상태를 말해 주로 명사를 꾸민다. (D) integrative는 통합 지향적인이라는 형용사다. integration은 별개 시스템을 함께 동작하게 연결하는 일이다."
       },
       {
         "id": "m-p5-43-21",
@@ -4081,7 +4081,7 @@
         ],
         "answer": 1,
         "ko": "문서가 매우 철저해서 신입 사원도 도움 없이 서비스를 배포할 수 있었다.",
-        "explain": "문서가 빈틈없이 자세하다는 thorough가 맞다. temporary는 일시적인, tedious는 지루한, tolerant는 관대한이라는 뜻이라 문맥과 맞지 않는다."
+        "explain": "(B) 문서가 빈틈없이 자세하다는 thorough가 맞다. (A) temporary는 일시적인, (C) tedious는 지루한, (D) tolerant는 관대한이라는 뜻이라 문맥과 맞지 않는다. thorough documentation은 빠진 절차 없이 세세히 작성한 설명 문서다."
       },
       {
         "id": "m-p5-43-22",
@@ -4097,7 +4097,7 @@
         ],
         "answer": 3,
         "ko": "그 태블릿은 최신 디자인 소프트웨어를 실행할 수 있다.",
-        "explain": "be capable of는 '~할 수 있다'라는 뜻이므로 형용사 capable이 맞다. capacity와 capability는 명사, capably는 부사다."
+        "explain": "(D) be capable of는 '~할 수 있다'라는 뜻이므로 형용사 capable이 맞다. (A) capacity와 (C) capability는 명사, (B) capably는 부사다. be capable of running은 기기가 프로그램을 실행할 수 있다는 뜻이다."
       },
       {
         "id": "m-p5-43-23",
@@ -4113,23 +4113,23 @@
         ],
         "answer": 0,
         "ko": "그 팀은 더 많은 테스트를 위해 마감 기한을 일주일 연장하기로 합의했다.",
-        "explain": "기한을 늘린다는 extend가 맞다. expand는 규모를 확장하다, expect는 예상하다라는 뜻이며 expense는 명사다."
+        "explain": "(A) 기한을 늘린다는 extend가 맞다. (B) expand는 규모를 확장하다, (D) expect는 예상하다라는 뜻이며 (C) expense는 명사다. extend the deadline는 작업을 끝내야 하는 기한을 늦추다라는 뜻이다."
       },
       {
         "id": "m-p5-43-24",
         "test": 43,
         "type": "verb",
         "difficulty": 1,
-        "q": "Each new employee ------- a security briefing on the first day.",
+        "q": "Under the standing policy, each new employee always ------- a security briefing on the first day.",
         "choices": [
           "receive",
           "receiving",
           "receives",
-          "received"
+          "have received"
         ],
         "answer": 2,
-        "ko": "각 신입 사원은 첫날 보안 교육을 받는다.",
-        "explain": "주어 Each new employee가 단수이므로 현재형 receives가 맞다. receive는 복수 주어에 쓰이고 receiving은 동사 자리에 단독으로 올 수 없으며 received는 과거다."
+        "ko": "상시 규정에 따라 모든 신입 직원은 첫날 보안 교육을 받는다.",
+        "explain": "(C) 상시 규정으로 직원마다 첫날에 받는 보안 교육을 말한다. each new employee가 단수이고 반복적으로 적용되는 절차이므로 현재형 receives를 쓴다. (A) receive에는 단수 주어와 호응하는 -s가 없다 / (B) receiving만으로는 서술어가 되지 않는다 / (D) have received의 have가 단수 주어와 호응하지 않는다. a security briefing은 지켜야 할 보안 규칙을 전달하는 교육이다."
       },
       {
         "id": "m-p5-43-25",
@@ -4145,7 +4145,7 @@
         ],
         "answer": 1,
         "ko": "모든 경비 청구는 출장에서 돌아온 뒤 10일 이내에 제출되어야 한다.",
-        "explain": "기간의 범위 안을 나타내는 within이 맞다. among은 여럿 사이에, beyond는 넘어서, toward는 방향을 나타내므로 기한의 의미를 만들지 못한다."
+        "explain": "(B) 기간의 범위 안을 나타내는 within이 맞다. (A) among은 여럿 사이에, (C) beyond는 넘어서, (D) toward는 방향을 나타내므로 기한의 의미를 만들지 못한다. within ten days of the trip은 출장 후 열흘을 넘기지 않는 기간을 뜻한다."
       },
       {
         "id": "m-p5-43-26",
@@ -4161,7 +4161,7 @@
         ],
         "answer": 3,
         "ko": "그 회사는 고객 만족도를 측정하기 위한 설문 조사를 실시할 것이다.",
-        "explain": "설문 조사를 실시한다는 conduct가 맞다. consume은 소비하다, contain은 포함하다, connect는 연결하다라는 뜻이다."
+        "explain": "(D) 설문 조사를 실시한다는 conduct가 맞다. (A) consume은 소비하다, (B) contain은 포함하다, (C) connect는 연결하다라는 뜻이다. conduct a survey는 의견을 모으기 위한 설문 조사를 실시하다라는 뜻이다."
       },
       {
         "id": "m-p5-43-27",
@@ -4170,14 +4170,14 @@
         "difficulty": 3,
         "q": "Should the server fail again, all data ------- to the backup site automatically.",
         "choices": [
-          "would be transferred",
+          "would have transferred",
           "has been transferred",
           "will be transferred",
           "was transferred"
         ],
         "answer": 2,
         "ko": "서버가 다시 고장 나면 모든 데이터는 자동으로 백업 사이트로 전송될 것이다.",
-        "explain": "Should로 시작하는 조건절은 미래의 일을 가정하므로 주절에 will + 동사원형이 온다. would be transferred는 가정법 과거, has been transferred와 was transferred는 시제가 맞지 않는다."
+        "explain": "서버가 다시 고장 나는 경우 데이터는 자동 전송될 것이므로 (C) will be transferred다. (A) would have transferred는 지나간 일을 가정한 능동형이고, (B) has been transferred는 이미 옮긴 현재완료다. (D) was transferred는 과거에 옮겼다는 뜻이다. backup site는 기본 서버의 자료를 대신 저장하거나 처리할 예비 시설이다."
       },
       {
         "id": "m-p5-43-28",
@@ -4193,7 +4193,7 @@
         ],
         "answer": 0,
         "ko": "그 팀은 서버의 응답 시간을 측정했다.",
-        "explain": "명사 time을 꾸미는 명사 자리이므로 response가 맞다. respond는 동사, responsive는 형용사, responsively는 부사다."
+        "explain": "(A) 명사 time을 꾸미는 명사 자리이므로 response가 맞다. (B) respond는 동사, (C) responsive는 형용사, (D) responsively는 부사다. response time은 서버가 요청을 받아 응답하기까지 걸리는 시간이다."
       },
       {
         "id": "m-p5-43-29",
@@ -4209,7 +4209,7 @@
         ],
         "answer": 3,
         "ko": "위원회의 조사 결과는 그 업데이트가 안전하다는 이전 주장과 모순되었다.",
-        "explain": "앞선 주장에 반대된다는 contradict가 맞다. contract는 계약하다, construct는 건설하다, contact는 연락하다라는 뜻이다."
+        "explain": "(D) 앞선 주장에 반대된다는 contradict가 맞다. (A) contract는 계약하다, (B) construct는 건설하다, (C) contact는 연락하다라는 뜻이다. contradict a claim은 다른 근거가 나와 그 주장과 모순되다라는 뜻이다."
       },
       {
         "id": "m-p5-43-30",
@@ -4225,7 +4225,7 @@
         ],
         "answer": 1,
         "ko": "법무팀이 개인정보 고지서를 승인할 때까지 그 기능은 활성화되지 않는다.",
-        "explain": "not ... until 구문으로 '~할 때까지 …하지 않다'를 나타내므로 until이 맞다. despite와 during은 전치사이고 whereas는 대조를 나타낸다."
+        "explain": "(B) not... until 구문으로 '~할 때까지 …하지 않다'를 나타내므로 until이 맞다. (A) despite와 (C) during은 전치사이고 (D) whereas는 대조를 나타낸다. not … until은 정한 조건이 충족되기 전까지는 어떤 일도 일어나지 않는다는 뜻이다."
       }
     ],
     "6": [
@@ -4247,13 +4247,13 @@
           "제목: 시험용 캐비닛의 단말기"
         ],
         "paragraphs": [
-          "The test cabinet on the fourth floor holds thirty-one handsets, but only nineteen of them appear in the tracking sheet. Before the next release cycle, please {1} every device in the cabinet against the sheet and report the differences. Two people working together can finish the count in about an hour.",
-          "Some of the missing handsets went back to suppliers after the January repair round, and a few {2} by colleagues who test from home. Neither group is recorded in the sheet. Both groups should appear separately, so that we can tell what has been returned and what is still in use.",
+          "The tracking sheet lists only nineteen of the thirty-one test handsets. Some of the unlisted devices are in the fourth-floor cabinet. Before the next release cycle, please {1} every handset with its entry in the tracking sheet, add any missing entries, and report the differences. Two people working together can finish the check in about an hour.",
+          "Some of the unlisted handsets went back to suppliers after the January repair round, and a few {2} by colleagues who test from home. Neither group is recorded in the sheet. Both groups should appear separately, so that we can tell what has been returned and what is still in use.",
           "Accuracy matters more than speed here. {3}, do not remove a device from the cabinet until its entry is complete. {4}"
         ],
         "paragraphsKo": [
-          "4층 시험용 캐비닛에는 단말기가 서른한 대 있지만 추적표에는 열아홉 대만 나와 있습니다. 다음 출시 주기 전에 캐비닛의 모든 기기를 표와 {1} 차이를 보고해 주십시오. 두 사람이 함께 하면 이 확인 작업은 한 시간 정도면 끝납니다.",
-          "사라진 단말기 중 일부는 1월 수리 작업 후 공급업체로 돌아갔고, 몇 대는 재택에서 시험하는 동료들이 {2}. 어느 쪽도 표에는 기록되어 있지 않습니다. 두 집단은 표에 따로 나와야 합니다. 무엇이 반납되었고 무엇이 아직 사용 중인지 알 수 있어야 하기 때문입니다.",
+          "시험용 단말기는 총 서른한 대지만 추적표에는 열아홉 대만 올라 있습니다. 등록되지 않은 일부 단말기는 4층 캐비닛에 있습니다. 다음 출시 주기 전에 각 단말기를 추적표의 항목과 {1}, 빠진 항목을 추가하고 차이를 보고해 주십시오. 두 사람이 함께 하면 한 시간쯤 걸립니다.",
+          "추적표에 없는 단말기 중 일부는 1월 수리 작업 후 공급업체로 돌아갔고, 몇 대는 재택에서 시험하는 동료들이 {2}. 어느 쪽도 표에는 기록되어 있지 않습니다. 두 집단은 표에 따로 나와야 합니다. 무엇이 반납되었고 무엇이 아직 사용 중인지 알 수 있어야 하기 때문입니다.",
           "여기서는 속도보다 정확성이 중요합니다. {3} 항목이 완료되기 전에는 캐비닛에서 기기를 꺼내지 마십시오. {4}"
         ],
         "questions": [
@@ -4273,27 +4273,27 @@
                 "장착하다"
               ]
             },
-            "explain": "캐비닛의 기기를 추적표와 하나씩 맞춰 본다는 뜻이므로 match가 맞다. mark·move·mount는 기기와 표를 비교한다는 의미를 만들지 못한다.",
+            "explain": "누락 목록을 메우기 위해 “every handset with its entry in the tracking sheet”처럼 각 기기를 기록과 대조하므로 (C) match다. (A) mark는 기기에 표시를 하는 일이고, (B) move는 장비를 옮기는 동사다. (D) mount는 장비를 설치대에 고정한다는 뜻이다. match X with Y는 맞는 항목끼리 짝을 찾아 대응시키다라는 뜻이다.",
             "blank": 1,
             "answer": 2
           },
           {
             "type": "tense",
             "choices": [
-              "were borrowed",
+              "were borrowing",
               "will be borrowed",
               "have been borrowed",
-              "had been borrowed"
+              "has been borrowed"
             ],
             "ko": {
               "choices": [
-                "대여되었다",
+                "빌리고 있었다",
                 "대여될 것이다",
                 "대여되어 있다",
-                "대여되어 있었었다"
+                "빌려 간 상태다"
               ]
             },
-            "explain": "빌려 간 기기가 지금도 돌아오지 않아 표에 기록되지 않은 상태이므로 현재완료 수동 have been borrowed가 맞다. were borrowed는 현재 상태와의 연결이 약하고, will be borrowed는 이미 벌어진 대여와 맞지 않는다.",
+            "explain": "“by colleagues who test from home”은 빌린 사람을 밝히며, 단말기는 이미 빌려 갔고 지금도 밖에 있어 (C) have been borrowed다. (A) were borrowing을 쓰면 단말기들이 빌리는 주체가 된다. (B) will be borrowed는 미래 일이고, (D) has는 복수인 a few와 맞지 않는다. a few는 앞에 나온 장비 중 몇 개를 뜻한다.",
             "blank": 2,
             "answer": 2
           },
@@ -4302,18 +4302,18 @@
             "choices": [
               "Therefore",
               "Meanwhile",
-              "For example",
+              "Regardless of",
               "However"
             ],
             "ko": {
               "choices": [
                 "따라서",
                 "한편",
-                "예를 들어",
+                "~와 관계없이",
                 "그러나"
               ]
             },
-            "explain": "정확성이 중요하다는 앞 문장에서 기기를 함부로 꺼내지 말라는 지시가 따라 나오므로 Therefore가 맞다. Meanwhile과 However는 대조·동시성을 만들고, For example은 앞 문장의 예시를 요구해 맞지 않는다.",
+            "explain": "(A) 정확성이 속도보다 중요하다는 원칙에서 추적표의 기록을 완료하기 전에는 단말기를 캐비닛에서 꺼내지 말라는 지시가 이어진다. 결과를 이끄는 therefore가 맞다. (B) meanwhile은 동시에 벌어지는 일을 연결한다 / (C) regardless of 뒤에는 명사구가 와야 하며 여기서는 쉼표로 독립 문장과 잇지 못한다 / (D) however는 앞 문장과 대조를 나타낸다. 핵심 표현은 ‘Therefore 따라서’.",
             "blank": 3,
             "answer": 0
           },
@@ -4333,7 +4333,7 @@
                 "이 표는 다음 두 분기의 구매를 계획하는 데 쓰이므로, 불완전한 목록은 회사에 손실을 준다."
               ]
             },
-            "explain": "정확성이 중요하다는 당부와 항목을 완성하라는 지시 뒤에는 그 이유를 밝히는 문장이 와야 하므로 마지막 문장이 맞다. 설치 시점·공급업체 응답·열쇠 보관은 목록을 정확히 채워야 하는 이유를 설명하지 못한다.",
+            "explain": "“do not remove a device from the cabinet until its entry is complete”라는 엄격한 지침 뒤에는 정확한 표가 앞으로의 구매 비용에 영향을 준다는 (D)가 알맞다. (A) 수납장을 설치한 시점, (B) 수리 요청의 회신 속도, (C) 열쇠 보관 위치는 기록을 정확하게 유지할 이유가 되지 않는다. incomplete list는 항목을 빠뜨린 불완전한 목록이다.",
             "blank": 4,
             "answer": 3
           }
@@ -4377,7 +4377,7 @@
                 "설치하다"
               ]
             },
-            "explain": "요청에 제목·날짜·타임코드를 넣어야 한다는 뜻이므로 include가 맞다. improve·invite·install은 요청서에 항목을 담는다는 의미를 만들지 못한다.",
+            "explain": "“the program title, the broadcast date, and the exact timecode”는 요청서에 꼭 넣을 항목이므로 (A) include가 맞다. (B) improve는 그 정보의 품질을 높인다는 말이고, (C) invite는 참여를 부탁한다는 뜻이다. (D) install은 장치나 프로그램을 설치할 때 쓴다. timecode는 영상의 특정 부분을 찾는 시각 값이다.",
             "blank": 1,
             "answer": 0
           },
@@ -4397,7 +4397,7 @@
                 "복사될 것이다"
               ]
             },
-            "explain": "4월에 시스템을 옮긴 뒤 지금까지 변환 작업이 이어지고 있고 일부는 아직 처리 중이라는 현재 상황으로 이어지므로 현재완료 수동 have been copied가 맞다. were copied는 현재 진행 중인 작업과 연결되지 않고, had been copied는 과거 기준점이 없어 맞지 않는다.",
+            "explain": "“since then”부터 지금까지 오래된 테이프가 디지털로 변환돼 (B) have been copied가 맞다. (A) were copied는 끝난 과거의 사건에 초점을 두고, (C) had been copied는 과거의 기준점보다 앞을 말한다. (D) will be copied는 이미 이용 가능한 자료가 있다는 다음 문장과 맞지 않는다. copy into는 자료를 새 형식으로 옮기다라는 뜻이다.",
             "blank": 2,
             "answer": 1
           },
@@ -4417,7 +4417,7 @@
                 "압축은 길이를 바꾸지 않고 파일 크기를 줄인다."
               ]
             },
-            "explain": "아직 편집 중인 프로그램은 영상이 없다는 조건 뒤에는 그 요청이 어떻게 처리되는지를 밝히는 문장이 와야 한다. 테이프 대여·요청 부서·압축 원리는 그 조건에 대한 답이 되지 못한다.",
+            "explain": "“If a program is still being edited, its footage is not yet in the archive”에 이어 그 영상의 요청을 보류하다가 최종 편집본 승인 뒤 처리한다는 (B)가 자연스럽다. (A)는 직접 대여 여부로 초점이 바뀌고, (C) 요청자의 소속을 알아도 대기 여부를 알 수 없다. (D) 압축 안내는 출고할 파일에 관한 설명이다. queue는 순서대로 처리할 대기열에 넣다라는 뜻이다.",
             "blank": 3,
             "answer": 1
           },
@@ -4437,7 +4437,7 @@
                 "비롯되다"
               ]
             },
-            "explain": "copy를 꾸미는 형용사가 필요하므로 original이 맞다. origin은 명사, originally는 부사, originate는 동사라 copy 앞에서 이 표현을 이루지 못한다.",
+            "explain": "“Files are compressed before delivery”지만 원본은 남겨 둔다는 뜻으로 copy를 꾸미는 (C) original이 맞다. (A) origin은 출처를 가리키는 명사고, (B) originally는 ‘원래’라는 부사다. (D) originate는 어떤 곳에서 유래하다라는 동사다. the original copy는 압축하거나 변환하기 전의 원본이다.",
             "blank": 4,
             "answer": 2
           }
@@ -4487,7 +4487,7 @@
                 "의존한다"
               ]
             },
-            "explain": "색 차이가 판지의 잉크 흡수 방식 때문에 생긴다는 뜻이므로 results from이 맞다. remains·reacts·relies는 from과 결합해 원인을 나타내지 못한다.",
+            "explain": "“from the way ink is absorbed by the uncoated board”가 색 차이의 원인이라 (B) results가 맞다. (A) remains는 상태가 그대로 남는다는 뜻이며, (C) reacts는 반응할 대상을 보통 to로 잇는다. (D) relies는 의존하는 대상 앞에 on을 쓴다. result from은 어떤 원인에서 비롯되다라는 뜻이다.",
             "blank": 1,
             "answer": 1
           },
@@ -4507,7 +4507,7 @@
                 "저희 인쇄기는 한 시간에 최대 12,000장을 인쇄할 수 있습니다."
               ]
             },
-            "explain": "색 차이의 원인을 판지로 설명한 뒤, 다음 문단에서 코팅지로 시험 인쇄를 제안하므로 코팅지의 효과를 언급하는 문장이 자연스럽다. 기존 판지 사용·견본집 연식·인쇄 속도는 다음 문단의 제안으로 이어지지 않는다.",
+            "explain": "“paper never reflects light in the same way”에 이어 코팅지를 쓰면 승인한 표본 색에 가까워진다는 (A)가 나오면 다음 단락의 7월 교정쇄와 연결된다. (B) 다른 상자에 쓴 재질이나 (C) 표본 책의 제작 시점은 색을 더 잘 유지하는 방법이 아니다. (D) 시간당 인쇄량과 색 차이는 별개다. swatch는 색상이나 재질을 비교할 작은 표본이다.",
             "blank": 2,
             "answer": 0
           },
@@ -4527,7 +4527,7 @@
                 "인쇄되었다"
               ]
             },
-            "explain": "7월이라는 끝난 시점이 있고 그때 주황색이 잘 유지되었다는 과거 결과가 이어지므로 과거형 수동 was printed가 맞다. has been printed는 현재와의 연결이 필요하고, had been printed는 그보다 앞선 과거 기준점이 없어 맞지 않는다.",
+            "explain": "“The earlier proof, from July”라는 과거의 교정쇄가 코팅지에 인쇄됐으므로 (D) was printed다. (A) has been printed는 끝난 7월의 사건을 나타내기에 적절하지 않다. (B) had been printed에는 앞뒤를 비교할 과거 기준이 필요하고, (C) is printed는 지금 인쇄한다는 뜻이다. coated stock은 표면 처리된 인쇄용지다.",
             "blank": 3,
             "answer": 3
           },
@@ -4547,7 +4547,7 @@
                 "그렇지 않으면"
               ]
             },
-            "explain": "금요일까지 선호를 알려 달라는 요청에 대한 대안을 제시하는 흐름이므로 Otherwise가 맞다. Similarly와 In fact는 앞 내용을 잇는 첨가·강조이고, For example은 예시를 요구해 맞지 않는다.",
+            "explain": "“Please tell us by Friday which surface you prefer”에 응답이 없으면 원래 판지를 쓴다고 해 (D)다. (A) Similarly는 비슷한 조치를 소개하고, (B) In fact는 앞의 말을 강조하거나 바로잡는다. (C) For example은 원하는 표면의 예를 들어야 이어진다. first run은 최초에 만들기로 한 생산 물량이다.",
             "blank": 4,
             "answer": 3
           }
@@ -4597,7 +4597,7 @@
                 "임명하다"
               ]
             },
-            "explain": "계정에 변경 사항을 반영해 달라는 요청이므로 apply가 맞다. appeal·appear·appoint는 계정 설정을 바꾼다는 의미를 만들지 못한다.",
+            "explain": "“the change to our account”를 결제일 전에 반영해야 새 동료가 쓸 수 있어 (C) apply가 맞다. (A) appeal은 결정을 다시 검토해 달라고 할 때, (B) appear는 무엇이 나타날 때 쓴다. (D) appoint는 역할을 맡길 사람을 지명하는 말이다. apply a change는 설정이나 계정 등에 변경 사항을 반영하다라는 뜻이다.",
             "blank": 1,
             "answer": 2
           },
@@ -4617,7 +4617,7 @@
                 "배정될 것이다"
               ]
             },
-            "explain": "팀장이 명단을 보낸 뒤인 지난주에 배정이 끝났다는 과거 사실이므로 were assigned가 맞다. have been assigned는 현재와의 연결이 필요하고, will be assigned는 이미 끝난 배정과 맞지 않는다.",
+            "explain": "“last week, after its lead sent a list of names”에 남은 좌석의 대상으로 지원팀을 정했으므로 (A) were assigned다. (B) have been assigned는 끝난 지난주라는 시점과 맞지 않는다. (C) had been assigned는 명단을 받은 다음의 배정을 나타내기엔 어색하다. (D) will be assigned는 미래다. assign은 특정 사람에게 이용 권한을 배정하다라는 뜻이다.",
             "blank": 2,
             "answer": 0
           },
@@ -4637,7 +4637,7 @@
                 "사용 보고서는 관리자가 매달 볼 수 있다."
               ]
             },
-            "explain": "좌석 배정을 마친 뒤 청구서 주소 변경을 추가로 요청하는 흐름이므로, 그 앞에는 좌석 수를 확인해 달라는 요청이 오는 것이 자연스럽다. 도구 실행 방식·근무지·보고서 제공은 청구서 요청으로 이어지지 않는다.",
+            "explain": "지원팀에 배정할 이름을 받은 “a list of names” 뒤에는 이번에 늘린 좌석 수를 문서로 확인해 달라는 (B)가 자연스럽다. (A) 브라우저로 쓰는지, (C) 분석가가 어느 사무실에 있는지, (D) 월간 이용 보고서를 누가 보는지는 계정 변경 기록에 필요한 확인이 아니다. in writing은 구두가 아닌 문서로라는 뜻이다.",
             "blank": 3,
             "answer": 1
           },
@@ -4657,7 +4657,7 @@
                 "승인된"
               ]
             },
-            "explain": "변경이 승인된 상태를 가리키는 형용사 역할의 과거분사가 필요하므로 approved가 맞다. approving은 능동 진행, approval은 명사, approve는 동사원형이라 is 뒤에서 상태를 나타내지 못한다.",
+            "explain": "“Once the change is …” 뒤에 재무팀에 알리기 전 변경이 승인된 상태를 말해 (D) approved다. (A) approving은 주어가 승인 주체일 때 쓰고, (B) approval은 승인이라는 명사다. (C) approve는 be 뒤에 바로 쓰이지 않는 동사원형이다. purchase order는 구매 조건과 수량을 적어 공급사에 보내는 발주서다.",
             "blank": 4,
             "answer": 3
           }
@@ -4741,7 +4741,7 @@
                 "편집 중에 알파 채널이 제거되었다는 뜻이다."
               ]
             },
-            "explain": "파일에는 알파 채널이 있고 다른 재생기에서는 정상이며, 고객의 웹 재생기가 투명 영상을 고정 배경으로 바꾼다고 설명했다.",
+            "explain": "“The alpha channel is there, and the file opens correctly in two other players”라 파일의 투명 배경을 고객 재생기가 바꿔 표시하는 (A)다. (B) 배경색 자체를 잘못 내보내지 않았고, (C) 로고 디자인을 새로 설치할 문제도 아니다. (D) 투명도를 담은 정보는 남아 있다. alpha channel은 이미지의 투명도를 저장하는 부분이다.",
             "choiceOrder": [
               3,
               1,
@@ -4768,7 +4768,7 @@
                 "고객의 웹 재생기를 교체한다."
               ]
             },
-            "explain": "마지막 메시지에서 사이트 배경색을 파일에 넣은 버전을 보내겠다고 했다. 재생기 교체는 고객이 하지 않겠다고 한 일이다.",
+            "explain": "“a version with the site's background color built in”을 제공하겠다고 하므로 (B)다. (A) 금요일 출시는 유지하고, (C) 원본을 덮어쓰는 대신 별도의 색 버전을 만든다. (D) 고객이 출시 전 재생기를 교체하기 어렵다. built in은 해당 기능이나 색이 파일 자체에 들어 있다는 뜻이다.",
             "choiceOrder": [
               1,
               0,
@@ -4834,7 +4834,7 @@
                 "2년 약정에 대한 8퍼센트"
               ]
             },
-            "explain": "둘째 문단에서 계약상 할인은 2년 약정에 8퍼센트라고 했다. 조기 결제 할인은 언급되지 않았다.",
+            "explain": "계약 할인은 “8 percent for a term of two years”라고 밝혀 (D)다. (A) 30일은 납부 기한이며 조기 결제 할인은 없다. (B) 좌석 여섯 개는 5월에 추가된 수량이고, (C) 신규 고객에게 5%를 준다고 설명하지 않는다. term은 약정을 유지하는 기간이다.",
             "choiceOrder": [
               3,
               1,
@@ -4844,7 +4844,7 @@
           },
           {
             "type": "synonym",
-            "q": "In the e-mail, the word \"prorated\" in paragraph 1, line 2, is closest in meaning to",
+            "q": "In paragraph 1 of the e-mail, the word \"prorated\" is closest in meaning to",
             "choices": [
               "adjusted for the period used",
               "divided among the staff",
@@ -4853,7 +4853,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "이메일에서 첫째 문단 둘째 줄의 “prorated”와 의미가 가장 가까운 것은 무엇인가?",
+              "q": "이메일 첫째 문단의 ‘prorated’와 의미가 가장 가까운 것은 무엇인가?",
               "choices": [
                 "사용 기간에 맞게 조정된",
                 "직원들에게 나누어진",
@@ -4865,7 +4865,7 @@
               "passage": 0,
               "paragraph": 0
             },
-            "explain": "5월 12일에 활성화된 좌석을 연간 전체가 아니라 남은 기간에 맞춰 계산했다는 문맥이므로 ‘기간에 비례해 조정된’이라는 뜻이다.",
+            "explain": "좌석을 5월 12일 활성화해 “for the remainder of the year rather than billed as a full annual seat”라고 하므로 남은 기간에 비례해 조정한 (A)다. (B) 직원별로 분담하지 않고, (C) 새해 요금을 올리는 말이 아니다. (D) 돈을 환불하는 대신 일부 기간을 청구한다. prorate는 전체 금액을 적용 기간의 비율로 계산하다라는 뜻이다.",
             "choiceOrder": [
               1,
               0,
@@ -4925,7 +4925,7 @@
                 "금요일 종일"
               ]
             },
-            "explain": "첫 문장에서 토요일 오전 2시부터 5시까지 인증 서버 교체로 VPN을 사용할 수 없다고 했다.",
+            "explain": "인증 서버를 바꾸는 “from 2:00 A.M. to 5:00 A.M. on Saturday” 동안 접속할 수 없어 (B)다. (A) 금요일 오후 6시는 야간 근무자 임시 연결의 문의 마감이다. (C) 새벽 5시에는 이미 마칠 예정이고, (D) 금요일 하루가 중단되는 것은 아니다. maintenance window는 계획된 시스템 점검 시간이다.",
             "choiceOrder": [
               1,
               0,
@@ -4952,7 +4952,7 @@
                 "인증 서버"
               ]
             },
-            "explain": "둘째 문단에서 리버몬트 사무실 내부의 인터넷은 영향을 받지 않는다고 했다. 공유 드라이브와 프로젝트 데이터베이스는 사용할 수 없다.",
+            "explain": "“Internet access inside the Rivermont office will not be affected”여서 사무실 인터넷은 계속 이용할 수 있는 (B)다. (A) 프로젝트 데이터베이스와 (C) 공유 드라이브는 원격으로 접근하지 못한다. (D) 인증 서버는 교체하는 대상이다. local file은 여기서 네트워크 없이도 해당 기기에서 열 수 있는 파일이다.",
             "choiceOrder": [
               1,
               0,
@@ -5012,7 +5012,7 @@
                 "여러 스튜디오를 한 번에 보정한다."
               ]
             },
-            "explain": "첫 문단에서 소프트웨어가 어떤 설정을 바꿨는지 숨기지 않고 설명해 주었다고 했다.",
+            "explain": "“the software explained which settings it had changed”라고 해 변경한 색 보정 값을 알려 준 점을 좋게 봐 (B)다. (A) 컴퓨터 없이 쓰는 기능을 평가하지 않고, (C) 교정 프린터는 시험에 사용한 장비다. (D) 여러 스튜디오를 동시에 보정한다고 하지 않는다. calibration은 인쇄 등 기준에 맞게 장비의 색을 조정하는 일이다.",
             "choiceOrder": [
               1,
               0,
@@ -5039,7 +5039,7 @@
                 "보정에 월 구독이 필요하다."
               ]
             },
-            "explain": "둘째 문단에서 월 요금을 내지 않으면 보정이 멈추는 구독 방식을 비판했다.",
+            "explain": "“Calibration stops working if the monthly payment lapses”라 장치를 소유해도 구독을 계속 내야 한다는 (D)다. (A) 하드웨어 제작 품질은 좋다고 했고, (B) 코팅지 설정은 인쇄 표본과 가깝다. (C) 후기에서는 모니터 두 대에서 써 봤다. lapse는 납부나 계약이 끊겨 효력을 잃다라는 뜻이다.",
             "choiceOrder": [
               0,
               1,
@@ -5109,7 +5109,7 @@
                 "조종사와의 계약을 취소하려고"
               ]
             },
-            "explain": "공장 영상 라이선스를 12월 31일까지 추가 요금 없이 연장해 주겠다는 내용이다.",
+            "explain": "“We can extend it to 31 December at no additional fee”라고 해 출처 표기를 유지하면 라이선스를 연장하는 (A)다. (B) 영상을 더 보내 달라는 것이 아니고, (C) 원래 클립의 연장 비용은 없다. (D) 조종사와 맺은 항공 영상 계약은 따로 적용된다. extend a license는 사용 허가 기간을 늘리다라는 뜻이다.",
             "choiceOrder": [
               2,
               1,
@@ -5119,24 +5119,24 @@
           },
           {
             "type": "detail",
-            "q": "What is NOT covered by the extension?",
+            "q": "Which footage is explicitly excluded from the extension?",
             "choices": [
               "The twelve clips in the original request",
-              "The closing title credit",
-              "The documentary's current broadcast",
+              "Clips from the original factory interview",
+              "Factory exterior footage listed in the first request",
               "The aerial shots added in June"
             ],
             "answer": 3,
             "ko": {
-              "q": "연장에 포함되지 않는 것은 무엇인가?",
+              "q": "연장 대상에서 명시적으로 제외된 영상은 무엇인가?",
               "choices": [
                 "원래 요청에 있던 영상 12개",
-                "마지막 자막의 출처 표시",
-                "다큐멘터리의 현재 방송",
+                "최초 요청에 포함된 공장 인터뷰 영상",
+                "최초 요청 목록에 적힌 공장 외부 영상",
                 "6월에 추가된 항공 촬영분"
               ]
             },
-            "explain": "둘째 문단에서 6월에 추가된 항공 촬영분은 별도 계약이라 연장에 포함되지 않는다고 했다.",
+            "explain": "제외 조건이 “held under a separate agreement with the pilot”인 6월 항공 영상이므로 (D)다. (A) 최초 요청의 12개는 모두 포함하며, (B) 첫 인터뷰는 제외 대상으로 명시되지 않는다. (C) 처음 목록의 공장 외관 영상 역시 원래 허가 범위다. aerial shot은 공중에서 내려다보며 촬영한 영상이다.",
             "choiceOrder": [
               3,
               1,
@@ -5163,7 +5163,7 @@
                 "원래 영상 12개를 반납해야 한다."
               ]
             },
-            "explain": "첫 문단에서 마지막 자막에 ‘실버데일 미디어 아카이브’ 출처 표시가 남아 있는 조건으로 무료 연장이 가능하다고 했다."
+            "explain": "허가는 “provided the credit … remains in the closing titles”라는 조건으로 비용 없이 연장할 수 있어 (A)다. (B) 12월 31일은 새 허가 종료일이고, (C) 조종사는 별도 항공 영상의 권리와 관련된다. (D) 클립 12개를 반납하라고 하지 않는다. closing titles는 영상 끝에 띄우는 제작·출처 표기다."
           }
         ]
       },
@@ -5192,7 +5192,7 @@
               "아이오닉스 리서치 패널 — 제품 조사 참가자 모집"
             ],
             "body": [
-              "사용성 조사에 맞는 사람을 찾는 일은 조사 자체보다 오래 걸릴 수 있습니다. 아이오닉스 리서치 패널은 직함과 기기, 사용 빈도 등 고객이 정한 기준에 맞춰 참가자를 모집합니다. 참가자마다 연락해 일정을 확인하고, 세션 48시간 전까지 취소하는 사람은 다른 사람으로 교체합니다. 조사마다 예비 명단을 유지하므로 세션 일정을 다시 잡는 일은 드뭅니다.",
+              "사용성 조사에 맞는 사람을 찾는 일은 조사 자체보다 오래 걸릴 수 있습니다. 아이오닉스 리서치 패널은 직함과 기기, 사용 빈도 등 고객이 정한 기준에 맞춰 참가자를 모집합니다. 참가자마다 연락해 일정을 확인하고, 세션을 48시간 이내로 앞두고 취소하는 사람은 다른 사람으로 교체합니다. 조사마다 예비 명단을 유지하므로 세션 일정을 다시 잡는 일은 드뭅니다.",
               "모든 참가자는 짧은 전화 면접과 연습 과제를 통해 검증됩니다. 세션은 고객 사무실, 저희 스튜디오, 온라인 중 어디서나 진행할 수 있으며, 사례금 지급과 세금 서류 처리는 저희가 맡습니다. 고객은 첫 세션 이틀 전에 참가자별 짧은 프로필을 받습니다. 프로필에는 관련 경험만 담기고 연락처는 포함되지 않습니다. 의뢰서는 서면 문서나 짧은 통화로 주셔도 됩니다. 대부분의 패널은 의뢰서를 받은 뒤 영업일 기준 5일 안에 준비됩니다. 대체 참가자는 보통 영업일 기준 하루 안에 구합니다."
             ]
           }
@@ -5217,7 +5217,7 @@
                 "다른 참가자를 찾는다."
               ]
             },
-            "explain": "첫 문단에서 세션 48시간 전까지 취소하는 사람은 다른 사람으로 교체한다고 했다."
+            "explain": "“replace anyone who cancels within 48 hours of the session”이라 예비 명단의 다른 사람을 구하는 (D)다. (A) 이 제도는 일정 연기를 줄이려는 것이고, (B) 취소한 사람에게 벌금을 물린다는 말이 없다. (C) 고객에게 찾으라고 하는 대신 업체가 찾는다. reserve list는 결원이 생겼을 때 연락할 후보 명단이다."
           },
           {
             "type": "detail",
@@ -5238,7 +5238,7 @@
                 "스튜디오에서 필기시험을 통해"
               ]
             },
-            "explain": "둘째 문단에서 모든 참가자가 짧은 전화 면접과 연습 과제를 통해 검증된다고 했다.",
+            "explain": "참가자는 “through a short phone interview and a practice task”로 적절한지 검토해 (A)다. (B) SNS 계정을 조사하지 않으며, (C) 직함은 모집 기준일 수 있어도 자격증을 요구하진 않는다. (D) 스튜디오는 세션 가능한 장소이지 필기시험을 보는 곳이 아니다. practice task는 실제 조사에 앞서 연습으로 해 보는 과제다.",
             "choiceOrder": [
               1,
               0,
@@ -5248,7 +5248,7 @@
           },
           {
             "type": "synonym",
-            "q": "In the advertisement, the word \"vetted\" in paragraph 2, line 1, is closest in meaning to",
+            "q": "In paragraph 2 of the advertisement, the word \"vetted\" is closest in meaning to",
             "choices": [
               "paid",
               "evaluated",
@@ -5257,7 +5257,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "광고에서 둘째 문단 첫째 줄의 “vetted”와 의미가 가장 가까운 것은 무엇인가?",
+              "q": "광고 둘째 문단의 ‘vetted’와 의미가 가장 가까운 것은 무엇인가?",
               "choices": [
                 "지급된",
                 "평가된",
@@ -5269,7 +5269,7 @@
               "passage": 0,
               "paragraph": 1
             },
-            "explain": "전화 면접과 연습 과제를 거쳐 참가자를 검증한다는 문맥이므로 vetted는 ‘평가된, 심사된’이라는 뜻이다."
+            "explain": "“through a short phone interview and a practice task”로 인원이 연구 기준에 맞는지 확인하므로 (B)다. (A) 참가비 지급은 별도 업무이고, (C) 확정된 참가 시간을 정하는 말이 아니다. (D) 기술을 가르치는 일이 아닌 선택 전 검토다. vet는 사람이나 대상을 적합한지 사전에 검증하다라는 뜻이다."
           }
         ]
       },
@@ -5287,7 +5287,7 @@
             ],
             "body": [
               "Gridline Design recently rebuilt the icon set for a banking app used mostly by people over sixty. The old icons relied on metaphors: a piggy bank for savings, a paper plane for transfers. In interviews, many users could not say what the paper plane meant until they tapped it.",
-              "The new set pairs each icon with a short label and uses more literal shapes, such as two arrows for a transfer and a calendar for a scheduled payment. In a follow-up test, users completed the same six tasks with fewer errors and asked for help less often.",
+              "The new set adds short labels to icons that users previously found confusing and uses more literal shapes, such as two arrows for a transfer and a calendar for a scheduled payment. In a follow-up test, users completed the same six tasks with fewer errors and asked for help less often.",
               "Not every icon needed a label. The home and back symbols were recognized immediately and stayed unchanged. Gridline's lead designer said the project cost less than a full rebrand because the colors and typeface remained the same. The bank plans to apply the same approach to its business app next year. The bank has not yet decided whether to change the labels in its business app."
             ]
           }
@@ -5300,7 +5300,7 @@
             ],
             "body": [
               "그리드라인 디자인은 최근 60세 이상이 주로 사용하는 은행 앱의 아이콘 세트를 새로 만들었습니다. 예전 아이콘은 저금통은 저축, 종이비행기는 이체처럼 은유에 의존했습니다. 인터뷰에서 많은 사용자는 종이비행기를 눌러 보기 전까지 그 의미를 말하지 못했습니다.",
-              "새 세트는 각 아이콘에 짧은 이름표를 붙이고, 이체에는 화살표 두 개, 예약 결제에는 달력처럼 더 직관적인 모양을 씁니다. 후속 시험에서 사용자들은 같은 여섯 가지 과제를 더 적은 오류로 완료했고 도움을 요청하는 일도 줄었습니다.",
+              "새 세트는 사용자가 헷갈렸던 아이콘에 짧은 이름표를 붙이고, 이체에는 화살표 두 개, 예약 결제에는 달력처럼 더 직관적인 모양을 씁니다. 후속 시험에서 사용자들은 같은 여섯 가지 과제를 더 적은 오류로 완료했고 도움을 요청하는 일도 줄었습니다.",
               "모든 아이콘에 이름표가 필요했던 것은 아닙니다. 홈과 뒤로 가기 기호는 즉시 알아보았기 때문에 그대로 두었습니다. 그리드라인의 수석 디자이너는 색과 서체를 그대로 유지했기 때문에 프로젝트 비용이 전체 브랜드 개편보다 적었다고 말했습니다. 은행은 내년에 기업용 앱에도 같은 방식을 적용할 계획입니다. 은행은 기업용 앱의 이름표도 바꿀지 아직 결정하지 않았습니다."
             ]
           }
@@ -5325,7 +5325,7 @@
                 "화면마다 위치가 바뀌었다."
               ]
             },
-            "explain": "첫 문단에서 많은 사용자가 종이비행기를 눌러 보기 전까지 그 의미를 말하지 못했다고 했다.",
+            "explain": "종이비행기가 무엇을 뜻하는지 “many users could not say … until they tapped it”이어서 (C)다. (A) 크기 때문에 보이지 않은 것이 아니고, (B) 색상 수를 줄인 것도 아니다. (D) 화면마다 바뀌는 위치가 아니라 상징이 전달하는 의미가 문제다. metaphor는 기능을 직접 말하는 대신 다른 사물에 빗대는 비유다.",
             "choiceOrder": [
               2,
               1,
@@ -5352,7 +5352,7 @@
                 "설정과 프로필 아이콘"
               ]
             },
-            "explain": "셋째 문단에서 홈과 뒤로 가기 기호는 즉시 알아보아 그대로 두었다고 했다."
+            "explain": "“The home and back symbols were recognized immediately and stayed unchanged”라고 하므로 (C)다. (A) 특히 기존 송금 아이콘은 이해하기 어려워 바꿨다. (B) 달력은 예약 결제를 표시하는 새 예이고, (D) 설정과 프로필을 유지했다고 명시하지 않았다. unchanged는 전과 같게 남아 있다는 뜻이다."
           },
           {
             "type": "inference",
@@ -5373,7 +5373,7 @@
                 "색과 서체는 바꾸지 않고 아이콘만 바꿨기 때문에"
               ]
             },
-            "explain": "색과 서체를 그대로 유지했기 때문에 전체 브랜드 개편보다 비용이 적었다고 했다.",
+            "explain": "“the colors and typeface remained the same”이라 전체 브랜드의 색과 서체를 새로 만들지 않은 (D)다. (A) 은행 디자이너가 비용을 줄였다는 말은 없고, (B) 앱 전체를 처음부터 만들지 않는다. (C) 테스트에는 실제 이용자가 참여했다. typeface는 공통된 모양을 가진 글자의 디자인 체계다.",
             "choiceOrder": [
               0,
               3,
@@ -5426,7 +5426,7 @@
               {
                 "time": "9:12 A.M.",
                 "name": "Viktor Almeida",
-                "t": "We can launch the catalog without the checkout. Browsers can view products, and we keep the old checkout until the new one passes."
+                "t": "We can launch the catalog without the checkout. Visitors can browse products, and we will keep the old checkout until the new one passes."
               },
               {
                 "time": "9:14 A.M.",
@@ -5489,7 +5489,7 @@
                 "기존 결제가 월요일에 만료되기 때문에"
               ]
             },
-            "explain": "윌로가 고객이 캠페인 일정을 옮길 수 없으며 광고를 이미 예약했다고 전했다.",
+            "explain": "“They have already booked the advertising”이라 월요일에 맞춘 광고 일정을 움직일 수 없어 (A)다. (B) 이후에 개발팀이 없어서가 아니고, (C) 접근성 심사는 진행돼 결함을 찾아냈다. (D) 기존 결제 방식은 새 기능이 통과할 때까지 사용한다. book advertising는 광고 게재 일정이나 지면을 미리 확보하다라는 뜻이다.",
             "choiceOrder": [
               3,
               1,
@@ -5516,7 +5516,7 @@
                 "로그인 누락과 만료된 인증서"
               ]
             },
-            "explain": "빅토르가 키보드 사용자가 할인 입력란에 닿지 못하고 오류 메시지가 너무 빨리 사라진다고 했다.",
+            "explain": "“Keyboard users cannot reach the discount field, and the error message disappears too quickly”가 두 결함을 짚어 (C)다. (A) 상품 사진이 빠졌거나 느린 게 아니고, (B) 가격 표기와 지원 창구 문제는 아니다. (D) 로그인과 인증서에는 결함이 제기되지 않는다. field는 화면에서 값을 입력하는 칸이다.",
             "choiceOrder": [
               0,
               2,
@@ -5543,7 +5543,7 @@
                 "접근성 검토 위원회의 승인"
               ]
             },
-            "explain": "기존 결제가 상품 페이지에서 계속 접근 가능해야 하며 버튼 이름표를 바꿔야 한다고 했다."
+            "explain": "피셔는 “if the old checkout is still reachable from the product pages”라는 조건을 제시하므로 (C)다. (A) 결제 화면 전체를 지금 다시 만드는 대신 버튼 이름을 수정한다. (B) 기존 광고 시작일을 지키려 하고, (D) 당장 필요한 승인은 고객의 버튼 이름 변경 동의다. reachable from은 다른 화면에서 이동해 접근할 수 있다는 뜻이다."
           },
           {
             "type": "intention",
@@ -5564,7 +5564,7 @@
                 "고객이 광고 캠페인을 취소해야 한다는 뜻이다."
               ]
             },
-            "explain": "이어서 ‘새 결제가 통과할 때까지 기존 결제를 유지한다’고 했으므로, 카탈로그만 먼저 열고 결제는 기존 방식을 쓰자는 뜻이다.",
+            "explain": "“we will keep the old checkout until the new one passes”라고 이어 제품 목록은 먼저 공개하고 기존 결제를 쓰자는 (A)다. (B) 사이트 전체를 연기하지 않고, (C) 새 결제는 보완한 뒤 넣을 계획이다. (D) 광고도 취소하지 않는다. go live는 사이트나 기능을 실제 사용자가 이용하도록 공개하다라는 뜻이다.",
             "choiceOrder": [
               1,
               0,
@@ -5632,7 +5632,7 @@
                 "고객에게 보내거나 제작 승인을 받을 때"
               ]
             },
-            "explain": "둘째 문단에서 버전 번호는 파일을 고객에게 보내거나 제작 승인을 받을 때만 바뀐다고 했다.",
+            "explain": "“only when a file is sent to a client or approved for production”이라 고객 전송이나 제작 승인 때만 버전을 올려 (D)다. (A) 금요일 검토는 이름이 현재 목록과 맞는지 확인하며, (B) 열기만 하면 변경하지 않는다. (C) 교체된 파일을 보관하는 것은 그 뒤의 조치다. version number는 작업 파일의 수정 단계를 나타내는 번호다.",
             "choiceOrder": [
               3,
               1,
@@ -5642,24 +5642,24 @@
           },
           {
             "type": "inference",
-            "q": "Why does the memo ask staff to archive earlier versions instead of deleting them?",
+            "q": "What should designers add to the names of files still in progress?",
             "choices": [
-              "Archived files are easier to rename.",
-              "Clients sometimes return with an old request.",
-              "The archive folder has more storage space.",
-              "Deleted files cannot be reviewed on Friday."
+              "The day of the Friday review",
+              "The word “working”",
+              "The file owner's initials",
+              "A new version number"
             ],
             "answer": 1,
             "ko": {
-              "q": "메모에서 이전 버전을 삭제하지 말고 보관하라고 하는 이유는 무엇인가?",
+              "q": "진행 중인 파일 이름에는 무엇을 덧붙여야 하는가?",
               "choices": [
-                "보관된 파일은 이름을 바꾸기 쉽기 때문에",
-                "고객이 예전 요청을 가지고 다시 찾아오는 경우가 있기 때문에",
-                "보관 폴더의 저장 공간이 더 크기 때문에",
-                "삭제된 파일은 금요일에 검토할 수 없기 때문에"
+                "금요일 검토 날짜",
+                "‘working’이라는 단어",
+                "파일 소유자의 이니셜",
+                "새 버전 번호"
               ]
             },
-            "explain": "삽입 문장에서 보관 폴더가 생각보다 자주 검색되며, 특히 고객이 예전 요청을 가지고 돌아올 때 그렇다고 설명한다.",
+            "explain": "“keep the same number with the word ‘working’ added at the end”라고 하므로 작업 중인 파일에는 (B)를 붙인다. (A) 날짜는 새 이름 규칙에서 사용하지 않고, (C) 담당자 이름은 프로젝트 목록에 기록한다. (D) 작업 중에는 번호를 그대로 둔다. working file은 완성 전에 계속 수정하는 파일이다.",
             "choiceOrder": [
               0,
               2,
@@ -5669,7 +5669,7 @@
           },
           {
             "type": "synonym",
-            "q": "In the memo, the word \"flagged\" in paragraph 3, line 1, is closest in meaning to",
+            "q": "In paragraph 3 of the memo, the word \"flagged\" is closest in meaning to",
             "choices": [
               "renamed",
               "deleted",
@@ -5678,7 +5678,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "메모에서 셋째 문단 첫째 줄의 “flagged”와 의미가 가장 가까운 것은 무엇인가?",
+              "q": "메모 셋째 문단의 ‘flagged’와 의미가 가장 가까운 것은 무엇인가?",
               "choices": [
                 "이름이 바뀐",
                 "삭제된",
@@ -5690,7 +5690,7 @@
               "passage": 0,
               "paragraph": 2
             },
-            "explain": "프로젝트 목록과 맞지 않는 이름을 금요일 검토에서 찾아 표시한다는 문맥이므로 flagged는 ‘표시된’이라는 뜻이다."
+            "explain": "“The studio manager will rename flagged files”라 이름을 고치기 전에 확인이 필요하다고 표시해 두는 (C)다. (A) 이름 변경은 나중의 조치고, (B) 삭제는 2년 뒤 소유자가 동의할 때의 일이다. (D) 규칙과 맞지 않는 파일을 승인하는 뜻이 아니다. flag는 검토가 필요해 눈에 띄게 표시하다라는 뜻이다."
           },
           {
             "type": "insertion",
@@ -5711,7 +5711,7 @@
                 "[4]"
               ]
             },
-            "explain": "보관 폴더를 언급한 ‘이전 버전을 보관 폴더로 옮기라’는 문장 바로 뒤인 [3]에 들어가야 한다.",
+            "explain": "“move the earlier file to the archive folder instead of deleting it” 바로 뒤 [3]에서 고객의 옛 요청 때문에 이 자료를 찾아본다고 설명할 수 있으므로 (C)다. (A) [1]은 새 이름 양식의 예시 뒤고, (B) [2]는 작업 중인 파일을 표시하는 규칙이다. (D) [4]는 금요일 검토 과정이다. archive는 지나간 자료를 모아 보관하는 곳이다.",
             "choiceOrder": [
               0,
               2,
@@ -5739,7 +5739,7 @@
             "body": [
               "On 12 October we will move the corporate site to a new content delivery network. The change should be invisible to visitors: the same addresses will resolve, and the certificate will be replaced during the same window. The new network has been tested from three regional offices and returned pages faster in each location. [1]",
               "Before the cutover, please confirm that your section has no pages pointing to the old network by name. [2] The marketing team's campaign pages are already using relative links, so they require no work. [3] The new provider reports traffic by region, which will let us see where the site is slow.",
-              "[4] We will keep the old network active for two weeks after the move. That period gives section owners time to correct any broken links. If a page fails, report it through the web operations queue rather than editing the link yourself. A status page will show the progress of the cutover during the weekend. No downtime is expected, but a short delay is possible. The queue is monitored all weekend. The new provider has a status page that is independent of our own site. Please bookmark it before the cutover. It is updated every five minutes."
+              "[4] We will keep the old network active for two weeks after the move. That period gives section owners time to report broken links and Web Operations time to correct them. If a page fails, report it through the web operations queue rather than editing the link yourself. A status page will show the progress of the cutover during the weekend. No downtime is expected, but a short delay is possible. The queue is monitored all weekend. The new provider has a status page that is independent of our own site. Please bookmark it before the cutover. It is updated every five minutes."
             ]
           }
         ],
@@ -5755,7 +5755,7 @@
             "body": [
               "10월 12일에 회사 사이트를 새 콘텐츠 전송 네트워크로 옮깁니다. 방문자에게는 변화가 없어야 합니다. 같은 주소가 그대로 연결되고, 인증서도 같은 작업 시간에 교체됩니다. 새 네트워크는 지역 사무실 세 곳에서 시험했으며 모든 곳에서 페이지가 더 빨리 열렸습니다. [1]",
               "전환 전에 각 부서에서 예전 네트워크 이름을 직접 가리키는 페이지가 없는지 확인해 주십시오. [2] 마케팅팀의 캠페인 페이지는 이미 상대 링크를 사용하고 있어서 작업이 필요 없습니다. [3] 새 제공업체는 지역별로 트래픽을 보고하므로 사이트가 어디에서 느린지 확인할 수 있습니다.",
-              "[4] 이전 후에도 2주 동안 예전 네트워크를 계속 가동합니다. 그 기간 동안 각 부서 담당자가 깨진 링크를 고칠 시간을 벌 수 있습니다. 페이지에 문제가 생기면 직접 링크를 고치지 말고 웹 운영 대기열을 통해 신고하십시오. 주말 동안 전환 진행 상황을 보여 주는 상태 페이지가 운영됩니다. 중단은 예상되지 않지만 짧은 지연은 있을 수 있습니다. 대기열은 주말 내내 모니터링됩니다. 새 제공업체에는 우리 사이트와 별개인 상태 페이지가 있습니다. 전환 전에 즐겨찾기에 추가해 두십시오. 이 페이지는 5분마다 갱신됩니다."
+              "[4] 이전 후에도 2주 동안 예전 네트워크를 계속 가동합니다. 그 기간에는 각 부서 담당자가 깨진 링크를 신고하고 웹 운영팀이 이를 수정할 수 있습니다. 페이지에 문제가 생기면 직접 링크를 고치지 말고 웹 운영 대기열을 통해 신고하십시오. 주말 동안 전환 진행 상황을 보여 주는 상태 페이지가 운영됩니다. 중단은 예상되지 않지만 짧은 지연은 있을 수 있습니다. 대기열은 주말 내내 모니터링됩니다. 새 제공업체에는 우리 사이트와 별개인 상태 페이지가 있습니다. 전환 전에 즐겨찾기에 추가해 두십시오. 이 페이지는 5분마다 갱신됩니다."
             ]
           }
         ],
@@ -5779,13 +5779,13 @@
                 "11월 12일"
               ]
             },
-            "explain": "제목과 첫 문장에서 10월 12일에 새 콘텐츠 전송 네트워크로 이전한다고 했다."
+            "explain": "“On 12 October we will move the corporate site”라고 공지해 (C)다. (A) 10월 2일은 메일 발송일이고, (B) 26일은 이전한 날에서 2주 뒤다. (D) 11월 12일에는 이전한다고 하지 않는다. cutover는 기존 장비나 네트워크에서 새쪽으로 실제 전환하는 일이다."
           },
           {
             "type": "detail",
             "q": "Why will the old network remain active for two weeks?",
             "choices": [
-              "To let section owners fix broken links",
+              "To allow broken links to be reported and fixed",
               "To compare the speed of both networks",
               "To keep the certificate valid",
               "To train the marketing team"
@@ -5794,13 +5794,13 @@
             "ko": {
               "q": "예전 네트워크를 2주 동안 계속 가동하는 이유는 무엇인가?",
               "choices": [
-                "각 부서 담당자가 깨진 링크를 고칠 시간을 주려고",
+                "깨진 링크를 신고하고 수정할 시간을 확보하기 위해",
                 "두 네트워크의 속도를 비교하려고",
                 "인증서를 유효하게 유지하려고",
                 "마케팅팀을 교육하려고"
               ]
             },
-            "explain": "이전 후 2주 동안 예전 네트워크를 유지해 각 부서가 깨진 링크를 고칠 시간을 준다고 했다.",
+            "explain": "“time to report broken links and Web Operations time to correct them”을 확보하기 위해 (A)다. (B) 속도는 이전 전에 이미 세 곳에서 시험했고, (C) 인증서는 전환 시간에 교체한다. (D) 캠페인 페이지는 별도 작업이 필요하지 않다. broken link는 눌러도 정상적인 대상에 들어가지 못하는 링크다.",
             "choiceOrder": [
               1,
               0,
@@ -5827,7 +5827,7 @@
                 "이미 상대 링크를 사용하고 있기 때문에"
               ]
             },
-            "explain": "마케팅팀 페이지는 이미 상대 링크를 사용하고 있어서 예전 네트워크 이름을 가리키지 않는다.",
+            "explain": "“campaign pages are already using relative links”라 옛 네트워크 이름을 참조하지 않는 (D)다. (A) 옛 네트워크를 주소에 직접 쓰는 페이지가 수정 대상이다. (B) 캠페인 페이지를 없애지는 않고, (C) 새 업체가 제작해서 예외를 받는 게 아니다. relative link는 현재 주소를 기준으로 경로를 나타내는 링크다.",
             "choiceOrder": [
               3,
               1,
@@ -5854,7 +5854,7 @@
                 "[4]"
               ]
             },
-            "explain": "‘더 긴 전환 기간’은 바로 뒤의 ‘2주 동안 예전 네트워크를 계속 가동한다’는 내용을 이끄는 문장이므로 [4]에 들어가야 한다.",
+            "explain": "[4]의 다음 문장 “We will keep the old network active for two weeks after the move”를 이끌어 전환 기간을 둔 이유를 설명하므로 (D)다. (A) [1]은 속도 시험이 끝난 대목이고, (B) [2]는 링크에 옛 네트워크 이름을 쓰는지 확인한다. (C) [3] 뒤는 지역별 방문자 보고 기능이다. transition period는 두 운영 방식을 넘겨주는 과도기다.",
             "choiceOrder": [
               3,
               1,
@@ -5945,7 +5945,7 @@
                 "전시 선택지와 비용을 설명하기 위해"
               ]
             },
-            "explain": "편지는 세 가지 전시 패키지의 내용과 가격, 할인과 추가 비용을 안내한다. 예약 확정이나 항의는 후기에 나온다.",
+            "explain": "“Three packages are available, and each includes a table” 뒤로 박람회 참가권과 요금을 안내해 (D)다. (A) 시연 시간은 한 상품의 혜택이지 예약 확정이 아니고, (B) 안내 책자 불만은 별도 후기에 있다. (C) 발표자 초청이 아니라 전시 참가 희망자에게 보낸 글이다. exhibitor는 행사에서 물건이나 서비스를 전시하는 사람이나 업체다.",
             "choiceOrder": [
               0,
               3,
@@ -5972,7 +5972,7 @@
                 "담당자가 잘못 기재되었다."
               ]
             },
-            "explain": "후기 둘째 문단에서 새 제품명을 8월에 보냈는데도 프로그램에는 예전 이름이 실렸다고 한다.",
+            "explain": "“The programme listing showed our old product name”이라고 해 (C)다. (A) 부스 번호가 빠졌다고 하지 않고, (B) 책자를 보고 방문한 사람도 있었다. (D) 담당자가 아닌 제품 이름이 잘못됐다. listing은 행사 자료에 실린 참가 기업이나 제품의 항목이다.",
             "choiceOrder": [
               0,
               1,
@@ -5999,7 +5999,7 @@
                 "3,840달러"
               ]
             },
-            "explain": "후기에서 7월에 가장 큰 패키지를 예약했다고 했고, 편지에서 파빌리온은 4,800달러이며 8월 1일까지 확정하면 20퍼센트 할인이라고 했다. 4,800달러의 80퍼센트는 3,840달러다.",
+            "explain": "후기는 “We booked the largest package in July”라고 하므로 $4,800인 파빌리온에 8월 1일 이전 20% 할인을 적용한 (D)다. (A)는 할인 전 가격이고, (B)는 스탠드의 기본 가격이다. (C) $3,120은 $4,800에 20%를 빼면 나오지 않는다. package price는 묶음의 기본 가격이다.",
             "crossRef": true,
             "choiceOrder": [
               0,
@@ -6027,7 +6027,7 @@
                 "210달러"
               ]
             },
-            "explain": "후기에서 첫날 아침 두 번째 콘센트 값을 냈다고 했고, 편지에서 두 번째 콘센트는 90달러라고 했다. 120달러는 첫 콘센트 값이다.",
+            "explain": "조건표에 “a second socket $90”이라고 명시해 (A)다. (B) $120은 첫 콘센트, (C) $15는 하루 주차비다. (D) $210는 콘센트 두 개를 모두 주문한 금액이다. socket은 전기 플러그를 꽂는 콘센트다.",
             "crossRef": true,
             "choiceOrder": [
               2,
@@ -6055,7 +6055,7 @@
                 "환불되는"
               ]
             },
-            "explain": "청구일로부터 30일 안에 대금을 지급해야 한다는 문맥이므로 payable과 같다.",
+            "explain": "“within 30 days of the invoice date”까지 돈을 내야 하므로 (B)다. (A) 아직 납부할 수 있는 기간이 있어 연체됐다는 말이 아니다. (C) 선택 사항이 아니며, (D) 지불한 돈을 돌려받는 조건도 없다. payable은 돈을 지급해야 한다는 뜻이다.",
             "ref": {
               "passage": 0,
               "paragraph": 4
@@ -6230,7 +6230,7 @@
                 "스캔 계약 지연을 보고하기 위해"
               ]
             },
-            "explain": "이메일은 상자 수 한도와 초과 요금, 목록 제출 기한, 손상된 바인더 처리 방법을 안내한다. 개조나 지연 보고가 아니다.",
+            "explain": "“Each department must send me a list of its boxes by May 27”에 이어 우선 처리 표시와 훼손 바인더 집계를 요청해 (C)다. (A) 지하실은 기존 서류 보관 장소이고, (B) 더 넓은 공간이 필요한 게 아니라 디지털화한다. (D) 계약이 미뤄졌다는 공지는 아니다. scanning bureau는 종이 문서를 디지털 파일로 만드는 전문 업체다.",
             "choiceOrder": [
               0,
               2,
@@ -6257,7 +6257,7 @@
                 "주택"
               ]
             },
-            "explain": "목록의 주택 항목 비고에 1998년 파일이 든 상자가 하나 있다고 적혀 있다.",
+            "explain": "표의 Housing 비고 “One box holds files from 1998”로 (D)다. (A)는 두 상자를 매일 쓰고, (B)는 2019년 등록부가 바인더에 들어 있는지 확인 중이다. (C) 재무 부서의 상자는 30개이나 오래된 파일이 있다는 말은 없다. hold files는 상자에 서류를 담고 있다라는 뜻이다.",
             "choiceOrder": [
               0,
               1,
@@ -6267,7 +6267,7 @@
           },
           {
             "type": "inference",
-            "q": "How much will the council be charged for boxes beyond the contract?",
+            "q": "Based only on the boxes listed in the May 26 table, how much will the council be charged for boxes beyond the contract?",
             "choices": [
               "$900",
               "$810",
@@ -6276,7 +6276,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "의회는 계약 범위를 넘는 상자에 대해 얼마를 내는가?",
+              "q": "5월 26일 표에 기재된 상자만 기준으로 할 때 계약 범위를 넘는 상자 요금은 얼마인가?",
               "choices": [
                 "900달러",
                 "810달러",
@@ -6284,7 +6284,7 @@
                 "720달러"
               ]
             },
-            "explain": "목록의 상자는 120+95+60+140+30으로 모두 445개이고, 계약에 포함된 400개를 넘는 45개에 개당 18달러가 붙는다. 45×18은 810달러다.",
+            "explain": "표의 다섯 부서 합계가 445개이고 “boxes beyond that number are charged at $18 each”라 400개를 뺀 45개에 $18를 곱한 (B)다. (A) $900는 50개, (C) $450는 25개, (D) $720는 40개의 비용이다. beyond는 여기서 배정된 한도를 초과하는이라는 뜻이다.",
             "crossRef": true,
             "choiceOrder": [
               0,
@@ -6312,14 +6312,14 @@
                 "도시계획부가 아직 쓰는 상자 두 개"
               ]
             },
-            "explain": "이메일에서 현재 업무에 필요한 문서가 든 상자를 먼저 스캔해 일주일 안에 돌려준다고 했고, 목록의 도시계획 항목에 매일 쓰는 상자 두 개가 있다고 적혀 있다.",
+            "explain": "메일은 “documents still needed for current work”에 우선권을 주고 표에는 Planning에 “Two boxes in daily use”가 있어 (D)다. (A) 파일이 오래됐는지는 기준이 아니며, (B) 파손 바인더는 따로 스캔한다. (C) Finance 상자는 현재 업무에 쓴다는 표시가 없다. in daily use는 매일 쓰고 있다는 뜻이다.",
             "crossRef": true
           },
           {
             "type": "detail",
             "q": "What happens to the paper after it is scanned?",
             "choices": [
-              "It is kept for six months and then destroyed.",
+              "It is stored for six months and then destroyed unless its return is requested in writing.",
               "It is returned to the departments immediately.",
               "It is moved to the Rivermont office.",
               "It is sold to a recycling company."
@@ -6328,13 +6328,13 @@
             "ko": {
               "q": "스캔이 끝난 종이는 어떻게 되는가?",
               "choices": [
-                "6개월 동안 보관한 뒤 폐기한다.",
+                "6개월 동안 보관한 뒤 서면 반환 요청이 없으면 폐기된다.",
                 "즉시 부서로 반환한다.",
                 "리버몬트 사무실로 옮긴다.",
                 "재활용 업체에 판매한다."
               ]
             },
-            "explain": "이메일 마지막 문단에서 종이는 6개월 보관 후, 부서가 서면으로 요청하지 않으면 폐기한다고 한다."
+            "explain": "“stored for six months and then destroyed unless a department asks for it back in writing”이라고 해 (A)다. (B) 모든 종이를 곧바로 돌려주지 않고, (C) 리버몬트로 옮기지도 않는다. (D) 재활용업체에 판매한다는 말은 없다. in writing은 형식상 문서로 요청한다는 뜻이다."
           }
         ]
       },
@@ -6532,7 +6532,7 @@
                 "공동 전자책 장서의 조건을 설명하기 위해"
               ]
             },
-            "explain": "편지는 장서 규모와 등급별 요금, 교육과 3년 계약의 혜택을 안내한다. 청구나 광고가 아니다."
+            "explain": "“a shared collection for the libraries in your district”의 연간 가격과 대출·교육 조건을 알려 주므로 (D)다. (A) 이전 서비스 대금을 청구하는 편지가 아니고, (B) 도서관 운영 시간은 안내하지 않는다. (C) 직원 교육은 장서 이용 계약에 포함된 항목이다. consortium은 여러 기관이 공동으로 서비스를 이용하는 연합이다."
           },
           {
             "type": "detail",
@@ -6553,7 +6553,7 @@
                 "다섯 곳"
               ]
             },
-            "explain": "목록 아래 메모 첫 문장에서 도서관 두 곳이 더 참여를 문의했지만 아직 계약하지 않았다고 한다."
+            "explain": "목록 위의 “Two further libraries have asked to join … but have not yet signed”가 (C)를 뒷받침한다. (A) 한 곳과 (B) 세 곳은 서명 대기 수와 다르며, (D) 다섯 곳은 현재 계약하려는 기존 도서관이다. further는 여기서 이미 세어 놓은 수에 추가되는이라는 뜻이다."
           },
           {
             "type": "inference",
@@ -6574,7 +6574,7 @@
                 "추가 교육을 포함한 스탠더드"
               ]
             },
-            "explain": "이메일에서 도서관 다섯 곳, 합산 인구 152,000명이라고 했다. 편지에서 도서관 12곳 이하이면서 인구 20만 이하인 경우는 스탠더드라고 했으므로 소규모 기준인 8만 명을 넘는다.",
+            "explain": "작은 등급은 “a population of up to 80,000”까지인데 이 연합은 다섯 도서관에 152,000명이므로 최대 12곳, 200,000명의 (C)가 맞다. (A)는 인구 기준을 넘고, (B)의 대형 기준에는 못 미친다. (D) 추가 교육을 주문하지도 않았다. tier는 이용 조건과 가격에 따라 나눈 등급이다.",
             "crossRef": true,
             "choiceOrder": [
               0,
@@ -6602,7 +6602,7 @@
                 "1,800달러"
               ]
             },
-            "explain": "스탠더드 등급은 연 16,000달러이고, 이메일에서 청구서를 다섯 도서관이 균등하게 나누어 받기를 원한다고 했다. 16,000달러를 5로 나누면 3,200달러다.",
+            "explain": "표준형은 연 $16,000이고 고객이 “the invoice divided equally between the five libraries”를 원해 (B) $3,200이다. (A)는 나누기 전 금액이고, (C)는 대형의 $24,000를 5등분한 값이다. (D)는 소형의 $9,000를 5등분한 값이다. invoice는 서비스에 대해 내야 할 금액을 명시한 청구서다.",
             "crossRef": true,
             "choiceOrder": [
               0,
@@ -6630,7 +6630,7 @@
                 "무료 오디오북"
               ]
             },
-            "explain": "편지 마지막 문단에서 3년 계약은 연 요금을 동결하고 모든 도서의 다섯 번째 사본을 추가한다고 한다. 월별 보고서는 모든 등급에 포함된다.",
+            "explain": "“A three-year agreement freezes the annual price”에 이어 각 제목의 대출 사본을 하나 더 주므로 (B)다. (A) 직원 열 명 교육은 모든 등급에 기본으로 포함된다. (C) 월별 이용 보고서도 기본이며, (D) 오디오북 제목을 무료로 추가한다는 말이 아니다. copy는 여기서 독자 한 사람이 대출할 수 있는 한 부다.",
             "choiceOrder": [
               0,
               3,
@@ -6752,7 +6752,7 @@
                 "서버 장비 가격의 변화"
               ]
             },
-            "explain": "기사는 자연 냉방 실험의 절감률과 단점, 서버 온도 결과를 보도한다. 신축이나 전력 부족 이야기가 아니다."
+            "explain": "“Over eleven months the trial cut electricity for cooling by 38 percent”라며 시험 운영의 전력 절감과 필터 비용까지 보도해 (A)다. (B) 새로 지을 시설은 별도 이메일의 내용이고, (C) 전력이 부족한 것이 아니라 소비량을 줄였다. (D) 필터 비용은 언급되나 서버 가격의 변화는 없다. trial은 방법의 효과를 확인하는 시험 운영이다."
           },
           {
             "type": "synonym",
@@ -6773,7 +6773,7 @@
                 "이점"
               ]
             },
-            "explain": "필터를 자주 교체해야 한다는 부정적인 면을 가리키므로 disadvantage와 같다.",
+            "explain": "“dust filters must be changed four times as often”이라 필터 비용을 포함하면 절감 폭이 낮아지는 불리한 점이므로 (C)다. (A) 가격을 깎아 주는 내용이 아니고, (B) 시험 일정이 미뤄지는 것도 아니다. (D) 냉방의 장점인 전력 절감과 반대다. drawback은 방법을 적용할 때 뒤따르는 단점이다.",
             "ref": {
               "passage": 0,
               "paragraph": 1
@@ -6787,24 +6787,24 @@
           },
           {
             "type": "inference",
-            "q": "Which feature would Mr. Eriksson's building need to add?",
+            "q": "Which air-distribution feature is needed if Mr. Eriksson's building keeps its existing floor?",
             "choices": [
               "Motorized dampers",
-              "A raised floor",
+              "Ducting",
               "A second cooling tower",
               "A larger server room"
             ],
             "answer": 1,
             "ko": {
-              "q": "에릭손의 건물에 추가로 필요한 설비는 무엇인가?",
+              "q": "에릭손의 건물이 기존 바닥을 유지한다면 공기 분배에 어떤 설비가 필요한가?",
               "choices": [
                 "전동 댐퍼",
-                "이중 바닥",
+                "공기 분배 덕트",
                 "두 번째 냉각탑",
                 "더 큰 서버실"
               ]
             },
-            "explain": "기술 노트에서 이중 바닥이 없는 전산동은 덕트가 필요하다고 했고, 이메일에서 그 건물에는 이중 바닥이 없다고 했다. 두 문서를 함께 봐야 한다.",
+            "explain": "“Halls without a raised floor need ducting”이라 이중 바닥이 없는 베이리지 건물에 (B)가 필요하다. (A) 전동 댐퍼는 외기와 기계 냉각을 전환할 때 쓰고, (C) 두 번째 냉각탑을 제시하진 않는다. (D) 방을 넓히는 것만으로는 공기를 고르게 보내는 통로가 생기지 않는다. ducting은 공기를 옮기는 덕트 설비다.",
             "crossRef": true,
             "choiceOrder": [
               0,
@@ -6832,7 +6832,7 @@
                 "건물에 전동 댐퍼가 없기 때문이다."
               ]
             },
-            "explain": "기술 노트에서 30도가 넘는 날이 많은 사업장은 여름 일부 기간 기계식 냉각이 필요하다고 했고, 이메일에서 연간 약 40일이 그렇다고 했다.",
+            "explain": "기술 노트는 “A site with many days above 30 degrees will still need mechanical cooling”이라 하고, 이곳은 그런 날이 40일쯤 있어 (B)다. (A) 계획은 120랙이며, (C) 해안에서 멀다는 게 기준이 아니다. (D) 이메일은 댐퍼가 없다고 하지 않고 바닥 구조를 확인한다. mechanical cooling은 장비를 가동해 열을 제거하는 냉각 방식이다.",
             "crossRef": true
           },
           {
@@ -6854,7 +6854,7 @@
                 "실험 전체 보고서 사본"
               ]
             },
-            "explain": "이메일 둘째 문단에서 기계식 냉각에만 42만 달러가 들기 때문에 이사회가 6월 회의 전에 수치를 요청했다고 한다.",
+            "explain": "“The board has asked for a figure before the June meeting”에서 새 전산실의 냉방 방식에 따른 예상액을 요구해 (C)다. (A) 필터 비용은 문의하지만 납품업체 목록을 묻지 않는다. (B) 쿼리 견학을 요청하지 않고, (D) 6월에 나올 보고서 사본을 달라는 것도 아니다. figure는 이 문맥에서 예산을 검토할 금액 수치다.",
             "choiceOrder": [
               0,
               1,
@@ -7062,7 +7062,7 @@
                 "전시 공간을 빌려 주는 스튜디오"
               ]
             },
-            "explain": "광고는 기술자가 방문해 모니터를 측정하고 공통 기준에 맞추는 서비스와 패키지 가격을 소개한다. 장비 판매나 교육이 아니다.",
+            "explain": "“adjusts the screens to a shared standard so that a proof and the printed sheet look alike”라 모니터의 색을 보정해 주는 (A)다. (B) 대형 프린터는 고객이 이미 갖고 있고, (C) 파일 제작법을 교육하는 과정이 아니다. (D) 전시장은 빌려주지 않는다. proof는 본 인쇄 전에 실제 색상과 구성을 확인하는 교정본이다.",
             "choiceOrder": [
               3,
               1,
@@ -7089,7 +7089,7 @@
                 "두 번째 프린터 프로파일"
               ]
             },
-            "explain": "광고에서 30일 이내 재방문은 무료라고 한다. 이동비는 40킬로미터 밖에서 방문당 90달러이고 후드는 개당 85달러다.",
+            "explain": "“A repeat visit within 30 days to correct a setting is free”라고 해 (A)다. (B) 40km보다 먼 곳은 방문마다 $90이고, (C) 모니터 후드는 개당 $85다. (D) 최고 등급에도 프린터 프로파일은 하나만 포함된다. repeat visit은 앞서 한 방문 뒤 다시 방문하는 것이다.",
             "choiceOrder": [
               3,
               1,
@@ -7116,7 +7116,7 @@
                 "프로덕션 스위트"
               ]
             },
-            "explain": "요청서에 모니터 14대와 프린터 프로파일 1개가 적혀 있다. 광고에서 12대까지는 스튜디오 플러스이고, 25대까지와 프린터 프로파일을 포함하는 것은 프로덕션 스위트다.",
+            "explain": "모니터 14대와 프린터 프로파일이 필요해 “up to 25 monitors and one printer profile”이 가능한 (D)다. (A)는 모니터 여섯 대, (B)는 열두 대까지다. (C)는 프로파일을 붙여도 모니터 수가 부족하고, 그런 옵션도 제시되지 않는다. printer profile은 프린터에 맞게 색을 변환하는 데 쓰는 설정 자료다.",
             "crossRef": true,
             "choiceOrder": [
               0,
@@ -7127,7 +7127,7 @@
           },
           {
             "type": "inference",
-            "q": "What will the studio pay in total, including travel?",
+            "q": "How much will the Production suite and the travel fees for its three scheduled visits cost?",
             "choices": [
               "$1,450",
               "$1,720",
@@ -7136,7 +7136,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "이동비를 포함해 스튜디오가 모두 얼마를 내는가?",
+              "q": "프로덕션 패키지와 예정된 방문 세 번의 출장비를 합하면 얼마인가?",
               "choices": [
                 "1,450달러",
                 "1,720달러",
@@ -7144,7 +7144,7 @@
                 "1,990달러"
               ]
             },
-            "explain": "프로덕션 스위트는 1,450달러이고 방문이 세 번이다. 요청서의 거리는 52킬로미터로 40킬로미터를 넘으므로 방문마다 90달러, 모두 270달러가 더해져 1,720달러다.",
+            "explain": "“a flat $90 travel fee for each visit”은 52km 떨어진 이 스튜디오에 세 번 적용돼 $1,450에 $270을 더한 (B)다. (A)는 기본료뿐이고, (C)는 출장비를 한 번만 셌다. (D)는 방문당 요율에 세 차례를 곱한 액수를 넘어선다. flat fee는 조건에 해당하면 정액으로 부과하는 요금이다.",
             "crossRef": true,
             "choiceOrder": [
               0,
@@ -7172,7 +7172,7 @@
                 "그때 모니터 후드가 도착하기 때문이다."
               ]
             },
-            "explain": "요청서 본문에서 다음 인쇄 작업이 시작되는 5월 20일 전에 첫 방문을 받고 싶다고 한다. 전시 교정본은 6월과 9월에 필요하다.",
+            "explain": "요청서의 “when our next print run starts”가 5월 20일을 수식하므로 본 인쇄 전에 색을 보정하려는 (A)다. (B) 전시 교정본은 6월과 9월에 필요하다. (C) 기술자의 휴가 일정은 없고, (D) 후드는 아직 견적을 물어볼 품목이다. print run은 정해진 양을 한 번에 인쇄하는 작업이다.",
             "choiceOrder": [
               3,
               1,
