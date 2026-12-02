@@ -336,7 +336,7 @@
         "q": "How do I sign up for the continuing-education seminar?",
         "choices": [
           "It's in the Bellcrest auditorium.",
-          "The lecture hall has new seats.",
+          "I signed the form last week.",
           "The registrar handles all of that."
         ],
         "answer": 2,
@@ -344,7 +344,7 @@
           "q": "보수 교육 세미나는 어떻게 신청하나요?",
           "choices": [
             "벨크레스트 강당에서 열려요.",
-            "강당에 새 좌석이 설치됐어요.",
+            "저는 지난주에 신청서에 서명했어요.",
             "등록 담당자가 그건 다 처리해요."
           ]
         },
@@ -352,7 +352,7 @@
           "wh-mismatch",
           "repeat-word"
         ],
-        "explain": "(C) “The registrar handles all of that”은 연수 세미나에 등록하려면 등록 업무 담당자에게 가야 한다는 뜻입니다. (A)의 행사 위치와 (B)의 강당 좌석 정보만으로는 어떻게 등록하는지 알 수 없습니다. sign up for는 ‘~에 등록하다’입니다.",
+        "explain": "(C) “The registrar handles all of that”은 연수 세미나에 등록하려면 등록 업무 담당자에게 가야 한다는 뜻입니다. (A)는 강당 위치, (B)는 지난주 서명 경험입니다. sign up for는 ‘~에 등록하다’입니다.",
         "test": 26,
         "id": "m-p2-26-06"
       },
@@ -544,7 +544,7 @@
         "choices": [
           "No, not without a software update.",
           "The imaging room is upstairs.",
-          "The printer beside reception is out of paper."
+          "We scanned three patients with it."
         ],
         "answer": 0,
         "ko": {
@@ -552,14 +552,14 @@
           "choices": [
             "아니요, 소프트웨어를 업데이트해야 해요.",
             "영상 촬영실은 위층에 있어요.",
-            "접수처 옆 프린터에 종이가 떨어졌어요."
+            "그걸로 환자 세 명을 촬영했어요."
           ]
         },
         "trap": [
           "related-word",
           "repeat-word"
         ],
-        "explain": "(A) “not without a software update”는 기존 소프트웨어를 업데이트해야 새 초음파기와 호환된다는 뜻입니다. (B)의 영상실 위치와 (C)의 프린터 용지 상태는 장비와 소프트웨어의 호환 여부와 관계없습니다. compatible with는 ‘~와 호환되는’입니다.",
+        "explain": "(A) “not without a software update”는 기존 소프트웨어를 업데이트해야 새 초음파기와 호환된다는 뜻입니다. (B)는 영상실 위치, (C)는 검사 건수일 뿐 두 장비가 연동됨을 확인하지 않습니다. compatible with는 ‘~와 호환되는’입니다.",
         "test": 26,
         "id": "m-p2-26-13",
         "choiceOrder": [
@@ -605,7 +605,7 @@
         "q": "Do we have room for twenty more trainees in the March session?",
         "choices": [
           "The March session was excellent.",
-          "The trainer is very experienced.",
+          "Yes, the trainer is very experienced.",
           "I'd have to check the waiting list."
         ],
         "answer": 2,
@@ -613,7 +613,7 @@
           "q": "3월 교육 과정에 교육생 스무 명이 더 들어갈 자리가 있나요?",
           "choices": [
             "3월 교육은 아주 좋았어요.",
-            "강사는 경험이 많아요.",
+            "네, 강사가 경력이 많아요.",
             "대기 명단을 확인해 봐야 해요."
           ]
         },
@@ -621,7 +621,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "(C) “I'd have to check the waiting list”는 추가 교육생 20명을 받을 수 있는지 대기 명단부터 확인해야 한다는 말입니다. (A)는 지난 수업 평가만, (B)는 강사의 경력만 말해 추가 수용 인원을 알려 주지 않습니다. waiting list는 ‘대기 명단’입니다.",
+        "explain": "(C) “I'd have to check the waiting list”는 추가 교육생 20명을 받을 수 있는지 대기 명단부터 확인해야 한다는 말입니다. (A)는 지난 수업 평가, (B)는 강사의 경력입니다. waiting list는 ‘대기 명단’입니다.",
         "test": 26,
         "id": "m-p2-26-15",
         "choiceOrder": [
@@ -725,7 +725,7 @@
         "choices": [
           "The print shop closes at six.",
           "Black and white is fine. The charts are legible without color.",
-          "I picked up the name badges."
+          "The handouts include a glossary."
         ],
         "answer": 1,
         "ko": {
@@ -733,14 +733,14 @@
           "choices": [
             "인쇄소는 6시에 닫아요.",
             "흑백으로 해 주세요. 색이 없어도 도표는 잘 읽혀요.",
-            "제가 이름표를 찾아왔어요."
+            "유인물에는 용어집이 들어 있어요."
           ]
         },
         "trap": [
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "(B) “Black and white is fine”으로 배포 자료의 흑백 인쇄를 선택합니다. 색이 없어도 도표를 읽을 수 있다고 덧붙입니다. (A)는 인쇄점 폐장 시각이고 (C)는 이름표 수령에 관한 말이어서 유인물 인쇄 방식을 선택하지 않습니다. handout은 ‘배포 자료’입니다.",
+        "explain": "(B) “Black and white is fine”으로 배포 자료의 흑백 인쇄를 선택합니다. 색이 없어도 도표를 읽을 수 있다고 덧붙입니다. (A)는 인쇄점 폐장 시각입니다. (C)는 유인물의 구성에 관한 말로, 컬러나 흑백 중 선호를 밝히지 않습니다. handout은 ‘배포 자료’입니다.",
         "test": 26,
         "id": "m-p2-26-19",
         "choiceOrder": [
@@ -785,7 +785,7 @@
         "difficulty": 2,
         "q": "Would you mind restocking the exam rooms before noon?",
         "choices": [
-          "The lockers are beside the staff entrance.",
+          "The exam rooms are across from reception.",
           "They were examined carefully.",
           "I'll get to it after this call."
         ],
@@ -793,7 +793,7 @@
         "ko": {
           "q": "정오 전까지 진료실 물품 좀 채워 주시겠어요?",
           "choices": [
-            "보관함은 직원 출입구 옆에 있어요.",
+            "진료실은 접수대 맞은편에 있어요.",
             "그건 꼼꼼히 검사됐어요.",
             "이 통화 끝나고 채울게요."
           ]
@@ -802,7 +802,7 @@
           "repeat-word",
           "similar-sound"
         ],
-        "explain": "(C) “I'll get to it after this call”은 통화가 끝나면 진료실 물품을 채우겠다는 응답입니다. (A)의 보관함 위치와 (B)의 검사 여부는 물품을 보충할 수 있는지와 관계없습니다. restock은 ‘물품을 다시 채우다’입니다.",
+        "explain": "(C) “I'll get to it after this call”은 통화가 끝나면 진료실 물품을 채우겠다는 응답입니다. (A)는 진료실의 위치, (B)는 물건을 꼼꼼히 검사했다는 말로 비품을 보충해 달라는 부탁에 답하지 않습니다. restock은 ‘물품을 다시 채우다’입니다.",
         "test": 26,
         "id": "m-p2-26-21",
         "choiceOrder": [
@@ -818,7 +818,7 @@
         "choices": [
           "The counter opens at nine.",
           "I'm already scheduled at the other clinic.",
-          "The pharmacy has a new sign."
+          "Yes, the pharmacy is well stocked."
         ],
         "answer": 1,
         "ko": {
@@ -826,14 +826,14 @@
           "choices": [
             "카운터는 9시에 열어요.",
             "저는 그날 다른 의원에 근무가 잡혀 있어요.",
-            "약국에 새 간판이 달렸어요."
+            "네, 약국 재고는 충분해요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “I'm already scheduled at the other clinic”은 다른 의원에서 근무가 잡혀 토요일 약국 창구를 대신 맡기 어렵다는 뜻입니다. (A)의 창구 개점 시각과 (C)의 새 간판은 토요일에 대신 근무할 수 있는지 알려 주지 않습니다. cover the counter는 ‘창구 근무를 대신하다’입니다.",
+        "explain": "(B) “I'm already scheduled at the other clinic”은 다른 의원에서 근무가 잡혀 토요일 약국 창구를 대신 맡기 어렵다는 뜻입니다. (A)는 개점 시각이고, (C)는 재고만 확인합니다. cover the counter는 ‘창구 근무를 대신하다’입니다.",
         "test": 26,
         "id": "m-p2-26-22"
       },
@@ -844,7 +844,7 @@
         "choices": [
           "I'll ask security to print them today.",
           "The badges are blue.",
-          "The nurses' lounge has a new sofa."
+          "Yes, the residents work long hours."
         ],
         "answer": 0,
         "ko": {
@@ -852,14 +852,14 @@
           "choices": [
             "오늘 경비팀에 출력해 달라고 할게요.",
             "배지는 파란색이에요.",
-            "간호사 휴게실에 새 소파가 놓였어요."
+            "네, 전공의들은 오래 일해요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(A) “I'll ask security to print them today”는 아직 출입증을 못 받은 전공의들을 위해 오늘 경비팀에 제작을 부탁하겠다는 조치입니다. (B)의 출입증 색과 (C)의 휴게실 가구는 아직 출입증을 받지 못한 상황에 답하지 않습니다. access badge는 ‘출입증’입니다.",
+        "explain": "(A) “I'll ask security to print them today”는 아직 출입증을 못 받은 전공의들을 위해 오늘 경비팀에 제작을 부탁하겠다는 조치입니다. (B)는 출입증 색, (C)는 전공의 근무 시간입니다. access badge는 ‘출입증’입니다.",
         "test": 26,
         "id": "m-p2-26-23",
         "choiceOrder": [
@@ -906,7 +906,7 @@
         "choices": [
           "The conference is next Tuesday.",
           "I'll let facilities know about it.",
-          "The lobby clock is ten minutes fast."
+          "Yes, it was a long morning."
         ],
         "answer": 1,
         "ko": {
@@ -914,14 +914,14 @@
           "choices": [
             "회의는 다음 주 화요일이에요.",
             "시설팀에 알려 줄게요.",
-            "로비 시계가 10분 빨라요."
+            "네, 긴 아침이었어요."
           ]
         },
         "trap": [
           "repeat-word",
           "related-word"
         ],
-        "explain": "(B) “I'll let facilities know about it”에서 프로젝터가 깜박이는 증상을 시설팀에 알리겠다고 합니다. (A)는 회의 날짜, (C)는 로비 시계의 오차를 말하므로 프로젝터 문제에 답하지 않습니다. flicker는 ‘깜박이다’입니다.",
+        "explain": "(B) “I'll let facilities know about it”에서 프로젝터가 깜박이는 증상을 시설팀에 알리겠다고 합니다. (A)는 회의 날짜, (C)는 오전이 길었다는 감상으로 고장을 조치하지 않습니다. flicker는 ‘깜박이다’입니다.",
         "test": 26,
         "id": "m-p2-26-25",
         "choiceOrder": [
