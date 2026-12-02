@@ -9,7 +9,7 @@
         "difficulty": 2,
         "photoType": "single",
         "place": "workshop",
-        "alt": "줄무늬 앞치마를 입은 남자가 작업대 위 투명판에 작은 긁개를 대고 테이프 찌꺼기를 떼고 있다.",
+        "alt": "줄무늬 앞치마를 입은 남자가 작업대 위 투명판에 작은 긁개를 대고 표면을 긁고 있다.",
         "choices": [
           "He's hanging an apron on an empty rack.",
           "He's scraping a flat panel with a hand tool.",
@@ -2138,7 +2138,7 @@
             [
               "공급사",
               "가능한 형태",
-              "수령 가능 시각"
+              "수령 가능 요일"
             ],
             [
               "그레이브룩 유니폼스",
@@ -4222,12 +4222,12 @@
         ],
         "paragraphs": [
           "A small shop on Harriet Lane has changed how it counts local deliveries. The old report had a separate column for every street. By the end of the week the sheet was often {1} before all the drivers had checked in. Extra pages made it difficult to find the total.",
-          "{2} Those four numbers are used to mark the rows on one weekly sheet. The clerk enters the name of the customer on a separate record {3} several households can share a building. The drivers will see the names if they ask the desk for {4}.",
+          "{2} Those four numbers are used to mark the rows on one weekly sheet. The clerk enters the name of the customer on a separate record {3} several households can share a building. Drivers who need to consult that separate record should ask the desk for {4}.",
           "The manager will compare totals from the two methods once the new form has been used for a month. She will then decide whether to retire the old report."
         ],
         "paragraphsKo": [
           "해리엇 레인의 작은 가게가 인근 배송을 집계하는 방식을 바꿨다. 예전 양식에는 거리마다 별도 열이 있었다. 주말이 되면 모든 기사가 복귀 기록을 남기기 전부터 종이가 이미 {1}. 추가 용지 때문에 합계를 찾기 어려웠다.",
-          "{2} 숫자 네 개를 주간 양식 한 장의 행에 표시한다. 여러 가구가 같은 건물에 살 수 {3} 직원은 고객 이름을 별도 기록에 남긴다. 기사는 데스크에 {4} 달라고 하면 이름을 볼 수 있다.",
+          "{2} 숫자 네 개를 주간 양식 한 장의 행에 표시한다. 여러 가구가 같은 건물에 살 수 {3} 직원은 고객 이름을 별도 기록에 남긴다. 별도 기록을 확인해야 하는 기사는 데스크에 {4} 달라고 하면 된다.",
           "관리자는 새 양식을 한 달간 사용한 뒤 두 방식의 합계를 비교할 것이다. 그때 기존 양식을 폐기할지 결정한다."
         ],
         "questions": [
@@ -4309,7 +4309,7 @@
                 "그 기록을 보여"
               ]
             },
-            "explain": "(D) a separate record라는 단수의 앞 내용을 목적어 it으로 받는다. (A)의 복수, (B)의 재귀, (C)의 소유대명사는 이름이 적힌 별도 기록을 직접 가리키지 않는다. separate record 별도 기록."
+            "explain": "(D) “that separate record”가 데스크에 요청할 대상이므로 단수 목적격 it으로 받는다. (A) them은 복수이고 (B) itself는 재귀대명사이므로 주어인 기사들이 요청할 별도 기록을 대신할 수 없다. (C) theirs는 소유를 나타낸다. consult 기록 등을 참고하다."
           }
         ]
       },
@@ -4522,7 +4522,7 @@
               ],
               "q": "갠 씨가 오전 11시 6분에 “오늘 수프에 무대를 전부 내주죠”라고 말한 뜻은 무엇인가?"
             },
-            "explain": "(D) 다음 문자에서 옛 메뉴를 치우고 오늘 수프와 가격만 적겠다고 한다. (B)의 입구는 표시 위치이고 (C)의 인쇄소 일정은 바꾸지 않는다. (A)처럼 수프를 직접 전시한다는 말도 아니다. current 현재의."
+            "explain": "(D) 이나가 “write only the current soups and prices on the card”라고 답하므로 임시 카드에는 오늘 수프와 가격만 표시하자는 뜻이다. (A)는 이미 치우기로 한 메뉴, (B)는 좌석, (C)는 인쇄소 수정에 관한 말로 카드에 실을 내용을 설명하지 못한다. current 현재의."
           }
         ]
       },
@@ -4826,7 +4826,7 @@
               ],
               "q": "인사말 뒤 두 번째 문단에서 ‘rigid’와 뜻이 가장 가까운 것은?"
             },
-            "explain": "(D) 틀에 넣지 않고 받침에 기대도 몸체가 버티므로 stiff와 가깝다. (B)의 굽은 모양이나 (C)의 잘 보이지 않는 상태, (A)의 밝기는 판이 휘지 않는 성질과 다르다. lean 기대다.",
+            "explain": "(D) 지도 뒤의 판을 “lean it against the base without a full frame”할 수 있으므로 rigid는 형태를 유지하는 ‘빳빳한’에 가깝다. (A)는 밝기, (B)는 굽은 모양, (C)는 보이는지에 관한 말이다. lean against: ~에 기대다.",
             "ref": {
               "passage": 0,
               "paragraph": 2
@@ -5033,7 +5033,7 @@
             "type": "article",
             "title": "A grocery counter starts loaning cloth carriers",
             "body": [
-              "Greyfield Grocery used to offer a thick paper carrier to every household ordering more than two bags of flour. Some carriers failed in wet weather. The shop started keeping two sizes of cloth carrier at the dispatch desk. It charges nothing for the first week's use, but it asks for a deposit that can be collected either in the shop or at the Saturday market.",
+              "Greyfield Grocery used to offer a thick paper carrier to every household ordering more than two bags of flour. Some carriers tore in wet weather. The shop started keeping two sizes of cloth carrier at the dispatch desk. It charges nothing for the first week's use, but it asks for a deposit that can be collected either in the shop or at the Saturday market.",
               "Customers who buy flour regularly can keep the same carrier from one week to the next. The cashier records the bag's number on a narrow strip of paper. The shop washes the returned carriers and hangs them on the rack by the side door. It will attach a new number only if the original one has become unreadable.",
               "The owner will check how many carriers come back after eight weeks. If a large number stay out longer, she plans to remind customers about the deposit by printing its amount on the sales receipt."
             ]
@@ -5069,7 +5069,7 @@
               ],
               "q": "무엇 때문에 매장이 천 운반 가방을 도입했는가?"
             },
-            "explain": "(B) “Some carriers failed in wet weather”가 종이 대신 천을 빌려주는 계기다. (C)의 밀가루는 계속 판매하고 (A)의 가격 인하가 아니며 (D)의 보증금은 공구가 아닌 가방에 받는다. carrier 운반 가방."
+            "explain": "(B) “Some carriers tore in wet weather”가 종이 대신 천을 빌려주는 계기다. (C)의 밀가루는 계속 판매하고 (A)의 가격 인하가 아니며 (D)의 보증금은 공구가 아닌 가방에 받는다. carrier 운반 가방."
           },
           {
             "type": "detail",
@@ -5230,7 +5230,7 @@
               ],
               "q": "오후 1시 36분에 갠 씨가 “우리 사진에는 지붕만 나와요”라고 한 뜻은 무엇인가?"
             },
-            "explain": "(A) 위만 찍은 사진으로는 학교 직원이 수량을 확인할 수 없어 작업대에 네 개를 펼쳐 다시 찍기로 한다. (C)의 장소, (B)의 닫힘 자체, (D)의 행사장 사진이 아니라 모두 꺼내 찍어야 하는 상황이다. lay out 펼쳐 놓다."
+            "explain": "(A) 학교 측이 사진으로 “check the order”해야 하는데 한 조각이 가려졌다. 네 개를 작업대에 펼쳐 다시 찍으면 주문품 전체를 확인할 수 있다. (B)는 상자가 닫히는지, (C)와 (D)는 행사 장소에 관한 말이다. lay out 펼쳐 놓다."
           },
           {
             "type": "detail",
@@ -5251,7 +5251,7 @@
               ],
               "q": "새 사진에 자를 왜 넣어야 하는가?"
             },
-            "explain": "(D) 전에 비슷한 모양의 절반 크기 제품을 보냈으므로 자로 크기를 보여 준다. (A)의 잉크 건조, (C)의 번호 표시, (B)의 테이프 고정은 자를 사진에 넣는 이유가 아니다. half this size 이 크기의 절반."
+            "explain": "(D) 지난 주문에는 모양이 비슷하지만 “half this size”인 목판이 있었으므로 자를 함께 놓아 이번 목판의 크기를 보여 준다. (A)의 건조, (B)의 테이프 고정, (C)의 송장 번호 표시와 연결되는 지시는 없다. half this size 크기가 이것의 절반인."
           },
           {
             "type": "detail",
@@ -5635,7 +5635,7 @@
               ],
               "q": "어느 강사가 싱크대가 있는 부스를 써야 하는가?"
             },
-            "explain": "(A) 공지상 젖은 물감을 쓰면 싱크대가 필요하고 메일에서 휴고만 액상 물감을 쓴다. (B)의 분필은 마르고 (C)는 인쇄물, (D)는 종이 접기로 젖은 도구를 씻지 않는다. liquid paint 액상 물감.",
+            "explain": "(A) 공지의 “Any activity that uses wet paint”는 싱크대가 있는 부스에 배정된다. 이메일에서 휴고는 “liquid paint”를 가져온다. (B)의 분필, (C)의 인쇄물, (D)의 종이와 가위는 젖은 물감을 쓰는 재료가 아니다. sink 싱크대.",
             "crossRef": true
           },
           {
@@ -5657,7 +5657,7 @@
               ],
               "q": "누가 고정 콘센트가 있는 부스를 요청해야 하는가?"
             },
-            "explain": "(B) 공지에서 가동 중 옮길 수 없는 전동 공구는 고정 콘센트가 필요하고 메일에서 힐다의 바퀴가 해당한다. (D)의 강연, (C)의 붓, (A)의 가위는 그런 전동 장치를 쓰지 않는다. fixed socket 고정 콘센트.",
+            "explain": "(B) 공지는 “cannot be moved while running”인 전동 도구가 있으면 고정 콘센트 부스를 요청하라고 한다. 이메일의 바퀴는 “We cannot shift the wheel while it is switched on”에 해당한다. (A)는 가위, (C)는 붓, (D)는 인쇄물을 쓴다. fixed socket 고정 콘센트.",
             "crossRef": true
           },
           {
@@ -5717,7 +5717,7 @@
           {
             "title": "그림이 있는 냅킨 주문",
             "body": [
-              "홀런 패치는 식당을 위해 면 냅킨을 소량 인쇄합니다. 주문 전에 사각 이미지를 올리세요. 크기가 너무 큰 이미지는 줄일 수 있지만 그러려면 원본 파일이 필요합니다. 메시지로 받았다면 화면을 찍어 올리지 말고 보낸 사람에게 완전한 사본을 요청하세요.",
+              "홀런 패치는 식당을 위해 면 냅킨을 소량 인쇄합니다. 주문 전에 정사각형 이미지를 올리세요. 크기가 너무 큰 이미지는 줄일 수 있지만 그러려면 원본 파일이 필요합니다. 메시지로 받았다면 화면을 찍어 올리지 말고 보낸 사람에게 완전한 사본을 요청하세요.",
               "색이 세 가지 이상인 그림은 종이 교정본을 우편으로 보냅니다. 한두 가지 색의 그림은 전자 교정본을 보낼 수 있습니다. 매장이 아닌 거리 시장으로 배송해야 하면 밴 배송을 선택하세요. 기사가 매대를 찾을 수 있게 휴대 전화 번호를 요청할 것입니다.",
               "주문품은 최대 닷새 동안 온라인 장바구니에 남습니다. 그 이후 시스템은 다음 주 일정을 만들기 전에 장바구니를 비웁니다. 장바구니가 비워지기 전에 견적의 종이 사본이 필요하시면 연락하세요.",
               "완성 냅킨을 열두 장씩 묶어 포장합니다. 데스크마다 크기를 따로 나눠야 하면 인쇄 전에 알려 주세요. 알려 주신 탁자 이름을 바깥 상자마다 표시할 수 있습니다. 포장팀이 시안 파일을 열지 않고도 찾을 수 있게 배송 주소 옆에 탁자 이름을 적어 주세요."
@@ -5731,7 +5731,7 @@
               "제목: 사업자 고객 네 곳의 세부 정보"
             ],
             "body": [
-              "그로브 카페는 흰 면에 검은 그림을 씁니다. 헤이븐 그릴은 서로 다른 네 가지 색으로 칠한 부분가 있는 방패 디자인입니다. 아이비브리지 키친은 냅킨마다 모서리에 초록 잎 두 장을 원합니다. 힐 가든 웨어하우스는 단색 주황 로고를 원합니다. 그곳만 완성 주문을 토요일 시장으로 보내 달라고 했습니다. 나머지 세 곳은 직원이 있는 매장입니다.",
+              "그로브 카페는 흰 면에 검은 그림을 씁니다. 헤이븐 그릴은 서로 다른 색을 쓴 네 부분으로 된 방패 디자인입니다. 아이비브리지 키친은 냅킨마다 모서리에 초록 잎 두 장을 원합니다. 힐 가든 웨어하우스는 단색 주황 로고를 원합니다. 그곳만 완성 주문을 토요일 시장으로 보내 달라고 했습니다. 나머지 세 곳은 직원이 있는 매장입니다.",
               "인쇄하지 않은 흰 면의 가장 작은 견본을 보내 주시겠어요? 주문을 넣기 전에 구매 담당자들에게 보여 주겠습니다."
             ]
           }
@@ -5798,7 +5798,7 @@
               ],
               "q": "어느 고객은 교정본을 우편으로 받아야 하는가?"
             },
-            "explain": "(A) 웹페이지에서 세 가지 이상 색에는 종이 교정본을 보내고 이메일에 헤이븐의 방패 디자인만 여러 색이다. (D)의 검정, (B)의 초록, (C)의 주황 로고는 전자 교정본이 가능하다. proof 교정본.",
+            "explain": "(A) 안내는 “more than two colors”이면 종이 교정본을 우편으로 보낸다고 한다. 헤이븐의 도안에만 “four differently colored parts”가 있다. (B)는 초록, (C)는 주황, (D)는 흰 천에 검은 그림이므로 전자 교정본이 가능하다. proof 교정본.",
             "crossRef": true
           },
           {
@@ -5820,7 +5820,7 @@
               ],
               "q": "기사를 위해 휴대 전화 번호를 제공해야 할 고객은 어디인가?"
             },
-            "explain": "(D) 웹페이지는 시장 배송에 매대 확인용 번호를 요청하고 이메일에서 힐 가든만 시장으로 배송한다. (B), (A), (C)는 직원이 있는 각 매장에서 받는다. mobile number 휴대 전화 번호.",
+            "explain": "(D) 웹페이지의 “select delivery by van”은 거리 시장 배송에 적용되고, 기사에게는 휴대 전화 번호가 필요하다. 이메일의 힐 가든만 “taken to the Saturday market”을 요청했다. (A), (B), (C)는 직원이 있는 매장에서 받는다. mobile number 휴대 전화 번호.",
             "crossRef": true
           },
           {
@@ -6046,7 +6046,7 @@
               ],
               "q": "시연에 필요한 상자 중 어느 것이 오전 남은 자리를 받아야 하는가?"
             },
-            "explain": "(A) 메일에서 엽서 진열대와 물감 튜브가 정오 전 필요하다. 표에서 (A)의 물감은 전시장 결제이며 세워 갈 수 있어 공지상 (B)의 소유자 결제보다 우선이다. (C)는 오전에 쓸 필요가 없고 (D)는 눕혀야 한다. priority 우선권.",
+            "explain": "(A) 공지의 “Deliveries paid for by the gallery go first” 규정이 적용된다. 이메일상 “just one open place on the morning van”에 표의 전시장 부담·세워서 운반하는 H61을 싣는다. (B)는 소유자 비용, (C)와 (D)는 눕혀 실을 상자다. upright 세운 채.",
             "crossRef": true
           },
           {
@@ -6068,7 +6068,7 @@
               ],
               "q": "놓는 방향 때문에 오후 운행이 필요하면서 내일까지 쓸 수 없는 상자는 어느 것인가?"
             },
-            "explain": "(C) 공지상 눕혀야 하는 상자는 오후에 보내며 표의 스케치와 종이 견본이 해당한다. 이메일에서 정원 스케치만 내일까지 쓸 수 없다. (D)의 종이 견본은 언제든 쓰며 (B)와 (A)는 세울 수 있고 정오 전 필요하다. lie flat 눕혀 놓다.",
+            "explain": "(C) 공지는 “marked to lie flat”인 상자를 오후에 싣는다. 표의 I16은 눕혀 나르는 정원 스케치이며 이메일에는 “cannot use the garden sketches until tomorrow”라고 나온다. (D)는 눕히지만 사용일 제한이 없고 (A), (B)는 세운다. lie flat 눕혀 있다.",
             "crossRef": true
           },
           {
@@ -6277,7 +6277,7 @@
           },
           {
             "type": "detail",
-            "q": "Which requested tool cannot be ready on Tuesday?",
+            "q": "Of the tools requested for Tuesday, which cannot be ready that day?",
             "choices": [
               "G24",
               "H82",
@@ -6292,14 +6292,14 @@
                 "I57",
                 "G13"
               ],
-              "q": "요청한 공구 중 화요일에는 준비할 수 없는 것은 어느 것인가?"
+              "q": "화요일에 요청한 공구 중 그날 준비할 수 없는 것은 어느 것인가?"
             },
-            "explain": "(C) 이메일이 화요일에 원하는 것은 톱과 갈퀴이고, 표에서 톱 I57에는 날이 있다. 웹페이지상 날 보호대 시험은 수요일이다. (B)는 날 없는 재고이고, (A), (D)는 금요일까지 기다릴 수 있다. blade guard 날 보호대.",
+            "explain": "(C) 이메일에서 “the short saw and the rake on Tuesday”를 요청한다. 표의 I57은 날이 있는 톱이고 웹페이지에 따르면 기술자가 수요일에만 보호대를 시험한다. (B)는 날이 없는 재고이고 (A), (D)는 금요일 납품을 기다릴 수 있다. blade guard 날 보호대.",
             "crossRef": true
           },
           {
             "type": "detail",
-            "q": "Which eligible item needs the van for a Tuesday delivery?",
+            "q": "Of the tools requested for Tuesday, which can be delivered that day but needs the van?",
             "choices": [
               "H82",
               "G13",
@@ -6314,9 +6314,9 @@
                 "I57",
                 "G24"
               ],
-              "q": "화요일에 배송할 수 있는 물품 중 밴이 필요한 것은 어느 것인가?"
+              "q": "화요일에 요청한 공구 중 그날 배송할 수 있고 밴이 필요한 것은 어느 것인가?"
             },
-            "explain": "(A) 화요일에 요청한 두 개 중 시험 없이 받을 수 있는 갈퀴 H82의 손잡이는 120cm라 오토바이 한계를 넘는다. (C)는 수요일 시험이 필요하고 (D), (B)는 화요일 배송 요청이 아니다. handle length 손잡이 길이.",
+            "explain": "(A) 화요일에 요청한 톱과 갈퀴 중 H82는 날이 없고 재고가 있다. 손잡이가 120cm라 “longer than one meter”이면 오토바이로 보낼 수 없다는 규정에 따라 밴이 필요하다. (C)는 수요일 시험이 필요하고 (B), (D)는 금요일까지 기다릴 수 있다. handle 손잡이.",
             "crossRef": true
           },
           {
@@ -6500,7 +6500,7 @@
               ],
               "q": "웹페이지 세 번째 문단에서 ‘retain’과 뜻이 가장 가까운 것은?"
             },
-            "explain": "(A) 새 판의 구멍과 대조할 때 쓰도록 아래쪽 띠를 따로 보관하라고 한다. (C)와 (D)의 측정과 검사는 이후 대조에서 일어나며 (B)처럼 돌려주면 비교할 기준이 사라진다. dismantle 분해하다.",
+            "explain": "(A) “the holes in the new panel can be checked against that strip”이라고 했으므로 나중에 대조할 띠를 보관하라는 뜻이다. (B)처럼 돌려주면 띠가 없어지고, (C) 측정과 (D) 검사는 띠를 가지고 있으라는 지시 자체와 다르다. retain 보관하다.",
             "ref": {
               "passage": 0,
               "paragraph": 2
@@ -6546,7 +6546,7 @@
               ],
               "q": "사진을 제출하면 어느 판을 보증에 따라 일반 수거할 수 있는가?"
             },
-            "explain": "(D) 웹페이지에서 1년 내 재도색 없이 한 판이면 보증과 일반 수거가 가능하다. 이메일의 농산물과 제과 중 양식에서 G71만 한 판이다. (B)는 재도색 및 경첩, (C)는 2년 초과, (A)는 경첩으로 현장 점검이 필요하다. guarantee 보증.",
+            "explain": "(D) 웹페이지는 “Boards made from a single sheet”를 일반 수거하며 이메일상 농산물 통로와 제과 코너 판은 “six months ago”에 샀고 재도색하지 않았다. 표의 G71만 그중 한 판이다. (A)는 경첩식, (B)는 재도색, (C)는 2년을 넘겼다. guarantee 보증.",
             "crossRef": true
           },
           {
@@ -6568,7 +6568,7 @@
               ],
               "q": "어느 판이 보증 수거 전에 방문 점검을 받아야 하는가?"
             },
-            "explain": "(A) 웹페이지의 보증·경첩 규칙과 이메일의 날짜·재도색 여부, 양식의 구조를 조합하면 제과 코너의 H56이다. (D)는 한 판, (B)는 경첩이 있지만 칠했고 (C)는 기간이 지나 보증이 안 된다. on-site 현장의.",
+            "explain": "(A) 웹페이지의 “a hinged section must be inspected at the owner's location”은 표에서 경첩식인 제과 코너 H56에 해당한다. 구매 때부터 “Neither has been repainted”라고 확인된 두 판 중 하나다. (B)는 다시 칠했고 (C)는 기간 초과, (D)는 한 판 구조다. hinged 경첩이 달린.",
             "crossRef": true
           },
           {
