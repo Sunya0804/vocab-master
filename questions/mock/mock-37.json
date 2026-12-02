@@ -80,7 +80,7 @@
         "answer": 0,
         "ko": {
           "choices": [
-            "남자가 탁자 위로 종이 한 장을 들어 올리고 있다.",
+            "남자가 탁자 위에 종이 한 장을 들고 있다.",
             "남자가 창밖을 내다보고 있다.",
             "남자가 머리 위 선반에 가방을 올리고 있다.",
             "남자 맞은편 좌석에 사람이 앉아 있다."
@@ -217,7 +217,7 @@
         "q": "Did the appraiser measure the warehouse?",
         "choices": [
           "The warehouse is on Oakridge Road.",
-          "Yes, the appraiser called me.",
+          "What is the appraiser's phone number?",
           "She's coming back with a laser measure."
         ],
         "answer": 2,
@@ -225,7 +225,7 @@
           "q": "감정평가사가 창고 치수를 쟀나요?",
           "choices": [
             "창고는 오크리지 로드에 있어요.",
-            "네, 감정평가사가 저에게 전화했어요.",
+            "감정평가사 전화번호가 어떻게 되나요?",
             "레이저 측정기를 가지고 다시 올 거예요."
           ]
         },
@@ -233,7 +233,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "“She's coming back with a laser measure”에서 감정사가 측정기를 갖고 다시 올 예정이라 (C)다. (A) 창고의 주소로는 측정이 끝났는지 알 수 없고, (B) 전화가 왔다고 해서 치수를 쟀다는 뜻은 아니다. laser measure는 레이저 거리 측정기다.",
+        "explain": "“She's coming back with a laser measure”에서 감정사가 측정기를 갖고 다시 올 예정이라 (C)다. (A) 창고의 주소로는 측정이 끝났는지 알 수 없고, (B) 감정평가사의 전화번호를 묻는 말은 창고를 쟀는지 답하지 않는다. laser measure는 레이저 거리 측정기다.",
         "test": 37,
         "id": "m-p2-37-02",
         "choiceOrder": [
@@ -392,7 +392,7 @@
         "difficulty": 2,
         "q": "Why did the plaintiff reject the settlement?",
         "choices": [
-          "The settlement was confidential.",
+          "The settlement papers are on my desk.",
           "The hearing starts at nine.",
           "He wants the medical costs covered in full."
         ],
@@ -400,7 +400,7 @@
         "ko": {
           "q": "원고가 왜 합의를 거부했나요?",
           "choices": [
-            "합의 내용은 비밀이었어요.",
+            "합의 서류는 제 책상에 있어요.",
             "심리는 9시에 시작해요.",
             "그는 의료비 전액 보상을 원해요."
           ]
@@ -409,7 +409,7 @@
           "repeat-word",
           "wh-mismatch"
         ],
-        "explain": "“He wants the medical costs covered in full”에서 치료비 전액 보장이 합의에 필요해서 (C)다. (A) 합의의 기밀 여부만 말하고 요구한 보상과 연결하지 않으며, (B) 오전 9시는 심리 시작 시각이다. cover in full은 비용을 전액 부담하는 것이다.",
+        "explain": "“He wants the medical costs covered in full”에서 치료비 전액 보장이 합의에 필요해서 (C)다. (A) 합의 서류의 위치만 알려 주고 거절 이유는 설명하지 않으며, (B) 오전 9시는 심리 시작 시각이다. cover in full은 비용을 전액 부담하는 것이다.",
         "test": 37,
         "id": "m-p2-37-08",
         "choiceOrder": [
@@ -755,7 +755,7 @@
         "q": "Is the property insured against flooding?",
         "choices": [
           "The property tax is due soon.",
-          "Yes, the river is nearby.",
+          "How far is the river from the property?",
           "The policy excludes it, unfortunately."
         ],
         "answer": 2,
@@ -763,7 +763,7 @@
           "q": "그 부동산이 홍수 피해 보상 대상인가요?",
           "choices": [
             "재산세 납부 기한이 곧 다가와요.",
-            "네, 강이 가까이 있어요.",
+            "그 부동산에서 강까지는 얼마나 먼가요?",
             "아쉽지만 보험에서 제외돼 있어요."
           ]
         },
@@ -771,7 +771,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“The policy excludes it, unfortunately”에서 홍수 피해가 보장 범위에서 빠지므로 (C)다. (A) 재산세 납부는 보험 범위와 별개이고, (B) 강이 가깝다고 해서 홍수 보험에 가입했다는 뜻은 아니다. exclude는 보장 대상에서 제외하는 것이다.",
+        "explain": "“The policy excludes it, unfortunately”에서 홍수 피해가 보장 범위에서 빠지므로 (C)다. (A) 재산세 납부는 보험 범위와 별개이고, (B) 강까지의 거리를 묻는 말이라 보험 보장 여부를 알려 주지 않는다. exclude는 보장 대상에서 제외하는 것이다.",
         "test": 37,
         "id": "m-p2-37-20",
         "choiceOrder": [
@@ -901,15 +901,15 @@
         "choices": [
           "The seller wants to keep the appliances.",
           "We're expecting it back this afternoon.",
-          "Yes, the purchase price was fair."
+          "The purchase price was fair."
         ],
         "answer": 1,
         "ko": {
-          "q": "매도자가 매매 계약서에 아직 서명하지 않았나요?",
+          "q": "매도자가 매매 계약서에 서명한 상태인가요?",
           "choices": [
             "매도자는 가전제품을 남기고 싶어 해요.",
             "오늘 오후면 돌아올 것으로 보고 있어요.",
-            "네, 매매 가격은 적절했어요."
+            "매매 가격은 적절했어요."
           ]
         },
         "trap": [
@@ -963,11 +963,11 @@
         ],
         "scriptKo": [
           "안녕하세요, 핀워스 법률 사무소예요. 무엇을 도와드릴까요?",
-          "10시에 유언장에 서명하기로 했어요. 여권과 상속인 명단을 가져왔어요.",
+          "10시에 유언장에 서명하기로 했어요. 여권과 유언장 수혜자 명단을 가져왔어요.",
           "고마워요. 유언장에 이름이 없는 증인도 한 분 필요해요.",
           "이웃이 함께 왔어요. 로비에서 기다리고 있어요.",
           "그분이 서명에 증인으로 입회할 수는 있지만, 이 유언에 따른 수익자일 수는 없어요.",
-          "괜찮아요. 그분은 상속인이 아니에요.",
+          "괜찮아요. 그분은 이 유언장에 적힌 수혜자가 아니에요.",
           "그럼 준비됐네요. 커닝엄 변호사가 몇 분 뒤에 뵐 거예요.",
           "좋아요. 오늘 딸에게 줄 사본도 하나 받고 싶어요."
         ],
@@ -1009,7 +1009,7 @@
               "choices": [
                 "서명된 부동산 증서",
                 "증인 진술서",
-                "신분증과 상속인 명단",
+                "신분증과 유언장 수혜자 명단",
                 "법원 명령서 사본"
               ]
             },
@@ -1365,7 +1365,7 @@
           },
           {
             "type": "detail",
-            "q": "What does the man say about the current rate?",
+            "q": "What does the man say about the quoted rate?",
             "choices": [
               "It will fall in July",
               "It is only valid until the end of the month",
@@ -1374,7 +1374,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "남자는 현재 임대료에 대해 무엇이라고 하는가?",
+              "q": "남자는 제시한 임대료에 대해 무엇이라고 하는가?",
               "choices": [
                 "7월에 인하된다",
                 "이번 달 말까지만 유효하다",
@@ -1784,7 +1784,7 @@
         "scriptKo": [
           "라크스퍼 집의 거래 완료일을 15일에서 22일로 미뤄야 해요.",
           "왜 늦어지나요? 매수자는 이미 대출 서류에 서명했는데요.",
-          "권리 조사에서 예전 공공시설 통행권이 제대로 등록되지 않은 것이 발견됐어요.",
+          "권리 조사에서 공공설비를 설치·관리할 수 있는 기존 토지 이용권이 제대로 등록되지 않은 것이 발견됐어요.",
           "그 문제를 해결하는 데 얼마나 걸리나요?",
           "공공시설 회사가 빨리 답하면 보통 일주일이에요.",
           "공공시설 회사에 전화해서 우선 처리를 요청해 주실 수 있나요?",
@@ -1818,7 +1818,7 @@
           },
           {
             "type": "detail",
-            "q": "What have the buyers already arranged?",
+            "q": "What have the buyers already arranged for the sixteenth?",
             "choices": [
               "A hotel room",
               "A new loan",
@@ -1827,7 +1827,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "매수자는 이미 무엇을 준비했는가?",
+              "q": "매수자는 16일에 무엇을 하기로 이미 잡아 두었는가?",
               "choices": [
                 "호텔 객실",
                 "새 대출",
@@ -1835,7 +1835,7 @@
                 "이사 업체"
               ]
             },
-            "explain": "“They've already booked movers for the sixteenth”라서 (D)다. (A) 숙박 예약을 말하지 않고, (B) 기존 대출 문서에 서명했으며, (C) 권리 조사는 이사 예약과 별개다. movers는 짐을 옮기는 이사업체다."
+            "explain": "“They've already booked movers for the sixteenth”에서 16일로 예약한 것은 (D)의 이사 업체다. (A)의 호텔 객실 예약은 나오지 않는다. (B)의 대출은 관련 서류에 이미 서명했고, (C)의 주택 검사 일정도 16일로 잡았다는 말은 없다. movers는 짐을 운반하는 이사 업체다."
           },
           {
             "type": "suggest",
@@ -2191,7 +2191,7 @@
             "q": "Why is the premium package unsuitable?",
             "choices": [
               "It is well above the client's budget",
-              "It lacks a monthly report",
+              "It offers no hotline.",
               "It includes no site visits",
               "It requires a longer contract"
             ],
@@ -2200,12 +2200,12 @@
               "q": "프리미엄 패키지가 왜 적합하지 않은가?",
               "choices": [
                 "고객사 예산을 크게 넘어서",
-                "월간 보고서가 없어서",
+                "핫라인을 제공하지 않아서",
                 "현장 방문이 없어서",
                 "계약 기간이 더 길어서"
               ]
             },
-            "explain": "“Their limit is six thousand dollars a month … it's well above that”라서 월 7,500달러짜리 프리미엄은 (A)다. (B) 오히려 더 자주 보고하고, (C) 분기 두 번 방문하며, (D) 계약 기간은 판단에 나오지 않는다. well above는 기준을 훨씬 넘는다는 뜻이다."
+            "explain": "고객사 한도는 월 6,000달러이며 프리미엄의 7,500달러는 “well above that”이므로 (A)다. (B)와 달리 프리미엄에는 핫라인이 있다. (C)와 달리 현장 방문도 분기 두 번 제공한다. (D)의 계약 기간은 패키지 비교 조건으로 나오지 않는다."
           },
           {
             "type": "detail",
@@ -2596,7 +2596,7 @@
           "동쪽 로비의 승객용 엘리베이터 두 대가 내일 9시부터 1시까지 점검을 받습니다.",
           "그 시간에는 서쪽 엘리베이터나 우편실 옆 계단을 이용해 주세요.",
           "서쪽 엘리베이터는 더 작으니 장비를 옮기실 때는 시간을 넉넉히 두세요.",
-          "화물용 엘리베이터는 배송용으로 배정되니 문을 잡고 계시지 말아 주세요.",
+          "화물용 엘리베이터는 배송용으로 배정되니 문이 열린 채로 붙들어 두지 말아 주세요.",
           "택배를 기다리시는 분은 운전기사를 위층에서 만나지 마시고, 안내 데스크에 연락을 요청해 주세요.",
           "이번 점검은 안전 규정에 따라 매년 하는 것이며, 1시에 정상 운행이 재개됩니다."
         ],
@@ -3308,7 +3308,7 @@
                 "집주인이 보증금을 돌려줘야 한다"
               ]
             },
-            "explain": "“Provided the new occupant passes the same reference check”에서 새 입주자를 받는 데 따른 조건을 제시하고, 보증금도 올리자고 해 (A)다. (B) 임대료 인하가 아니고, (C) 아직 초과 지급했다는 뜻이 아니며, (D) 보증금을 반환하라고 하지 않는다. additional occupant는 새로 늘어나는 거주자다."
+            "explain": "“The deposit should rise to cover the additional occupant”는 한 명이 더 살게 되면 그에 맞춰 보증금을 높이자는 뜻이라 (A)다. (B) 임대료 인하가 아니고, (C) 아직 초과 지급했다는 뜻이 아니며, (D) 보증금을 반환하라고 하지 않는다. additional occupant는 새로 늘어나는 거주자다."
           },
           {
             "type": "next",
@@ -3377,8 +3377,8 @@
           "많은 분이 사전 승인이라는 말을 듣고 은행이 돈을 빌려 주기로 했다고 생각하십니다.",
           "그렇지 않습니다. 소득과 저축을 검토한 사람이 승인 가능성이 높다고 판단했다는 뜻이에요.",
           "이 차이는 매수 제안을 할 때 중요합니다. 매도인의 중개인이 자금이 얼마나 확실한지 묻기 때문입니다.",
-          "최근 석 달 은행 거래 내역, 최근 급여명세서 두 장, 보증금 증여 증빙을 가져오세요.",
-          "증여받은 보증금은 증여자가 갚을 필요가 없다는 확인서에 서명해야만 본인 자금으로 인정해 드립니다.",
+          "최근 석 달 은행 거래 내역, 최근 급여명세서 두 장, 매수 자금으로 받은 증여금의 증빙을 가져오세요.",
+          "증여자가 매수인이 그 돈을 갚을 필요가 없다는 확인서에 서명하면 매수인 본인의 자금으로 인정해 드립니다.",
           "그 확인서가 없으면 증여금은 대출 가능 금액에서 빼야 합니다.",
           "이제 동료가 점검표를 나눠 드리고, 마지막에 질문을 받겠습니다."
         ],
@@ -3419,12 +3419,12 @@
               "q": "화자가 \"증여자가 서명해야만 증여금을 본인 자금으로 인정합니다\"라고 말한 의도는 무엇인가?",
               "choices": [
                 "증여는 절대 인정되지 않는다",
-                "증여 보증금은 서면 확인이 필요하다",
+                "매수 자금으로 받은 증여금은 서면 확인이 필요하다",
                 "증여자가 강연에 참석해야 한다",
                 "증여금은 매달 갚아야 한다"
               ]
             },
-            "explain": "“A letter confirming it never has to be repaid”가 필요하므로 증여금을 문서로 확인하는 (B)가 답이다. (A) 편지가 있으면 자금으로 인정하고, (C) 증여자가 직접 방문할 필요는 없으며, (D) 돈을 돌려줄 의무가 없어야 한다. deposit gift는 계약금을 마련하라고 받은 증여금이다."
+            "explain": "“A letter confirming it never has to be repaid”가 필요하므로 증여금을 문서로 확인하는 (B)가 답이다. (A) 편지가 있으면 자금으로 인정하고, (C) 증여자가 직접 방문할 필요는 없으며, (D) 돈을 돌려줄 의무가 없어야 한다. deposit gift는 주택을 살 때 본인이 부담할 자금의 일부로 받은 증여금이다."
           },
           {
             "type": "next",
@@ -3763,11 +3763,11 @@
           "rented out",
           "rental",
           "rented",
-          "renting"
+          "has rented"
         ],
         "answer": 1,
         "ko": "그 임대차 계약은 세입자가 서면 동의를 받으면 아파트를 전대할 수 있도록 허용한다.",
-        "explain": "(B) rental agreement는 임대한 집의 사용 조건을 정하는 임대차 계약을 뜻한다. (A) rented out은 임대로 내놓은 상태를 나타낸다 / (C) rented는 이미 빌린 물건을 꾸미는 분사다 / (D) renting은 빌리는 행위로, 이 자리에서 약정의 종류를 나타내는 표현은 rental이다. sublet은 자신이 빌린 공간을 다른 사람에게 다시 임대하다라는 뜻이다."
+        "explain": "(B) “rental agreement”는 집을 빌려 쓰는 조건을 정하는 계약이다. (A) rented out은 공간을 임대한 상태를 나타내므로 약정의 종류를 말하지 않는다. (C) rented는 빌린 물건이나 공간을 꾸민다. (D) has rented에는 동사 has가 있어 The와 agreement 사이에서 명사를 꾸미지 못한다. sublet은 빌린 공간을 다른 사람에게 다시 임대하다는 뜻이다."
       },
       {
         "id": "m-p5-37-02",
@@ -3809,13 +3809,13 @@
         "q": "The tenant ------- in the apartment for six years when the landlord announced the sale.",
         "choices": [
           "lives",
-          "lived",
+          "was lived",
           "has lived",
           "had lived"
         ],
         "answer": 3,
         "ko": "집주인이 매각을 발표했을 때 세입자는 그 아파트에서 6년째 살고 있었다.",
-        "explain": "“for six years when the landlord announced the sale”에서 발표 시점까지 앞서 6년을 거주했으므로 (D) had lived다. (A) lives는 현재의 상태고, (B) lived는 발표 전까지 쌓인 기간을 명확히 나타내지 않는다. (C) has lived는 지금을 기준으로 한다. announce a sale은 매각 계획을 공식적으로 알리다라는 뜻이다."
+        "explain": "“for six years when the landlord announced the sale”에서 과거인 발표일까지 6년간 거주했으므로 (D) had lived가 맞다. (A) lives는 현재 거주, (C) has lived는 지금까지의 거주를 뜻한다. (B) was lived는 수동형인데, 사람인 세입자는 lived in의 행위 주체여야 한다."
       },
       {
         "id": "m-p5-37-05",
@@ -3862,7 +3862,7 @@
           "so"
         ],
         "answer": 2,
-        "ko": "시내 사무실은 공항 근처 사무실보다 임대료가 덜 비싸다.",
+        "ko": "시내 사무실은 공항 근처의 사무실보다 비용이 덜 든다.",
         "explain": "“than the one near the airport”와 이어 두 사무실의 비용을 비교하려면 (C) less가 필요하다. (A) very는 가격이 비싸다는 걸 강조하고, (B) too는 기준보다 지나치다는 뜻이다. (D) so는 정도가 크다고 나타낼 때 쓴다. less expensive than은 비교한 대상보다 덜 비싸다라는 뜻이다."
       },
       {
@@ -4248,11 +4248,11 @@
         ],
         "paragraphs": [
           "A commercial building can look perfect on the outside and still carry a legal problem that takes months to {1}. An old utility easement, an unresolved boundary line, or a previous owner's unpaid lien may not appear in the seller's paperwork. Buyers who discover such a claim after closing usually pay the legal costs themselves. Queensberry Title finds these issues while there is still time to negotiate.",
-          "Our standard search covers the past forty years and includes a {2} review of municipal records. Our analysts {3} more than 1,200 searches last year. That figure included 300 requests from buyers who had already signed a contract, which is exactly the situation we advise against. You receive a written report that you can share with your lender. Order a search before you sign, not after. {4}"
+          "Our standard search covers the past forty years and includes a {2} review of municipal records. Our analysts {3} more than 1,200 searches last year. That figure included 300 requests from buyers who had already signed a contract, which is exactly the situation we advise against. You receive a written report that you can share with your lender. Order a search before you sign, not after. A title problem that comes to light after signing may hold up the sale. {4} That cost difference is why an early search is worth paying for."
         ],
         "paragraphsKo": [
-          "겉보기에 완벽한 상업용 건물도 {1}하는 데 몇 달이 걸리는 법적 문제를 안고 있을 수 있습니다. 오래된 공용지역권, 해결되지 않은 경계선, 이전 소유주의 미납 유치권은 매도인의 서류에 나타나지 않을 수 있습니다. 매매 완료 후에 그런 권리 주장을 발견한 매수자는 보통 법적 비용을 스스로 부담합니다. 퀸즈베리 타이틀은 협상할 시간이 남아 있을 때 이런 문제를 찾아냅니다.",
-          "저희의 표준 조사는 지난 40년을 대상으로 하며 시 기록에 대한 {2} 검토를 포함합니다. 저희 분석가들은 작년에 1,200건이 넘는 조사를 {3}. 그 수치에는 이미 계약서에 서명한 뒤에 의뢰한 매수자 300건이 포함되어 있었는데, 이는 바로 저희가 권하지 않는 상황입니다. 귀하께서는 대출 기관과 공유할 수 있는 서면 보고서를 받으시게 됩니다. 서명한 뒤가 아니라 서명하기 전에 조사를 의뢰하십시오. {4}"
+          "겉보기에 완벽한 상업용 건물도 {1}하는 데 몇 달이 걸리는 법적 문제를 안고 있을 수 있습니다. 오래된 공용지역권, 해결되지 않은 경계선, 이전 소유주의 미납 채무에 설정된 담보권은 매도인의 서류에 나타나지 않을 수 있습니다. 매매 완료 후에 그런 권리 주장을 발견한 매수자는 보통 법적 비용을 스스로 부담합니다. 퀸즈베리 타이틀은 협상할 시간이 남아 있을 때 이런 문제를 찾아냅니다.",
+          "저희의 표준 조사는 지난 40년을 대상으로 하며 시 기록에 대한 {2} 검토를 포함합니다. 저희 분석가들은 작년에 1,200건이 넘는 조사를 {3}. 그 수치에는 이미 계약서에 서명한 뒤에 의뢰한 매수자 300건이 포함되어 있었는데, 이는 바로 저희가 권하지 않는 상황입니다. 귀하께서는 대출 기관과 공유할 수 있는 서면 보고서를 받으시게 됩니다. 서명하기 전에 조사를 의뢰하십시오. 서명하고 나서 권리 문제가 드러나면 거래가 지연될 수 있습니다. {4} 이러한 비용 차이 때문에 미리 조사에 돈을 들일 가치가 있습니다."
         ],
         "questions": [
           {
@@ -4331,7 +4331,7 @@
                 "그 단계에서의 지연은 조사 비용보다 훨씬 큰 손실을 줄 수 있습니다."
               ]
             },
-            "explain": "“Order a search before you sign” 다음에 조사 지연이 조사비보다 더 큰 손실을 낳을 수 있다는 (D)가 이유를 보탠다. (A) 정액 견적은 발생 가능한 지연 손실을 설명하지 않고, (B) 소식지는 다른 상품이며, (C) 주택 대출의 보험 요건은 서명 전 조사 이유와 다르다. at that stage는 바로 앞의 거래 단계에서라는 뜻이다.",
+            "explain": "빈칸 앞에서는 계약에 서명한 뒤 권리 문제가 드러나면 거래가 지연된다고 한다. 뒤의 “That cost difference”가 가리킬 비교를 제시하는 문장은 (D)다. (A)의 고정 수수료는 거래 지연에 드는 비용과 비교하지 않는다. (B)는 소식지 발행, (C)는 대출 기관의 보험 요건만 설명하므로 그 비용 차이의 선행 근거가 될 수 없다.",
             "blank": 4,
             "answer": 3
           }
@@ -4356,12 +4356,12 @@
         ],
         "paragraphs": [
           "We have finished our review of the draft lease for your new store on Market Street. Most of the terms are {1}, but three clauses need attention before you sign.",
-          "The first clause makes you responsible for structural repairs for the entire building, not just the shop. {2} We suggest limiting that obligation to the interior of your unit. The second clause sets the rent increase at eight percent, while similar leases in Larkspur average four.",
+          "The first clause makes you responsible for structural repairs for the entire building, not just the shop. {2} To avoid that added expense, we suggest limiting that obligation to the interior of your unit. The second clause sets the rent increase at eight percent, while similar leases in Larkspur average four.",
           "The third clause concerns the security deposit, and it is the most {3} of the three. The landlord has asked for six months of rent, which is unusually high for a shop of this size. {4}, we recommend offering three months and citing the four comparable leases we have enclosed."
         ],
         "paragraphsKo": [
           "마켓 스트리트의 새 매장 임대차 초안 검토를 마쳤습니다. 대부분의 조건은 {1} 편이지만, 서명 전에 세 조항을 살펴야 합니다.",
-          "첫 조항은 매장뿐 아니라 건물 전체의 구조 보수를 귀사의 책임으로 만듭니다. {2} 저희는 그 의무를 귀사 점포 내부로 한정할 것을 제안합니다. 둘째 조항은 임대료 인상을 8퍼센트로 정하고 있는데, 라크스퍼의 비슷한 임대차는 평균 4퍼센트입니다.",
+          "첫 조항은 매장뿐 아니라 건물 전체의 구조 보수를 귀사의 책임으로 만듭니다. {2} 그 추가 비용을 피하려면, 저희는 그 의무를 귀사 점포 내부로 한정할 것을 제안합니다. 둘째 조항은 임대료 인상을 8퍼센트로 정하고 있는데, 라크스퍼의 비슷한 임대차는 평균 4퍼센트입니다.",
           "셋째 조항은 보증금에 관한 것으로, 세 조항 중 가장 {3} 부분입니다. 임대인은 이 규모의 매장으로는 이례적으로 높은 6개월치 임대료를 요구했습니다. {4} 저희는 3개월치를 제시하고 함께 보내 드린 네 건의 비교 임대차를 근거로 제시할 것을 권합니다."
         ],
         "questions": [
@@ -4401,7 +4401,7 @@
                 "그 건물은 1962년에 지어졌고 두 번 개조되었습니다."
               ]
             },
-            "explain": "“Responsible for structural repairs for the entire building”에 이어 전체 건물의 비용이 임차인에게 돌아갈 위험을 밝히는 (C)가 맞다. (A) 전면 도색은 구조 수리 비용과 다르고, (B) 지난 검토는 이 조항의 영향이 아니며, (D) 준공 연도는 부담 주체를 설명하지 않는다. structural repair는 건물 구조 자체에 필요한 수리다.",
+            "explain": "“To avoid that added expense”에는 앞서 제시한 추가 비용이 필요하다. 건물 전체의 보수를 맡으면 연간 비용이 수천 달러 늘 수 있다는 (C)가 그 근거다. (A)의 전면 도색 약속에는 세입자가 낼 추가 비용이 나오지 않는다. (B)의 과거 검토 경험과 (D)의 준공 연도와 개보수 내역도 그 추가 비용을 제시하지 않는다.",
             "blank": 2,
             "answer": 2
           },
@@ -4497,19 +4497,19 @@
             "type": "vocab",
             "choices": [
               "inquires",
-              "acquires",
+              "counts",
               "requires",
               "retires"
             ],
             "ko": {
               "choices": [
-                "묻다",
-                "획득하다",
-                "필요로 하다",
-                "은퇴하다"
+                "문의한다",
+                "센다",
+                "필요하다",
+                "은퇴한다"
               ]
             },
-            "explain": "사진마다 날짜와 방을 밝히는 설명이 필요하므로 (C) requires를 쓴다. (A) inquires는 사람이 무엇을 문의하는 일, (B) acquires는 물건이나 기술을 얻는 일, (D) retires는 은퇴하거나 사용을 중단하는 일이다. caption은 사진에 붙이는 설명 글이다.",
+            "explain": "“a short caption giving the room and the date”를 모든 사진에 붙여야 한다는 지시이므로 (C) requires가 맞다. (A) inquires는 누군가가 정보를 묻는 행동이고, (B) counts는 개수를 세는 뜻이다. (D) retires는 은퇴하거나 장비를 사용하지 않게 된다는 뜻으로 사진 설명에 관한 의무를 전달하지 못한다.",
             "blank": 2,
             "answer": 2
           },
@@ -4574,12 +4574,12 @@
         ],
         "paragraphs": [
           "We are ready to begin the second phase of your distribution review. Our analysts will visit the Larkspur and Morven depots during the week of September 8. To keep the visits short, we would like to {1} the interviews so that no more than six employees are away from the floor at once.",
-          "Each visit will take about three hours. {2} The interviews will be followed by a short walk through the loading area, where our analysts will time how long it takes to load a typical outbound trailer.",
+          "Each visit will take about three hours. {2} The remaining hour is for a walk through the loading area, where our analysts will time how long it takes to load a typical outbound trailer.",
           "Please ask your depot managers to review the draft interview list and send comments by August 29. Once the interviews are booked, we normally cannot move a depot visit. {3}, we can make an exception and move the Morven session to the following week if that helps during your peak season. Last year's review at the Oakridge depot {4} two weeks longer than planned because the list changed repeatedly."
         ],
         "paragraphsKo": [
           "귀사의 유통 검토 2단계를 시작할 준비가 되었습니다. 저희 분석가들이 9월 8일이 있는 주에 라크스퍼와 모번 차고지를 방문할 예정입니다. 방문을 짧게 유지하기 위해, 한 번에 여섯 명을 넘는 직원이 현장을 비우지 않도록 면담 일정을 {1} 싶습니다.",
-          "방문은 각각 세 시간 정도 걸립니다. {2} 면담 뒤에는 하역 구역을 짧게 둘러보며, 분석가들이 일반적인 출고용 트레일러 한 대에 짐을 싣는 데 걸리는 시간을 잽니다.",
+          "방문은 각각 세 시간 정도 걸립니다. {2} 남은 한 시간 동안 하역 구역을 둘러보며, 분석가들이 일반적인 출고용 트레일러 한 대에 짐을 싣는 데 걸리는 시간을 잽니다.",
           "차고지 관리자분들께 면담 초안 목록을 검토하시고 8월 29일까지 의견을 보내 달라고 요청해 주십시오. 면담 일정이 확정되면 대개 차고지 방문을 옮길 수 없습니다. {3} 성수기에 도움이 된다면 모번 일정만 예외로 다음 주로 미룰 수 있습니다. 작년 오크리지 차고지 검토는 목록이 자주 바뀌는 바람에 계획보다 2주 더 {4}."
         ],
         "questions": [
@@ -4619,7 +4619,7 @@
                 "야간 근무 운전기사는 대신 전화로 면담하겠습니다."
               ]
             },
-            "explain": "방문은 세 시간이고 “The interviews will be followed by a short walk”라고 하므로 면담을 먼저 두 시간 한다는 (C)가 맞다. (A) 질문 사전 발송, (B) 식당 운영, (D) 야간 근무자 전화 면담은 현장 방문의 시간 배분을 제시하지 않는다. be followed by는 다음 순서로 이어진다는 뜻이다.",
+            "explain": "방문이 세 시간인 가운데 빈칸 뒤의 “The remaining hour”를 설명하려면 두 시간을 어디에 쓰는지가 먼저 나와야 한다. (C)는 처음 두 시간을 면담에 쓴다고 밝혀 남은 한 시간의 하역 구역 방문과 이어진다. (A)의 질문지 발송 시기, (B)의 구내식당 운영, (D)의 야간 근무자 전화 면담에는 현장 방문 중 소요되는 두 시간이 나오지 않는다.",
             "blank": 2,
             "answer": 2
           },
@@ -4714,7 +4714,7 @@
           {
             "title": "다른 결제 지역에서 온 수표",
             "lines": [
-              "밴스 씨가 라크스퍼 소재 은행이 발행한 9,400달러 수표를 가지고 창구에 와 있습니다. 우리 시스템은 14일까지 자금을 보류하고 있습니다.",
+              "밴스 씨가 라크스퍼 소재 은행 계좌에서 지급되는 9,400달러 수표를 가지고 창구에 와 있습니다. 우리 시스템은 14일까지 자금을 보류하고 있습니다.",
               "즉시 입금 규정을 적용할 만큼 오래 거래한 고객인가요?",
               "6년 거래했지만, 그 규정은 같은 결제 지역 은행의 수표에만 적용됩니다. 라크스퍼는 그 지역 밖입니다.",
               "그러면 창구에서 설명하는 대신 제가 전화하겠습니다. 금요일에 공급업체에 대금을 지급해야 해서 미리 알고 싶어 할 겁니다.",
@@ -4738,7 +4738,7 @@
               "q": "수표가 보류되는 이유는 무엇인가?",
               "choices": [
                 "신규 고객이 작성했기 때문이다.",
-                "결제 지역 밖의 은행이 발행했기 때문이다.",
+                "결제 지역 밖 은행의 계좌에서 지급되기 때문이다.",
                 "금액이 지점 한도를 넘기 때문이다.",
                 "입금일보다 늦은 날짜가 적혀 있기 때문이다."
               ]
@@ -5315,7 +5315,7 @@
             "body": [
               "킹스미어 은행은 라크스퍼 지점의 창구 세 개를 화상 단말기로 교체했습니다. 고객이 수화기를 들면 중앙 사무소의 상담원이 화면에 나타나 예금, 인출, 계좌 변경을 처리합니다.",
               "은행은 이번 변경이 인력 감축을 위한 것이 아니라고 밝혔습니다. 이전에 지점에서 일하던 상담원들은 이제 여섯 개 지점의 통화를 처리하며, 10분 넘게 기다리는 고객 수는 절반으로 줄었습니다. 예전에는 줄을 서야 했던 일반 거래를 약 4분 만에 마칠 수 있습니다.",
-              "모든 고객이 만족하는 것은 아닙니다. 70세 이상 계좌 보유자를 대상으로 한 설문에서 대부분이 창구 직원을 선호했고, 은행은 이들을 위해 창구 하나를 열어 두었습니다. 지점장은 거래량이 비용을 정당화하지 못하는 가장 작은 지점 두 곳에는 단말기를 도입하지 않을 것이라고 말했습니다."
+              "모든 고객이 만족하는 것은 아닙니다. 70세를 넘은 계좌 보유자를 대상으로 한 설문에서 대부분이 창구 직원을 선호했고, 은행은 이들을 위해 창구 하나를 열어 두었습니다. 지점장은 거래량이 비용을 정당화하지 못하는 가장 작은 지점 두 곳에는 단말기를 도입하지 않을 것이라고 말했습니다."
             ]
           }
         ],
@@ -5427,9 +5427,9 @@
               "블랙우드 씨께,",
               "1월 27일자로 성형기 두 대의 납품 지연에 관해 보내신 서한에 감사드립니다.",
               "저희는 매매 계약서와 첨부된 납품 일정을 검토했습니다. [1] 계약서는 1월 14일부터 21일까지 납품하도록 정했는데, 귀 의뢰인의 기계는 1월 24일에 도착했습니다. 저희 의뢰인은 납품이 기한을 넘겼음을 인정합니다.",
-              "그러나 계약서에는 위약금 규정이 없습니다. 제9조는 구매자가 대체 장비를 임차한 추가 비용을 청구할 수 있게 하되, 그 비용이 합리적이고 영수증으로 입증되어야 한다고 정합니다. [2] 귀 고객이 지연 기간에 장비를 임차했다면 그 비용은 검토하겠습니다.",
+              "그러나 계약서에는 위약금 규정이 없습니다. 제9조는 구매자가 대체 장비를 임차한 추가 비용을 청구할 수 있게 하되, 그 비용이 합리적이고 청구서로 입증되어야 한다고 정합니다. [2] 귀 고객이 지연 기간에 장비를 임차했다면 그 비용은 검토하겠습니다.",
               "생산 손실 청구는 인정하지 않습니다. [3] 일정표를 보면 기계는 계획된 가동 중단 기간에 설치될 예정이었고, 그 기간 귀 고객의 생산 기록에도 생산량 감소가 나타나지 않습니다. 이 청구는 생산에 차질이 빚어진 동안 만들 수 있었던 제품이 전부 팔렸을 것이라고 가정하지만, 기록은 그 가정을 뒷받침하지 않습니다.",
-              "저희는 소송 없이 해결하기를 바랍니다. [4] 임차 영수증이 있으면 2월 24일까지 보내 주시면 10일 안에 제안을 드리겠습니다.",
+              "저희는 소송 없이 해결하기를 바랍니다. [4] 임차 청구서가 있으면 2월 24일까지 보내 주시면 10일 안에 제안을 드리겠습니다.",
               "감사합니다.",
               "어슐러 해링턴"
             ]
@@ -5575,7 +5575,7 @@
               {
                 "time": "9:55 A.M.",
                 "name": "Xavier Bannister",
-                "t": "I will draft that as a specific indemnity rather than a general warranty. A warranty would only give us a claim after the loss has occurred."
+                "t": "I will draft a clause that deals specifically with the renewal and the purchase price. A general assurance from the seller would leave that risk unresolved."
               },
               {
                 "time": "9:56 A.M.",
@@ -5597,7 +5597,7 @@
               "물어봤습니다. 집주인 대리인은 논의할 의향은 있지만 서면으로는 아무것도 남기지 않겠다고 했습니다.",
               "투자 위원회에 가져가기에는 부족합니다.",
               "맞습니다. 진행할 수는 있지만, 매매 계약에 거래 완료 전 갱신 계약 체결을 요구하거나, 체결되지 않으면 가격을 조정하는 조건을 넣어야 합니다.",
-              "그것은 일반 보증이 아니라 특정 손해 배상 조항으로 작성하겠습니다. 보증은 손실이 발생한 뒤에야 청구할 수 있게 해 줄 뿐입니다.",
+              "갱신과 매입 가격을 구체적으로 다루는 조항을 만들겠습니다. 매도자의 일반적인 약속만으로는 갱신 위험이 해결되지 않습니다.",
               "그렇게 하고, 저는 매도자에게 임대차에 관해 집주인과 주고받은 모든 서한을 요청하겠습니다."
             ]
           }
@@ -5668,7 +5668,7 @@
           },
           {
             "type": "inference",
-            "q": "Why does Mr. Bannister prefer a specific indemnity to a general warranty?",
+            "q": "Why does Mr. Bannister want a clause dealing specifically with the renewal and purchase price?",
             "choices": [
               "It addresses the known risk directly.",
               "It is cheaper to prepare.",
@@ -5677,7 +5677,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "배니스터 씨가 일반 보증보다 특정 손해 배상 조항을 선호하는 이유는 무엇인가?",
+              "q": "배니스터 씨가 갱신과 매입 가격을 구체적으로 다루는 조항을 원하는 이유는 무엇인가?",
               "choices": [
                 "알려진 위험을 직접 다루기 때문이다.",
                 "작성 비용이 더 저렴하다.",
@@ -5685,7 +5685,7 @@
                 "거래 완료일이 앞당겨지기 때문이다."
               ]
             },
-            "explain": "“A warranty would only give us a claim after the loss has occurred”라고 설명해 이미 알려진 갱신 위험을 구체적으로 다루는 (A)가 맞다. (B) 작성비를 비교하지 않고, (C) 임차가 불필요해지지 않으며, (D) 거래를 더 빨리 끝내는 목적도 아니다. specific indemnity는 특정 손실에 대한 보상 약정이다."
+            "explain": "“A general assurance from the seller would leave that risk unresolved”라고 해 갱신이 안 될 때의 위험을 직접 다루려는 (A)가 맞다. (B)의 조항 작성 비용은 비교하지 않는다. (C)와 달리 임대차 갱신 필요성은 남아 있고, (D)의 거래 완료일을 앞당기자는 말도 없다."
           }
         ]
       },
@@ -5714,7 +5714,7 @@
             "title": "건물에 맞춘 대출",
             "heading": [],
             "body": [
-              "대부분의 상업용 주택 담보 대출은 5년이나 10년의 표준 기간을 기준으로 설계됩니다. 이는 안정적인 임대 수입이 있는 임대인에게는 적합합니다. 자신의 사업장을 사서 확장을 계획하는 기업에는 맞지 않습니다. [1]",
+              "대부분의 상업용 부동산 담보 대출은 5년이나 10년의 표준 기간을 기준으로 설계됩니다. 이는 안정적인 임대 수입이 있는 임대인에게는 적합합니다. 자신의 사업장을 사서 확장을 계획하는 기업에는 맞지 않습니다. [1]",
               "노스게이트 렌딩은 자가 사용 사업자를 위해 최대 250만 달러, 기간 3년에서 15년의 대출을 제공합니다. 금리는 기간의 전반부 동안 고정되고 이후 매년 재검토됩니다. 다른 부동산을 담보로 제공할 필요는 없습니다.",
               "저희는 장부뿐 아니라 건물도 살펴봅니다. [2] 입지가 좋고 여러 용도로 쓸 수 있는 부동산은 현재 임대료가 시사하는 것보다 큰 대출을 뒷받침할 수 있지만, 단일 용도 건물은 그보다 적습니다.",
               "신청은 해당 부동산을 방문하는 지역 위원회가 결정합니다. [3] 대부분의 결정은 감정 후 15영업일 안에 나옵니다.",
@@ -5789,7 +5789,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That is why a decision is never made by someone who has not seen the site.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The same committee then reviews the valuation before it votes on the loan.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5798,7 +5798,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "다음 문장이 들어가기에 가장 알맞은 위치는 [1], [2], [3], [4] 중 어디인가? \"그래서 현장을 보지 않은 사람이 결정을 내리는 일은 없습니다.\"",
+              "q": "다음 문장이 들어가기에 가장 알맞은 위치는 [1], [2], [3], [4] 중 어디인가? “그 위원회는 이어 감정평가서를 검토한 뒤 대출 승인 여부를 표결한다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5806,7 +5806,7 @@
                 "[4]"
               ]
             },
-            "explain": "“A local committee that visits the property”가 현장을 보고 대출을 결정하므로 삽입문은 그 바로 뒤 [3]의 (C)다. (A) [1]은 표준 대출의 한계, (B) [2]는 건물 자체의 가치, (D) [4]는 조기 상환비가 주제다. visit the property는 평가할 건물에 직접 가는 것이다."
+            "explain": "(C) [3] 앞의 “a local committee that visits the property”를 삽입문의 The same committee가 받는다. 이어서 나오는 결정 시한도 심사 과정에 속한다. (A) [1]은 표준 상품의 만기를 비교한다. (B) [2]는 건물 가치의 판단 기준을 소개하고, (D) [4]는 중도 상환 수수료에 관한 자리다. 두 위치의 앞 문장에는 표결하는 위원회가 나오지 않는다."
           }
         ]
       },
@@ -5994,7 +5994,7 @@
                 "계산되는"
               ]
             },
-            "explain": "“Claims are submitted through the finance portal”에서 청구를 포털로 보내는 (A)가 맞다. (B) paid back은 비용을 갚아 주는 후속 일이고, (C) approved는 이미 들어온 청구를 승인하며, (D) calculated는 금액을 산출하는 것이다. submit a claim은 증빙과 함께 청구 서류를 내는 것이다."
+            "explain": "“Claims must be submitted within 30 days of the journey”에서 청구 서류를 정한 기간에 내는 (A)가 맞다. (B) paid back은 비용을 갚아 주는 후속 일이고, (C) approved는 이미 들어온 청구를 승인하며, (D) calculated는 금액을 산출하는 것이다. submit a claim은 증빙과 함께 청구 서류를 내는 것이다."
           },
           {
             "type": "inference",
@@ -6120,7 +6120,7 @@
               "라크스퍼 창고 조사를 제안하도록 초청해 주셔서 감사합니다. 저희 목표는 두 번째 부지를 마련하지 않고도 예상 성장을 이 건물에서 감당할 수 있는 방안을 보여 드리는 것입니다.",
               "표준 조사 — 6주, 18,000달러. 현장 방문 2회, 주문 상품 피킹과 보관 방식 분석, 권고 사항을 담은 서면 보고서가 포함됩니다.",
               "확장 조사 — 9주, 26,000달러. 여기에 창고 직원 면담과, 조사가 끝난 뒤에도 재무팀이 직접 갱신할 수 있는 원가 모형이 추가됩니다.",
-              "두 방식 모두 이사회 발표 1회가 포함됩니다. 창고 관리자들을 대상으로 한 발표처럼 추가 발표는 건당 1,200달러입니다. 5월 30일까지 위임장에 서명하면 어느 쪽이든 보수에서 5퍼센트를 할인해 드립니다.",
+              "두 방식 모두 이사회 발표 1회가 포함됩니다. 창고 관리자들을 대상으로 한 발표처럼 추가 발표는 건당 1,200달러입니다. 5월 30일까지 업무 의뢰 계약서에 서명하면 어느 쪽이든 보수에서 5퍼센트를 할인해 드립니다.",
               "조사를 시작하기 전에 현재 평면도와 12개월분 주문 자료가 필요합니다. 첫 현장 방문은 서명 후 2주 안에 잡을 수 있습니다.",
               "나디아 노리스 드림"
             ]
@@ -6136,7 +6136,7 @@
             "body": [
               "노리스 씨께,",
               "확장 조사로 진행하고 싶습니다. 원가 모형이 저희 재무팀에 가장 필요한 부분입니다. 저희는 분기마다 자체 수치를 갱신하고 있고, 조사가 끝난 뒤에도 그렇게 하고 싶습니다.",
-              "성수기가 6월 14일까지라서 첫 현장 방문은 6월 15일이 시작되는 주에 했으면 합니다. 이사회는 6월 2일에 열리며 그 자리에서 위임장에 서명할 예정입니다.",
+              "성수기가 6월 14일까지라서 첫 현장 방문은 6월 15일이 시작되는 주에 했으면 합니다. 이사회는 6월 2일에 열리며 그 자리에서 업무 의뢰 계약서에 서명할 예정입니다.",
               "창고 관리자들이 이사회와 별도로 자기들을 위한 발표를 요청했습니다. 이들은 모르번에 근무하며 오전 시간대를 선호합니다.",
               "평면도는 최신 자료이고 지난 한 해 주문 자료도 준비되어 있습니다.",
               "감사합니다.",
@@ -6272,7 +6272,7 @@
               "The building insurance for Oakridge Court renewed on 1 May at an annual premium of $19,600, an increase of 8 percent on last year. The management company has changed the way it divides this cost among the units.",
               "Until this year each unit paid a share based on its floor area. From this renewal, each unit pays a share of the premium equal to its insured value divided by the insured value of the whole building. Insured values were set by the insurer's surveyor in March and appear on the schedule below. The surveyor measured every unit and applied current rebuilding costs; these figures replace the values used for the previous three renewals.",
               "Units used for food preparation pay 15 percent more than their calculated share, because kitchens carry a higher risk of fire and water damage. The addition applies to the whole share, not only to the value of the kitchen equipment.",
-              "Contributions are due on 1 July and are payable by the owner recorded in the management register on that date. Owners may pay in three monthly instalments; a 2 percent administration charge is added to the total. The insurance certificate may be inspected at the management office."
+              "Contributions are due on 1 July and are payable by the owner recorded in the management register on that date. The office updates the register on the day each sale is completed. Owners may pay in three monthly instalments; a 2 percent administration charge is added to the total. The insurance certificate may be inspected at the management office."
             ]
           },
           {
@@ -6349,7 +6349,7 @@
               "오크리지 코트의 건물 보험은 5월 1일 연간 보험료 19,600달러로 갱신되었으며 지난해보다 8퍼센트 올랐습니다. 관리회사는 이 비용을 호실별로 나누는 방식을 바꾸었습니다.",
               "이번 갱신 전까지는 각 호실이 바닥 면적을 기준으로 분담했습니다. 이번 갱신부터는 각 호실의 보험가액을 건물 전체 보험가액으로 나눈 비율만큼 보험료를 분담합니다. 보험가액은 3월에 보험사 감정사가 정했으며 아래 명세에 나와 있습니다. 감정사는 모든 호실을 실측하고 현재 재건축 비용을 적용했으며, 이 수치는 지난 세 차례 갱신에 쓰인 값을 대체합니다.",
               "식품 조리를 하는 호실은 화재와 수해 위험이 더 크므로 산정된 분담액보다 15퍼센트를 더 냅니다. 이 가산은 주방 설비 가액에만 붙는 것이 아니라 분담액 전체에 적용됩니다.",
-              "분담금은 7월 1일에 납부하며, 그 날 관리 대장에 등재된 소유주가 부담합니다. 소유주는 세 번의 월 분납이 가능하며 총액에 2퍼센트의 행정 수수료가 붙습니다. 보험 증서는 관리사무소에서 열람할 수 있습니다."
+              "분담금은 7월 1일에 납부하며, 그 날 관리 대장에 등재된 소유주가 부담합니다. 관리사무소는 매매가 완료된 날 새 소유주를 대장에 기재합니다. 소유주는 세 번의 월 분납이 가능하며 총액에 2퍼센트의 행정 수수료가 붙습니다. 보험 증서는 관리사무소에서 열람할 수 있습니다."
             ]
           },
           {
@@ -6518,7 +6518,7 @@
                 "4호실을 임차한 입주자"
               ]
             },
-            "explain": "“Payable by the owner recorded in the management register on that date”에서 그날은 7월 1일이며 4호 매입은 6월 20일에 끝난다. (B)가 맞고, (A) 기존 소유자는 납부일 전에 넘기며, (C) 관리회사는 징수를 맡고, (D) 임차인은 등재된 소유자가 아니다. management register는 관리 사무소가 보유한 소유주 명부다.",
+            "explain": "“Payable by the owner recorded in the management register on that date”에서 기준일은 7월 1일이다. 4호실 매입은 6월 20일에 완료되고 관리사무소는 그날 새 소유주를 등록하므로 (B)의 오즈본 씨가 낸다. (A)의 현 소유주는 7월 1일 전에 바뀐다. (C)의 관리회사는 금액을 징수하고, (D)의 임차인은 등록된 소유주가 아니다.",
             "crossRef": true
           }
         ]
@@ -6745,7 +6745,7 @@
         "passages": [
           {
             "type": "advertisement",
-            "title": "The rate depends on the loan, not the price",
+            "title": "How the loan-to-value ratio sets the rate",
             "heading": [
               "Northgate Mortgage Partners",
               "Whole-of-market advice for business owners"
@@ -6824,7 +6824,7 @@
         ],
         "passagesKo": [
           {
-            "title": "금리는 가격이 아니라 대출금에 따라 정해집니다",
+            "title": "담보인정비율에 따라 정해지는 금리",
             "heading": [
               "노스게이트 모기지 파트너스",
               "사업자를 위한 전 시장 비교 상담"
