@@ -207,7 +207,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "부탁인데, 프린터 상황을 설명하며 다른 전달 방법을 제안한 (A)가 정답이에요. (B)는 return을 반복한 반품 기간, (C)는 데스크 위치예요.",
+        "explain": "“Our printer is down; I can e-mail you the label”(프린터가 고장 나서 라벨은 이메일로 보낼 수 있어요)이라는 (A)가 인쇄 요청에 대안을 준다. (B) 30일은 반품 기한, (C) 위층은 고객센터 위치라 라벨을 전달해 주지 않는다. return label은 반품용 배송 라벨이다.",
         "test": 64,
         "id": "m-p2-64-01"
       },
@@ -233,7 +233,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "예/아니오 질문인데, 재고가 없다는 상황과 대안을 함께 말한 (A)가 정답이에요. (B)는 jacket을 반복한 진열 위치, (C)는 할인 안내예요.",
+        "explain": "“Medium is sold out, but I can order it”(중간 치수는 다 팔렸지만 주문해 드릴 수 있어요)이라는 (A)다. (B) 앞쪽 걸이 위치와 (C) 20% 할인은 해당 치수가 있는지 알려 주지 않는다. sold out은 모두 팔린 상태다.",
         "test": 64,
         "id": "m-p2-64-02"
       },
@@ -244,7 +244,7 @@
         "choices": [
           "The website runs a separate promotion.",
           "Yes, online prices are lower.",
-          "The store price includes tax."
+          "The store opens at ten on weekdays."
         ],
         "answer": 0,
         "ko": {
@@ -252,14 +252,14 @@
           "choices": [
             "웹사이트에서 별도 프로모션을 해요.",
             "네, 온라인 가격이 더 싸요.",
-            "매장 가격에는 세금이 포함돼 있어요."
+            "매장은 평일에 오전 10시에 열어요."
           ]
         },
         "trap": [
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "Why 질문인데, 가격 차이의 이유를 프로모션으로 설명한 (A)가 정답이에요. (C)는 세금 포함 여부, (B)는 예/아니오 응답이에요.",
+        "explain": "“The website runs a separate promotion”(웹사이트에서 별도로 할인 행사를 해요)이라는 (A)가 가격 차이의 이유다. (B)의 Yes는 온라인이 더 싸다는 확인이라 Why가 묻는 가격 차이의 원인을 설명하지 못한다. (C)는 매장 개점 시각이다. run a promotion은 판촉 행사를 열다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-03"
       },
@@ -285,7 +285,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "When 질문에 발송 시점을 말한 (C)가 정답이에요. (B)는 포장 상태, (A)는 예/아니오 응답이에요.",
+        "explain": "“Within two business days”(영업일 이틀 이내요)라는 (C)가 발송 시점을 답한다. (A)의 Yes는 전국 배송이 된다고 확인할 뿐, When이 묻는 발송일을 알려 주지 않는다. (B)는 포장 크기다. ship은 여기서 물건을 발송하다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-04"
       },
@@ -311,7 +311,7 @@
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "두 선택지 중 선물 포장을 이유와 함께 고른 (B)가 정답이에요. (A)는 상자 재질, (C)는 예/아니오 응답이에요.",
+        "explain": "“Gift wrap, please; it's for my sister”(자매에게 줄 거라 선물 포장을 해 주세요)라고 한 (B)가 두 가지 중 포장을 선택한다. (A) 상자 재활용과 (C) 선물이라는 사실만으로는 상자 그대로 줄지 포장할지 정해지지 않는다. gift wrap은 선물 포장이다.",
         "test": 64,
         "id": "m-p2-64-05"
       },
@@ -337,7 +337,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "When 질문에 영업 종료 시각을 말한 (C)가 정답이에요. (A)는 출입구 수, (B)는 예/아니오 응답이에요.",
+        "explain": "“At seven, an hour earlier than usual”(평소보다 한 시간 빠른 7시예요)이라는 (C)가 일요일 폐점 시간을 준다. (A)는 입구 수다. (B)의 Yes는 일요일 영업 여부를 확인해 폐점 시각을 묻는 When에 답할 수 없다. earlier than usual은 평소보다 일찍이라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-06"
       },
@@ -363,7 +363,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "How 질문에 사용 절차를 말한 (B)가 정답이에요. (A)는 만료 시점, (C)는 예/아니오 응답이에요.",
+        "explain": "“Just give your phone number at checkout”(계산할 때 전화번호만 말씀해 주세요)이라는 (B)가 포인트를 쓰는 절차다. (A) 올해 말은 만료일이고, (C)의 Yes는 포인트 사용 여부를 확인하는 응답이라 How가 묻는 사용 절차를 설명하지 않는다. redeem points는 포인트를 사용하다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-07"
       },
@@ -389,7 +389,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "How long 질문에 소요 기간을 말한 (A)가 정답이에요. (C)는 무료 배송 기준, (B)는 예/아니오 응답이에요.",
+        "explain": "“Two to three days in the city”(시내라면 이틀에서 사흘 걸려요)라는 (A)가 소요 기간을 답한다. (B)의 Yes는 해당 지역 배달 여부에 답해 소요 기간을 묻는 How long에는 맞지 않는다. (C)는 무료 배송 기준을 말한다. delivery는 배송이다.",
         "test": 64,
         "id": "m-p2-64-08"
       },
@@ -415,7 +415,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "사이즈가 작다는 문제에 해결 방법을 제안한 (B)가 정답이에요. (A)는 진열 위치, (C)는 색상이에요.",
+        "explain": "“Try the next size up; they run small”(한 치수 큰 걸 입어 보세요. 이 제품은 작게 나와요)이라는 (B)가 허리가 조이는 문제를 해결한다. (A) 6번 통로와 (C) 허리밴드 색은 맞는 사이즈를 고르는 답이 아니다. run small은 표시된 치수보다 작게 나오다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-09"
       },
@@ -425,7 +425,7 @@
         "q": "Could you shorten these trousers by Friday?",
         "choices": [
           "Trousers are on the second floor.",
-          "We can, but the tailor is off until Monday.",
+          "Not by Friday, I'm afraid. The tailor won't be back until Monday.",
           "Friday is a busy day."
         ],
         "answer": 1,
@@ -433,7 +433,7 @@
           "q": "금요일까지 이 바지를 줄여 주실 수 있나요?",
           "choices": [
             "바지는 2층에 있어요.",
-            "가능하지만 수선 기사가 월요일까지 쉬어요.",
+            "금요일까지는 어렵습니다. 수선 기사는 월요일에 돌아옵니다.",
             "금요일은 바쁜 날이에요."
           ]
         },
@@ -441,7 +441,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "수선 요청을 받아들이되 기사의 일정을 설명한 (B)가 정답이에요. (A)는 매장 위치, (C)는 금요일 분위기예요.",
+        "explain": "“The tailor won't be back until Monday”(수선 담당자가 월요일에야 돌아와요)라고 금요일까지는 안 된다고 한 (B)다. (A) 2층은 상품 위치이고, (C) 금요일이 바쁘다는 말만으로 수선을 마칠 수 있는지는 알 수 없다. tailor는 여기서 의류 수선 담당자다.",
         "test": 64,
         "id": "m-p2-64-10"
       },
@@ -467,7 +467,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "Where 질문에 수령 장소를 말한 (C)가 정답이에요. (A)는 도착 기간, (B)는 예/아니오 응답이에요.",
+        "explain": "“At the counter by the main entrance”(정문 옆 창구에서요)라는 (C)가 수령 장소다. (A) 일주일은 주문 배송 기간이고, (B)의 Yes는 수령할 준비가 됐음을 확인하지만, Where에는 물건을 찾을 장소를 답해야 한다. pickup은 여기서 주문품 수령이다.",
         "test": 64,
         "id": "m-p2-64-11"
       },
@@ -493,7 +493,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "예/아니오 질문인데, 보증 범위를 '제조 결함만'이라고 밝힌 (C)가 정답이에요. (A)는 보증 기간, (B)는 파손 상황이에요.",
+        "explain": "“Only manufacturing defects, I'm afraid”(죄송하지만 제조 결함만 보증해요)라는 (C)가 사고 파손을 보증하지 않는다고 답한다. (A) 1년은 보증 기간이고, (B) 운송 중 파손은 이번 보증의 적용 범위를 말하지 않는다. warranty는 제품 보증이다.",
         "test": 64,
         "id": "m-p2-64-12"
       },
@@ -519,7 +519,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "영수증이 없어도 카드로 찾을 수 있다고 안내한 (A)가 정답이에요. (B)는 영수증 보관 위치, (C)는 구매 시점이에요.",
+        "explain": "“Our system can find it with your card”(결제 카드로 시스템에서 영수증을 찾을 수 있어요)라는 (A)가 재확인 방법을 제시한다. (B) 서랍에 있는 영수증이나 (C) 지난주 구매일 언급은 잃어버린 기록을 찾는 조치가 아니다. receipt는 결제 영수증이다.",
         "test": 64,
         "id": "m-p2-64-13"
       },
@@ -545,7 +545,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "What 질문에 할인 품목을 말한 (C)가 정답이에요. (A)는 세일 종료일, (B)는 예/아니오 응답이에요.",
+        "explain": "“Coats and boots are thirty percent off”(코트와 부츠가 30% 할인돼요)라는 (C)가 할인 품목을 찍어 준다. (A) 일요일은 종료일이고, (B)의 Yes는 행사를 연다는 확인이라 What이 묻는 할인 품목을 알려 주지 않는다. percent off는 정상가에서 일정 비율을 할인한다는 표현이다.",
         "test": 64,
         "id": "m-p2-64-14"
       },
@@ -571,7 +571,7 @@
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "부정 부가의문문인데, 전제를 바로잡아 직원 주간에는 적용된다고 한 (A)가 정답이에요. (B)는 직원 주차, (C)는 교환 규정이에요.",
+        "explain": "“Actually, it does during employee week”(직원 행사 주간에는 적용돼요)라는 (A)가 할인품에 적용되는 예외를 알려 준다. (B) 뒤편 주차는 직원 혜택이지만 가격과 다르고, (C) 세일품의 최종 판매 조건은 중복 할인 여부를 말하지 않는다. apply to는 ~에 적용되다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-15"
       },
@@ -597,7 +597,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "예/아니오 질문인데, 재입고 여부를 모르면서 구매 담당자 일정을 말한 (B)가 정답이에요. (A)는 가방 구조, (C)는 색상 인기예요.",
+        "explain": "“I'm not sure; the buyer orders on Fridays”(확실하지 않아요. 매입 담당자가 금요일에 주문해요)라는 (B)다. (A) 주머니 수는 재입고와 관계없고, (C) 색의 인기만으로 재주문 확정을 알 수 없어 Yes를 뒷받침하지 못한다. restock은 재고를 다시 채우다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-16"
       },
@@ -623,7 +623,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "What 질문에 재질을 말한 (C)가 정답이에요. (A)는 진열 위치, (B)는 예/아니오 응답이에요.",
+        "explain": "“Full-grain leather, from Italy”(이탈리아산 풀그레인 가죽이에요)라는 (C)가 소재에 답한다. (A)는 선반 위치를 알려 준다. (B)의 Yes는 숄더백이라는 확인이라 What material이 묻는 재질에 답할 수 없다. full-grain leather는 표면 결을 살린 가죽이다.",
         "test": 64,
         "id": "m-p2-64-17"
       },
@@ -649,7 +649,7 @@
           "related-word",
           "yes-no-to-wh"
         ],
-        "explain": "두 선택지 중 카드를 이유와 함께 고른 (C)가 정답이에요. (A)는 단말기 상태, (B)는 예/아니오 응답이에요.",
+        "explain": "“Card, please; I'm out of cash”(현금이 없어서 카드로 할게요)라는 (C)가 결제 수단을 택한다. (A) 카드 단말 고장은 고객의 선택이 아니고, (B) 결제하겠다는 말은 카드인지 현금인지 정하지 않는다. be out of cash는 가진 현금이 떨어졌다는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-18"
       },
@@ -675,7 +675,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "부탁인데, 재고가 없다는 상황과 대안 주문을 설명한 (B)가 정답이에요. (A)는 셔츠 행사, (C)는 탈의실 상태예요.",
+        "explain": "“We're out of that size, but I can order it”(그 치수는 없지만 주문해 줄 수 있어요)라는 (B)가 큰 사이즈 교환을 위한 대안을 준다. (A) 한 장 구매 시 한 장 무료와 (C) 탈의실 사용 여부는 필요한 치수 재고와 무관하다. exchange는 상품을 교환하다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-19"
       },
@@ -701,7 +701,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "이중 청구의 원인을 시스템 문제로 설명한 (C)가 정답이에요. (A)는 근무 형태, (B)는 결제 금액이에요.",
+        "explain": "“The scanner double-charged several customers today”(오늘 스캐너 때문에 여러 명에게 중복 청구됐어요)라는 (C)가 같은 문제의 원인을 설명한다. (A) 근무 교대와 (B) 총액 40달러는 스캔이 두 번 됐는지 설명하지 않는다. double-charge는 같은 항목을 두 번 청구하다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-20"
       },
@@ -727,7 +727,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "Who 질문인데, 담당 부서로 안내한 (A)가 정답이에요. (B)는 카탈로그 분량, (C)는 예/아니오 응답이에요.",
+        "explain": "“Ask the service desk; they'll order one”(고객센터에 요청하면 주문해 줄 거예요)이라는 (A)가 누구에게 부탁할지 알려 준다. (B)는 책자 분량이다. (C)는 Yes로 책자가 무료인지 확인하며, Who가 묻는 주문 담당자는 알려 주지 않는다. catalog는 상품 목록이나 책자다.",
         "test": 64,
         "id": "m-p2-64-21"
       },
@@ -753,7 +753,7 @@
           "wh-mismatch",
           "yes-no-to-wh"
         ],
-        "explain": "Who 질문에 운영 주체를 말한 (B)가 정답이에요. (A)는 개점 시각, (C)는 예/아니오 응답이에요.",
+        "explain": "“A local ceramics studio runs it”(지역 도예 공방이 운영해요)라는 (B)가 운영 주체를 밝힌다. (A) 10시는 개점 시간이고, (C)의 Yes는 팝업 매장이라는 확인에 그쳐 운영 주체를 묻는 Who에는 답하지 못한다. run은 가게나 조직을 운영하다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-22"
       },
@@ -779,7 +779,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "예/아니오 질문인데, 무료 여부와 조건을 답한 (B)가 정답이에요. (A)는 혼잡도, (C)는 출입 동선이에요.",
+        "explain": "“Yes, for two hours with validation”(주차 확인을 받으면 두 시간 무료예요)라는 (B)가 요금 조건이다. (A) 주차장이 일찍 차는지, (C) 손님이 어떤 문으로 들어오는지는 무료 여부를 알려 주지 않는다. parking validation은 매장에서 받는 주차 확인이다.",
         "test": 64,
         "id": "m-p2-64-23"
       },
@@ -805,7 +805,7 @@
           "repeat-word",
           "wrong-subject"
         ],
-        "explain": "부정 부가의문문인데, 전제를 확인하며 종이봉투로 바뀐 시점을 말한 (A)가 정답이에요. (B)는 봉투 위치, (C)는 화자의 준비물이에요.",
+        "explain": "“You're right; we switched to paper last month”(맞아요. 지난달에 종이봉투로 바꿨어요)라는 (A)가 유료 전환을 확인한다. (B) 계산대 옆에 봉투가 있다는 말과 (C) 자기 가방을 가져왔다는 말은 요금을 확인해 주지 않는다. switch to는 ~으로 바꾸다라는 뜻이다.",
         "test": 64,
         "id": "m-p2-64-24"
       },
@@ -831,7 +831,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "Why 질문인데, 환급이 거절된 이유를 서류 누락으로 설명한 (C)가 정답이에요. (A)는 처리 기간, (B)는 예/아니오 응답이에요.",
+        "explain": "“The form was missing your passport number”(양식에 여권 번호가 빠져 있었어요)라는 (C)가 거절 사유다. (A) 열흘은 환급 소요 기간이고, (B)의 Yes는 환급 가능 여부에 답하지만, Why에는 이 신청이 거절된 이유를 답해야 한다. tax refund는 낸 세금을 돌려받는 것이다.",
         "test": 64,
         "id": "m-p2-64-25"
       }
@@ -907,7 +907,7 @@
                 "밑창이 닳았다"
               ]
             },
-            "explain": "지퍼가 계속 걸린다고 했으므로 (C)예요. 사이즈나 색, 밑창 문제는 언급되지 않았어요.",
+            "explain": "“the zipper keeps sticking”(지퍼가 자꾸 걸린다)이라 (C)다. (A) 크기가 틀리거나 (B) 색이 바랜 것이 아니고, (D) 한 번 신었으나 밑창이 닳았다는 말도 없다. stick은 여기서 걸려서 잘 움직이지 않다라는 뜻이다.",
             "choiceOrder": [
               0,
               2,
@@ -934,7 +934,7 @@
                 "할인을 더 받고 싶다."
               ]
             },
-            "explain": "안내문에는 추가 할인만 적혀 있었다고 했으므로 정리 상품의 최종 판매 규정을 몰랐다는 (A)예요. 안내문 위치나 추가 할인 요구와는 달라요.",
+            "explain": "표지에 “It only mentioned the extra discount”(추가 할인만 적혀 있었다)고 해 반품 불가 규정을 못 봤다는 (A)다. (B) 표지를 못 읽거나 (C) 위치가 틀렸다는 말이 아니며, (D) 할인 액수를 더 요구하지 않는다. final sale은 보통 교환·반품이 안 되는 판매를 뜻한다.",
             "choiceOrder": [
               2,
               1,
@@ -961,7 +961,7 @@
                 "수리"
               ]
             },
-            "explain": "환불보다 교환을 하고 싶다고 했으므로 (B)예요. 수리나 상품권은 요청하지 않았어요."
+            "explain": "“I'd rather exchange them than get a refund”(환불받기보다 교환하고 싶다)라 (B)다. (A) 전액 환불은 선택하지 않았고, (C) 매장 적립금이나 (D) 수선도 요청하지 않았다. exchange는 산 물건을 다른 물건으로 바꾸다라는 뜻이다."
           }
         ]
       },
@@ -1035,7 +1035,7 @@
                 "임시 직원 채용"
               ]
             },
-            "explain": "12월 성수기 임시 직원 채용과 교육 일정을 논의하고 있으므로 (D)이다. 직원 할인은 언급되지만 주요 주제가 아니다."
+            "explain": "“We still need eight temporary staff for the December rush”(12월 성수기를 맡을 임시 직원 여덟 명이 아직 필요하다)라 (D)다. (A) 새 점포와 (C) 배송은 거론되지 않고, (B) 직원 할인은 구인 광고에 넣을 정보다. temporary staff는 일정 기간 일하는 직원이다."
           },
           {
             "type": "detail",
@@ -1046,7 +1046,7 @@
               "A store inspection",
               "A staff meeting"
             ],
-            "answer": 2,
+            "answer": 1,
             "ko": {
               "q": "11월 18일에는 무엇이 예정되어 있는가?",
               "choices": [
@@ -1056,7 +1056,7 @@
                 "직원 회의"
               ]
             },
-            "explain": "11월 18일 교육일이 이미 잡혀 있다고 했으므로 (B)이다. 채용 공고 마감은 금요일이다.",
+            "explain": "“the training day is already booked for November 18”(교육일이 이미 11월 18일로 잡혀 있다)이라 (B)다. (A) 구인 박람회나 (C) 매장 점검, (D) 일반 직원 회의가 그날 있는 것은 아니다. training session은 교육 일정이다.",
             "choiceOrder": [
               0,
               1,
@@ -1083,7 +1083,7 @@
                 "새 유니폼을 주문한다"
               ]
             },
-            "explain": "나디아에게 지금 전화해 보고 그다음 공고를 바꾸겠다고 했으므로 (A)이다. 지원서 검토는 월요일이다.",
+            "explain": "“I will call her now, then change the ad”(지금 Nadia에게 전화한 뒤 광고를 바꾸겠다)라 첫 행동은 (A)다. (B) 지원서는 월요일에 함께 보고, (C) 공고 연장 여부는 전화 뒤 검토할 일이며, (D) 유니폼을 사지 않는다. applicant는 일자리에 지원한 사람이다.",
             "choiceOrder": [
               2,
               1,
@@ -1163,7 +1163,7 @@
                 "직원 근무표"
               ]
             },
-            "explain": "휠체어 손님이 피팅룸을 이용하지 못한 문제를 해결하려는 대화이므로 (B)이다. 매장 전체 리모델링이 아니라 임시 조치를 논의한다.",
+            "explain": "“A customer in a wheelchair could not use our fitting rooms”(휠체어를 쓰는 고객이 탈의실을 이용하지 못했다)라 (B)다. (A) 공사는 장기 해결책, (C) 결혼식 복장은 고객이 고를 옷이며, (D) 직원 근무표가 화제가 아니다. fitting room은 옷을 입어 보는 탈의실이다.",
             "choiceOrder": [
               0,
               2,
@@ -1190,7 +1190,7 @@
                 "출입문이 너무 좁아서"
               ]
             },
-            "explain": "출입문이 너무 좁다고 했으므로 (D)이다. 거울과 커튼은 직원실에 없는 것이고, 피팅룸이 청소나 직원 예약으로 닫힌 것은 아니다."
+            "explain": "“The doorway is too narrow”(출입구 폭이 좁다)라 (D)다. (A) 청소 때문에 닫힌 게 아니고, (B) 거울이 없는 것은 임시로 쓰려는 직원실이며, (C) 원래 탈의실은 직원 전용이 아니다. doorway는 문이 달린 출입구다."
           },
           {
             "type": "detail",
@@ -1211,7 +1211,7 @@
                 "새 피팅룸을 짓는다"
               ]
             },
-            "explain": "전신 거울을 옮기고 임시 커튼 레일을 내일 설치하겠다고 했으므로 (C)이다. 문을 넓히는 공사는 2주가 걸린다.",
+            "explain": "“move a full-length mirror … and fit a temporary curtain rail tomorrow”(내일 전신 거울을 옮기고 임시 커튼 레일을 달겠다)라 (C)다. (A) 문을 넓히는 데는 2주 걸리고, (B) 손님에게 전화하는 사람은 여성, (D) 새 탈의실을 짓지 않는다. full-length mirror는 전신 거울이다.",
             "choiceOrder": [
               0,
               1,
@@ -1296,7 +1296,7 @@
                 "택배 기사가 휴가 중이다"
               ]
             },
-            "explain": "라벨 프린터가 계속 걸린다고 했으므로 (A)예요. 예비 프린터는 느리지만 작동하고 있어요.",
+            "explain": "“next-day orders are piling up because the label printer keeps jamming”(라벨 프린터가 걸려 익일 배송 주문이 밀린다)이라 (A)다. (B) 예비 프린터는 느려도 있고, (C) 주문은 쌓이고 있으며, (D) 택배사가 쉬어서 생긴 일이 아니다. jam은 프린터 등에 종이가 걸리다라는 뜻이다.",
             "choiceOrder": [
               3,
               1,
@@ -1323,7 +1323,7 @@
                 "매장 쿠폰"
               ]
             },
-            "explain": "프린터 수리 시점을 알기 전에는 배송 시간을 약속하지 말라고 했으므로 (B)예요. 사과 이메일은 보내라고 했어요.",
+            "explain": "“don't promise a delivery time until we know when the printer is fixed”(고치는 때를 알기 전까지 배달 시각을 약속하지 마라)라 (B)다. (A) 사과 이메일은 보내라고 했으며, (C) 대체 주문이나 (D) 쿠폰 약속은 금지 항목으로 언급되지 않는다. delivery time은 배송 시각이다.",
             "choiceOrder": [
               1,
               0,
@@ -1350,7 +1350,7 @@
                 "무료 배송"
               ]
             },
-            "explain": "하루 늦어진다고 알리고 무료 배송을 제공하겠다고 했으므로 (D)예요. 환불이나 쿠폰은 언급되지 않았어요.",
+            "explain": "직원이 “I'll … offer free shipping”(무료 배송을 제공하겠다)이라 (D)다. (A) 다른 주문을 보내거나 (B) 매장 쿠폰을 주지 않고, (C) 주문 금액 자체의 환불은 없다. free shipping은 배송비 면제다.",
             "choiceOrder": [
               0,
               1,
@@ -1430,7 +1430,7 @@
                 "가격표"
               ]
             },
-            "explain": "겨울 코트가 걸린 쇼윈도를 주말 전에 바꿔야 한다고 했으므로 (C)예요. 카탈로그는 참고 자료일 뿐이에요.",
+            "explain": "“The spring window still has the winter coats”(봄 쇼윈도에 아직 겨울 코트가 있다)라 (C)다. (A) 카탈로그는 색을 참고하는 자료이고, (B) 스카프 행사를 바꾸지 않으며, (D) 가격표는 높이만 조정한다. store window는 진열용 쇼윈도다.",
             "choiceOrder": [
               0,
               2,
@@ -1457,7 +1457,7 @@
                 "늦게 도착했다"
               ]
             },
-            "explain": "새 마네킹 두 개에 팔이 없다고 했으므로 (A)예요. 겨울 코트는 마네킹이 아니라 진열된 상품이에요.",
+            "explain": "새 마네킹 “two are missing an arm”(두 개는 팔이 하나씩 없다)라 (A)다. (B) 크기나 (D) 배송 시각에 문제는 없고, (C) 겨울 코트는 기존 진열을 설명한다. mannequin은 옷을 입혀 전시하는 인형이다.",
             "choiceOrder": [
               1,
               0,
@@ -1484,7 +1484,7 @@
                 "새 조명 기구를 산다"
               ]
             },
-            "explain": "일주일 동안 따뜻한 전구를 빌리겠다고 했으므로 (B)예요. 조명을 끄거나 새로 사자는 말은 없어요."
+            "explain": "“I can rent warmer bulbs for the week”(한 주 동안 따뜻한 색 전구를 빌릴 수 있다)라 (B)다. (A) 조명을 끄거나 (C) 진열 위치를 바꾸지 않고, (D) 조명 기구를 새로 사는 것도 아니다. wash out은 조명 때문에 색을 희미하게 만들다라는 뜻이다."
           }
         ]
       },
@@ -1563,7 +1563,7 @@
                 "카드 단말기가 작동하지 않는다"
               ]
             },
-            "explain": "카드 단말기가 10분 전부터 작동하지 않는다고 했으므로 (D)예요. 지원 센터는 연결돼서 상황을 안내했어요."
+            "explain": "“The card readers stopped working ten minutes ago”(카드 단말이 10분 전부터 작동하지 않는다)라 (D)다. (A) 조기 폐점이나 (B) 현금 부족이 아니고, (C) 지원 창구는 지역 전체 장애라고 답했다. outage는 서비스 중단이다."
           },
           {
             "type": "reason",
@@ -1584,7 +1584,7 @@
                 "규정상 금지돼 있기 때문이다"
               ]
             },
-            "explain": "수동 단말기는 양각 카드만 되고 최근 카드는 평면이라고 했으므로 (B)예요. 규정 문제는 카드 번호를 적는 행위에 해당해요.",
+            "explain": "수동 기기는 “only works with the raised-number cards. Newer ones are flat”(번호가 튀어나온 카드에만 되고 새 카드는 평평하다)라 (B)다. (A) 고장이나 (C) 영수증 부족이 아니며, (D) 규정은 전체 카드 번호를 적는 일을 금지한다. embossed는 표면이 양각으로 돋아 있다는 뜻이다.",
             "choiceOrder": [
               0,
               3,
@@ -1611,7 +1611,7 @@
                 "내일 다시 온다"
               ]
             },
-            "explain": "현금으로 내거나 한 시간 안에 다시 와 달라고 하겠다고 했으므로 (A)예요. 카드 번호를 적는 것은 규정상 할 수 없어요."
+            "explain": "“ask customers to pay cash or come back within the hour”(현금으로 내거나 한 시간 안에 돌아오라고 하겠다)라 (A)다. (B) 모든 카드에 수동 기기를 쓰지 못하고, (C) 카드 번호를 적는 것은 규정 위반이며, (D) 내일까지 기다리라는 말은 없다. within the hour는 한 시간 이내라는 뜻이다."
           }
         ]
       },
@@ -1661,10 +1661,10 @@
         "scriptKo": [
           "린넨 공급업체가 새 수건이 22일까지는 안 온다고 해요.",
           "그건 세일 시작 이후예요. 매장에는 거의 남은 게 없어요.",
-          "다른 지점에 스무 세트가 더 있다고 하니 빌려 올 수 있어요.",
+          "다른 지점에 여유 재고가 있어요. 수건 스무 세트를 보내 줄 수 있는지 물어볼게요.",
           "도매가를 똑같이 받을까요?",
           "네, 다만 저희가 직접 가져와야 해요. 그쪽 밴을 쓸 수 없어요.",
-          "목요일 아침에 저희 기사를 보내면 돼요. 왕복 한 시간이면 돼요.",
+          "목요일 아침에 기사를 보내면 돼요. 편도로 한 시간밖에 안 걸려요.",
           "그렇게 하세요. 오늘 그쪽 매니저와 이전을 확정할게요.",
           "그리고 빈 선반에 다음 주에 더 들어온다는 안내문을 붙여요.",
           "좋은 생각이에요. 고객들이 계속 물어보거든요."
@@ -1690,7 +1690,7 @@
                 "주문이 취소됐다"
               ]
             },
-            "explain": "22일까지는 도착하지 않는다고 했으므로 배송이 늦어진다는 (A)예요. 색이나 가격 문제는 언급되지 않았어요.",
+            "explain": "“the new towels won't arrive until the twenty-second”(새 수건은 22일에야 들어온다)인데 할인 행사가 그 전에 시작해 (A)다. (B) 색상 문제와 (C) 가격 인상은 없으며, (D) 주문은 취소되지 않고 늦어진다. linen supplier는 직물 제품 공급업체다.",
             "choiceOrder": [
               1,
               0,
@@ -1704,7 +1704,7 @@
             "choices": [
               "Canceling the sale",
               "Ordering from a different supplier",
-              "Borrowing stock from another branch",
+              "Transferring stock from another branch",
               "Raising the retail price"
             ],
             "answer": 2,
@@ -1713,11 +1713,11 @@
               "choices": [
                 "세일을 취소한다",
                 "다른 공급업체에 주문한다",
-                "다른 지점에서 재고를 빌린다",
+                "다른 지점에서 재고를 옮겨 온다.",
                 "소매가를 올린다"
               ]
             },
-            "explain": "다른 지점에 스무 세트가 있다며 빌려 오자고 했으므로 (C)예요. 공급업체를 바꾸거나 세일을 취소하지는 않아요.",
+            "explain": "“I can ask the other branch for twenty sets. They have extra stock”(다른 지점에 여분 20세트를 요청할 수 있다)라 (C)다. (A) 할인을 취소하거나 (D) 가격을 올리지 않으며, (B) 외부 공급사를 바꾸는 방법도 아니다. transfer stock은 재고를 옮기다라는 뜻이다.",
             "choiceOrder": [
               0,
               1,
@@ -1744,7 +1744,7 @@
                 "기사를 보내 수건을 가져오게 한다"
               ]
             },
-            "explain": "목요일 아침에 기사를 보내 수건을 가져오게 하겠다고 했으므로 (D)예요. 공급업체 연락은 여자가 맡아요.",
+            "explain": "“I can send our driver on Thursday morning”(목요일 아침에 기사를 보낼 수 있다)라 (D)다. (A) 공급사나 다른 점포에 연락하는 일은 그 행동이 아니며, (B) 남성이 지점에서 근무하지 않고, (C) 표지는 빈 선반에 붙일 별도 조치다. collect는 여기서 직접 가서 물건을 받아 오다라는 뜻이다.",
             "choiceOrder": [
               0,
               3,
@@ -1824,7 +1824,7 @@
                 "배송이 늦었다"
               ]
             },
-            "explain": "옆 판이 금이 가 있었다고 했으므로 (B)예요. 상자 자체는 멀쩡해 보였다고 했어요.",
+            "explain": "“the box arrived with a cracked side panel”(상자 안 선반 옆판에 금이 가 있었다)라 (B)다. (A) 색상과 (C) 크기가 잘못된 게 아니며, (D) 제때 와도 부품이 상한 문제가 있다. cracked는 금이 간이라는 뜻이다.",
             "choiceOrder": [
               1,
               0,
@@ -1851,7 +1851,7 @@
                 "토요일 전 교체 부품"
               ]
             },
-            "explain": "토요일 전에 판이 필요하다고 했으므로 (D)예요. 환불이나 다른 모델은 원하지 않아요.",
+            "explain": "“A panel is fine, but I need it before Saturday”(옆판이면 되는데 토요일 전에 필요하다)라 (D)다. (A) 환불이나 (B) 다른 모델을 요구하지 않고, (C) 조립 도움도 요청하지 않는다. replacement panel은 망가진 것을 대신할 교체용 판이다.",
             "choiceOrder": [
               3,
               1,
@@ -1878,7 +1878,7 @@
                 "포장을 확인한다"
               ]
             },
-            "explain": "파손된 판을 원래 포장에 넣어 두면 가져간다고 했으므로 (C)예요. 새 책장 전체를 보내는 것은 선택지 중 하나였을 뿐이에요."
+            "explain": "“Will the courier take the damaged panel away?”(택배 기사가 파손된 판을 가져가나요?)에 직원이 “Yes”라고 답해 (C)다. (A) 조립은 약속하지 않고, (B) 새 책장 전체가 아닌 판 한 장을 보내며, (D) 포장은 회수할 때 담아 두라는 지시다. take away는 가져가다라는 뜻이다."
           }
         ]
       },
@@ -1952,7 +1952,7 @@
                 "온라인 가격을 올린다"
               ]
             },
-            "explain": "가을 재고 전에 여름 샌들을 정리해야 한다고 했으므로 (C)예요. 가을 재고를 미루자는 말은 없어요.",
+            "explain": "“We need to clear the summer sandals before the autumn stock arrives”(가을 물건이 오기 전에 여름 샌들 재고를 비워야 한다)라 (C)다. (A) 더 주문하거나 (B) 가을 재고를 늦추지 않으며, (D) 온라인 가격도 인하한다. clear stock은 남은 재고를 정리하다라는 뜻이다.",
             "choiceOrder": [
               2,
               1,
@@ -1979,7 +1979,7 @@
                 "70퍼센트"
               ]
             },
-            "explain": "월요일에 50퍼센트로 올리자고 했으므로 (A)예요. 30퍼센트는 첫 할인율이에요."
+            "explain": "“Take them to fifty percent on Monday”(월요일에 할인율을 50%로 올려라)라 (A)다. (B) 30%는 첫 번째 할인, (C) 60은 남은 켤레 수이고, (D) 70%는 정하지 않았다. markdown은 가격 인하다."
           },
           {
             "type": "detail",
@@ -2000,7 +2000,7 @@
                 "가게 문을 닫은 뒤"
               ]
             },
-            "explain": "가게 문을 닫은 뒤 웹사이트를 바꾸자고 했으므로 (D)예요. 가격이 두 개로 보이지 않게 하려는 거예요.",
+            "explain": "“change the website after the store closes”(매장이 문을 닫은 뒤 웹사이트를 바꿔라)라 (D)다. (A) 개점 전이나 (B) 월요일 낮이 아니라 저녁 9시에 하며, (C) 가격표 수정은 웹사이트보다 먼저다. price tag는 상품 가격표다.",
             "choiceOrder": [
               0,
               3,
@@ -2085,7 +2085,7 @@
                 "카드를 온라인으로 샀다"
               ]
             },
-            "explain": "상품권 잔액이 0으로 나온다고 했으므로 (A)예요. 영수증은 여동생이 가지고 있어요.",
+            "explain": "손님이 “the balance shows zero”(잔액이 0으로 표시된다)라고 알리므로 (A)다. (B) 유효기간이 끝났다는 말이 없고, (C) 영수증은 자매가 갖고 있으며, (D) 카드는 이 매장에서 샀다. balance는 카드에 남은 금액이다.",
             "choiceOrder": [
               3,
               1,
@@ -2112,7 +2112,7 @@
                 "6월에 잔액을 다 썼다"
               ]
             },
-            "explain": "분실 신고가 들어오면 잔액이 새 카드로 옮겨진다고 했으므로 (B)예요. 카드는 6월에 활성화됐어요.",
+            "explain": "“The card may have been replaced” 다음에 “when a card is reported lost”(분실 신고 시 대체할 수 있다)라 해 (B)다. (A) 이중 결제와 (D) 6월 사용 이력이 없고, (C) 6월에 활성화했다. deactivate는 카드 사용을 중단시키다라는 뜻이다.",
             "choiceOrder": [
               0,
               2,
@@ -2139,7 +2139,7 @@
                 "새 카드를 원한다."
               ]
             },
-            "explain": "잔액을 되찾고 싶을 뿐이라고 덧붙였으므로 직원을 비난하려는 의도가 없다는 (C)예요. 신고나 새 카드 요구와는 달라요."
+            "explain": "“I just want the balance restored”(잔액을 되살리고 싶을 뿐이다)라고 밝혀 (C)다. (A) 직원을 의심하거나 (B) 경찰에 전화할 의도가 없고, (D) 새 카드보다 잔액 복구가 목표다. accuse는 어떤 잘못을 했다고 지목하다라는 뜻이다."
           }
         ]
       },
@@ -2248,7 +2248,7 @@
                 "15개"
               ]
             },
-            "explain": "표에서 1호 밴의 적재량은 40상자이고, 대화에서 전체 55상자를 1호 밴에 먼저 채운다고 했어요. 따라서 남은 15상자를 2호 밴이 운반하므로 (D)예요; 40은 1호 밴의 적재량이에요.",
+            "explain": "“needs fifty-five boxes”인데 “Fill Van 1 to capacity first”(1호차부터 가득 채워라)라고 해 표의 40개를 싣고 남은 15개 (D)를 2호차로 보낸다. (A) 25는 2호차 최대, (B) 30은 올바른 차이가 아니며, (C) 40은 1호차 적재량이다. capacity는 최대 적재량이다.",
             "choiceOrder": [
               0,
               1,
@@ -2275,7 +2275,7 @@
                 "배송 일정표"
               ]
             },
-            "explain": "매장에서 수량을 확인할 수 있게 재고 시트를 두 부 인쇄하라고 했으므로 (A)예요. 상자 라벨은 남자가 붙이겠다고 했어요."
+            "explain": "“Should we send the inventory sheet with each driver?”에 “Yes, print two copies”(재고 확인표 두 부를 인쇄해라)라 답해 (A)다. (B) 행사 표지나 (D) 배차표가 아니고, (C) 라벨은 상자에 붙일 별도 물품이다. inventory sheet는 재고 수량 확인표다."
           },
           {
             "type": "next",
@@ -2296,7 +2296,7 @@
                 "매장 수량을 확인한다"
               ]
             },
-            "explain": "가벼운 상자를 위에 쌓으라고 했으므로 (B)예요. 2호 밴을 먼저 싣거나 매장 수량을 확인하라는 말은 없어요.",
+            "explain": "“Ask the crew to stack the light boxes on top”(가벼운 상자를 맨 위에 쌓으라고 해라)라 (B)다. (A) 1호차를 먼저 싣고, (C) 두 차량은 각각 기사가 운전하며, (D) 수량 확인은 받는 매장에서 한다. stack은 위에 차곡차곡 쌓다라는 뜻이다.",
             "choiceOrder": [
               0,
               2,
@@ -2411,7 +2411,7 @@
                 "제품 리콜"
               ]
             },
-            "explain": "미스터리 쇼퍼 보고서라고 처음에 말했으므로 (C)예요. 고객 설문이나 근무표가 아니에요.",
+            "explain": "“The mystery shopper report for March is in”(3월 미스터리 쇼퍼 보고서가 왔다)이라 (C)다. (A) 교육 일정은 평가에 대한 대응책이고, (B) 일반 고객 설문이 아닌 평가 방문이며, (D) 제품 리콜은 없다. mystery shopper는 고객처럼 방문해 서비스 등을 평가하는 사람이다.",
             "choiceOrder": [
               0,
               2,
@@ -2438,7 +2438,7 @@
                 "매장 청결"
               ]
             },
-            "explain": "표에서 3월에 떨어진 항목은 제품 지식(4점→3점)뿐이고, 대화에서 쇼퍼가 창고에서 맞는 사이즈를 찾지 못했다고 했어요. 따라서 두 조건에 맞는 항목은 제품 지식이므로 (B)예요; 인사는 3점에서 4점으로 올랐어요.",
+            "explain": "“couldn't find the right size in the stockroom”(재고실에서 맞는 치수를 못 찾았다)와 표의 4→3점인 (B) 상품 지식이 맞는다. (A) 인사와 (C) 결제 속도는 올랐고, (D) 청결도는 4점으로 그대로다. stockroom은 판매 재고를 두는 방이다.",
             "choiceOrder": [
               1,
               0,
@@ -2465,7 +2465,7 @@
                 "선배 직원과의 교육"
               ]
             },
-            "explain": "목요일에 신입 직원을 선배 직원과 짝지어 교육하겠다고 했으므로 (D)예요. 사이즈표 주문은 다른 직원이 맡아요.",
+            "explain": "“I'll pair them with senior staff on Thursday”(목요일에 선임 직원과 짝지어 주겠다)라 (D)다. (A) 사이즈 표는 다른 직원이 주문하고, (B) 근무표를 완성하거나 (C) 상품을 새로 주문하지 않는다. pair with는 ~와 짝을 이루게 하다라는 뜻이다.",
             "choiceOrder": [
               3,
               1,
@@ -2585,7 +2585,7 @@
                 "계산대가 일찍 도착했다"
               ]
             },
-            "explain": "9시 세션에 두 자리밖에 없는데 교육이 필요한 직원은 여섯 명이라고 했으므로 (A)예요. 계산대는 목요일에 오고, 강사는 구할 수 있어요.",
+            "explain": "“only two places are left in the nine o'clock session”(9시 교육 자리가 두 개만 남았다)인데 필요한 직원은 여섯 명이라 (A)다. (B) 강사는 연장 근무하면 되고, (C) 영업 시작은 관련 없으며, (D) 계산기는 목요일에 올 예정이다. till은 계산대를 뜻한다.",
             "choiceOrder": [
               2,
               1,
@@ -2612,7 +2612,7 @@
                 "강사가 4시에만 가능하기 때문이다"
               ]
             },
-            "explain": "디스플레이 강사가 4시에만 가능하다고 했으므로 (D)예요. 정원이나 방 크기 문제는 언급되지 않았어요."
+            "explain": "“The display trainer is only free at four”(진열 강사는 4시에만 시간이 된다)라 (D)다. (A) 매장이 닫힌 게 아니고, (B) 표에서 3석이 남았으며, (C) 공간의 크기도 문제가 아니다. visual display는 매장 상품을 보이게 진열하는 일이다."
           },
           {
             "type": "graphic",
@@ -2633,7 +2633,7 @@
                 "새 계산대 시스템"
               ]
             },
-            "explain": "표에서 회의실을 쓰는 세션은 14시의 고객 서비스예요. 대화에서 이 세션이 3시까지 하고 방 정리에 한 시간이 필요하다고 했으므로 새 계산대 교육을 4시 15분으로 잡은 거예요(C); 안전 절차는 11시에 창고에서 진행해요.",
+            "explain": "추가 계산대 교육은 회의실에서 4시 15분에 열고, 먼저 “The customer service session runs until three”(고객 응대 교육이 3시까지다)라 표의 (C)다. (A)는 재고실, (B)는 매장, (D)의 오전 과정은 프런트 사무실이다. meeting room은 회의실이다.",
             "choiceOrder": [
               2,
               1,
@@ -2710,7 +2710,7 @@
                 "건물 수상"
               ]
             },
-            "explain": "가게 개업을 축하하는 자리에서 첫 인사를 하므로 (C)이다. 온라인 카탈로그는 오히려 하지 않은 선택으로 언급된다."
+            "explain": "“thank you … to celebrate the opening of Fern & Filament”(펀 앤 필라멘트 개점을 함께 축하해 줘서 감사하다)라 (C)다. (A) 수리 작업장은 매장 시설, (B) 온라인 전용 개점은 하지 않았고, (D) 건물이 상을 받았다는 말도 없다. opening은 영업을 시작하는 개점이다."
           },
           {
             "type": "detail",
@@ -2731,7 +2731,7 @@
                 "연장 영업"
               ]
             },
-            "explain": "매월 첫 토요일에 무료 수리를 한다고 했으므로 (A)이다. 배선은 직원 교육에 관한 내용이다."
+            "explain": "“free repairs on the first Saturday of every month”(매달 첫 토요일에 무료로 수리한다)고 하며 고장 난 램프를 가져오라고 해 (A)다. (B) 배선은 직원이 배운 내용, (C) 전구 할인이나 (D) 영업 연장 안내는 없다. fixture는 여기서 조명 기구다."
           },
           {
             "type": "intention",
@@ -2752,7 +2752,7 @@
                 "매장에 직접 진열 공간을 둔 이유를 설명하려고"
               ]
             },
-            "explain": "온라인으로만 열지 않은 이유를 묻는 질문에 대한 답으로 한 말이므로 (D)이다. 사진작가 칭찬이나 날씨 사과가 아니다."
+            "explain": "“why we didn't simply open online”(왜 온라인으로만 열지 않았냐는 질문)에 빛을 실제로 봐야 한다고 답해 (D)다. (A) 비에 대한 사과나 (B) 사진사 칭찬이 아니며, (C) 온라인 책자를 권하는 말도 아니다. judge는 보고 판단하다라는 뜻이다."
           }
         ]
       },
@@ -2816,7 +2816,7 @@
                 "자선 모금"
               ]
             },
-            "explain": "여행 가방과 액세서리를 할인하는 여름 세일 광고이므로 (B)이다. 수리 자선단체는 헌 가방 처리 방식의 일부다."
+            "explain": "“The summer travel sale at Packwell starts Friday”(팩웰 여행용품 여름 할인이 금요일에 시작한다)라 (B)다. (A) 수리는 헌 가방을 넘기는 단체의 일이고, (C) 새 점포를 열지 않으며, (D) 수거는 여러 행사 중 하나다. travel accessories는 여행용 액세서리다."
           },
           {
             "type": "detail",
@@ -2837,7 +2837,7 @@
                 "하드 케이스 여행 가방"
               ]
             },
-            "explain": "하드 케이스 여행 가방은 제외된다고 했으므로 (D)이다. 목베개와 포장 큐브, 접이식 카트는 포함된다."
+            "explain": "“but not the hard-shell suitcases”(단단한 외피의 여행가방은 제외)라 (D)다. (A) 목베개, (B) 짐 정리 파우치, (C) 접이식 카트는 행사 대상이라고 열거했다. two-for-one은 하나 가격에 두 개를 주는 행사다."
           },
           {
             "type": "next",
@@ -2858,7 +2858,7 @@
                 "비공개 행사 초대권"
               ]
             },
-            "explain": "토요일에 처음 오는 50명에게 수하물 태그를 준다고 했으므로 (A)이다. 비공개 행사는 금요일 마감 시간과 관련 있다."
+            "explain": "“the first fifty customers receive a free luggage tag with their purchase”(첫 50명의 구매객에게 수하물 이름표를 무료로 준다)라 (A)다. (B) 수리권은 없고, (C) 기내용 가방은 할인 판매하며, (D) 초대 행사는 금요일 조기 폐점 사유다. luggage tag는 가방 식별용 이름표다."
           }
         ]
       },
@@ -2927,7 +2927,7 @@
                 "직원 교육의 날"
               ]
             },
-            "explain": "새 선반 고정과 통로 확보 등 매장 안전 수칙을 전하므로 (A)이다. 배송은 유리 제품 도착 안내에 그친다."
+            "explain": "“a short safety reminder about the new shelving”(새 선반에 관한 짧은 안전 안내)로 시작해 (A)다. (B) 유리 제품은 10시 도착이고 일정 변경이 없으며, (C) 조명 설치나 (D) 교육일 지정이 아니다. shelving은 물품을 올려 두는 선반 설비다."
           },
           {
             "type": "detail",
@@ -2948,7 +2948,7 @@
                 "전시용으로 예약되어 있어서"
               ]
             },
-            "explain": "두 진열대가 아직 벽에 고정되지 않았다고 했으므로 (C)이다. 유리 제품은 오전 배송과 관련된 다른 내용이다."
+            "explain": "“two of them are not yet fixed to the wall”(그중 두 개가 아직 벽에 고정되지 않았다)라 (C)다. (A) 청소 중인 구역이나 (D) 진열 전용 자리는 아니고, (B) 유리 제품은 아직 도착 전이다. fix to the wall은 벽에 고정하다라는 뜻이다."
           },
           {
             "type": "next",
@@ -2969,7 +2969,7 @@
                 "뒤쪽 비상구를 잠근다"
               ]
             },
-            "explain": "파손된 선반이나 느슨한 브래킷을 퇴근 전에 보고하라고 했으므로 (B)이다. 배달 기사는 오전 10시에 만난다."
+            "explain": "“At closing, report any damaged shelf or loose bracket to me”(마감 때 손상 선반이나 풀린 지지대를 알리라)라고 해서 (B)다. (A) 발판 이동을 지시하지 않고, (C) 기사는 10시에 만나며, (D) 비상구는 막지 말라고 한다. bracket은 선반 등을 받치는 지지대다."
           }
         ]
       },
@@ -3038,7 +3038,7 @@
                 "물류센터의 운영 방식"
               ]
             },
-            "explain": "입고부터 피킹, 포장, 반품까지 물류센터의 운영 과정을 안내하므로 (D)이다. 재활용은 마지막 구역의 일부일 뿐이다."
+            "explain": "“This building ships to sixty stores”(이 물류센터에서 매장 60곳으로 보낸다)며 입고부터 반품까지 소개해 (D)다. (A) 점포 설계나 (C) 운송사 차량만의 이야기와 다르고, (B) 재활용은 마지막 단계의 한 선택이다. receiving dock은 입고 하역장이다."
           },
           {
             "type": "detail",
@@ -3059,7 +3059,7 @@
                 "컨베이어가 멈추는 시점"
               ]
             },
-            "explain": "각 칸 위의 불이 작업자가 집을 물품을 알려 준다고 했으므로 (B)이다. 파손 팔레트와는 관련이 없다."
+            "explain": "“a light above each bin tells the worker which item to take”(각 상자 위 불빛이 가져갈 품목을 알려 준다)라 (B)다. (A) 팔레트 파손은 입고에서 확인하고, (C) 포장은 뒤 단계이며, (D) 컨베이어 멈춤을 알리는 장치가 아니다. picking은 주문에 맞춰 물건을 집는 일이다."
           },
           {
             "type": "reason",
@@ -3080,7 +3080,7 @@
                 "기사의 시간을 기록하려고"
               ]
             },
-            "explain": "스캔만 되고 상자에 들어가지 않은 물품을 두 번째 무게 측정으로 잡아낸다고 했으므로 (A)이다. 배송비 산정과는 무관하다."
+            "explain": "“the second check catches an item that was scanned but never placed inside”(두 번째 확인으로 스캔만 하고 담지 않은 품목을 발견한다)라 (A)다. (B) 배송료, (C) 상자 크기, (D) 기사 근무를 확인하는 절차가 아니다. carton은 물건을 담는 종이 상자다."
           }
         ]
       },
@@ -3149,7 +3149,7 @@
                 "체인의 새 본사"
               ]
             },
-            "explain": "리테일 콘퍼런스의 포장 패널 내용을 전하므로 (C)이다. 포장 비용이나 매장 개장을 보도하는 것이 아니다."
+            "explain": "“The room was full for a panel on packaging”(포장 토론회에 사람이 가득했다)고 하며 오전 회의를 전해 (C)다. (A) 쇼핑센터 개점과 (D) 본사 신설은 나오지 않고, (B) 포장비 하락보다 쓰기 쉽고 재활용하기 쉬운 포장이 주제다. panel은 여러 사람이 참여하는 토론이다."
           },
           {
             "type": "intention",
@@ -3170,7 +3170,7 @@
                 "새 포장 공급업체를 알리려고"
               ]
             },
-            "explain": "고객이 식탁에서 포장을 판단하며 불편함이 환경 주장을 무너뜨린다는 설명이 이어지므로 (A)이다. 패널 진행에 대한 비판이 아니다."
+            "explain": "“customers judge packaging at the kitchen table”(손님은 집에서 실제로 써 보고 포장을 판단한다)으로 뜻을 풀어 (A)다. (B) 토론이 길었다는 불평, (C) 퇴비화 라벨 권장, (D) 새 공급사 발표는 없다. environmental claim은 친환경이라는 주장이다."
           },
           {
             "type": "next",
@@ -3191,7 +3191,7 @@
                 "연휴 기간 매장 인력 운영"
               ]
             },
-            "explain": "오후 세션이 연휴 기간 매장 관리자 채용을 다루며 다음 뉴스에서 요약한다고 했으므로 (D)이다. 오전 패널은 이미 다뤘다."
+            "explain": "“The afternoon session turns to staffing … hiring store managers for the holiday period”(오후는 연말 기간 점장 채용을 다룬다)라고 해 (D)다. (A) 오전 토론을 반복하지 않고, (B) 점포 개장이나 (C) 기자 본인의 채용도 아니다. staffing은 필요한 인력을 배치하는 일이다."
           }
         ]
       },
@@ -3260,7 +3260,7 @@
                 "매장 예약을 바꾸려고"
               ]
             },
-            "explain": "이번 달 말에 만료되는 포인트를 알리려는 전화이므로 (B)이다. 주방용품은 이번 주 프로모션에서 빠질 뿐 판매 목적이 아니다."
+            "explain": "“you have forty dollars in points that expire at the end of the month”(40달러어치 포인트가 월말에 만료된다)라고 전화해 (B)다. (A) 확인할 것은 이메일 주소, (C) 주방용품은 당장 제외되는 품목, (D) 예약 변경은 없다. expire는 유효 기간이 끝나다라는 뜻이다."
           },
           {
             "type": "detail",
@@ -3281,7 +3281,7 @@
                 "회원이 매주 바우처를 받는다"
               ]
             },
-            "explain": "매장에서 수령하는 온라인 주문에도 포인트가 적립된다고 했으므로 (C)이다. 포인트 만료는 그대로다."
+            "explain": "“members now earn points on online orders collected in store”(온라인 주문을 매장에서 찾아도 적립한다)라 (C)다. (A) 사용은 온라인과 매장 모두 되고, (B) 월말 만료가 있으며, (D) 주간 상품권을 새로 지급하는 제도가 아니다. collect in store는 매장에서 수령하다라는 뜻이다."
           },
           {
             "type": "next",
@@ -3302,7 +3302,7 @@
                 "포인트를 친구에게 양도한다"
               ]
             },
-            "explain": "포인트를 하나의 바우처로 합쳐 오늘 이메일로 보내 주겠다고 했으므로 (A)이다. 포인트 취소나 양도는 언급되지 않았다."
+            "explain": "“I can combine the points into one voucher and email it to you today”(포인트를 상품권 하나로 합쳐 오늘 이메일로 보내겠다)라 (A)다. (B) 포인트를 취소하거나 (D) 타인에게 넘기지 않고, (C) 주방용품을 잡아 주겠다는 말도 없다. voucher는 상품권이나 이용권이다."
           }
         ]
       },
@@ -3366,7 +3366,7 @@
                 "연휴 영업시간"
               ]
             },
-            "explain": "연휴 기간 영업시간과 수령 시간 변경을 안내하므로 (D)이다. 선물 포장은 위치만 바뀐다."
+            "explain": "“here are the changes to our opening hours”(바뀌는 영업시간을 알려 준다)고 시작해 금요일 이후와 휴일을 구분하므로 (D)다. (A) 포장 서비스는 이미 있고, (B) 배송비 인상이나 (C) 인력 부족은 말하지 않는다. opening hours는 영업시간이다."
           },
           {
             "type": "detail",
@@ -3387,7 +3387,7 @@
                 "10시"
               ]
             },
-            "explain": "연휴 당일 매장은 6시, 약국 카운터는 한 시간 일찍인 5시에 닫는다고 했으므로 (A)이다. 8시는 평일 기존 마감 시간이다."
+            "explain": "“the pharmacy counter closes an hour earlier at five”(약국 창구는 한 시간 앞선 5시에 닫는다)라 (A)다. (B) 6시는 휴일 매장, (C) 8시는 평상시, (D) 10시는 금요일부터 연장하는 매장 마감 시간이다. pharmacy counter는 약국 창구다."
           },
           {
             "type": "next",
@@ -3408,7 +3408,7 @@
                 "정문 콘코스"
               ]
             },
-            "explain": "큰 물품은 밀 레인의 측면 출입구를 이용하라고 했으므로 (C)이다. 정문 콘코스는 선물 포장 데스크가 옮겨 가는 곳이다."
+            "explain": "“If you're collecting a large item, please use the side entrance on Mill Lane”(큰 물품 수령은 밀 레인 옆문을 이용하라)라 (C)다. (A) 약국이나 (B) 포장 데스크가 아니며, (D) 앞쪽 홀은 포장 서비스가 옮겨 가는 곳이다. loading area는 물품 상하차 구역이다."
           }
         ]
       },
@@ -3482,7 +3482,7 @@
                 "서면 주문을 요청하려고"
               ]
             },
-            "explain": "말은 짧게 하고 기계가 직접 보여 주게 하겠다며 시연을 꺼내는 흐름이므로 (A)이다. 설문 비판이나 가격 설명이 아니다."
+            "explain": "“let the machine speak for itself”(기계로 직접 보여 주겠다)라고 덧붙이고 시연용 제품을 가져와 (A)다. (B) 설문을 비판하는 게 아니라 그 결과를 순서대로 설명하고, (C) 가격 차이만의 설명이나 (D) 서면 주문 요구도 아니다. specifications는 제품 사양이다."
           },
           {
             "type": "detail",
@@ -3503,7 +3503,7 @@
                 "제품 진열대와 직원 두 명 교육"
               ]
             },
-            "explain": "이번 달 말 전에 주문하면 진열대와 직원 두 명 교육을 포함한다고 했으므로 (D)이다. 5년은 필터 교체 비용을 따진 기간이다."
+            "explain": "“we'll include a display stand and train two of your floor staff”(진열대와 매장 직원 두 명의 교육을 포함한다)라 (D)다. (A) 5년은 운영비 비교 기간, (B) 두 번째 기계를 주지 않고, (C) 필터는 교체 없이 세척한다. display stand는 제품을 놓는 진열대다."
           },
           {
             "type": "suggest",
@@ -3524,7 +3524,7 @@
                 "설문 팀에 전화한다"
               ]
             },
-            "explain": "마지막에 콘센트를 꽂고 직접 시험해 보자고 했으므로 (B)이다. 가격 인하는 제안하지 않는다."
+            "explain": "마지막에 “Shall we plug it in?”(전원에 연결해 볼까요?)이라 직접 작동을 시험할 (B)다. (A) 가격을 깎거나 (C) 사양서만 남기는 제안이 아니고, (D) 설문팀에 전화하지 않는다. plug in은 전원에 연결하다라는 뜻이다."
           }
         ]
       },
@@ -3628,7 +3628,7 @@
                 "상품권 영수증을 주문하려고"
               ]
             },
-            "explain": "연휴 기간 임시 직원 열두 명의 교육을 잡으려는 전화이므로 (C)이다. 지원이나 예약 취소가 아니다."
+            "explain": "“we're taking on twelve temporary staff … I'd like them trained”(임시 직원 12명을 채용해 교육하고 싶다)라 (C)다. (A) 화자는 지원자가 아닌 부점장이고, (B) 예약을 취소하지 않으며, (D) 선물용 영수증은 교육 내용이다. take on은 여기서 직원을 채용하다라는 뜻이다."
           },
           {
             "type": "detail",
@@ -3649,7 +3649,7 @@
                 "강사가 시간이 안 되어서"
               ]
             },
-            "explain": "매장 창고가 30일까지 개조 중이라 교육장을 써야 한다고 했으므로 (B)이다. 규모 때문이 아니다."
+            "explain": "교육 장소인 재고실이 “being refitted until the thirtieth”(30일까지 시설 공사 중이다)라 (B)다. (A) 공간이 좁아서가 아니고, (C) 매장이 12월에 닫는다는 말은 없으며, (D) 강사 일정이 문제가 아니다. refit은 시설을 새 설비로 바꾸다라는 뜻이다."
           },
           {
             "type": "graphic",
@@ -3670,7 +3670,7 @@
                 "11월 24일"
               ]
             },
-            "explain": "12월 2일 전에 끝나고, 오전에 진행되며, 교육장에서 열두 명을 받을 수 있어야 한다. 11월 24일만 모두 맞는다. 11월 28일은 매장 교육이고, 12월 1일은 오후이며, 12월 3일은 마감 뒤다."
+            "explain": "교육센터에서 12월 2일까지 끝내며 “The morning session suits us better”(오전 수업이 더 잘 맞는다)라 표의 15석인 11월 24일 (D)다. (A)는 공사 중인 점포, (B)는 오후, (C)는 기한을 넘긴다. hold places는 수강 자리를 임시로 잡아 두다라는 뜻이다."
           }
         ]
       },
@@ -3780,7 +3780,7 @@
                 "수키"
               ]
             },
-            "explain": "조리 장비를 쓰는 가판대는 전원이 있는 곳으로 옮겨야 한다. 표에서 할은 숯불 꼬치를 팔면서 전원이 없는 B2에 있어 이동 대상이다. 마르타는 오븐이 붙박이라 옮길 수 없다."
+            "explain": "“stalls with cooking equipment must move to the covered row where the power points are”(조리 장비를 쓰는 가판대는 전원이 있는 곳으로 옮겨야 한다)라 전원이 없는 꼬치점 Hal (B)다. (A)는 내장 오븐이 있는 자리 그대로, (C) 치즈와 (D) 꽃에는 조리 장비가 없다. power point는 콘센트다."
           },
           {
             "type": "detail",
@@ -3801,7 +3801,7 @@
                 "소방관이 너무 좁다고 했기 때문에"
               ]
             },
-            "explain": "소방관이 측정했더니 도면보다 좁다고 했다는 설명이므로 (D)이다. 차량 통행로가 아니다."
+            "explain": "중앙 통로를 재 보니 “it is narrower than the plan shows”(도면보다 좁다)라 (D)다. (A) 승합차 통행로나 (B) 테이블 보관소로 쓰지 않고, (C) 진열대로 채우라는 뜻과 반대다. walkway는 사람이 다니는 통로다."
           },
           {
             "type": "next",
@@ -3822,7 +3822,7 @@
                 "지붕 있는 줄에서 하나 가져온다"
               ]
             },
-            "explain": "입구에 있는 명단에 이름을 올리라고 했으므로 (C)이다. 여분 테이블은 열네 개뿐이라고 했다."
+            "explain": "“If your stall needs a table, write your name on the list by the door”(테이블이 필요하면 입구 명단에 이름을 적어라)라 (C)다. (A) Marta에게 요구하지 않고, (B) 6시는 차량 하역 시작, (D) 지붕 아래 줄은 전원 관련 자리다. spare table은 여분 테이블이다."
           }
         ]
       }
@@ -3842,7 +3842,7 @@
         ],
         "answer": 1,
         "ko": "그 매장은 영수증과 함께 30일 이내에 반품된 품목에 대해 전액 환불을 제공한다.",
-        "explain": "돈을 돌려주는 것은 refund다. return은 물건을 반품하는 행위 자체를 뜻해 '전액 환불'과 구별된다."
+        "explain": "영수증과 함께 물건을 돌려주면 구매 금액을 전부 돌려받아 “a full refund”인 (B)다. (A) return은 물품 반품, (C) repair는 수리, (D) receipt는 영수증이라 돈을 얼마나 반환하는지 표현하지 못한다. within thirty days는 30일 이내다."
       },
       {
         "id": "m-p5-64-02",
@@ -3858,7 +3858,7 @@
         ],
         "answer": 0,
         "ko": "탈의실은 남겨진 물건이 없는지 확인하기 위해 직원들이 정기적으로 점검한다.",
-        "explain": "동사 checked를 수식하는 부사 regularly가 맞다. regular는 형용사, regularity는 명사다."
+        "explain": "직원이 탈의실을 얼마나 자주 확인하는지 checked를 꾸미는 (A) regularly가 필요하다. (B) regular는 형용사, (C) regularity는 규칙성이라는 명사, (D) regularize는 질서를 잡는다는 동사다. leave behind는 물건을 두고 가다라는 뜻이다."
       },
       {
         "id": "m-p5-64-03",
@@ -3874,7 +3874,7 @@
         ],
         "answer": 3,
         "ko": "매장이 문을 열었을 때 직원들은 새 쇼윈도 진열을 이미 끝낸 상태였다.",
-        "explain": "개점보다 먼저 끝난 일이므로 과거완료 had finished가 맞다. have finished는 현재완료여서 과거 시점과 어긋난다."
+        "explain": "문을 연 과거 시점보다 진열 마무리가 먼저라 (D) had finished다. (A) have finished는 현재 시점에 이어지고, (B) were finishing은 개점 때 아직 진행 중, (C) finish는 현재 시제다. window display는 쇼윈도 진열이다."
       },
       {
         "id": "m-p5-64-04",
@@ -3890,7 +3890,7 @@
         ],
         "answer": 0,
         "ko": "개학 시즌 동안 그 매장은 계산대 근처에 공책을 더 많이 비치한다.",
-        "explain": "명사구 the back-to-school season을 받는 전치사 During이 맞다. While과 Because는 절을 받아야 한다."
+        "explain": "학용품 구매가 많은 기간에 공책 재고를 따로 둔다는 뜻이라 (A) During이다. (B) Despite는 시즌에도 불구하고라는 어색한 양보고, (C) Because와 (D) While은 주어·동사가 있는 절을 요구한다. back-to-school season은 개학 준비 철이다."
       },
       {
         "id": "m-p5-64-05",
@@ -3906,7 +3906,7 @@
         ],
         "answer": 0,
         "ko": "영수증이 없어진 고객은 재발급을 요청했다.",
-        "explain": "'고객의 영수증'이라는 소유 관계이므로 whose가 맞다. that과 which는 뒤에 명사가 있어도 소유격 역할을 하지 못한다."
+        "explain": "손님에게 속한 영수증을 받는 관계절이어서 (A) whose다. (B) that과 (C) which는 receipt 앞에서 소유를 표시하지 않고, (D) what은 the customer 같은 별도 선행사가 있는 관계절에 맞지 않는다. replacement copy는 원본을 대신하는 사본이다."
       },
       {
         "id": "m-p5-64-06",
@@ -3922,7 +3922,7 @@
         ],
         "answer": 2,
         "ko": "매니저는 점원에게 개점 전에 새 상품에 가격표를 붙이라고 했다.",
-        "explain": "가격표를 '붙이다'는 attach다. attain은 '달성하다', attend는 '참석하다'라 문맥이 다르다."
+        "explain": "새 물품에 가격표를 붙이라는 지시라 “attach A to B”의 (C)다. (A) attack은 공격, (B) attain은 목표 달성, (D) attend는 행사 참석 등을 뜻해 가격표를 부착하는 행동과 다르다. merchandise는 판매용 상품이다."
       },
       {
         "id": "m-p5-64-07",
@@ -3938,7 +3938,7 @@
         ],
         "answer": 3,
         "ko": "그 고객은 영수증을 찾지 못해서 점원이 사본을 출력했다.",
-        "explain": "명사 receipt를 꾸미는 소유격 his가 맞다. him은 목적격이라 명사 앞에 올 수 없다."
+        "explain": "손님 자신의 영수증이므로 receipt 앞에 소유격 (D) his를 쓴다. (A) he는 주격, (B) him은 목적격, (C) himself는 재귀·강조형이라 여기서 명사의 주인을 표현하지 못한다. print a copy는 사본을 출력하다라는 뜻이다."
       },
       {
         "id": "m-p5-64-08",
@@ -3954,7 +3954,7 @@
         ],
         "answer": 1,
         "ko": "매장의 논리적인 배치 덕분에 고객이 계산대를 쉽게 찾을 수 있다.",
-        "explain": "명사 layout을 꾸미는 형용사 logical이 맞다. logically는 부사, logic은 명사다."
+        "explain": "계산대를 쉽게 찾게 해 주는 합리적인 배치라 형용사 (B) logical이 맞다. (A) logic은 논리라는 명사, (C) logician은 논리학자, (D) logically는 이 자리에서 layout을 직접 꾸밀 수 없는 부사다. layout은 매장 공간의 배치다."
       },
       {
         "id": "m-p5-64-09",
@@ -3970,7 +3970,7 @@
         ],
         "answer": 3,
         "ko": "재고 정리 상품은 출입구 근처 매장 앞쪽에 진열되어 있다.",
-        "explain": "재고를 털어내기 위한 할인 판매는 clearance다. clarity는 '명료함', clearing은 '빈터'라는 뜻이라 문맥이 다르다."
+        "explain": "재고를 정리하려고 할인하는 제품은 “items on clearance”라 (D)다. (A) clearness와 (B) clarity는 명료함, (C) clearing은 정리하는 일이나 빈터로 재고 할인 판매 상태를 나타내지 못한다. clearance sale은 재고 정리 판매다."
       },
       {
         "id": "m-p5-64-10",
@@ -3979,14 +3979,14 @@
         "difficulty": 2,
         "q": "The inventory system ------- automatically whenever an item is scanned at the register.",
         "choices": [
-          "updates",
-          "has updated",
+          "are updated",
+          "was updating",
           "is updated",
           "updating"
         ],
         "answer": 2,
         "ko": "재고 시스템은 계산대에서 상품이 스캔될 때마다 자동으로 갱신된다.",
-        "explain": "시스템은 갱신되는 대상이므로 수동태 is updated가 맞다. updates는 능동형이라 시스템이 다른 것을 갱신한다는 뜻이 된다."
+        "explain": "상품을 스캔할 때마다 단수 system이 갱신되는 현재 반복 상황이라 수동태 (C) is updated다. (A) are updated는 수 불일치, (B) was updating은 과거 진행 능동태, (D) updating만으로는 본동사가 아니다. register는 여기서 계산대다."
       },
       {
         "id": "m-p5-64-11",
@@ -3997,12 +3997,12 @@
         "choices": [
           "that",
           "what",
-          "who",
+          "whom",
           "whose"
         ],
         "answer": 0,
         "ko": "매주 화요일에 배달하는 공급업체가 가격을 인상했다.",
-        "explain": "선행사 the supplier를 받는 관계대명사 that이 맞다. what은 선행사를 포함해 이 자리에 올 수 없다."
+        "explain": "매주 화요일 배송하는 주체가 supplier이므로 주격 관계대명사 (A) that이다. (B) what은 선행사를 따로 받지 않고, (C) whom은 목적격, (D) whose는 뒤에 수식할 명사가 필요하다. raise prices는 가격을 올리다라는 뜻이다."
       },
       {
         "id": "m-p5-64-12",
@@ -4018,7 +4018,7 @@
         ],
         "answer": 1,
         "ko": "그 상품은 매장에서 품절이지만 온라인에서는 여전히 구할 수 있다.",
-        "explain": "매장 품절과 온라인 구매 가능이 대조되므로 although가 맞다. because는 원인을 나타내어 뜻이 반대가 된다."
+        "explain": "매장에 재고가 없는데 온라인에는 있다는 대비라 (B) although를 쓴다. (A) because와 (C) so는 두 사실을 원인과 결과로 묶고, (D) unless는 매장 품절이 온라인 판매의 예외 조건이라는 다른 뜻이 된다. out of stock은 품절된이라는 뜻이다."
       },
       {
         "id": "m-p5-64-13",
@@ -4034,7 +4034,7 @@
         ],
         "answer": 1,
         "ko": "올해 그 매장의 겨울 코트 종류는 예상보다 적었다.",
-        "explain": "소유격 the store's 뒤에 명사 selection이 와야 한다. select는 동사, selective는 형용사다."
+        "explain": "“the store's ___ of winter coats”는 고객이 고를 수 있는 겨울 코트 종류를 뜻해 (B) selection이다. (A) select는 선택하다 또는 엄선된이라는 말, (C) selective는 선별적인이라는 형용사, (D) selectively는 부사다. winter coat는 겨울 외투다."
       },
       {
         "id": "m-p5-64-14",
@@ -4050,7 +4050,7 @@
         ],
         "answer": 3,
         "ko": "점원은 배송 중에 꽃병을 보호하기 위해 비닐 완충재로 감쌌다.",
-        "explain": "충격으로부터 '보호하다'는 protect다. prevent는 '막다'로 전치사 from이 필요하고, protest는 '항의하다'다."
+        "explain": "완충재로 화병을 감싸 배송 중 파손에서 지키므로 (D) protect다. (A) prevent라면 damage처럼 막을 문제를 목적어로 받아야 하고, (B) project는 투사하거나 예측하고, (C) protest는 항의하다라는 뜻이다. bubble wrap은 기포 완충재다."
       },
       {
         "id": "m-p5-64-15",
@@ -4066,7 +4066,7 @@
         ],
         "answer": 3,
         "ko": "고객이 상품을 많이 살수록 할인은 더 후해진다.",
-        "explain": "'the + 비교급, the + 비교급' 구조이므로 more가 맞다. most는 최상급이라 이 구조에 쓰이지 않는다."
+        "explain": "구매 수량이 늘수록 할인 폭도 커지는 “the more …, the more generous …”라 (D)다. (A) most는 최상급, (B) much는 이 위치에서 generous의 비교급을 만들지 않으며, (C) many는 셀 수 있는 복수를 나타낸다. generous discount는 폭이 큰 할인이다."
       },
       {
         "id": "m-p5-64-16",
@@ -4082,7 +4082,7 @@
         ],
         "answer": 3,
         "ko": "매장 매니저는 주말 프로모션 결과에 특히 만족했다.",
-        "explain": "형용사 pleased를 수식하는 부사 especially가 맞다. especial과 special은 형용사여서 동사를 꾸밀 수 없다."
+        "explain": "“was ___ pleased”에서 형용사 pleased를 강조하는 부사 (D) especially가 온다. (A) especial과 (C) special은 형용사이고, (B) especialness는 명사 형태라 여기서 기쁜 정도를 나타내지 못한다. weekend promotion은 주말 판촉 행사다."
       },
       {
         "id": "m-p5-64-17",
@@ -4098,7 +4098,7 @@
         ],
         "answer": 1,
         "ko": "그 매장의 반품 규정은 엄격하다. 상품은 착용하지 않은 상태여야 하고 영수증이 있어야 한다.",
-        "explain": "규정이 '엄격한'은 strict다. sticky는 '끈적한', stiff는 '뻣뻣한'이라 규정과 어울리지 않는다."
+        "explain": "미착용과 영수증 지참을 요구하는 엄격한 조건이라 (B) strict다. (A) struck는 strike의 과거형·분사, (C) sticky는 끈적이는, (D) stiff는 뻣뻣하거나 센 정도를 묘사해 규칙의 엄격함과 다르다. accompanied by는 ~을 함께 갖춘이라는 뜻이다."
       },
       {
         "id": "m-p5-64-18",
@@ -4114,7 +4114,7 @@
         ],
         "answer": 0,
         "ko": "쇼윈도는 매주 월요일 아침 비주얼 머천다이징 팀에 의해 다시 배치된다.",
-        "explain": "쇼윈도는 다시 배치되는 대상이므로 수동태 is rearranged가 맞다. rearranges는 능동형이라 주어와 어울리지 않는다."
+        "explain": "쇼윈도는 진열을 다시 하는 대상이고 “every Monday”로 반복돼 현재 수동태 (A)다. (B) rearranges와 (C) has rearranged는 쇼윈도가 능동적으로 움직이는 형태이고, (D) rearranging에는 문장을 완성할 정형 동사가 없다. visual merchandising은 상품을 시각적으로 진열하는 일이다."
       },
       {
         "id": "m-p5-64-19",
@@ -4130,7 +4130,7 @@
         ],
         "answer": 2,
         "ko": "약국 카운터는 평일에는 오후 9시까지 문을 연다.",
-        "explain": "'~까지 계속'을 나타내는 until이 맞다. by는 완료 기한을 뜻해 계속 열어 둔다는 의미가 약하다."
+        "explain": "영업 상태가 오후 9시까지 계속되므로 (C) until이다. (A) by는 보통 완료 기한, (B) since는 지속이 시작된 시각, (D) during은 일정 기간에 쓰며 특정 종료 시각과 맞지 않는다. remain open은 계속 영업하다라는 뜻이다."
       },
       {
         "id": "m-p5-64-20",
@@ -4146,7 +4146,7 @@
         ],
         "answer": 2,
         "ko": "계산원은 지폐를 서랍에 넣기 전에 조심스럽게 세었다.",
-        "explain": "동사 counted를 수식하는 부사 carefully가 맞다. careful은 형용사, carefulness는 명사다."
+        "explain": "계산원이 지폐를 센 방식을 묘사하는 부사 (C) carefully가 들어간다. (A) careful은 형용사, (B) carefulness와 (D) care는 주의를 나타내는 명사라 counted를 바로 수식하지 못한다. bill은 여기서 종이 지폐다."
       },
       {
         "id": "m-p5-64-21",
@@ -4162,7 +4162,7 @@
         ],
         "answer": 1,
         "ko": "그 매장의 로열티 프로그램은 회원에게 생일 쿠폰을 보내고 그 주에는 포인트를 두 배로 준다.",
-        "explain": "동사 gives의 목적어이므로 목적격 them이 맞다. theirs는 명사 대용, themselves는 재귀대명사라 이 자리에 오지 못한다."
+        "explain": "“gives ___ double points”에서 포인트를 받는 members를 목적격 (B) them으로 대신한다. (A) they는 주어, (C) theirs는 소유를 뜻하고, (D) themselves는 주는 주체와 받는 대상이 같은 경우에 쓰는 형태다. double points는 두 배로 적립해 주는 포인트다."
       },
       {
         "id": "m-p5-64-22",
@@ -4178,7 +4178,7 @@
         ],
         "answer": 1,
         "ko": "매니저는 파손된 전시 모델의 가격을 30퍼센트 낮추기로 했다.",
-        "explain": "가격을 '낮추다'는 reduce다. refuse와 reject는 '거절하다', refute는 '반박하다'라 문맥이 다르다."
+        "explain": "매장 진열품의 가격을 30% 내리므로 “reduce the price by”인 (B)다. (A) refuse와 (D) reject는 제안을 거절하는 말이고, (C) refute는 주장의 오류를 논박하다라는 뜻이다. floor model은 매장에 진열해 둔 견본품이다."
       },
       {
         "id": "m-p5-64-23",
@@ -4194,7 +4194,7 @@
         ],
         "answer": 1,
         "ko": "새 매니저가 온 뒤로 고객 불만에 대한 매장의 대응이 개선되었다.",
-        "explain": "소유격 the store's 뒤에 명사 response가 와야 한다. respond는 동사, responsive는 형용사다."
+        "explain": "불만에 대한 매장의 대응이 좋아졌다는 명사구 “the store's response to complaints”라 (B)다. (A) respond는 동사, (C) responsive는 반응하는이라는 형용사, (D) responsively는 반응하는 방식의 부사다. complaint는 불만을 담은 의견이다."
       },
       {
         "id": "m-p5-64-24",
@@ -4210,7 +4210,7 @@
         ],
         "answer": 2,
         "ko": "그 부티크의 수제 의류 컬렉션은 지역 전역에서 방문객을 끌어들인다.",
-        "explain": "상품을 모아 놓은 '컬렉션'은 collection이다. collector는 '수집가', collectible은 '수집품'이라 문맥이 다르다."
+        "explain": "수제 의류를 모아 놓은 상품 구성이 방문객을 끌어들이므로 (C) collection이다. (A) collector는 수집하는 사람, (B) collectible은 수집 가치 있는 물건 한 점, (D) collectivism은 집단주의다. handmade는 손으로 만든이라는 뜻이다."
       },
       {
         "id": "m-p5-64-25",
@@ -4220,13 +4220,13 @@
         "q": "------- the store's new price-match policy, customers can request a refund of the difference.",
         "choices": [
           "Across",
-          "Through",
+          "Among",
           "Between",
           "Under"
         ],
         "answer": 3,
         "ko": "매장의 새 최저가 보상 정책에 따라 고객은 차액 환불을 요청할 수 있다.",
-        "explain": "'~에 따라'라는 Under가 맞다. Through는 수단·경로를 나타내어 정책의 적용 근거로는 어색하다."
+        "explain": "가격 보상 규정에 따라 차액을 돌려받을 수 있어 (D) Under가 맞다. (A) Across는 범위를 가로지르고, (B) Among은 집단 속, (C) Between은 둘 사이를 나타내는 말이라 규정에 따르는 근거가 되지 않는다. price-match policy는 경쟁 가격에 맞추는 정책이다."
       },
       {
         "id": "m-p5-64-26",
@@ -4242,7 +4242,7 @@
         ],
         "answer": 0,
         "ko": "점원은 셔츠를 진열대에 되돌려 놓기 전에 고객에게 태그를 떼 달라고 요청했다.",
-        "explain": "붙어 있는 것을 '떼다'는 remove다. resume은 '재개하다', reserve는 '예약하다'라 문맥이 다르다."
+        "explain": "셔츠를 다시 걸기 전에 붙어 있는 표를 떼라고 하므로 (A) remove다. (B) refuse는 거절, (C) resume은 중단한 일을 재개, (D) reserve는 다른 사람에게 주지 않도록 잡아 두는 뜻이다. rack은 옷을 거는 진열대다."
       },
       {
         "id": "m-p5-64-27",
@@ -4258,7 +4258,7 @@
         ],
         "answer": 0,
         "ko": "매니저도 계산원들도 100달러가 넘는 환불을 승인할 권한이 없다.",
-        "explain": "neither A nor B 구문에서는 동사가 가까운 주어 the cashiers에 수일치하므로 are가 맞다. is는 가까운 주어가 단수일 때 쓴다."
+        "explain": "“Neither … nor …”에서 동사 바로 앞의 cashiers가 복수라 (A) are authorized가 맞다. (B) has는 수와 수동태 구성이 맞지 않고, (C) is와 (D) was는 단수이며 후자는 과거 시제이기도 하다. be authorized to는 ~할 권한이 있다라는 뜻이다."
       },
       {
         "id": "m-p5-64-28",
@@ -4274,7 +4274,7 @@
         ],
         "answer": 2,
         "ko": "매장의 매력적인 진열은 쇼핑객의 시선을 끌도록 설계되었다.",
-        "explain": "명사 displays를 꾸미는 형용사 attractive가 맞다. attraction은 명사, attractively는 부사다."
+        "explain": "시선을 끌도록 꾸민 진열대를 뜻하므로 displays 앞 형용사 (C) attractive다. (A) attract는 끌다라는 동사, (B) attraction은 관광 명소나 매력이라는 명사, (D) attractively는 흥미를 끌게라는 부사다. attract attention은 주목을 끌다라는 뜻이다."
       },
       {
         "id": "m-p5-64-29",
@@ -4290,7 +4290,7 @@
         ],
         "answer": 0,
         "ko": "그 매장의 상품권은 건물 안 어느 계산대에서든 사용할 수 있다.",
-        "explain": "상품권을 '사용하다'는 redeem이다. resume은 '재개하다', reserve는 '예약하다'라 문맥이 다르다."
+        "explain": "어느 계산대에서나 상품권을 결제에 사용할 수 있다는 (A) redeemed다. (B) resumed는 재개되다, (C) removed는 제거되다, (D) reserved는 따로 잡아 두다라는 뜻으로 상품권에 담긴 값을 사용하는 표현이 아니다. gift card는 금액이 담긴 상품권이다."
       },
       {
         "id": "m-p5-64-30",
@@ -4306,7 +4306,7 @@
         ],
         "answer": 2,
         "ko": "그 할인은 온라인 주문이 아니라 매장에서 구매한 품목에만 적용된다.",
-        "explain": "apply to는 '~에 적용되다'라는 고정 표현이다. apply for는 '~을 신청하다'라는 뜻이라 문맥이 다르다."
+        "explain": "할인이 적용되는 대상을 “applies to items”로 이어 (C)다. (A) apply for는 신청, (B) at은 장소나 시점, (D) with는 함께라는 뜻으로 매장에서 산 상품에만 효력이 있다는 관계를 만들지 못한다. in-store purchase는 매장 구매다."
       }
     ],
     "6": [
@@ -4357,7 +4357,7 @@
                 "점검 전체는 10분이 넘게 걸리지 않아야 합니다."
               ]
             },
-            "explain": "점검표가 짧고 간단하다는 설명 뒤에는 소요 시간을 알려 주는 문장이 자연스럽다. 성수기·새 계산대·유니폼 주문은 점검표의 분량과 이어지지 않는다.",
+            "explain": "개점 점검표가 다루는 시설을 나열한 뒤 전체 점검에 10분 이내가 걸린다는 (D)로 구체화하는 흐름이다. (A) 성수기 혼잡, (B) 새 계산대 도착, (C) 이미 지난 제복 주문 시한은 점검 절차를 설명하지 않는다. opening checklist는 개점 전 확인 목록이다.",
             "answer": 3
           },
           {
@@ -4377,7 +4377,7 @@
                 "할당량"
               ]
             },
-            "explain": "피팅룸 밖에서 손님이 줄을 서는 대기 행렬을 뜻하므로 queue가 맞다. quite·quote·quota는 대기 행렬과 의미가 다르다.",
+            "explain": "탈의실 바깥에 모여 통로를 막을 수 있는 것은 대기 줄 (B) queue다. (A) quite는 정도 부사, (C) quote는 인용문이나 견적, (D) quota는 할당량이라 손님이 줄지어 기다리는 상황을 받을 수 없다. block the aisle은 통로를 막다라는 뜻이다.",
             "answer": 1
           },
           {
@@ -4397,7 +4397,7 @@
                 "건너뛰고 있었다"
               ]
             },
-            "explain": "지난해 12월에 점검을 건너뛴 지난 사건이고, 1월 회의도 그 문제를 다뤘으므로 skipped가 맞다. had skipped는 기준 과거가 더 필요하고 have skipped·were skipping은 끝난 일과 맞지 않는다.",
+            "explain": "“Last December”에 두 점포가 점검을 건너뛴 사건을 말해 (A) skipped다. (B) had skipped는 1월 회의 이전이라는 관계를 따로 강조할 필요가 없고, (C) have skipped는 끝난 작년 12월과, (D) were skipping은 완료된 누락보다 진행 중이던 행동을 부각한다. on leave는 휴가 중이라는 뜻이다.",
             "answer": 0
           },
           {
@@ -4417,7 +4417,7 @@
                 "예를 들어"
               ]
             },
-            "explain": "점검표 검토를 앞의 기록 지침에 더하는 첨가 관계이므로 In addition이 맞다. However·Otherwise·For example은 두 지침을 나란히 잇지 못한다.",
+            "explain": "개점 전에 반복 문제를 기록한 뒤 아침 회의에서도 점검표를 검토하라는 덧붙임이므로 (C) In addition이다. (A) However는 대조, (B) Otherwise는 앞 조치가 이루어지지 않은 경우, (D) For example은 앞 지시의 예를 나타낸다. recurring problem은 반복해서 생기는 문제다.",
             "answer": 2
           }
         ]
@@ -4469,7 +4469,7 @@
                 "환불은 영업일 기준 닷새 안에 처리됩니다."
               ]
             },
-            "explain": "모델 번호가 밑면 라벨에 있다는 다음 문장과 이어지려면 모델 번호 확인을 요청하는 문장이 와야 한다. 매장 영업시간·디자인 국가·환불 기간은 부품 발송과 무관하다.",
+            "explain": "새 갓을 보내 주겠다고 한 뒤 아래에서 모델 번호의 위치를 알려 주므로 앞에는 그 번호를 확인해 달라는 (B)가 맞다. (A) 매장 시간, (C) 설계 원산지, (D) 환불 기간은 정확한 부품 확인 절차로 이어지지 않는다. at no charge는 요금 없이란 뜻이다.",
             "answer": 1
           },
           {
@@ -4489,7 +4489,7 @@
                 "영수증"
               ]
             },
-            "explain": "매장 반품 시 제시할 구매 증빙을 뜻하므로 receipt가 맞다. recipe·recipient·reception은 구매 증빙이 아니다.",
+            "explain": "매장 반품 때 주문 확인서와 같은 증빙으로 가져오는 것은 (D) receipt다. (A) recipe는 조리법, (B) recipient는 받는 사람, (C) reception은 접수처나 환영 행사로 주문 결제를 증명하는 서류가 아니다. order confirmation은 주문 확인서다.",
             "answer": 3
           },
           {
@@ -4509,7 +4509,7 @@
                 "떠났다"
               ]
             },
-            "explain": "택배사가 매일 오후 4시에 수거한다는 반복 일정과 '회신이 오면 보낸다'는 미래 흐름이 있어, 회신이 4시보다 늦으면 그때는 수거가 끝나 있을 것이므로 미래완료가 맞다. will leave는 완료 의미가 약하고 has left·left는 미래 기준과 어긋난다.",
+            "explain": "밴은 매일 4시에 출발하므로 그 뒤 회신이 오면 미래 기준 시점에 이미 떠난 상태인 (A) will have left다. (B) will leave는 늦은 회신이 온 뒤 출발한다고 읽히며, (C)는 현재 기준, (D)는 과거 사실이다. depot은 차량과 물품이 모이는 집하 거점이다.",
             "answer": 0
           },
           {
@@ -4529,7 +4529,7 @@
                 "무시된"
               ]
             },
-            "explain": "damaged를 수식하는 부사가 필요하므로 slightly가 맞다. slight는 형용사, slightness는 명사, slighted는 동사 과거형이라 자리에 맞지 않는다.",
+            "explain": "갓이 어느 정도 손상됐는지 damaged를 꾸미는 부사 (C) slightly다. (A) slight는 정도가 작다는 형용사, (B) slightness는 경미함이라는 명사, (D) slighted는 무시당했다는 뜻이다. lamp shade는 조명의 등갓이다.",
             "answer": 2
           }
         ]
@@ -4575,7 +4575,7 @@
                 "소유하다"
               ]
             },
-            "explain": "매장에 없는 상품을 다른 지점이나 온라인 창고에 주문한다는 뜻이므로 order가 맞다. offer·owe·own은 재고 확보 행위와 의미가 다르다.",
+            "explain": "재고가 없을 때 직원이 다른 지점이나 창고에서 해당 제품을 주문하므로 (A) order다. (B) offer는 제안, (C) owe는 빚지다, (D) own은 소유하다라는 뜻이라 다른 곳의 재고를 받아 오는 일에 맞지 않는다. inventory system은 재고 관리 시스템이다.",
             "answer": 0
           },
           {
@@ -4595,7 +4595,7 @@
                 "하고 있었다"
               ]
             },
-            "explain": "지난해에는 다른 매장에 가거나 일주일을 기다려야 했다는 과거 상황이고, 예전 방식이 느렸다는 다음 문장도 과거 시점을 뒷받침하므로 had가 맞다. had had는 기준 과거가 더 필요하고 have had·were having은 시점과 상이 맞지 않는다.",
+            "explain": "작년에는 고객이 다른 지점을 방문하거나 기다려야 했다는 과거 사정을 “had to”로 나타내 (C)다. (A) have had는 작년과 시제가 충돌하고, (B) had had에는 더 늦은 과거 기준이 필요하며, (D) were having은 이 문장의 의무를 자연스럽게 표현하지 않는다. wait for delivery는 배송을 기다리다라는 뜻이다.",
             "answer": 2
           },
           {
@@ -4615,7 +4615,7 @@
                 "~하기 전에"
               ]
             },
-            "explain": "3월에 시스템이 도입된 뒤 현재까지 주문이 두 배가 되었다는 기간의 시작을 나타내므로 Since가 맞다. Although·Unless·Before는 도입과 증가의 관계를 만들지 못한다.",
+            "explain": "시스템이 3월에 도입된 이후 매장 수령 온라인 주문이 두 배가 됐으므로 (B) Since다. (A) Although의 양보나 (C) Unless의 조건이 아니고, (D) Before는 성과가 도입 전에 생겼다고 만든다. double은 두 배가 되다라는 뜻이다.",
             "answer": 1
           },
           {
@@ -4635,7 +4635,7 @@
                 "직원들은 각 소포를 카운터 뒤에 두고 손님에게 메시지를 보냅니다."
               ]
             },
-            "explain": "매일 픽업 목록을 받는다는 앞 문장 뒤에는 직원이 실제로 주문을 처리하는 방법을 설명하는 문장이 와야 한다. 새 매장·반품 경로·회원 수는 픽업 처리와 이어지지 않는다.",
+            "explain": "직원이 수령 준비된 주문 목록을 받은 뒤 소포를 보관하고 고객에게 메시지를 보낸다는 (D)가 다음의 고객 방문으로 이어진다. (A) 출점 계획, (B) 반품 공정, (C) 회원 수는 주문품 수령의 바로 앞 단계가 아니다. ready for pickup은 찾아갈 준비가 된이라는 뜻이다.",
             "answer": 3
           }
         ]
@@ -4681,7 +4681,7 @@
                 "판매 상품"
               ]
             },
-            "explain": "판매할 상품에 대한 설명을 적으라는 뜻이므로 merchandise가 맞다. merchant·merchandising·merchants는 판매 품목 자체를 가리키지 못한다.",
+            "explain": "보험 증명과 함께 임시 매장이 팔 상품을 설명하는 것이므로 (D) merchandise다. (A) merchant와 (C) merchants는 판매자, (B) merchandising은 상품 전시와 판촉을 가리켜 판매할 상품 그 자체와 다르다. proof of insurance는 보험 가입 증명이다.",
             "answer": 3
           },
           {
@@ -4701,7 +4701,7 @@
                 "진열"
               ]
             },
-            "explain": "입점 자리를 잡아 두기 위해 맡기는 보증금을 뜻하므로 deposit이 맞다. discount·delivery·display는 보증금과 의미가 다르다.",
+            "explain": "점포를 확보하려 먼저 내고 나중에 돌려받을 수 있는 금액이라 (B) deposit이다. (A) discount는 할인, (C) delivery는 배송, (D) display는 진열로 공간을 잡아 두는 보증금이 아니다. refundable은 환급받을 수 있는이라는 뜻이다.",
             "answer": 1
           },
           {
@@ -4721,7 +4721,7 @@
                 "임대하고 있었다"
               ]
             },
-            "explain": "지난해 열두 자리를 임대하고 신청서를 받았다는 지난 사건이고, 지난 시즌도 기록적인 인파를 불렀으므로 rented가 맞다. had rented는 기준 과거가 더 필요하고 has rented·was renting은 끝난 실적과 맞지 않는다.",
+            "explain": "“Last year”의 임대 실적과 지원 건수를 단순 과거로 나란히 설명해 (A) rented다. (B) had rented는 과거 사건보다 앞선 일을 나타내고, (C) has rented는 현재와 연결하며, (D) was renting은 완료한 임대 실적보다 진행 과정에 초점을 둔다. draw crowds는 사람들을 많이 끌어들이다라는 뜻이다.",
             "answer": 0
           },
           {
@@ -4741,7 +4741,7 @@
                 "보안 카메라가 모든 복도를 촬영합니다."
               ]
             },
-            "explain": "9월 15일까지 합격자에게 알린다는 뒤에는 그들을 위한 안내 시간을 언급하는 문장이 와야 하고, 이어지는 '그 안내 시간에' 설명한다는 말과 연결된다. 주차·푸드코트·보안 카메라는 안내 시간과 무관하다.",
+            "explain": "통지를 받은 후보를 위한 설명회를 9월 20일 연다는 (C)여야 뒤의 “At that session”이 받을 행사가 생긴다. (A) 주차, (B) 푸드코트 시간, (D) 복도 카메라는 간판과 배송 규칙을 설명할 모임이 아니다. successful applicant는 선정된 신청자다.",
             "answer": 2
           }
         ]
@@ -4830,7 +4830,7 @@
                 "먼저 청구서 주소를 바꿔야 한다."
               ]
             },
-            "explain": "이웃에게 맡길 수 없다는 바로 앞 문장과 연결되므로, 룬 씨가 집에 있어야 물건을 받을 수 있다는 뜻이다. 주소 변경이나 문 앞 배송이 아니라 수령 장소의 제한이다."
+            "explain": "Kroll은 “It is too large to leave with a neighbour”(이웃에게 맡기기엔 크다)며 청구 주소에 있는 사람에게 직접 건넨다고 해 (C)다. (A) 이웃 서명 양식이나 (D) 주소 변경은 필요 없고, (B) 문 앞에 두고 떠날 수도 없다. billing address는 청구 주소다."
           },
           {
             "type": "detail",
@@ -4851,7 +4851,7 @@
                 "추가 배송비를 청구한다."
               ]
             },
-            "explain": "기사가 도착 30분 전에 전화한다고 한다. 문자 코드나 추가 요금, 이웃 서명에 대한 내용은 없다."
+            "explain": "“the driver calls thirty minutes before arriving”(기사가 도착 30분 전에 전화한다)라 (A)다. (B) 코드가 든 문자와 (D) 추가 배송료는 언급이 없고, (C) 이웃은 수령인이 아니다. arrival은 도착이다."
           }
         ]
       },
@@ -4884,7 +4884,7 @@
         "questions": [
           {
             "type": "purpose",
-            "q": "What is the advertisement mainly promoting?",
+            "q": "What is the main purpose of the advertisement?",
             "choices": [
               "To announce a repair workshop",
               "To promote a waterproof backpack",
@@ -4893,7 +4893,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "이 광고는 주로 무엇을 홍보하는가?",
+              "q": "이 광고의 주된 목적은 무엇인가?",
               "choices": [
                 "수리 워크숍을 알리기 위해서이다.",
                 "방수 백팩을 홍보하기 위해서이다.",
@@ -4901,7 +4901,7 @@
                 "산책로를 광고하기 위해서이다."
               ]
             },
-            "explain": "비에 강한 소재와 노트북 수납, 보증, 주문 혜택을 소개하는 제품 광고이다. 수리 워크숍이나 산책로 안내가 아니다."
+            "explain": "“coated so that water runs off instead of soaking through”(빗물이 스며들지 않고 흘러내리게 코팅)한 가방을 매장이나 온라인에서 판매해 (B)다. (A) 수리는 보증이고, (C) 여러 가방을 비교하거나 (D) 도보 경로를 안내하지 않는다. outer shell은 제품 외피다."
           },
           {
             "type": "detail",
@@ -4922,7 +4922,7 @@
                 "앞면 무료 이니셜 각인"
               ]
             },
-            "explain": "5월 30일 전 주문에는 앞면 이니셜 각인을 무료로 넣어 준다고 한다. 우산은 수납 예시일 뿐 제공품이 아니고 보증은 2년이다."
+            "explain": "“Orders placed before May 30 include free initials on the front panel”(5월 30일 전 주문에는 앞면 머리글자 표시가 무료)라 (D)다. (A) 우산과 (B) 추가 주머니를 주지 않고, (C) 수리 보증은 모든 제품에 2년이다. initials는 이름의 머리글자다."
           }
         ]
       },
@@ -4982,7 +4982,7 @@
                 "상품 사진"
               ]
             },
-            "explain": "영수증이나 주문 확인서가 있어야 환불되며, 없으면 현재 가격 기준의 교환 크레딧만 가능하다. 사진은 손상 상품 신고에 필요한 것이다."
+            "explain": "“Bring the receipt or the order confirmation”(영수증이나 주문 확인서를 가져오라)라 (A)다. (B) 원래 포장이나 (C) 상품권은 구매 증빙으로 제시되지 않고, (D) 사진은 파손해 도착한 상품을 신고할 때 낸다. credit note는 매장에서 쓸 수 있는 금액을 표시한 증서다."
           },
           {
             "type": "synonym",
@@ -5003,7 +5003,7 @@
                 "비싼"
               ]
             },
-            "explain": "조립한 가구도 부품이 faulty하면 반품할 수 있다는 문맥이므로 defective(결함이 있는)와 가깝다. assembled는 같은 문장에 나오지만 반대 조건을 설명한다.",
+            "explain": "“once assembled, it cannot be returned unless a part is faulty”(조립 후에는 부품 결함이 있어야 반품 가능)라 (A) defective다. (B) 조립 여부나 (C) 반품 여부만을 가리키지 않고, (D) 가격이 높다는 뜻도 없다. part는 여기서 가구 부품이다.",
             "ref": {
               "passage": 0,
               "paragraph": 1
@@ -5067,7 +5067,7 @@
                 "상품 가격"
               ]
             },
-            "explain": "직원들이 재고를 잘 알고 원하는 뚜껑을 여러 개 찾아 왔다고 칭찬한다. 재고의 다양성은 오히려 부족하다고 지적하고, 커피는 평범하다고 한다."
+            "explain": "“The staff know the stock well”(직원은 재고를 잘 안다)며 오래된 냄비에 맞는 뚜껑을 셋이나 찾은 사례를 들어 (B)다. (A) 특이한 품목은 많아도 수량이 적고, (C) 커피는 평범했으며, (D) 가격은 평가하지 않았다. stock은 판매용 재고다."
           },
           {
             "type": "inference",
@@ -5088,7 +5088,7 @@
                 "가격이 너무 비쌌다."
               ]
             },
-            "explain": "원하던 솔이 팔린 뒤 다음 입고까지 몇 주가 걸린다고 해서 사지 못했다. 따라서 재고가 없었음을 추론할 수 있다."
+            "explain": "물건이 팔리면 “it may be weeks before another arrives”(다시 들어오는 데 몇 주 걸린다) 뒤에 원하는 솔을 못 샀다고 해 (B)다. (A) 마감 때문이 아니고, (C) 직원은 신상품 게시일을 알려 줬으며, (D) 가격이 비싸서 포기했다는 말은 없다. in stock은 재고가 있는 상태다."
           }
         ]
       },
@@ -5150,7 +5150,7 @@
                 "할인 상품으로 표시한다."
               ]
             },
-            "explain": "그 주문은 온라인 수치에 속하며 출고팀이 집계한다고 한다. 따라서 매장 실사에서는 제외하고 출고팀에 맡긴다."
+            "explain": "미수령 결제 주문은 “counted by the fulfilment team”(주문 처리팀이 집계한다)이라 (C)다. (A) 두 번 세지 말고, (B) 매장 재고실 수량에도 넣지 않으며, (D) 할인 상품은 계산대 옆의 별개 항목이다. fulfilment team은 주문을 준비하고 출고하는 팀이다."
           },
           {
             "type": "detail",
@@ -5171,7 +5171,7 @@
                 "스캐너가 바코드를 읽지 못하기 때문이다."
               ]
             },
-            "explain": "같은 상품이 다른 라벨을 붙인 채 두 곳에 있을 수 있다고 한다. 바코드 손상이나 스캐너 성능 문제는 언급되지 않는다."
+            "explain": "“the same product may sit in two places with different labels”(같은 제품이 다른 선반표가 붙은 두 곳에 있을 수 있다)라 (A)다. (B) 바코드 훼손이나 (D) 기기 오류 때문이 아니고, (C) 선반표 교체 주기도 언급하지 않는다. shelf label은 선반에 붙이는 상품 표지다."
           },
           {
             "type": "inference",
@@ -5182,7 +5182,7 @@
               "It will be reported to the supplier.",
               "It will be removed from the system."
             ],
-            "answer": 2,
+            "answer": 1,
             "ko": {
               "q": "차이가 8개인 항목에 대해 추론할 수 있는 것은 무엇인가?",
               "choices": [
@@ -5192,7 +5192,7 @@
                 "시스템에서 삭제된다."
               ]
             },
-            "explain": "두 번째 실사는 차이가 5개를 초과하거나 10퍼센트를 넘는 항목에 필요하다. 8개 차이는 5개를 넘으므로 다시 세게 된다."
+            "explain": "“A second count is required … for lines that differ by more than five units”(5개 초과 차이가 난 품목은 다시 센다)라 8개면 (B)다. (A) 그대로 승인하지 않고, (C) 공급처 보고가 아니라 내부 재확인이며, (D) 시스템에서 삭제하지 않는다. line은 재고 명세의 한 품목이다."
           }
         ]
       },
@@ -5254,7 +5254,7 @@
                 "새 지점을 광고하기 위해서이다."
               ]
             },
-            "explain": "포인트 만료 기간과 새로운 혜택, 사용 기준을 안내하는 제도 변경 메일이다. 폐점이나 반품 요청, 신규 지점 광고가 아니다."
+            "explain": "“points will expire after eighteen months without a purchase”(구매 없이 18개월이 지나면 포인트가 만료된다)와 새 혜택을 알려 (B)다. (A) 점포 폐쇄와 (D) 새 지점 개설은 없고, (C) 구매품 반품 요청도 아니다. inactive account는 사용 중단 상태의 계정이다."
           },
           {
             "type": "detail",
@@ -5275,7 +5275,7 @@
                 "어떤 구매든 하기"
               ]
             },
-            "explain": "소액이라도 구매하면 기간이 다시 시작된다고 한다. 주소 갱신이나 앱 설치, 상품권 사용은 만료 기간과 관련해 언급되지 않는다."
+            "explain": "“Any purchase, including a small one, resets the clock”(소액도 포함해 구매하면 기한이 다시 시작한다)라 (D)다. (A) 주소 수정과 (B) 앱 설치는 거래가 아니고, (C) 생일 상품권을 써야 한다는 조건도 없다. reset the clock은 기간을 다시 세기 시작하다라는 뜻이다."
           },
           {
             "type": "synonym",
@@ -5296,7 +5296,7 @@
                 "읽기 쉬운"
               ]
             },
-            "explain": "계정의 이메일 주소가 current인지 확인하라는 문맥은 최신 상태인지 확인하라는 뜻이므로 up to date와 가깝다. 나머지는 주소의 상태와 관계없다.",
+            "explain": "“check that the e-mail address on your account is current”는 새 주소로 바뀐 경우 최신 정보로 고치라는 것이므로 (A) up to date다. (B) 널리 알려진, (C) 신중히 고른, (D) 읽기 쉬운 주소일 필요는 없다. update your details는 등록 정보를 갱신하다라는 뜻이다.",
             "ref": {
               "passage": 0,
               "paragraph": 2
@@ -5424,7 +5424,7 @@
                 "매일 청소 서비스"
               ]
             },
-            "explain": "공간은 현재 설치된 선반과 계산대를 포함해 있는 그대로 제공된다고 한다. 바닥재와 간판은 규정상 추가하거나 설치에 제한이 있다."
+            "explain": "매장은 “with the shelving and counter currently in place”(현재 놓인 선반과 카운터를 갖춘 상태로) 제공돼 (A)다. (B) 바닥재 추가는 승인 대상, (C) 돌출 간판은 제공하지 않고, (D) 퇴실 전 청소는 임차인이 한다. as it stands는 현재 상태 그대로라는 뜻이다."
           },
           {
             "type": "detail",
@@ -5445,7 +5445,7 @@
                 "다음 임차인이 들어온 뒤"
               ]
             },
-            "explain": "보증금은 수리 비용을 제외하고 최종 점검 후 영업일 기준 10일 이내에 반환된다. 열쇠 발급 전에 내는 것은 임대료이다."
+            "explain": "“returned within ten working days of the final inspection”(마지막 점검 후 10영업일 이내 반환)라 (C)다. (A) 열쇠 받기 전 내는 것은 임대료고, (B) 마지막 날에는 방을 비우고 열쇠를 주며, (D) 다음 입점자와는 무관하다. final inspection은 최종 점검이다."
           },
           {
             "type": "inference",
@@ -5466,7 +5466,7 @@
                 "비용이 청구된다."
               ]
             },
-            "explain": "관리자는 레일에 맞지 않는 판을 거부한다고 한다. 따라서 너무 큰 간판은 달 수 없음을 추론할 수 있다."
+            "explain": "간판을 레일에만 달 수 있고 “the manager will reject any board that does not fit it”(맞지 않는 판은 관리자가 거절한다)라 (B)다. (A) 실내로 옮기거나 (C) 크기를 줄여 주지 않고, (D) 수수료를 내면 허용하는 규정도 없다. signage는 간판과 표지 전체를 뜻한다."
           },
           {
             "type": "insertion",
@@ -5487,7 +5487,7 @@
                 "[4]"
               ]
             },
-            "explain": "The same rule은 바로 앞의 간판을 기존 레일에만 고정한다는 규칙을 가리키고, projecting sign이라는 표현이 이를 이어 받는다. 따라서 간판 규정이 끝나는 [4]가 적절하다.",
+            "explain": "[4] 앞의 “Signage may be fixed only to the existing rail”(간판은 기존 레일에만 달 수 있다)이 The same rule에 해당해 (D)다. (A)는 점포 비품, (B)는 보증금, (C)는 책임보험 직후라 돌출 간판 규칙을 받을 수 없다. projecting sign은 벽면에서 튀어나온 간판이다.",
             "ref": {
               "passage": 0,
               "paragraph": 2
@@ -5523,7 +5523,7 @@
               {
                 "time": "8:11 A.M.",
                 "name": "Priya Devan",
-                "t": "Wait—the display count includes six seconds that were reduced last month. They were moved out of stock but never written off."
+                "t": "Wait—did the initial count include the six seconds reduced last month?"
               },
               {
                 "time": "8:13 A.M.",
@@ -5533,7 +5533,7 @@
               {
                 "time": "8:15 A.M.",
                 "name": "Rowan Pike",
-                "t": "Then I counted them separately. So we have 31 plus 10 plus 6, which is 47. One is still missing."
+                "t": "Then I left them out of the initial count. Adding them gives us 31 plus 10 plus 6, which is 47. One is still missing."
               },
               {
                 "time": "8:17 A.M.",
@@ -5575,9 +5575,9 @@
               "오전 8시 5분, 로완 파이크: 재고 실사에는 스톤웨어 머그컵이 48개로 나오는데 창고에서 세어 보니 31개입니다. 매장 진열대에 10개가 있습니다.",
               "오전 8시 7분, 레나 오어: 그러면 7개가 설명되지 않습니다. 노스게이트 지점으로 보낸 이전 재고가 두 번 입력된 건 아닐까요?",
               "오전 8시 9분, 로완 파이크: 이전 전표에는 월요일에 12개가 나갔다고 되어 있고 시스템도 12개를 뺐습니다. 두 번째 입력은 없습니다.",
-              "오전 8시 11분, 프리야 데반: 잠깐요—진열대 수치에는 지난달에 할인된 2급품 6개가 포함되어 있습니다. 재고에서는 빠졌지만 손실 처리되지 않았습니다.",
+              "오전 8시 11분, 프리야 데반: 잠깐요. 지난달에 할인한 2급품 여섯 개도 처음에 세었나요?",
               "오전 8시 13분, 레나 오어: 작은 흠이 있는 6개 말인가요? 그것들은 진열대가 아니라 계산대 옆 바구니에 있습니다.",
-              "오전 8시 15분, 로완 파이크: 그러면 저는 그것들을 따로 세었습니다. 31 더하기 10 더하기 6은 47입니다. 아직 하나가 없습니다.",
+              "오전 8시 15분, 로완 파이크: 그렇다면 처음 셀 때 빠뜨렸네요. 더하면 창고 31개와 진열대 10개, 바구니 6개로 47개입니다. 아직 하나가 부족합니다.",
               "오전 8시 17분, 프리야 데반: 창문 쪽을 확인해 보세요. 비주얼팀이 금요일에 봄 진열용으로 하나를 빌려 갔습니다.",
               "오전 8시 19분, 레나 오어: 지금 찾아보겠습니다. 거기 있으면 시스템이 맞는 것이고 조정할 필요가 전혀 없습니다.",
               "오전 8시 21분, 로완 파이크: 없다면요?",
@@ -5595,7 +5595,7 @@
               "A branch transfer had been entered twice.",
               "Ten mugs were missing from the display.",
               "The scanner read the wrong label.",
-              "Six reduced mugs had not been recorded as removed."
+              "Six discounted mugs in a basket had been left out of the initial count."
             ],
             "answer": 3,
             "ko": {
@@ -5604,10 +5604,10 @@
                 "지점 이전 재고가 두 번 입력되었다.",
                 "진열대에서 머그컵 10개가 없어졌다.",
                 "스캐너가 잘못된 라벨을 읽었다.",
-                "할인 머그컵 6개가 재고에서 빠진 것으로 기록되지 않았다."
+                "바구니 속 할인 머그잔 여섯 개가 처음 집계에서 빠졌다."
               ]
             },
-            "explain": "8시 11분 메시지에서 할인된 2급품 6개가 재고에서는 빠졌지만 손실 처리되지 않았다고 한다. 지점 이전은 한 번만 입력되었고 스캐너 문제도 아니었다."
+            "explain": "“Adding them gives us 31 plus 10 plus 6, which is 47”(할인 머그 6개를 더하면 47개)라 대부분 차이를 설명한 (D)다. (A) 지점 이동 기록은 한 건이고, (B) 진열대 10개는 이미 세었으며, (C) 라벨 오류는 없다. seconds는 작은 흠이 있는 상품이다."
           },
           {
             "type": "intention",
@@ -5628,7 +5628,7 @@
                 "시스템 총수는 분명히 틀렸다."
               ]
             },
-            "explain": "바로 앞에서 창문 진열에 하나를 빌려 갔을 수 있다고 했으므로, 확인 전에는 수치를 조정하지 말라는 뜻이다. 진열 변경이나 즉시 손실 처리가 아니다."
+            "explain": "“If it's there, the system is right and no adjustment is needed at all”(거기 있으면 기록이 맞아서 조정이 필요 없다)이라 (B)다. (A) 진열을 재배치할 뜻이 아니고, (C) 서식부터 보내지 않으며, (D) 시스템 수량이 틀렸다고 단정하지 않는다. adjustment는 수량을 고치는 조정이다."
           },
           {
             "type": "inference",
@@ -5649,7 +5649,7 @@
                 "머그컵 위치에 대한 메모를 남긴다."
               ]
             },
-            "explain": "마지막 메시지에서 수치가 48개로 맞고 여분 하나가 어디 있는지 적겠다고 한다. 따라서 위치 메모를 남길 것임을 추론할 수 있다."
+            "explain": "“I'll note where the extra one is so the next count is quicker”(다음 실사를 위해 한 개 더 있는 위치를 적겠다)라 (D)다. (A) 창고를 다시 세거나 (B) 손실 처리하지 않고, (C) 진열팀에 전화한다고도 하지 않는다. note는 여기서 적어 남기다라는 뜻이다."
           },
           {
             "type": "detail",
@@ -5670,7 +5670,7 @@
                 "다른 지점"
               ]
             },
-            "explain": "레나 오어가 창문 안, 초록색 그릇이 있는 선반 위에서 보인다고 한다. 계산대 옆 바구니에는 흠이 있는 6개가 있었다."
+            "explain": "8시 25분에 “it's in the window, on the shelf with the green bowls”(쇼윈도의 초록색 그릇 선반에 있다)고 해서 (C)다. (A) 재고실과 (B) 계산대 옆 바구니는 앞서 센 곳이고, (D) 지점 이동분은 이미 처리됐다. window display는 쇼윈도 진열이다."
           }
         ]
       },
@@ -5724,7 +5724,7 @@
                 "고객 설문을 실시했다."
               ]
             },
-            "explain": "10월 시험에서 포장 담당자에게 세 가지 대신 일곱 가지 상자 크기를 제공했다. 고객 설문은 1월에 있었고 운송업체 변경은 언급되지 않는다."
+            "explain": "“A trial last October gave packers seven sizes”(지난 10월 시험에서 포장 상자 크기를 7종으로 늘렸다)라 (C)다. (A) 두 번째 물류 시설에는 나중에 도입하며, (B) 배송 업체를 바꾸지 않았고, (D) 설문은 1월에 했다. packer는 주문품을 상자에 담는 작업자다."
           },
           {
             "type": "synonym",
@@ -5745,7 +5745,7 @@
                 "대체하다"
               ]
             },
-            "explain": "평균 택배가 14퍼센트 적은 공간을 occupies한다는 문맥이므로 takes up(차지하다)과 가깝다. weigh나 cost는 부피 감소와 관계없다.",
+            "explain": "“The average parcel now occupies fourteen percent less space”는 일반 소포가 차지하는 부피가 14% 줄었다는 뜻이라 (A) takes up이다. (B) 무게, (C) 비용, (D) 다른 물건을 대신하는 뜻은 목적어 space와 맞지 않는다. parcel은 배송용 소포다.",
             "ref": {
               "passage": 0,
               "paragraph": 1
@@ -5770,7 +5770,7 @@
                 "절감된 운송비가 추가 인건비보다 크기 때문이다."
               ]
             },
-            "explain": "운송업체가 부피로도 청구하므로 줄어든 운송료가 추가 인건비를 상쇄한다고 한다. 따라서 운송비 절감이 더 크다는 뜻이다."
+            "explain": "“the extra labour is outweighed by lower freight charges”(낮아진 운송료가 늘어난 노동비보다 크다)라 (D)다. (A) 근무조 연장이 이유가 아니고, (B) 고객 불만 감소는 별도 이점, (C) 스캐너 교체 예정도 없다. freight charge는 화물 운송료다."
           },
           {
             "type": "insertion",
@@ -5791,7 +5791,7 @@
                 "[4]"
               ]
             },
-            "explain": "That wasted space는 바로 앞의 종이로 채운 빈 공간을 가리키고, 뒤에서는 그 문제를 해결한 10월 시험이 소개된다. 따라서 [1]이 적절하다.",
+            "explain": "[1] 앞의 “a third of the space filled by paper”(상자 공간의 3분의 1을 종이로 채웠다)를 That wasted space가 이어 받아 (A)다. (B)는 개선 수치, (C)는 작업 시간 증가, (D)는 가장 큰 상자의 주문 중단 전망 뒤다. wasted space는 내용물을 담지 않고 낭비된 공간이다.",
             "ref": {
               "passage": 0,
               "paragraph": 0
@@ -5855,7 +5855,7 @@
                 "6월 2일 이후 주문"
               ]
             },
-            "explain": "MR4와 MR5로 시작하는 지역의 가정 배송만 하루 늦어진다고 한다. 다른 지역은 영향을 받지 않는다."
+            "explain": "“home deliveries to postcodes beginning MR4 and MR5 will be made one day later”(MR4·MR5로 시작하는 구역은 하루 늦는다)라 (B)다. (A) 다른 구역은 영향 없고, (C) 대형 가구만의 배송 지연이 아니며, (D) 주문일보다 배송 지역이 기준이다. postcode는 우편번호다."
           },
           {
             "type": "detail",
@@ -5876,7 +5876,7 @@
                 "매장에서의 무료 수령"
               ]
             },
-            "explain": "영향을 받는 지역 고객은 매장에서 주문을 받을 수 있고 평소 수령 수수료가 면제된다. 가구 할인이나 다른 주소 배송은 언급되지 않는다."
+            "explain": "“may collect orders from the store instead”이며 “the usual collection fee is waived”(배송 대신 매장에서 직접 받으면 수수료 면제)라 (D)다. (A) 가구 할인, (B) 다른 주소 배송, (C) 보증 연장으로 보상하지 않는다. collection fee는 주문 물품을 직접 찾을 때 내는 수수료다."
           },
           {
             "type": "not-true",
@@ -5897,7 +5897,7 @@
                 "고객은 수령 전에 준비 완료 이메일을 기다려야 한다."
               ]
             },
-            "explain": "중단되는 것은 대형 가구의 익일 배송 서비스이며, 일반 가구 배송은 평소 일정대로 계속된다. 따라서 가구 배송이 완전히 중단된다는 설명은 틀리다."
+            "explain": "“Standard furniture deliveries will continue on their usual schedule”(일반 가구 배송은 평소 일정대로 한다)라 모든 가구 배송이 끊긴다는 (C)가 틀리다. (A) 하역장 진입로 공사, (B) 두 구역 하루 지연, (D) 수령 안내 메일 대기는 모두 나온다. suspend는 운영을 일시 중단하다라는 뜻이다."
           }
         ]
       },
@@ -6044,7 +6044,7 @@
                 "램프 반품 방법을 설명하려고"
               ]
             },
-            "explain": "카탈로그는 가을 컬렉션의 품목, 가격, 배달·포장·반품 조건을 소개한다. 폐점이나 작업실 비교, 반품 절차 설명이 목적이 아니다."
+            "explain": "카탈로그가 “Beacon Table Lamp … $96”처럼 생활용품과 가격을 소개하고 배송·선물 포장·반품 규칙까지 알려 (C)다. (A) 폐점 공지가 없고, (B) 작업장별 가격 비교나 (D) 램프 한 종의 반품 절차가 중심도 아니다. gift wrapping은 선물 포장이다."
           },
           {
             "type": "detail",
@@ -6065,7 +6065,7 @@
                 "손으로 씻어야 한다."
               ]
             },
-            "explain": "램프 설명에 전구는 별도 판매라고 적혀 있다. 세 가지 색상은 담요, 이니셜 각인은 보드와 쿠션 커버, 손세탁은 서빙 보드에 관한 내용이다."
+            "explain": "램프 설명에 “Bulb sold separately”(전구는 별도 판매)라 적혀 (B)다. (A) 색상 세 가지는 담요, (C) 이니셜은 받침판 또는 쿠션 커버, (D) 손 세척 지시는 나무 받침판에 해당한다. solid brass는 황동으로 만든이라는 뜻이다."
           },
           {
             "type": "not-true",
@@ -6086,7 +6086,7 @@
                 "130×180cm이다."
               ]
             },
-            "explain": "이니셜 각인은 서빙 보드와 쿠션 커버에만 가능하다. 담요의 소재, 세탁 방법, 크기는 모두 카탈로그와 일치한다."
+            "explain": "“Initials can be added to the serving board or the cushion cover”(이니셜은 받침판이나 쿠션 커버에 넣는다)라 담요에 각인할 수 있다는 (B)는 근거가 없다. (A) 울 100%, (C) 드라이클리닝, (D) 130×180cm는 모두 담요 설명에 적혀 있다. throw는 덮거나 걸쳐 쓰는 작은 담요다."
           },
           {
             "type": "inference",
@@ -6108,7 +6108,7 @@
                 "0달러"
               ]
             },
-            "explain": "카탈로그는 120달러를 넘는 주문의 배달비를 받지 않는다. 주문서의 상품 합계는 담요 136달러, 램프 96달러, 보드 42달러로 120달러를 넘으므로 배달비가 0달러다. 5달러와 12달러는 포장·각인 비용이다."
+            "explain": "“Orders over $120 are sent without a delivery charge”(120달러 초과는 배송 무료)인데 담요 두 장만 136달러여서 (D)다. (A) 5달러는 포장료, (B) 9달러는 기준 이하 배송료, (C) 12달러는 이니셜 가격이다. delivery charge는 배송료다."
           },
           {
             "type": "inference",
@@ -6130,7 +6130,7 @@
                 "선물 메시지"
               ]
             },
-            "explain": "카탈로그에 이니셜 각인은 영업일 5일을 추가한다고 되어 있고, 주문서에서 보드에 E.W.를 넣어 달라고 했다. 담요와 램프, 메시지는 추가 제작 기간이 없다."
+            "explain": "각인은 “adds five business days to the order”(준비에 5영업일을 더한다)라 주문표에서 이니셜을 넣는 받침판이 (A)다. (B) 담요, (C) 램프, (D) 선물 메시지에는 추가 기간이 따로 제시되지 않았다. serving board는 음식을 담아 내는 판이다."
           }
         ],
         "crossRefValidation": [
@@ -6323,7 +6323,7 @@
                 "고객 불만에 답하려고"
               ]
             },
-            "explain": "약관은 최소 주문, 배달비, 결제 기한, 할인, 파손 처리, 반품 조건을 정한다. 직원 소개나 세일 광고, 특정 불만 대응이 아니다."
+            "explain": "“Orders are sent within two working days of receipt”(주문이 들어오면 2영업일 내 발송한다)와 결제·반품의 조건을 제시해 (B)다. (A) 창고 직원을 소개하거나 (C) 할인 판매를 광고하지 않으며, (D) 개별 불만 답변도 아니다. wholesale은 도매 거래라는 뜻이다."
           },
           {
             "type": "detail",
@@ -6344,7 +6344,7 @@
                 "15퍼센트"
               ]
             },
-            "explain": "약관은 불필요한 상품을 14일 안에 반품할 수 있지만 15퍼센트 재입고 수수료가 공제된다고 한다. 35달러는 최소 주문 미달 처리비, 45달러는 소액 주문 배달비, 60달러는 위층 배달비다."
+            "explain": "원치 않는 상품의 반품에는 “a restocking fee of 15 percent is deducted”(재입고 수수료 15%를 공제한다)라 (D)다. (A) 35달러는 소액 주문 처리비, (B) 45달러는 보통 배송료, (C) 60달러는 위층 배송료다. deduct는 금액에서 빼다라는 뜻이다."
           },
           {
             "type": "not-true",
@@ -6365,7 +6365,7 @@
                 "거울은 품절 후 주문 상태이다."
               ]
             },
-            "explain": "청구서의 배달 항목은 0달러이며, 주문이 무료 배달 기준을 넘었다고 적혀 있다. 거울 6개, 3월 6일 서명, 품절 후 주문은 모두 청구서 내용과 일치한다."
+            "explain": "“No delivery charge appears on this invoice”(이 송장에는 배송비가 없다)라 (C)가 틀리다. (A) 거울 패널 여섯 장, (B) 3월 6일 수령 서명, (D) 패널의 입고 대기 상태는 송장에 모두 나온다. backorder는 재입고를 기다리는 주문이다."
           },
           {
             "type": "inference",
@@ -6387,11 +6387,11 @@
                 "45달러"
               ]
             },
-            "explain": "청구서 날짜는 3월 4일이고 약관은 7일 안에 결제하면 상품 금액의 1.5퍼센트를 할인한다. 3월 10일은 6일째로 기한 안이며, 상품 합계 624달러의 1.5퍼센트는 9.36달러다. 6.24달러는 1퍼센트로 잘못 계산한 값이고 45달러는 소액 주문 배달비다."
+            "explain": "“A discount of 1.5 percent … within seven days”(7일 이내 결제하면 1.5% 할인)라 3월 4일 발행분을 10일에 내면 624달러의 1.5%인 (A) 9.36달러다. (B)는 할인 누락, (C)는 1%만 계산한 액수, (D)는 다른 주문에 붙을 배송료다. invoice date는 송장 날짜다."
           },
           {
             "type": "inference",
-            "q": "What amount will be credited for the damaged shelves?",
+            "q": "If Ferro & Fold issues a credit at the invoiced unit price for the three damaged shelves, how much will it be?",
             "choices": [
               "$18",
               "$54",
@@ -6401,7 +6401,7 @@
             "answer": 1,
             "crossRef": true,
             "ko": {
-              "q": "파손된 선반에 대해 얼마가 크레딧되는가?",
+              "q": "페로 앤 폴드가 파손 선반 세 개를 청구서 단가 기준으로 크레딧 처리한다면 얼마인가?",
               "choices": [
                 "18달러",
                 "54달러",
@@ -6409,7 +6409,7 @@
                 "570달러"
               ]
             },
-            "explain": "청구서에서 선반은 개당 18달러이고 세 개가 파손되었다. 약관은 도착 후 5일 안에 파손을 신고하면 교체나 크레딧을 제공하며, 청구서에 3월 9일 신고로 3월 6일 배달 후 기한 안이다. 따라서 18달러의 세 배인 54달러다. 216달러는 선반 전체 금액이다."
+            "explain": "송장 “12 oak shelves at $18.00”에서 파손된 3개만 단가로 차감해 54달러 (B)다. (A)는 1개, (C)는 12개 모두의 가격, (D)는 624달러에서 54달러를 뺀 값이지 차감액이 아니다. unit price는 한 개당 가격이다."
           }
         ],
         "crossRefValidation": [
@@ -6483,7 +6483,7 @@
               "We want you to be happy with your purchase. Unused items in their original packaging may be returned within thirty days of purchase. Bring the receipt and we will refund the amount to the card or account used for payment. If the item was bought with a gift card, the refund is made to a gift card. Refunds to a card usually appear within five working days.",
               "Without a receipt, we can offer an exchange or a store credit at the item's current selling price. A gift receipt allows the recipient to choose an exchange or store credit; cash refunds are not given without the original receipt. If you cannot come to the store, call the service desk before sending anything back, and we will explain the options.",
               "Items marked final sale cannot be returned unless they are faulty. Faulty goods may be returned within ninety days: we will repair, replace, or refund them, and no restocking fee applies. If you return a faulty item by post, we will refund the postage. Please remove personal data from any device before returning it.",
-              "Electrical goods returned unused within fourteen days are subject to a 15 percent restocking fee. This fee does not apply to faulty goods. Bedding and pillows cannot be returned once their packaging has been opened. Personalized items cannot be returned unless faulty. Sale items bought at a discount may be exchanged but not refunded."
+              "Electrical goods returned unused within fourteen days are subject to a 15 percent restocking fee. This fee does not apply to faulty goods. Bedding and pillows cannot be returned once their packaging has been opened. Personalized items cannot be returned unless faulty. Non-faulty items bought at a discount may be exchanged but not refunded."
             ]
           },
           {
@@ -6529,7 +6529,7 @@
               "구매하신 상품에 만족하시기를 바랍니다. 사용하지 않은 상품은 원래 포장에 담아 구매 후 30일 안에 반품할 수 있습니다. 영수증을 가져오시면 결제에 사용한 카드나 계좌로 금액을 환불해 드립니다. 상품권으로 구매한 경우에는 상품권으로 환불합니다. 카드 환불은 보통 영업일 5일 안에 처리됩니다.",
               "영수증이 없으면 현재 판매 가격으로 교환이나 매장 크레딧을 제공할 수 있습니다. 선물 영수증이 있으면 받는 사람이 교환이나 매장 크레딧을 선택할 수 있으며, 원래 영수증 없이는 현금 환불을 해 드리지 않습니다. 매장에 오기 어려우시면 물건을 보내기 전에 서비스 데스크로 전화해 주십시오. 가능한 방법을 안내해 드립니다.",
               "최종 할인 표시가 된 상품은 불량이 아닌 한 반품할 수 없습니다. 불량 상품은 90일 안에 반품할 수 있으며 수리·교체·환불 중 하나를 해 드리고 재입고 수수료는 받지 않습니다. 불량 상품을 우편으로 보내시면 배송비도 환불합니다. 기기를 반품하실 때는 개인 정보를 삭제해 주십시오.",
-              "전자제품을 사용하지 않은 채 14일 안에 반품하면 15퍼센트 재입고 수수료가 붙습니다. 이 수수료는 불량 상품에는 적용되지 않습니다. 침구와 베개는 포장을 개봉한 뒤에는 반품할 수 없습니다. 각인 상품은 불량이 아닌 한 반품할 수 없습니다. 할인 판매 상품은 교환은 되지만 환불은 되지 않습니다."
+              "전자제품을 사용하지 않은 채 14일 안에 반품하면 15퍼센트 재입고 수수료가 붙습니다. 이 수수료는 불량 상품에는 적용되지 않습니다. 침구와 베개는 포장을 개봉한 뒤에는 반품할 수 없습니다. 각인 상품은 불량이 아닌 한 반품할 수 없습니다. 불량이 없는 할인 판매 상품은 교환할 수 있으나 환불할 수 없습니다."
             ]
           },
           {
@@ -6585,7 +6585,7 @@
                 "고객에게 영수증을 보관해 달라고 요청하려고"
               ]
             },
-            "explain": "공지는 환불·교환·크레딧 조건과 예외를 설명한다. 특정 제품 광고나 세일 공지, 영수증 보관 요청이 목적이 아니다."
+            "explain": "“Unused items in their original packaging may be returned within thirty days”(원래 포장에 든 미사용품의 30일 반품)를 비롯해 결함과 증빙 조건을 정해 (A)다. (B) 램프 신상품, (C) 주말 판촉은 없고, (D) 영수증은 여러 조건 중 하나다. original packaging은 제품의 원래 포장이다."
           },
           {
             "type": "synonym",
@@ -6610,7 +6610,7 @@
                 "각인된"
               ]
             },
-            "explain": "faulty goods는 결함이 있는, 즉 손상되었거나 제대로 작동하지 않는 상품을 뜻한다. 사용 여부나 반품 여부와는 다른 개념이다."
+            "explain": "“Faulty goods … we will repair, replace, or refund them”(수리·교환·환불 대상으로 삼는 문제 상품)에서 faulty는 (C) damaged에 가깝다. (A) 미사용, (B) 이미 반품, (D) 개인화 여부는 결함 여부와 다르다. faulty goods는 불량품이다."
           },
           {
             "type": "not-true",
@@ -6631,29 +6631,29 @@
                 "회원 카드"
               ]
             },
-            "explain": "공지는 영수증, 원래 포장, 미사용 상태를 요구하지만 회원 카드나 멤버십은 언급하지 않는다. 따라서 회원 카드는 필요하지 않다."
+            "explain": "정책에서 “Unused items in their original packaging”과 영수증 제시를 요구하지만 회원 카드는 요구하지 않아 (D)다. (A) 영수증, (B) 원포장, (C) 미사용은 모두 정상 제품의 환불 조건에 해당한다. refund to the card는 사용한 카드에 금액을 돌려주다라는 뜻이다."
           },
           {
             "type": "inference",
-            "q": "What will the store most likely do about the lamp?",
+            "q": "Why is the lamp eligible to be returned?",
             "choices": [
-              "Refuse the return because it was final sale.",
-              "Refund it because the item is faulty.",
-              "Repair it and return it to Ms. Beck.",
-              "Exchange it for another display model."
+              "It was unused.",
+              "The switch is faulty, and Ms. Beck is within the 90-day return period.",
+              "It was bought with a gift card.",
+              "Ms. Beck kept the original box."
             ],
             "answer": 1,
             "crossRef": true,
             "ko": {
-              "q": "매장이 램프를 어떻게 처리할 가능성이 가장 큰가?",
+              "q": "이 램프를 반품할 수 있는 이유는 무엇인가?",
               "choices": [
-                "최종 할인 상품이라 반품을 거절한다.",
-                "불량이므로 환불한다.",
-                "수리해서 벡 씨에게 돌려준다.",
-                "다른 진열 모델로 교환한다."
+                "사용하지 않았다.",
+                "스위치에 결함이 있고 벡 씨는 구매 후 90일 이내에 반품을 요청했다.",
+                "상품권으로 구매했다.",
+                "벡 씨가 원래 상자를 가지고 있다."
               ]
             },
-            "explain": "영수증에 램프가 최종 할인 상품으로 표시되어 있지만, 공지는 최종 할인 상품도 불량이면 반품할 수 있고 불량 상품은 90일 안에 환불할 수 있다고 정한다. 이메일에서 스위치가 불꽃을 튀는 불량이라고 했고 구매일은 10월 4일이다."
+            "explain": "메일에서 “the lamp's switch now sparks”(램프 스위치에 불꽃이 튄다)라고 하고 결함품은 90일 내 반품할 수 있어 (B)다. (A) 사용하지 않은 상태가 아니고, (C) 결제는 카드였으며, (D) 램프 포장 상자는 없다. faulty switch는 고장 난 스위치다."
           },
           {
             "type": "inference",
@@ -6675,7 +6675,7 @@
                 "183달러"
               ]
             },
-            "explain": "영수증에서 램프는 120달러, 셰이드는 45달러이므로 합계 165달러다. 램프는 불량이라 최종 할인 예외가 적용되고, 셰이드는 미개봉 상태로 30일 안이어서 환불된다. 18달러 보증은 반품 대상이 아니고 183달러는 전체 결제액이다."
+            "explain": "영수증의 램프 120달러와 “Linen Drum Shade … $45.00”를 합해 두 제품을 환불받으면 165달러인 (A)다. (B)는 램프와 보증료만, (C)는 램프만, (D)는 별도 보증료까지 합한 총액이다. warranty는 제품의 보증 서비스다."
           }
         ],
         "crossRefValidation": [
@@ -6991,7 +6991,7 @@
                 "임대인에게 여러 문제를 처리해 달라고 요청하려고"
               ]
             },
-            "explain": "이메일은 콘센트 수리, 조명 간판 승인, 토요일 휴무 계획을 알린다. 월세 항의나 조기 해지, 선반 주문이 목적이 아니다."
+            "explain": "메일에서 “the rear socket does not work”(뒤 콘센트가 작동하지 않는다)며 수리와 간판 변경 등 개점 전 문제를 제기해 (D)다. (A) 월세에 대한 불평이나 (B) 조기 해지는 없고, (C) 선반은 이미 설치 중이다. fit-out은 매장 내부를 갖추는 공사다."
           },
           {
             "type": "detail",
@@ -7012,7 +7012,7 @@
                 "보험사"
               ]
             },
-            "explain": "임대 요약에 임대인이 지붕, 외벽, 급수 시설을 수리하고 임차인은 내부를 책임진다고 적혀 있다."
+            "explain": "“the landlord will repair the roof, the external walls, and the water supply”(임대인이 지붕·외벽·수도를 수리한다)라 (A)다. (B) 임차인은 내부를 맡고, (C) 시공사는 바닥 작업만 하며, (D) 보험사는 지붕 수리 담당으로 명시되지 않았다. landlord는 건물 임대인이다."
           },
           {
             "type": "not-true",
@@ -7033,7 +7033,7 @@
                 "전기 점검은 11월 21일이다."
               ]
             },
-            "explain": "일정표 본문에 바닥 업체가 다른 공정을 위해 저녁에 작업한다고 적혀 있으므로 낮에 공사한다는 설명은 틀리다. 나머지는 일정표 순서와 일치한다."
+            "explain": "“The flooring contractor will work in the evenings”(바닥 시공사는 저녁에 일한다)라 낮에 시공한다는 (C)가 틀리다. (A) 간판 24일 뒤 재고 27일, (B) 교육 12월 1일 뒤 개점 5일, (D) 전기 점검 11월 21일은 일정표와 일치한다. flooring은 바닥재나 바닥 시공이다."
           },
           {
             "type": "inference",
@@ -7055,7 +7055,7 @@
                 "12월 6일에 워크숍을 여는 것"
               ]
             },
-            "explain": "임대 요약은 월요일부터 토요일까지 최소 오전 10시~오후 6시 영업을 요구한다. 이메일에서 봄까지 토요일 휴무를 하겠다고 했으므로 조건과 충돌한다. 간판은 승인 절차가 있고 콘센트는 임차인 책임 범위다."
+            "explain": "개점 요건에 “At least 10 A.M. to 6 P.M., Monday to Saturday”라 있어 토요일 휴무 계획 (C)가 충돌한다. (A) 간판은 서면 승인받을 수 있고, (B) 콘센트 수리는 임차인 책임, (D) 12월 6일 워크숍 금지 조항은 없다. opening hours는 영업시간이다."
           },
           {
             "type": "inference",
@@ -7077,7 +7077,7 @@
                 "수리를 주선하고 비용을 부담한다"
               ]
             },
-            "explain": "임대 요약은 실내 전기 콘센트를 임차인 책임으로 정하고, 이메일은 콘센트가 작동하지 않아 21일 검사 전에 수리해야 한다고 한다. 두 문서를 함께 봐야 임차인이 수리 비용을 부담한다는 것을 알 수 있다. 건물주는 지붕·외벽·급수만 책임진다."
+            "explain": "“The tenant is responsible for the interior, including sockets”(콘센트를 포함한 내부는 임차인 책임)이라 (D)다. (A) 임대인에게 맡기기보다 수리를 주선해야 하고, (B) 앞으로 옮길 필요는 없으며, (C) 점검 전에 고쳐야 한다. rear socket은 매장 뒤편 콘센트다."
           }
         ],
         "crossRefValidation": [
@@ -7329,7 +7329,7 @@
                 "회원에게 주소 갱신을 요청하려고"
               ]
             },
-            "explain": "웹페이지는 포인트 적립, 리워드 교환, 등급별 혜택, 소개 보너스 등 프로그램 규칙을 설명한다. 특정 매장 광고나 가격 인상, 주소 갱신 요청이 아니다."
+            "explain": "“Members earn one point for every dollar spent on eligible goods”(적립 대상 상품에 1달러를 쓸 때마다 1점)라며 적립, 사용, 등급을 설명해 (C)다. (A) 새 매장이나 (B) 가격 인상은 없고, (D) 주소 변경은 고객 이메일 내용이다. eligible goods는 적립 대상 상품이다."
           },
           {
             "type": "detail",
@@ -7350,7 +7350,7 @@
                 "생일이 있는 달에 쇼핑하면"
               ]
             },
-            "explain": "친구를 소개하고 그 친구가 첫 구매를 하면 200포인트 보너스를 받는다. 2,000달러 지출은 2,000포인트가 적립될 뿐 보너스가 아니고, 상품권은 적립 대상이 아니며 생일 달은 적립률만 두 배가 된다."
+            "explain": "“Introduce a friend and receive 200 points after the friend's first purchase”(소개한 친구가 첫 구매를 하면 200점)라 (A)다. (B) 고액 주문에는 일반 적립률을 적용하며, (C) 상품권은 적립 제외, (D) 생일 적립은 별도 정책이다. referral bonus는 다른 고객을 소개한 보상이다."
           },
           {
             "type": "not-true",
@@ -7371,7 +7371,7 @@
                 "정가 코트"
               ]
             },
-            "explain": "웹페이지는 상품권, 배달비, 판매세에는 포인트가 적립되지 않는다고 명시한다. 정가 의류는 적격 상품이므로 1달러당 1포인트가 적립된다."
+            "explain": "“Points are not earned on gift cards, delivery charges, or sales tax”(상품권·배송료·판매세에는 적립되지 않는다)라 (A), (B), (C)는 제외되고 적립 대상 의류인 (D)가 맞다. full-price는 할인 전의 정상가라는 뜻이다."
           },
           {
             "type": "inference",
@@ -7393,7 +7393,7 @@
                 "리워드로 전환된다."
               ]
             },
-            "explain": "웹페이지는 온라인 주문이 결제 전 로그인해야 포인트가 적립되고 주문 후에는 추가할 수 없다고 정한다. 이메일에서 모브레이 씨가 로그인하지 않고 결제했다고 했으므로 포인트는 추가되지 않는다."
+            "explain": "“points cannot be added to an order after it has been placed”(주문이 끝나면 적립할 수 없다)고 하며 결제 전 로그인 조건이 있어 (B)다. (A) 재검토 후 적립, (C) 두 배 적립, (D) 보상 전환은 적용할 포인트 자체가 없다. sign in은 계정에 로그인하다라는 뜻이다."
           },
           {
             "type": "inference",
@@ -7415,7 +7415,7 @@
                 "500점"
               ]
             },
-            "explain": "계정 요약의 잔액은 970포인트이고 웹페이지에서 서밋 등급은 1,000포인트부터다. 따라서 30포인트가 더 필요하다. 10월 26일 주문의 140포인트는 적립되지 않으므로 130포인트가 아니다."
+            "explain": "등급표의 “Summit members have 1,000 or more”(서밋은 1,000점 이상)에서 현재 970점을 빼면 (A) 30점이다. (B) 130점은 차액 계산이 다르고, (C) 140은 미적립 주문의 달러 금액, (D) 500은 Ridge 시작점이다. balance는 계정에 남아 있는 포인트다."
           }
         ],
         "crossRefValidation": [
