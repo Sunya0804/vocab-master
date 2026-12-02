@@ -6,6 +6,7 @@
 | 46 | 200 | 18 | 18 | 5 |
 | 47 | 200 | 13 | 19 | 2 |
 | 48 | 200 | 20 | 18 | 3 |
+| 49 | 200 | 13 | 18 | 5 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -159,3 +160,39 @@
 | m-p7-48-15 2번 | critical | 새 잔디는 코르크를 쓰는 B뿐 아니라 새 배수층 위에 깔리는 D도 본문으로 확인된다. ‘What is different’라는 질문 자체로 두 변화 중 하나만 고를 수 없다. | 질문을 ‘What is different about the new pitch’s infill?’과 ‘새 경기장의 충전재는 무엇이 달라지는가?’로 고친다. |
 | m-p7-48-15 3번 | critical | 총예산 85만 달러에는 골대 교체와 배수 작업이 포함되지만 임대 조항은 경기 표면 개선비 15퍼센트만 말한다. 127,500달러의 계산 기준이 없다. | 편지에 ‘For this project, our lease applies the 15 percent share to the entire approved $850,000 budget, including drainage and goal frames.’를 넣고 번역에 적용 범위를 명시한다. |
 | m-p7-48-15 4번 | high | 기사는 주차장이 공사 내내 일반에 폐쇄된다고 하고 편지는 관람객 셔틀이 같은 주차장에서 출발한다고 한다. 접근할 수 있는 예외가 안내되지 않는다. | ‘The car park will be closed to public vehicles, but supporters may enter on foot for the pre-booked match coaches.’를 기사에 추가해 셔틀 이용 방법을 명시한다. |
+| 49회 Part 1 사진 | medium | 6장이 회색 3D 렌더라 사물의 재질과 위치 관계, 손동작을 파악하기 어렵다. | 창틀과 커튼, 운동장 선, 선반의 상자, 식기 건조대, 평판 화차, 벽에 걸린 바퀴의 세부가 잘 보이는 사진을 사용한다. |
+| m-p1-49-01 | critical | 커튼이 로드 왼쪽에 모여 있고 오른쪽에 창이 있으나, 사람이 커튼을 한쪽으로 당기는지 확실하지 않다. alt의 왼쪽 창과 두 손에 쥔 천도 사진과 다르다. | 창 옆에서 한 손으로 천 가장자리를 쥐고 움직이는 구도가 보이는 사진으로 바꾸고 alt를 ‘여자가 창가에서 커튼 가장자리를 한쪽으로 당기고 있다’로 쓴다. |
+| m-p1-49-02 | critical | 바닥에 흰 막대처럼 보이는 선과 기계가 있지만 잔디 운동장이나 선을 실제로 긋는 동작이 확인되지 않는다. alt의 도료 통도 보이지 않는다. | 잔디, 선 그리기 기계의 도료 분사구와 기계 뒤로 이어지는 도색선을 함께 보여 주는 사진으로 교체한다. |
+| m-p1-49-03 | high | 정답 C의 선반 상자는 확인되지만 사진에는 인물이 없고 선반 오른쪽 바닥에도 상자가 하나 있다. alt와 해설은 두 사람이 상자를 들어 올리며 바닥에 상자가 없다고 한다. | alt를 ‘선반 윗단과 중간 단에 상자가 놓여 있고 오른쪽 바닥에도 상자 하나가 있다’로, 해설을 ‘선반에 이미 상자가 여러 개 놓여 있다. 상자를 움직이는 사람은 보이지 않는다’로 고친다. |
+| m-p1-49-04 | high | alt가 식당 개수대, 닫힌 벽 찬장, 한 사람이 다른 사람에게 접시를 건네는 동작을 묘사하지만 사진에서는 두 사람이 탁자 위 건조대 양쪽에서 접시를 잡고 있다. | alt를 ‘두 사람이 탁자 위 건조대의 세로 칸에 접시를 꽂고 있으며 왼쪽에 접시 한 장이 놓여 있다’로 쓴다. |
+| m-p1-49-06 | high | alt와 해설의 작업대 공구와 바닥에 쌓인 검은 타이어가 사진에 없다. 사진에는 벽 높이에 바퀴 세 개가 배열돼 있다. | alt를 ‘선반과 서랍장 위 벽면에 자전거 바퀴 세 개가 높이를 달리해 걸려 있다’로, 해설을 ‘바닥에는 조립 중인 자전거가 없다’로 고친다. |
+| m-p2-49-08 | critical | 신호등이 작동하지 않는다는 말에 C 외에도 B ‘I walked across it yesterday’가 화자가 최근 횡단한 경험을 말하는 관련 응답이다. | B를 ‘I walked to the library yesterday.’로, 번역을 ‘어제 도서관까지 걸어갔어요’로 바꾼다. |
+| m-p2-49-18 | high | B ‘Only during the summer’는 여름에 한해 9시까지 연다는 뜻이다. 해설의 ‘9시까지가 아니라 여름에만’은 시간과 계절을 양자택일처럼 다룬다. | ‘수영장이 여름에만 9시까지 문을 연다고 답했다’로 고친다. |
+| m-p3-49-01 2번 | critical | 남자는 이동을 늦추자고 말하지 않는다. 적응에 며칠이 걸린다는 설명 후 꽃이 일찍 필 수 있으니 수요일에 옮기자고 한다. | 질문을 ‘Why do the hives need to be moved before the trees bloom?’과 ‘꽃이 피기 전에 벌통을 옮겨야 하는 이유는 무엇인가?’로 바꾸고 B ‘The bees need time to settle.’을 쓴다. |
+| m-p3-49-04 2번 | high | 온라인 기부와 수표가 별도 파일에 있다고 했지, 파일 형식이 다르다고 하지 않았다. 해설도 파일 분리에서 형식 차이를 단정한다. | D를 ‘Online donations and checks are stored in separate files.’와 ‘온라인 기부와 수표 기록이 별도 파일에 저장되어 있다’로 고친다. |
+| m-p3-49-06 1번 | high | 도서관 뒤 ‘rain garden’이 ‘비가림 정원’으로 번역돼 빗물을 모아 토양에 스며들게 하는 정원과 의미가 다르다. | 첫 대사를 ‘도서관 뒤 빗물 정원은 완성됐는데, 식재 행사가 학교 운동회와 같은 날 오전으로 잡혔어요’로 고친다. |
+| m-p3-49-10 1번 | high | ‘The row of maples’는 줄지어 선 단풍나무들을 가리킨다. 한국어는 나무의 ‘줄기’가 전선에 닿았다고 번역해 가지치기 맥락이 달라진다. | ‘언더우드가에 줄지어 선 단풍나무들이 가공 전선에 닿아 전력 회사가 가지를 쳐 달라고 했어요’로 바꾼다. |
+| m-p3-49-11 3번 | high | 안내판 예산에서 식물로 옮길 수 있는 한도를 120달러라고 계산한 뒤 같은 돈 600달러를 옮기기로 한다. 해설은 위반을 다루지 않는다. | 마지막 대사를 ‘Let’s order two panels. We can move $120 to plants now and ask the grant officer whether we may transfer any more.’로 바꾸고 한국어에도 나머지 전용은 승인 문의가 필요하다고 쓴다. |
+| m-p3-49-12 1번 | high | 표에는 빈 근무조 두 개가 있지만 남자가 일요일 오후를 맡고 여자가 토요일 저녁에 한 명 더 필요하다고 정리한다. ‘still unfilled’가 최종 시점인지 표 작성 시점인지 불명확하다. | ‘How many shifts are marked vacant on the roster?’와 ‘근무표에 공석으로 표시된 근무조는 몇 개인가?’로 고친다. |
+| m-p3-49-13 3번 | critical | 14명이라 12시 30분 편을 10분 앞당겨 달라고 신청하기로 했다. 그럼에도 질문은 9시 편을 반드시 타야 한다고 단정한다. 영어 ‘the midday one’도 12시 정각으로 옮겨졌다. | 질문을 ‘If the published timetable stays unchanged, which public shuttle gets the group there by 1:00 P.M.?’로 바꾸고 대본을 ‘The 12:30 one arrives at ten past one.’과 ‘12시 30분 편은 1시 10분에 도착해요’로 맞춘다. |
+| m-p4-49-01 1번 | medium | 한 명이 농지 임대 조건을 발표하는데 질문은 복수의 화자가 논의한다고 전제한다. | ‘What is the speaker discussing?’과 ‘화자는 무엇을 논의하는가?’로 쓴다. |
+| m-p4-49-01 3번 | high | 5년과 8년 만기 차이는 3년인데 대본은 8년 계약이 수확기 두 번을 추가한다고 한다. | ‘That would tie us to the land for three additional years compared with the five-year offer, but it would also protect us if prices rise.’를 쓰고 번역에서 ‘3년 더’로 고친다. |
+| m-p4-49-04 3번 | medium | ‘What does … want Mr. Schneider to check?’에 문법과 의미상 이어지는 의문절은 B뿐이며 나머지가 모두 행동을 뜻하는 동사구다. | 세 오답을 ‘Whether the equipment store has new locks’, ‘Whether the committee can meet at the school’, ‘Whether first-aid training is offered there’로 바꾸고 한국어도 ‘~인지’에 맞춘다. |
+| m-p4-49-06 2번 | high | ‘switched off’는 전원이 꺼졌다는 사실이다. 화면 C ‘not dangerous’는 울타리를 만지지 말라는 안전 지시가 있는데도 위험이 전혀 없다고 범위를 넓힌다. | C를 ‘The fence is not energized during the tour.’와 ‘견학 중에는 울타리에 전류가 흐르지 않는다’로 고치고 접촉 금지 지시를 해설에 남긴다. |
+| m-p4-49-09 1번 | high | 대본이 표의 네 건을 ‘confirmed lots’라고 부른 뒤 그중 하나는 400달러 미만이라 거절된다고 한다. | 첫 대사를 ‘We have four proposed lots for this year’s gala auction, and the table shows their values and starting bids.’로, 번역을 ‘올해 만찬 경매에 제안된 물품이 네 개 있습니다’로 바꾼다. |
+| m-p5-49-04 | critical | ‘Only after … did the choir hold its spring concert there’와 ‘could the choir hold …’가 모두 성립한다. 해설의 ‘did는 hold와 결합하지 못한다’도 틀렸다. | B ‘did’를 ‘had’로 바꾸고 ‘had 뒤에는 과거분사 held가 필요하다’고 설명한다. |
+| m-p6-49-01 1번 | high | 영어 지문에는 cardboard boxes에 어떤 냄새가 밴다는 말이 없다. 한국어는 ‘곤충 냄새가 밴 판지 상자’라고 새 조건을 추가했다. | ‘판지 상자, 나뭇가지, 낯선 냄새가 밴 천’으로 고친다. |
+| m-p6-49-01 3번 | critical | ‘Since November, the birds section ran a similar scheme’도 11월 이후 시행한 일을 서술할 수 있다. | 화면 C ‘ran’을 ‘has been run’으로 바꾸고 해설에 구역이 제도를 운영하며 뒤에 목적어 ‘a similar scheme’이 온다고 적는다. |
+| m-p6-49-02 1번 | critical | 다른 측정이나 과거 보고와 비교한다면 A ‘measured’와 C ‘reported’도 문장에 맞는다. 정답 B를 넣어도 한국어는 ‘우리가 예상했다 것보다’가 된다. | 문장을 ‘The levels recorded near the ring road are higher than we {1} in our initial forecast.’로 쓰고 보기 A와 C는 ‘installed’, ‘replaced’로 교체한다. 기존 D는 ‘calibrated’로 바꾼다. 한국어 ‘저희가 처음 {1} 것보다 높습니다’에는 B ‘예상한’을 쓴다. |
+| m-p6-49-02 3번 | critical | ‘since then it displayed the hourly figures’도 공개 이후 시간별 수치를 표시했다는 서술로 읽힌다. | B ‘displayed’를 ‘has been displayed’로 바꾸고 대시보드가 수치를 표시하는 주어며 ‘the hourly figures’가 목적어라고 해설한다. |
+| m-p6-49-03 3번 | critical | ‘The postponing of any fixture requires both coaches’ agreement’도 동명사를 명사적으로 사용한 문장이다. | D ‘postponing’을 ‘postpones’로 교체하고 ‘The … of any fixture’ 위치에 명사 ‘postponement’가 필요하다고 설명한다. |
+| m-p6-49-04 3번 | critical | ‘Since January we signed forty-one school kitchens …’도 1월 이후 이뤄진 계약 실적을 서술하는 데 쓰인다. | B ‘signed’를 ‘has signed’로 바꾸고 복수 주어 ‘we’와 호응하는 ‘have signed’를 해설한다. |
+| m-p7-49-04 1번 | high | 지문은 중도 가입 시 남은 달 수만큼 요금을 깎는다고 한다. 그대로라면 서비스 기간이 더 많이 남은 사람일수록 더 크게 할인된다. | ‘If you join after the season starts, you pay only for the months remaining.’과 ‘시즌 중간에 가입하면 남은 개월 수에 해당하는 요금만 냅니다’로 고친다. |
+| m-p7-49-05 2번 | high | 질문과 D는 공급업체의 질문을 게시한다고 하지만 지문에서 게시하는 것은 질의에 대한 답변이다. | ‘How will suppliers’ questions be answered?’와 D ‘Answers will be posted on the portal for all bidders.’로 쓴다. |
+| m-p7-49-06 3번 | medium | 같은 문단의 ‘each shift’와 ‘the dates may shift’에 명사와 동사가 모두 있다. 질문은 어느 ‘shift’인지 특정하지 않는다. | ‘In the phrase “the dates may shift,” the word “shift” is closest in meaning to’로 고치고 한국어에도 같은 구절을 넣는다. |
+| m-p7-49-08 4번 | medium | 삽입 문장 ‘The section was chosen because it carries heavy foot traffic to the station.’이 본문 [2] 바로 뒤에 이미 있다. | 영어와 한국어 본문에서 이 문장을 지우고 삽입 문항에만 남긴다. |
+| m-p7-49-09 2번 | critical | 질문의 Mr. Dawson은 대화에 없고 경찰에 교통 정리를 요청하는 사람은 Philip Hoffman이다. | 질문을 ‘What will Mr. Hoffman arrange?’와 ‘호프만은 무엇을 주선할 것인가?’로 고친다. |
+| m-p7-49-11 1번 | high | 공지는 예약이 시의회 웹사이트에서만 가능하다고 하지만 두 번째 자료는 시의회에 보낸 편지로 예약을 신청한다. | 두 번째 자료를 ‘Online collection request — Notes field’로 표시하고 편지식 인사와 서명을 제거해 온라인 접수 내용으로 맞춘다. |
+| m-p7-49-13 4번 | critical | 난방로 공사를 할 예정이라는 사실만으로 환급되지 않는다. 권장 사항에 포함되고 6개월 안에 끝내고 영수증을 내야 하며 지문에 출장비 적용 여부도 확정할 주소가 없다. | 신청서에 ‘The house is in Valecrest.’를 추가하고 질문을 ‘What will the net assessment fee be if the report recommends the furnace work, Ms. Quinlan completes it in July, and she submits the receipts?’로 바꾼다. |
+| m-p7-49-14 3번 | high | 정비 기록의 ‘Work carried out’ 칸에는 S-07 제어 장치 교체가 완료된 것처럼 나온다. 기록 본문과 6월 시험 공지는 부품을 주문했고 교체 중이라고 한다. | S-07의 작업 칸을 ‘Control unit ordered; replacement pending’과 ‘제어 장치 주문, 교체 예정’으로 쓰고 질문은 ‘Where is the siren that will remain silent during the June test located?’로 좁힌다. |
+| m-p7-49-15 3번 | high | 한국어 질문이 ‘한 달 동안’ 쓸 최저가 상품을 묻지만 가족권은 최소 3개월을 구매해야 한다. 영어는 월간 비용 비교를 뜻한다. | ‘Which unlimited option has the lowest monthly rate for the whole family, assuming they sign up for at least three months?’와 ‘최소 3개월 가입한다고 할 때 가족 모두의 무제한 수영 월 요금이 가장 낮은 상품은 무엇인가?’로 바꾼다. |
