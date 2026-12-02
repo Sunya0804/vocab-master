@@ -92,36 +92,36 @@
 | m-p7-24-14 2번 | critical | 기와 2,100kg은 전체 한도 2톤을 넘고, 혼합 잔해 1,800kg도 잔해 한도 500kg을 넘어 A와 C가 모두 반려된다. 해설의 ‘나머지는 무게 조건을 충족한다’도 틀렸다. | 케스트리아 건설 행의 재질과 무게를 `Unmixed rubble / 450 kg` / `섞지 않은 잔해 / 450kg`으로 고친다. **반영** |
 | m-p7-24-14 3번 | high | 본문의 `two working days`를 한국어에서 그냥 ‘이틀’로 옮겼고, 목재만 운반하면 방문이 승인된다는 해설은 별도 예약 조건을 건너뛴다. | 표 설명에서 `방문일 기준 2영업일 전에`로 옮긴다. D를 `The timber can be brought on its own if the visit is booked in advance.` / `미리 예약하면 목재만 따로 반입할 수 있다.`로 고친다. **반영** |
 | m-p7-24-15 3번 | critical | 안내문에서 적색으로 분류되는 것은 잠금핀에서 빠진 보다. 질문은 그 근거로 별개 부품인 휜 기둥의 등급을 묻는다. | 질문을 `What grade will the displaced beam in aisle 6 receive?` / `6번 통로에서 잠금핀이 빠진 보는 어떤 등급을 받는가?`로 고치고 해설은 보에 관한 적색 규정을 인용한다. **반영** |
-| 25회 Part 1 | medium | 1~6번이 회백색 3D 모형으로, 수작업과 설비의 세부 형태를 확인하기 어렵다. | 식당, 수목 관리, 조리대, 물류, 정비소, 발전기 장면을 실제 사진으로 교체한다. |
-| m-p1-25-01 | critical | 접시가 손과 탁자에 있는 정지 장면이라 차리는 A와 치우는 C를 구분할 수 없다. | C를 `A woman is holding a plate.` / `한 여자가 접시를 들고 있다.`로, A를 `Several chairs are arranged around the table.` / `탁자 주위에 의자가 여러 개 놓여 있다.`로 바꾼다. alt와 해설에는 손에 든 접시와 상판 위 접시 더미·컵을 적는다. |
-| m-p1-25-02 | critical | 남자가 사다리 없이 바닥에 서 있어 D가 참이다. A의 가지를 자르는 동작은 선명하지 않고, alt와 해설에 적힌 사다리·잘린 가지도 없다. | 정답을 D로 바꾸고 A를 `He's climbing a ladder.` / `남자가 사다리를 오르고 있다.`로 교체한다. alt는 `남자가 난간 앞 바닥에 서서 나무 쪽으로 긴 도구를 들고 있다.`로, 해설은 양발이 바닥에 닿아 있다고 고친다. |
-| m-p1-25-04 | critical | 롤러 작업대 위 상자만 확인되고 포장 밴드·밴딩 도구나 조이는 동작은 식별되지 않는다. | B를 `A box is resting on a roller conveyor.` / `상자 하나가 롤러 컨베이어 위에 놓여 있다.`로, D를 `Several boxes are stacked on the floor.` / `상자 여러 개가 바닥에 쌓여 있다.`로 교체한다. alt와 해설에는 롤러 위 상자와 양옆 사람을 묘사한다. |
-| m-p1-25-05 | high | 두 사람과 큰 바퀴는 보이지만 바퀴가 차축에 끼워지는지, 여자가 너트를 들거나 어깨로 받치는지 보이지 않는다. | A를 `Two people are standing beside a vehicle and a wheel.` / `두 사람이 차량과 바퀴 옆에 서 있다.`로 고치고, alt와 해설은 동일하게 묘사한다. |
-| m-p1-25-06 | high | 사진은 실내 바닥과 뒤편 서랍장을 보여 준다. alt·해설의 야외 자갈, 릴, 연료통, 천막은 보이지 않고 A의 출력도 단정할 수 없다. | alt를 `손잡이와 통풍구가 있는 상자형 장비 두 대가 실내 바닥에 나란히 놓여 있다.`로, A를 `The units are stacked one on top of the other.` / `장비가 위아래로 쌓여 있다.`로 고친다. 해설은 장비 두 대가 나란히 있다고 적는다. |
-| m-p2-25-22 | critical | 추가 비용 안내와 보증 만료 안내가 모두 연장 요청에 대한 적절한 간접 답변이다. | B를 `The receipt is in the top drawer.` / `영수증은 맨 위 서랍에 있어요.`로 바꾼다. |
-| m-p2-25-24 | critical | 발포재가 비싸다는 A와 작업 속도가 느려진다는 C는 모두 포장 변경에 따른 문제를 짚는다. | A를 `The foam rolls are stored upstairs.` / `발포재 롤은 위층에 보관해요.`로 바꾼다. |
-| m-p3-25-02 1번 | high | 영어 정답은 `jammed`이지만 대본 원인은 재료 걸림이 아닌 센서로 인한 모터 정지다. 한국어 정답도 ‘멈춘’으로 의미가 다르다. | A를 `A malfunctioning recycling baler` / `고장 난 재활용 압축기`로 고친다. |
-| m-p3-25-04 2번 | high | `engineer`를 ‘기사’로 옮겨 크레인 운전기사의 소견으로 읽힐 수 있다. | 대본 `기술자의 검토서에 …`와 질문 `기술자는 무엇을 권고하는가?`로 고친다. |
-| m-p3-25-07 1번 | high | D `A safety training`은 일반적인 안전 교육을 뜻할 때 부정관사와 맞지 않는다. | `A safety training session` / `안전 교육 시간`으로 고친다. |
-| m-p3-25-10 1번 | high | 정답에는 ‘태양광’이 있지만 대본은 인버터와 발전량만 말한다. | 첫 말을 `The manufacturer of our solar inverters released a firmware update that fixes last month's voltage drop.` / `저희 태양광 인버터 제조사가 지난달의 전압 강하를 해결하는 펌웨어 업데이트를 내놨어요.`로 고친다. |
-| m-p3-25-12 3번 | high | 해설이 절단 저항 4등급 이상을 조건으로 제시하나 대본은 2등급이 부족하다고만 말한다. | `The gloves must have at least level-four cut resistance.` / `장갑은 절단 저항이 최소 4등급이어야 해요.`를 대본에 추가한다. |
-| m-p4-25-01 3번 | high | `bus station`을 대본과 해설에서 작은 승차 지점인 ‘버스 정류장’으로 옮겼다. | 두 곳 모두 `버스 터미널에서 시장까지`로 고친다. |
-| m-p4-25-02 2번 | high | `October usually gives us two at most`는 잔잔한 날이 길어도 이틀이라는 뜻이다. 번역은 이틀조차 어렵다고 한다. | `10월에는 바람이 잔잔한 날이 보통 길어야 이틀 연속이에요.`로 고친다. |
-| m-p4-25-04 2번 | critical | 물의 유속(B)뿐 아니라 건조한 여름에 취수구보다 수위가 떨어지는 날씨(D)도 대본에서 발전을 좌우한다. | 질문을 `What does the control room adjust to change power output?` / `관제실은 발전량을 조절하기 위해 무엇을 바꾸는가?`로 쓰고 B를 `The flow of water to the turbines.` / `터빈으로 흐르는 물의 유량.`으로 바꾼다. |
-| m-p4-25-06 3번 | high | `lost-time injury`는 ‘손실 사고’가 아니라 부상 때문에 근무를 쉬게 된 사고를 뜻한다. | `근로손실을 초래한 부상 없이 현장을 안전하게 관리한 시공팀에 감사드립니다.`로 고친다. |
-| m-p5-25-02 | high | 해설은 동명사가 관사 없이 주어가 되기 어렵다고 설명한다. 동명사구는 관사 없이 주어로 올 수 있다. | `Regular가 수식하는 자연스러운 명사는 maintenance다. 동작을 동명사구로 나타내려면 maintaining the pumps regularly처럼 쓴다.`로 고친다. |
-| m-p5-25-03 | critical | `before repairing`은 수리 전 차단, `during repairing`은 수리 도중 차단으로 각각 해석된다. 해설은 수리 전에 차단했다고 먼저 가정한다. | D를 `whereas`로 바꾸고 해설에서 `whereas` 뒤에는 주어와 동사가 있는 절이 필요하다고 설명한다. |
-| m-p5-25-10 | high | 해설이 if절의 진행형은 미래 주절과 호응하지 않는다고 단정한다. | `이 문장은 차단기가 작동하는 반복 가능한 전압 조건을 설명하므로 현재시제 rises가 맞다.`로 고친다. D는 `rise`로 교체한다. |
-| m-p5-25-17 | high | `safety procedures`에서 safety는 명사가 다른 명사를 앞에서 수식하는 구조다. 해설은 safety를 형용사로 분류한다. | `safety가 명사 procedures를 앞에서 수식해 ‘안전 절차’라는 복합 명사 표현을 만든다.`로 고친다. |
-| m-p6-25-01 3번 | high | 12월 1일 전 가입자가 수수료를 면제받는다는 앞뒤 근거가 없고, `owe the setup fee`도 문법과 문맥에 들어간다. | 빈칸 전 `As an incentive for early enrollment,`를 넣고 A의 `owe`를 `transfer`로 바꾼다. 번역의 ‘설치비’는 `등록 수수료`로 고친다. |
-| m-p7-25-02 2번 | high | `run two more cylinders from the same batch`를 ‘같은 배치에서 원통 시편 두 개를 더 만들어’로 옮겼다. 이미 7일 지난 배치의 시편을 추가 시험한다는 뜻이다. | `오늘 오후에 같은 배치에서 채취해 둔 원통형 시편 두 개를 더 시험하고, 내일 저녁까지 결과를 낼 수 있어요.`로 고친다. |
-| m-p7-25-03 1번 | high | 지문은 3주 늦게 출하한다고 한다. 정답은 3주 늦게 도착한다고 해 배송 소요일을 가정한다. | D를 `The supplier expects to ship the pins three weeks late.` / `공급업체가 핀을 3주 늦게 출하할 예정이다.`로 고친다. |
-| m-p7-25-06 2번 | high | `schedule a second entry`를 ‘두 번째 입고’로 옮겼다. 맥락상 탱크 내부 작업을 위한 재진입이다. | `두 번째 내부 진입 일정을 잡는 대신 같은 방문 중에 보강판을 용접할 수 있습니다.`로 고친다. |
-| m-p7-25-08 3번 | high | 30초의 압력 유지 시간이 10분으로 늘었는데 문장과 해설은 약 8분이 추가됐다고 한다. | 본문과 번역, 해설의 증가분을 `nine and a half minutes` / `9분 30초`로 고친다. |
-| m-p7-25-10 4번 | high | 해설이 작업팀을 ‘굴착 버킷’에 태운다고 써 `bucket truck`의 고소작업 바스켓과 혼동한다. | `돌풍이 강할 때 고소작업차로 작업자를 올리지 않으려고 오전과 오후 작업을 나눈다.`로 고친다. |
-| m-p7-25-13 3번 | high | A동의 압축 공기 정지가 가드레일 용접에 문제라고 묻지만 용접이 압축 공기를 쓰는지는 지문이 밝히지 않는다. | `What restriction must contractors in Building A plan for on 7 May?` / `5월 7일 A동 작업자는 어떤 제한에 대비해야 하는가?`로 고친다. |
-| m-p7-25-14 3번 | high | 해설은 4월 10일을 파일 도착일로 단정하지만 발신 메일은 보낸 날짜만 말한다. 시료 시험이 심사 기간과 겹친다는 기준도 없다. | 인증 기관 메일에 `We received the complete file on 10 April. Sample testing runs within the 20-working-day assessment if the sample arrives by 23 April.` / `완전한 파일은 4월 10일에 받았습니다. 시료가 4월 23일까지 도착하면 20영업일의 심사 기간 안에 시료 시험도 진행합니다.`를 넣는다. |
-| m-p7-25-15 3번 | critical | 3주는 주문 확정일부터 계산하는데, 질문은 주문 제출 기한을 묻는다. 당일 확정과 6월 2일 작업 전 도착이 보장되지 않는다. | 안내문을 `Orders are confirmed on the day they are placed and delivered by 8:00 A.M. exactly three weeks later.`로, 메일을 `The first run starts at 10:00 A.M. on 2 June.`로 고친다. 번역에도 당일 확정과 두 시각을 넣는다. |
+| 25회 Part 1 | medium | 1~6번이 회백색 3D 모형으로, 수작업과 설비의 세부 형태를 확인하기 어렵다. | 식당, 수목 관리, 조리대, 물류, 정비소, 발전기 장면을 실제 사진으로 교체한다. **사진 워커 담당** |
+| m-p1-25-01 | critical | 접시가 손과 탁자에 있는 정지 장면이라 차리는 A와 치우는 C를 구분할 수 없다. | C를 `A woman is holding a plate.` / `한 여자가 접시를 들고 있다.`로, A를 `Several chairs are arranged around the table.` / `탁자 주위에 의자가 여러 개 놓여 있다.`로 바꾼다. alt와 해설에는 손에 든 접시와 상판 위 접시 더미·컵을 적는다. **사진 워커 담당** |
+| m-p1-25-02 | critical | 남자가 사다리 없이 바닥에 서 있어 D가 참이다. A의 가지를 자르는 동작은 선명하지 않고, alt와 해설에 적힌 사다리·잘린 가지도 없다. | 정답을 D로 바꾸고 A를 `He's climbing a ladder.` / `남자가 사다리를 오르고 있다.`로 교체한다. alt는 `남자가 난간 앞 바닥에 서서 나무 쪽으로 긴 도구를 들고 있다.`로, 해설은 양발이 바닥에 닿아 있다고 고친다. **사진 워커 담당** |
+| m-p1-25-04 | critical | 롤러 작업대 위 상자만 확인되고 포장 밴드·밴딩 도구나 조이는 동작은 식별되지 않는다. | B를 `A box is resting on a roller conveyor.` / `상자 하나가 롤러 컨베이어 위에 놓여 있다.`로, D를 `Several boxes are stacked on the floor.` / `상자 여러 개가 바닥에 쌓여 있다.`로 교체한다. alt와 해설에는 롤러 위 상자와 양옆 사람을 묘사한다. **사진 워커 담당** |
+| m-p1-25-05 | high | 두 사람과 큰 바퀴는 보이지만 바퀴가 차축에 끼워지는지, 여자가 너트를 들거나 어깨로 받치는지 보이지 않는다. | A를 `Two people are standing beside a vehicle and a wheel.` / `두 사람이 차량과 바퀴 옆에 서 있다.`로 고치고, alt와 해설은 동일하게 묘사한다. **사진 워커 담당** |
+| m-p1-25-06 | high | 사진은 실내 바닥과 뒤편 서랍장을 보여 준다. alt·해설의 야외 자갈, 릴, 연료통, 천막은 보이지 않고 A의 출력도 단정할 수 없다. | alt를 `손잡이와 통풍구가 있는 상자형 장비 두 대가 실내 바닥에 나란히 놓여 있다.`로, A를 `The units are stacked one on top of the other.` / `장비가 위아래로 쌓여 있다.`로 고친다. 해설은 장비 두 대가 나란히 있다고 적는다. **사진 워커 담당** |
+| m-p2-25-22 | critical | 추가 비용 안내와 보증 만료 안내가 모두 연장 요청에 대한 적절한 간접 답변이다. | B를 `The receipt is in the top drawer.` / `영수증은 맨 위 서랍에 있어요.`로 바꾼다. **반영** |
+| m-p2-25-24 | critical | 발포재가 비싸다는 A와 작업 속도가 느려진다는 C는 모두 포장 변경에 따른 문제를 짚는다. | A를 `The foam rolls are stored upstairs.` / `발포재 롤은 위층에 보관해요.`로 바꾼다. **반영** |
+| m-p3-25-02 1번 | high | 영어 정답은 `jammed`이지만 대본 원인은 재료 걸림이 아닌 센서로 인한 모터 정지다. 한국어 정답도 ‘멈춘’으로 의미가 다르다. | A를 `A malfunctioning recycling baler` / `고장 난 재활용 압축기`로 고친다. **반영** |
+| m-p3-25-04 2번 | high | `engineer`를 ‘기사’로 옮겨 크레인 운전기사의 소견으로 읽힐 수 있다. | 대본 `기술자의 검토서에 …`와 질문 `기술자는 무엇을 권고하는가?`로 고친다. **반영** |
+| m-p3-25-07 1번 | high | D `A safety training`은 일반적인 안전 교육을 뜻할 때 부정관사와 맞지 않는다. | `A safety training session` / `안전 교육 시간`으로 고친다. **반영** |
+| m-p3-25-10 1번 | high | 정답에는 ‘태양광’이 있지만 대본은 인버터와 발전량만 말한다. | 첫 말을 `The manufacturer of our solar inverters released a firmware update that fixes last month's voltage drop.` / `저희 태양광 인버터 제조사가 지난달의 전압 강하를 해결하는 펌웨어 업데이트를 내놨어요.`로 고친다. **반영** |
+| m-p3-25-12 3번 | high | 해설이 절단 저항 4등급 이상을 조건으로 제시하나 대본은 2등급이 부족하다고만 말한다. | `The gloves must have at least level-four cut resistance.` / `장갑은 절단 저항이 최소 4등급이어야 해요.`를 대본에 추가한다. **반영** |
+| m-p4-25-01 3번 | high | `bus station`을 대본과 해설에서 작은 승차 지점인 ‘버스 정류장’으로 옮겼다. | 두 곳 모두 `버스 터미널에서 시장까지`로 고친다. **반영** |
+| m-p4-25-02 2번 | high | `October usually gives us two at most`는 잔잔한 날이 길어도 이틀이라는 뜻이다. 번역은 이틀조차 어렵다고 한다. | `10월에는 바람이 잔잔한 날이 보통 길어야 이틀 연속이에요.`로 고친다. **반영** |
+| m-p4-25-04 2번 | critical | 물의 유속(B)뿐 아니라 건조한 여름에 취수구보다 수위가 떨어지는 날씨(D)도 대본에서 발전을 좌우한다. | 질문을 `What does the control room adjust to change power output?` / `관제실은 발전량을 조절하기 위해 무엇을 바꾸는가?`로 쓰고 B를 `The flow of water to the turbines.` / `터빈으로 흐르는 물의 유량.`으로 바꾼다. **반영** |
+| m-p4-25-06 3번 | high | `lost-time injury`는 ‘손실 사고’가 아니라 부상 때문에 근무를 쉬게 된 사고를 뜻한다. | `근로손실을 초래한 부상 없이 현장을 안전하게 관리한 시공팀에 감사드립니다.`로 고친다. **반영** |
+| m-p5-25-02 | high | 해설은 동명사가 관사 없이 주어가 되기 어렵다고 설명한다. 동명사구는 관사 없이 주어로 올 수 있다. | `Regular가 수식하는 자연스러운 명사는 maintenance다. 동작을 동명사구로 나타내려면 maintaining the pumps regularly처럼 쓴다.`로 고친다. **반영** |
+| m-p5-25-03 | critical | `before repairing`은 수리 전 차단, `during repairing`은 수리 도중 차단으로 각각 해석된다. 해설은 수리 전에 차단했다고 먼저 가정한다. | D를 `whereas`로 바꾸고 해설에서 `whereas` 뒤에는 주어와 동사가 있는 절이 필요하다고 설명한다. **반영** |
+| m-p5-25-10 | high | 해설이 if절의 진행형은 미래 주절과 호응하지 않는다고 단정한다. | `이 문장은 차단기가 작동하는 반복 가능한 전압 조건을 설명하므로 현재시제 rises가 맞다.`로 고친다. D는 `rise`로 교체한다. **반영** |
+| m-p5-25-17 | high | `safety procedures`에서 safety는 명사가 다른 명사를 앞에서 수식하는 구조다. 해설은 safety를 형용사로 분류한다. | `safety가 명사 procedures를 앞에서 수식해 ‘안전 절차’라는 복합 명사 표현을 만든다.`로 고친다. **반영** |
+| m-p6-25-01 3번 | high | 12월 1일 전 가입자가 수수료를 면제받는다는 앞뒤 근거가 없고, `owe the setup fee`도 문법과 문맥에 들어간다. | 빈칸 전 `As an incentive for early enrollment,`를 넣고 A의 `owe`를 `transfer`로 바꾼다. 번역의 ‘설치비’는 `등록 수수료`로 고친다. **반영** |
+| m-p7-25-02 2번 | high | `run two more cylinders from the same batch`를 ‘같은 배치에서 원통 시편 두 개를 더 만들어’로 옮겼다. 이미 7일 지난 배치의 시편을 추가 시험한다는 뜻이다. | `오늘 오후에 같은 배치에서 채취해 둔 원통형 시편 두 개를 더 시험하고, 내일 저녁까지 결과를 낼 수 있어요.`로 고친다. **반영** |
+| m-p7-25-03 1번 | high | 지문은 3주 늦게 출하한다고 한다. 정답은 3주 늦게 도착한다고 해 배송 소요일을 가정한다. | D를 `The supplier expects to ship the pins three weeks late.` / `공급업체가 핀을 3주 늦게 출하할 예정이다.`로 고친다. **반영** |
+| m-p7-25-06 2번 | high | `schedule a second entry`를 ‘두 번째 입고’로 옮겼다. 맥락상 탱크 내부 작업을 위한 재진입이다. | `두 번째 내부 진입 일정을 잡는 대신 같은 방문 중에 보강판을 용접할 수 있습니다.`로 고친다. **반영** |
+| m-p7-25-08 3번 | high | 30초의 압력 유지 시간이 10분으로 늘었는데 문장과 해설은 약 8분이 추가됐다고 한다. | 본문과 번역, 해설의 증가분을 `nine and a half minutes` / `9분 30초`로 고친다. **반영** |
+| m-p7-25-10 4번 | high | 해설이 작업팀을 ‘굴착 버킷’에 태운다고 써 `bucket truck`의 고소작업 바스켓과 혼동한다. | `돌풍이 강할 때 고소작업차로 작업자를 올리지 않으려고 오전과 오후 작업을 나눈다.`로 고친다. **반영** |
+| m-p7-25-13 3번 | high | A동의 압축 공기 정지가 가드레일 용접에 문제라고 묻지만 용접이 압축 공기를 쓰는지는 지문이 밝히지 않는다. | `What restriction must contractors in Building A plan for on 7 May?` / `5월 7일 A동 작업자는 어떤 제한에 대비해야 하는가?`로 고친다. **반영** |
+| m-p7-25-14 3번 | high | 해설은 4월 10일을 파일 도착일로 단정하지만 발신 메일은 보낸 날짜만 말한다. 시료 시험이 심사 기간과 겹친다는 기준도 없다. | 인증 기관 메일에 `We received the complete file on 10 April. Sample testing runs within the 20-working-day assessment if the sample arrives by 23 April.` / `완전한 파일은 4월 10일에 받았습니다. 시료가 4월 23일까지 도착하면 20영업일의 심사 기간 안에 시료 시험도 진행합니다.`를 넣는다. **반영** |
+| m-p7-25-15 3번 | critical | 3주는 주문 확정일부터 계산하는데, 질문은 주문 제출 기한을 묻는다. 당일 확정과 6월 2일 작업 전 도착이 보장되지 않는다. | 안내문을 `Orders are confirmed on the day they are placed and delivered by 8:00 A.M. exactly three weeks later.`로, 메일을 `The first run starts at 10:00 A.M. on 2 June.`로 고친다. 번역에도 당일 확정과 두 시각을 넣는다. **반영** |
 | 26회 Part 1 | medium | 1~6번 모두 단색 3D 렌더로 액체, 작업 도구, 의류 같은 세부 단서를 판별하기 어렵다. | 각 세트에 실제 작업과 물품이 식별되는 사진을 연결하고 보기와 alt를 함께 대조한다. |
 | m-p1-26-01 | high | 피펫처럼 보이는 도구와 둥근 접시는 있지만, 투명 액체나 방울과 도구의 버튼 조작은 확인되지 않는다. | C를 `She's holding a tool over a shallow dish.` / `여자가 얕은 접시 위로 도구를 들고 있다.`로, alt와 해설을 `탁자 뒤 여자가 둥근 접시 위로 가는 도구를 들고 있고 옆에는 작은 용기들이 세워져 있다.`로 바꾼다. |
 | m-p1-26-02 | critical | 종이가 슬롯 앞에 있는 정지 장면에서 투입과 꺼내기를 구별할 수 없으며 장비가 코팅기인지 프린터인지 결정할 표시가 없다. | A를 `A sheet of paper protrudes from a machine.` / `기계에서 종이 한 장이 삐져나와 있다.`로, C를 `The machine is on the floor.` / `기계가 바닥에 놓여 있다.`로 고친다. alt·해설은 사람이 카운터 위 기계의 슬롯에 나온 종이에 손을 댄 모습을 적는다. |
