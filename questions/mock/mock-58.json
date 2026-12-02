@@ -295,7 +295,7 @@
         "q": "Who will lead the audit meeting on Thursday?",
         "choices": [
           "Audits take three days.",
-          "Thursday is a holiday.",
+          "The office is closed on Saturdays.",
           "I'm not sure; Ms. Duarte usually does."
         ],
         "answer": 2,
@@ -303,7 +303,7 @@
           "q": "목요일 감사 회의는 누가 진행하나요?",
           "choices": [
             "감사는 사흘 걸려요.",
-            "목요일은 공휴일이에요.",
+            "사무실은 토요일에 문을 닫아요.",
             "잘 모르겠어요, 보통 두아르테 씨가 해요."
           ]
         },
@@ -311,7 +311,7 @@
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "“Ms. Duarte usually does”(보통 두아르테 씨가 맡는다)라는 (C)가 가능한 진행자를 알려 준다. (A)의 사흘은 감사에 걸리는 시간이고 (B)는 목요일이 휴일이라는 말이다. lead a meeting은 회의를 주재하다이다.",
+        "explain": "“Ms. Duarte usually does”(보통 두아르테 씨가 맡는다)라는 (C)가 가능한 진행자를 알려 준다. (A)의 사흘은 감사에 걸리는 시간이고 (B)는 토요일의 사무실 운영을 말한다. lead a meeting은 회의를 주재하다이다.",
         "test": 58,
         "id": "m-p2-58-05"
       },
@@ -554,7 +554,7 @@
         "difficulty": 3,
         "q": "Would you mind covering my front desk shift on Friday?",
         "choices": [
-          "Friday is busy.",
+          "The front desk is beside the lobby stairs.",
           "I can if I finish my report first.",
           "I covered it last Friday."
         ],
@@ -562,7 +562,7 @@
         "ko": {
           "q": "금요일에 제 프런트 데스크 근무를 대신해 주실래요?",
           "choices": [
-            "금요일은 바빠요.",
+            "안내 데스크는 로비 계단 옆에 있어요.",
             "보고서를 먼저 끝내면 가능해요.",
             "저는 지난금요일에 대신했어요."
           ]
@@ -571,7 +571,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "“I can if I finish my report first”(보고서를 먼저 끝내면 대신 가능하다)라는 (B)는 금요일 교대를 조건부로 수락한다. (A)는 금요일이 바쁘다는 말에 그치고 (C)는 지난 금요일 교대 이야기다. cover a shift는 남의 근무를 대신하다이다.",
+        "explain": "“I can if I finish my report first”(보고서를 먼저 끝내면 대신 가능하다)라는 (B)는 금요일 교대를 조건부로 수락한다. (A)는 안내 데스크 위치를 말하고 (C)는 지난 금요일 교대 이야기다. cover a shift는 남의 근무를 대신하다이다.",
         "test": 58,
         "id": "m-p2-58-15"
       },
@@ -580,7 +580,7 @@
         "difficulty": 3,
         "q": "Should we hire a translator or use an app?",
         "choices": [
-          "Translators cost more.",
+          "A translator called us last month.",
           "The meeting is on Tuesday.",
           "I'd decide after the client confirms."
         ],
@@ -588,7 +588,7 @@
         "ko": {
           "q": "통역사를 고용할까요, 앱을 쓸까요?",
           "choices": [
-            "통역사는 비용이 더 들어요.",
+            "지난달에 번역가 한 분이 전화했어요.",
             "회의는 화요일이에요.",
             "고객이 확인한 뒤 정하겠어요."
           ]
@@ -597,7 +597,7 @@
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "“I’d decide after the client confirms”(고객 확인 뒤 결정하겠다)는 (C)가 두 방법을 택하기 전 대안을 제시한다. (A)는 사람을 쓰는 비용이 높다는 정보만 주고 (B)는 회의 요일을 말한다. confirm은 여기서 조건이나 요구 사항을 확정하다이다.",
+        "explain": "“I’d decide after the client confirms”(고객 확인 뒤 결정하겠다)는 (C)가 두 방법을 택하기 전 대안을 제시한다. (A)는 지난달에 연락 온 사실을 말하고 (B)는 회의 요일을 말한다. confirm은 여기서 조건이나 요구 사항을 확정하다이다.",
         "test": 58,
         "id": "m-p2-58-16"
       },
@@ -815,7 +815,7 @@
         "q": "Did the electrician test the backup generator?",
         "choices": [
           "Generators run on diesel.",
-          "The test took an hour.",
+          "The generator weighs about two hundred pounds.",
           "Yes, she ran it this morning."
         ],
         "answer": 2,
@@ -823,7 +823,7 @@
           "q": "전기 기사가 예비 발전기를 시험했나요?",
           "choices": [
             "발전기는 디젤로 작동해요.",
-            "시험은 한 시간 걸렸어요.",
+            "발전기는 약 200파운드예요.",
             "네, 오늘 아침에 가동했어요."
           ]
         },
@@ -831,7 +831,7 @@
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "“She ran it this morning”(그 전기 기사가 오늘 아침에 가동했다)라는 (C)가 누가 시험했는지 확인한다. (A)는 발전기 연료에 관한 말이고, (B)는 시험 시간이 한 시간이었다고만 해 그 기사가 했는지 확정하지 않는다. run a generator는 발전기를 가동하다이다.",
+        "explain": "“She ran it this morning”(그 전기 기사가 오늘 아침에 가동했다)라는 (C)가 누가 시험했는지 확인한다. (A)는 발전기 연료에 관한 말이고, (B)는 발전기의 무게를 말한다. run a generator는 발전기를 가동하다이다.",
         "test": 58,
         "id": "m-p2-58-25"
       }
@@ -1379,7 +1379,7 @@
             "choices": [
               "Ordering less packaging",
               "Paying in advance",
-              "Signing a longer renewal",
+              "Signing a twelve-month renewal",
               "Changing the pulp"
             ],
             "answer": 2,
@@ -1388,7 +1388,7 @@
               "choices": [
                 "주문량을 줄인다",
                 "미리 결제한다",
-                "더 긴 기간으로 재계약한다",
+                "12개월 갱신 계약에 서명한다",
                 "펄프를 바꾼다"
               ]
             },
@@ -1918,7 +1918,7 @@
           },
           {
             "s": "W",
-            "t": "Good. I'll introduce you to their purchasing manager before I send the file."
+            "t": "Good. I'll introduce you to their purchasing manager before you send the file."
           },
           {
             "s": "M",
@@ -1932,7 +1932,7 @@
           "4판을 보낼게요. 예전 판에는 보관 온도가 잘못 적혀 있어요.",
           "폐기 방법도 넣어 주실 수 있나요? 그걸 두 번이나 물어봤대요.",
           "13항목에 있어요. 그 페이지를 이메일에 복사할게요.",
-          "좋아요. 파일을 보내기 전에 구매 담당자를 소개해 드릴게요.",
+          "좋아요. 파일을 보내실 수 있게 먼저 구매 담당자를 소개해 드릴게요.",
           "감사합니다. 오늘 오후에 메일을 준비할게요."
         ],
         "graphic": null,
@@ -2030,7 +2030,7 @@
           },
           {
             "s": "M",
-            "t": "No, you can register four now and four next quarter."
+            "t": "No, you can register four now and four next quarter. The group discount only applies when at least six people register together."
           },
           {
             "s": "W",
@@ -2047,7 +2047,7 @@
           "아니요, 온라인 과정을 말한 거예요. 팀이 세 도시에 흩어져 있잖아요.",
           "그럼 온라인 수강료는 인당 900달러예요. 요금표가 여기 있어요.",
           "분석가 여덟 명 몫을 한꺼번에 내야 하나요?",
-          "아니요, 지금 네 명 등록하고 다음 분기에 네 명 하면 돼요.",
+          "아니요, 지금 네 명 등록하고 다음 분기에 네 명을 등록하면 돼요. 단체 할인은 여섯 명 이상을 한 번에 등록할 때만 적용됩니다.",
           "그렇게 하죠. 승인이 나면 명단을 보낼게요.",
           "금요일까지 자리를 보류해 둘게요. 서두르실 필요 없어요."
         ],
@@ -2139,7 +2139,7 @@
                 "4,800달러"
               ]
             },
-            "explain": "온라인 과정에 “register four now”(지금 네 명 등록)하므로 900달러×4인 (B)가 맞다. (A)는 자율 학습 단가 600달러를 적용했고, (C)는 6명부터인 5% 할인을 넣었다. (D)는 대면 단가 1,200달러를 쓴 값이다. per person은 한 사람당이다."
+            "explain": "온라인 과정에 “register four now”(지금 네 명 등록)하므로 900달러×4인 (B)가 맞다. (A)는 자율 학습 단가 600달러를 적용했고, (C)는 여섯 명 이상을 함께 등록할 때만 적용되는 5% 할인을 넣었다. (D)는 대면 단가 1,200달러를 쓴 값이다. per person은 한 사람당이다."
           }
         ]
       },
@@ -2789,7 +2789,7 @@
         "scriptKo": [
           "안녕하세요, 카셀 씨, 브라켄 필드 묘목장의 얀 에버스입니다. 새 부지에 심을 그늘나무 건으로 전화드렸어요.",
           "단풍나무 12그루를 확보해 두었는데, 조경 담당자가 보니 식재 띠가 도면보다 좁다고 합니다.",
-          "다 자란 단풍나무는 보도를 가릴 테니, 대신 작은 피나무(린든) 아홉 그루를 추천합니다.",
+          "다 자란 단풍나무는 보행 공간을 좁힐 테니, 대신 작은 피나무(린든) 아홉 그루를 추천합니다.",
           "배송 시 키는 같고, 간판을 가리지 않으면서 그늘을 만들어 줍니다.",
           "원래 주문을 유지하고 싶으시면 단풍나무를 금요일까지 확보해 두겠습니다.",
           "오늘 결정해 주시면 포장 공사 전인 월요일에 배달할 수 있습니다."
@@ -3118,7 +3118,7 @@
           "명절 상자 배송이 도착해 직원들이 전시물을 준비하는 데 한 시간이 필요합니다. 동쪽 복도에 준비합니다.",
           "포장 업무는 8시 대신 6시에 끝나지만, 큰 물건은 고객 응대 데스크에서 포장해 드립니다.",
           "포장대는 내일 정오에 자원봉사자를 더 붙여 다시 엽니다. 두 번째 접수대도 엽니다.",
-          "오늘 선물을 구매한 분은 영수증을 가져오시면 다시 포장해 드립니다.",
+          "오늘 선물을 구매한 분은 그 선물과 영수증을 함께 가져오실 수 있습니다.",
           "온라인 주문을 찾는 분은 서쪽 출입구를 이용해 주세요.",
           "선물 봉투와 태그도 닫는 시간까지 응대 데스크에서 받을 수 있습니다."
         ],
@@ -3168,7 +3168,7 @@
           },
           {
             "type": "next",
-            "q": "What should a gift buyer bring back?",
+            "q": "What should a gift buyer bring back with the gift?",
             "choices": [
               "A volunteer",
               "An online order",
@@ -3177,7 +3177,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "선물을 구매한 사람은 무엇을 가져와야 하는가?",
+              "q": "선물을 구입한 고객은 선물과 함께 무엇을 가져와야 하는가?",
               "choices": [
                 "자원봉사자",
                 "온라인 주문",
@@ -3221,7 +3221,7 @@
           }
         ],
         "scriptKo": [
-          "안녕하세요, 프린글 씨, 메리디언 세무사무소의 워런 콜입니다. 워크숍 청구서 건으로 걸어오신 전화를 받았습니다.",
+          "안녕하세요, 프린글 씨, 메리디언 세무사무소의 워런 콜입니다. 워크숍 청구서 건으로 전화 주셔서 다시 연락드립니다.",
           "팩스로 보내주신 서류를 받았는데, 양식에 적힌 금액과 첨부된 시트의 합계가 일치하지 않습니다.",
           "제가 메모에 적은 대로 '양식의 숫자가 전부는 아닙니다.' 첨부 시트에 지난 분기 공제액이 나열되어 있기 때문입니다.",
           "그 공제액을 확인해 주시면 오늘 오후에 수정 영수증을 발급해 드릴 수 있습니다.",
@@ -3547,7 +3547,7 @@
                 "스튜디오"
               ]
             },
-            "explain": "“The robotics talk … [has] moved to other rooms”(로봇 강연 장소가 바뀌었다)고 했고 표의 새 장소는 (B) 랩 B다. (A)는 이전 장소, (C)는 초청 강연의 새 장소, (D)는 포스터 전시실이다. original room은 처음 예정됐던 방이다."
+            "explain": "“The robotics talk and the guest lecture have both been moved to other rooms”(로봇 강연 장소가 바뀌었다)고 했고 표의 새 장소는 (B) 랩 B다. (A)는 이전 장소, (C)는 초청 강연의 새 장소, (D)는 포스터 전시실이다. original room은 처음 예정됐던 방이다."
           },
           {
             "type": "detail",
@@ -3716,7 +3716,7 @@
         ],
         "answer": 2,
         "ko": "라흐만 씨는 이전 작업이 끝나면 옛 파일 서버를 해체해 달라고 IT팀에 요청했다.",
-        "explain": "데이터 이전이 끝났으니 구형 서버를 분해하는 (C)가 맞다. (A)는 사람을 해고하거나 돌려보내다, (B)는 흩어지게 하다, (D)는 자리에서 밀어내다이다. dismantle은 조립된 것을 해체하다이다."
+        "explain": "데이터 이전이 끝난 뒤 구형 서버를 분해하는 (C)가 맞다. (A)는 사람을 해고하거나 돌려보내다, (B)는 흩어지게 하다, (D)는 자리에서 밀어내다이다. dismantle은 조립된 것을 해체하다이다."
       },
       {
         "id": "m-p5-58-10",
@@ -3947,7 +3947,7 @@
         "test": 58,
         "type": "vocab",
         "difficulty": 3,
-        "q": "The board found the consultant's recommendation -------, since it relied on data from a single quarter.",
+        "q": "The board found the consultant's recommendation -------, since it relied on data from a single quarter. The board needed a full year of data to assess seasonal changes.",
         "choices": [
           "convincing",
           "questionable",
@@ -3955,8 +3955,8 @@
           "compelling"
         ],
         "answer": 1,
-        "ko": "이사회는 한 분기 자료에만 의존했다는 점에서 컨설턴트의 권고를 의심스러워했다.",
-        "explain": "한 분기의 자료만으로 내린 권고라 신뢰성에 의문이 있다는 (B)다. (A)는 납득이 가는, (C)는 믿을 만한, (D)는 강한 설득력이 있다는 뜻으로 제한된 근거를 문제로 삼은 문맥과 맞지 않는다. rely on data는 자료에 의존하다이다."
+        "ko": "이사회는 한 분기 자료에만 의존했다는 점에서 컨설턴트의 권고를 의심스러워했다. 이사회가 계절 변동을 판단하려면 1년 전체 자료가 필요했다.",
+        "explain": "계절 변동을 판단하려면 1년 자료가 필요하지만 한 분기만 분석해서 신뢰성에 의문이 있다는 (B)다. (A)는 납득이 가는, (C)는 믿을 만한, (D)는 강한 설득력이 있다는 뜻으로 제한된 근거를 문제로 삼은 문맥과 맞지 않는다. rely on data는 자료에 의존하다이다."
       },
       {
         "id": "m-p5-58-25",
@@ -4093,17 +4093,17 @@
               "plan",
               "problem",
               "surprise",
-              "request"
+              "inspection"
             ],
             "ko": {
               "choices": [
                 "계획",
                 "문제",
                 "놀라움",
-                "요청"
+                "점검"
               ]
             },
-            "explain": "상자 대부분이 멀쩡하고 가을 출하에 다시 쓰고자 했으므로 (A)의 계획이다. (B)의 문제는 다음 문단의 두 파손 상자이고, (C)의 놀라움이나 (D)의 요청을 설명하는 문맥이 아니다. reuse는 이미 쓴 것을 다시 사용하다이다.",
+            "explain": "상자 대부분이 멀쩡하고 가을 출하에 다시 쓰고자 했으므로 (A)의 계획이다. (B)의 문제는 다음 문단의 두 파손 상자이고, (C)의 놀라움이나 (D)의 점검을 설명하는 문맥이 아니다. reuse는 이미 쓴 것을 다시 사용하다이다.",
             "answer": 0
           },
           {
@@ -4133,17 +4133,17 @@
               "will be inspected",
               "are inspected",
               "have been inspected",
-              "had been inspected"
+              "had inspected"
             ],
             "ko": {
               "choices": [
                 "점검될 것이다",
                 "점검된다",
                 "점검되었다",
-                "그전에 점검되어 있었다"
+                "그전에 점검했다"
               ]
             },
-            "explain": "현재 적재해 둔 상자를 분류하고 세었다는 바로 앞 작업의 결과라 현재완료 수동형 (C)다. (A)는 앞으로 검사한다는 예고이고, (B)는 일반적 절차다. (D)는 검사가 그보다 뒤의 특정 과거 사건 이전이었다는 문맥이 필요하다. set aside for repair는 수리용으로 따로 빼 놓다이다.",
+            "explain": "현재 적재해 둔 상자를 분류하고 세었다는 바로 앞 작업의 결과라 현재완료 수동형 (C)다. (A)는 앞으로 검사한다는 예고이고, (B)는 일반적 절차다. (D)는 상자가 무언가를 직접 점검하는 능동형이라 의미가 맞지 않는다. set aside for repair는 수리용으로 따로 빼 놓다이다.",
             "answer": 2
           },
           {
@@ -4182,13 +4182,13 @@
         "paragraphs": [
           "From October 1, tenants may use the basement bicycle room instead of leaving bikes in the lobby. Each tenant may {1} up to two bicycles at the access desk.",
           "The lobby racks have caused complaints about blocked walkways. {2} Tenants who use them should move their bicycles before September 30.",
-          "The access desk will give each tenant a {3} for the basement door. Please keep it with you when you use the room. The desk is open until 6 P.M. on weekdays.",
-          "Bicycles without a tag will be moved to the room beside the stairs. The desk keeps each tag for the next renter. Please {4} your tag to the desk when you take your bicycle out."
+          "The access desk will give each tenant a {3} for the basement door. Please keep it with you when you use the room. The desk also issues a tag for each registered bicycle. The desk is open until 6 P.M. on weekdays.",
+          "Bicycles without a tag will be moved to the room beside the stairs. The desk keeps each returned tag for the next user. Please {4} your tag to the desk when you take your bicycle out."
         ],
         "paragraphsKo": [
           "10월 1일부터 입주사는 로비에 자전거를 두는 대신 지하 보관실을 이용할 수 있습니다. 각 입주사는 출입 데스크에 자전거 두 대까지 {1} 수 있습니다.",
           "로비 거치대는 통로를 막는다는 불만을 만들어 왔습니다. {2} 기존에 거치대를 쓰던 입주사는 9월 30일 전에 자전거를 옮겨야 합니다.",
-          "출입 데스크는 지하실 문을 위한 {3}을 각 입주사에 전달합니다. 보관실을 이용할 때는 이것을 지니고 다니십시오. 데스크는 평일 오후 6시까지 열려 있습니다.",
+          "출입 데스크는 지하실 문을 위한 {3}을 각 입주사에 전달합니다. 보관실을 이용할 때는 이것을 지니고 다니십시오. 등록된 자전거마다 태그도 발급합니다. 데스크는 평일 오후 6시까지 열려 있습니다.",
           "태그가 없는 자전거는 계단 옆 방으로 옮겨집니다. 데스크는 다음 이용자가 쓰도록 태그를 보관합니다. 자전거를 가져갈 때 태그를 데스크에 {4}해 주십시오."
         ],
         "questions": [
@@ -4269,7 +4269,7 @@
                 "교체"
               ]
             },
-            "explain": "데스크에서 “keeps each tag for the next renter”이므로 자전거를 뺄 때 태그를 반납하는 (C)다. (A)는 배치를 바꾸다, (B)는 다른 태그와 맞바꾸다, (D)는 새 물건으로 교체하다이다. return a tag는 태그를 반납하다이다.",
+            "explain": "데스크에서 “keeps each returned tag for the next user”이므로 자전거를 뺄 때 태그를 반납하는 (C)다. (A)는 배치를 바꾸다, (B)는 다른 태그와 맞바꾸다, (D)는 새 물건으로 교체하다이다. return a tag는 태그를 반납하다이다.",
             "answer": 2
           }
         ]
@@ -4401,13 +4401,13 @@
           "Corswick Call Center used to begin each shift with a twenty-minute briefing. Supervisors read long notes aloud while the incoming team wrote them down. The practice was intended to prepare the next team for open cases.",
           "The notes {1} shorter last spring. Supervisors now list only calls that need follow-up. {2} the new format, the briefing takes about six minutes.",
           "Staff say the {3} format is easier to use, though a few still want the older version. Both formats describe the same calls.",
-          "The company will review the change again in December. Feedback from the trial is included in the report. {4}"
+          "The company will review the change again in December. Feedback from the trial is included in the report. {4} Any such department will need a copy of the revised template before it switches."
         ],
         "paragraphsKo": [
           "코르스윅 콜센터는 예전에 교대마다 스무 분 브리핑으로 시작했다. 감독관이 긴 메모를 소리 내어 읽으면 새로 들어온 팀이 받아 적었다. 이 방식은 다음 팀이 진행 중인 사건을 이어받도록 하기 위한 것이었다.",
           "메모는 지난봄에 {1}. 감독관들은 이제 후속 조치가 필요한 통화만 적는다. 새 양식을 {2} 브리핑은 약 육 분 정도 걸린다.",
           "직원들은 {3} 양식이 쓰기 쉽다고 말하지만, 일부는 여전히 옛 방식을 원한다. 두 양식이 다루는 통화는 같다.",
-          "회사는 12월에 이 변경을 다시 검토할 예정이다. 시행 중 받은 의견은 보고서에 포함되어 있다. {4}"
+          "회사는 12월에 이 변경을 다시 검토할 예정이다. 시행 중 받은 의견은 보고서에 포함되어 있다. {4} 다른 부서가 양식을 바꾸려면 개정 양식 사본이 필요합니다."
         ],
         "questions": [
           {
@@ -4487,7 +4487,7 @@
                 "검토 후 다른 부서도 같은 양식을 도입할 수 있다."
               ]
             },
-            "explain": "12월 재검토에 이어 다른 부서가 그 뒤 같은 양식을 채택할 수 있다는 (D)가 알맞다. (A)의 옛 양식 보관은 앞으로의 활용과 다른 일이다. (B)의 회의 연장이나 (C)의 20분 회의 추가는 새 양식으로 시간을 줄인 경위와 반대다. adopt a format은 양식을 도입하다이다.",
+            "explain": "다음 문장의 any such department는 변경하려는 다른 부서를 가리킨다. 12월 재검토에 이어 다른 부서가 그 뒤 같은 양식을 채택할 수 있다는 (D)가 알맞다. (A)의 옛 양식 보관은 앞으로의 활용과 다른 일이다. (B)의 회의 연장이나 (C)의 20분 회의 추가는 새 양식으로 시간을 줄인 경위와 반대다. adopt a format은 양식을 도입하다이다.",
             "answer": 3
           }
         ]
@@ -4626,7 +4626,7 @@
               "제목: 공용 차량의 저녁 사용"
             ],
             "body": [
-              "근무 시간이 지난 뒤 끝나는 일정이 있다면 그날 오후 3시 전에 예약을 등록하면 공용 차량을 쓸 수 있습니다. 저녁에 사용한 차량은 연료가 최소 4분의 1 이상 남은 상태로 차고지에 반납해야 합니다. 밀 로드의 주유소에서는 오후 8시 이후에 유류 카드를 쓸 수 없습니다.",
+              "근무 시간이 지난 뒤 끝나는 일정이 있다면 그날 오후 3시 전에 예약을 등록하면 공용 차량을 쓸 수 있습니다. 저녁에 사용한 차량은 연료가 최소 4분의 1 이상 남은 상태로 차고지에 반납해야 합니다. 밀 로드의 주유소에서는 오후 8시가 지나면 유류 카드를 쓸 수 없습니다.",
               "방문이 늦게 끝난 운전자는 사무실 뒤 지정된 구역에 차를 주차하고 열쇠를 보관함에 넣어야 합니다. 문제를 전화로 보고해도 다음 날 오전에 차량 일지에 글으로 남겨야 합니다. 허가 없이 차를 밤새 보관하면 직원 소속 부서에 비용이 청구됩니다."
             ]
           }
@@ -4672,7 +4672,7 @@
                 "차를 밤새 보관한다."
               ]
             },
-            "explain": "“Leave the keys in the lockbox”에서 (B)다. (A)는 오후 8시 이후 카드 사용 제한과 어긋나고, (C)와 달리 전화 신고 후 다음 날 기록한다. (D)는 허가 없이 차량을 하룻밤 두면 비용이 붙는다. lockbox는 잠금장치가 있는 보관함이다."
+            "explain": "“Leave the keys in the lockbox”에서 (B)다. (A)는 오후 8시에 카드를 쓰라는 규정은 없고, (C)와 달리 전화 신고 후 다음 날 기록한다. (D)는 허가 없이 차량을 하룻밤 두면 비용이 붙는다. lockbox는 잠금장치가 있는 보관함이다."
           }
         ]
       },
@@ -4805,7 +4805,7 @@
                 "확인한다"
               ]
             },
-            "explain": "연사 명단에 ‘Delia Marchetti’가 들어 있다는 문맥에서 contains는 (A)의 포함하다이다. (B)는 오류를 고치다, (C)는 인쇄하다, (D)는 정보가 맞다고 확인하다이다. listed name은 명단에 올라 있는 이름이다.",
+            "explain": "“contains the name 'Delia Marchetti'”에서 연사 명단에 그 이름이 들어 있다는 문맥이므로 contains는 (A)의 포함하다이다. (B)는 오류를 고치다, (C)는 인쇄하다, (D)는 정보가 맞다고 확인하다이다. listed name은 명단에 올라 있는 이름이다.",
             "ref": {
               "passage": 0,
               "paragraph": 1
@@ -5285,7 +5285,7 @@
                 "[4]"
               ]
             },
-            "explain": "“That limit”은 선반 한 칸에 기록 보관 상자 네 개라는 방금 제시된 한도를 가리켜 (B)다. (A)에는 선반 턱, (C)에는 문의 통과 방법, (D)에는 청소와 선반 조절 설명이 이어진다. leaflet은 얇은 제품 안내문이다."
+            "explain": "“four full archive boxes on each shelf”에서 선반당 상자 네 개라는 한도가 정해져 있으므로, 이를 가리키는 That limit이 들어가는 위치는 (B)다. (A)에는 선반 턱, (C)에는 문의 통과 방법, (D)에는 청소와 선반 조절 설명이 이어진다. leaflet은 얇은 제품 안내문이다."
           }
         ]
       },
@@ -5370,7 +5370,7 @@
               ]
             ],
             "body": [
-              "오전 10시 이후에 요청한 허가는 당일 확정되지 않으며, 데스크가 가장 가까운 빈 구역을 안내합니다. 방문객 이름과 초대한 직원의 내선 번호가 모두 필요합니다. 내선 번호가 없으면 배지를 분실했을 때 추적할 수 없습니다. 임시 주차장에서 받은 배지는 방문이 일찍 끝나더라도 경비 초소가 아니라 주차 데스크에 반납해야 합니다. 요금은 초대 직원 부서에 부과됩니다.",
+              "오전 10시가 지나 요청한 허가는 당일 배정을 보장하지 않으며, 데스크가 가장 가까운 빈 구역을 안내합니다. 방문객 이름과 초대한 직원의 내선 번호가 모두 필요합니다. 내선 번호가 없으면 배지를 분실했을 때 추적할 수 없습니다. 임시 주차장에서 받은 배지는 방문이 일찍 끝나더라도 경비 초소가 아니라 주차 데스크에 반납해야 합니다. 요금은 초대 직원 부서에 부과됩니다.",
               "남쪽 주차장은 마지막 오후 회의 전에 닫히므로 6시 이후에 끝나는 방문은 주차장을 이용하라고 안내합니다. 확인 메시지는 내부 메시지로 담당자에게 보내지며 방문객에게는 따로 통보하지 않습니다. 같은 날 같은 이름으로 다시 요청하면 한 건으로 합쳐집니다. 주차 데스크는 본관 로비 옆에 있으며 오전 7시부터 오후 6시까지 열어 둡니다. 위 양식은 오전 9시 30분에 올 예정인 방문객의 앞쪽 주차장 요청으로 오전 8시 45분에 제출되었습니다."
             ]
           }
@@ -5416,7 +5416,7 @@
                 "확인된"
               ]
             },
-            "explain": "분실증의 요청 건을 내선 번호로 알아낸다는 문맥이므로 traced는 (D)의 식별되다이다. (A)의 주차, (B)의 결제, (C)의 반환은 분실증이 어느 신청에 속하는지 찾아내는 일이 아니다. trace는 기록을 거슬러 출처를 알아내다이다.",
+            "explain": "“a permit without an extension cannot be traced”는 내선 번호가 없으면 해당 허가 요청을 찾지 못한다는 뜻이므로 traced는 (D)의 식별되다이다. (A)의 주차, (B)의 결제, (C)의 반환은 분실증이 어느 신청에 속하는지 찾아내는 일이 아니다. trace는 기록을 거슬러 출처를 알아내다이다.",
             "ref": {
               "passage": 0,
               "paragraph": 0
@@ -5456,7 +5456,7 @@
             "ko": {
               "q": "오전 9시 30분에 올 예정인 방문객에 대해 추론할 수 있는 것은 무엇인가?",
               "choices": [
-                "요청한 구역을 확보할 수 있었다.",
+                "요청한 구역을 확보할 수 있다.",
                 "경비 초소에서 배지를 받아야 한다.",
                 "방문은 6시 이후에 끝난다.",
                 "다른 예약과 합쳐졌다."
@@ -5490,7 +5490,7 @@
             "body": [
               "밴트렐 패스너스는 예전에 근무조가 끝날 때 완성된 나사를 고객 주문별로 분류했습니다. 상자가 반송되면 누구에게 보냈는지는 알 수 있지만 어느 기계가 만들었는지는 알 수 없었습니다. [1] 이제 모든 상자는 라인을 떠나기 전에 근무조 코드, 기계 번호, 날짜가 찍힙니다.",
               "도장은 나사 하나하나가 아니라 상자에 찍힙니다. [2] 이렇게 하면 추가 절차가 짧아지지만, 상자에서 꺼낸 나사는 코드를 잃게 됩니다. 감독자는 근무조 종료 시 상자 일부를 확인하고 도장 옆 기록지에 이니셜을 적습니다.",
-              "반송된 상자는 이제 몇 분 안에 기계와 맞춰질 수 있습니다. [3] 품질팀은 헛풀림 불만 대부분이 야간 근무의 특정 프레스에서 나왔음을 알아내고 마모된 다이를 교체했습니다. [4] 회사는 시험 후에도 도장을 계속하고 다음 달에 다이 번호를 추가할 계획입니다. 기록지는 18개월간 보관되어 기계 정비 시기와 불만을 비교할 수 있습니다. 감독자들은 기록지를 사무실이 아니라 생산 라인에 두도록 요청받습니다."
+              "반송된 상자는 이제 몇 분 안에 기계와 맞춰질 수 있습니다. [3] 품질팀은 나사 머리가 헐겁다는 불만 대부분이 야간 근무의 특정 프레스에서 나왔음을 알아내고 마모된 다이를 교체했습니다. [4] 회사는 시험 후에도 도장을 계속하고 다음 달에 다이 번호를 추가할 계획입니다. 기록지는 18개월간 보관되어 기계 정비 시기와 불만을 비교할 수 있습니다. 감독자들은 기록지를 사무실이 아니라 생산 라인에 두도록 요청받습니다."
             ]
           }
         ],
@@ -5542,7 +5542,7 @@
             "q": "What did the quality team discover?",
             "choices": [
               "Most bins were incorrectly stamped",
-              "One night-shift press caused most loose-head complaints",
+              "Most complaints about loose screw heads were linked to one night-shift press",
               "Returns were handled too slowly",
               "The trial should be ended"
             ],
@@ -5551,7 +5551,7 @@
               "q": "품질팀은 무엇을 알아냈는가?",
               "choices": [
                 "상자 대부분에 도장이 잘못 찍혔다.",
-                "헛풀림 불만 대부분이 야간 프레스 한 대에서 나왔다.",
+                "나사 머리가 헐겁다는 불만 대부분이 야간 근무 프레스 한 대와 관련돼 있었다.",
                 "반송 처리가 너무 느렸다.",
                 "시험을 끝내야 한다."
               ]
@@ -5577,7 +5577,7 @@
                 "[4]"
               ]
             },
-            "explain": "“That finding”의 대상인 야간 프레스의 불량 원인이 드러나고 마모된 금형을 교체한 직후인 (D)다. (A)는 옛 방식의 한계, (B)는 도장을 찍을 위치, (C)는 반품을 추적할 수 있다는 소개라 그 발견이 아직 나오지 않는다. maintenance schedule은 정비 일정이다."
+            "explain": "“most complaints about loose heads came from one press on the night shift”라는 발견 뒤에 마모된 금형을 교체한 직후인 (D)다. (A)는 옛 방식의 한계, (B)는 도장을 찍을 위치, (C)는 반품을 추적할 수 있다는 소개라 그 발견이 아직 나오지 않는다. maintenance schedule은 정비 일정이다."
           }
         ]
       },
@@ -6206,7 +6206,7 @@
                 "식별했다"
               ]
             },
-            "explain": "스튜디오가 식별표를 붙여 원본을 건네므로 transferred는 (B)의 전달했다이다. (A)의 재녹음이나 (C)의 단축, (D)의 식별은 원본 파일을 다른 팀에 넘기는 행동이 아니다. master file은 배포나 편집에 쓰는 원본 파일이다.",
+            "explain": "“when it transferred the master files”에서 스튜디오가 원본 파일을 넘길 때 식별표도 함께 건넸으므로 transferred는 (B)의 전달했다이다. (A)의 재녹음이나 (C)의 단축, (D)의 식별은 원본 파일을 다른 팀에 넘기는 행동이 아니다. master file은 배포나 편집에 쓰는 원본 파일이다.",
             "ref": {
               "passage": 1,
               "paragraph": 0
@@ -6849,7 +6849,7 @@
                 "24번"
               ]
             },
-            "explain": "보험 기준 85% 이상에서 가장 낮은 값은 89%인 T이고 표의 선반 (A) 21번이다. (B)의 12번은 76%인 R, (C)의 18번은 비교용 82%인 S다. (D)의 24번은 94%로 기준을 충족하지만 최저값은 아니다. at least는 적어도이다.",
+            "explain": "“at least 85 percent”라는 기준을 충족하는 생산분 중 가장 낮은 값은 기사에서 “batch T retained 89 percent”로 제시된다. 보관 기록의 “T … 21 … Square”에서 선반은 (A) 21번이다. (B)의 12번은 76%인 R, (C)의 18번은 비교용 82%인 S다. (D)의 24번은 94%로 기준을 충족하지만 최저값은 아니다. at least는 적어도이다.",
             "crossRef": true
           },
           {
