@@ -173,10 +173,10 @@
             "용기들이 벤치 위에 놓여 있다.",
             "벽 고리들이 제거되고 있다.",
             "앞치마가 양동이에 접힌 채 걸쳐져 있다.",
-            "용기 세 개가 벽 고리 아래에 놓여 있다."
+            "용기 세 개가 나란히 달린 벽 고리 아래에 놓여 있다."
           ]
         },
-        "explain": "(D) “Three containers sit beneath a row of hooks”는 고리가 달린 벽 아래에 금속 용기 세 개가 한 줄로 놓여 있다는 뜻이다. (A) 용기는 벤치가 아닌 바닥에 있다, (B) 고리는 벽에 붙어 있다, (C) 앞치마는 양동이에 덮여 있지 않고 고리에 걸려 있다. beneath는 ‘~ 아래에’이다.",
+        "explain": "(D) “Three containers sit beneath a row of hooks”는 벽에 나란히 달린 고리 아래에 금속 용기 세 개가 한 줄로 놓여 있다는 뜻이다. (A) 용기는 벤치가 아닌 바닥에 있다, (B) 고리는 벽에 붙어 있다, (C) 앞치마는 양동이에 덮여 있지 않고 고리에 걸려 있다. beneath는 ‘~ 아래에’이다.",
         "trap": [
           "position",
           "being",
@@ -453,7 +453,7 @@
         "q": "Can we reserve the meeting room for Monday afternoon?",
         "choices": [
           "The meeting ended when you left.",
-          "The safety team has it until closing.",
+          "The safety team has it from noon until closing.",
           "I'll reserve two seats on the bus."
         ],
         "answer": 1,
@@ -461,11 +461,11 @@
           "q": "월요일 오후에 회의실을 예약할 수 있나요?",
           "choices": [
             "당신이 떠날 때 회의가 끝났어요.",
-            "안전팀이 마감까지 써요.",
+            "안전팀이 정오부터 문을 닫을 때까지 써요.",
             "버스 좌석을 두 개 예약할게요."
           ]
         },
-        "explain": "(B) “The safety team has it until closing”는 월요일 회의실을 안전팀이 마감까지 써서 오후에 따로 예약할 수 없다는 뜻이다. (A) 이전 회의가 끝난 시각이다, (C) 버스 좌석을 예약하겠다는 말이다. until closing은 ‘문을 닫을 때까지’이다.",
+        "explain": "(B) “from noon until closing”은 안전팀 예약이 월요일 오후 전체를 차지한다는 뜻이다. (A)는 이미 끝난 회의의 종료 시각을 알려 준다. (C)는 회의실 대신 버스 좌석을 예약하겠다는 응답이다. until closing 문을 닫을 때까지.",
         "trap": [
           "repeat-word",
           "wrong-subject"
@@ -491,7 +491,7 @@
             "매일 아침 점검할게요."
           ]
         },
-        "explain": "(A) “The one beside the delivery scale”는 배송용 저울 옆 카트의 제동장치를 점검해야 한다는 뜻이다. (B) brakes와 발음이 같은 break로 휴식 시간을 말한다, (C) 어느 카트인지 특정하지 않고 점검 주기를 말한다. brake는 ‘제동장치’이다.",
+        "explain": "(A) “The one beside the delivery scale”은 배송용 저울 옆 카트를 가리킨다. (B)의 break는 단수형 brake와 발음이 같지만 여기서는 휴식을 뜻한다. 질문의 brakes에는 복수 어미 소리가 붙는다. (C)는 매일 아침 점검하겠다는 응답으로 어느 카트인지는 알려 주지 않는다. brake 제동장치.",
         "trap": [
           "similar-sound",
           "wh-mismatch"
@@ -562,11 +562,11 @@
         ],
         "answer": 1,
         "ko": {
-          "q": "건물주가 카펫 두 안의 가격을 각각 받겠대요.",
+          "q": "건물주가 카펫 두 종류의 견적을 따로 받고 싶어 해요.",
           "choices": [
-            "아파트에는 고정 카펫이 깔려 있어요.",
+            "그 아파트에는 바닥에 고정한 카펫이 깔려 있어요.",
             "공급업체에 견적서 두 개를 요청할게요.",
-            "전부 매도 호가에 포함됐어요."
+            "전부 매도 희망가에 포함됐어요."
           ]
         },
         "explain": "(B) “I'll ask the supplier for two quotes”는 카펫 두 가지 가격을 각각 견적 내 달라고 공급업체에 요청하겠다는 뜻이다. (A) 현재 아파트의 카펫을 설명한다, (C) 매도 희망 가격에 포함됐다고 말한다. quote는 ‘견적’이다.",
@@ -713,7 +713,7 @@
         "q": "Has anyone replied to the request for a lighting estimate?",
         "choices": [
           "Two electricians worked here last year.",
-          "Check the message from Ms. Norrell.",
+          "Ms. Norrell sent us her estimate this morning.",
           "I turned the lights on before dawn."
         ],
         "answer": 1,
@@ -721,11 +721,11 @@
           "q": "조명 견적 요청에 답이 왔나요?",
           "choices": [
             "작년에 전기 기사 두 명이 여기서 일했어요.",
-            "노렐 씨의 메시지를 확인하세요.",
+            "노렐 씨가 오늘 아침에 견적을 보내 줬어요.",
             "새벽 전에 불을 켰어요."
           ]
         },
-        "explain": "(B) “Check the message from Ms. Norrell”는 노렐 씨에게서 온 메시지를 보면 조명 견적 요청에 대한 답이 있음을 알 수 있다는 뜻이다. (A) 작년에 일한 전기 기사의 인원수다, (C) 조명을 켠 시각이다. lighting estimate는 ‘조명 공사 견적’이다.",
+        "explain": "(B) “sent us her estimate this morning”은 노렐 씨가 오늘 아침 견적서를 보냈다는 뜻이다. (A)는 작년에 일한 전기 기사 수를 말한다. (C)는 새벽 전에 조명을 켰다는 내용으로 견적 요청의 처리 여부를 알려 주지 않는다. lighting estimate 조명 공사 견적.",
         "trap": [
           "related-word",
           "similar-sound"
@@ -1003,7 +1003,7 @@
                 "양면 인쇄돼 있다."
               ]
             },
-            "explain": "“the numbering used before the renovation”은 명단이 개조 전의 호실 번호를 사용한다는 뜻이므로 (B)다. (A)와 달리 세입자 명단은 도착했고, (C)의 비상구 도면은 이미 새 번호를 확인할 자료다. (D)의 양면 인쇄는 낡은 번호를 바로잡지 못하며, numbering은 ‘번호 체계’다."
+            "explain": "“the numbering used before the renovation”은 목록에 개조 전 호실 번호가 적혔다는 뜻이므로 (B)가 맞다. (A)의 입주사 이름 누락은 남자가 밝힌 문제가 아니다. (C)의 비상구 안내도에는 오히려 새 번호가 적혀 있다. (D)의 양면 인쇄 여부는 나오지 않는다. numbering 번호 체계."
           },
           {
             "type": "detail",
@@ -1490,7 +1490,7 @@
           },
           {
             "s": "W",
-            "t": "Almost. The tall rack holds the maps, but I don't see enough copies of the walking route that starts here."
+            "t": "Almost. The tall rack holds the maps, but I don't see enough copies of the map for the walking route that starts here."
           },
           {
             "s": "M",
@@ -1538,7 +1538,7 @@
                 "빈 입장권 양식"
               ]
             },
-            "explain": "(A) “enough copies of the walking route that starts here”는 이곳에서 출발하는 도보 경로 안내도가 더 필요하다는 뜻이다. (B) 진열대 사용 설명서가 아니다, (C) 안내소 운영시간을 설명한 책자가 아니다, (D) 매표 창구는 지도 상자 위치를 알려 준다. walking route는 ‘도보 경로’이다."
+            "explain": "(A) “enough copies of the map for the walking route that starts here”는 이곳에서 출발하는 도보 경로 안내도가 더 필요하다는 뜻이다. (B) 진열대 사용 설명서가 아니다, (C) 안내소 운영시간을 설명한 책자가 아니다, (D) 매표 창구는 지도 상자 위치를 알려 준다. walking route는 ‘도보 경로’이다."
           },
           {
             "type": "detail",
@@ -1546,7 +1546,7 @@
             "choices": [
               "Next to the outdoor stand",
               "On the steps outside",
-              "In a box beside an entrance",
+              "In a drawer by the entrance",
               "Below a ticket window"
             ],
             "answer": 3,
@@ -1555,11 +1555,11 @@
               "choices": [
                 "야외 거치대 옆에",
                 "밖에 있는 계단 위에",
-                "출입구 옆 상자에",
+                "출입구 옆 서랍에",
                 "매표 창구 아래에"
               ]
             },
-            "explain": "(D) “Those are in two boxes under the ticket window”는 도보 지도가 매표 창구 아래 상자 두 개에 들어 있다는 뜻이다. (A) 야외 진열대는 한 장을 내놓을 곳이다, (B) 계단은 지도의 방향을 정하는 기준이다, (C) 상자 두 개는 매표 창구 바로 아래에 있으며 입구 옆이라고 하지 않았다. ticket window는 ‘매표 창구’이다."
+            "explain": "(D) “Those are in two boxes under the ticket window”는 도보 지도가 매표 창구 아래 상자 두 개에 들어 있다는 뜻이다. (A) 야외 진열대는 한 장을 내놓을 곳이다, (B) 계단은 지도의 방향을 정하는 기준이다, (C)의 서랍 대신 매표 창구 아래에 놓인 상자 두 개에 들어 있다. ticket window는 ‘매표 창구’이다."
           },
           {
             "type": "next",
@@ -1987,7 +1987,7 @@
                 "E5"
               ]
             },
-            "explain": "(D) “Yes, a moisture meter” 및 “Moisture meter”에서 비에 젖은 목재의 수분 측정기가 필요하다고 하므로 표에서 그 장비의 보관함을 찾는다. (A) 타일 절단기를 보관한다, (B) 레이저 수준기가 있다, (C) 문 대패가 들어 있다. moisture meter는 ‘수분 측정기’이다."
+            "explain": "“Yes, a moisture meter”에서 필요한 공구는 수분 측정기다. 표에서 수분 측정기가 있는 곳은 (D) E5다. (A) E3에는 타일 절단기, (B) E6에는 레이저 수평기, (C) E8에는 문 대패가 있다. moisture meter 수분 측정기."
           },
           {
             "type": "reason",
@@ -2144,7 +2144,7 @@
                 "M11"
               ]
             },
-            "explain": "(C) “It weighs thirteen kilograms” 및 “projects no more than fifteen centimeters”에서 13킬로그램을 받치고 벽에서 15센티미터 이내로 나오는 받침쇠를 고른다. (A) 최대 8킬로그램이다, (B) 돌출은 맞지만 최대 12킬로그램이다, (D) 무게를 견뎌도 18센티미터 돌출된다. project는 ‘돌출되다’이다."
+            "explain": "“It weighs thirteen kilograms”와 “projects no more than fifteen centimeters”에 따르면 13킬로그램을 받치면서 15센티미터 이내로 돌출되는 브래킷이 필요하다. (C) M9는 최대 16킬로그램을 받치고 14센티미터 돌출된다. (A)는 8킬로그램, (B)는 12킬로그램까지만 받친다. (D)는 하중은 충분하지만 18센티미터 돌출된다. project 돌출되다."
           },
           {
             "type": "next",
@@ -2177,7 +2177,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Our van needs its seats cleaned before we take the guests to the inspection site on Friday. Can we use our scheduled appointment?"
+            "t": "Our van needs its seats cleaned before we take the guests to the inspection site on Friday. Can we use one of our scheduled appointments?"
           },
           {
             "s": "M",
@@ -2201,7 +2201,7 @@
           }
         ],
         "scriptKo": [
-          "금요일에 손님을 점검 현장에 모시고 가기 전에 승합차 좌석을 청소해야 해요. 정해진 시간에 갈 수 있나요?",
+          "금요일에 손님을 점검 현장에 모시고 가기 전에 승합차 좌석을 청소해야 해요. 예약된 시간대 중 하나에 갈 수 있나요?",
           "수요일과 목요일에는 정비소에 차를 맡겨요. 주중 그보다 일찍은 청소장에 갈 수 있어요.",
           "우리 차량에는 두 시간대가 있어요. 뒷문이 새것인 차가 우리 차라는 걸 기억하세요.",
           "맞아요, 5호차요. 더 이른 시간대에 가져갈게요. 청소 직원에게 짐칸 열쇠가 필요한가요?",
@@ -2323,7 +2323,7 @@
           },
           {
             "s": "W",
-            "t": "Please continue using the main stairs if you are transporting handcarts or any boxes wider than the door to the records room."
+            "t": "Please continue using the freight elevator if you are transporting handcarts or any boxes wider than the door to the records room."
           },
           {
             "s": "W",
@@ -2337,7 +2337,7 @@
         "scriptKo": [
           "북쪽 사무실 직원들에게 알립니다. 작업팀이 2층 기록실 밖의 부서진 바닥 타일을 교체했습니다.",
           "바닥은 다시 걸어 다닐 수 있지만 옆 벽은 이제 막 칠했고 아직 젖어 있습니다.",
-          "손수레를 쓰거나 기록실 문보다 넓은 상자를 나를 때는 계속 중앙 계단을 이용해 주세요.",
+          "손수레를 쓰거나 기록실 문보다 넓은 상자를 나를 때는 계속 화물 승강기를 이용해 주세요.",
           "작은 물품은 북쪽 계단으로 나를 수 있습니다. 새로 칠한 곳을 지나갈 때는 오른쪽으로 다니세요.",
           "도장공들은 세 시에 돌아와 보호 덮개를 걷고 문 뒤에 두고 간 공구를 가져갈 것입니다."
         ],
@@ -2371,7 +2371,7 @@
               "The corridor next to the wall",
               "The north stairs",
               "The records room entrance",
-              "The main stairs"
+              "The freight elevator"
             ],
             "answer": 3,
             "ko": {
@@ -2380,10 +2380,10 @@
                 "벽 바로 옆 복도",
                 "북쪽 계단",
                 "기록실 입구",
-                "중앙 계단"
+                "화물 승강기"
               ]
             },
-            "explain": "(D) “continue using the main stairs if you are transporting handcarts”는 카트나 폭이 큰 상자를 옮기는 사람은 계속 중앙 계단을 쓰라는 뜻이다. (A) 벽 페인트가 아직 젖어 있다, (B) 북쪽 계단은 작은 물건을 옮길 때 쓸 수 있다, (C) 기록실 입구는 상자 폭을 가늠하는 기준이다. handcart는 ‘손으로 미는 카트’이다."
+            "explain": "“continue using the freight elevator if you are transporting handcarts”의 지시에 따라 (D) 화물 승강기를 쓴다. (A)의 복도 옆 벽은 아직 페인트가 마르지 않았다. (B) 북쪽 계단은 작은 물건을 옮길 때 쓸 수 있다. (C) 기록실 입구는 옮길 상자의 폭을 비교하는 기준이다. freight elevator 화물 승강기."
           },
           {
             "type": "detail",
@@ -2404,7 +2404,7 @@
                 "문 뒤에 둔 공구"
               ]
             },
-            "explain": "(D) “collect any tools they left behind the door”는 도장공들이 오후 3시에 문 뒤에 남긴 공구를 회수한다는 뜻이다. (A) 카트는 중앙 계단을 이용한다, (B) 사무실의 문서를 수거하지 않는다, (C) 타일 교체는 이미 끝났다. left behind는 ‘두고 간’이다."
+            "explain": "(D) “collect any tools they left behind the door”는 도장공들이 오후 3시에 문 뒤에 남긴 공구를 회수한다는 뜻이다. (A) 카트는 화물 승강기로 운반한다, (B) 사무실의 문서를 수거하지 않는다, (C) 타일 교체는 이미 끝났다. left behind는 ‘두고 간’이다."
           }
         ]
       },
@@ -2529,7 +2529,7 @@
           },
           {
             "s": "W",
-            "t": "If you're unsure which size to order, bring your widest sample to our store and try it in a display case."
+            "t": "If you're unsure which size to order, bring your widest sample to our store and try it in one of our display models."
           },
           {
             "s": "W",
@@ -2540,7 +2540,7 @@
           "공사 현장 사이에서 견본을 보호하는 데 종이 상자를 쓰고 계신가요? 메이소넬 서플라이의 소형 운반 케이스를 써 보세요.",
           "바닥에는 칸막이 홈들이 있습니다. 칸막이를 좁혀 밀면 얇은 견본도 두꺼운 자재와 같은 케이스에 안전하게 고정할 수 있습니다.",
           "케이스마다 칸막이 네 개와 손잡이 수리 키트가 포함됩니다. 추가 칸막이는 두 개씩 판매합니다.",
-          "어떤 크기를 주문할지 모르겠다면 가장 폭이 넓은 견본을 매장에 가져와 전시품에 넣어 보세요.",
+          "어떤 크기를 주문할지 모르겠다면 가장 폭이 넓은 견본을 매장에 가져와 진열해 둔 운반 케이스에 넣어 보세요.",
           "이번 주말 양일 모두 여섯 시까지 열고 직원이 홈 사용 방법을 보여 드립니다."
         ],
         "graphic": null,
@@ -2606,7 +2606,7 @@
                 "가장 작은 케이스를 온라인 주문하기"
               ]
             },
-            "explain": "(B) “bring your widest sample to our store and try it in a display case”는 크기 선택이 어려우면 가장 넓은 견본을 매장에 가져와 전시 케이스에 넣어 보라는 뜻이다. (A) 추가 칸막이는 두 개 묶음으로 판매한다, (C) 견본을 줄이는 게 아니라 케이스를 골라야 한다, (D) 가장 작은 것을 바로 온라인으로 주문하라고 하지 않는다. try는 ‘시험해 보다’이다."
+            "explain": "(B) “bring your widest sample to our store and try it in one of our display models”는 가장 넓은 견본을 가져와 매장에 진열한 운반 케이스에 넣어 보라는 뜻이다. (A) 추가 칸막이는 두 개씩 판매한다. (C) 견본을 바꾸는 대신 견본에 맞는 규격을 고른다. (D) 주문에 앞서 매장에서 직접 크기를 확인할 수 있다. display model 매장에 진열한 제품."
           }
         ]
       },
@@ -2707,7 +2707,7 @@
                 "자전거 도로에 새 선을 칠한다"
               ]
             },
-            "explain": "(A) “hang those versions here on Tuesday and test them using the same distance”는 화요일에 수정 도안들을 걸고 기존과 같은 거리에서 읽어 본다는 뜻이다. (B) 완성 표지판 대금을 지급하는 날이 아니다, (C) 표지판을 다른 노선에 보내지 않는다, (D) 도안용 기준선은 이미 실내 바닥에 표시했다. version은 ‘수정본’이다."
+            "explain": "(A) “hang those versions here on Tuesday and test them using the same distance”는 화요일에 수정 도안들을 걸고 기존과 같은 거리에서 읽어 본다는 뜻이다. (B) 완성 표지판 대금을 지급하는 날이 아니다, (C) 표지판을 다른 노선에 보내지 않는다, (D) 테이프 선은 시험할 거리를 나타내며 자전거 도로를 도색하는 일정은 언급되지 않았다. version은 ‘수정본’이다."
           }
         ]
       },
@@ -3200,7 +3200,7 @@
                 "중앙 구역"
               ]
             },
-            "explain": "(A) “actual temperature fell furthest below its target”는 기준과 측정값의 차이가 최대인 곳을 먼저 보라는 뜻이다. 21도에서 17도로 4도 낮은 곳이 맞다. (B) 목표보다 3도 낮다, (C) 목표보다 1도 낮다, (D) 목표보다 2도 낮다. target은 ‘목표값’이다."
+            "explain": "“actual temperature fell furthest below its target”는 목표값보다 가장 많이 낮았던 곳을 먼저 확인하라는 말이다. (A) 동쪽은 목표 21도, 측정 17도로 4도 부족하다. (B) 서쪽은 3도, (C) 별관은 1도, (D) 중앙은 2도만큼 목표에 못 미쳤다. target 목표값."
           },
           {
             "type": "next",
@@ -3266,7 +3266,7 @@
           },
           {
             "s": "W",
-            "t": "I'd leave a little room in the plan. Pick the package that allows an adjustment once the paint has dried."
+            "t": "I'd leave a little room in the plan. Pick the package that includes a separate return visit for adjustment once the paint has dried."
           },
           {
             "s": "W",
@@ -3277,7 +3277,7 @@
           "안녕하세요, 메런 씨. 마든 블라인드 서비스의 니나입니다. 보내 주신 계단실 창문의 사진과 도면을 보았습니다.",
           "도면만으로 정확한 블라인드를 만들 수 없습니다. 곡선이 있는 개구부를 재러 한 번, 설치하러 한 번 방문해야 합니다.",
           "블라인드를 단 뒤 창틀을 칠할 거라고도 하셨습니다. 그러면 블라인드가 가이드를 따라 움직이는 상태가 바뀔 수 있습니다.",
-          "나중에 조정할 여지를 남겨 두는 게 좋겠습니다. 페인트가 마른 뒤 조정을 받을 수 있는 서비스를 고르세요.",
+          "나중에 조정할 여지를 남겨 두는 게 좋겠습니다. 페인트가 마른 뒤 조정하러 따로 방문하는 서비스가 포함된 상품을 고르세요.",
           "수요일까지 데스크로 선택을 전화로 알려 주시면 첫 방문 시간대를 보내 드리겠습니다."
         ],
         "graphic": {
@@ -3286,8 +3286,8 @@
           "rows": [
             [
               "Package",
-              "Visits included",
-              "Adjustment after fitting"
+              "Visits before adjustment",
+              "Return visit for adjustment"
             ],
             [
               "Basic",
@@ -3352,7 +3352,7 @@
                 "컴플리트"
               ]
             },
-            "explain": "(D) “visit once to measure the curved opening and again to install it” 및 “allows an adjustment once the paint has dried”에서 방문 두 번과 도장 후 조정이 모두 필요하다. (A) 방문은 두 번이지만 조정은 없다, (B) 방문 한 번에 조정이 없다, (C) 조정은 되나 방문이 한 번이다. adjustment는 ‘조정’이다."
+            "explain": "실측과 설치에는 “visit once to measure the curved opening and again to install it”처럼 두 번의 방문이 필요하다. 이후 페인트가 마르면 “a separate return visit for adjustment”도 필요하다. 조정 전 방문 두 번과 조정 재방문이 모두 포함된 것은 (D) 컴플리트다. (A)는 조정 재방문이 없고 (B)는 방문 한 번에 조정도 없다. (C)는 조정 재방문은 있지만 실측과 설치를 위한 방문이 한 번뿐이다. return visit 재방문."
           },
           {
             "type": "next",
@@ -3408,7 +3408,7 @@
           "escort"
         ],
         "answer": 3,
-        "ko": "임대 사무소는 신청을 받기 전에 예비 입주자들을 보수한 공간으로 안내한다.",
+        "ko": "임대 사무소는 신청을 받기 전에 입주 희망자들에게 개보수한 호실을 직접 둘러보도록 안내한다.",
         "explain": "(D) 신청을 받기 전에 개조된 호실 안으로 예비 세입자들을 데리고 둘러본다는 뜻이다. (A) ‘모집하다’인데 여러 호실을 함께 통과한다는 뜻이 아니다, (B) 역할을 맡게 임명한다는 뜻이다, (C) 보내거나 해고한다는 뜻이다. prospective tenant는 ‘예비 세입자’이다."
       },
       {
@@ -3528,7 +3528,7 @@
         "test": 112,
         "type": "prep-conj",
         "difficulty": 2,
-        "q": "The installer must report to the reception desk ------- beginning work in any of the occupied offices.",
+        "q": "The installer must check in at the reception desk ------- beginning work in any of the occupied offices.",
         "choices": [
           "because",
           "as soon as",
@@ -3536,8 +3536,8 @@
           "despite"
         ],
         "answer": 2,
-        "ko": "설치 기사는 사용 중인 사무실에서 일을 시작하기 전에 안내 데스크에 도착을 알리는 절차를 거쳐야 한다.",
-        "explain": "(C) 사용 중인 사무실에서 작업을 시작하기 전에 안내 데스크에 먼저 신고해야 한다. beginning과 결합하는 시간 전치사가 맞다. (A) 이유를 나타내며 절을 이끈다, (B) 작업하자마자 신고한다는 시점으로 어긋난다, (D) ‘~에도 불구하고’라는 양보를 뜻한다. report to는 ‘~에 신고하다’이다."
+        "ko": "설치 기사는 사용 중인 사무실에서 작업을 시작하기 전에 안내 데스크에서 도착 확인을 해야 한다.",
+        "explain": "(C) before beginning work는 작업을 시작하기 전에 도착을 확인하라는 뜻이다. (A) because 뒤에 이유를 밝히려면 주어와 동사가 있는 절이 필요하다. (B) as soon as를 쓰면 작업 시작이 접수보다 먼저거나 동시에 일어나 접수가 선행한다는 절차를 나타내지 못한다. (D) despite는 작업 시작 시점과 접수의 순서를 정하는 표현이 아니라 양보를 나타낸다. check in 도착 사실을 알리다."
       },
       {
         "id": "m-p5-112-11",
@@ -3627,13 +3627,13 @@
         "q": "The firm must ------- the contract for a further year on the same terms before the maintenance crew can return in January.",
         "choices": [
           "renew",
-          "amend",
+          "terminate",
           "waive",
           "suspend"
         ],
         "answer": 0,
         "ko": "유지보수 작업팀이 1월에 돌아오려면 회사는 같은 조건으로 계약을 1년 더 갱신해야 한다.",
-        "explain": "(A) 같은 조건으로 유지 보수 계약의 기간을 1년 더 이어야 작업반이 1월에 돌아올 수 있다는 뜻이다. (B) 계약 조건을 고치는 행동이다, (C) 조건이나 권리를 적용하지 않는다는 뜻이다, (D) 계약을 일시 중단한다는 뜻이다. on the same terms는 ‘같은 조건으로’이다."
+        "explain": "(A) renew the contract는 기존 계약이 끝난 뒤에도 “for a further year on the same terms”처럼 같은 조건으로 1년 더 계약을 이어 간다는 뜻이다. (B) terminate는 계약을 끝낸다. (C) waive는 권리나 요건을 포기하거나 적용하지 않는다는 말로 계약 전체를 1년 더 유지하는 동작을 가리키지 않는다. (D) suspend는 계약 효력을 일시 중단한다. on the same terms 같은 조건으로."
       },
       {
         "id": "m-p5-112-17",
@@ -3681,7 +3681,7 @@
         ],
         "answer": 2,
         "ko": "감독자는 접착제를 바르기 전에 교체용 판을 각각 재 보라고 권고한다.",
-        "explain": "(C) recommends that 뒤에는 권고를 나타내는 동사원형을 쓴다. 각각의 교체용 판은 치수를 재는 대상이므로 수동태가 맞다. (A) 측정하는 능동 진행형이다, (B) 일반 과거 수동태다, (D) 측정이 끝났음을 나타내는 능동 현재완료다. adhesive는 ‘접착제’이다."
+        "explain": "(C) recommends가 권고의 내용을 담은 that절을 이끌며 동사원형 be를 쓸 수 있다. 교체용 판은 측정의 대상이므로 be에 과거분사 measured를 붙인다. (A) is measuring과 (D) has measured는 판이 능동적으로 측정하는 형태다. (B) was measured는 측정이 과거에 이미 이루어졌음을 나타내므로 접착 전에 할 일을 권고하는 내용과 맞지 않는다. measure 치수를 재다."
       },
       {
         "id": "m-p5-112-20",
@@ -3939,7 +3939,7 @@
             "answer": 3,
             "ko": {
               "choices": [
-                "기꺼이",
+                "쉽게",
                 "준비 상태를",
                 "준비한다",
                 "준비된 상태로"
@@ -4053,7 +4053,7 @@
                 "계속 작동하면"
               ]
             },
-            "explain": "(B) “There is no need to contact us when the door opens normally”는 문이 정상적으로 열리면 연락할 필요가 없다는 말이다. 카드가 더 이상 작동하지 않는 미래 조건은 if절의 현재형으로 나타낸다. (A) 미래완료는 이 조건절에서 필요하지 않다, (C) 현재보다 앞선 과거완료가 아니다, (D) 계속 작동하는 것은 연락할 사유가 아니다. stop working은 ‘작동이 멈추다’이다."
+            "explain": "(B) 카드를 집에 가져간 뒤 쓰다가 작동이 멈추면 연락하라는 뜻이다. 이런 미래 조건을 나타내는 if절에는 현재형 stops working을 쓴다. (A) will have stopped working은 미래의 한 기준 시점까지 일어난 일을 말한다. (C) had stopped working에는 기준이 될 과거 시점이 필요하다. (D) continues working은 카드가 정상 작동한다는 말로, 이 경우 연락할 필요가 없다고 바로 뒤에서 밝힌다. stop working 작동을 멈추다."
           },
           {
             "blank": 4,
@@ -4192,7 +4192,7 @@
           "Subject: Noise near the east classrooms tomorrow"
         ],
         "paragraphs": [
-          "The drilling crew is booked for tomorrow afternoon, but the exam coordinator has asked us to keep the east corridor quiet until two thirty. Please {1} all requests to work there before then. If anyone needs early access, direct them to the west corridor instead.",
+          "The drilling crew is booked for tomorrow afternoon, but the exam coordinator has asked us to keep the east corridor quiet until two thirty. Please {1} all requests for work there scheduled before then. If anyone needs early access, direct them to the west corridor instead.",
           "The locking system will stay on its usual schedule. {2} The east door will remain unlocked so students can leave after each test without walking past the drilling crew.",
           "After the coordinator gives us permission to start, I will call the crew leader. Send the crew up from the loading area {3} I make that call. Ask them to check that their tools are {4} strapped down on both carts before moving up to the corridor."
         ],
@@ -4202,7 +4202,7 @@
           "제목: 내일 동쪽 교실 주변 소음"
         ],
         "paragraphsKo": [
-          "구멍을 뚫는 작업팀은 내일 오후 예약돼 있지만 시험 담당자가 동쪽 복도를 두 시 반까지 조용하게 유지해 달라고 했습니다. 그전 그곳에서 작업하겠다는 모든 요청을 {1} 주세요. 일찍 접근해야 하는 사람이 있으면 서쪽 복도로 안내해 주세요.",
+          "구멍을 뚫는 작업팀은 내일 오후 예약돼 있지만 시험 담당자가 동쪽 복도를 두 시 반까지 조용하게 유지해 달라고 했습니다. 그 시각 전에 그곳에서 작업하도록 해 달라는 요청은 모두 {1} 주세요. 일찍 접근해야 하는 사람이 있으면 서쪽 복도로 안내해 주세요.",
           "잠금 시스템은 평소 일정대로 운영합니다. {2} 학생들이 각 시험 뒤 천공 작업팀을 지나치지 않고 나갈 수 있도록 동쪽 문은 잠그지 않습니다.",
           "시험 담당자가 시작을 허가하면 작업팀장에게 전화하겠습니다. 제가 {3} 작업팀을 하역장에서 위로 보내 주세요. 복도로 올라가기 전에 카트 두 대의 공구를 모두 {4} 묶었는지 확인하라고 하세요."
         ],
@@ -4225,7 +4225,7 @@
                 "재개해"
               ]
             },
-            "explain": "(C) “keep the east corridor quiet until two thirty”는 2시 30분까지 동쪽 복도를 조용하게 유지하라는 뜻이다. 그 전에 해당 장소의 작업 요청을 거절한다. (A) 요청을 제출한다는 뜻이다, (B) 접수한 요청을 보관한다는 뜻이다, (D) 작업을 다시 시작한다는 뜻이다. decline은 ‘거절하다’이다."
+            "explain": "(C) 2시 30분까지 동쪽 복도를 조용히 유지해야 하므로 그 전에 예정된 작업 요청은 decline, 즉 거절한다. (A) submit은 요청을 올리는 행동이다. (B) retain은 접수한 요청을 보관한다는 뜻으로 그 시간대 작업을 승인하지 않는다는 결정이 드러나지 않는다. (D) resume은 멈췄던 일을 재개하는 뜻으로 requests에 어울리지 않는다. decline 거절하다."
           },
           {
             "blank": 2,
@@ -4342,7 +4342,7 @@
               "오전 7시 35분, 니나 매버트: 어제 광센서를 교체했어요. 시설팀이 차량을 통과시켜 시험했나요?",
               "오전 7시 36분, 마일로 놀런: 꼬리표에는 아직 여덟 시에 시험 예정이라고 되어 있어요. 기사들이 하역 차로에서 기다릴 공간이 있어요.",
               "오전 7시 37분, 니나 매버트: 그곳에서 조금 더 기다리게 하죠.",
-              "오전 7시 38분, 니나 매버트: 기사가 꼬리표에 서명하면 차량을 한 대씩 주차장에 들여보내세요.",
+              "오전 7시 38분, 니나 매버트: 시설팀 기술자가 시험 표찰에 서명하면 차량을 한 대씩 주차장에 들여보내세요.",
               "오전 7시 39분, 마일로 놀런: 알겠어요. 첫 기사에게 하역 문을 막지 말라고 할게요."
             ]
           }
@@ -4422,7 +4422,7 @@
             ],
             "body": [
               "두 입구를 확인하는 동안 진열대를 보관해 주셔서 감사합니다. 전시장 앞문은 폭이 충분하지만 바로 뒤 턱에 짐을 실은 카트가 걸립니다. 기사에게 골목으로 와 뒷쪽 경사로를 이용하라고 해 주세요.",
-              "경사로 아래쪽에서 약간 방향을 틉니다. 열 시에 직원이 평소 기사님이 쓰는 것보다 짧은 운반대를 가지고 기다립니다. 진열대를 옮겨 싣는 데 공구는 필요 없습니다. 직원이 이후 준비 구역을 통해 배송품을 안내합니다."
+              "경사로 아래쪽에는 완만하게 휜 구간이 있습니다. 열 시에 직원이 배송 기사가 평소 쓰는 것보다 짧은 운반 카트를 가지고 기다립니다. 진열대를 옮겨 싣는 데 공구는 필요 없습니다. 직원이 준비 구역을 거쳐 진열대를 옮기도록 안내합니다."
             ]
           }
         ],
@@ -4639,7 +4639,7 @@
             "title": "중정 침수를 막은 방법",
             "heading": [],
             "body": [
-              "네이븐 초등학교 중정은 잠깐 비가 와도 물에 잠겼습니다. 학생을 데리러 온 가족이 기다려야 하는 출입 계단 아래의 얕게 파인 곳에 물이 모였습니다. 물을 쓸어 배수구로 보냈지만 배수구는 솟은 포장 띠 반대편에 있었습니다.",
+              "네이븐 초등학교 중정은 잠깐 비가 와도 물에 잠겼습니다. 학생을 데리러 온 가족이 기다려야 하는 출입 계단 아래의 얕게 파인 곳에 물이 모였습니다. 물을 쓸어 배수구 쪽으로 보내려 했지만 배수구는 솟은 포장 띠 반대편에 있었습니다.",
               "시설관리 직원이 띠 가운데 구간만 떼어 내고 작은 금속 물길을 달자고 했습니다. 탈착식 격자판이 나뭇잎이 흐름을 막지 않도록 하며 물은 평평하게 고른 바닥 아래로 흘러갑니다. 주말 동안 중정의 나머지 부분에 지장을 거의 주지 않고 작업했습니다.",
               "그다음 비 오는 아침에 학부모는 출입문이 열릴 때 자리를 옮길 필요 없이 계단 옆에서 기다릴 수 있었습니다. 이제 관리인이 매년 가을 낙엽이 떨어진 뒤 물길을 확인하고 필요하면 청소합니다."
             ]
@@ -4797,7 +4797,7 @@
               "Remove each of the buttons for cleaning",
               "Print copies of the recorded interviews",
               "Move all sound files to a shared computer",
-              "Test the recorder with another microphone"
+              "Test the recorder with a test microphone"
             ],
             "answer": 3,
             "ko": {
@@ -4806,7 +4806,7 @@
                 "청소하려고 버튼을 모두 떼어 낸다",
                 "녹음한 면담 내용의 사본을 인쇄한다",
                 "모든 소리 파일을 공용 컴퓨터에 옮긴다.",
-                "다른 마이크로 녹음기를 시험한다"
+                "시험용 마이크로 녹음기를 시험한다"
               ]
             },
             "explain": "(D) “Staff will check the recorder with our test microphone”는 직원들이 다음 대여 전에 시험용 마이크로 녹음기가 작동하는지 확인한다는 말이다. (A) 버튼은 분리하지 않고 천으로 닦는다, (B) 인터뷰를 인쇄하는 절차가 아니다, (C) 파일은 대여자가 자기 컴퓨터로 옮긴다. test microphone은 ‘시험용 마이크’이다."
@@ -4827,7 +4827,7 @@
               "From: Owen Melsar, Workshop Property Office"
             ],
             "body": [
-              "Your request concerning the loading platform was referred to us on Monday. An inspector found that two boards on the outer edge were damaged and could shift under a wheel. We have placed a temporary barrier three steps back from the edge. The rest of the platform may be used, but please keep loaded carts inside the barrier line.",
+              "Your request concerning the loading platform was referred to us on Monday. An inspector found that two boards on the outer edge were damaged and could shift under a wheel. We have placed a temporary barrier three steps back from the edge. The rest of the platform may be used, but please keep loaded carts on the workshop side of the barrier.",
               "The replacement boards will arrive late Friday. Our crew can fit them on Saturday, when most of the neighboring workshops are closed. We will remove the barrier on Sunday after checking that the new boards cannot move. If you have a scheduled delivery before then, the side ramp remains available.",
               "To arrange a large delivery by that route, phone the property office by Thursday noon. Bring someone from your workshop to hold the inner door, which closes slowly but does not stay open by itself."
             ]
@@ -4841,7 +4841,7 @@
               "발신: 작업실 건물 사무실 오언 멜사"
             ],
             "body": [
-              "하역대에 관한 귀하의 요청이 월요일 저희에게 전달됐습니다. 검사원이 바깥쪽 가장자리의 판재 두 장이 손상돼 바퀴에 눌리면 움직일 수 있음을 발견했습니다. 가장자리에서 세 걸음 물러난 곳에 임시 차단대를 뒀습니다. 하역대 나머지는 사용할 수 있으나 짐을 실은 카트는 차단선 안에 두세요.",
+              "하역대에 관한 귀하의 요청이 월요일 저희에게 전달됐습니다. 검사원이 바깥쪽 가장자리의 판재 두 장이 손상돼 바퀴에 눌리면 움직일 수 있음을 발견했습니다. 가장자리에서 세 걸음 물러난 곳에 임시 차단대를 뒀습니다. 하역대 나머지는 사용할 수 있으나 짐을 실은 카트는 차단대의 작업실 쪽에 두세요.",
               "교체 판재는 금요일 늦게 도착합니다. 대부분의 이웃 작업실이 문을 닫는 토요일에 작업팀이 장착할 수 있습니다. 새 판재가 움직이지 않는지 확인하고 일요일에 차단대를 치우겠습니다. 그 전에 예정된 배송이 있으면 옆 경사로를 계속 이용할 수 있습니다.",
               "그 길로 큰 배송품을 들이려면 목요일 정오까지 건물 사무실에 전화하세요. 안쪽 문을 잡아 줄 작업실 직원을 데려오세요. 문이 천천히 닫히지만 스스로 열린 채 있지는 않습니다."
             ]
@@ -4928,9 +4928,9 @@
             "title": "Bringing folding screens back to the hire office",
             "heading": [],
             "body": [
-              "Return the fabric screens on a dry day if possible. Fold each screen inward to protect the cloth and fit the straps over its ends. The two straps have the same width, but one is longer. [1] The shorter strap belongs at the top, where the sections close together more tightly. Fasten each strap before carrying the screen so the panels do not swing.",
+              "Return the fabric screens on a dry day if possible. If the fabric is dry, fold the screen inward to protect the cloth and fit the straps over its ends. The two straps have the same width, but one is longer. [1] The shorter strap belongs at the top, where the sections close together more tightly. Before carrying a folded screen, fasten both straps so the panels do not swing.",
               "Bring the screens through the hire office's rear doors. The entrance at the front has a sharp turn immediately after the steps, so it cannot be used by people returning long items. [2] Let the attendant check each hinge before you put the screens into the return racks.",
-              "If fabric is damp, tell the attendant before folding the screen. [3] We will use one of the open frames next to the office to let the cloth dry. There is no extra fee for using a frame, although it may take longer to complete the return.",
+              "If fabric is damp, tell the attendant at the rear entrance before folding the screen. [3] We will use one of the open frames next to the office to let the cloth dry. There is no extra fee for using a frame, although it may take longer to complete the return.",
               "Bring the signed return slip to the front desk after the attendant inspects the screen. [4] Keep the second copy. You can use it to challenge a charge that appears on your account later."
             ]
           }
@@ -4940,9 +4940,9 @@
             "title": "접이식 가림막 대여 사무실 반납",
             "heading": [],
             "body": [
-              "가급적 날이 건조할 때 천 가림막을 반환하세요. 천을 보호하도록 가림막을 안으로 접고 끝에 끈을 씌우세요. 끈 두 개의 폭은 같지만 한쪽이 더 깁니다. [1] 짧은 끈은 칸이 더 바짝 닫히는 위쪽에 씁니다. 가림막을 옮기기 전에 패널이 흔들리지 않도록 끈을 각각 채우세요.",
+              "가급적 날이 건조할 때 천 가림막을 반환하세요. 천이 말라 있으면 가림막을 안쪽으로 접어 천을 보호하고 양끝에 끈을 채우세요. 끈 두 개의 폭은 같지만 한쪽이 더 깁니다. [1] 짧은 끈은 칸이 더 바짝 닫히는 위쪽에 씁니다. 접은 가림막을 옮기기 전에 패널이 흔들리지 않도록 끈 두 개를 모두 채우세요.",
               "대여 사무실의 뒷문으로 가림막을 들여오세요. 앞쪽 입구는 계단 바로 뒤에서 급히 꺾여 긴 물품을 반납하는 사람이 사용할 수 없습니다. [2] 반납 선반에 가림막을 놓기 전에 담당자에게 경첩을 각각 확인하게 하세요.",
-              "천이 축축하면 가림막을 접기 전에 담당자에게 말하세요. [3] 사무실 옆에 열린 틀 중 하나를 사용해 천을 말립니다. 틀 사용료는 추가로 없지만 반납 완료까지 시간이 더 걸릴 수 있습니다.",
+              "천이 축축하면 가림막을 접기 전에 뒷문 담당자에게 알리세요. [3] 사무실 옆에 열린 틀 중 하나를 사용해 천을 말립니다. 틀 사용료는 추가로 없지만 반납 완료까지 시간이 더 걸릴 수 있습니다.",
               "담당자가 가림막을 확인한 뒤 서명된 반납표를 안내 데스크에 가져가세요. [4] 두 번째 사본은 보관하세요. 나중에 계정에 나타난 청구에 이의를 제기할 때 쓸 수 있습니다."
             ]
           }
@@ -5009,7 +5009,7 @@
                 "청구 금액에 이의가 있을 때 쓸 수 있다."
               ]
             },
-            "explain": "(D) “challenge a charge that appears on your account later”는 나중에 계정에 붙은 요금에 이의를 제기할 때 반납 전표 사본을 쓸 수 있다는 뜻이다. (A) 건조 틀 사용에는 요금이 없다, (B) 뒷문 표지판에 전표를 붙이지 않는다, (C) 끈의 길이는 반납 전에 확인한다. challenge a charge는 ‘요금에 이의를 제기하다’이다."
+            "explain": "(D) “challenge a charge that appears on your account later”는 나중에 청구된 요금에 이의를 제기할 때 사본을 쓸 수 있다는 뜻이다. (A)의 건조 틀은 점검을 마치고 반납표를 가져가기 전에 사용한다. (B)의 뒷문은 가림막을 옮기는 출입구다. (C)의 끈 길이는 반납표를 받기 전에 가림막을 접을 때 확인한다. challenge a charge 요금에 이의를 제기하다."
           },
           {
             "type": "insertion",
@@ -5094,7 +5094,7 @@
               "오전 8시 21분, 노라 밀든: 시연용 난간이 교육장에 왔는데 한쪽 끝에 날카로운 돌기가 있어요. 시연 전 사람들이 건드리지 않게 완충재를 깐 선반에 뒀어요.",
               "오전 8시 22분, 오언 네텔: 첫 일정 뒤 줄 세트를 가져올게요. 10시 20분쯤 하역 문에서 저를 만날 분이 있나요?",
               "오전 8시 23분, 미나 노벨: 11시까지 교육장에 있으니 열어 드릴 수 있어요. 세트 중 어떤 공구를 쓰실 건가요?",
-              "오전 8시 24분, 오언 네텔: 가는 줄이요. 거친 줄로는 가장자리를 너무 많이 깎겠어요. 해당 부분이 연결 부품에 정확히 맞아야 해요.",
+              "오전 8시 24분, 오언 네텔: 눈이 고운 줄이요. 거친 줄로는 가장자리를 너무 많이 깎겠어요. 해당 부분이 연결 부품에 정확히 맞아야 해요.",
               "오전 8시 25분, 노라 밀든: 다른 방법도 열어 두죠.",
               "오전 8시 26분, 노라 밀든: 때맞춰 난간을 안전하게 만들 수 없으면 연결 부품만 보여 주고 치수가 들어간 도면을 나눠줄 수 있어요.",
               "오전 8시 27분, 미나 노벨: 지금 도면을 서른 장 출력할게요. 등록한 분은 스물네 명인데 보통 첫 교육에 왔던 분 중 몇 명이 추가로 와요. 강의 도중 사본을 받느라 강사를 방해하지 않도록 여분은 입구 옆에 둘게요.",
@@ -5135,7 +5135,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "네텔 씨는 왜 가는 줄을 사용할 것인가?",
+              "q": "네텔 씨는 왜 눈이 고운 줄을 사용할 것인가?",
               "choices": [
                 "공구 세트의 나머지를 찾을 수 없다.",
                 "재료를 지나치게 많이 깎지 않으려 한다.",
@@ -5143,7 +5143,7 @@
                 "전체 표면을 광택 내려 한다."
               ]
             },
-            "explain": "(B) “The coarse one would take too much off the edge”는 거친 줄로 다듬으면 가장자리 재료가 너무 많이 깎인다는 뜻이다. 가는 줄로 연결 부품에 맞춘다. (A) 공구 세트를 못 찾은 게 아니다, (C) 난간을 둘로 자르지 않는다, (D) 전체를 연마하지 않고 돌기만 제거한다. fine file은 ‘가는 줄’이다."
+            "explain": "“The coarse one would take too much off the edge”는 거친 줄을 쓰면 가장자리를 너무 많이 깎는다는 말이므로 (B)가 맞다. (A)의 공구 세트는 네텔 씨가 가져올 예정이다. (C)는 난간을 두 동강 내는 작업이고 (D)는 전체 표면을 광택 내는 작업이다. 네텔 씨가 다듬으려는 곳은 끝의 돌기다. fine file 눈이 고운 줄."
           },
           {
             "type": "intention",
@@ -5316,7 +5316,7 @@
             "type": "form",
             "title": "Navell Yard booking sheet for timber inspections",
             "heading": [
-              "Surfaces and report options for weekday appointments"
+              "Moisture tests and report options for weekday appointments"
             ],
             "body": [
               "Site teams can book an inspection for one batch of timber at a time. Choose an appointment code based on the moisture test required on the order and the requested report. A standard report records the average reading. An itemized report lists individual readings and can be used to separate a batch into groups.",
@@ -5368,7 +5368,7 @@
           {
             "title": "너벨 야드 목재 검사 예약표",
             "heading": [
-              "평일 예약 대상 표면 및 보고서 옵션"
+              "평일 예약용 수분 검사 방식 및 보고서 유형"
             ],
             "body": [
               "현장팀은 한 번에 목재 한 묶음의 검사를 예약할 수 있습니다. 주문서에 필요한 수분 검사와 요청한 보고서에 따라 예약 코드를 고르세요. 기본 보고서는 평균 측정값을 기록합니다. 항목별 보고서는 개별 측정값이 나와 묶음을 여러 그룹으로 나누는 데 쓸 수 있습니다.",
@@ -5880,7 +5880,7 @@
                 "방의 문을 닫기 어려웠다."
               ]
             },
-            "explain": "(D) “was replaced after staff had trouble closing the door”는 창고 문이 잘 닫히지 않아 이전 자물쇠를 교체했다는 말이다. (A) 수도 계량기는 일과 시간 중에 확인한다, (B) 저녁 감독관은 새 열쇠를 받는다, (C) 계정 카드의 번호가 지워져서 바꾼 것이 아니다. lock은 ‘자물쇠’이다."
+            "explain": "(D) “was replaced after staff had trouble closing the door”는 설비실 문이 잘 닫히지 않아 이전 자물쇠를 교체했다는 말이다. (A) 수도 계량기는 일과 시간 중에 확인한다, (B) 저녁 감독관은 새 열쇠를 받는다, (C) 계정 카드의 번호가 지워져서 바꾼 것이 아니다. lock은 ‘자물쇠’이다."
           },
           {
             "type": "detail",
@@ -5982,7 +5982,7 @@
             "heading": [],
             "body": [
               "We accept booklet orders on weekdays. Select the job code from the number of pages in your file and the requested finish. Covers printed on the same paper as the inside pages count toward the total. We count a separately printed card cover as a finishing option, not as an additional page.",
-              "We will set a booklet out for collection at the earliest time in the table if the final file reaches us before noon. Files received after noon are scheduled one business day later. The desk will send an e-mail when the job is ready. Bring the message or your order number when you collect the booklets. Walk past the paper display and wait at the end of the counter so customers placing new orders can use the main register."
+              "We will set a booklet out for collection at the earliest time in the table if the final file reaches us by noon. Files received after noon are scheduled one business day later. The desk will send an e-mail when the job is ready. Bring the message or your order number when you collect the booklets. Walk past the paper display and wait at the end of the counter so customers placing new orders can use the main register."
             ],
             "table": [
               [
@@ -6037,7 +6037,7 @@
               "Sent: Wednesday, 12:10 P.M."
             ],
             "body": [
-              "The note is now in the box at the bottom of the last page. I exported the final file at noon and have just sent it to the print desk. It still has the same eleven pages, because I shortened the blank lines above the new note. I asked the printer to contact you directly about collection.",
+              "The note is now in the box at the bottom of the last page. I exported the final file at noon. The print desk's automatic confirmation shows that it received the file at 12:10 P.M. It still has the same eleven pages, because I shortened the blank lines above the new note. I asked the printer to contact you directly about collection.",
               "The version in the shared folder is the one you should use if the printer needs the file again. I have moved yesterday's drafts out of that folder to avoid any confusion. I'll show you where I put them when I get back from the workshop."
             ]
           }
@@ -6048,7 +6048,7 @@
             "heading": [],
             "body": [
               "평일에 소책자 주문을 받습니다. 파일의 쪽수와 요청한 마감 방식에 따라 작업 코드를 고르세요. 본문과 같은 용지에 인쇄하는 표지는 총 쪽수에 포함합니다. 따로 인쇄한 판지 표지는 마감 옵션으로 보고 추가 쪽수로 세지 않습니다.",
-              "정오 전에 최종 파일이 도착하면 표에 나온 가장 빠른 시각에 소책자를 수령할 수 있도록 준비합니다. 정오 이후 받은 파일은 영업일 하루 늦게 처리합니다. 준비되면 데스크가 이메일을 보냅니다. 소책자를 수령할 때 메시지나 주문 번호를 가져오세요. 종이 전시대를 지나 창구 끝에서 기다려 새로 주문하는 고객이 주 계산대를 이용할 수 있도록 하세요."
+              "정오까지 최종 파일이 도착하면 표에 나온 가장 빠른 시각에 소책자를 수령할 수 있도록 준비합니다. 정오 이후 받은 파일은 영업일 하루 늦게 처리합니다. 준비되면 데스크가 이메일을 보냅니다. 소책자를 수령할 때 메시지나 주문 번호를 가져오세요. 종이 전시대를 지나 창구 끝에서 기다려 새로 주문하는 고객이 주 계산대를 이용할 수 있도록 하세요."
             ],
             "table": [
               [
@@ -6101,7 +6101,7 @@
               "발송: 수요일 오후 12시 10분"
             ],
             "body": [
-              "메모를 마지막 쪽 아래쪽 상자에 넣었습니다. 정오에 최종 파일을 내보냈고 방금 인쇄 창구로 보냈습니다. 메모 위 빈 줄을 줄였으므로 열한 쪽 그대로입니다. 수령은 인쇄 담당자가 직접 연락해 달라고 했습니다.",
+              "메모를 마지막 쪽 아래쪽 상자에 넣었습니다. 정오에 최종 파일을 내보냈습니다. 인쇄 창구의 자동 확인 메시지에 오후 12시 10분에 접수됐다고 나옵니다. 메모 위 빈 줄을 줄였으므로 열한 쪽 그대로입니다. 수령은 인쇄 담당자가 직접 연락해 달라고 했습니다.",
               "인쇄 담당자에게 파일이 다시 필요하면 공용 폴더에 있는 버전을 쓰세요. 혼동을 피하려고 어제 초안은 폴더 밖으로 옮겼습니다. 작업실에서 돌아오면 어디에 뒀는지 보여 드리겠습니다."
             ]
           }
@@ -6169,7 +6169,7 @@
                 "월요일 오전 9시"
               ]
             },
-            "explain": "(A) “Files received after noon are scheduled one business day later” 및 “just sent it to the print desk”에서 수요일 12시 10분에 발송했으므로 카드지 표지의 목요일 오후 2시 수령에서 하루를 늦춘다. (B) 정오 전 접수의 경우다, (C) 오후 2시보다 이르다, (D) 월요일까지 기다릴 필요가 없다. earliest pickup은 ‘가장 이른 수령 시각’이다.",
+            "explain": "접수 확인 메시지의 “received the file at 12:10 P.M.”에 따르면 수요일 정오가 지나 접수됐다. B2의 기본 수령 시각은 다음 평일인 목요일 오후 2시이고, “scheduled one business day later”에 따라 하루 늦은 (A) 금요일 오후 2시가 된다. (B)는 정오까지 접수했을 때의 시각이다. (C)의 금요일 오전 9시는 B2의 오후 수령 시각보다 빠르다. (D)의 월요일 오전은 금요일 이후로 늦춘 경우다. earliest pickup 가장 이른 수령 시각.",
             "crossRef": true
           },
           {
@@ -6253,7 +6253,7 @@
             ],
             "body": [
               "We confirmed the two outstanding floor tool reservations on Monday. The supplier's front office has put the tile cutter under one reference and the pad lifter under another. Both are ready for Tuesday, and we would appreciate it if you could take them when you collect the survey team's instruments.",
-              "Leave the floor tools on the workshop's low trolley after you unload. The tile setter is expected at half past one and will inspect both items there. Please tape each booking reference to its case so he can record which parts belong to which order. The references should be visible from above without lifting up the cases. After the inspection, he will make a copy for the site supervisor to keep with the day's work notes."
+              "Leave the floor tools on the workshop's low trolley after you unload. The tile setter is expected at half past one and will inspect both items there. Please tape each booking reference to its case so he can record which parts belong to which order. The references should be visible from above without lifting up the cases. After the inspection, he will make a copy of the inspection record for the site supervisor to keep with the day's work notes."
             ]
           }
         ],
@@ -6286,7 +6286,7 @@
             ],
             "body": [
               "월요일에 남은 바닥 공구 예약 두 건을 확정했습니다. 공급업체 안내 사무실에서 타일 절단기는 번호 하나, 패드 리프터는 다른 번호에 넣었습니다. 둘 다 화요일 수령이 가능하며 측량팀 기기를 받을 때 함께 받으면 감사하겠습니다.",
-              "하역 뒤 바닥 작업용 공구를 작업실의 낮은 운반대에 놓아 주세요. 타일 시공자가 한 시 반에 와서 그곳에서 두 품목을 확인할 예정입니다. 어떤 부품이 어느 주문인지 기록할 수 있도록 각 예약 번호를 해당 케이스에 테이프로 붙여 주세요. 케이스를 들지 않고 위에서 번호를 볼 수 있어야 합니다. 점검 뒤 타일 시공자가 현장 감독자 사본을 만들어 당일 작업 기록과 같이 보관하게 합니다."
+              "하역 뒤 바닥 작업용 공구를 작업실의 낮은 운반대에 놓아 주세요. 타일 시공자가 한 시 반에 와서 그곳에서 두 품목을 확인할 예정입니다. 어떤 부품이 어느 주문인지 기록할 수 있도록 각 예약 번호를 해당 케이스에 테이프로 붙여 주세요. 케이스를 들지 않고 위에서 번호를 볼 수 있어야 합니다. 점검 뒤 타일 시공자가 점검 기록의 사본을 만들어 현장 감독자가 당일 작업 기록과 함께 보관할 수 있도록 전달합니다."
             ]
           }
         ],
