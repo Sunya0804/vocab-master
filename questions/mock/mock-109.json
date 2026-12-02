@@ -662,7 +662,7 @@
         "choices": [
           "The bolt on the gate has been replaced.",
           "No, we're waiting for longer fasteners.",
-          "Yes, the workbench came with a vise."
+          "The workbench came with a vise."
         ],
         "answer": 1,
         "ko": {
@@ -670,7 +670,7 @@
           "choices": [
             "출입문의 빗장은 교체했어요.",
             "네, 더 긴 고정 부품을 기다려요.",
-            "네, 작업대에 바이스도 딸려 왔어요."
+            "작업대에는 바이스가 딸려 왔어요."
           ]
         },
         "explain": "(B) “No, we're waiting for longer fasteners”는 더 긴 고정 부품을 기다리고 있어 새 벤치를 아직 바닥에 고정하지 않았다는 뜻이다. (A) 벤치가 아닌 대문의 볼트를 말한다, (C) 바이스가 딸린 작업대를 말한다. fastener는 ‘고정 부품’이다.",
@@ -849,7 +849,7 @@
           },
           {
             "s": "M",
-            "t": "It's in the top drawer, but the cover over the batteries came off yesterday. Hold the batteries in with your thumb while you use it."
+            "t": "It's in the top drawer, but the cover over the batteries came off yesterday, and I can't find it. Hold the batteries in with your thumb while you use it."
           },
           {
             "s": "W",
@@ -870,7 +870,7 @@
         ],
         "scriptKo": [
           "전시 화면 리모컨이 있나요? 방문객이 떠나기 전에 평면도를 확대한 모습을 보여 줘야 해요.",
-          "맨 위 서랍에 있는데 어제 배터리 덮개가 떨어졌어요. 사용할 때 엄지손가락으로 배터리를 눌러 두세요.",
+          "맨 위 서랍에 있는데 어제 배터리 덮개가 떨어졌는데 어디 있는지 못 찾겠어요. 사용할 때 엄지손가락으로 배터리를 눌러 두세요.",
           "작은 회의실 것을 대신 빌릴 수 있나요? 보여 주는 도중 화면이 멈추면 곤란해요.",
           "그 방 화면은 다른 모델이에요. 확대하려면 화면 아래 조작부를 쓰세요. 방문객이 화면 가까이에서 같이 보시면 돼요.",
           "지금 안내 데스크에서 그분을 데리고 올게요.",
@@ -918,7 +918,7 @@
                 "다른 모델용 배터리가 들어 있다."
               ]
             },
-            "explain": "(A) “the cover over the batteries came off yesterday”는 어제 배터리를 덮는 부품이 떨어졌다는 뜻이다. (B) 리모컨은 위쪽 서랍에 있다, (C) 확대 버튼이 고장 난 것이 아니다, (D) 다른 기종인 것은 회의실 화면이다. come off는 ‘떨어지다’이다."
+            "explain": "(A) “the cover over the batteries came off yesterday, and I can't find it”에서 배터리 덮개가 떨어졌으며 찾지 못했다고 말한다. (B) 리모컨은 위쪽 서랍에 있다, (C) 확대 버튼이 고장 난 것이 아니다, (D) 다른 기종인 것은 회의실 화면이다. come off는 ‘떨어지다’이다."
           },
           {
             "type": "suggest",
@@ -975,7 +975,7 @@
           }
         ],
         "scriptKo": [
-          "공급업체에서 가림막 원단을 판 형태가 아니라 두루마리 두 개로 두고 갔군요. 여기서 치수에 맞게 자를 수 있나요?",
+          "공급업체에서 가림막 원단을 재단한 낱장 대신 두루마리 두 개로 두고 갔군요. 여기서 치수에 맞게 자를 수 있나요?",
           "네, 큰 작업대를 쓰면 됩니다. 작은 작업대는 폭 전체를 펼치기에는 짧아요.",
           "전기 기술자가 아직 그 작업대에 공구를 두고 있어요. 오늘 오후에 그 사람이 끝나면 큰 작업대로 원단을 옮길 수 있어요.",
           "좋아요. 원단의 드러난 끝에 바닥 먼지가 묻지 않도록 그때까지 상자에 두세요.",
@@ -997,13 +997,13 @@
             "ko": {
               "q": "공급업체는 원단을 어떤 형태로 배송했는가?",
               "choices": [
-                "납작한 판 형태로 잘라서",
+                "평평한 형태로 재단해서",
                 "두루마리로 감아서",
                 "공구 둘레에 접어서",
                 "창틀에 장착해서"
               ]
             },
-            "explain": "(B) “two rolls of screen fabric rather than sheets”는 공급업체가 평평한 판 두 장 대신 가림막 원단 두 롤을 보냈다는 뜻이다. (A) 아직 재단하지 않은 롤이다, (C) 공구는 작업대에 놓여 있다, (D) 창틀에 장착된 상태가 아니다. roll은 ‘돌돌 만 것’이다."
+            "explain": "(B) “two rolls of screen fabric rather than sheets”는 공급업체가 평평한 재단 원단 대신 가림막 원단 두 롤을 보냈다는 뜻이다. (A) 아직 재단하지 않은 롤이다, (C) 공구는 작업대에 놓여 있다, (D) 창틀에 장착된 상태가 아니다. roll은 ‘돌돌 만 것’이다."
           },
           {
             "type": "reason",
@@ -1273,7 +1273,7 @@
           },
           {
             "s": "M",
-            "t": "I switched the recording device off when I attached the seal. I thought you only wanted to compare the temperature while the door was open."
+            "t": "I switched the recording device off as soon as I closed the door. I thought you only wanted to compare the temperature while the door was open."
           },
           {
             "s": "W",
@@ -1294,7 +1294,7 @@
         ],
         "scriptKo": [
           "새 문 밀폐재를 붙인 뒤 시험용 냉동고를 얼마나 오래 돌렸나요? 온도 보고서는 문을 닫은 시점에서 끝나요.",
-          "밀폐재를 달 때 기록기를 껐어요. 문이 열린 동안의 온도만 비교하려는 줄 알았어요.",
+          "문을 닫자마자 기록기를 껐어요. 문이 열린 동안의 온도만 비교하려는 줄 알았어요.",
           "문을 닫은 후 한 시간 동안 목표 온도를 유지하는지도 봐야 해요. 그 데이터가 없으면 공급업체가 수리의 효과를 알 수 없어요.",
           "내일 시식 전에 시험할 수 있어요. 아직 내용물을 넣지 않아 안을 비울 필요는 없어요.",
           "기록기는 팬에서 떨어진 곳으로 옮겨 주세요. 지난번에는 케이블이 밀폐재에 닿았어요.",
@@ -1505,7 +1505,7 @@
           }
         ],
         "scriptKo": [
-          "고객이 포장재 견본에 물을 묻힌 뒤의 사진을 요청했어요. 싱크대에서 찍으면 사진마다 색이 매우 어둡게 보여요.",
+          "고객이 바닥 포장재 견본에 물을 묻힌 뒤의 사진을 요청했어요. 싱크대에서 찍으면 사진마다 색이 매우 어둡게 보여요.",
           "견본을 들고 있는 곳에 캐비닛 아래 조명이 그림자를 만들기 때문이에요. 창 옆 흰 판에 놓아 보세요.",
           "고객이 마른 견본도 찍어야 한다고 강조했어요. 둘을 한꺼번에 판에 놓을까요?",
           "두 견본에 똑같은 빛이 닿게 하세요. 나란히 놓으면 젖었을 때 색이 얼마나 변하는지 고객이 판단할 수 있어요.",
@@ -1530,7 +1530,7 @@
                 "캐비닛 설치 계획도",
                 "조명 기구 견본",
                 "주방 싱크대 수리 견적",
-                "포장 자재의 사진"
+                "바닥 포장재 견본 사진"
               ]
             },
             "explain": "(D) “a photograph of the paving sample after it was wetted”는 물로 적신 포장재 견본의 사진이라는 뜻이다. (A) 수납장 아래 조명은 그림자의 원인이다, (B) 조명 기구를 보낼 일이 아니다, (C) 싱크대는 앞서 촬영했던 곳이다. paving은 ‘바닥 포장재’이다."
@@ -1546,7 +1546,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "남자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "남자가 “두 견본에 똑같은 빛이 닿게 하세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "어느 조명을 교체해야 할지 확인한다.",
                 "각 견본을 같은 속도로 말린다.",
@@ -1560,7 +1560,7 @@
             "type": "suggest",
             "q": "How does the man suggest distinguishing the samples?",
             "choices": [
-              "Use a separate frame for each photo.",
+              "Take a separate photo of each sample.",
               "Put the wet sample near the lamp.",
               "Turn the darker sample over on the board.",
               "Put a marker by the one without water."
@@ -1569,7 +1569,7 @@
             "ko": {
               "q": "남자는 어떻게 견본을 구분하라고 하는가?",
               "choices": [
-                "각 사진에 별도 액자를 쓴다.",
+                "견본마다 사진을 따로 찍는다.",
                 "젖은 견본을 조명 가까이 둔다.",
                 "더 어두운 견본을 판 위에서 뒤집는다.",
                 "물을 묻히지 않은 견본 옆에 표시를 둔다."
@@ -1763,7 +1763,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "남자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "남자가 “사진은 잠시 보류하죠”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "더 큰 창고에서 사진을 다시 찍어야 한다.",
                 "상품 설명에서 줄자에 관한 언급을 빼야 한다.",
@@ -2034,7 +2034,7 @@
                 "마라"
               ]
             },
-            "explain": "(D) “costs twelve dollars on top of the base rate” 및 “choose the lowest total”에서 화면이 없으면 12달러를 더해 비교한다. 화면을 포함해 50달러인 회의실이 가장 저렴하다. (A) 합계 67달러다, (B) 합계 57달러다, (C) 화면 포함 62달러다. base rate는 ‘기본 요금’이다."
+            "explain": "(D) “costs twelve dollars on top of the base rate” 및 “choose the lowest total”에서 화면이 없으면 12달러를 더해 비교한다. 화면이 기본 요금에 포함된 마라가 50달러로 가장 저렴하다. (A) 합계 67달러다, (B) 합계 57달러다, (C) 화면 포함 62달러다. base rate는 ‘기본 요금’이다."
           }
         ]
       },
@@ -2154,7 +2154,7 @@
                 "M-5"
               ]
             },
-            "explain": "(C) “One size above that will just fit” 및 “a replacement for the worn shaft too”에서 가장 작은 40밀리미터보다 한 단계 큰 45밀리미터 바퀴에 새 축이 포함된 팩을 찾는다. (A) 45밀리미터지만 축이 없다, (B) 50밀리미터는 너무 크다, (D) 축은 있지만 기존과 같은 최소 지름이다. shaft는 ‘회전축’이다."
+            "explain": "(C) “One size above that will just fit” 및 “a replacement for the worn shaft too”에서 가장 작은 40밀리미터보다 한 단계 큰 45밀리미터 바퀴에 새 축이 포함된 O-2를 고른다. (A) 45밀리미터지만 축이 없다, (B) 50밀리미터는 너무 크다, (D) 축은 있지만 기존과 같은 최소 지름이다. shaft는 ‘회전축’이다."
           },
           {
             "type": "suggest",
@@ -2269,7 +2269,7 @@
                 "N4"
               ]
             },
-            "explain": "(D) “ten minutes from the moment the alert goes out”는 경보 전송에서 담당 창구의 수신 확인까지 10분이라는 기준이다. 9시 15분부터 9시 23분까지 8분이 걸린 회차가 맞다. (A) 11분이다, (B) 12분이다, (C) 15분이다. acknowledge는 ‘수신을 확인하다’이다."
+            "explain": "(D) “ten minutes from the moment the alert goes out”는 경보 전송에서 담당 창구의 수신 확인까지 10분이라는 기준이다. 9시 15분부터 9시 23분까지 8분이 걸린 N4가 맞다. (A) 11분이다, (B) 12분이다, (C) 15분이다. acknowledge는 ‘수신을 확인하다’이다."
           },
           {
             "type": "next",
@@ -2667,7 +2667,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “그 공간은 역할이 따로 있습니다”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "건물의 기둥을 스캐너 옆에 그대로 둬야 한다.",
                 "직원들은 건물 방문 순서를 다르게 적어야 한다.",
@@ -2750,7 +2750,7 @@
         ],
         "scriptKo": [
           "목재 창고 여러 곳이 오래된 상업 지구의 좁은 거리에 공동 배송 차량 한 대를 쓰기 시작했습니다.",
-          "고객은 여전히 각 창고에 직접 주문합니다. 각 창고는 규모가 작은 납품물을 상업 지구 밖의 집하장으로 보내고, 집하장에서는 공급업체가 아닌 배송 거리별로 분류합니다.",
+          "고객은 여전히 각 창고에 직접 주문합니다. 각 창고는 규모가 작은 납품물을 상업 지구 밖의 집하장으로 보내고, 집하장에서는 공급업체별이 아니라 배달할 도로별로 분류합니다.",
           "공동 차량은 일반 트럭이 방향을 틀지 못하던 거리 여러 곳에서 돌아 나갈 수 있습니다. 첫날 기사는 상업 지구에 네 번 대신 한 번만 들어갔습니다.",
           "큰 들보는 공동 차량에 싣기에는 너무 길어 기존 운송업체가 계속 배송합니다.",
           "교통 소식 뒤에 집하장 관리자와 이야기하겠습니다."
@@ -2792,7 +2792,7 @@
               "q": "집하장에서 소형 배송품을 어떻게 분류하는가?",
               "choices": [
                 "가장 큰 들보들의 길이별로",
-                "배송받을 거리별로",
+                "배달할 도로별로",
                 "포장에 표시한 가격별로",
                 "판매한 공급업체별로"
               ]
@@ -2991,7 +2991,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “반대쪽에서부터 이야기를 시작하세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "고객에게 날짜를 약속하기 전에 내부 준비 상황부터 확인한다.",
                 "포장마다 다른 매장에서 발송한다.",
@@ -3113,7 +3113,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "화자가 인용한 말을 한 의도는 무엇인가?",
+              "q": "화자가 “일단 여분을 좀 남겨 두세요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "직원은 자르지 않은 사본을 책상으로 가져가면 된다.",
                 "인쇄 창구가 도면을 실물 크기로 전시해야 한다.",
@@ -3210,7 +3210,7 @@
                 "O51"
               ]
             },
-            "explain": "(C) “Four teams will share the box” 및 “Each team needs two brackets”에서 네 팀에 두 개씩 필요하므로 총 여덟 개가 들어 있는 한 상자를 고른다. (A) 3세트에 3개씩으로 9개다, (B) 5세트에 2개씩으로 10개다, (D) 2세트에 3개씩으로 6개다. bracket은 ‘고정용 받침쇠’이다."
+            "explain": "(C) “Four teams will share the box” 및 “Each team needs two brackets”에서 네 팀에 두 개씩 필요하므로 네 세트에 두 개씩 들어 총 여덟 개인 N20이 맞다. (A) 3세트에 3개씩으로 9개다, (B) 5세트에 2개씩으로 10개다, (D) 2세트에 3개씩으로 6개다. bracket은 ‘고정용 받침쇠’이다."
           },
           {
             "type": "reason",
@@ -3383,7 +3383,7 @@
                 "M83"
               ]
             },
-            "explain": "(C) “a pail made of the lighter material” 및 “don't send a batch in which it has already been mixed”는 가벼운 플라스틱 통에 착색제가 따로 있는 묶음을 고르라는 말이다. (A) 무거운 금속 통이고 이미 혼합됐다, (B) 착색제는 별도지만 금속 통이다, (D) 가벼운 통이지만 이미 혼합됐다. batch는 ‘한 묶음’이다."
+            "explain": "(C) “a pail made of the lighter material” 및 “don't send a batch in which it has already been mixed”는 플라스틱 통에 착색제를 따로 담은 N41을 고르라는 말이다. (A) 무거운 금속 통이고 이미 혼합됐다, (B) 착색제는 별도지만 금속 통이다, (D) 가벼운 통이지만 이미 혼합됐다. batch는 ‘한 묶음’이다."
           }
         ]
       }
@@ -3397,13 +3397,13 @@
         "q": "An unexpected ------- at the outlet delayed the installation of the display projector.",
         "choices": [
           "failing it",
-          "fail",
+          "fails",
           "failure",
           "failed"
         ],
         "answer": 2,
         "ko": "콘센트의 예기치 않은 고장으로 전시용 프로젝터 설치가 늦어졌다.",
-        "explain": "(C) An unexpected 뒤에는 문장의 주어를 완성하는 단수 명사가 필요하다. 콘센트의 고장 때문에 설치가 늦었다는 뜻이다. (A) 대명사 it을 목적어로 둔 형태다, (B) 여기서는 격식 있는 고장 명사로 적합하지 않다, (D) 과거형이나 과거분사는 주어 자리를 채우지 못한다. outlet은 ‘전기 콘센트’이다."
+        "explain": "(C) An unexpected 뒤에는 문장의 주어를 완성하는 단수 명사가 필요하다. 콘센트의 고장 때문에 설치가 늦었다는 뜻이다. (A) 대명사 it을 목적어로 둔 형태다, (B) fails는 단수 현재 동사이거나 복수 명사여서 An 뒤 명사 자리에 맞지 않는다, (D) 과거형이나 과거분사는 주어 자리를 채우지 못한다. outlet은 ‘전기 콘센트’이다."
       },
       {
         "id": "m-p5-109-02",
@@ -4615,7 +4615,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "오후 3시 44분에 머스턴 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오후 3시 44분에 머스턴 씨가 “카운터는 지금 보이는 그대로 둬요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "직원은 빠진 부품의 가격을 고객에게 알려야 한다.",
                 "직원은 설치 기사에게 현금 서랍을 빼 달라고 해야 한다.",
@@ -4831,7 +4831,7 @@
                 "가장자리 일부가 들어갔다."
               ]
             },
-            "explain": "(D) “N-7” 및 “Above main door” 및 “Edge dented”는 정문 위의 견본에서 가장자리가 움푹 들어갔다는 표기다. (A) 식별표를 잃어버린 것은 아니다, (B) 문 근처라 하더라도 뒤쪽 게이트 쪽은 다른 견본이다, (C) 색이 목표와 다른 것은 비상계단 쪽 판이다. dent는 ‘움푹 들어간 곳’이다."
+            "explain": "(D) “N-7” 및 “Above main door” 및 “Edge dented”는 정문 위의 견본에서 가장자리가 움푹 들어갔다는 표기다. (A) 식별표를 잃어버린 것은 아니다, (B) 문 근처라 하더라도 뒤쪽 게이트 쪽은 다른 견본이다, (C) 색이 목표와 다른 것은 관리용 계단 쪽 판이다. dent는 ‘움푹 들어간 곳’이다."
           },
           {
             "type": "detail",
@@ -5078,7 +5078,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 7시 45분에 노비컨 씨가 인용한 말을 한 의도는 무엇인가?",
+              "q": "오전 7시 45분에 노비컨 씨가 “그 자리는 두 가지를 충족해야 해요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "카메라는 통역사의 손만 촬영해야 한다.",
                 "통역사가 영상에 나오지 않으면서 시연의 세부 내용을 볼 수 있어야 한다.",
@@ -5414,7 +5414,7 @@
             ],
             "body": [
               "매장 개조 기간에는 짧은 하역 경사로 옆 반납 출입문을 이용하세요. 그곳 직원이 대여 서류를 볼 수 있지만 참조 번호가 없는 거래 건은 조회할 수 없습니다. 반납 양식 맨 위에 기존 참조 번호를 적고 장비에 딸려 온 여분 부품을 모두 가져오세요.",
-              "고장 신고가 없는 장비 한 대는 기본 반납 양식을 쓰세요. 장비 한 대가 고장 났으면 기술 양식을 씁니다. 여러 대를 반납하면서 신고된 고장이 없으면 일괄 양식을 사용하세요. 여러 대에 고장이 하나 이상 있으면 통합 양식을 씁니다. 반납 때마다 새 양식을 다운로드하세요. 예전 양식은 참조 번호 칸이 다를 수 있습니다.",
+              "고장 신고가 없는 장비 한 대는 기본 반납 양식을 쓰세요. 장비 한 대가 고장 났으면 기술 양식을 씁니다. 여러 대를 반납하면서 신고된 고장이 없으면 일괄 양식을 사용하세요. 여러 대 중 한 대라도 고장 났으면 통합 양식을 씁니다. 반납 때마다 새 양식을 다운로드하세요. 예전 양식은 참조 번호 칸이 다를 수 있습니다.",
               "반납 출입문은 판매 창구보다 15분 먼저 닫습니다. 그 뒤 가져온 장비는 다음 영업일까지 대여자가 보관합니다. 직원이 물품을 모두 센 뒤 대여자용 사본에 서명합니다. 다음 명세서를 받을 때까지 서명된 사본을 보관하세요. 기사를 대신 보내는 경우 기사에게 서명된 사본을 받을 때까지 기다리라고 하세요."
             ]
           },
@@ -5493,7 +5493,7 @@
                 "기본 반납 양식"
               ]
             },
-            "explain": "(B) “bring both trays back together” 및 “multiple units arrive with one or more faults”에서 두 보온 쟁반을 함께 반납하고 그중 하나의 계기가 고장 났으므로 복수 물품과 고장을 함께 처리하는 양식이 맞다. (A) 여러 물품이 모두 정상일 때 쓴다, (C) 고장품 한 개에 해당한다, (D) 한 개가 정상일 때 쓰는 양식이다. combined는 ‘통합된’이다.",
+            "explain": "(B) “bring both trays back together” 및 “multiple units arrive with one or more faults”에서 두 보온 쟁반을 함께 반납하고 그중 하나의 계기가 고장 났으므로 통합 양식을 사용한다. (A) 여러 물품이 모두 정상일 때 쓴다, (C) 고장품 한 개에 해당한다, (D) 한 개가 정상일 때 쓰는 양식이다. combined는 ‘통합된’이다.",
             "crossRef": true
           },
           {
@@ -5780,7 +5780,7 @@
             ],
             "body": [
               "I placed the order for the narrow planting area along the east market wall. I have to remain at the market to supervise repairs, so a colleague will come for the order. The authorization note is attached. She can collect it from the window after eleven.",
-              "If you are still packing it, replace the small plain envelope inside with a larger one so it can hold the unused seed after planting. Please keep the original order code on the outer envelope. The project address remains the same. Our colleague will bring a shallow case to keep the packets from sliding off her handcart. She is using the rear gate near the parking area."
+              "If the outer envelope has not been sealed yet, replace the small plain envelope inside with a larger one so it can hold the unused seed after planting. Please keep the original order code on the outer envelope. The project address remains the same. Our colleague will bring a shallow case to keep the packets from sliding off her handcart. She is using the rear gate near the parking area."
             ]
           }
         ],
@@ -5793,7 +5793,7 @@
             "body": [
               "공동체 정원에 지피식물 종자를 소포장해 공급합니다. 자원봉사자가 개별 봉투들을 주문 코드가 적힌 큰 봉투에 담아 주문품을 준비합니다. 포장표에는 주문자가 표시됩니다. 구매자가 다른 수령인에게 봉투 수령 서명을 맡긴다는 메모를 보내면 대신 가져갈 수 있습니다.",
               "공용 토지에 직접 파종할 주문에만 재배 설명서를 넣습니다. 종자를 마른 모래와 섞어 고루 뿌리는 방법을 안내합니다. 개인 화분용은 개별 봉투에 인쇄한 지침을 쓰세요. 게시판에 쓸 협동조합 파종 달력 인쇄본이 필요하면 별도로 요청하세요.",
-              "자원봉사자는 토요일 아침마다 주문품을 포장합니다. 시작한 뒤 접수된 변경은 봉투가 아직 봉인되기 전이 아니라면 다음 주에 반영합니다. 봉인 뒤 변경 요청이 오더라도 기존 방식으로 준비한 주문품은 그대로 수령할 수 있습니다. 접수팀에 요청해 변경 중 보류한 부분을 구매자에게 알려 주세요."
+              "자원봉사자는 토요일 아침마다 주문품을 포장합니다. 포장을 시작한 뒤라도 겉봉투를 봉인하기 전이면 변경 요청을 반영합니다. 봉인한 뒤 들어온 요청은 다음 주까지 보류합니다. 봉인 뒤 변경 요청이 오더라도 기존 방식으로 준비한 주문품은 그대로 수령할 수 있습니다. 접수팀에 요청해 변경 중 보류한 부분을 구매자에게 알려 주세요."
             ]
           },
           {
@@ -5846,7 +5846,7 @@
             ],
             "body": [
               "동쪽 시장 벽을 따라 좁게 조성한 식재 구역용으로 주문했습니다. 시장에 남아 수리를 감독해야 하므로 동료가 대신 수령하러 갑니다. 위임 메모를 첨부했습니다. 제 동료는 11시 이후 창구에서 수령할 수 있습니다.",
-              "아직 포장 중이라면 파종 뒤 남은 종자를 넣을 수 있도록 안쪽의 작은 무지 봉투를 큰 것으로 바꿔 주세요. 겉봉투의 원래 주문 코드는 그대로 두세요. 사업 주소는 같습니다. 저희 동료는 종자 봉투가 손수레에서 미끄러지지 않게 얕은 상자를 가져갑니다. 주차장 근처 후문을 이용할 예정입니다."
+              "겉봉투를 아직 봉인하지 않았다면 파종 뒤 남은 종자를 넣을 수 있도록 안쪽의 작은 무지 봉투를 큰 것으로 바꿔 주세요. 겉봉투의 원래 주문 코드는 그대로 두세요. 사업 주소는 같습니다. 저희 동료는 종자 봉투가 손수레에서 미끄러지지 않게 얕은 상자를 가져갑니다. 주차장 근처 후문을 이용할 예정입니다."
             ]
           }
         ],
@@ -5912,7 +5912,7 @@
                 "M78"
               ]
             },
-            "explain": "(A) “along the east market wall” 및 “East market wall”에서 발신자가 시장 동쪽 벽의 프로젝트를 주문했으므로 표의 같은 장소에 해당하는 코드를 고른다. (B) 모스 레인 테라스의 코드다, (C) 학교 보행로의 코드다, (D) 놀이터 계단의 코드다. order code는 ‘주문 코드’이다.",
+            "explain": "(A) “along the east market wall” 및 “East market wall”에서 발신자가 시장 동쪽 벽의 프로젝트를 주문했으므로 표의 같은 장소에 해당하는 코드 M23을 고른다. (B) 모스 레인 테라스의 코드다, (C) 학교 보행로의 코드다, (D) 놀이터 계단의 코드다. order code는 ‘주문 코드’이다.",
             "crossRef": true
           },
           {
@@ -6164,7 +6164,7 @@
                 "오르 46"
               ]
             },
-            "explain": "(D) “They measure 43 centimeters across” 및 “Our driver works alone” 및 “A cabinet that we can lock”에서 서랍 폭이 43센티미터 이상이며 혼자 운반하고 잠글 수 있는 캐비닛을 찾는다. (A) 잠금장치가 없다, (B) 혼자 운반할 수 없다, (C) 서랍 폭이 42센티미터다. dolly는 ‘소형 운반대’이다.",
+            "explain": "(D) “They measure 43 centimeters across” 및 “Our driver works alone” 및 “A cabinet that we can lock”에서 서랍 폭이 43센티미터 이상이며 혼자 운반하고 잠글 수 있는 조건에 서랍 폭 46센티미터의 오르 46이 맞다. (A) 잠금장치가 없다, (B) 혼자 운반할 수 없다, (C) 서랍 폭이 42센티미터다. dolly는 ‘소형 운반대’이다.",
             "crossRef": true
           },
           {
@@ -6299,7 +6299,7 @@
               "공사 기간 월요일부터 수요일까지 적용"
             ],
             "body": [
-              "상자 수량 변경 요청은 해당 수령 시각보다 90분 전에 접수해야 한다. 상자에 모두 라벨을 붙였다면 해당 단체가 주문을 받는 배부 지점의 담당자가 수량이 일치하는지 확인한 뒤 상자를 내준다."
+              "상자 수량 변경 요청은 해당 수령 시각보다 최소 90분 앞서 접수해야 한다. 상자에 모두 라벨을 붙였다면 해당 단체가 주문을 받는 배부 지점의 담당자가 수량이 일치하는지 확인한 뒤 상자를 내준다."
             ],
             "table": [
               [
@@ -6404,7 +6404,7 @@
                 "노런 룸"
               ]
             },
-            "explain": "(D) “the bus will leave at 6:40” 및 “Any group leaving before seven” 및 “Early group departures”에서 계약상 6시 40분에 출발하므로 이른 출발 단체가 사용하는 방에서 받는다. (A) 일반 출발 단체용이다, (B) 기사 전용이다, (C) 개별 손님용이다. departure는 ‘출발’이다.",
+            "explain": "(D) “the bus will leave at 6:40” 및 “Any group leaving before seven” 및 “Early group departures”에서 계약상 6시 40분에 출발하므로 이른 출발 단체용 노런 룸에서 받는다. (A) 일반 출발 단체용이다, (B) 기사 전용이다, (C) 개별 손님용이다. departure는 ‘출발’이다.",
             "crossRef": true
           },
           {
@@ -6448,7 +6448,7 @@
                 "버스에 보관한 컵"
               ]
             },
-            "explain": "(B) “put coffee and tea in separate insulated containers”는 커피와 차를 각각 다른 보온 용기에 담아 달라는 뜻이다. (A) 짐은 버스에 따로 싣는다, (C) 취소 인원은 상자 수에서 뺀다, (D) 컵은 버스의 수하물칸에 이미 있다. insulated는 ‘단열이 된’이다."
+            "explain": "(B) “put coffee and tea in separate insulated containers”는 커피와 차를 각각 다른 보온 용기에 담아 달라는 뜻이다. (A) 취소한 두 사람의 짐을 따로 담아 달라는 요청은 없다, (C) 취소 인원은 상자 수에서 뺀다, (D) 컵은 버스의 수하물칸에 이미 있다. insulated는 ‘단열이 된’이다."
           }
         ]
       }
