@@ -110,53 +110,53 @@
 | m-p7-35-13 3번 | medium | 7월 행사는 평소보다 방이 어둡다는 메모와 7월 9일 행사 때는 평소 상태라는 이메일이 설명 없이 충돌한다. | 이메일을 “Work will start on 15 July, so both lights will still be in service on your date.”로 수정해 공사 전 예약임을 밝히고 한국어도 맞춘다. <br>**다르게 반영: 메모의 조명 제한을 실제 공사 기간에만 적용하고 회신에 공사 시작일을 명시함** |
 | m-p7-35-14 4번 | high | 해설이 워크숍 정원이 기사에 없다며 바로 다음에 최대 30명이라고 한다. 둘째 문단에 정원이 명시돼 있다. | “기사 둘째 문단에서 워크숍은 학생 30명까지라고 한다. 예약된 학생이 28명이므로 2명이 더 참가할 수 있다.”로 고친다. <br>**반영** |
 | m-p7-35-15 3번 | high | 문의표에 서로 다른 부부 두 쌍이 같은 예약의 신청인으로 나온다. 이메일의 수신인은 데이브넌트 부부다. | 문의표에서 “Couple / Mr. and Mrs. Ashby” 행과 한국어 대응 행을 제거하고 데이브넌트 부부 한 쌍을 남긴다. <br>**반영** |
-| 36회 Part 1 | medium | 1~6번 모두 회색 3D 모형이고, 손동작과 장비 형상이 단순해 지폐 세기·나사 조이기·서류를 가리키는 동작을 읽기 어렵다. | 실사로 교체하고, 지폐 가장자리와 손가락, 조립 도구와 나사, 페이지를 짚는 손가락, 계수기와 확대 렌즈를 알아볼 수 있는 각도에서 촬영한다. |
-| m-p1-36-01 | high | alt의 부채꼴 지폐, 고무줄로 묶인 지폐 더미 두 개, 계산기와 금고는 사진에 확인되지 않는다. 해설도 부채처럼 펼쳤다고 한다. | “카운터에 종이 묶음 하나가 쌓여 있고, 뒤에 서 있는 여자가 한 손으로 별도의 종이 묶음을 들고 있다.”로 고친다. |
-| m-p1-36-02 | critical | A가 말하는 가구 조립 동작을 확인할 수 없다. 남자는 바닥에 무릎을 꿇은 것이 아니라 탁자 뒤에 서 있고 드라이버를 쥔 손이 보이지 않는다. | A를 “A man is standing behind a panel on a table.”과 “남자가 탁자 위에 놓인 판 뒤에 서 있다.”로 고치고 alt와 해설에 오른쪽 바닥의 상자를 포함한다. |
-| m-p1-36-03 | high | C의 벽 도표는 보이지만 alt와 해설에 나오는 사람 세 명, 노트북, 물잔은 사진에 없다. | “벽에 격자형 안내표가 걸려 있고 그 아래 왼쪽에 벤치, 오른쪽에 서랍장이 있다. 사람은 보이지 않는다.”로 쓴다. |
-| m-p1-36-04 | critical | D는 여자가 페이지를 짚는다고 하지만 서류 가까이에 손을 뻗은 사람은 오른쪽의 남자다. 두 사람이 마주 앉아 있다는 alt도 이미지와 다르다. | D를 “The man is reaching toward a folder on the table.” 및 “남자가 탁자 위 서류철 쪽으로 손을 뻗고 있다.”로 고치고 alt와 해설에는 두 사람이 나란히 서 있는 모습과 남자의 손 위치를 적는다. |
-| m-p1-36-05 | high | B의 “Some bills”는 지폐 몇 장인데 한국어는 몇 다발로 한정했다. alt와 해설에서 고무줄, 바구니, 의자를 근거로 들지만 사진에 확인되지 않는다. | B를 “지폐가 기계 옆에 쌓여 있다.”로 옮기고 alt와 해설을 “탁자 위 오른쪽에 작은 장비가 있고, 왼쪽에는 지폐 두 묶음과 얕은 받침이 있다.”로 고친다. |
-| m-p1-36-06 | high | alt·해설은 조명이 켜져 있다고 단정하지만 광원을 확인할 수 없다. 자외선 램프, 핀셋, 시험관 거치대도 보이지 않는다. | alt를 “탁자 위 스탠드의 원형 확대경 아래에 서류가 있고 다른 서류는 그 오른쪽에 있다.”로 고치고 C를 “The desk lamp is lying on its side.”와 “책상 조명이 옆으로 쓰러져 있다.”로 바꿔 빛의 상태에 의존하지 않게 한다. |
-| m-p2-36-08 | critical | 새 보험의 효력 발생 시점을 묻는 질문에 A의 미래 시점과 C의 “it's already active”가 서로 다른 상황에서 모두 가능한 응답이다. C의 첫 단어가 Yes인 것만으로 오답이 되지 않는다. | C를 “It covers accidental damage as well.” 및 “우발적 손해도 보장해요.”로 고친다. |
-| m-p2-36-13 | critical | 연체 대금 때문에 전화해 달라는 요청에는 A의 수락과 B의 “The payment cleared yesterday.”가 모두 성립한다. B는 전화할 필요가 없어진 사실을 답한다. | B를 “The client paid by bank transfer last year.”와 “그 고객은 작년에 계좌 이체로 결제했어요.”로 교체한다. |
-| m-p2-36-16 | high | “Half the directors are traveling”은 출장이라고 특정하지 않지만 보기 B 번역은 출장으로 한정한다. | “이사진 절반이 여행 중이라 자리를 비웠어요.”로 고친다. |
-| m-p2-36-22 | medium | 현재 남은 예산을 묻는데 응답은 아직 사용하지 않은 시간에 따라 달라진다고 한다. | “That depends on how many hours the lawyers have billed so far.”와 “변호사들이 지금까지 몇 시간분을 청구했는지에 따라 달라요.”로 고친다. |
-| m-p3-36-01 1번 | high | 해설은 손해사정사가 남자라고 하지만 남자는 손해사정사의 보고서를 보고 다시 점검을 요청하는 입장이다. | “여자는 빵집의 피해와 영업 재개를 설명하는 운영자다. 남자는 손해사정사에게 반죽기 점검을 다시 요청하겠다고 한다.”로 고친다. |
-| m-p3-36-02 2번 | high | 해설이 계약서는 대출 승인 뒤에 다룬다고 단정하지만 대본에 계약서의 수령 시점이나 진행 순서가 없다. | “감정사가 부동산 감정 보고서를 아직 보내지 않았다고 했다. 서명된 계약서는 대화에서 언급되지 않는다.”로 고친다. |
-| m-p3-36-03 3번 | high | 내일 10시에 예정된 것은 기술자 방문이다. 정답 C는 남자가 내일 방문을 주선한다고 읽힌다. | 질문을 “What is scheduled for tomorrow at ten?”으로, C를 “A technician will visit the woman's apartment.”와 “기술자가 여자의 집을 방문한다.”로 고친다. |
-| m-p3-36-04 3번 | high | 공장 방문을 한 사람만 답할 수 있다는 사실에서 대면 출석이 필수라고 결론 내릴 수 없다. | A를 “The expert is the only person who can answer questions about the factory visit.” 및 “공장 방문에 관한 질문에 답할 수 있는 사람은 그 전문가뿐이다.”로 고친다. |
-| m-p3-36-05 2번 | high | “the conference room is booked earlier”는 앞 시간대에 회의실이 이미 사용 중이라는 뜻인데 “회의실이 더 일찍 예약돼서”는 예약 행위가 먼저 이뤄졌다는 뜻으로 읽힌다. | “회의실에 앞 시간대 예약이 있어서 시작을 오전 10시로 옮겼대요.”로 고친다. |
-| m-p3-36-06 1번 | high | 해설은 결제기가 고장 났다고 한다. 대본에서는 종이가 떨어졌다. | “결제기 용지가 떨어져 주차 영수증을 받지 못했고, 두 사람이 대체 자료를 제출하는 방법을 논의한다.”로 고친다. |
-| m-p3-36-06 3번 | critical | 마지막 “I'll upload it” 직전에는 여자가 note가 들어오면 승인한다고 말한다. it이 메모인지 사진인지 확정되지 않아 사진만 언급하는 B가 대본으로 보장되지 않는다. | 마지막 대사를 “I'll upload the photo and the note before lunch.”로 바꾸고 B를 “Upload the photo and the note.”와 “사진과 메모를 올린다.”로 맞춘다. |
-| m-p3-36-08 2번 | high | “two directors”를 “두 대표이사”로 번역해 원문에 없는 직위를 붙였다. | “이사 두 명이 개인 보증을 서는 방법도 있습니다.”로 쓴다. |
-| m-p3-36-12 2번 | high | Northcliff에서 온다고만 했는데 C가 더 구체적으로 다른 도시에서 온다고 답한다. | C를 “They are traveling from Northcliff.” 및 “노스클리프에서 오기 때문이다.”로 고친다. |
-| m-p3-36-12 3번 | high | 원래 11시 일정이 11시 30분으로 바뀔 수 있고 2시는 불발 시의 대안인데, 질문과 해설은 대안 참석이 결정된 것처럼 처리한다. | “Look at the graphic. If the agent cannot move the 11:00 viewing, which viewing can the couple attend?” 및 “표를 보세요. 중개인이 11시 일정을 옮길 수 없다면 부부는 어느 방문에 참석할 수 있는가?”로 묻는다. |
-| m-p4-36-01 3번 | high | 대본과 A의 한국어에서 “photo identification”의 사진 요건이 빠졌다. | 대본과 A를 “사진이 붙은 신분증과 신청서의 참조 번호”로 맞춘다. |
-| m-p4-36-02 1번 | medium | 한 명이 청자들에게 안내하는 대본인데 “What are the listeners mainly discussing?”은 청자들이 발화한다고 전제한다. | “What is the speaker mainly discussing?” 및 “화자는 주로 무엇을 논의하는가?”로 고친다. |
-| m-p4-36-08 1번 | medium | 대본에는 남성 화자의 말만 있는데 질문은 청자들이 논의 중이라고 한다. | “What is the speaker discussing?” 및 “화자는 무엇을 논의하는가?”로 바꾼다. |
-| m-p4-36-10 2번 | high | 영어 질문의 “before Wednesday evening”과 달리 대본과 한국어는 수요일 저녁까지 작업할 수 있다고 한다. | “What should employees do by Wednesday evening?”으로 대본의 기한에 맞춘다. |
-| m-p5-36-12 | high | “outstanding lien”을 “미납된 유치권”으로 번역했다. 채무가 갚아지거나 담보권이 해제되는 것이지 권리를 납부하는 것이 아니다. | “차량에 설정된 담보권이 해제될 때까지 딜러는 차량 인도를 거부했다.”로 고친다. |
-| m-p5-36-20 | critical | 장소 세 곳을 평가하는 D도, 후보지 세 곳을 제외한다는 C도 자연스러운 보고서의 내용이다. | C를 “inherits”로 바꾸고 해설에 “inherit는 상속받다라는 뜻으로 컨설턴트가 조사한 입지를 설명하지 못한다.”를 넣는다. |
-| m-p5-36-24 | critical | “Although the inspection reveals structural damage, the sale will proceed as scheduled.”도 손상에도 매매를 진행한다는 문장이 된다. | A “Although”를 “Despite”로 바꾸고 “Unless는 발견되지 않는 것을 조건으로 삼으며, Despite는 뒤에 바로 절을 취하지 않는다.”로 설명한다. |
-| m-p5-36-25 | high | 해설은 announce와 declare가 “to someone” 구조로 쓰이지 않는다고 잘못 설명한다. | “announce와 declare는 수신자를 to로 붙일 수 있다. 이 문맥에서는 준법팀에 의심 거래를 신고한다는 뜻의 report가 관용적으로 맞다.”로 고친다. |
-| m-p5-36-28 | medium | 해설은 complex나 intricate를 긍정적 기록에 쓸 수 없다고 하지만 복잡한 기록을 보관할 수 있다. 빈칸이 무엇을 강조하는지 충분히 제한하지 않았다. | 지문을 “The property manager keeps a ------- record of every maintenance request, including the exact date, time, and work performed.”로 고친다. |
-| m-p6-36-01 1번 | high | 해설에서 substantial이 보험 가액을 꾸민다고 한다. 빈칸 바로 뒤의 명사는 adjustment다. | “adjustment를 수식하는 형용사 자리이므로 substantial이 맞다.”로 고친다. |
-| m-p6-36-01 2번 | critical | “While our underwriter reviewed the estimates on Monday, the roofing contractor called”도 두 과거 사건의 시간적 겹침을 자연스럽게 표현한다. | B “reviewed”를 “will have reviewed”로 바꾸고 한국어 보기와 해설을 맞춘다. |
-| m-p6-36-02 2번 | medium | 8월 31일 이후 밤금고에 있는 “Bags”를 모두 반송한다고 써 새 봉투까지 접수하지 않는 것처럼 읽힌다. | “Old-style bags left in the night depository after August 31 will be returned unopened.”와 “8월 31일 이후 야간 예금함에 투입된 구형 봉투는 개봉하지 않고 돌려드립니다.”로 고친다. |
-| m-p6-36-02 3번 | high | 영어는 번호가 읽히지 않으면 다른 계좌에 “will be credited”라고 단정하지만 번역은 가능성으로 옮긴다. | 영어를 “As a result, the account number may become unreadable and the deposit could be delayed.”로 고치고 한국어를 “그 결과 계좌 번호를 읽을 수 없게 되어 입금이 지연될 수 있습니다.”로 맞춘다. |
-| m-p6-36-04 3번 | critical | 이미 시행 중인 제도를 설명할 때 B “makes”와 D “will make” 모두 가능하다. D는 각 신청의 처리 시점이 미래라는 규정 표현으로 성립한다. | D를 “making”으로 교체하고 해당 한국어 보기를 “내리는”으로 맞춘다. |
-| m-p7-36-04 2번 | high | 주체가 뒤집힌 해설의 “사정인은 회사가 연락을 받는 것”은 문법과 뜻 모두 어색하다. | “손해사정사가 피보험자에게 두 영업일 안에 연락한다. 입구에서 사정인을 맞으라는 지시는 없다.”로 고친다. |
-| m-p7-36-05 2번 | high | 3월 12일자 서신의 “coming year”를 한국어가 “내년”으로 확정했지만 이어지는 일정은 그해 7월에 시작한다. | “앞으로 적용할 회계연도의 추정 비용은 더 높습니다.”로 고친다. |
-| m-p7-36-06 2번 | high | “before 10 April”은 4월 10일을 포함하지 않는데 표시 정답 B와 한국어 지문은 “by 10 April”로 날짜를 포함한다. | 지문의 “before 10 April”을 “by 10 April”로 바꿔 보기와 한국어의 신고 기한을 일치시킨다. |
-| m-p7-36-09 4번 | medium | 넣을 문장 “Filling in that form was itself a common reason for delay.”가 영어와 한국어 지문 본문에 이미 [1] 바로 뒤에 있어 그대로 답이 드러난다. | 양쪽 지문에서 [1] 뒤의 해당 문장만 지우고 문항에만 남긴다. |
-| m-p7-36-10 1번 | medium | 계정 체계 설정에 저녁 두 번이 더 걸렸다는 문장이 새 소프트웨어로 옮겼다는 설명보다 먼저 나온다. “a further”가 연결할 앞 작업도 아직 소개되지 않았다. | 수동으로 공급업체를 입력했다는 문장 뒤에 “Setting up the chart of accounts took another two evenings.”와 한국어 대응 문장을 배치한다. |
-| m-p7-36-12 4번 | high | 한국어 기록에만 8호실의 예약 취소 사유가 추가돼 있다. 특히 문이 열리지 않은 예약까지 표에 있는 6호실 행과 다른 기록 규칙을 암시한다. | 한국어 지문 끝의 “8호실은 문이 열리기 전에 예약을 취소해 기록에 남지 않았습니다.”를 삭제한다. |
-| m-p7-36-13 1번 | medium | “What does the article mainly explain?”에는 설명 내용을 답해야 하는데 보기들은 “To ...”로 작성 목적을 답한다. | “What is the main purpose of the article?” 및 “이 기사의 주된 목적은 무엇인가?”로 바꾼다. |
-| m-p7-36-13 3번 | critical | 사고 전 12주 평균을 쓴다고 했지만 1,850달러 항목의 12월 1일~2월 28일은 90일이며 사고 직전 12주가 아니다. 휴업 중인 3월 8일에 최대 매출을 기록했다는 줄도 이메일과 충돌한다. | 표를 “Average daily takings in the 12 weeks before 6 March — $1,850”와 “Takings on the busiest day, 8 February — $3,100”으로 고친다. 한국어에도 동일한 기간을 적용하고 영어에 없는 3월 10일 장부 첨부 문장은 삭제한다. |
-| m-p7-36-14 3번 | high | “less than 21 days”를 “21일 이내”로 옮겨 21일 전에 통지한 경우도 추가 요금에 포함시킨다. | “법원이 심리일까지 21일 미만이 남은 시점에 기일을 지정하면 추가로 400달러를 청구합니다.”로 고친다. |
-| m-p7-36-14 4번 | critical | 서면 확인 A와 3단계 선납 C는 모두 착수 요건이다. 이메일에서 A는 이미 했지만 질문은 남은 조건으로 범위를 제한하지 않는다. | “What does Mr. Quincy still need to do before Harrington Legal can begin the hearing stage?” 및 “퀸시 씨가 심리 단계 착수 전에 아직 해야 할 일은 무엇인가?”로 고친다. |
-| m-p7-36-15 3번 | critical | 홈페이지 게재는 추천 상품의 혜택으로만 나온다. 인증 표시가 있는 프리미엄 상품에도 홈페이지 게재가 포함된다는 정답과 해설의 근거가 없다. | 프리미엄 설명에 “The unit also appears on the home page for its first two weeks.”와 “처음 2주 동안 홈페이지에도 표시됩니다.”를 추가한다. |
-| m-p7-36-15 4번 | high | 사진은 빈 공간에서 찍어야 하는데 보유한 6장은 작업장이 비기 전에 찍었다. 2장만 추가하면 된다는 답을 지문으로 확인할 수 없다. | 이메일에 “The equipment was removed last month, and the six photographs I took last week show the empty unit.”를 추가해 기존 6장이 요건을 충족하게 한다. |
+| 36회 Part 1 | medium | 1~6번 모두 회색 3D 모형이고, 손동작과 장비 형상이 단순해 지폐 세기·나사 조이기·서류를 가리키는 동작을 읽기 어렵다. | 실사로 교체하고, 지폐 가장자리와 손가락, 조립 도구와 나사, 페이지를 짚는 손가락, 계수기와 확대 렌즈를 알아볼 수 있는 각도에서 촬영한다. <br>**사진 워커 담당** |
+| m-p1-36-01 | high | alt의 부채꼴 지폐, 고무줄로 묶인 지폐 더미 두 개, 계산기와 금고는 사진에 확인되지 않는다. 해설도 부채처럼 펼쳤다고 한다. | “카운터에 종이 묶음 하나가 쌓여 있고, 뒤에 서 있는 여자가 한 손으로 별도의 종이 묶음을 들고 있다.”로 고친다. <br>**사진 워커 담당** |
+| m-p1-36-02 | critical | A가 말하는 가구 조립 동작을 확인할 수 없다. 남자는 바닥에 무릎을 꿇은 것이 아니라 탁자 뒤에 서 있고 드라이버를 쥔 손이 보이지 않는다. | A를 “A man is standing behind a panel on a table.”과 “남자가 탁자 위에 놓인 판 뒤에 서 있다.”로 고치고 alt와 해설에 오른쪽 바닥의 상자를 포함한다. <br>**사진 워커 담당** |
+| m-p1-36-03 | high | C의 벽 도표는 보이지만 alt와 해설에 나오는 사람 세 명, 노트북, 물잔은 사진에 없다. | “벽에 격자형 안내표가 걸려 있고 그 아래 왼쪽에 벤치, 오른쪽에 서랍장이 있다. 사람은 보이지 않는다.”로 쓴다. <br>**사진 워커 담당** |
+| m-p1-36-04 | critical | D는 여자가 페이지를 짚는다고 하지만 서류 가까이에 손을 뻗은 사람은 오른쪽의 남자다. 두 사람이 마주 앉아 있다는 alt도 이미지와 다르다. | D를 “The man is reaching toward a folder on the table.” 및 “남자가 탁자 위 서류철 쪽으로 손을 뻗고 있다.”로 고치고 alt와 해설에는 두 사람이 나란히 서 있는 모습과 남자의 손 위치를 적는다. <br>**사진 워커 담당** |
+| m-p1-36-05 | high | B의 “Some bills”는 지폐 몇 장인데 한국어는 몇 다발로 한정했다. alt와 해설에서 고무줄, 바구니, 의자를 근거로 들지만 사진에 확인되지 않는다. | B를 “지폐가 기계 옆에 쌓여 있다.”로 옮기고 alt와 해설을 “탁자 위 오른쪽에 작은 장비가 있고, 왼쪽에는 지폐 두 묶음과 얕은 받침이 있다.”로 고친다. <br>**사진 워커 담당** |
+| m-p1-36-06 | high | alt·해설은 조명이 켜져 있다고 단정하지만 광원을 확인할 수 없다. 자외선 램프, 핀셋, 시험관 거치대도 보이지 않는다. | alt를 “탁자 위 스탠드의 원형 확대경 아래에 서류가 있고 다른 서류는 그 오른쪽에 있다.”로 고치고 C를 “The desk lamp is lying on its side.”와 “책상 조명이 옆으로 쓰러져 있다.”로 바꿔 빛의 상태에 의존하지 않게 한다. <br>**사진 워커 담당** |
+| m-p2-36-08 | critical | 새 보험의 효력 발생 시점을 묻는 질문에 A의 미래 시점과 C의 “it's already active”가 서로 다른 상황에서 모두 가능한 응답이다. C의 첫 단어가 Yes인 것만으로 오답이 되지 않는다. | C를 “It covers accidental damage as well.” 및 “우발적 손해도 보장해요.”로 고친다. <br>**반영** |
+| m-p2-36-13 | critical | 연체 대금 때문에 전화해 달라는 요청에는 A의 수락과 B의 “The payment cleared yesterday.”가 모두 성립한다. B는 전화할 필요가 없어진 사실을 답한다. | B를 “The client paid by bank transfer last year.”와 “그 고객은 작년에 계좌 이체로 결제했어요.”로 교체한다. <br>**반영** |
+| m-p2-36-16 | high | “Half the directors are traveling”은 출장이라고 특정하지 않지만 보기 B 번역은 출장으로 한정한다. | “이사진 절반이 여행 중이라 자리를 비웠어요.”로 고친다. <br>**반영** |
+| m-p2-36-22 | medium | 현재 남은 예산을 묻는데 응답은 아직 사용하지 않은 시간에 따라 달라진다고 한다. | “That depends on how many hours the lawyers have billed so far.”와 “변호사들이 지금까지 몇 시간분을 청구했는지에 따라 달라요.”로 고친다. <br>**반영** |
+| m-p3-36-01 1번 | high | 해설은 손해사정사가 남자라고 하지만 남자는 손해사정사의 보고서를 보고 다시 점검을 요청하는 입장이다. | “여자는 빵집의 피해와 영업 재개를 설명하는 운영자다. 남자는 손해사정사에게 반죽기 점검을 다시 요청하겠다고 한다.”로 고친다. <br>**반영** |
+| m-p3-36-02 2번 | high | 해설이 계약서는 대출 승인 뒤에 다룬다고 단정하지만 대본에 계약서의 수령 시점이나 진행 순서가 없다. | “감정사가 부동산 감정 보고서를 아직 보내지 않았다고 했다. 서명된 계약서는 대화에서 언급되지 않는다.”로 고친다. <br>**반영** |
+| m-p3-36-03 3번 | high | 내일 10시에 예정된 것은 기술자 방문이다. 정답 C는 남자가 내일 방문을 주선한다고 읽힌다. | 질문을 “What is scheduled for tomorrow at ten?”으로, C를 “A technician will visit the woman's apartment.”와 “기술자가 여자의 집을 방문한다.”로 고친다. <br>**다르게 반영: 기술자 방문으로 시점을 고치고 네 보기를 모두 예정 사건으로 표현함** |
+| m-p3-36-04 3번 | high | 공장 방문을 한 사람만 답할 수 있다는 사실에서 대면 출석이 필수라고 결론 내릴 수 없다. | A를 “The expert is the only person who can answer questions about the factory visit.” 및 “공장 방문에 관한 질문에 답할 수 있는 사람은 그 전문가뿐이다.”로 고친다. <br>**반영** |
+| m-p3-36-05 2번 | high | “the conference room is booked earlier”는 앞 시간대에 회의실이 이미 사용 중이라는 뜻인데 “회의실이 더 일찍 예약돼서”는 예약 행위가 먼저 이뤄졌다는 뜻으로 읽힌다. | “회의실에 앞 시간대 예약이 있어서 시작을 오전 10시로 옮겼대요.”로 고친다. <br>**반영** |
+| m-p3-36-06 1번 | high | 해설은 결제기가 고장 났다고 한다. 대본에서는 종이가 떨어졌다. | “결제기 용지가 떨어져 주차 영수증을 받지 못했고, 두 사람이 대체 자료를 제출하는 방법을 논의한다.”로 고친다. <br>**반영** |
+| m-p3-36-06 3번 | critical | 마지막 “I'll upload it” 직전에는 여자가 note가 들어오면 승인한다고 말한다. it이 메모인지 사진인지 확정되지 않아 사진만 언급하는 B가 대본으로 보장되지 않는다. | 마지막 대사를 “I'll upload the photo and the note before lunch.”로 바꾸고 B를 “Upload the photo and the note.”와 “사진과 메모를 올린다.”로 맞춘다. <br>**반영** |
+| m-p3-36-08 2번 | high | “two directors”를 “두 대표이사”로 번역해 원문에 없는 직위를 붙였다. | “이사 두 명이 개인 보증을 서는 방법도 있습니다.”로 쓴다. <br>**반영** |
+| m-p3-36-12 2번 | high | Northcliff에서 온다고만 했는데 C가 더 구체적으로 다른 도시에서 온다고 답한다. | C를 “They are traveling from Northcliff.” 및 “노스클리프에서 오기 때문이다.”로 고친다. <br>**반영** |
+| m-p3-36-12 3번 | high | 원래 11시 일정이 11시 30분으로 바뀔 수 있고 2시는 불발 시의 대안인데, 질문과 해설은 대안 참석이 결정된 것처럼 처리한다. | “Look at the graphic. If the agent cannot move the 11:00 viewing, which viewing can the couple attend?” 및 “표를 보세요. 중개인이 11시 일정을 옮길 수 없다면 부부는 어느 방문에 참석할 수 있는가?”로 묻는다. <br>**반영** |
+| m-p4-36-01 3번 | high | 대본과 A의 한국어에서 “photo identification”의 사진 요건이 빠졌다. | 대본과 A를 “사진이 붙은 신분증과 신청서의 참조 번호”로 맞춘다. <br>**반영** |
+| m-p4-36-02 1번 | medium | 한 명이 청자들에게 안내하는 대본인데 “What are the listeners mainly discussing?”은 청자들이 발화한다고 전제한다. | “What is the speaker mainly discussing?” 및 “화자는 주로 무엇을 논의하는가?”로 고친다. <br>**반영** |
+| m-p4-36-08 1번 | medium | 대본에는 남성 화자의 말만 있는데 질문은 청자들이 논의 중이라고 한다. | “What is the speaker discussing?” 및 “화자는 무엇을 논의하는가?”로 바꾼다. <br>**반영** |
+| m-p4-36-10 2번 | high | 영어 질문의 “before Wednesday evening”과 달리 대본과 한국어는 수요일 저녁까지 작업할 수 있다고 한다. | “What should employees do by Wednesday evening?”으로 대본의 기한에 맞춘다. <br>**반영** |
+| m-p5-36-12 | high | “outstanding lien”을 “미납된 유치권”으로 번역했다. 채무가 갚아지거나 담보권이 해제되는 것이지 권리를 납부하는 것이 아니다. | “차량에 설정된 담보권이 해제될 때까지 딜러는 차량 인도를 거부했다.”로 고친다. <br>**반영** |
+| m-p5-36-20 | critical | 장소 세 곳을 평가하는 D도, 후보지 세 곳을 제외한다는 C도 자연스러운 보고서의 내용이다. | C를 “inherits”로 바꾸고 해설에 “inherit는 상속받다라는 뜻으로 컨설턴트가 조사한 입지를 설명하지 못한다.”를 넣는다. <br>**반영** |
+| m-p5-36-24 | critical | “Although the inspection reveals structural damage, the sale will proceed as scheduled.”도 손상에도 매매를 진행한다는 문장이 된다. | A “Although”를 “Despite”로 바꾸고 “Unless는 발견되지 않는 것을 조건으로 삼으며, Despite는 뒤에 바로 절을 취하지 않는다.”로 설명한다. <br>**다르게 반영: 양보·선택 해석으로도 문장이 성립하지 않도록 세 오답을 명사구에 쓰는 전치사로 교체함** |
+| m-p5-36-25 | high | 해설은 announce와 declare가 “to someone” 구조로 쓰이지 않는다고 잘못 설명한다. | “announce와 declare는 수신자를 to로 붙일 수 있다. 이 문맥에서는 준법팀에 의심 거래를 신고한다는 뜻의 report가 관용적으로 맞다.”로 고친다. <br>**다르게 반영: 원래 해설의 문법 일반화를 제거하고 신고로 해석될 수 있는 announce와 declare 오답을 교체함** |
+| m-p5-36-28 | medium | 해설은 complex나 intricate를 긍정적 기록에 쓸 수 없다고 하지만 복잡한 기록을 보관할 수 있다. 빈칸이 무엇을 강조하는지 충분히 제한하지 않았다. | 지문을 “The property manager keeps a ------- record of every maintenance request, including the exact date, time, and work performed.”로 고친다. <br>**다르게 반영: 상세 기록의 구성과 대조되도록 추상적 유의어 오답도 교체함** |
+| m-p6-36-01 1번 | high | 해설에서 substantial이 보험 가액을 꾸민다고 한다. 빈칸 바로 뒤의 명사는 adjustment다. | “adjustment를 수식하는 형용사 자리이므로 substantial이 맞다.”로 고친다. <br>**반영** |
+| m-p6-36-01 2번 | critical | “While our underwriter reviewed the estimates on Monday, the roofing contractor called”도 두 과거 사건의 시간적 겹침을 자연스럽게 표현한다. | B “reviewed”를 “will have reviewed”로 바꾸고 한국어 보기와 해설을 맞춘다. <br>**반영** |
+| m-p6-36-02 2번 | medium | 8월 31일 이후 밤금고에 있는 “Bags”를 모두 반송한다고 써 새 봉투까지 접수하지 않는 것처럼 읽힌다. | “Old-style bags left in the night depository after August 31 will be returned unopened.”와 “8월 31일 이후 야간 예금함에 투입된 구형 봉투는 개봉하지 않고 돌려드립니다.”로 고친다. <br>**반영** |
+| m-p6-36-02 3번 | high | 영어는 번호가 읽히지 않으면 다른 계좌에 “will be credited”라고 단정하지만 번역은 가능성으로 옮긴다. | 영어를 “As a result, the account number may become unreadable and the deposit could be delayed.”로 고치고 한국어를 “그 결과 계좌 번호를 읽을 수 없게 되어 입금이 지연될 수 있습니다.”로 맞춘다. <br>**반영** |
+| m-p6-36-04 3번 | critical | 이미 시행 중인 제도를 설명할 때 B “makes”와 D “will make” 모두 가능하다. D는 각 신청의 처리 시점이 미래라는 규정 표현으로 성립한다. | D를 “making”으로 교체하고 해당 한국어 보기를 “내리는”으로 맞춘다. <br>**반영** |
+| m-p7-36-04 2번 | high | 주체가 뒤집힌 해설의 “사정인은 회사가 연락을 받는 것”은 문법과 뜻 모두 어색하다. | “손해사정사가 피보험자에게 두 영업일 안에 연락한다. 입구에서 사정인을 맞으라는 지시는 없다.”로 고친다. <br>**반영** |
+| m-p7-36-05 2번 | high | 3월 12일자 서신의 “coming year”를 한국어가 “내년”으로 확정했지만 이어지는 일정은 그해 7월에 시작한다. | “앞으로 적용할 회계연도의 추정 비용은 더 높습니다.”로 고친다. <br>**반영** |
+| m-p7-36-06 2번 | high | “before 10 April”은 4월 10일을 포함하지 않는데 표시 정답 B와 한국어 지문은 “by 10 April”로 날짜를 포함한다. | 지문의 “before 10 April”을 “by 10 April”로 바꿔 보기와 한국어의 신고 기한을 일치시킨다. <br>**반영** |
+| m-p7-36-09 4번 | medium | 넣을 문장 “Filling in that form was itself a common reason for delay.”가 영어와 한국어 지문 본문에 이미 [1] 바로 뒤에 있어 그대로 답이 드러난다. | 양쪽 지문에서 [1] 뒤의 해당 문장만 지우고 문항에만 남긴다. <br>**반영** |
+| m-p7-36-10 1번 | medium | 계정 체계 설정에 저녁 두 번이 더 걸렸다는 문장이 새 소프트웨어로 옮겼다는 설명보다 먼저 나온다. “a further”가 연결할 앞 작업도 아직 소개되지 않았다. | 수동으로 공급업체를 입력했다는 문장 뒤에 “Setting up the chart of accounts took another two evenings.”와 한국어 대응 문장을 배치한다. <br>**반영** |
+| m-p7-36-12 4번 | high | 한국어 기록에만 8호실의 예약 취소 사유가 추가돼 있다. 특히 문이 열리지 않은 예약까지 표에 있는 6호실 행과 다른 기록 규칙을 암시한다. | 한국어 지문 끝의 “8호실은 문이 열리기 전에 예약을 취소해 기록에 남지 않았습니다.”를 삭제한다. <br>**다르게 반영: 번역에만 있는 문장을 지우고 4호실의 분기말 미처리 요청을 예약 건수에 반영함** |
+| m-p7-36-13 1번 | medium | “What does the article mainly explain?”에는 설명 내용을 답해야 하는데 보기들은 “To ...”로 작성 목적을 답한다. | “What is the main purpose of the article?” 및 “이 기사의 주된 목적은 무엇인가?”로 바꾼다. <br>**반영** |
+| m-p7-36-13 3번 | critical | 사고 전 12주 평균을 쓴다고 했지만 1,850달러 항목의 12월 1일~2월 28일은 90일이며 사고 직전 12주가 아니다. 휴업 중인 3월 8일에 최대 매출을 기록했다는 줄도 이메일과 충돌한다. | 표를 “Average daily takings in the 12 weeks before 6 March — $1,850”와 “Takings on the busiest day, 8 February — $3,100”으로 고친다. 한국어에도 동일한 기간을 적용하고 영어에 없는 3월 10일 장부 첨부 문장은 삭제한다. <br>**반영** |
+| m-p7-36-14 3번 | high | “less than 21 days”를 “21일 이내”로 옮겨 21일 전에 통지한 경우도 추가 요금에 포함시킨다. | “법원이 심리일까지 21일 미만이 남은 시점에 기일을 지정하면 추가로 400달러를 청구합니다.”로 고친다. <br>**반영** |
+| m-p7-36-14 4번 | critical | 서면 확인 A와 3단계 선납 C는 모두 착수 요건이다. 이메일에서 A는 이미 했지만 질문은 남은 조건으로 범위를 제한하지 않는다. | “What does Mr. Quincy still need to do before Harrington Legal can begin the hearing stage?” 및 “퀸시 씨가 심리 단계 착수 전에 아직 해야 할 일은 무엇인가?”로 고친다. <br>**반영** |
+| m-p7-36-15 3번 | critical | 홈페이지 게재는 추천 상품의 혜택으로만 나온다. 인증 표시가 있는 프리미엄 상품에도 홈페이지 게재가 포함된다는 정답과 해설의 근거가 없다. | 프리미엄 설명에 “The unit also appears on the home page for its first two weeks.”와 “처음 2주 동안 홈페이지에도 표시됩니다.”를 추가한다. <br>**반영** |
+| m-p7-36-15 4번 | high | 사진은 빈 공간에서 찍어야 하는데 보유한 6장은 작업장이 비기 전에 찍었다. 2장만 추가하면 된다는 답을 지문으로 확인할 수 없다. | 이메일에 “The equipment was removed last month, and the six photographs I took last week show the empty unit.”를 추가해 기존 6장이 요건을 충족하게 한다. <br>**다르게 반영: 이메일을 5월 26일로 맞추고 장비 철거 이후 촬영했다고 명시함** |
 | 37회 Part 1 | medium | 1~6번은 회색 3D 모형으로, 금고 다이얼을 돌리는 손이나 벽의 균열처럼 정답에 필요한 세부가 표현되지 않는다. | 실제 금고·유리문·책상·건물 외벽·창고를 촬영하고, 사진마다 문장에서 지칭한 소품과 손동작이 보이도록 구도를 잡는다. |
 | m-p1-37-01 | critical | C는 금고 다이얼을 돌리는 동작인데 손이 다이얼과 접촉하는 모습이 보이지 않는다. alt의 쪼그린 자세와 달리 여자는 서 있다. | C를 “A woman is standing beside a safe.”와 “여자가 금고 옆에 서 있다.”로 고치고 alt에 금고 앞의 원형 다이얼과 바닥의 종이 묶음을 적는다. |
 | m-p1-37-03 | high | alt와 해설은 기차에 앉아 무릎 위 서류를 넘기고 있다고 하지만 사진은 탁자 뒤에 서서 서류를 들고 있는 모습이다. 펜·짐 선반도 없다. | “남자가 탁자 뒤에 서서 종이 묶음을 두 손으로 펼쳐 들고 있다. 탁자 위에는 스탠드 조명과 쌓인 종이가 있다.”라고 쓴다. |
