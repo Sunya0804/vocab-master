@@ -101,7 +101,7 @@
         "choices": [
           "They're installing panels on a roof.",
           "The woman is soldering two wires.",
-          "A meter is connected to a solar panel.",
+          "A cable connects a small device to a panel.",
           "They're looking out the window."
         ],
         "answer": 2,
@@ -109,7 +109,7 @@
           "choices": [
             "두 사람이 지붕에 패널을 설치하고 있다.",
             "여자가 전선 두 가닥을 납땜하고 있다.",
-            "측정기가 태양광 패널에 연결되어 있다.",
+            "케이블이 작은 기기와 패널을 연결하고 있다.",
             "두 사람이 창밖을 보고 있다."
           ]
         },
@@ -118,7 +118,7 @@
           "action",
           "position"
         ],
-        "explain": "(C) 'connected to a solar panel'는 ‘태양광 패널에 연결된’이라는 뜻으로, 격자형 패널 아래에서 나온 선이 여성 앞의 작은 측정기에 이어져 있어 정답이다. (A)는 두 사람은 바닥에 서 있고, (B)는 인두를 보거나 전선을 납땜하는 모습이 없으며, (D)는 두 사람 앞에 창문이 없다.",
+        "explain": "(C) ‘connects a small device to a panel’은 ‘작은 기기를 패널에 연결한다’라는 뜻이다. 격자형 패널에서 나온 선이 오른쪽 사람 쪽 기기까지 이어진다. (A)는 두 사람은 바닥에 서 있고, (B)는 인두를 보거나 전선을 납땜하는 모습이 없으며, (D)는 두 사람 앞에 창문이 없다.",
         "id": "m-p1-24-04",
         "test": 24,
         "image": "images/mock/m1-24-4-v3.webp"
@@ -127,10 +127,10 @@
         "difficulty": 1,
         "photoType": "object",
         "place": "transport",
-        "alt": "입구의 차단기 막대가 비스듬히 올라가 있고 그 뒤에 차 한 대가 보인다.",
+        "alt": "줄무늬 차단기 막대가 비스듬히 올라가 있고 그 뒤에 차 한 대가 보인다.",
         "choices": [
           "The barrier gate is lowered across the entrance.",
-          "A parking barrier is raised at the entrance.",
+          "A striped barrier arm is raised beside a vehicle.",
           "Two cars are parked next to the gate.",
           "A payment machine is lying in the roadway."
         ],
@@ -138,7 +138,7 @@
         "ko": {
           "choices": [
             "차단기 막대가 입구를 가로질러 내려와 있다.",
-            "주차장 입구의 차단기 막대가 올라가 있다.",
+            "차 옆에서 줄무늬 차단기 막대가 올라가 있다.",
             "차단기 옆에 차 두 대가 서 있다.",
             "결제기가 차로에 눕혀져 있다."
           ]
@@ -148,7 +148,7 @@
           "absent",
           "being"
         ],
-        "explain": "(B) 'a parking barrier is raised'는 ‘주차장 차단기가 올라가 있다’라는 뜻으로, 받침에 고정된 막대가 위로 비스듬히 올라가 있어 정답이다. (A)는 막대가 바닥과 평행으로 내려와 있지 않고, (C)는 옆에는 차 한 대만 있으며, (D)는 차로에 눕혀진 결제기는 보이지 않는다.",
+        "explain": "(B) ‘a striped barrier arm is raised’는 ‘줄무늬 차단기 막대가 올라가 있다’라는 뜻으로, 받침에 고정된 막대가 위로 비스듬히 올라가 있어 정답이다. (A)는 막대가 바닥과 평행으로 내려와 있지 않고, (C)는 옆에는 차 한 대만 있으며, (D)는 차로에 눕혀진 결제기는 보이지 않는다.",
         "id": "m-p1-24-05",
         "test": 24,
         "image": "images/mock/m1-24-5-v3.webp"
@@ -763,23 +763,23 @@
         "q": "The utility will shut off power for four hours on Sunday.",
         "choices": [
           "Then we'll run the freezer on backup.",
-          "Sunday is my day off.",
-          "The power is out."
+          "The office calendar starts on Sunday.",
+          "The power switch is next to the door."
         ],
         "answer": 0,
         "ko": {
           "q": "일요일에 전력 회사가 네 시간 동안 전력을 끊을 거예요.",
           "choices": [
             "그럼 냉동고는 예비 전원으로 돌리죠.",
-            "일요일은 제 휴무일이에요.",
-            "전기가 나갔어요."
+            "사무실 달력은 일요일부터 시작해요.",
+            "전원 스위치는 문 옆에 있어요."
           ]
         },
         "trap": [
           "related-word",
           "repeat-word"
         ],
-        "explain": "(A) “we'll run the freezer on backup”은 예정된 정전 때 냉동고에 예비 전력을 쓰겠다는 대응입니다. (B)는 개인 휴무이고, (C)는 이미 전기가 나갔다고 해 일요일 예정과 맞지 않습니다. run on backup은 ‘예비 전원으로 가동하다’입니다.",
+        "explain": "(A) “we'll run the freezer on backup”은 예정된 정전 때 냉동고에 예비 전력을 쓰겠다는 대응입니다. (B)는 달력의 요일 배열, (C)는 스위치 위치를 말해 네 시간 동안 전력이 끊긴다는 공지에 대응하지 않습니다. run on backup은 ‘예비 전원으로 가동하다’입니다.",
         "test": 24,
         "id": "m-p2-24-23"
       },
@@ -1594,12 +1594,12 @@
               "q": "여자는 42번 용접부에 대해 무엇이라고 말하는가?",
               "choices": [
                 "작년에 보수되었다.",
-                "현재 노선에서는 하천 횡단 구간 아래에 있다.",
+                "현재 배관 경로에서는 하천 횡단 구간 아래에 있다.",
                 "압력 시험에서 떨어졌다.",
                 "다른 회사 소유이다."
               ]
             },
-            "explain": "(B) “In the current route, that weld sits under the river crossing”은 현 노선에서 42번 용접부가 하천 횡단 구간 아래에 있다는 말입니다. (A) 작년 수리, (C) 압력 시험 실패, (D) 타사 소유는 현재 위치와 다릅니다. weld는 ‘용접부’입니다."
+            "explain": "(B) “In the current route, that weld sits under the river crossing”은 현재 배관 경로에서 42번 용접부가 하천 횡단 구간 아래에 있다는 말입니다. (A)의 지난해 수리와 (D)의 소유주는 언급되지 않았습니다. (C)는 후속 검사가 필요하다는 말을 압력 시험 실패로 바꿨습니다. weld는 ‘용접부’입니다."
           },
           {
             "type": "next",
@@ -2208,7 +2208,7 @@
                 "P-320"
               ]
             },
-            "explain": "(C) “at least two hundred fifty liters a minute at thirty meters of head”는 양정 30m에서 분당 최소 250L라는 조건입니다. P-260은 260L·3kW입니다. (A)와 (B)는 양정 미달, (D)는 4kW라 배선 한도를 넘습니다. head는 ‘양정’입니다."
+            "explain": "(C) “at least two hundred fifty liters a minute at thirty meters of head”는 양정 30m에서 분당 최소 250L라는 조건입니다. P-260은 260L/min·3kW입니다. (A)와 (B)는 양정 미달, (D)는 4kW라 배선 한도를 넘습니다. head는 ‘양정’입니다."
           },
           {
             "type": "detail",
@@ -2916,7 +2916,7 @@
           },
           {
             "type": "detail",
-            "q": "What is free for sites inside the ring road?",
+            "q": "What is free for sites inside the ring road if the customer calls before Friday?",
             "choices": [
               "A longer rental period",
               "Extra panels",
@@ -2925,7 +2925,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "순환도로 안쪽 현장에는 무엇이 무료인가?",
+              "q": "고객이 금요일 전에 전화하면 순환도로 안쪽 현장에는 무엇이 무료인가?",
               "choices": [
                 "더 긴 임대 기간",
                 "추가 패널",
@@ -2933,7 +2933,7 @@
                 "배송"
               ]
             },
-            "explain": "(D) “free delivery to sites inside the Bramwell ring road”는 순환도로 안쪽 현장 배송이 무료라는 뜻입니다. (A) 기간 연장, (B) 여분 패널, (C) 모서리 부품이 무료라는 말은 아닙니다. ring road는 ‘순환도로’입니다."
+            "explain": "(D) “Call before Friday and we will include free delivery”에서 금요일 전에 전화한 순환도로 안쪽 현장에는 배송료를 받지 않는다고 합니다. (A) 기간 연장, (B) 여분 패널, (C) 모서리 부품이 무료라는 말은 아닙니다. ring road는 ‘순환도로’입니다."
           }
         ]
       },
@@ -3145,7 +3145,7 @@
                 "개장일을 유지하려면 원래 지붕 높이를 유지해야 한다."
               ]
             },
-            "explain": "(D) “the steel mill does not work weekends”라 주말 작업으로 철강 지연을 만회할 수 없습니다. (A) 지붕을 높일 수는 있고, (B) 주말로 해결되지 않으며, (C) 시공사를 바꾸라는 말도 아닙니다. opening date를 지키려면 ‘개장일’에 맞춰 원래 높이를 유지합니다."
+            "explain": "(D) 지붕을 높이면 “the steel order would be delayed by six weeks”라 개장일도 밀립니다. 예정대로 열려면 기존 높이를 유지해야 합니다. (A) 지붕을 높일 수는 있고, (B) 주말로 해결되지 않으며, (C) 시공사를 바꾸라는 말도 아닙니다. opening date는 ‘개장일’입니다."
           }
         ]
       },
@@ -3978,7 +3978,7 @@
         "test": 24,
         "type": "vocab",
         "difficulty": 2,
-        "q": "The manager asked the team to ------- the launch date because of the supplier delay.",
+        "q": "The manager asked the team to ------- the launch date by two weeks because of the supplier delay.",
         "choices": [
           "advance",
           "postpone",
@@ -3986,8 +3986,8 @@
           "arrange"
         ],
         "answer": 1,
-        "ko": "관리자는 공급업체 지연 때문에 출시일을 연기하라고 팀에 요청했다.",
-        "explain": "(B) 납품업체의 지연으로 출시일을 뒤로 미뤄야 하므로 postpone을 씁니다. (A) advance는 앞당기기, (C) announce는 공지하기, (D) arrange는 일정을 정리하기여서 늦춘다는 뜻이 없습니다. launch date는 ‘출시일’입니다."
+        "ko": "관리자는 공급업체 지연 때문에 출시일을 2주 연기하라고 팀에 요청했다.",
+        "explain": "(B) 납품업체의 지연으로 출시일을 뒤로 미뤄야 하므로 postpone을 씁니다. (A)는 2주 앞당긴다는 뜻이라 납품 지연에 맞지 않습니다. (C)는 날짜 공지, (D)는 일정을 잡는 행위라 ‘by two weeks’가 나타내는 연기 폭을 설명하지 못합니다. launch date는 ‘출시일’입니다."
       },
       {
         "id": "m-p5-24-28",
@@ -4165,13 +4165,13 @@
         "paragraphs": [
           "Welders at Calyx Fabrication used to walk to a central crib whenever they needed a different clamp or a fresh grinder wheel. The walks {1} about forty minutes of each shift across the shop.",
           "Last autumn the shop built two rolling carts that {2} the most-used tools and travel between the bays. Each cart carries clamps, wheels, and a small vise.",
-          "The change has reduced the {3} of tools between bays without adding staff. Welders now collect a tool from the cart beside their bay and return it at the end of the shift. Nothing is stored on the floor overnight.",
+          "The change has reduced the {3} of staff between the bays and the central tool crib without adding staff. Welders now collect a tool from the cart beside their bay and return it at the end of the shift. Nothing is stored on the floor overnight.",
           "Supervisors were skeptical at first, because a cart in a narrow aisle can block a forklift. {4} Drivers have also started using the carts to drop off parts. The shop now plans a third cart for the paint area."
         ],
         "paragraphsKo": [
           "칼릭스 파브리케이션의 용접공들은 다른 클램프나 새 연마 휠이 필요할 때마다 중앙 공구창고까지 걸어가야 했습니다. 그 이동은 교대마다 작업장 전체에서 약 40분을 {1}.",
           "지난가을 작업장은 가장 많이 쓰는 공구를 {2} 수 있는 이동식 카트 두 대를 만들어 작업대 사이를 오가게 했습니다. 각 카트에는 클램프와 휠, 작은 바이스가 실립니다.",
-          "이번 변경으로 인력을 늘리지 않고도 작업대 사이의 공구 {3}이 줄었습니다. 용접공은 이제 자기 작업대 옆 카트에서 공구를 꺼내 쓰고 교대가 끝날 때 돌려놓습니다. 바닥에 물건을 밤새 두지 않습니다.",
+          "이번 변경으로 인력을 늘리지 않고도 작업대와 중앙 공구창고 사이를 오가는 직원의 {3}이 줄었습니다. 용접공은 이제 자기 작업대 옆 카트에서 공구를 꺼내 쓰고 교대가 끝날 때 돌려놓습니다. 바닥에 물건을 밤새 두지 않습니다.",
           "관리자들은 처음에 회의적이었습니다. 좁은 통로의 카트가 지게차를 막을 수 있기 때문입니다. {4} 운전기사들도 부품을 내려놓으려고 카트를 쓰기 시작했습니다. 작업장은 이제 도장 구역용 카트 한 대를 더 만들 계획입니다."
         ],
         "questions": [
@@ -4221,17 +4221,17 @@
               "movable",
               "moved",
               "movement",
-              "moving"
+              "movingly"
             ],
             "ko": {
               "choices": [
                 "옮길 수 있는",
                 "옮겨진",
                 "이동",
-                "옮기는"
+                "감동적으로"
               ]
             },
-            "explain": "(C) the와 of tools 사이에는 구역 사이의 공구 이동을 나타낼 명사 movement가 옵니다. (A)는 이동 가능한 형용사, (B)는 동사 과거형이나 분사, (D)는 이동 중인 동작입니다. between bays는 ‘작업 구역 사이에서’입니다.",
+            "explain": "(C) the와 of staff 사이에는 작업대와 중앙 공구창고를 오가는 직원의 이동을 뜻하는 명사 movement가 옵니다. (A)는 이동 가능한 형용사, (B)는 동사 과거형이나 분사, (D)는 ‘감동적으로’라는 부사입니다. tool crib은 ‘공구창고’입니다.",
             "blank": 3,
             "answer": 2
           },
@@ -4278,13 +4278,13 @@
           "The forecast shows no rain for at least ten days. Dust from the haul road is already {1} visibility near the crusher, so we need to increase watering. Two more loads can be drawn from the settling pond, which remains above its summer minimum.",
           "The water truck currently makes four passes a day. {2} That should keep the dust down without turning the surface into mud. Drivers have asked for a clear rule, because the road looks dry within an hour of the last pass.",
           "Drivers should also keep their speed below 20 km/h on the watered sections. Higher speeds {3} the fine particles back into the air behind the vehicle.",
-          "The dry spell is expected to end late next week. Since Monday, the extra passes {4} part of the daily schedule. Fuel for them will be charged to the dust-control budget."
+          "The dry spell is expected to end late next week. Since Monday, the extra passes {4} listed on the revised schedule. The new six-pass rotation starts tomorrow. Fuel for the extra passes will be charged to the dust-control budget."
         ],
         "paragraphsKo": [
           "일기예보에 따르면 앞으로 열흘 이상 비가 오지 않습니다. 운반로의 먼지가 이미 파쇄기 근처 시야를 {1}. 살수를 늘려야 합니다. 침전지에서 물을 두 번 더 끌어올 수 있고, 수위는 여름 최저선 위에 있습니다.",
           "살수차는 현재 하루 네 번 왕복합니다. {2} 그러면 노면이 진흙이 되지 않으면서 먼지를 억제할 수 있습니다. 마지막 살수 후 한 시간이면 노면이 말라 보이기 때문에 운전기사들은 명확한 기준을 요청했습니다.",
           "운전기사는 살수 구간에서 속도를 시속 20킬로미터 아래로 유지해야 합니다. 속도가 높으면 미세 입자가 차량 뒤로 다시 {3}.",
-          "건조한 시기는 다음 주 말에 끝날 것으로 보입니다. 월요일부터 추가 살수는 일일 일정에 {4} 상태입니다. 추가 살수 연료비는 방진 예산에서 집행됩니다."
+          "건조한 시기는 다음 주 말에 끝날 것으로 보입니다. 월요일부터 추가 살수는 변경된 일정표에 {4} 상태입니다. 하루 여섯 번 살수하는 새 일정은 내일부터 시행합니다. 추가 살수 연료비는 방진 예산에서 집행됩니다."
         ],
         "questions": [
           {
@@ -4363,7 +4363,7 @@
                 "포함될"
               ]
             },
-            "explain": "(C) Since Monday에서 월요일부터 현재까지 추가 살수가 일정에 들어 있다는 뜻이므로 have been을 씁니다. (A) are는 현재 상태, (B) were는 끝난 과거, (D) will be는 앞으로의 상태를 나타냅니다. since Monday는 ‘월요일부터 지금까지’입니다.",
+            "explain": "(C) Since Monday에서 월요일부터 현재까지 새 일정표에 추가 살수가 올라 있다는 뜻이므로 have been을 씁니다. (A) are는 현재 상태, (B) were는 끝난 과거, (D) will be는 앞으로의 상태를 나타냅니다. since Monday는 ‘월요일부터 지금까지’입니다.",
             "blank": 4,
             "answer": 2
           }
@@ -5354,7 +5354,7 @@
             "q": "Why was the fuel card declined?",
             "choices": [
               "The card had expired.",
-              "The daily spending limit was reached.",
+              "The requested authorization exceeded the daily limit.",
               "The station's pump was broken.",
               "The driver used the wrong vehicle."
             ],
@@ -5363,7 +5363,7 @@
               "q": "연료 카드가 거절된 이유는 무엇인가?",
               "choices": [
                 "카드가 만료되었다.",
-                "일일 지출 한도에 도달했다.",
+                "요청한 승인 금액이 일일 한도를 넘었다.",
                 "주유소 펌프가 고장 났다.",
                 "기사가 다른 차량을 사용했다."
               ]
@@ -5763,7 +5763,7 @@
               "Hello,",
               "I am sending my claim for four purchases made this month, with the receipts attached.",
               "On 16 February I bought a torque wrench for $180. My supervisor approved it by e-mail the day before, and I have attached that message. On 12 February I bought a set of drill bits for $60; the stores had none in the size we needed for the press guards.",
-              "On 19 February I bought two pairs of cut-resistant gloves for $40, because the stores had run out and the night shift had nothing to wear. Finally, on 22 February I bought a vibration meter for $620. My supervisor approved the purchase in advance, and I obtained three written quotations. The cheapest was from Elmbury Instruments.",
+              "On 19 February I bought two pairs of cut-resistant gloves for $40, because the stores had run out and the night shift had nothing to wear. Finally, on 22 February I bought a vibration meter for $620. My supervisor approved the purchase in advance, and I attached all three written quotations to this claim. The cheapest was from Elmbury Instruments.",
               "Please tell me whether all four will be paid. If one of them cannot be, I would like to know before I order anything else."
             ]
           }
@@ -5795,7 +5795,7 @@
               "안녕하세요.",
               "이번 달에 한 네 건의 구입에 대한 청구서를 영수증과 함께 보냅니다.",
               "2월 16일에 토크 렌치를 180달러에 샀습니다. 상사가 전날 이메일로 승인했고 그 메시지도 첨부했습니다. 2월 12일에는 드릴 비트 세트를 60달러에 샀는데, 프레스 가드에 필요한 크기가 창고에 없었습니다.",
-              "2월 19일에는 절단 방지 장갑 두 켤레를 40달러에 샀습니다. 창고가 떨어져 야간 근무조가 착용할 것이 없었기 때문입니다. 마지막으로 2월 22일에는 진동 측정기를 620달러에 샀습니다. 구매 전에 상사의 승인을 받고 서면 견적 세 부를 모았습니다. 가장 싼 곳은 엘름버리 인스트루먼츠였습니다.",
+              "2월 19일에는 절단 방지 장갑 두 켤레를 40달러에 샀습니다. 창고가 떨어져 야간 근무조가 착용할 것이 없었기 때문입니다. 마지막으로 2월 22일에는 진동 측정기를 620달러에 샀습니다. 구매 전에 상사의 승인을 받고 청구서에 서면 견적 세 부를 모두 첨부했습니다. 가장 싼 곳은 엘름버리 인스트루먼츠였습니다.",
               "네 건 모두 지급되는지 알려 주십시오. 지급되지 않는 것이 있다면 더 주문하기 전에 알고 싶습니다."
             ]
           }
@@ -5841,7 +5841,7 @@
                 "진동 측정기"
               ]
             },
-            "explain": "(C) “Personal protective equipment … is never reimbursed”라 장갑은 창고에 재고가 없어도 돌려받지 못합니다. (A)는 사전 승인, (B)는 100달러 미만, (D)는 승인과 견적 세 장을 마련했습니다. reimburse는 ‘지출한 비용을 돌려주다’입니다.",
+            "explain": "(C) “Personal protective equipment … is never reimbursed”라 장갑은 창고에 재고가 없어도 돌려받지 못합니다. (A)는 사전 승인, (B)는 100달러 미만, (D)는 사전 승인을 받았고 견적 세 부를 청구에 첨부했습니다. reimburse는 ‘지출한 비용을 돌려주다’입니다.",
             "crossRef": true
           },
           {
@@ -6588,7 +6588,7 @@
                 "11월 연례 점검까지"
               ]
             },
-            "explain": "(B) 빔이 핀에서 빠져 빨간 등급이고 안내에 “repair red damage within 14 days”라고 돼 있습니다. (A) 5영업일은 보고서 전달, (C) 28일은 주황 등급 교체, (D) 11월은 정기 검사 주기입니다. unload는 ‘짐을 내려 비우다’입니다.",
+            "explain": "(B) 빔이 핀에서 빠져 빨간 등급이고 안내에 “repair red damage within 14 days”라고 돼 있습니다. (A) 5영업일은 보고서 전달, (C) 28일은 황색 등급 교체, (D) 11월은 정기 검사 주기입니다. unload는 ‘짐을 내려 비우다’입니다.",
             "crossRef": true
           },
           {
