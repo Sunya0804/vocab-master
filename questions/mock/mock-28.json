@@ -1336,7 +1336,7 @@
           },
           {
             "s": "W",
-            "t": "It no longer signs in school accounts, and the link itself will be removed in a week. Please tell students to save the new one."
+            "t": "You can no longer use it to sign in with a school account, and the link itself will be removed in a week. Please tell students to save the new one."
           },
           {
             "s": "M",
@@ -1665,7 +1665,7 @@
           },
           {
             "s": "M",
-            "t": "The print room finished three hundred eighty booklets. The last box is still in the dryer because the wet ink smudged."
+            "t": "The print room finished three hundred eighty booklets. The last batch is still in the dryer because we had to reprint some pages after the wet ink smudged."
           },
           {
             "s": "M2",
@@ -1694,7 +1694,7 @@
         ],
         "scriptKo": [
           "금요일 시험 문제지 묶음은 오늘 밤에 봉인하고 수량을 확인해야 해요. 응시자가 사백 명이고 시험실이 열두 개입니다.",
-          "인쇄실에서 문제지를 삼백여든 부 만들었어요. 마지막 상자는 마르지 않은 잉크가 번져서 아직 건조기에 있습니다.",
+          "인쇄실에서 문제지를 삼백여든 부 만들었어요. 마르지 않은 잉크가 번진 쪽을 다시 인쇄하느라 마지막 분량은 아직 건조기에 있어요.",
           "각 시험실에는 여분 답안지가 든 봉투도 필요해요. 문제지를 마무리하시는 동안 저는 여분 답안지를 세어 둘게요.",
           "그렇게 해 주세요. 봉투마다 답안지가 정확히 다섯 장 들어가야 하고, 앞면에 시험실 번호를 써야 해요.",
           "건조기가 사십 분 더 필요해요. 기다리면 여덟 시쯤 끝납니다.",
@@ -1729,7 +1729,7 @@
             "type": "reason",
             "q": "Why are the last booklets still in the dryer?",
             "choices": [
-              "They were printed twice.",
+              "The dryer had jammed.",
               "The paper was too warm.",
               "The count was wrong.",
               "Their ink smudged."
@@ -1738,13 +1738,13 @@
             "ko": {
               "q": "마지막 문제지가 아직 건조기에 있는 이유는 무엇인가?",
               "choices": [
-                "두 번 인쇄되었다.",
+                "건조기가 막혔다.",
                 "종이가 너무 따뜻했다.",
                 "수량이 잘못되었다.",
                 "잉크가 번졌다."
               ]
             },
-            "explain": "(D) “the wet ink smudged”라 마르지 않은 잉크가 번져 마지막 문제지가 건조기에 남아 있습니다. (A) 중복 인쇄와 (C) 수량 오류는 언급하지 않습니다. (B) 따뜻한 종이가 붙는 문제는 인쇄 후 봉인 단계의 주의 사항입니다. smudge는 ‘번지다’입니다."
+            "explain": "(D) “the wet ink smudged”라 마르지 않은 잉크가 번져 일부를 다시 인쇄한 탓에 마지막 문제지는 아직 건조 중입니다. (A) 건조기가 막혔거나 (C) 수량을 잘못 세었다는 말은 없습니다. (B) 따뜻한 종이가 붙는 문제는 인쇄 후 봉인 단계의 주의 사항입니다. smudge는 ‘번지다’입니다."
           },
           {
             "type": "next",
@@ -3942,12 +3942,12 @@
         "choices": [
           "are extended",
           "will be extended",
-          "extends",
+          "being extended",
           "be extended"
         ],
         "answer": 3,
         "ko": "위원회는 그 연구비 지원 기간을 1년 더 연장하도록 권고했다.",
-        "explain": "(D) 위원회가 지원 기간을 1년 늘리라고 권고하는 내용입니다. 권고의 that절에서 동사원형 be와 과거분사 extended를 써서 지원 기간을 늘리는 수동의 뜻을 나타냅니다. (A) are extended는 단수인 the grant와 수가 맞지 않습니다. (B) will be extended는 미래의 사실을 진술하는 형태이고, (C) extends는 지원금이 직접 연장하는 능동형입니다. extend a grant는 ‘지원 기간을 늘리다’입니다."
+        "explain": "(D) 위원회가 지원 기간을 1년 늘리라고 권고하는 내용입니다. 권고의 that절에서 동사원형 be와 과거분사 extended를 써서 지원 기간을 늘리는 수동의 뜻을 나타냅니다. (A) are extended는 단수인 the grant와 수가 맞지 않습니다. (B) will be extended는 미래의 사실을 진술하는 형태이고, (C) being extended에는 that절의 서술어가 될 정형 동사가 없습니다. extend a grant는 ‘지원 기간을 늘리다’입니다."
       },
       {
         "id": "m-p5-28-16",
@@ -5839,7 +5839,7 @@
             ],
             "body": [
               "저자들은 왜 어떤 원고는 3주 만에 심사가 끝나고 어떤 원고는 넉 달이 걸리는지 자주 묻습니다. 오린스 아카데믹에서는 그 답이 대개 논문의 질이 아니라 심사자의 사정에 있습니다. 이 학술지는 한 해 약 90편을 출판하며, 모든 지연은 온라인 진행 조회 화면에서 저자에게 그대로 보입니다.",
-              "모든 원고는 심사자 두 명에게 보내집니다. 초청을 수락한 심사자는 21일 안에 의견을 보내야 하며, 시스템은 14일째에 독촉 메시지를 보냅니다. 심사자가 초청을 수락한 날로부터 28일 뒤에도 의견이 도착하지 않으면 편집자는 그날 대체 심사자를 초청합니다. 대기 기간은 대체 심사자가 수락한 날부터 다시 시작됩니다. 심사자는 보수를 받지 않으며 대부분 본인의 전임 업무를 병행합니다.",
+              "모든 원고는 심사자 두 명에게 보내집니다. 초청을 수락한 심사자는 21일 안에 의견을 보내야 하며, 시스템은 14일째에 독촉 메시지를 보냅니다. 심사자가 초청을 수락한 날로부터 28일 뒤에도 의견이 도착하지 않으면 편집자는 그날 대체 심사자를 초청합니다. 대기 기간은 대체 심사자가 수락한 날부터 다시 시작됩니다. 심사자는 보수를 받지 않으며 상당수는 별도의 전임 직무를 갖고 있습니다.",
               "지난해 투고부터 첫 결정까지 걸린 기간의 중앙값은 47일이었지만, 그 수치 뒤에는 긴 꼬리가 숨어 있었습니다. 원고 열두 편 중 한 편은 100일이 넘게 걸렸고, 거의 항상 세 번째 심사자를 구해야 했기 때문입니다. 편집부는 이제 저자에게 가능한 심사자 네 명을 추천해 달라고 요청하지만, 편집자가 반드시 그들을 써야 하는 것은 아닙니다. 사무국은 심사자별 수락 빈도도 기록해, 반복해서 거절하는 사람에게는 초청을 보내지 않습니다.",
               "투고 원고의 약 3분의 1은 학술지의 범위를 벗어나므로 심사 없이 반송되며, 대개 5일 안에 처리됩니다."
             ]
@@ -5940,7 +5940,7 @@
           },
           {
             "type": "inference",
-            "q": "For which manuscript will a replacement reviewer be invited on February 20?",
+            "q": "If no further comments arrive, for which manuscript will a replacement reviewer be invited on February 20?",
             "choices": [
               "PA-1180",
               "PA-1196",
@@ -5949,7 +5949,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "2월 20일에 대체 심사자가 초청될 원고는 어느 것인가?",
+              "q": "심사 의견이 더 들어오지 않는다면 2월 20일에 대체 심사자가 초청될 원고는 어느 것인가?",
               "choices": [
                 "PA-1180",
                 "PA-1196",
