@@ -320,7 +320,7 @@
         "difficulty": 2,
         "q": "Where should the new hires park on their first day?",
         "choices": [
-          "A park with a fountain.",
+          "The park fountain was repaired.",
           "Their first day is Monday.",
           "I'll send them a map with the details."
         ],
@@ -328,7 +328,7 @@
         "ko": {
           "q": "신입 직원들은 첫날 어디에 주차해야 해요?",
           "choices": [
-            "분수가 있는 공원이요.",
+            "공원 분수를 수리했어요.",
             "그들의 첫 출근은 월요일이에요.",
             "자세한 내용이 담긴 지도를 보내 줄게요."
           ]
@@ -337,7 +337,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "“I'll send them a map with the details”는 주차 위치를 자세히 표시한 지도를 보낸다는 뜻이다. 새 직원에게 안내할 방법인 (C)다. (A)의 park는 분수가 있는 공원이고, (B)는 첫 출근 요일이다.",
+        "explain": "“I'll send them a map with the details”는 주차 위치를 자세히 표시한 지도를 보낸다는 뜻이다. 새 직원에게 안내할 방법인 (C)다. (A)의 park는 수리한 분수가 있는 공원을 뜻하고, (B)는 첫 출근 요일이다.",
         "test": 19,
         "id": "m-p2-19-06"
       },
@@ -727,7 +727,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "“Reception controls the thermostat remotely”는 접수처에서 난방 온도계를 원격 조작한다는 뜻이다. 실내 온도를 올리려면 그쪽에 말해야 한다는 (A)다. (B)의 turn in은 보고서 제출이고, (C)의 heat wave는 무더위다.",
+        "explain": "“Reception controls the thermostat remotely”는 접수처에서 난방 온도 조절기를 원격으로 제어한다는 뜻이다. 실내 온도를 올리려면 그쪽에 말해야 한다는 (A)다. (B)의 turn in은 보고서 제출이고, (C)의 heat wave는 무더위다.",
         "test": 19,
         "id": "m-p2-19-21"
       },
@@ -805,7 +805,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "“Finance hasn't approved it yet”은 재무팀이 아직 예산을 승인하지 않았다는 뜻이다. 액수가 정해지지 않았으므로 (B)다. (A)의 party는 여섯 명 일행이고, (C)는 휴일 시작 시점으로 행사비와 다르다.",
+        "explain": "“Finance hasn't approved it yet”은 재무팀이 아직 예산을 승인하지 않았다는 뜻이다. 승인받은 액수를 아직 알려 줄 수 없으므로 (B)다. (A)의 party는 여섯 명 일행이고, (C)는 휴일 시작 시점으로 행사비와 다르다.",
         "test": 19,
         "id": "m-p2-19-24"
       },
@@ -1992,9 +1992,9 @@
           "rows": [
             [
               "Box",
-              "Length",
-              "Width",
-              "Height"
+              "Internal length (cm)",
+              "Internal width (cm)",
+              "Internal height (cm)"
             ],
             [
               "S2",
@@ -2063,7 +2063,7 @@
                 "L2"
               ]
             },
-            "explain": "“at least two centimeters of foam on every side”는 양옆에 각각 최소 2cm씩 둔다는 뜻이다. 필요한 치수 39×29×14cm를 충족하는 최소 상자는 (A) M1이다. (B)는 전부 작고, (C)는 높이가 12cm뿐이다. (D)는 넣을 수 있지만 더 크다."
+            "explain": "“at least two centimeters of foam on every side”는 상자 안에서 스피커의 앞뒤, 좌우, 위아래에 각각 최소 2cm를 비워야 한다는 뜻이다. 필요한 내부 치수 39×29×14cm를 충족하는 최소 상자는 (A) M1이다. (B)는 전부 작고, (C)는 높이가 12cm뿐이다. (D)는 넣을 수 있지만 더 크다."
           },
           {
             "type": "detail",
@@ -2254,7 +2254,7 @@
           "큰 고객이 토요일에 주문품을 찾으러 와서, 창고 카운터에 네 시간 근무할 사람이 한 명 더 필요해요.",
           "회사 규정상 초과 근무는 1인당 주 10시간까지라는 걸 기억하세요.",
           "맞아요. 그러니 누구를 고르든 네 시간을 더해도 그 안에 들어와야 해요.",
-          "준이 지금까지 시간이 가장 적지만, 이번 주말에 누나 결혼식에 가요.",
+          "준이 지금까지 시간이 가장 적지만, 이번 주말에 여자 형제의 결혼식에 가요.",
           "그럼 정해졌네요. 오늘 급여팀에 초과 근무 신청을 보낼게요.",
           "그리고 그 사람에게 토요일에는 카운터가 8시가 아니라 7시에 연다고 꼭 알려 주세요."
         ],
@@ -2601,7 +2601,7 @@
           "강한 바람으로 오늘 저녁 페리 운항이 지연될 수 있으니, 페리로 출퇴근하는 분은 퇴근 전에 운항표를 확인하시기 바랍니다.",
           "내일은 최고 기온이 12도에 그치며 쌀쌀하겠지만, 비는 오전 중반이면 그치겠습니다.",
           "주말은 건조하고 맑겠습니다. 리버사이드 공원 야외 음식 축제에는 좋은 소식이네요.",
-          "광고 후 교통 정보가 이어지니 채널을 고정해 주세요."
+          "지금 나가는 안내가 끝나면 교통 정보가 이어지니 채널을 고정해 주세요."
         ],
         "graphic": null,
         "questions": [
@@ -3722,14 +3722,14 @@
         "difficulty": 1,
         "q": "The company's sustainability report ------- every year in April.",
         "choices": [
-          "publishes",
+          "publish",
           "is published",
           "publishing",
-          "has published"
+          "have been published"
         ],
         "answer": 1,
         "ko": "그 회사의 지속 가능성 보고서는 매년 4월에 발간된다.",
-        "explain": "“every year in April”은 해마다 4월이라는 반복 시점이다. 보고서가 발행을 받는 단수 주어라 (B) 현재 수동형이다. (A)와 (D)는 보고서를 발행 주체로 둔 능동형이고, (C)는 분사만 있다. sustainability report는 ‘지속 가능성 보고서’이다."
+        "explain": "“every year in April”은 해마다 4월이라는 반복 시점이다. 단수 주어 report가 해마다 발간된다는 (B) 현재 수동형이 맞다. (A) publish와 (D) have been published의 동사 형태는 단수 주어에 맞지 않는다. (C) publishing은 분사라 그 자체로 문장의 정형동사가 될 수 없다."
       },
       {
         "id": "m-p5-19-18",
@@ -3958,9 +3958,9 @@
           "Most of our clients pay a fixed monthly fee. {4}, businesses that receive only a few calls can choose to pay per call instead."
         ],
         "paragraphsKo": [
-          "직원들이 회의 중이거나 현장에 나가 있을 때 고객 전화가 응답되지 않을 수 있습니다. 콜모어 전화 응대 서비스는 귀사 이름으로 전화를 {1} 응대하고 자세한 메시지를 받아 몇 분 안에 전달하는 숙련된 안내원을 제공합니다.",
-          "메시지는 고객사에 이메일로만 {2} 전달되곤 했습니다. 컴퓨터 앞에 없을 때 급한 전화를 놓쳤다는 고객사가 많아서, 이제는 모든 메시지를 원하시는 휴대 전화로 문자로도 보냅니다. {3} 급한 전화는 근무 중인 관리자에게 바로 연결할 수도 있습니다.",
-          "대부분의 고객사는 월 고정 요금을 냅니다. {4} 하지만 전화가 적게 오는 업체는 대신 통화당 요금을 선택할 수 있습니다."
+          "직원들이 회의 중이거나 현장에 나가 있을 때 고객 전화가 응답되지 않을 수 있습니다. 콜모어 전화 응대 서비스는 귀사 이름으로 전화를 {1} 자세한 메시지를 받아 몇 분 안에 전달하는 숙련된 안내원을 제공합니다.",
+          "메시지는 고객사에 이메일로만 {2}. 컴퓨터 앞에 없을 때 급한 전화를 놓쳤다는 고객사가 많아서, 이제는 모든 메시지를 원하시는 휴대 전화로 문자로도 보냅니다. {3} 급한 전화는 근무 중인 관리자에게 바로 연결할 수도 있습니다.",
+          "대부분의 고객사는 월 고정 요금을 냅니다. {4}, 전화가 적게 오는 업체는 대신 통화당 요금을 선택할 수 있습니다."
         ],
         "questions": [
           {
@@ -3973,10 +3973,10 @@
             ],
             "ko": {
               "choices": [
-                "금지하다",
-                "간과하다",
-                "처리하다",
-                "끊다"
+                "금지하고",
+                "간과하고",
+                "처리하고",
+                "끊고"
               ]
             },
             "explain": "“take detailed messages, and pass them on within minutes”는 상세한 메모를 받아 바로 전달한다는 뜻이다. 전화를 처리하는 (C) handle이 맞다. (A) 금지, (B) 간과, (D) 연결을 끊는 동작은 응대와 맞지 않는다. take a message는 ‘전할 말을 받아 적다’이다.",
@@ -4067,8 +4067,8 @@
           "Please bring parcels to the mailroom by 2:30 P.M. so that our staff have time to print the shipping {2}. Parcels that arrive later will be sent the next working day and will be kept in a locked cabinet overnight. If a delivery is urgent, the mailroom can {3} a same-day courier for an extra fee. {4} Thank you for your cooperation."
         ],
         "paragraphsKo": [
-          "월요일부터 택배 회사는 발송 소포를 오후 5시가 아니라 오후 3시에 수거합니다. 이 결정은 오후 경로를 재편한 택배 회사가 {1} 전적으로 내린 것입니다. 저희도 새 일정을 어제야 통보받았습니다. 매일 오후 고객에게 견본을 보내는 부서가 가장 큰 영향을 받을 것입니다.",
-          "직원들이 배송 {2} 라벨을 출력할 시간이 있도록 오후 2시 30분까지 소포를 우편실로 가져와 주십시오. 그보다 늦게 도착한 소포는 밤사이 잠금 보관함에 보관되었다가 다음 근무일에 발송됩니다. 급한 배송은 추가 요금을 내면 우편실에서 당일 택배를 {3} 마련해 드릴 수 있습니다. {4} 협조에 감사드립니다."
+          "월요일부터 택배 회사는 발송 소포를 오후 5시가 아니라 오후 3시에 수거합니다. 이 결정은 오후 경로를 재편한 택배 회사가 {1} 내린 것입니다. 저희도 새 일정을 어제야 통보받았습니다. 매일 오후 고객에게 견본을 보내는 부서가 가장 큰 영향을 받을 것입니다.",
+          "직원들이 배송 {2} 인쇄를 마칠 시간이 있도록 오후 2시 30분까지 소포를 우편실로 가져와 주십시오. 그보다 늦게 도착한 소포는 밤사이 잠금 보관함에 보관되었다가 다음 근무일에 발송됩니다. 급한 배송은 추가 요금을 내면 우편실에서 당일 택배를 {3} 드릴 수 있습니다. {4} 협조에 감사드립니다."
         ],
         "questions": [
           {
@@ -4121,10 +4121,10 @@
             ],
             "ko": {
               "choices": [
-                "참석하다",
-                "마련하다",
-                "여유가 되다",
-                "감탄하다"
+                "참석해",
+                "마련해",
+                "감당해",
+                "감탄해"
               ]
             },
             "explain": "“a same-day courier for an extra fee”는 추가 요금을 내고 당일 배송한다는 뜻이다. 배송을 주선하는 (B) arrange가 맞다. (A) 참석하거나 (D) 감탄하는 동작은 주문을 잡지 않는다. (C) 비용을 감당함은 여기서 우편실의 역할이 아니다.",
@@ -4177,8 +4177,8 @@
         ],
         "paragraphsKo": [
           "노스웨스트 포장 박람회 부스를 예약해 주셔서 감사합니다. 작년에는 출품자들이 전시물을 전시장으로 직접 보냈고, 일부 상자는 몇 시간씩 밖에서 기다렸습니다. 이를 막기 위해 올해 행사의 방식을 바꾸었습니다. 브래녹 로지스틱스가 이 행사 배송을 맡는 것은 이번이 처음입니다.",
-          "모든 배송은 협력사인 브래녹 로지스틱스가 {1} 처리할 것입니다. 박람회 개막 최소 5일 전까지 상자가 브래녹 창고에 도착하도록 보내 주십시오. 그때까지 도착한 상자는 무료로 보관되며 설치일에 귀사 부스로 옮겨집니다. {2} 하지만 그보다 늦게 도착하는 상자에는 일일 취급 수수료가 부과됩니다.",
-          "브래녹 직원이 귀사 상자를 {3} 식별할 수 있도록 상자마다 회사 이름과 부스 번호를 적은 라벨을 붙여 주십시오. {4} 그 밖의 질문은 출품자 서비스팀이 답해 드립니다."
+          "모든 배송은 협력사인 브래녹 로지스틱스를 통해 {1}. 박람회 개막 최소 5일 전까지 상자가 브래녹 창고에 도착하도록 보내 주십시오. 그때까지 도착한 상자는 무료로 보관되며 설치일에 귀사 부스로 옮겨집니다. {2}, 그보다 늦게 도착하는 상자에는 일일 취급 수수료가 부과됩니다.",
+          "브래녹 직원이 귀사 상자를 {3} 수 있도록 상자마다 회사 이름과 부스 번호를 적은 라벨을 붙여 주십시오. {4} 그 밖의 질문은 출품자 서비스팀이 답해 드립니다."
         ],
         "questions": [
           {
@@ -4231,10 +4231,10 @@
             ],
             "ko": {
               "choices": [
-                "보험에 들다",
-                "수리하다",
-                "조립하다",
-                "식별하다"
+                "보험에 가입할",
+                "수리할",
+                "조립할",
+                "식별할"
               ]
             },
             "explain": "“attach a label showing your company name and booth number”는 상자에 회사명과 부스 번호를 붙인다는 뜻이다. 어느 출품자 것인지 식별하는 (D) identify다. (A) 보험에 넣거나 (B) 수리, (C) 조립하는 데 쓰는 라벨이 아니다.",
@@ -4286,9 +4286,9 @@
           "I understand that your price per license becomes {3} lower once an order reaches 100 licenses. Even so, paying for five unused licenses would cost us more than the discount would save. If your team is able to {4} the volume discount to an order of 95, we would be glad to sign a three-year agreement."
         ],
         "paragraphsKo": [
-          "귀사 프로젝트 관리 소프트웨어 라이선스 120개에 대한 현재 계약은 12월 1일에 끝납니다. 저희 엔지니어링 부서에는 {1} 더 이상 그만큼의 라이선스가 필요하지 않습니다. 3월에 부서의 25개 직위가 협력사로 옮겨 갔고, 그 회사는 자체 소프트웨어를 씁니다.",
+          "귀사 프로젝트 관리 소프트웨어 라이선스 120개에 대한 현재 계약은 12월 1일에 끝납니다. 저희 엔지니어링 부서는 그만큼의 라이선스를 {1}. 3월에 부서의 25개 직위가 협력사로 옮겨 갔고, 그 회사는 자체 소프트웨어를 씁니다.",
           "{2} 따라서 120개가 아니라 95개만 갱신하고자 합니다.",
-          "주문이 100개에 이르면 라이선스당 가격이 {3} 상당히 낮아진다는 점은 알고 있습니다. 그렇더라도 쓰지 않는 라이선스 5개 값을 내는 것이 할인으로 절약되는 금액보다 큽니다. 귀사가 95개 주문에도 수량 할인을 {4} 확대 적용해 주실 수 있다면 기꺼이 3년 계약을 맺겠습니다."
+          "주문이 100개에 이르면 라이선스당 가격이 {3} 낮아진다는 점은 알고 있습니다. 그렇더라도 쓰지 않는 라이선스 5개 값을 내는 것이 할인으로 절약되는 금액보다 큽니다. 귀사가 95개 주문에도 수량 할인을 {4} 주실 수 있다면 기꺼이 3년 계약을 맺겠습니다."
         ],
         "questions": [
           {
@@ -4361,10 +4361,10 @@
             ],
             "ko": {
               "choices": [
-                "철회하다",
-                "폐지하다",
-                "확대 적용하다",
-                "줄이다"
+                "철회해",
+                "폐지해",
+                "확대 적용해",
+                "줄여"
               ]
             },
             "explain": "“to an order of 95”는 기존 할인 범위를 95개 계약에까지 넓히라는 뜻이다. 그래서 (C) extend다. (A) 할인 철회, (B) 폐지, (D) 할인 축소라면 95개에도 할인 적용이라는 요구와 달라진다.",
@@ -4836,7 +4836,7 @@
             "q": "What is included in the participation fee?",
             "choices": [
               "Travel expenses",
-              "A thirty-minute advertisement",
+              "Advertising space in the fair program",
               "Meals for two people",
               "A list of student addresses"
             ],
@@ -4845,12 +4845,12 @@
               "q": "참가비에 무엇이 포함되는가?",
               "choices": [
                 "교통비",
-                "30분 광고",
+                "행사 안내책자의 광고 지면",
                 "두 사람의 식사",
                 "학생 주소 목록"
               ]
             },
-            "explain": "“includes lunch for two representatives”는 참가비에 담당자 두 사람 점심이 포함된다는 뜻이라 (C)다. (A) 교통비는 지원하지 않는다. (B) 강연장은 별도 신청이고, (D) 제공되는 것은 학생 주소가 아닌 과정 목록이다."
+            "explain": "“includes lunch for two representatives”는 참가비에 담당자 두 사람 점심이 포함된다는 뜻이라 (C)다. (A) 교통비는 지원하지 않는다. (B) 기업 설명용 강의실은 신청할 수 있지만 행사 안내책자 광고는 언급되지 않고, (D) 제공되는 것은 학생 주소가 아닌 과정 목록이다."
           },
           {
             "type": "inference",
@@ -5465,7 +5465,7 @@
                 "고객 혼자 점검한다."
               ]
             },
-            "explain": "“the same rate as weekday work for projects of more than five days”는 5일 초과 공사만 주말과 평일 단가가 같다는 뜻이다. 3일은 주말이 비쌀 수 있어 (A)다. (B) 예약금은 20%이고, (C) 점포도 가능하다. (D) 현장 점검에는 관리자가 동행한다. at the same rate는 ‘같은 요율로’라는 뜻이다."
+            "explain": "“the same rate as weekday work for projects of more than five days”는 5일을 넘는 공사에는 주말에도 평일 단가를 적용한다는 뜻이다. 사흘짜리 공사에는 그 단가가 보장되지 않아 주말에 더 비쌀 수도 있으므로 (A)다. (B) 예약금은 20%이고, (C) 점포도 가능하다. (D) 현장 점검에는 관리자가 동행한다. at the same rate는 ‘같은 요율로’라는 뜻이다."
           },
           {
             "type": "insertion",
