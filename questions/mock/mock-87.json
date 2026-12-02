@@ -1163,7 +1163,7 @@
         "script": [
           {
             "s": "W",
-            "t": "The hand stamp on these receipts is hard to read, especially where the cashier presses it over the date printed by the register."
+            "t": "The hand stamp on these receipts is hard to read, especially where the supervisor presses it over the date printed by the register."
           },
           {
             "s": "M",
@@ -1187,7 +1187,7 @@
           }
         ],
         "scriptKo": [
-          "이 영수증에 찍힌 도장이 읽기 어려워요. 특히 계산원이 계산대에서 출력한 날짜 위에 찍은 경우요.",
+          "이 영수증에 찍힌 도장이 읽기 어려워요. 특히 계산대에서 인쇄한 날짜 위에 감독자가 도장을 찍은 경우요.",
           "상품을 교환하면 감독자가 영수증에 도장을 찍어요. 예전 양식은 바로 그 용도로 맨 아래에 빈 띠가 있었죠.",
           "새 용지 롤은 폭이 좁아서 그 빈 띠가 없어졌어요. 뒤쪽에 도장을 찍어도 점검할 때 알아볼 수 있을까요?",
           "모든 직원이 영수증을 뒤집어 봐야 한다는 걸 알아야 해요.",
@@ -2651,7 +2651,7 @@
                 "이전 설치 사진을 보여 줬다.",
                 "인쇄 안내서에 맞춰 사진 크기를 바꿨다.",
                 "설치 기사에게 주려고 사진을 인쇄했다.",
-                "부품을 화면 옆에 대 보았다."
+                "기존 부품을 화면에 대 보았다."
               ],
               "q": "일부 고객은 상품 사진을 어떻게 이용했는가?"
             },
@@ -3554,7 +3554,7 @@
         ],
         "answer": 0,
         "ko": "발송 담당자는 낱개 가격을 상자 단위 가격과 구분하려고 항목별 줄 옆에 적었다.",
-        "explain": "(A) distinguish A from B로 낱개 가격을 상자 가격과 구별한다. (B)의 제외, (C)의 부과, (D)의 차용은 가격 옆에 항목을 적어 두 금액을 식별하게 하는 일과 의미가 다르다. unit cost 단가."
+        "explain": "(A) distinguish A from B로 낱개 가격을 상자 가격과 구별한다. (B)의 제외, (C)의 부과, (D)의 차용은 항목 옆에 낱개 가격을 적어 두 금액을 식별하게 하는 일과 의미가 다르다. unit cost 단가."
       },
       {
         "id": "m-p5-87-03",
@@ -3773,12 +3773,12 @@
         "choices": [
           "partition",
           "stool",
-          "shelf",
+          "floor tile",
           "lid"
         ],
         "answer": 0,
         "ko": "움직이는 칸막이가 대기 장소와 계산 대기 줄을 나누며, 할인 행사가 없을 때는 납작하게 접어 둘 수 있다.",
-        "explain": "(A) partition은 대기 공간과 계산 줄을 나누는 접이식 칸막이다. (B)의 의자나 (D)의 뚜껑은 그 두 구역을 구획하는 물체가 아니며 (C)는 칸막이 기능이 아닌 선반을 말한다. partition 칸막이."
+        "explain": "(A) partition은 대기 공간과 계산 줄을 나누는 접이식 칸막이다. (B)의 의자나 (D)의 뚜껑은 그 두 구역을 구획하는 물체가 아니며 (C)는 바닥에 까는 타일이므로 두 구역을 나누거나 접어 둘 수 없다. partition 칸막이."
       },
       {
         "id": "m-p5-87-17",
@@ -3883,14 +3883,14 @@
         "difficulty": 3,
         "q": "After a customer complained that the care guide used too many technical terms, the publisher agreed to ------- it in plain language.",
         "choices": [
-          "reprint",
+          "archive",
           "resell",
           "rebind",
           "rewrite"
         ],
         "answer": 3,
         "ko": "관리 안내서에 전문 용어가 너무 많다는 불만을 받고 발행사는 쉽게 이해할 수 있는 표현으로 다시 쓰기로 했다.",
-        "explain": "(D) rewrite는 쉬운 언어로 기술 표현을 바꾸어 다시 쓰는 일이다. (A)의 재인쇄, (B)의 재판매, (C)의 제본 변경은 안내서의 표현을 바꾸지 않는다. plain language 쉬운 말."
+        "explain": "(D) rewrite는 쉬운 언어로 기술 표현을 바꾸어 다시 쓰는 일이다. (A)의 보관, (B)의 재판매, (C)의 제본 변경은 안내서의 표현을 바꾸지 않는다. plain language 쉬운 말."
       },
       {
         "id": "m-p5-87-24",
@@ -4299,7 +4299,7 @@
             "ko": {
               "choices": [
                 "새 블록을 달 때 그 지점 위에 작은 틈을 남겨 두겠습니다.",
-                "기존 블록은 접힌 받침대에 직접 닿았습니다.",
+                "기존 블록은 접힌 받침대를 직접 눌렀습니다.",
                 "작업자는 뚜껑 아래의 틈을 없앨 것입니다.",
                 "기존 페인트와 색을 똑같이 맞출 수 있습니다."
               ]
@@ -4395,7 +4395,7 @@
             "type": "vocab",
             "choices": [
               "reserved",
-              "claimed",
+              "lost",
               "refunded",
               "broken"
             ],
@@ -4403,12 +4403,12 @@
             "ko": {
               "choices": [
                 "남겨 뒀는지",
-                "받아 갔는지",
+                "분실했는지",
                 "환불했는지",
                 "망가졌는지"
               ]
             },
-            "explain": "(A) reserved가 지금 쓰는 서랍과 다음 조에 남겨 둔 서랍을 대조한다. (B)의 이미 차지한 상태, (C)의 환불, (D)의 고장은 다음 근무조의 사용을 위해 확보된 상태가 아니다. incoming shift 다음 근무조."
+            "explain": "(A) reserved가 지금 쓰는 서랍과 다음 조에 남겨 둔 서랍을 대조한다. (B)의 분실, (C)의 환불, (D)의 고장은 다음 근무조의 사용을 위해 확보된 상태가 아니다. incoming shift 다음 근무조."
           },
           {
             "blank": 4,
@@ -5177,7 +5177,7 @@
           {
             "title": "매장 시스템 전환",
             "lines": [
-              "7:31 A.M. 헥터 아이브스: 오늘 재고를 셀 감사 화면은 준비됐는데 기본 보기에는 선반 재고와 예비 재고실의 상자 상품이 합산돼 있어요.",
+              "7:31 A.M. 헥터 아이브스: 오늘 재고를 셀 감사 화면은 준비됐는데 기본 보기에는 선반 재고와 예비 재고실의 상자 상품이 함께 표시돼 있어요.",
               "7:33 A.M. 아이비 헬러: 팀에서 높은 선반에 새 위치 스티커를 붙일 때까지는 상자 상품에 기존 화면을 써야 해요.",
               "7:35 A.M. 게일 해로: 판매 구역 바깥을 숨기는 보기 하나와 예비 재고실만 보여 주는 보기 하나를 저장해 둘까요?",
               "7:37 A.M. 헥터 아이브스: 예비 재고실 담당은 아직 새 위치 번호로 세지 않을 거예요. 첫 번째 보기만 저장하고 그쪽은 기존 화면을 쓰게 하죠.",
@@ -5195,7 +5195,7 @@
             "type": "detail",
             "q": "What is a problem with the default view on the audit screen?",
             "choices": [
-              "It adds stock figures from different locations together.",
+              "It shows stock from different locations together.",
               "It cannot accept figures from more than one employee.",
               "It ignores the last digit of every product number.",
               "It hides all the items in the sales area."
@@ -5203,7 +5203,7 @@
             "answer": 0,
             "ko": {
               "choices": [
-                "서로 다른 장소의 재고 수치를 합산한다.",
+                "서로 다른 장소의 재고를 같은 화면에 표시한다.",
                 "직원 두 명 이상이 입력한 수치를 받지 못한다.",
                 "모든 상품 번호의 마지막 숫자를 무시한다.",
                 "판매 구역에 있는 모든 상품을 숨긴다."

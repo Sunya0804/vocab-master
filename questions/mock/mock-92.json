@@ -2261,7 +2261,7 @@
         ],
         "scriptKo": [
           "지원 데스크가 오늘 아침 파손된 스피커 사진을 받았어요. 구매자가 배송 라벨을 잘라 내고 보내서 사진을 이 접수 건 중 하나와 짝지어야 해요.",
-          "바닥에 서 있는 모서리가 깨진 게 보여요. 서 있는 모델의 키가 저 문 손잡이 정도예요.",
+          "바닥에 세워 둔 스피커의 모서리가 깨진 게 보여요. 세로형 모델의 높이가 저 문 손잡이에 거의 닿아요.",
           "그럼 키가 큰 모델 중 하나군요. 계속 쓸 수 있을지 모르겠어요.",
           "기술자가 살펴볼 때까지 구매자에게 플러그를 뽑아 두라고 하세요.",
           "답장에 그 말을 넣고 기술자에게 사진 링크를 보낼게요.",
@@ -2452,7 +2452,7 @@
           },
           {
             "type": "detail",
-            "q": "Where can customers collect a paid order?",
+            "q": "Where can customers collect a paid order while the usual collection desk is closed?",
             "choices": [
               "At the regular collection desk",
               "At the end of the flower aisle",
@@ -2467,7 +2467,7 @@
                 "서쪽 배송 문 옆에서",
                 "지역 정원 안에서"
               ],
-              "q": "고객은 결제한 주문을 어디에서 받을 수 있는가?"
+              "q": "평소 수령 데스크가 닫혀 있는 동안 고객은 결제한 주문을 어디에서 받을 수 있는가?"
             },
             "explain": "(B) “a clerk will meet you at the end of the flower aisle”이 임시 수령 위치다. (A)는 아직 닫혀 있고 (C)는 냉장고를 들이는 데 쓰며 (D)의 정원은 입구 위치를 설명할 때 나온다. aisle 통로."
           },
@@ -2577,7 +2577,7 @@
             "q": "What information should the listener give in a message?",
             "choices": [
               "The cost of a complete set",
-              "A previous account address",
+              "The previous delivery address on the account",
               "The color of the test equipment",
               "A preferred delivery day"
             ],
@@ -2585,7 +2585,7 @@
             "ko": {
               "choices": [
                 "전체 세트의 가격",
-                "이전 계정의 주소",
+                "계정에 등록된 기존 배송지 주소",
                 "시험 장비 색상",
                 "선호하는 배송일"
               ],
@@ -3151,11 +3151,11 @@
                 "비슷한 사진 여러 장을 식별하는 데 오래 걸렸다.",
                 "카메라로 라디오의 흠집이 보이지 않았다.",
                 "웹사이트에서 라디오를 판매할 수 없었다.",
-                "고객들이 직원 사진 모두를 복사해 달라고 했다."
+                "고객들이 직원이 찍은 사진을 전부 복사해 달라고 했다."
               ],
               "q": "무엇 때문에 기존의 촬영 절차가 어려웠는가?"
             },
-            "explain": "(A) “It took two people most of a day to label the pictures”라 사진을 개별 제품에 맞춰 표시하는 데 오래 걸렸다. (B)의 흠집 사진은 새 방식에서도 남겨 두고 (C)와 달리 온라인 판매를 했다. (D)의 촬영 대상은 직원이 아니라 라디오다. label 사진이 가리키는 대상을 표시하다."
+            "explain": "(A) “It took two people most of a day to label the pictures”라 사진을 개별 제품에 맞춰 표시하는 데 오래 걸렸다. (B)의 흠집 사진은 새 방식에서도 남겨 두고 (C)와 달리 온라인 판매를 했다. (D)처럼 고객이 사진 복사를 요청했다는 말은 없다. label 사진이 가리키는 대상을 표시하다."
           },
           {
             "type": "intention",
@@ -3197,7 +3197,7 @@
               ],
               "q": "서비스 데스크는 다음 주에 무엇을 할 것인가?"
             },
-            "explain": "(B) “count how often callers ask”는 기본 사진이 실물인지 묻는 빈도를 센다. (D)는 재수리를 하지 않고 (C)는 고객별 새 사진을 찍지 않으며 (A)는 기본 사진을 계속 쓰는 중이다. count 세다."
+            "explain": "(B) “count how often callers ask”는 기본 사진이 실물인지 묻는 빈도를 센다. (D)는 재수리를 하지 않고 (C)처럼 전화한 고객마다 사진을 인쇄하는 것이 아니며 (A)는 기본 사진을 계속 쓰는 중이다. count 세다."
           }
         ]
       },
@@ -4572,7 +4572,7 @@
               ],
               "q": "고객은 어떻게 열어 볼 상자를 알아보는가?"
             },
-            "explain": "(C) “the only carton sealed with a single strip of clear tape”가 열어 볼 상자의 표시다. (D)의 깨짐은 뚜껑에서 확인하며, (B)의 공급업체 연락처나 (A)의 받침 두께는 식별 기준에 없다. strip 한 줄."
+            "explain": "(C) “the only carton sealed with a single strip of clear tape”가 열어 볼 상자의 표시다. (D)의 깨짐은 뚜껑에서 확인하며, (B)의 공급업체 반품 양식이나 (A)의 받침 두께는 식별 기준에 없다. strip 한 줄."
           },
           {
             "type": "detail",
@@ -4988,7 +4988,7 @@
               ],
               "q": "I3에서는 무엇을 먼저 확인해야 하는가?"
             },
-            "explain": "(C) “check the wire before opening the case”라며 관람객의 플러그 근처 움직임을 근거로 든다. (B)의 벽 스피커와 (D)의 다이얼은 H2에서 쓰이고 (A)의 사무실은 대체 장비를 빌릴 곳이다. wire 전선."
+            "explain": "(C) “check the wire before opening the case”라며 관람객의 플러그 근처 움직임을 근거로 든다. (B)의 옆방은 울림 때문에 쓰지 않으며, 벽 스피커는 전시장 사무실에서 빌려 H2에서 시험한다. (D)의 다이얼은 H2의 탁상 스피커용이고 (A)의 사무실 문은 I3에서 점검할 대상이 아니다. wire 전선."
           },
           {
             "type": "detail",
@@ -5101,7 +5101,7 @@
                 "고객 계정에 금액을 적립하는 방식",
                 "병마다 전표 두 장을 주는 방식"
               ],
-              "q": "쓸 일이 없는 전표가 많다면 매장은 무엇을 고려할 것인가?"
+              "q": "사용되지 않은 전표가 많다면 매장은 무엇을 고려할 것인가?"
             },
             "explain": "(C) 손님에게 “a credit on their account”를 더 원하는지 묻는 계획이다. (B)의 판매 중단이나 (A)의 깨지는 반납함 재설치가 아니고, (D)처럼 전표를 더 많이 주는 방안도 아니다. redeem 전표 등을 사용하다."
           }
@@ -6216,7 +6216,7 @@
             ],
             "body": [
               "하버룬 마켓 청음대 근처에는 직원이 없을 예정입니다. 게이블 엔드에는 하루 내내 직원이 있을 것입니다. 가능하다면 두 매장에 같은 음원 두 개를 주고 싶습니다. 필요하면 하버룬에는 짧게 편집한 버전을 쓸 수 있습니다. '다리 건너'의 모든 화자에게 이미 서명된 허락을 받았습니다. '일하는 손'의 화자 한 명은 이번 주 후반에 서명한다고 했습니다.",
-              "라벨을 인쇄하기 전에 고른 두 음원의 짧은 견본을 보내 주세요. 디자이너가 쓴 제목과 첫 부분의 말을 대조하려고 합니다. 가사가 없는 음원도 진열 재생기에서 시험할 수 있게 앞부분 몇 초를 보내 주세요."
+              "라벨을 인쇄하기 전에 고른 두 음원의 짧은 견본을 보내 주세요. 디자이너가 쓴 제목과 첫 부분의 말을 대조하려고 합니다. 말이 들어 있지 않은 음원도 진열 재생기에서 시험할 수 있게 앞부분 몇 초를 보내 주세요."
             ]
           }
         ],
@@ -6326,7 +6326,7 @@
               ],
               "q": "갤 씨는 왜 말이 없는 음원의 견본도 요청하는가?"
             },
-            "explain": "(A) 가사가 없어도 “test it on our display player”를 위해 첫 몇 초를 달라고 한다. (C)는 허락 절차가 아니며 (B)와 달리 전체가 필요하지 않고 (D)는 말이 있는 파일일 때의 대조다. sample 견본."
+            "explain": "(A) 말이 들어 있지 않은 음원도 “test it on our display player”를 위해 첫 몇 초를 달라고 한다. (C)는 허락 절차가 아니며 (B)와 달리 전체가 필요하지 않고 (D)는 말이 있는 파일일 때의 대조다. sample 견본."
           }
         ]
       },
