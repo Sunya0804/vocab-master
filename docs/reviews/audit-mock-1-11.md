@@ -9,6 +9,7 @@
 | 5 | 200 | 2 | 9 | 3 |
 | 6 | 200 | 1 | 4 | 4 |
 | 7 | 200 | 1 | 2 | 2 |
+| 8 | 200 | 1 | 3 | 2 |
 
 | ID | 등급 | 문제 | 구체적 수정안 |
 |---|---|---|---|
@@ -86,3 +87,9 @@
 | m-p3-7-13 3번 | critical | 대본에서 여자는 일정 요청에 반출 목록을 첨부한다. 표시 정답 A의 영어 `The items to be retrieved`는 목록 대신 반출할 필름 물품 자체를 뜻한다. 나머지 영어 보기에도 목록이 없다. | A를 `A list of the items to be retrieved`로 바꾼다. 한국어 보기 `반출할 항목 목록`과 목록을 근거로 한 해설을 사용한다. |
 | m-p4-7-01 3번 | medium | D의 직원 양말 색은 출입구 맞춤 배치에 영향을 줄 수 없어 대본을 듣지 않고도 배제된다. | D를 `Whether the entrance floor is usually wet`으로, 번역을 `입구 바닥이 평소 젖어 있는지`로 바꾼다. |
 | m-p5-7-09 | medium | 길이를 재는 도구를 고르는 보기에서 줄자 외의 세 개는 밸브·쟁반·마개다. 문장 일부만 읽어도 후보가 하나로 줄어든다. | 문장을 `The mattress seller unrolls a flexible measuring ------- along each bed frame before recommending a size.`로 바꾸고 A·B·D를 `ruler`, `scale`, `gauge`로 교체한다. 번역은 `매트리스 판매자는 크기를 추천하기 전에 유연한 줄자를 각 침대 프레임을 따라 펼쳐 잰다.`로 고친다. |
+| m-p3-8-06 1번 | medium | A `Through prerecorded headphones`는 헤드폰 자체를 사전 녹음했다고 표현한다. 해설은 A를 동시 녹음으로 설명한다. | A를 `Through a recording played on headphones`(헤드폰으로 재생하는 녹음을 통해)로 고치고, 해설에는 발표자가 짧게 말하고 멈출 때마다 통역한다고 명시한다. |
+| m-p3-8-08 2번 | high | D의 `fitting observations`는 대본에서 사이즈 표와 대조한다고 명시한 모델의 신체 치수와 다르다. 피팅 관찰은 별도로 보관한다. | D를 `Both the fit model’s measurements and the company’s size chart`(피팅 모델의 신체 치수와 회사 사이즈 표)로 고친다. |
+| m-p3-8-11 2번 | medium | A 번역 `일부 타일을 자르거나 파손될 수 있다`는 `자르다`와 `파손되다`의 주어가 일치하지 않는다. | A를 `일부 타일은 잘리거나 파손될 수 있다`로 고친다. |
+| m-p6-8-03 1번 | high | 적재 지시문의 `along all four edges`를 `네 모서리를 따라`로 옮겨 네 변 전체를 살피라는 지시가 모서리로 좁아졌다. | `적재된 팔레트에 랩을 감기 전에 네 변을 따라 위에서 수직으로 내려다보십시오.`로 고친다. |
+| m-p6-8-04 2번 | critical | 장 제목을 추가한다는 계획 뒤에 짧은 쉼이 필요하다는 문장이 온다. D `In addition`은 요구 조건을 추가하고, B `Nevertheless`도 제목이 있어도 쉼이 필요하다는 양보를 자연스럽게 나타낸다. | B를 `For instance`(예를 들어)로 바꾼다. 짧은 쉼은 장 제목의 예가 아니라 별도 요구 조건이라고 해설에 명시한다. |
+| m-p7-8-12 2번 | high | 문항에서 `the preparation memo`를 근거로 지정하지만 발효 후 굽기와 나머지 보기의 허용 조건은 첫 문서 `From freezer to pastry counter`에 있다. 둘째 문서가 아침 준비 메모다. | 질문을 `What is NOT permitted by the bakehouse’s preparation instructions?`(제과점의 준비 지침에서 허용하지 않는 것은 무엇인가?)로 고친다. 1번 해설도 식힘의 출처를 첫 문서로 명시한다. |
