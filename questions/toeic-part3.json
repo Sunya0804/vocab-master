@@ -4435,7 +4435,7 @@
         },
         {
           "type": "graphic",
-          "q": "Look at the graphic. On which day will this order arrive?",
+          "q": "Look at the graphic. On which day does the supplier deliver the items the woman plans to order?",
           "choices": [
             "Monday",
             "Tuesday",
@@ -4444,7 +4444,7 @@
           ],
           "answer": 2,
           "ko": {
-            "q": "시각 자료를 보라. 이번 주문은 어느 요일에 도착할 것인가?",
+            "q": "시각 자료를 보라. 여자가 주문하려는 품목의 정기 배송일은 어느 요일인가?",
             "choices": [
               "월요일",
               "화요일",
@@ -4654,7 +4654,7 @@
           "choices": [
             "Her account was inactive during the trip.",
             "She traveled beyond her permitted zone.",
-            "A single ride triggered duplicate deductions.",
+            "She scanned her phone and then tapped her travel card for the same ride.",
             "She bought a ticket for another passenger."
           ],
           "answer": 2,
@@ -4663,11 +4663,11 @@
             "choices": [
               "이동 중 계정이 비활성 상태였기 때문에",
               "이용 가능 구역을 벗어났기 때문에",
-              "한 번의 이동으로 중복 차감이 발생했기 때문에",
+              "한 번 이동하면서 휴대전화 코드를 스캔한 뒤 교통카드도 찍었기 때문에",
               "다른 승객의 표를 구매했기 때문에"
             ]
           },
-          "explain": "휴대전화와 카드가 차례로 인식되어 별도의 이동으로 기록되었으므로 중복 차감으로 바꾼 (C)가 정답이다. 계정과 요금 구역은 정상이라고 확인해 (A)와 (B)는 배제된다."
+          "explain": "휴대전화 코드와 교통카드가 차례로 인식되어 같은 이동이 두 건으로 기록되었으므로 (C)가 정답이다. 계정과 요금 구역은 정상이라고 확인해 (A)와 (B)는 배제된다."
         },
         {
           "type": "next",
@@ -4797,7 +4797,7 @@
               "건물 검사 일정을 잡는다"
             ]
           },
-          "explain": "근처 매장 금고에 둔 원본을 예약 전에 가져오겠다고 하므로 (A)가 맞다. 제출한 사본만으로 확인 절차를 마칠 수는 없다."
+          "explain": "근처 매장 금고에 둔 원본을 예약 전에 가져오겠다고 하므로 (A)가 맞다. 가져온 사본만으로 확인 절차를 마칠 수는 없다."
         },
         {
           "type": "graphic",
@@ -5273,7 +5273,7 @@
               "재세탁을 위한 추가 요금 부과"
             ]
           },
-          "explain": "근처 기사가 현장에서 옷을 확인하고 가져갈 수 있다고 하므로 inspect와 retrieve로 바꿔 말한 (B)가 정답이다. 고객이 직접 작업장에 가는 방식은 제안하지 않았으므로 (A)는 인도 주체가 다르다."
+          "explain": "기사가 주문 번호를 확인하고 재킷을 점검해 수거할 수 있다고 하므로 inspect와 retrieve로 바꿔 말한 (B)가 정답이다. 고객이 직접 작업장에 가는 방식은 제안하지 않았으므로 (A)는 인도 주체가 다르다."
         }
       ]
     },
