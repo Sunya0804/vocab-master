@@ -1333,7 +1333,7 @@
         "questions": [
           {
             "type": "reason",
-            "q": "Why has the line been stopped?",
+            "q": "Why does the man tell the woman to stop the line?",
             "choices": [
               "The foil failed inspection.",
               "The cartons are the wrong size.",
@@ -1342,7 +1342,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "라인이 왜 멈췄는가?",
+              "q": "남자는 왜 여자에게 생산 라인을 멈추라고 하는가?",
               "choices": [
                 "포일이 검사에서 떨어졌다.",
                 "카톤 크기가 잘못되었다.",
@@ -1607,7 +1607,7 @@
           },
           {
             "type": "suggest",
-            "q": "What does the man suggest offering the patient?",
+            "q": "What does the man agree the woman can offer the patient?",
             "choices": [
               "Applying the refund to a future visit",
               "A free physiotherapy session",
@@ -1616,7 +1616,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "남자는 환자에게 무엇을 제안하자고 하는가?",
+              "q": "남자는 여자가 환자에게 무엇을 제안해도 된다고 하는가?",
               "choices": [
                 "환불금을 다음 방문에 적용한다",
                 "무료 물리치료를 제공한다",
@@ -1624,7 +1624,7 @@
                 "새 보험에 가입시킨다"
               ]
             },
-            "explain": "(A) “apply the amount to his next visit” 제안에 남자는 환자가 계좌 이체보다 원하면 그렇게 하라고 합니다. (B) 무료 치료, (C) 결제 카드 발급, (D) 새 보험 대신 돌려줄 금액을 다음 진료비에 반영합니다. apply an amount to는 ‘금액을 ~에 충당하다’입니다."
+            "explain": "(A) 여자가 “apply the amount to his next visit”를 제안하자 남자는 “Yes, if he prefers that to a bank transfer”라며 환자가 계좌 이체보다 그 방법을 선호하면 제안해도 된다고 답합니다. (B) 무료 치료, (C) 결제 카드 발급, (D) 새 보험 대신 돌려줄 금액을 다음 진료비에 반영합니다. apply an amount to는 ‘금액을 ~에 충당하다’입니다."
           }
         ]
       },
@@ -3003,7 +3003,7 @@
           }
         ],
         "scriptKo": [
-          "진료과에서 청구하는 모든 건에는 코드가 붙고, 숫자 하나만 틀려도 수 주 동안 지급이 막힐 수 있습니다.",
+          "여러분의 진료기관에서 청구하는 모든 건에는 코드가 붙고, 숫자 하나만 틀려도 수 주 동안 지급이 막힐 수 있습니다.",
           "루미에라 트레이닝의 8주 의료 코딩 과정은 공인 코더가 실제 청구 자료에서 개인정보를 가린 사례를 검토하며 가르칩니다.",
           "과정을 마친 수강생은 86퍼센트가 국가 시험에 첫 응시로 합격합니다.",
           "교재만으로는 배울 수 없습니다. 병원 열두 곳의 청구를 감사한 강사 베리티 잉그램의 말입니다.",
@@ -3019,7 +3019,7 @@
               "Pharmacy owners",
               "Textbook editors",
               "Hospital patients",
-              "People seeking medical coding jobs"
+              "People who want training in medical coding"
             ],
             "answer": 3,
             "ko": {
@@ -3028,7 +3028,7 @@
                 "약국 운영자",
                 "교재 편집자",
                 "병원 환자",
-                "의료 코딩 업무를 구하는 사람"
+                "의료 코딩 교육을 받고 싶은 사람"
               ]
             },
             "explain": "(D) “eight-week medical coding course”는 의료 청구 코드를 배워 국가시험에 대비할 사람에게 알리는 과정입니다. (A) 약국 운영, (B) 교재 편집, (C) 환자 진료를 위한 광고가 아닙니다. medical coding은 ‘의료 청구 코드 분류’입니다."
@@ -3324,7 +3324,7 @@
           "교육 소식입니다. 던무어 기술학교가 내년 9월 벨크레스트에 학생 600명을 수용하는 두 번째 캠퍼스를 엽니다.",
           "이 학교는 인기 있는 용접, 약국 기술자, 의료 보조 과정을 그곳에서 운영할 계획입니다.",
           "에이먼 프레스콧 교장은 지역 의원들이 3년째 훈련된 보조 인력을 요청해 왔다고 말합니다.",
-          "옛 창고 부지의 공사가 3월에 시작되고, 첫 강의실은 7월까지 준비될 예정입니다.",
+          "옛 창고 건물의 공사가 3월에 시작되고, 첫 강의실은 7월까지 준비될 예정입니다.",
           "원서 접수는 1월에 시작되며, 학교는 벨크레스트 공공 도서관에서 설명회를 두 번 엽니다.",
           "내년 여름 졸업생을 미리 확보하려는 고용주는 취업 지원실로 연락하면 됩니다."
         ],
@@ -4022,14 +4022,14 @@
         "difficulty": 2,
         "q": "The lecture hall was filled to capacity, ------- many students had to watch the presentation from an overflow room.",
         "choices": [
-          "because",
+          "during",
           "unless",
           "so",
           "despite"
         ],
         "answer": 2,
         "ko": "강의실이 만석이어서 많은 학생이 초과 인원을 위한 별도 강의실에서 발표를 봐야 했다.",
-        "explain": "(C) 강당이 꽉 찬 결과 여러 학생이 다른 방에서 발표를 봐야 했으므로 so가 맞습니다. (A) because는 뒤 절을 앞 상황의 원인으로 삼아 인과 관계가 뒤집힙니다. (B) unless는 예외 조건을 이끌어 이미 발생한 일을 설명하기 어렵습니다. (D) despite 뒤에는 명사구나 동명사구가 필요해서 many students had to watch처럼 주어와 동사가 있는 절을 바로 받을 수 없습니다. overflow room은 ‘초과 인원을 받는 별실’입니다."
+        "explain": "(C) 강당이 꽉 찬 결과 여러 학생이 다른 방에서 발표를 봐야 했으므로 so가 맞습니다. (A) during은 시간이나 기간을 나타내는 명사구를 받으므로 ‘many students had to watch’라는 절 앞에 올 수 없습니다. (B) unless는 예외 조건을 이끌어 이미 발생한 일을 설명하기 어렵습니다. (D) despite 뒤에는 명사구나 동명사구가 필요해서 many students had to watch처럼 주어와 동사가 있는 절을 바로 받을 수 없습니다. overflow room은 ‘초과 인원을 받는 별실’입니다."
       },
       {
         "id": "m-p5-27-24",
@@ -6605,7 +6605,7 @@
                 "5년"
               ]
             },
-            "explain": "(B) “Certificates are valid for three years”라 수료 자격은 3년간 유효합니다. (A) 1년과 (C) 2년은 더 짧고, (D) 5년까지 유효하다는 안내는 없습니다. valid for는 ‘~ 동안 유효한’입니다."
+            "explain": "(B) “Certificates are valid for three years”라 수료증은 3년간 유효합니다. (A) 1년과 (C) 2년은 더 짧고, (D) 5년까지 유효하다는 안내는 없습니다. valid for는 ‘~ 동안 유효한’입니다."
           },
           {
             "type": "inference",
