@@ -680,7 +680,7 @@
           "q": "점심시간에 카드 단말기가 결제 세 건을 거절했어요.",
           "choices": [
             "점심은 2시까지예요.",
-            "제가 바로 결제 대행사에 전화할게요.",
+            "제가 바로 카드 단말기 서비스 업체에 전화할게요.",
             "세 명이 쉬는 중이에요."
           ]
         },
@@ -2945,7 +2945,7 @@
                 "오두막 수요가 매우 많았다."
               ]
             },
-            "explain": "(D) “on our first day of taking bookings, there wasn't a hut left”라 첫날 점심 무렵에 이미 전부 예약됐습니다. (A)는 설치 속도를 말하지만 발언은 예약에 관한 것입니다. (B)는 사무소의 통상적인 영업시간이고, (C)는 오두막 크기에 관한 말입니다. take bookings는 ‘예약을 받다’입니다."
+            "explain": "(D) “on our first day of taking bookings, there wasn't a hut left”라 첫날 점심 무렵에 이미 전부 예약됐습니다. (A)는 설치 속도를 말하지만 발언은 예약에 관한 것입니다. (B)의 예약 사무소 개점 시각은 대본에 나오지 않고, (C)는 오두막 크기에 관한 말입니다. take bookings는 ‘예약을 받다’입니다."
           },
           {
             "type": "detail",
@@ -4335,7 +4335,7 @@
           "is required"
         ],
         "answer": 3,
-        "ko": "대여자는 차량을 인수할 때 사진이 붙은 신분증을 제시해야 한다.",
+        "ko": "차량을 빌리는 사람은 차량을 인수할 때 사진이 붙은 신분증을 제시해야 한다.",
         "explain": "(D) “is required to show photo ID”는 렌터카를 인수하는 사람이 사진 신분증을 제시해야 한다는 수동 표현입니다. (A)는 정형동사가 없고, (B)와 (C)는 차를 빌리는 사람이 다른 이에게 신분증을 요구하는 주체가 되는 능동형입니다.",
         "choiceOrder": [
           0,
@@ -5412,13 +5412,13 @@
             "explain": "(B) “one free cabin for every twenty reserved”에 따라 90일 이상 미리 예약한 회사는 예약 객실 스무 개마다 한 개를 무료로 받습니다. (A)의 추가 소회의실이나 (D)의 회의실 할인은 명시되지 않았습니다. (C)의 항구 관광은 조기 예약 혜택이 아닙니다."
           },
           {
-            "type": "inference",
+            "type": "detail",
             "q": "Why does the ship stay in port during the day?",
             "choices": [
               "The crew is not licensed to sail by day.",
               "The ship is being repaired each afternoon.",
               "The harbour is closed to traffic in daylight.",
-              "Delegates need a stable place to hold meetings."
+              "The ship sails only in the evening and early morning."
             ],
             "answer": 3,
             "ko": {
@@ -5427,10 +5427,10 @@
                 "선원들이 낮 운항 면허가 없다.",
                 "매일 오후 배를 수리하기 때문이다.",
                 "낮에는 항구 통행이 금지되어 있다.",
-                "대표들이 회의를 안정적으로 진행할 장소가 필요하기 때문이다."
+                "배가 저녁과 이른 아침에만 운항하기 때문이다."
               ]
             },
-            "explain": "(D) “during the working day”에는 배가 정박해 참가자들이 움직이지 않는 공간에서 주간 회의를 열 수 있습니다. (A)의 주간 운항 면허, (B)의 매일 오후 수리, (C)의 항구 주간 통행 제한 때문에 정박한다는 설명은 없습니다."
+            "explain": "(D) “Sailing hours are limited to the evening and early morning”이라고 밝히므로 배는 근무 시간 동안 항구에 머뭅니다. (A)의 주간 운항 면허, (B)의 매일 오후 수리, (C)의 항구 주간 통행 제한 때문에 정박한다는 설명은 없습니다."
           }
         ]
       },
