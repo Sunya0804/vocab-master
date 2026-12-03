@@ -40,28 +40,28 @@
         "photoType": "single",
         "place": "store",
         "image": "images/mock/m1-45-2-v2.webp",
-        "alt": "남자가 작업대 위에 펼쳐진 네모난 기기에 작은 도구를 대고 있다. 기기 옆에도 공구가 놓여 있다.",
+        "alt": "나무 테이블 앞에 선 남자가 상판에 놓인 물건들 쪽으로 한 손을 뻗고 있다.",
         "choices": [
-          "A man is using a tool at a workbench.",
+          "A man is standing at a wooden table.",
           "A man is selling a phone to a customer.",
           "A man is taking a photo with a phone.",
-          "A man is charging a phone on a stand."
+          "A man is sitting in a chair."
         ],
         "answer": 0,
         "ko": {
           "choices": [
-            "남자가 작업대에서 도구를 쓰고 있다.",
+            "남자가 나무 테이블 앞에 서 있다.",
             "남자가 손님에게 휴대전화를 팔고 있다.",
             "남자가 휴대전화로 사진을 찍고 있다.",
-            "남자가 거치대에서 휴대전화를 충전하고 있다."
+            "남자가 의자에 앉아 있다."
           ]
         },
         "trap": [
           "association",
           "action",
-          "association"
+          "action"
         ],
-        "explain": "(A) workbench는 ‘작업대’로, 남자가 작업대에 놓인 기기에 작은 도구를 대고 있고 옆에 공구가 놓여 있다. (B)의 구매자는 없으며, (C)처럼 전화기를 들어 사진을 찍지 않는다. (D)와 달리 기기를 충전 거치대에 꽂고 있지 않다."
+        "explain": "남자가 나무 테이블 앞에 서 있으므로 (A)가 맞다. (B) 남자 앞에 물건을 사는 손님이 보이지 않는다. (C) 남자는 휴대전화를 들어 사진을 찍고 있지 않다. (D) 남자는 서 있고 사진에 의자는 보이지 않는다. Wooden table은 ‘나무 테이블’이다."
       },
       {
         "id": "m-p1-45-03",
