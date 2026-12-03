@@ -1465,24 +1465,24 @@
           },
           {
             "type": "reason",
-            "q": "Why must the workshop be shortened?",
+            "q": "Why has the workshop's start time changed?",
             "choices": [
-              "The room is available for less time",
+              "The room is booked earlier",
               "The trainer is ill",
               "Fewer people registered",
               "The client changed the topic"
             ],
             "answer": 0,
             "ko": {
-              "q": "워크숍을 왜 줄여야 하는가?",
+              "q": "워크숍 시작 시각은 왜 변경되었는가?",
               "choices": [
-                "회의실을 쓸 수 있는 시간이 줄어서",
+                "회의실에 앞 시간대 예약이 있어서",
                 "강사가 아파서",
                 "등록 인원이 줄어서",
                 "고객사가 주제를 바꿔서"
               ]
             },
-            "explain": "“They've moved the start to ten because the conference room is booked earlier”이므로 (A)다. (B) 강사는 개요를 고치고, (C) 신청 인원이 줄었다는 말은 없으며, (D) 가격 교육의 주제는 그대로다. booked earlier는 더 이른 시간에 다른 예약이 있다는 뜻이다."
+            "explain": "“They've moved the start to ten because the conference room is booked earlier”에 따르면 회의실에 앞 시간대 예약이 있어 시작을 10시로 옮겼으므로 (A)다. (B) 강사가 아프다는 말은 없고, (C) 신청 인원이 줄었다는 말은 없으며, (D) 가격 교육의 주제는 그대로다. booked earlier는 더 이른 시간에 다른 예약이 있다는 뜻이다."
           },
           {
             "type": "suggest",
@@ -2782,7 +2782,7 @@
           "안녕하세요, 고객 여러분. 많은 분이 아시겠지만 저희 킹스포트 지점은 5월 2일부터 보수 공사로 문을 닫습니다.",
           "공사는 약 6주가 걸리고, 개인 상담실 두 개와 엘리베이터가 새로 들어옵니다.",
           "그동안 하버 레인의 지점에서 이 사무소의 모든 계좌를 처리하며, 기업 예금도 포함됩니다.",
-          "로비의 현금 자동 입출금기 세 대는 24시간 이용할 수 있지만, 야간 입금함는 봉인됩니다.",
+          "로비의 현금 자동 입출금기 세 대는 24시간 이용할 수 있지만, 야간 입금함은 봉인됩니다.",
           "안전 금고를 임대하신 분은 열쇠표에 적힌 번호로 전화해 하버 레인 지점 이용을 예약해 주세요.",
           "불편을 드려 죄송하며, 재개장 날짜가 확정되는 대로 홈페이지에 올리겠습니다."
         ],
@@ -2828,7 +2828,7 @@
                 "창구"
               ]
             },
-            "explain": "“The three cash machines in our lobby will remain available around the clock”라서 (B)다. (A) 야간 입금함는 봉인되고, (C) 회의실은 공사 때 추가될 시설이며, (D) 지점 고객 창구 업무는 하버 레인에서 맡는다. around the clock은 하루 24시간이라는 뜻이다."
+            "explain": "“The three cash machines in our lobby will remain available around the clock”라서 (B)다. (A) 야간 입금함은 봉인되고, (C) 회의실은 공사 때 추가될 시설이며, (D) 지점 고객 창구 업무는 하버 레인에서 맡는다. around the clock은 하루 24시간이라는 뜻이다."
           },
           {
             "type": "inference",
@@ -4410,7 +4410,7 @@
         "paragraphsKo": [
           "지난주 노스클리프 공장에서 저희 팀을 맞아 주셔서 감사합니다. 포장 라인을 함께 둘러본 덕분에 지연이 어디서 생기는지 훨씬 분명해졌습니다. 워크숍 안건을 준비하기 전에 생산 관리자분들과 두 가지 사항을 {1} 싶습니다.",
           "워크숍은 7월 8일 오크리지 교육실에서 열립니다. {2} 첫 한 시간은 그 범주들을 생산에 미치는 영향 순으로 정리하는 데 쓰고, 두 번째 한 시간은 짧은 실행 목록을 작성하는 데 쓰겠습니다.",
-          "귀사 관리자 두 분은 저희 방문 이후 가동 중단 수치를 {3}, 나머지는 6월 30일까지 도착할 예정입니다. 출하장 수치는 덜 완전하지만 {4} 가장 큰 지연이 어디서 발생하는지 보여 주기에는 충분히 상세합니다."
+          "귀사 관리자 두 분은 저희 방문 이후 가동 중단 수치를 {3}, 나머지는 6월 30일까지 도착할 예정입니다. 출하장 수치는 덜 완전합니다. {4} 가장 큰 지연이 어디서 발생하는지 보여 주기에는 충분히 상세합니다."
         ],
         "questions": [
           {
@@ -5405,7 +5405,7 @@
                 "배관 이음부의 경미한 누수"
               ]
             },
-            "explain": "“The report noted a minor leak at the joint”라서 (D)다. (A) 얼룩은 이번 점검에서 본 흔적이고, (B) 당시에는 집주인에게 수리를 요청했으며, (C) 관이 빠진 것이 아니라 연결부에서 조금씩 샜다. joint는 부품이나 관을 잇는 부분이다."
+            "explain": "“The report noted a minor leak at the joint”라서 (D)다. (A) 얼룩은 오늘 아침 배관이 오래전부터 새고 있었다고 판단한 단서이고, (B) 당시에는 집주인에게 수리를 요청했으며, (C) 관이 빠진 것이 아니라 연결부에서 조금씩 샜다. joint는 부품이나 관을 잇는 부분이다."
           },
           {
             "type": "intention",
@@ -5507,24 +5507,24 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What will happen to claims under 5,000 dollars from April?",
+            "q": "From April, what will happen to eligible claims under 5,000 dollars?",
             "choices": [
               "They will be paid in full within one day.",
-              "They will be handled through a telephone call.",
+              "An assessor will call the policyholder within one working day.",
               "They will require an eight-page form.",
               "They will be reviewed by two regional offices."
             ],
             "answer": 1,
             "ko": {
-              "q": "4월부터 5,000달러 미만 청구는 어떻게 되는가?",
+              "q": "4월부터 5,000달러 미만 청구가 새 절차의 적용 대상이라면 어떻게 되는가?",
               "choices": [
                 "하루 안에 전액 지급된다.",
-                "전화 통화로 처리된다.",
+                "사정인이 영업일 기준 하루 안에 계약자에게 전화한다.",
                 "여덟 장짜리 양식이 필요하다.",
                 "두 지역 사무소에서 검토한다."
               ]
             },
-            "explain": "“Policyholders with claims under 5,000 dollars will instead receive a call from an assessor”라서 (B)다. (A) 하루 안에 하는 것은 첫 연락이고, (C) 여덟 쪽 서식은 기존 방식이며, (D) 두 지점은 시범 운영 장소다. assessor는 이 경우 보상 여부를 평가하는 담당자다."
+            "explain": "새 절차의 적용 대상이면 “receive a call from an assessor within one working day”라고 했으므로 (B)다. (A) 하루 안에 하는 것은 첫 연락이고, (C) 여덟 쪽 서식은 기존 방식이며, (D) 두 지점은 시범 운영 장소다. assessor는 이 경우 보상 여부를 평가하는 담당자다."
           },
           {
             "type": "detail",
