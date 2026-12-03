@@ -2,9 +2,9 @@
 
 | 파일 | 문항 수 | critical | high |
 |---|---:|---:|---:|
-| toeic-part5.json | 350 | 4 | 8 |
+| toeic-part5.json | 400 | 5 | 9 |
 | toeic-part1.json | 0 | 0 | 0 |
-| 합계 | 350 | 4 | 8 |
+| 합계 | 400 | 5 | 9 |
 
 기준은 `final-all2`의 `4d9ac6f`이다. 표시 정답·번역·해설을 가리고 풀었고, Part 1은 원본 사진을 직접 확인했다. 발견 사항의 등급은 `audit3-measure.md`와 `pass5.md`의 기준을 적용했다.
 
@@ -22,11 +22,14 @@
 | p5-303 | high | partnership을 법적 형태가 특정된 ‘합자회사’로 번역했다. 원문에는 창립자들의 공동 사업 관계만 나온다. | 공동으로 설립한 컨설팅 회사로 옮겼다. |
 | p5-318 | critical | requested that 뒤의 (A) was isolated도 영국 영어의 직설법 당위절에서 격리 요청으로 읽힌다. [영국 영어 당위절 말뭉치 연구](https://discovery.ucl.ac.uk/id/eprint/1575514/) | (A)와 (D)를 비정형 동사 보기로 바꾸고 문맥의 수동 당위절을 설명했다. |
 | p5-342 | critical | 직선을 긋기 위해 곧은 모서리로 사용할 물건을 물으면 (B) 계산기처럼 모서리가 곧은 다른 물건도 쓸 수 있다. | 센티미터 눈금으로 구분선 두 끝을 표시한다는 조건을 추가했다. |
+| p5-374 | high | a few leather cases는 가죽 케이스 몇 개를 말하는데 번역은 제품 종류 몇 가지가 수작업이라고 단정했다. | 수작업으로 만드는 가죽 케이스 일부로 옮겼다. |
+| p5-378 | critical | (A) remains도 영어권의 직설법 당위절 용법에서 팬을 꺼 두라는 요청으로 성립한다. [영국 영어 당위절 말뭉치 연구](https://discovery.ucl.ac.uk/id/eprint/1575514/) | (A)를 to remain으로 바꾸고 that절에 쓰이는 원형 remain의 역할을 설명했다. |
 
 ## 판단이 덜 확실한 문항
 
 - `p5-045`의 continuously는 remain을 ‘여전히 존재하다’로 읽을 때 성립할 여지가 있다. 문장이 서비스의 지속 상태를 기술하고 이 용법에는 continuously와 기간 표현을 함께 쓰는 것이 부자연스러워 (C)를 유지했다.
 - `p5-200`에서 whatever를 유한 집합 앞에 붙이는 용례는 판단이 갈릴 수 있다. 단수 제안서 하나가 주변 지역에 가장 크게 기여하는지를 고르는 문맥과 표준적인 whichever of the three 결합을 근거로 (D)를 유지했다. [Cambridge Dictionary의 whichever 용례](https://dictionary.cambridge.org/us/dictionary/english/whichever)
+- `p5-363`은 일부 집합 표현에서 의미상 복수 일치가 가능하다. 여기서는 단일 소장품 모음이 전시되는 문맥으로 읽어 (C)를 유지했다. [집합 표현의 일치 유형 연구](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/91D1DCA1960475D6766E4A084CAB0127/S1360674322000399a.pdf/div-class-title-pseudo-partitives-in-english-an-hpsg-analysis-div.pdf#page=27)
 
 ## 묶음별 검증
 
@@ -39,3 +42,4 @@
 | p5-201–p5-250 | 통과 | 통과 |
 | p5-251–p5-300 | 통과 | 통과 |
 | p5-301–p5-350 | 통과 | 통과 |
+| p5-351–p5-400 | 통과 | 통과 |
