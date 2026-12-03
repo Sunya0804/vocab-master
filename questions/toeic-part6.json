@@ -3033,7 +3033,7 @@
           "type": "vocab",
           "choices": [
             "waste",
-            "demand",
+            "durability",
             "capacity",
             "accuracy"
           ],
@@ -3041,12 +3041,12 @@
           "ko": {
             "choices": [
               "낭비",
-              "수요",
+              "내구성",
               "용량",
               "정확도"
             ]
           },
-          "explain": "2문단에서 빈 공간에 넣는 재료가 줄어드는 효과는 waste 감소다. capacity는 뒤 문단에서 오히려 주문 적재량이 늘어난다고 한다.",
+          "explain": "빈 공간을 채우는 데 쓰는 완충재가 줄어들므로 낭비를 뜻하는 waste가 맞다. durability는 상자의 내구성이고, capacity는 뒤 문단에서 늘어난다고 설명한 트럭 적재량이다.",
           "blank": 2
         },
         {
@@ -3646,7 +3646,7 @@
         "We {3} assess each tank before preparing its feeding plan. This first visit considers the number of fish and the equipment already installed. To {4} this service, send us a photograph of the tank and its approximate capacity. We will reply with available appointment times."
       ],
       "paragraphsKo": [
-        "작은 수족관은 사무실 대기 공간을 더 쾌적하게 만들 수 있습니다. 데르벨리 수족관 관리는 수조의 물고기에 맞춘 급여 계획을 제공합니다. {1} 직원은 접수처에서 낱개 먹이를 계량할 필요 없이 해당 날짜가 적힌 봉지를 열면 됩니다.",
+        "작은 수족관은 사무실 대기 공간을 더 쾌적하게 만들 수 있습니다. 데르벨리 수족관 관리는 수조의 물고기에 맞춘 급여 계획을 제공합니다. {1} 직원은 접수처에서 봉지에 나누지 않은 먹이를 따로 계량할 필요 없이 해당 날짜가 적힌 봉지를 열면 됩니다.",
         "봉지에는 {2} 미리 계량된 분량이 들어 있어 대신 데스크를 맡은 동료가 양을 추측할 필요가 없습니다. 남는 먹이는 먹히지 않은 채 수질에 영향을 줄 수 있습니다. 따라서 안내문에서는 한 번 먹이를 주지 못했다고 다음에 두 배로 주면 안 되는 이유를 설명합니다.",
         "급여 계획을 작성하기 전에 수조를 {3} 먼저 평가합니다. 이 첫 방문에서는 물고기 수와 이미 설치된 장비를 고려합니다. 이 서비스를 {4} 신청하려면 수조 사진과 대략적인 용량을 보내 주십시오. 가능한 방문 시간을 회신하겠습니다."
       ],
@@ -4069,12 +4069,12 @@
       "paragraphs": [
         "Thank you for asking us to review the loading arrangement for your long trailer. A load can fall within the permitted total weight and still place excessive pressure on one axle. The position of the heavier crates therefore requires particular {1}.",
         "{2} This would spread the weight more evenly along the trailer. Stacking them together beside the rear doors would leave the forward section relatively light, even though the total cargo weight would be unchanged.",
-        "We carried out the requested loading trial last Monday. Our driver {3} the trailer onto the axle scale, stopped for the readings, and then moved into the yard. The resulting weight distribution was acceptable. Before another driver repeats the trial, please give {4} the revised loading sketch so that the crate positions can be reproduced."
+        "During the requested loading trial last Monday, our driver {3} the trailer onto the axle scale, stopped for the readings, and then moved into the yard. The resulting weight distribution was acceptable. Before another driver repeats the trial, please give {4} the revised loading sketch so that the crate positions can be reproduced."
       ],
       "paragraphsKo": [
         "긴 트레일러의 적재 구성을 검토해 달라고 요청해 주셔서 감사합니다. 화물의 전체 무게가 허용 범위여도 한 차축에 과도한 압력이 가해질 수 있습니다. 따라서 무거운 상자의 위치에는 특히 {1} 주의가 필요합니다.",
         "{2} 그러면 트레일러 전체에 무게가 더 고르게 분산됩니다. 뒤쪽 문 옆에 함께 쌓으면 전체 화물 무게는 같아도 앞쪽 부분은 상대적으로 가벼워집니다.",
-        "요청하신 적재 시험은 지난 월요일에 실시했습니다. 운전기사는 트레일러를 차축 저울 위로 {3} 몰고 가서 측정할 동안 멈춘 뒤 마당으로 이동했습니다. 그때의 무게 분포는 적절했습니다. 다른 운전기사가 시험을 반복하기 전에 상자 위치를 재현할 수 있도록 수정된 적재 도면을 {4} 그 사람에게 주십시오."
+        "지난 월요일 요청하신 적재 시험에서 운전기사는 트레일러를 차축 저울 위로 {3} 몰고 가서 측정할 동안 멈춘 뒤 마당으로 이동했습니다. 그때의 무게 분포는 적절했습니다. 다른 운전기사가 시험을 반복하기 전에 상자 위치를 재현할 수 있도록 수정된 적재 도면을 {4} 그 사람에게 주십시오."
       ],
       "questions": [
         {
@@ -4135,7 +4135,7 @@
               "계속 운전하고 있었다"
             ]
           },
-          "explain": "지난 월요일의 저울 진입·정지·이동이라는 완료된 사건을 순서대로 나열하므로 drove가 맞다. had been driving은 다른 과거 시점 전까지 이어진 진행을 나타내어 이 단발 사건의 순차 서술과 맞지 않는다."
+          "explain": "During the requested loading trial last Monday로 저울에 진입하고 멈췄다가 이동한 시점을 지정하므로 단순과거 drove가 맞다. has driven은 그처럼 끝난 과거 날짜와 함께 쓰이지 않는다. had been driving은 다른 과거 시점 전까지 이어진 진행을 나타내어 이 단발 사건의 순차 서술과 맞지 않는다."
         },
         {
           "blank": 4,
@@ -4279,13 +4279,13 @@
         "손을 교체할 수 있게 된 매장 마네킹"
       ],
       "paragraphs": [
-        "Display supplier Velsari Forms began producing a removable-hand mannequin last month; fixed-hand production ended then. The company {1} fixed hands for years. Stores that bought those earlier models often had difficulty pulling narrow sleeves over the fingers.",
+        "Display supplier Velsari Forms began producing a removable-hand mannequin last month; fixed-hand production ended then. Until that change last month, the company {1} fixed hands to stores for years. Stores that bought those earlier models often had difficulty pulling narrow sleeves over the fingers.",
         "The removable pieces attach with concealed magnets. Staff can take off a hand, slide on a sleeve, and replace the hand without tools. {2}, the fingers must still be handled gently; the magnetic connection does not make the material resistant to impact.",
         "Each replacement hand is marked with a side and model code. The code helps staff {3} a suitable part without comparing several nearly identical shapes.",
         "{4} A hand from a different size may appear secure at first but leave a visible step at the wrist. Buyers should therefore check the code before ordering spare pieces for an existing display."
       ],
       "paragraphsKo": [
-        "진열용품 공급업체 벨사리 폼스는 지난달 분리형 손 마네킹 생산을 시작했고 그때 고정식 손 생산을 중단했습니다. 회사는 그전 수년간 고정식 손을 {1} 공급해 오고 있었습니다. 이전 모델을 구입한 매장은 좁은 소매를 손가락 위로 통과시키기 어려운 경우가 많았습니다.",
+        "진열용품 공급업체 벨사리 폼스는 지난달 분리형 손 마네킹 생산을 시작했고 그때 고정식 손 생산을 중단했습니다. 회사는 지난달 생산 방식을 바꾸기 전까지 수년간 매장에 고정식 손을 {1} 공급해 오고 있었습니다. 이전 모델을 구입한 매장은 좁은 소매를 손가락 위로 통과시키기 어려운 경우가 많았습니다.",
         "분리되는 부품은 보이지 않는 자석으로 붙습니다. 직원은 도구 없이 손을 떼고 소매를 끼운 다음 다시 붙일 수 있습니다. {2} 그러나 손가락은 여전히 조심히 다뤄야 합니다. 자석 결합부가 있다고 재료가 충격에 강해지는 것은 아닙니다.",
         "교체용 손에는 좌우 구분과 모델 코드가 표시됩니다. 코드를 통해 직원은 거의 같은 모양을 여러 개 비교하지 않고 적합한 부품을 {3} 식별할 수 있습니다.",
         "{4} 크기가 다른 손도 처음에는 단단히 붙은 것처럼 보이지만 손목에 눈에 띄는 단차를 만들 수 있습니다. 따라서 기존 진열용으로 예비 부품을 주문하기 전에 코드를 확인해야 합니다."
@@ -4309,7 +4309,7 @@
               "공급해 오고 있다"
             ]
           },
-          "explain": "지난달 새 모델 생산과 동시에 고정식 손 생산을 끝냈고, 기존 모델을 이미 산 매장이 있다고 했다. 종료된 과거 시점까지 수년간 이어진 공급은 had been supplying이다. 준비 중이라는 보기는 실제 구매 사실과 충돌하고, 현재완료진행은 종료된 공급을 현재까지 이어지는 것으로 만든다."
+          "explain": "Until that change last month가 공급 기간을 지난달의 생산 전환까지로 지정하므로 과거완료진행 had been supplying이 맞다. was preparing to start supplying은 아직 공급을 시작하기 전이라는 뜻이라 이전 모델을 샀다는 문장과 어긋난다. has been supplying은 지난달이라는 과거 종료 시점에 맞지 않는다."
         },
         {
           "blank": 2,
@@ -4387,13 +4387,13 @@
         "Translating the words in a brochure does not ensure a suitable physical layout. Pelvessa Pagecraft prepares booklets for languages read from right to left. Our designers {1} the binding position as well as the text, so that pages turn in the expected direction.",
         "Charts, captions, and page numbers receive an {2} check. A chart may retain its original direction even when surrounding text changes direction, depending on what the chart represents.",
         "{3} The outside cover may look correct while the first interior spread opens in the wrong sequence. Clients will be able to turn the pages of the model and mark any problems before approving the production layout.",
-        "Our new folded-model service launches next month. Each check will begin with a review call and continue until it ends. Our designers {4} the models alongside the clients. Both sides will turn the same pages together."
+        "Our new folded-model service launches next month. Each check will take place during a review call. Halfway through the call, our designers {4} the models alongside the clients, with several pages still to check. Both sides will turn the same pages together."
       ],
       "paragraphsKo": [
         "안내서의 단어를 번역한다고 물리적 구성이 반드시 적합해지는 것은 아닙니다. 펠베사 페이지크래프트는 오른쪽에서 왼쪽으로 읽는 언어를 위한 책자를 제작합니다. 디자이너는 예상한 방향으로 페이지를 넘기도록 본문뿐 아니라 제본 위치도 {1} 조정합니다.",
         "도표, 설명문, 페이지 번호는 {2} 개별적인 점검을 받습니다. 도표가 나타내는 내용에 따라 주변 글의 읽기 방향이 바뀌어도 도표 자체의 방향은 유지할 수 있습니다.",
         "{3} 겉표지가 올바르게 보여도 첫 안쪽 펼침면은 순서가 틀릴 수 있습니다. 고객은 모형의 페이지를 넘겨 보며 제작 구성을 승인하기 전에 문제를 표시할 수 있게 됩니다.",
-        "새 접지 모형 서비스는 다음 달 시작됩니다. 각 검토는 검토 통화와 함께 시작되어 끝날 때까지 이어집니다. 디자이너는 고객과 함께 모형을 {4} 살펴보고 있을 것입니다. 양쪽이 같은 페이지를 함께 넘깁니다."
+        "새 접지 모형 서비스는 다음 달 시작됩니다. 각 점검은 검토 통화 중에 진행됩니다. 통화 중반에는 디자이너가 고객과 함께 모형을 {4} 살펴보고 있을 것이며, 아직 확인할 페이지가 여러 장 남아 있을 것입니다. 양쪽이 같은 페이지를 함께 넘깁니다."
       ],
       "questions": [
         {
@@ -4474,7 +4474,7 @@
               "살펴보고 있었다"
             ]
           },
-          "explain": "다음 달 통화와 함께 시작해 끝날 때까지 같은 페이지를 함께 넘기는 진행 상황이므로 will be examining이 맞다. will have examined는 미래의 기준 시점에 검토가 끝난 결과를 나타내어 동시 진행 설명과 다르다."
+          "explain": "통화 중반에 확인할 페이지가 여러 장 남아 있으므로 그때 진행 중인 동작을 나타내는 will be examining이 맞다. will have examined는 그 미래 시점까지 모형을 검토한 결과를 나타낸다."
         }
       ]
     },
