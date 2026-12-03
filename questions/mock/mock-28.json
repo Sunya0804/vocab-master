@@ -1124,7 +1124,7 @@
             "q": "Who most likely is the man?",
             "choices": [
               "A bookstore manager",
-              "A textbook author",
+              "A member of a textbook production team",
               "A printing machine operator",
               "A library assistant"
             ],
@@ -1133,12 +1133,12 @@
               "q": "남자는 누구일 가능성이 가장 큰가?",
               "choices": [
                 "서점 관리자",
-                "교재 저자",
+                "교재 제작팀 담당자",
                 "인쇄기 조작원",
                 "도서관 사서"
               ]
             },
-            "explain": "(B) “shorten a few definitions if needed”라 남자는 생물 교재의 용어 정의를 고칠 권한이 있는 집필자일 가능성이 큽니다. (A) 서점 판매나 (D) 도서 대출을 맡지 않고, (C) 인쇄기를 조작하는 직무와 다릅니다. definition은 ‘용어의 정의’입니다."
+            "explain": "(B) “shorten a few definitions if needed”라 생물 교재의 용어 정의를 검토하고 수정본을 넘기는 제작 실무에 참여합니다. (A) 서점 판매나 (D) 도서 대출을 맡지 않고, (C) 인쇄기를 조작하는 직무와 다릅니다. definition은 ‘용어의 정의’입니다."
           },
           {
             "type": "detail",
@@ -1533,7 +1533,7 @@
                 "강의를 미룬다"
               ]
             },
-            "explain": "(A) “scan the loose pages and send her a digital copy”라 흩어진 쪽을 스캔해 교수에게 보냅니다. (B) 손상본을 빌려주지 않고, (C) 새 책을 사기보다 대체본을 요청하며, (D) 강의 날짜는 유지합니다. loose pages는 ‘낱장으로 떨어진 쪽’입니다."
+            "explain": "(A) “scan the loose pages and send her a digital copy”라 제본이 헐거워진 쪽을 스캔해 교수에게 보냅니다. (B) 손상본을 빌려주지 않고, (C) 새 책을 사기보다 대체본을 요청하며, (D) 강의 날짜는 유지합니다. loose pages는 ‘제본이 헐거워진 쪽’입니다."
           }
         ]
       },
@@ -1593,7 +1593,7 @@
             "q": "Who most likely is the man?",
             "choices": [
               "A high school principal",
-              "A tutor at a learning center",
+              "A geometry tutor",
               "A laboratory technician",
               "A textbook salesperson"
             ],
@@ -1602,7 +1602,7 @@
               "q": "남자는 누구일 가능성이 가장 큰가?",
               "choices": [
                 "고등학교 교장",
-                "학습센터 강사",
+                "기하를 지도하는 강사",
                 "실험실 기술자",
                 "교재 영업 사원"
               ]
@@ -2543,7 +2543,7 @@
           },
           {
             "type": "suggest",
-            "q": "What does the man suggest doing about the technology workshop?",
+            "q": "What does the man decide to do about the technology workshop?",
             "choices": [
               "Skipping it this term",
               "Attending the January session",
@@ -2552,7 +2552,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "남자는 기술 워크숍을 어떻게 하자고 하는가?",
+              "q": "남자는 기술 워크숍을 어떻게 하기로 하는가?",
               "choices": [
                 "이번 학기에는 듣지 않는다",
                 "일월 수업을 듣는다",
@@ -2977,7 +2977,7 @@
             "q": "Which patients cannot use the mobile scanner?",
             "choices": [
               "Children",
-              "Emergency cases",
+              "Patients needing a routine scan",
               "Patients in the west wing",
               "Patients needing cardiac studies"
             ],
@@ -2986,12 +2986,12 @@
               "q": "어떤 환자가 이동형 장치를 쓸 수 없는가?",
               "choices": [
                 "어린이",
-                "응급 환자",
+                "일반 영상 검사가 필요한 환자",
                 "서관 병동 환자",
                 "심장 검사가 필요한 환자"
               ]
             },
-            "explain": "(D) “can handle routine scans, but not cardiac studies”라 이동 장비에서는 심장 검사를 못 합니다. (A) 아동 전체나 (C) 서관 환자 전체가 대상은 아니고, (B) 긴급 환자를 옮긴다는 안내와 장비의 검사 제한은 별개입니다. cardiac study는 ‘심장 검사’입니다."
+            "explain": "(D) “can handle routine scans, but not cardiac studies”라 이동 장비에서는 심장 검사를 못 합니다. (A) 어린이라는 이유로 이용할 수 없다는 안내는 없습니다. (B) 이동 장비는 일반 영상 검사를 할 수 있습니다. (C) 서관 환자 전체를 제한한 것이 아니라 검사 종류에 제한이 있습니다. cardiac study는 ‘심장 검사’입니다."
           },
           {
             "type": "intention",
@@ -4162,7 +4162,7 @@
         "test": 28,
         "type": "vocab",
         "difficulty": 3,
-        "q": "The advertisement was withdrawn because it made ------- claims that could not be supported by evidence.",
+        "q": "The advertisement was withdrawn because it made ------- claims that could not be supported by evidence. It promised results in a day, but tests showed that they took at least two weeks.",
         "choices": [
           "modest",
           "verified",
@@ -4170,8 +4170,8 @@
           "exaggerated"
         ],
         "answer": 3,
-        "ko": "그 광고는 증거로 뒷받침할 수 없는 과장된 주장을 했기 때문에 철회되었다.",
-        "explain": "(D) 증거로 뒷받침할 수 없어 내린 광고이므로 exaggerated claims가 맞습니다. (A) modest는 과하지 않은, (B) verified는 확인된, (C) accurate는 정확한으로 철회 이유와 다릅니다. exaggerated는 ‘과장된’입니다."
+        "ko": "그 광고는 증거로 뒷받침할 수 없는 과장된 주장을 했기 때문에 철회되었다. 광고는 하루 만에 효과가 나타난다고 했지만 시험에서는 적어도 2주가 걸렸다.",
+        "explain": "(D) 시험에서는 효과가 나타나기까지 최소 2주가 걸렸지만 광고는 하루면 된다고 했으므로 exaggerated claims가 맞습니다. (A) modest는 과하지 않다는 뜻입니다. (B) verified라면 시험에서 주장을 확인할 수 있어야 합니다. (C) accurate라면 효과가 나타나는 시기가 시험 결과와 일치해야 합니다. exaggerated는 ‘과장된’입니다."
       },
       {
         "id": "m-p5-28-30",
@@ -5327,7 +5327,7 @@
         ],
         "passagesKo": [
           {
-            "title": "이상 반응 보고 기록",
+            "title": "이상사례 보고 기록",
             "heading": [
               "노베나 클리니컬 — 연구 A12",
               "시험기관: 벨크레스트 의료센터  |  연구 책임자: 울릭 발푸어 박사"
