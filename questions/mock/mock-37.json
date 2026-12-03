@@ -907,7 +907,7 @@
         "ko": {
           "q": "매도자가 매매 계약서에 서명한 상태인가요?",
           "choices": [
-            "매도자는 가전제품을 남기고 싶어 해요.",
+            "매도자는 가전제품을 가져가고 싶어 해요.",
             "오늘 오후면 돌아올 것으로 보고 있어요.",
             "매매 가격은 적절했어요."
           ]
@@ -916,7 +916,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“We're expecting it back this afternoon”에서 아직 서명본을 돌려받지 않고 오후를 기다려 (B)다. (A) 가전제품을 남겨 둘지는 별도 거래 조건이고, (C) 가격 평가만으로 서명 여부를 확인할 수 없다. expect it back은 보낸 문서가 돌아올 것으로 예상한다는 뜻이다.",
+        "explain": "“We're expecting it back this afternoon”에서 아직 서명본을 돌려받지 않고 오후를 기다려 (B)다. (A) 가전제품을 가져갈지는 별도 거래 조건이고, (C) 가격 평가만으로 서명 여부를 확인할 수 없다. expect it back은 보낸 문서가 돌아올 것으로 예상한다는 뜻이다.",
         "test": 37,
         "id": "m-p2-37-25"
       }
@@ -1144,7 +1144,7 @@
             "ko": {
               "q": "여자는 무엇을 하자고 제안하는가?",
               "choices": [
-                "면접관을 더 뽑는다",
+                "조사 면담 진행자를 더 뽑는다",
                 "녹취록 형식을 통일한다",
                 "부록을 빼기로 한다",
                 "마감일을 연장한다"
@@ -1856,7 +1856,7 @@
                 "보증금을 환불한다"
               ]
             },
-            "explain": "“Offer to cover the rescheduling fee”는 날을 바꿔 생기는 비용을 부담하는 (C)다. (A) 예약한 업체를 새 업체로 바꾸지 않고, (B) 전력 회사에 권리 처리를 서둘러 달라고 하며, (D) 계약금 환불을 제시하지 않는다. rescheduling fee는 날짜를 바꿀 때 드는 수수료다."
+            "explain": "“Offer to cover the rescheduling fee”는 날을 바꿔 생기는 비용을 부담하는 (C)다. (A) 예약한 업체를 새 업체로 바꾸지 않고, (B) 공공설비 회사에 권리 처리를 서둘러 달라고 하며, (D) 계약금 환불을 제시하지 않는다. rescheduling fee는 날짜를 바꿀 때 드는 수수료다."
           }
         ]
       },
@@ -1910,7 +1910,7 @@
         "scriptKo": [
           "고객사가 고객 설문 조사 업체를 승인했나요?",
           "업체 두 곳을 더 비교하고 싶어 했지만 현장 조사가 월요일에 시작돼요.",
-          "그리고 면접관도 이미 예약했고요.",
+          "그리고 조사 면담 진행자도 이미 예약했고요.",
           "맞아요, 장소도 확정됐고요.",
           "그러면 새 업체는 최소 3주가 필요하겠네요.",
           "맞아요. 이제 와서 바꾸기엔 늦었어요. 지금 새로 비교할 수는 없어요.",
@@ -1940,7 +1940,7 @@
                 "소프트웨어 업데이트"
               ]
             },
-            "explain": "업체 둘을 더 비교하자는 요청에 “The fieldwork starts Monday”라고 하므로 고객 설문 업체를 정하는 대화라 (A)다. (B) 면접 담당자는 이미 예약돼 있고, (C) 예산 검토가 아니라 대안을 비교할 시간의 문제이며, (D) 소프트웨어를 수정하지 않는다. fieldwork는 현장에서 하는 조사다."
+            "explain": "업체 둘을 더 비교하자는 요청에 “The fieldwork starts Monday”라고 하므로 고객 설문 업체를 정하는 대화라 (A)다. (B) 조사 면담 진행자는 이미 예약돼 있고, (C) 예산 검토가 아니라 대안을 비교할 시간의 문제이며, (D) 소프트웨어를 수정하지 않는다. fieldwork는 현장에서 하는 조사다."
           },
           {
             "type": "detail",
@@ -2856,7 +2856,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "화자가 \"구매자들은 좁은 것은 참아도 지붕은 참지 않습니다\"라고 말한 의도는 무엇인가?",
+              "q": "화자가 \"첫겨울에 갈아야 할 지붕은 참지 않습니다\"라고 말한 의도는 무엇인가?",
               "choices": [
                 "작은 집은 팔기 어렵다",
                 "값비싼 결함이 넓이보다 구매자를 더 걱정시킨다",
@@ -3281,7 +3281,7 @@
             "ko": {
               "q": "화자는 왜 전화하는가?",
               "choices": [
-                "수리를 요청하려고",
+                "수리 건을 알리려고",
                 "아파트를 광고하려고",
                 "전대 요청을 논의하려고",
                 "연체 임대료를 받으려고"
@@ -3293,7 +3293,7 @@
             "type": "intention",
             "q": "What does the speaker mean by \"The deposit should rise to cover the additional occupant\"?",
             "choices": [
-              "The deposit must match the extra resident",
+              "The deposit should be higher if another person moves in",
               "The rent will fall for six months",
               "The tenant has already overpaid",
               "The owner must return the deposit"
@@ -3302,7 +3302,7 @@
             "ko": {
               "q": "화자가 \"추가 입주자에 대비해 보증금은 올려야 한다\"고 말한 의도는 무엇인가?",
               "choices": [
-                "입주자가 늘어난 만큼 보증금도 올려야 한다",
+                "입주자가 한 명 더 들어오면 보증금을 높이는 편이 좋다",
                 "6개월간 임대료가 내린다",
                 "세입자가 이미 초과 지급했다",
                 "집주인이 보증금을 돌려줘야 한다"
@@ -5622,7 +5622,7 @@
                 "집주인이 건물을 팔 계획이다."
               ]
             },
-            "explain": "“The lease has no option to renew”에서 임차인이 계약 갱신을 청구할 권리가 없어 (C)다. (A) 임대료 시세 비교는 없고, (B) 장비를 다시 갖출 비용은 사업장이 이사할 때 발생하며, (D) 건물 매각 계획을 들은 게 아니다. option to renew는 계약을 연장할 수 있는 선택권이다."
+            "explain": "“The lease has no option to renew”에서 임차인이 계약 갱신을 청구할 권리가 없어 (C)다. (A) 임대료 시세 비교는 없고, (B) 내부 재단장 비용은 회사가 옮겨 갈 새 사업장에 드는 것이며, (D) 건물 매각 계획을 들은 게 아니다. option to renew는 계약을 연장할 수 있는 선택권이다."
           },
           {
             "type": "detail",
@@ -5857,7 +5857,7 @@
                 "4 Apr",
                 "Taxi",
                 "$26.50",
-                "Office to client site, 2:10 P.M."
+                "Office to client site, 2:10–2:35 P.M."
               ],
               [
                 "4 Apr",
@@ -5923,7 +5923,7 @@
                 "4월 4일",
                 "택시",
                 "26.50달러",
-                "사무실에서 고객 현장, 오후 2시 10분"
+                "사무실에서 고객 현장, 오후 2시 10분 출발·2시 35분 도착"
               ],
               [
                 "4월 4일",
@@ -6015,7 +6015,7 @@
                 "택시비"
               ]
             },
-            "explain": "“Taxi fares are reimbursed only when a journey begins before 7 A.M. or ends after 9 P.M.”이라는 조건이나 대중교통으로 옮기기 어려운 장비를 실은 경우에만 택시비를 받는다. 오후 2시 10분에 장비 없이 고객 현장으로 간 (D)는 조건을 충족하지 않는다. (A) 열차는 출장 데스크에서 예약했고, (B) 점심은 35달러 한도 이내이고 항목별 영수증이 있으며, (C) 호텔은 협약 요금이다. reimburse는 직원이 낸 비용을 돌려준다는 뜻이다.",
+            "explain": "“Taxi fares are reimbursed only when a journey begins before 7 A.M. or ends after 9 P.M.”이라는 조건이나 대중교통으로 옮기기 어려운 장비를 실은 경우에만 택시비를 받는다. 오후 2시 10분에 출발해 2시 35분에 도착했고 장비도 운반하지 않은 (D)는 조건을 충족하지 않는다. (A) 열차는 출장 데스크에서 예약했고, (B) 점심은 35달러 한도 이내이고 항목별 영수증이 있으며, (C) 호텔은 협약 요금이다. reimburse는 직원이 낸 비용을 돌려준다는 뜻이다.",
             "crossRef": true
           },
           {
@@ -6211,7 +6211,7 @@
           },
           {
             "type": "inference",
-            "q": "What will the study cost in total?",
+            "q": "Including one separate presentation for the depot managers, what will Hillingdon Distribution pay in total?",
             "choices": [
               "$26,000",
               "$27,200",
@@ -6220,7 +6220,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "조사 비용은 모두 얼마인가?",
+              "q": "창고 관리자를 위한 별도 발표 1회를 포함해 힐링던 유통이 낼 총액은 얼마인가?",
               "choices": [
                 "26,000달러",
                 "27,200달러",
