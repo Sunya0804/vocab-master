@@ -2,9 +2,9 @@
 
 | 파일 | 문항 수 | critical | high |
 |---|---:|---:|---:|
-| toeic-part5.json | 150 | 2 | 3 |
+| toeic-part5.json | 200 | 2 | 4 |
 | toeic-part1.json | 0 | 0 | 0 |
-| 합계 | 150 | 2 | 3 |
+| 합계 | 200 | 2 | 4 |
 
 기준은 `final-all2`의 `4d9ac6f`이다. 표시 정답·번역·해설을 가리고 풀었고, Part 1은 원본 사진을 직접 확인했다. 발견 사항의 등급은 `audit3-measure.md`와 `pass5.md`의 기준을 적용했다.
 
@@ -15,10 +15,12 @@
 | p5-071 | high | contractors를 ‘시공업체 직원’으로 한정했지만 연구 센터의 출입 규정에 공사 업무라는 조건은 없다. | 계약업체 관계자 전반을 가리키도록 번역했다. |
 | p5-111 | critical | 영국 영어에서는 권고를 나타내는 that절에 직설법을 쓰기도 하므로 is returned를 일률적으로 배제할 수 없다. [영국 영어 당위절 말뭉치 연구](https://discovery.ucl.ac.uk/id/eprint/1575514/) | 수동형 be returned만 성립하도록 (A)와 (B)를 바꾸고 당위절의 원형을 설명했다. |
 | p5-144 | high | 해설은 집합명사 crew에 복수 동사가 올 수 없다고 단정했다. 영국 영어에서는 구성원들을 가리켜 복수 일치도 가능하다. | have replaced가 진행 중인 카펫 교체가 아닌 완료를 나타낸다는 문맥상 근거를 명시했다. |
+| p5-183 | high | reimbursement for approved courses를 ‘수강료 환급’으로 옮겨 환급 대상이 등록 수강료로 한정된다고 읽힌다. | 승인된 과정의 비용 환급으로 번역했다. |
 
 ## 판단이 덜 확실한 문항
 
 - `p5-045`의 continuously는 remain을 ‘여전히 존재하다’로 읽을 때 성립할 여지가 있다. 문장이 서비스의 지속 상태를 기술하고 이 용법에는 continuously와 기간 표현을 함께 쓰는 것이 부자연스러워 (C)를 유지했다.
+- `p5-200`에서 whatever를 유한 집합 앞에 붙이는 용례는 판단이 갈릴 수 있다. 단수 제안서 하나가 주변 지역에 가장 크게 기여하는지를 고르는 문맥과 표준적인 whichever of the three 결합을 근거로 (D)를 유지했다. [Cambridge Dictionary의 whichever 용례](https://dictionary.cambridge.org/us/dictionary/english/whichever)
 
 ## 묶음별 검증
 
@@ -27,3 +29,4 @@
 | p5-001–p5-050 | 통과 | 통과 |
 | p5-051–p5-100 | 통과 | 통과 |
 | p5-101–p5-150 | 통과 | 통과 |
+| p5-151–p5-200 | 통과 | 통과 |
