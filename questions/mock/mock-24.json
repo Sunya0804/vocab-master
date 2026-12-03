@@ -753,7 +753,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "(B) “I'll ask, but the night crew keeps changing”에서 수량이 어긋난 이유를 야간조에 물어보겠다고 합니다. (A)는 열까지 숫자를 세라는 말이고, (C)는 팔레트의 재질을 말하며 수량 차이의 원인을 알아봐 달라는 부탁에 답하지 않습니다. the count is off는 ‘집계가 맞지 않다’입니다.",
+        "explain": "(B) “I'll ask, but the night crew keeps changing”에서 수량이 어긋난 이유를 물어보겠다고 답하면서 야간조가 자주 바뀐다는 어려움을 덧붙입니다. (A)는 열까지 숫자를 세라는 말이고, (C)는 팔레트의 재질을 말하며 수량 차이의 원인을 알아봐 달라는 부탁에 답하지 않습니다. the count is off는 ‘집계가 맞지 않다’입니다.",
         "test": 24,
         "id": "m-p2-24-22"
       },
@@ -1043,7 +1043,7 @@
               "Print labels by hand",
               "Call the courier",
               "Order a new printer",
-              "Borrow ribbons from another department"
+              "Ask another department for spare ribbons"
             ],
             "answer": 3,
             "ko": {
@@ -1052,10 +1052,10 @@
                 "라벨을 손으로 쓴다",
                 "택배사에 전화한다",
                 "새 프린터를 주문한다",
-                "다른 부서에서 리본을 빌린다"
+                "다른 부서에 여분 리본을 요청한다"
               ]
             },
-            "explain": "(D) “I'll walk over now and bring back whatever they can give us”라고 해 반품 담당 부서에서 남는 리본을 빌립니다. (A) 손으로 라벨을 쓰지 않고, (B) 내일 오는 기사와 통화하기보다 (C) 기존 프린터를 다시 쓰게 합니다. spare roll은 ‘여분의 롤’입니다."
+            "explain": "(D) “I'll ask their supervisor”라고 하며 반품 담당 부서로 가서 여분 리본을 요청합니다. (A) 손으로 라벨을 쓰겠다는 말은 없습니다. (B) 주문한 리본은 내일 도착하므로 지금은 반품 데스크에 문의합니다. (C) 반품 데스크와 같은 기종의 프린터에 쓸 리본을 구하려고 합니다. spare roll은 ‘여분의 롤’입니다."
           }
         ]
       },
@@ -1771,7 +1771,7 @@
           }
         ],
         "scriptKo": [
-          "관제 시스템이 노르베일 저장소의 3번 배터리 컨테이너에서 이상을 감지했어요. 온도가 시간당 1도씩 오르고 있어요.",
+          "관제 시스템이 노르베일 저장소의 3번 배터리 컨테이너에서 이상을 감지했어요. 온도가 시간당 약 1도씩 오르고 있어요.",
           "느리긴 하지만 밤에 그럴 일은 아니죠. 냉각 팬은 돌고 있나요?",
           "시스템상으로는 도는데 풍량 수치가 낮아요. 흡입구가 막혔을 수 있어요.",
           "어제 바람이 강했으니 비닐이 날려 붙었을까요?",
@@ -1821,7 +1821,7 @@
                 "배터리가 완충되었다."
               ]
             },
-            "explain": "(B) “The temperature is rising about one degree an hour”에서 온도가 시간당 1도씩 서서히 오릅니다. (A) 팬 작동은 보이지만 과속은 확인되지 않았고 (C) 열린 문 또는 (D) 충전 완료가 관측된 것도 아닙니다. one degree an hour는 ‘시간당 1도’입니다."
+            "explain": "(B) “The temperature is rising about one degree an hour”에서 온도가 시간당 약 1도씩 서서히 오릅니다. (A) 팬 작동은 보이지만 과속은 확인되지 않았고 (C) 열린 문 또는 (D) 충전 완료가 관측된 것도 아닙니다. one degree an hour는 ‘시간당 1도’입니다."
           },
           {
             "type": "next",
@@ -1896,7 +1896,7 @@
             "type": "topic",
             "q": "What are the speakers discussing?",
             "choices": [
-              "A new machine foundation",
+              "Designing a foundation for a new machine",
               "Waiting for grout to cure",
               "A concrete delivery",
               "A machine operator's shift"
@@ -1905,13 +1905,13 @@
             "ko": {
               "q": "화자들은 무엇에 대해 이야기하는가?",
               "choices": [
-                "새 기계 기초",
+                "새 기계의 기초 설계",
                 "그라우트 경화 대기",
                 "콘크리트 배송",
                 "기계 기사의 근무조"
               ]
             },
-            "explain": "(B) “the grout under the base still needs to cure”는 프레스 바닥의 그라우트가 굳기를 기다린다는 말입니다. (A) 기초는 이미 설치했고, (C) 콘크리트 배달이나 (D) 작업조 배치가 아니라 시험 가동 시각이 미뤄집니다. cure는 ‘양생되다’입니다."
+            "explain": "(B) “the grout under the base still needs to cure”는 프레스 바닥의 그라우트가 굳기를 기다린다는 말입니다. (A) 프레스는 이미 기초에 고정돼 있으므로 기초를 설계하는 상황이 아닙니다. (C) 그라우트를 이미 부었고, 콘크리트 배송 일정은 나오지 않습니다. (D) 시험 가동 시기가 문제이며 작업조를 논의하지 않습니다. cure는 ‘양생되다’입니다."
           },
           {
             "type": "detail",
@@ -3111,7 +3111,7 @@
             "choices": [
               "The engineer refuses it",
               "The client has no budget",
-              "Steel delivery would be delayed",
+              "The steel order would be delayed",
               "The site is too small"
             ],
             "answer": 2,
@@ -3120,11 +3120,11 @@
               "choices": [
                 "엔지니어가 거부한다",
                 "고객에게 예산이 없다",
-                "철강 납품이 늦어진다",
+                "철강 발주가 늦어진다",
                 "부지가 너무 좁다"
               ]
             },
-            "explain": "(C) “the steel order would be delayed by six weeks”는 지붕을 높이면 철강 조달 일정이 6주 늦어진다는 뜻입니다. (A) 기술자는 가능하다고 했고, (B) 예산이나 (D) 부지 면적보다 철강 소요 기간이 문제입니다. be delayed by는 ‘~만큼 늦어지다’입니다."
+            "explain": "(C) “the steel order would be delayed by six weeks”는 지붕을 높이면 철강 발주가 6주 늦어진다는 뜻입니다. (A) 기술자는 가능하다고 했고, (B) 예산이나 (D) 부지 면적보다 철강 소요 기간이 문제입니다. be delayed by는 ‘~만큼 늦어지다’입니다."
           },
           {
             "type": "intention",
@@ -4388,7 +4388,7 @@
         "paragraphsKo": [
           "부품을 노베일 공장으로 보내는 데 쓰는 트레이는 10영업일 안에 반환해야 합니다. 각 트레이에는 성형된 코드가 있고, 트레이가 돌아오면 입고 데스크에서 이를 {1}. 시스템은 매주 각 공급업체에 요약을 보냅니다. 코드 없이 도착한 트레이는 공급업체와 연결할 수 없습니다. {2} 매주 시스템은 출고 기록에서 미반환 트레이를 확인하고, 그 기록에 있는 공급업체에 비용을 청구합니다. 코드는 운송의 양쪽 끝에서 판독됩니다.",
           "6월 이전에는 공장에서 종이 목록에 트레이를 손으로 {3}. 스캐너가 그 목록을 대체했고, 그 이후 오류율이 크게 떨어졌습니다.",
-          "모서리가 깨진 트레이는 재사용이 {4}. 직원은 하역장 옆에 쌓아 두어 수거하게 해야 합니다. 트레이 교체 비용은 14달러이며 공급업체 계정으로 청구됩니다."
+          "모서리가 깨진 트레이는 재사용에 {4} 상태가 아닙니다. 직원은 하역장 옆에 쌓아 두어 수거하게 해야 합니다. 트레이 교체 비용은 14달러이며 공급업체 계정으로 청구됩니다."
         ],
         "questions": [
           {
@@ -4464,7 +4464,7 @@
                 "받아들이다",
                 "수락",
                 "받아들이는",
-                "가능하지 않다"
+                "적합한"
               ]
             },
             "explain": "(D) be 뒤에서 모서리가 깨진 트레이의 재사용 적합성을 나타낼 형용사 acceptable이 필요합니다. (A)는 동사, (B)는 수용을 뜻하는 명사, (C)는 받아들이는 동작의 진행입니다. for reuse는 ‘재사용에’입니다.",
@@ -4866,7 +4866,7 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What does net metering provide?",
+            "q": "What does a business receive for sending surplus electricity to the grid?",
             "choices": [
               "A discount on meter charges",
               "A grant for solar panels",
@@ -4875,7 +4875,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "상계 거래가 제공하는 것은 무엇인가?",
+              "q": "기업이 잉여 전력을 전력망에 보내면 무엇을 받는가?",
               "choices": [
                 "계량기 요금 할인",
                 "태양광 패널 보조금",
@@ -6571,7 +6571,7 @@
           },
           {
             "type": "inference",
-            "q": "By when must the repair in aisle 6 be completed?",
+            "q": "By when must the red damage in aisle 6 be repaired?",
             "choices": [
               "Within 5 working days",
               "Within 14 days",
@@ -6580,7 +6580,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "6번 통로 수리는 언제까지 마쳐야 하는가?",
+              "q": "6번 통로의 적색 등급 손상은 언제까지 수리해야 하는가?",
               "choices": [
                 "영업일 5일 안",
                 "14일 안",
