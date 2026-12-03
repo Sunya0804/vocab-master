@@ -2,9 +2,9 @@
 
 | 파일 | 문항 수 | critical | high |
 |---|---:|---:|---:|
-| toeic-part5.json | 450 | 7 | 11 |
+| toeic-part5.json | 500 | 8 | 16 |
 | toeic-part1.json | 0 | 0 | 0 |
-| 합계 | 450 | 7 | 11 |
+| 합계 | 500 | 8 | 16 |
 
 기준은 `final-all2`의 `4d9ac6f`이다. 표시 정답·번역·해설을 가리고 풀었고, Part 1은 원본 사진을 직접 확인했다. 발견 사항의 등급은 `audit3-measure.md`와 `pass5.md`의 기준을 적용했다.
 
@@ -28,12 +28,19 @@
 | p5-437 | critical | (A) submits도 영국 영어 등에서 필수 요건을 나타내는 직설법 당위절로 성립한다. [영국 영어 당위절 말뭉치 연구](https://discovery.ucl.ac.uk/id/eprint/1575514/) | (A)를 submitting으로 교체하고 원형 submit이 당위를 나타내는 이유를 설명했다. |
 | p5-441 | high | the termination clause being disputed를 ‘동사 없이’ 명사구만 왔다고 설명했다. being disputed는 해지 조항이 다퉈지고 있다는 수동 비정형 표현이다. | being disputed의 역할과 양보 전치사가 받는 구문을 구분해 설명했다. |
 | p5-442 | high | 브랜트 씨 개인에게 supplier라고 한 문장을 ‘공급업체’로 옮겼다. | 장기간 납품해 온 개인 공급업자라는 역할로 옮겼다. |
+| p5-454 | high | 해설이 shipment를 복수 명사로 분류했다. | 단수 핵심 명사 list와 이를 수식하는 부분을 구별하고 shipment가 단수라는 점을 밝혔다. |
+| p5-455 | high | full-time을 ‘정규직’으로 번역해 근무 시간 조건을 고용 형태 조건으로 바꿨다. | 주당 정해진 전체 근무시간을 일하는 ‘전일제’로 번역했다. |
+| p5-463 | high | outside counsel은 여기서 선임의 대상인 외부 변호사를 말하는데 번역과 해설은 법률 자문이라는 활동으로 옮겼다. | 합병 계약서 검토를 맡을 외부 변호사를 선임한다고 명시했다. |
+| p5-465 | high | a second shift는 기존 근무조에 더하는 두 번째 조를 말하는데 ‘2교대 근무를 추가’는 근무 제도 전체를 추가하는 것으로 읽힌다. | 교대 근무조를 하나 더 편성했다고 번역했다. |
+| p5-481 | high | 해설이 cleaned를 be동사 없이는 본동사 자리에 쓸 수 없다고 설명했으나, cleaned는 단순과거 능동태의 본동사가 되기도 한다. | 시행 주체가 by the facilities crew로 표시된 수동 구조라는 점으로 (D)를 배제했다. |
+| p5-500 | critical | 구체적인 퀴즈의 출처나 수행 목적이 없어서 교육 참가자가 퀴즈를 직접 만든다는 (A) make도 성립한다. | 강사가 만든 퀴즈에 교육 참가자가 답한다는 상황을 제시했다. |
 
 ## 판단이 덜 확실한 문항
 
 - `p5-045`의 continuously는 remain을 ‘여전히 존재하다’로 읽을 때 성립할 여지가 있다. 문장이 서비스의 지속 상태를 기술하고 이 용법에는 continuously와 기간 표현을 함께 쓰는 것이 부자연스러워 (C)를 유지했다.
 - `p5-200`에서 whatever를 유한 집합 앞에 붙이는 용례는 판단이 갈릴 수 있다. 단수 제안서 하나가 주변 지역에 가장 크게 기여하는지를 고르는 문맥과 표준적인 whichever of the three 결합을 근거로 (D)를 유지했다. [Cambridge Dictionary의 whichever 용례](https://dictionary.cambridge.org/us/dictionary/english/whichever)
 - `p5-363`은 일부 집합 표현에서 의미상 복수 일치가 가능하다. 여기서는 단일 소장품 모음이 전시되는 문맥으로 읽어 (C)를 유지했다. [집합 표현의 일치 유형 연구](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/91D1DCA1960475D6766E4A084CAB0127/S1360674322000399a.pdf/div-class-title-pseudo-partitives-in-english-an-hpsg-analysis-div.pdf#page=27)
+- `p5-486`의 예비 배터리는 배터리 구동 프로젝터를 전제로 하면 준비가 가능하다. in case만 사전 대비 목적에 맞는다고 판단해 유지했다.
 
 ## 묶음별 검증
 
@@ -48,3 +55,4 @@
 | p5-301–p5-350 | 통과 | 통과 |
 | p5-351–p5-400 | 통과 | 통과 |
 | p5-401–p5-450 | 통과 | 통과 |
+| p5-451–p5-500 | 통과 | 통과 |
