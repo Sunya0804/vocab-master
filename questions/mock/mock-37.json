@@ -1,6 +1,7 @@
 {
   "version": 1,
   "test": 37,
+  "revision": 1,
   "parts": {
     "1": [
       {
@@ -423,15 +424,15 @@
         "difficulty": 2,
         "q": "Should we meet at the courthouse or your office?",
         "choices": [
-          "Your office is closer to the station.",
+          "My office is closer to the station.",
           "The hearing was postponed.",
           "I've already met the judge."
         ],
         "answer": 0,
         "ko": {
-          "q": "법원에서 만날까요, 아니면 사무실에서 만날까요?",
+          "q": "법원에서 만날까요, 아니면 그쪽 사무실에서 만날까요?",
           "choices": [
-            "사무실이 역에서 더 가까워요.",
+            "제 사무실이 역에서 더 가까워요.",
             "심리는 연기됐어요.",
             "저는 이미 판사를 만났어요."
           ]
@@ -440,7 +441,7 @@
           "related-word",
           "wrong-subject"
         ],
-        "explain": "“Your office is closer to the station”이라며 접근하기 쉬운 사무실 쪽을 선택해 (A)다. (B) 심리가 연기됐다는 사실은 두 장소 중 하나를 고르지 않고, (C) 판사를 이미 만났다는 말도 모임 장소를 정하지 않는다. courthouse는 법원 건물이다.",
+        "explain": "질문은 법원과 상대방의 사무실 중에서 고르라고 한다. 응답자는 “My office is closer to the station”이라고 자기 사무실의 장점을 들어 간접적으로 장소를 선택하므로 (A)다. (B)는 심리 일정, (C)는 판사를 만난 경험으로 두 장소의 선택과 무관하다.",
         "test": 37,
         "id": "m-p2-37-09",
         "choiceOrder": [

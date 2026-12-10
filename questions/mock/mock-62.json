@@ -1,6 +1,7 @@
 {
   "version": 1,
   "test": 62,
+  "revision": 1,
   "parts": {
     "1": [
       {
@@ -2120,33 +2121,33 @@
           },
           {
             "s": "W",
-            "t": "Three large ones, plus my folding chair. We need to reach the hotel by seven thirty and don't want to wait more than fifteen minutes."
+            "t": "Three large ones, plus my folding chair. We don't want to wait more than fifteen minutes after we get to the pickup area."
           },
           {
             "s": "M",
-            "t": "The accessible van seats four and holds four bags. It's also the closest vehicle to your gate."
+            "t": "I'll check the pickup times against those requirements."
           },
           {
             "s": "W",
-            "t": "That sounds right. Is the driver trained to secure the chair?"
+            "t": "Thanks. Are the drivers trained to secure a wheelchair?"
           },
           {
             "s": "M",
-            "t": "Yes, all our accessible drivers are certified. I'll put a note on the booking."
+            "t": "Yes. Every driver assigned to a vehicle with a ramp is trained to do that. I'll put a note on the booking."
           },
           {
             "s": "W",
-            "t": "Please reserve it and send me the driver's number."
+            "t": "Please reserve the one that meets those requirements and send me the driver's number."
           }
         ],
         "scriptKo": [
           "6시 40분에 여동생 부부와 도착해요. 저는 휠체어를 쓰기 때문에 경사로가 있는 차가 필요해요.",
           "몇 가지 선택지가 있어요. 캐리어는 몇 개인가요?",
-          "큰 것 세 개에 접이식 휠체어도 있어요. 7시 30분까지 호텔에 가야 하고 15분 넘게 기다리기는 싫어요.",
-          "접근성 밴은 4인승에 짐 네 개까지 돼요. 게이트에서 가장 가까운 차이기도 해요.",
-          "그게 맞겠네요. 기사님이 휠체어 고정 교육을 받으셨나요?",
-          "네, 저희 접근성 기사는 모두 인증을 받았어요. 예약에 메모를 남길게요.",
-          "예약해 주시고 기사님 번호를 보내 주세요."
+          "큰 가방 세 개에 접이식 휠체어도 있어요. 승차장에 도착하고 나서 15분 넘게 기다리고 싶지는 않아요.",
+          "말씀하신 조건과 차량별 대기 시간을 함께 확인해 볼게요.",
+          "고마워요. 기사님들은 휠체어 고정 교육을 받으셨나요?",
+          "네. 경사판이 있는 차량을 맡는 기사님은 모두 그 교육을 받았어요. 예약에 메모를 남길게요.",
+          "조건에 맞는 차를 예약하고 기사님 전화번호를 보내 주세요."
         ],
         "graphic": {
           "title": "Airport Transfer Options",
@@ -2209,7 +2210,7 @@
                 "3명"
               ]
             },
-            "explain": "“I'm arriving … with my sister and her husband”(저와 자매, 자매의 남편이 함께 도착한다)라고 해 세 명인 (D)다. (A) 두 명은 본인까지 세지 않았고, (B) 네 명은 밴의 정원이며, (C) 다섯 명의 일행은 나오지 않는다. arrive with는 ~와 함께 도착하다라는 뜻이다.",
+            "explain": "“with my sister and her husband”에서 말하는 사람과 자매, 자매의 남편까지 세 명이므로 (D)다. 동행 두 사람만 세면 (A)가 되지만 말하는 사람도 함께 탑승한다. (B)와 (C)는 실제 인원보다 많다.",
             "choiceOrder": [
               3,
               1,
@@ -2219,7 +2220,7 @@
           },
           {
             "type": "graphic",
-            "q": "Look at the graphic. Which vehicle meets all of the group's needs?",
+            "q": "Look at the graphic. Which vehicle meets the group's pickup requirements?",
             "choices": [
               "The accessible van",
               "The sedan",
@@ -2228,15 +2229,15 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "시각 자료를 보라. 단체의 요구를 모두 충족하는 차량은 무엇인가?",
+              "q": "도표를 보세요. 일행의 탑승 조건을 충족하는 차량은 무엇인가요?",
               "choices": [
-                "접근성 밴",
+                "휠체어 탑승용 밴",
                 "세단",
                 "미니버스",
                 "택시"
               ]
             },
-            "explain": "“a vehicle with a ramp”(경사판이 있는 차량)에 큰 가방 셋과 접이식 휠체어를 싣고 15분 이내에 타야 해 대기 10분인 (A)다. 표의 (B) 세단과 (D) 택시에는 경사판이 없고, (C)는 25분을 기다린다. ramp는 바퀴가 오르내리는 경사판이다."
+            "explain": "세 사람과 큰 가방 세 개, 접이식 휠체어를 실어야 하며 경사판이 있어야 한다. 대기는 15분까지다. 표에서 경사판이 있는 두 차량 중 (A) 밴은 10분, (C) 미니버스는 25분이므로 밴만 조건에 맞는다. (B) 세단과 (D) 택시에는 경사판이 없다."
           },
           {
             "type": "next",
@@ -2244,7 +2245,7 @@
             "choices": [
               "Book two sedans",
               "Call the hotel",
-              "Reserve the van and share the driver's number",
+              "Make the booking and send the driver's number",
               "Send a wheelchair"
             ],
             "answer": 2,
@@ -2253,11 +2254,11 @@
               "choices": [
                 "세단 두 대를 예약한다",
                 "호텔에 전화한다",
-                "밴을 예약하고 기사 번호를 알려 준다",
+                "차량을 예약하고 기사 전화번호를 보낸다",
                 "휠체어를 보낸다"
               ]
             },
-            "explain": "직원에게 “Please reserve it and send me the driver's number”(이 밴을 예약하고 기사 전화번호를 보내 주세요)라고 요청해 (C)다. (A) 세단 두 대는 필요 없고, (B) 호텔에 전화하거나 (D) 휠체어를 보내는 요청도 아니다. secure the chair는 의자가 움직이지 않도록 고정하다라는 뜻이다.",
+            "explain": "여자는 마지막에 조건에 맞는 차량을 예약하고 기사 전화번호를 보내 달라고 요청한다. 직원이 할 일은 (C)다. (A) 두 대를 예약하거나 (B) 호텔에 전화하거나 (D) 휠체어를 보내 달라는 요청은 없다.",
             "choiceOrder": [
               0,
               2,

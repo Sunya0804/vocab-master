@@ -1,6 +1,7 @@
 {
   "version": 1,
   "test": 53,
+  "revision": 1,
   "parts": {
     "1": [
       {
@@ -2529,7 +2530,7 @@
           },
           {
             "type": "next",
-            "q": "What will the woman do next?",
+            "q": "What will the woman do after checking the team’s calendars?",
             "choices": [
               "Pay for all four modules",
               "Book a hotel",
@@ -2538,7 +2539,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "여자는 다음에 무엇을 할 것인가?",
+              "q": "여자는 팀원들의 일정을 확인한 뒤 무엇을 할 것인가?",
               "choices": [
                 "네 모듈 비용을 낸다",
                 "호텔을 예약한다",
@@ -2546,7 +2547,7 @@
                 "점심 강연을 취소한다"
               ]
             },
-            "explain": "“I'll send the names once I check our calendars”에서 여자는 팀 구성원의 일정을 확인하고 함께 참석할 사람 이름을 담당자에게 보내기로 한다. 정답은 (C)다. (B) 호텔을 예약하지 않고, (A) 네 과목 비용을 전부 내지 않으며, (D) 점심 강연을 취소하는 것도 아니다. 핵심 표현은 send the names(이름을 전달하다)이다.",
+            "explain": "“I’ll send the names once I check our calendars”에서 일정을 확인한 뒤 참석자 이름을 보낸다고 하므로 (C)다. (A) 전 과정 결제, (B) 호텔 예약, (D) 점심 강연 취소는 언급하지 않는다.",
             "choiceOrder": [
               2,
               1,
@@ -5690,16 +5691,16 @@
               "A manager's official seal",
               "Payment at the door",
               "A photograph of the boxes",
-              "The signature and the name of the person who placed the order"
+              "The on-site recipient's signature and the order holder's name"
             ],
             "answer": 3,
             "ko": {
-              "q": "거래처가 확인서에 요구하는 것은 무엇인가?",
+              "q": "공급업체는 배송 확인서에 무엇을 적도록 요구하는가?",
               "choices": [
                 "관리자의 공식 도장이다.",
                 "현장 결제이다.",
                 "상자 사진이다.",
-                "수령자의 서명과 주문자의 이름이다."
+                "현장 수령자의 서명과 주문자의 이름"
               ]
             },
             "explain": "“A substitute may sign in their own name if the order holder's name is added”에서 대신 받는 직원은 자신의 이름으로 서명할 수 있지만 주문자 이름도 같이 적어야 한다. 정답은 (D)다. (A) 관리자 직인을 요구하지 않고, (B) 현장 결제를 언급하지 않으며, (C) 사진은 내부 기록을 남기는 용도다. 핵심 표현은 sign for a delivery(배송 수령에 서명하다)이다."

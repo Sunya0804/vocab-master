@@ -1,6 +1,7 @@
 {
   "version": 1,
   "test": 22,
+  "revision": 1,
   "parts": {
     "1": [
       {
@@ -243,7 +244,7 @@
         "q": "When does the new dispatch system go live?",
         "choices": [
           "In the dispatch office.",
-          "The vendor arrives Monday morning.",
+          "As soon as the vendor arrives on Monday.",
           "It took two weeks to install."
         ],
         "answer": 1,
@@ -251,7 +252,7 @@
           "q": "새 배차 시스템은 언제 가동되나요?",
           "choices": [
             "배차 사무실에서요.",
-            "업체가 월요일 아침에 와요.",
+            "월요일에 업체 담당자가 도착하는 즉시요.",
             "설치하는 데 2주 걸렸어요."
           ]
         },
@@ -259,7 +260,7 @@
           "wh-mismatch",
           "related-word"
         ],
-        "explain": "“The vendor arrives Monday morning”에서 시스템 공급업체의 방문 시점이 가동이 시작될 때를 짐작하게 하므로 (B)다. (A)는 장소를 알려 주고, (C)는 이미 완료된 설치의 소요 기간을 말한다.",
+        "explain": "“As soon as the vendor arrives on Monday”는 새 시스템을 가동하는 때를 직접 알려 주므로 (B)다. (A)는 장소이고, (C)는 이전 설치 작업에 걸린 기간이다.",
         "test": 22,
         "id": "m-p2-22-03"
       },

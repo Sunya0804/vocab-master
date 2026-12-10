@@ -1,6 +1,7 @@
 {
   "version": 1,
   "test": 61,
+  "revision": 1,
   "parts": {
     "1": [
       {
@@ -658,7 +659,7 @@
         "difficulty": 3,
         "q": "Could you bring a crib up to room 512?",
         "choices": [
-          "We're out of cribs tonight, but I can send a rollaway.",
+          "I'll check whether housekeeping has one available.",
           "Cribs are made of wood.",
           "Room 512 sleeps three."
         ],
@@ -666,7 +667,7 @@
         "ko": {
           "q": "512호로 아기 침대를 하나 올려 주실래요?",
           "choices": [
-            "오늘 밤은 아기 침대가 다 나갔지만 간이 침대를 보내 드릴게요.",
+            "객실 관리팀에 지금 쓸 수 있는 게 있는지 확인해 볼게요.",
             "아기 침대는 나무로 만들어요.",
             "512호는 세 명이 잘 수 있어요."
           ]
@@ -675,7 +676,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“We’re out of cribs tonight, but I can send a rollaway”(오늘 아기 침대는 없지만 이동식 침대를 보낼 수 있다)라고 대안을 준 (A)다. (B)는 재질을, (C)는 객실 정원을 알려 준다. rollaway는 바퀴가 달려 옮길 수 있는 여분 침대다.",
+        "explain": "아기 침대를 가져다 달라는 요청에 직원이 객실 관리팀에 여분이 있는지 확인하겠다고 답하므로 (A)다. (B)는 침대의 재질, (C)는 객실 정원에 관한 말로 요청에 응답하지 않는다.",
         "test": 61,
         "id": "m-p2-61-19"
       },

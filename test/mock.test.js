@@ -131,3 +131,47 @@ console.log(`${passed} passed`);
   assert.match(html[1], /data-mock-more open>/, 'an opened list stays open on re-render');
   console.log('ok - mock home folds the long test list');
 }
+
+// Legacy backups come from before a bank had editorial revision metadata.
+{
+  const readJs = file => fs.readFileSync(path.join(root, 'js', file), 'utf8');
+  const data = JSON.parse(fs.readFileSync(path.join(root, 'questions/mock/mock-37.json'), 'utf8'));
+  const old = {test:37, at:0, lc:1, rc:0, answers:{15:data.parts[2][8].answer}};
+  const draft = {section:'lc', unit:0, rcEndsAt:null, answers:old.answers};
+  const updated = {attempts:[old,{...old,revision:1}], progress:{37:draft}};
+  assert.ok(Core.validMockState(updated));
+  const out = vm.runInNewContext(readJs('exam.js') + readJs('mock.js') + `
+    const dataR1 = {...data, revision:1};
+    const loaded = mockUnits(dataR1);
+    mockBanks[37].items = loaded.items;
+    mockBanks[37].units = loaded.units;
+    mockBanks[37].status = 'ready';
+    mockBanks[37].revision = 1;
+    mockState.attempts = [old];
+    const history = renderMockResult(37);
+    const newHelp = mockRevisionNotice({...old, revision:1}, mockBanks[37]);
+    const oldDraft = mockRevisionNotice(draft, mockBanks[37], true);
+    mockState.progress[37] = draft;
+    submitMock(37, true);
+    const resumed = mockState.attempts.at(-1);
+    ({history, newHelp, oldDraft, resumed, revisions:[
+      validMockTest(dataR1, 37), validMockTest({...data, revision:-1}, 37),
+      validMockTest({...data, revision:'1'}, 37)
+    ]});
+  `, {
+    Core, data, old, draft,
+    isObject:value=>!!value && typeof value==='object' && !Array.isArray(value),
+    escape:String, icon:()=>'', back:()=>'', intro:()=>'', day:()=>'', toast:()=>{},
+    location:{hash:'#/exam/mock/37/result'}, clearTimeout:()=>{}, clearInterval:()=>{},
+    storage:{setItem:()=>{}}, haltListening:()=>{}, supportsSpeech:false
+  });
+  assert.match(out.history, /응시 당시와 현재 문제판이 달라요/);
+  assert.match(out.history, /LC 1\/100/);
+  assert.equal(out.newHelp, '');
+  assert.match(out.oldDraft, /저장된 선택은 유지/);
+  assert.equal(out.resumed.lc, 1);
+  assert.equal(out.resumed.revision, 0);
+  assert.equal(out.resumed.answers[15], old.answers[15]);
+  assert.deepEqual(Array.from(out.revisions),[true,false,false]);
+  console.log('ok - unchanged scoring and revision notice for an older attempt or draft');
+}

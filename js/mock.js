@@ -52,6 +52,7 @@
 
   function validMockTest(data, n) {
     return isObject(data) && data.version === 1 && data.test === n && isObject(data.parts)
+      && (data.revision === undefined || Number.isSafeInteger(data.revision) && data.revision > 0)
       && Object.entries(MOCK_COUNTS).every(([key, count]) => {
         const part = Number(key), list = data.parts[key], id = new RegExp(`^m-p${part}-${n}-\\d+$`);
         return Array.isArray(list) && list.length === count
@@ -108,7 +109,7 @@
       if (!validMockTest(data, n)) throw new Error('Invalid mock test');
       const {units, items} = mockUnits(data);
       if (items.length !== 201) throw new Error('A mock test has 200 questions');
-      Object.assign(bank, {status:'ready', units, items, lc:units.filter(u => u.section === 'lc'), rc:units.filter(u => u.section === 'rc')});
+      Object.assign(bank, {status:'ready', revision:data.revision ?? 0, units, items, lc:units.filter(u => u.section === 'lc'), rc:units.filter(u => u.section === 'rc')});
     } catch (_) { bank.status = 'error'; }
     finally { if (location.hash === '#/exam' || location.hash.startsWith(`#/exam/mock/${n}`)) render(); }
   }
@@ -167,12 +168,17 @@
 
   const progressOf = n => mockState.progress[n];
   const unitsOf = (bank, section) => section === 'lc' ? bank.lc : bank.rc;
+  const differentMockRevision = (record, bank) => (record.revision ?? 0) !== (bank.revision ?? 0);
+  const mockRevisionNotice = (record, bank, draft = false) => !differentMockRevision(record, bank) ? ''
+    : `<p class="exam-note mock-revision-note">${draft
+        ? '이어서 풀던 회차와 현재 문제판이 달라요. 저장된 선택은 유지되지만 일부 문제·보기 표현이나 순서가 달라졌을 수 있어요. 원하면 처음부터 다시 풀 수 있어요.'
+        : '응시 당시와 현재 문제판이 달라요. 제출 당시 점수와 선택 기록은 유지되고, 아래 복습에는 현재 문제·보기·해설이 표시돼요.'}</p>`;
 
   function startMock(n) {
     if (!MOCK_TESTS.includes(n) || mockBanks[n].status !== 'ready') return;
     if (progressOf(n) && !confirm(`${n}회 진행 기록을 지우고 처음부터 시작할까요?`)) return;
     stopMock();
-    mockState.progress[n] = {answers:{}, section:'lc', unit:0, rcEndsAt:null};
+    mockState.progress[n] = {answers:{}, section:'lc', unit:0, rcEndsAt:null, revision:mockBanks[n].revision ?? 0};
     saveMockState();
     const route = `#/exam/mock/${n}`;
     mockRun = null;
@@ -195,7 +201,8 @@
       if (Date.now() >= p.rcEndsAt) { setTimeout(() => submitMock(n, true)); return '<div class="empty-state"><h1>시간이 끝났어요</h1><p>답안을 제출하고 있어요</p></div>'; }
       startMockClock(n);
     }
-    const top = `${back('#/exam', '문제 홈')}<div class="session-top mock-top"><span class="pill">${n}회 · ${p.section === 'lc' ? 'LC' : 'RC'}</span>
+    const revised = differentMockRevision(p, bank);
+    const top = `${back('#/exam', '문제 홈')}${mockRevisionNotice(p, bank, true)}${revised ? `<p><button class="secondary" data-action="mock-start" data-test="${n}">이 문제판으로 다시 시작</button></p>` : ''}<div class="session-top mock-top"><span class="pill">${n}회 · ${p.section === 'lc' ? 'LC' : 'RC'}</span>
       ${p.section === 'rc' ? `<p id="mock-timer" class="mock-timer" role="timer" aria-label="남은 시간">남은 시간 ${clock(p.rcEndsAt - Date.now())}</p>` : ''}
       <div class="mock-tools">${p.section === 'rc' && !mockRun.sheet ? renderMockNav(unitsOf(bank, 'rc'), p) : ''}<button data-action="mock-sheet" aria-pressed="${mockRun.sheet}">${mockRun.sheet ? '문제 보기' : '답안지'}</button>${p.section === 'rc' ? '<button class="primary" data-action="mock-submit">제출</button>' : ''}</div></div>`;
     if (mockRun.sheet) return top + renderMockSheet(n, p);
@@ -356,7 +363,7 @@
     }
     stopMock();
     const right = from => bank.items.slice(from, from + 100).filter(item => pickedMockChoice(item, p.answers) === item.q.answer).length;
-    mockState.attempts.push({test:n, at:Date.now(), answers:p.answers, lc:right(1), rc:right(101)});
+    mockState.attempts.push({test:n, at:Date.now(), answers:p.answers, lc:right(1), rc:right(101), revision:p.revision ?? 0});
     delete mockState.progress[n];
     saveMockState();
     mockRun = null;
@@ -445,6 +452,7 @@
       <section class="result-hero mock-score"><p class="mock-score-label">예상 점수</p><div class="result-score">${score.lc + score.rc}<small>점</small></div>
         <p>LC ${attempt.lc}/100 → ${score.lc}점 · RC ${attempt.rc}/100 → ${score.rc}점</p>
         <p class="exam-note">근사치예요(섹션별 ±50점). 공식 환산표는 공개되지 않아, 알려진 근사표의 구간 중간값을 이어서 계산했어요.</p></section>
+      ${mockRevisionNotice(attempt, bank)}
       <section class="exam-card"><h2>파트별 정답률</h2><dl class="exam-type-results">${parts.map(r => `<div><dt>Part ${r.part} ${escape(EXAM_PARTS[r.part].name)}</dt><dd>${r.right} / ${r.total} · ${Math.round(r.right / r.total * 100)}%</dd></div>`).join('')}</dl></section>
       <section class="exam-card"><h2>유형별 정답률</h2><p class="exam-note">정답률이 낮은 유형부터 보여 드려요. 안 푼 문항도 포함돼요.</p>${renderWeakTypes(types)}</section>
       <section class="mock-review"><h2>문항별 복습</h2><p class="exam-note">틀린 문항 ${200 - attempt.lc - attempt.rc}개 · 안 푼 문항도 포함돼요. LC는 맞힌 문항도 대본에서 다시 들을 수 있어요.</p>

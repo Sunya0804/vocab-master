@@ -1,6 +1,7 @@
 {
   "version": 1,
   "test": 4,
+  "revision": 1,
   "parts": {
     "1": [
       {
@@ -4080,13 +4081,13 @@
           "Our old service measure counted every hour between the arrival of a request and its resolution. Some cases remained open while customers gathered information needed by the support agent. {1} The revised measure will therefore distinguish work performed by our staff from time beyond their control.",
           "At last month's planning meeting, a vote settled the choice between two measures. Managers {2} the active-handling measure. Their choice took effect the following morning, when agents began recording customer-waiting periods.",
           "Sales will use the agreed definition in its monthly comparisons. {3}, Customer Support will apply it when comparing its teams. Both departments should separate customer-waiting periods from work performed by staff.",
-          "Please {4} any case in which a waiting period has no end time. Supervisors should ask the agent for clarification before calculating the average. A missing time must not be treated as zero, since doing so could make a delayed case appear unusually fast."
+          "Please {4} any case in which a waiting period has no end time. Supervisors should confirm the end time with the agent before calculating the average. If the waiting period is recorded as zero hours, time spent waiting for the customer will be counted as staff handling time."
         ],
         "paragraphsKo": [
           "이전 서비스 지표는 요청 접수부터 해결까지 모든 시간을 계산했습니다. 고객이 담당자에게 필요한 정보를 모으는 동안에도 일부 건은 열린 상태로 남았습니다. {1} 따라서 새 지표에서는 직원이 수행한 업무 시간과 직원이 통제할 수 없는 시간을 구분할 것입니다.",
           "지난달 기획 회의에서는 투표로 두 지표 중 어느 것을 쓸지 결정했습니다. 관리자들은 실제 처리 시간 지표를 {2}. 선택은 다음 날 아침 적용되었으며 담당자들은 고객을 기다리는 시간을 기록하기 시작했습니다.",
           "영업부는 월별 비교에 합의한 정의를 사용할 것입니다. {3} 고객 지원부도 팀별 비교에 이를 적용합니다. 두 부서 모두 고객 응답 대기와 직원의 실제 작업을 구분해야 합니다.",
-          "대기 종료 시간이 없는 건에는 {4}해 주십시오. 감독자는 평균을 계산하기 전에 담당자에게 확인해야 합니다. 시간을 누락한 것을 0으로 처리하면 지연된 건이 유난히 빨라 보일 수 있으므로 그렇게 해서는 안 됩니다."
+          "고객 응답 대기의 종료 시각이 없는 건은 {4}해 주십시오. 감독자는 평균을 계산하기 전에 담당자에게 종료 시각을 확인해야 합니다. 대기 시간을 0시간으로 기록하면 고객 응답을 기다린 시간이 직원의 실제 처리 시간으로 집계됩니다."
         ],
         "questions": [
           {
