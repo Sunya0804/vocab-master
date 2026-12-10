@@ -2170,11 +2170,11 @@
           },
           {
             "s": "M",
-            "t": "Gate C has two officers assigned. With A's four, that gives us six at the entrance."
+            "t": "Should all the officers already assigned to Gate C stay there too?"
           },
           {
             "s": "W",
-            "t": "Good. Put two of them on the bag-check line and keep the other four at the turnstiles."
+            "t": "Yes. Use the combined team for the bag checks and the turnstiles at that gate."
           },
           {
             "s": "M",
@@ -2190,8 +2190,8 @@
           "그 셔틀들이 북쪽 주차장에서 약 900명을 태워 와요. 모두 가장 가까운 입구로 걸어갈 거예요.",
           "C 게이트가 가장 가깝지만 시각 자료를 보면 5시에 열도록 되어 있어요.",
           "4시 30분에 열고 A 게이트 요원들을 그쪽으로 옮기세요. 900명을 도로에 세워 둘 수는 없어요.",
-          "C 게이트에는 두 명이 배정되어 있어요. A 게이트의 네 명을 더하면 입구에 여섯 명이 됩니다.",
-          "좋아요. 두 명은 가방 검사 줄에, 나머지 네 명은 개찰구에 배치하세요.",
+          "원래 C 입구에 배정돼 있던 요원들도 전부 그 자리에 남길까요?",
+          "네. 두 팀 인력을 합쳐 그 입구의 가방 검사와 개찰구를 맡겨 주세요.",
           "4시 15분에 전원에게 브리핑할게요. 셔틀 인파가 다 들어올 때까지 D 게이트를 닫을까요?",
           "네, D는 5시 30분까지 보류하세요. 가장 작은 게이트이고 남쪽 주차장은 나중에나 찰 거예요."
         ],
@@ -2323,7 +2323,7 @@
         "script": [
           {
             "s": "W",
-            "t": "The gala count is now one hundred eighteen, and we've kept twelve tables of ten."
+            "t": "The gala count is now one hundred eighteen, and we've kept twelve tables of ten. We haven't finished assigning seats yet."
           },
           {
             "s": "M",
@@ -2335,19 +2335,19 @@
           },
           {
             "s": "M",
-            "t": "Table nine is beside the terrace doors, but it already has eight guests."
+            "t": "There's an option with step-free access, according to the seating chart. She shouldn't have to pass the catering carts."
           },
           {
             "s": "W",
-            "t": "Let's give her a seat at the end nearest the doors. Move the two guests at that end of table nine to table two."
+            "t": "Let's give her an end seat with a clear path. Check which table has both the right location and space."
           },
           {
             "s": "M",
-            "t": "Table two has space, but the guest with a shellfish allergy will still be at table nine, where the kitchen serves crab."
+            "t": "Will the host need an updated copy once I've marked the seat?"
           },
           {
             "s": "W",
-            "t": "Then move the shellfish course to table two as well, and tell the kitchen before six."
+            "t": "Yes, and please give the catering supervisor a copy before six."
           },
           {
             "s": "M",
@@ -2355,13 +2355,13 @@
           }
         ],
         "scriptKo": [
-          "갈라 인원이 118명으로 늘었고, 10명씩 열두 테이블은 그대로 유지했어요.",
+          "갈라 인원이 118명으로 늘었고, 10명씩 열두 테이블은 그대로 유지했어요. 아직 좌석 배정은 끝나지 않았어요.",
           "코르발란 씨가 오늘 아침에 확정했어요. 휠체어를 쓰셔서 테라스까지 막힘없는 동선이 필요해요.",
           "4번 테이블은 서비스 문과 가까워서 케이터링 카트가 계속 지나다녀요. 그곳은 안 돼요.",
-          "9번 테이블은 테라스 문 옆이지만 이미 여덟 명이 앉아 있어요.",
-          "문과 가장 가까운 테이블 끝에 코르발란 씨 자리를 마련하죠. 9번 테이블 그 끝에 앉은 두 분은 2번 테이블로 옮기세요.",
-          "2번 테이블에는 자리가 있어요. 그런데 갑각류 알레르기가 있는 손님은 게 요리가 나오는 9번 테이블에 계속 계실 텐데요.",
-          "그럼 갑각류 코스도 2번으로 옮기고 6시 전에 주방에 알려 주세요.",
+          "배치도를 보니 단차 없이 다닐 수 있는 자리가 있어요. 음식 운반 카트가 다니는 길을 피할 수 있어야 해요.",
+          "통로가 트인 끝자리를 드리죠. 위치가 맞고 빈자리도 있는 테이블을 확인해 주세요.",
+          "자리를 표시하면 행사 진행자에게도 새 배치도가 필요할까요?",
+          "네. 여섯 시 전에 음식 서비스 책임자에게도 한 부 주세요.",
           "좌석표를 수정해서 안내대용으로 출력해 둘게요."
         ],
         "graphic": {
@@ -2498,7 +2498,7 @@
           },
           {
             "s": "M",
-            "t": "Catering, with fifty-four. The average is three point eight, the lowest on the list."
+            "t": "Only one category clears that threshold. I'll mark it for the planning meeting."
           },
           {
             "s": "W",
@@ -2521,7 +2521,7 @@
           "헤이븐포드 박람회 설문이 등록 손님 240명 중 86명의 응답으로 마감됐어요.",
           "작년보다 응답률이 높네요. 평균 점수와 의견 수를 표에 정리했어요.",
           "의견이 40개가 넘는 항목만 검토하기로 했죠. 어느 항목이 해당되나요?",
-          "케이터링이 54개로 가장 많아요. 평균은 5점 만점에 3.8점으로 목록에서 가장 낮아요.",
+          "그 기준을 넘는 항목은 하나뿐이에요. 기획 회의에서 볼 수 있도록 표시해 둘게요.",
           "서면 의견에는 음식이 아니라 점심 대기 줄이 길다는 얘기가 많아요.",
           "점심 배급대를 하나 더 두고 세션 휴식 시간을 15분씩 엇갈리게 할 수 있어요.",
           "추가 배급대 비용을 먼저 알아봐요. 장소에서 서비스 구역 추가 요금을 받을 수 있어요.",
@@ -2566,24 +2566,24 @@
         "questions": [
           {
             "type": "graphic",
-            "q": "Look at the graphic. Which category will they review first?",
+            "q": "Look at the graphic. How many comments were recorded in the category the team plans to act on?",
             "choices": [
-              "Registration",
-              "Sessions",
-              "Catering",
-              "Networking"
+              "46",
+              "50",
+              "54",
+              "59"
             ],
             "answer": 2,
             "ko": {
-              "q": "시각 자료를 보세요. 그들은 어느 항목을 먼저 검토할 건가요?",
+              "q": "도표를 보세요. 팀이 개선할 항목에 접수된 의견은 몇 건인가요?",
               "choices": [
-                "등록",
-                "세션",
-                "케이터링",
-                "네트워킹"
+                "46건",
+                "50건",
+                "54건",
+                "59건"
               ]
             },
-            "explain": "“only on categories with more than forty comments”(의견이 40건을 넘는 항목만 개선)라 표에서 54건인 (C)다. (A) 등록 12건, (B) 세션 31건, (D) 교류 22건은 모두 기준 이하다. comment count는 의견 건수다.",
+            "explain": "팀은 의견이 40건을 넘는 항목을 개선하기로 했다. 네 보기 모두 40보다 크지만 도표에서 실제 해당 항목인 케이터링의 의견 수는 54건이므로 (C)다. 전체 설문 응답자 86명과 항목별 의견 수를 구별한다.",
             "choiceOrder": [
               2,
               1,

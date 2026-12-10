@@ -2422,7 +2422,7 @@
           },
           {
             "s": "W",
-            "t": "You'd need to be back by five to change, so take the four fifteen shuttle. It arrives at four forty."
+            "t": "You'll need to be back at the hotel by five to change. Check the arrival column, not just the departure time."
           },
           {
             "s": "M",
@@ -2436,7 +2436,7 @@
           "좋아요. 포스터 통과 노트북 가방이 있는데 그 차에 짐 둘 자리가 있나요?",
           "오전 셔틀은 대형 버스를 써서 짐을 실을 수 있어요. 오후에는 일부 편이 소형 밴이에요.",
           "그럼 오전은 괜찮겠네요. 돌아오는 건 어떤가요? 발표가 네 시에 끝나고 호텔 만찬이 다섯 시 삼십 분에 시작해요.",
-          "갈아입으려면 다섯 시까지 돌아와야 하니 네 시 십오 분 차를 타세요. 네 시 사십 분에 도착합니다.",
+          "옷을 갈아입으려면 다섯 시까지 호텔에 돌아와야 해요. 출발 시각뿐 아니라 도착 시각도 보세요.",
           "그렇게 할게요. 두 번 모두 자리를 예약해 주실 수 있나요?"
         ],
         "graphic": {
@@ -2511,7 +2511,7 @@
                 "5시 45분 셔틀"
               ]
             },
-            "explain": "(A) “take the four fifteen shuttle. It arrives at four forty”라 5시 전에 호텔에 돌아옵니다. (B)는 17시 10분, (C)는 17시 45분, (D)는 18시 10분이라 준비 시간이 부족합니다. get back은 ‘돌아오다’입니다."
+            "explain": "행사가 끝나는 16시 이후 출발해 호텔에 17시까지 도착해야 한다. 표에서 16:15 출발, 16:40 도착인 (A)만 두 조건을 충족한다. (B), (C), (D)는 모두 17시 이후 도착한다."
           },
           {
             "type": "next",
@@ -5613,24 +5613,24 @@
           },
           {
             "type": "detail",
-            "q": "What is the backup plan if two replacements cannot be found?",
+            "q": "What should Mr. Balfour ask the former patients to confirm in writing?",
             "choices": [
-              "Postpone the exam by one week",
-              "Ask the examiners to become patients",
-              "Reduce the number of candidates",
-              "Use two rooms and shorten the lunch break"
+              "Their badge numbers",
+              "Their preferred exam rooms",
+              "Their experience as examiners",
+              "Their availability to take part"
             ],
             "answer": 3,
             "ko": {
-              "q": "대체 인력 두 명을 구하지 못하면 어떤 대안을 쓰려 하는가?",
+              "q": "밸퍼 씨는 이전 모의 환자들에게 무엇을 서면으로 확인해 달라고 해야 하나요?",
               "choices": [
-                "시험을 일주일 미룬다",
-                "시험관들에게 환자 역할을 부탁한다",
-                "응시자 수를 줄인다",
-                "방 두 개를 쓰고 점심시간을 줄인다"
+                "출입증 번호",
+                "선호하는 시험실",
+                "시험관 경력",
+                "참가 가능 여부"
               ]
             },
-            "explain": "(D) “With ten patients, we can put five in each room if we shorten the lunch break”가 예비 계획입니다. (A) 일주일 미루거나 (C) 응시자를 줄이지 않으며, (B) 시험관은 방 사이를 이동할 수 있지만 환자 역할은 맡지 않습니다. backup plan은 ‘예비 계획’입니다.",
+            "explain": "11시 19분에 밸퍼 씨는 각자 참가 가능 여부를 서면으로 확인받겠다고 하므로 (D)다. 출입증 번호, 방 선호도, 시험관 경력을 서면으로 요청하지 않는다.",
             "choiceOrder": [
               3,
               1,

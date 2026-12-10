@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 40,
   "parts": {
@@ -2460,34 +2461,34 @@
           },
           {
             "s": "M",
-            "t": "The growth fund has a projected return of six point two percent, but its risk rating is high."
+            "t": "The chart gives the management company's projections. They aren't guarantees, so the risk column matters too."
           },
           {
             "s": "W",
-            "t": "That's out. The income fund is low risk, but three point one percent won't cover the grants."
+            "t": "Right. The board permits moderate risk, just not high risk. And we can't add to the deposit this year."
           },
           {
             "s": "M",
-            "t": "Then the balanced fund is the only one left. Its projected return is four point five percent."
+            "t": "I'll compare the minimum deposits against the amount you have and leave out any fund below your return target."
           },
           {
             "s": "W",
-            "t": "Does it accept fifty thousand? That's exactly its minimum."
+            "t": "Could you include those figures when you send your recommendation to our board?"
           },
           {
             "s": "M",
-            "t": "It does. I'll prepare the application and write a short risk summary for your board. I'll send you the summary."
+            "t": "Certainly. I'll prepare the application and write a short risk summary for your board. I'll send both documents to you."
           }
         ],
         "scriptKo": [
           "재단이 기부금을 투자하려는데 높은 위험은 감수할 수 없대요.",
           "그리고 연간 지원금을 충당하려면 최소 4퍼센트 수익이 필요해요.",
           "투자에 쓸 수 있는 돈은 5만 달러예요. 어느 펀드가 맞나요?",
-          "성장 펀드의 예상 수익률은 6.2퍼센트지만 위험 등급이 높아요.",
-          "그건 안 돼요. 인컴 펀드는 위험이 낮지만 3.1퍼센트로는 지원금을 못 대요.",
-          "그러면 밸런스드 펀드만 남네요. 예상 수익률은 4.5퍼센트예요.",
-          "5만 달러를 받나요? 마침 최소 금액이 그거네요.",
-          "가능해요. 신청서를 준비하고 귀 재단 이사회에 제출할 위험 요약 자료를 작성할게요. 요약 자료는 보내 드리겠습니다."
+          "이 표에는 운용사의 예상 수익률이 나와 있어요. 보장 수익이 아니니 위험 등급도 봐야 해요.",
+          "맞아요. 이사회는 중위험까지는 허용하지만 고위험은 안 된대요. 올해는 돈을 추가로 넣을 수도 없고요.",
+          "최소 투자금과 보유 자금을 대조하고, 목표 수익률에 못 미치는 상품은 제외할게요.",
+          "이사회에 추천안을 보내실 때 그 수치도 넣어 주시겠어요?",
+          "물론이죠. 신청서를 준비하고 이사회에 드릴 짧은 위험 요약도 작성해서 두 서류를 모두 보내 드릴게요."
         ],
         "graphic": {
           "title": "Investment Funds",
@@ -6074,24 +6075,24 @@
           },
           {
             "type": "detail",
-            "q": "What will happen to account numbers after the move?",
+            "q": "What will happen to calls to the Larkspur number after September 30?",
             "choices": [
-              "They will change on 1 October.",
-              "They will be replaced by a new format.",
-              "They will stay the same.",
-              "They will be issued at Northcliff."
+              "They will reach the library adviser directly.",
+              "They will be accepted on Tuesdays only.",
+              "They will be forwarded automatically.",
+              "They will be directed to a recorded closure notice only."
             ],
             "answer": 2,
             "ko": {
-              "q": "이전 후 계좌 번호는 어떻게 되는가?",
+              "q": "9월 30일이 지나면 라크스퍼 지점 번호로 걸려 온 전화는 어떻게 처리되나요?",
               "choices": [
-                "10월 1일에 바뀐다",
-                "새 형식으로 대체된다",
-                "그대로 유지된다",
-                "노스클리프에서 새로 발급된다"
+                "도서관 상담사에게 바로 연결된다.",
+                "화요일에만 통화가 가능하다.",
+                "자동으로 착신 전환된다.",
+                "폐점 안내 녹음만 들린다."
               ]
             },
-            "explain": "지점에서 보유한 계좌를 옮겨도 “account numbers will not change”라고 명시해 (C)다. (A)의 10월 1일은 계좌가 소속 지점을 옮기는 날이고, (B) 번호 형식을 새로 정하지 않는다. (D) 지점은 바뀌지만 번호를 새로 발급받지는 않는다. held at the branch는 계좌가 해당 지점에서 관리된다는 뜻이다."
+            "explain": "공지 마지막 문단에 기존 번호로 온 전화는 자동으로 전환된다고 명시되어 (C)다. 도서관 상담 일정은 전화 처리 방법이 아니며, 녹음만 제공된다는 안내도 없다."
           },
           {
             "type": "inference",

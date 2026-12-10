@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 32,
   "parts": {
@@ -6003,24 +6004,24 @@
           },
           {
             "type": "not-true",
-            "q": "Which item is not part of the standard executive welcome tray?",
+            "q": "According to the memo, which action is NOT permitted when a guest has put up a do-not-disturb sign?",
             "choices": [
-              "A box of chocolates",
-              "A carton of orange juice",
-              "A half bottle of sparkling wine",
-              "Two bottles of water"
+              "Keeping the tray in the pantry",
+              "Returning with the tray after 4 P.M.",
+              "Leaving the tray outside the guest's room",
+              "Holding back delivery while the sign is up"
             ],
             "answer": 2,
             "ko": {
-              "q": "이그제큐티브 객실의 기본 웰컴 트레이에 포함되지 않는 것은 무엇인가?",
+              "q": "메모에 따르면 방해 금지 표지가 걸려 있을 때 허용되지 않는 조치는 무엇인가요?",
               "choices": [
-                "초콜릿 상자",
-                "오렌지 주스 한 팩",
-                "스파클링 와인 반 병",
-                "물 두 병"
+                "트레이를 식료품 준비실에 보관하는 것",
+                "오후 4시가 지난 뒤 다시 가는 것",
+                "객실 밖 복도에 트레이를 놓는 것",
+                "표지가 걸려 있는 동안 배달을 보류하는 것"
               ]
             },
-            "explain": "(C) “Suites receive the executive tray plus a half bottle of sparkling wine”에서 와인은 스위트에만 추가됩니다. (A)의 초콜릿과 (B)의 오렌지주스는 이그제큐티브 기본 트레이에 포함되며, (D)의 물 두 병도 일반 구성에 포함되어 그대로 제공됩니다. a half bottle은 ‘반 병’입니다."
+            "explain": "메모는 트레이를 복도에 놓지 말고 준비실에 두었다가 오후 4시 이후 다시 시도하라고 한다. 따라서 금지된 행동은 (C)다. (A), (B), (D)는 이 절차와 일치한다."
           }
         ]
       },
