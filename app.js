@@ -15,7 +15,8 @@
     if (!ready) return;
     try {
       const parts = (location.hash || '#/home').slice(2).split('/').map(decodeURIComponent);
-      const page = parts[0];
+      const page = parts[0], targetedDay = page === 'day' && parts[3] === 'w';
+      let searchIndex = -1;
       // Wide-screen CSS (style.css, min-width:1024px) sizes the main column per screen.
       document.documentElement.dataset.page = !page ? 'home' : page === 'exam' && parts[1] ? 'exam-sub' : page;
       // Fetch only the built-in packages this screen reads; show the loading state meanwhile.
@@ -28,14 +29,18 @@
       const pending = builtins.filter(pkg => needed.includes(pkg.id) && !packageReady(pkg));
       if (pending.some(pkg => pkg.failed)) {
         pending.forEach(pkg => { delete pkg.failed; });
-        main.innerHTML = `<div class="empty-state"><h1>단어장을 불러오지 못했어요</h1><p>연결을 확인한 뒤 다시 시도해 주세요. 한 번 연 단어장은 오프라인에서도 열려요.</p><button class="primary" data-action="reload-packages">다시 시도</button></div>`;
+        main.innerHTML = `<div class="empty-state"><h1>단어장을 불러오지 못했어요</h1><p>연결을 확인한 뒤 다시 시도해 주세요. 저장된 단어장은 오프라인에서도 열려요.</p><button class="primary" data-action="reload-packages">다시 시도</button>${targetedDay ? searchReturnLink() : ''}</div>`;
         main.setAttribute('aria-busy', 'false');
         return;
       }
       if (pending.length) {
-        main.innerHTML = '<div class="empty-state"><h1>단어장을 준비하고 있어요</h1><p>단어장 불러오는 중</p></div>';
+        main.innerHTML = `<div class="empty-state"><h1>단어장을 준비하고 있어요</h1><p>단어장 불러오는 중</p>${targetedDay ? searchReturnLink() : ''}</div>`;
         main.setAttribute('aria-busy', 'true');
-        void loadPackages(pending.map(pkg => pkg.id)).then(render);
+        if (targetedDay && !navigator.onLine) {
+          void Promise.all(pending.map(async entry => {
+            if (!(await discoverCachedPackage(entry)) && !packageReady(findPackage(entry.id))) entry.failed = true;
+          })).then(render);
+        } else void loadPackages(pending.map(pkg => pkg.id)).then(render);
         return;
       }
       let html;
@@ -60,7 +65,9 @@
         const day = parts[2], unit = pkg && Core.studyUnit(pkg, day);
         if (!unit) {
           if (listening) { haltListening(); listening = null; }
-          html = empty('학습할 Day를 찾을 수 없어요', '단어장에서 Day를 다시 선택해 주세요.');
+          html = targetedDay
+            ? empty('검색 단어를 찾을 수 없어요', '단어장이 삭제됐거나 이 Day가 더 이상 없어요.', '#/search', '검색 결과로 돌아가기')
+            : empty('학습할 Day를 찾을 수 없어요', '단어장에서 Day를 다시 선택해 주세요.');
         }
         else if (page === 'dictation') html = renderDictation(pkg, day, unit);
         else if (page === 'listen') {
@@ -72,7 +79,10 @@
         }
         else if (page === 'day') {
           selectedPackage = pkg.id;
-          html = renderDay(pkg, day, unit);
+          if (targetedDay) searchIndex = searchTargetIndex(parts, unit);
+          html = targetedDay && searchIndex < 0
+            ? empty('검색 단어를 찾을 수 없어요', '단어장 내용이 바뀌었어요. 다시 검색해 주세요.', '#/search', '검색 결과로 돌아가기')
+            : renderDay(pkg, day, unit);
         }
         else {
           if (!session || session.route !== location.hash) {
@@ -95,6 +105,7 @@
         if (quizAnnouncement.textContent !== announcement) quizAnnouncement.textContent = announcement;
       }
       main.setAttribute('aria-busy', 'false');
+      if (searchIndex >= 0) focusSearchDay(searchIndex, location.hash);
       updateNavigation(page === 'exam' ? 'exam' : page === 'settings' ? 'settings' : page === 'wrong' || (page === 'practice' && session?.returnHash === '#/wrong') ? 'wrong' : 'home');
       document.title = `${page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? '문제' : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'confused' ? '헷갈리는 단어' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '내 단어장' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
     } catch (_) {
@@ -184,6 +195,7 @@
       if (session.index >= session.items.length) completeSession();
       persist();
       render();
+      window.scrollTo?.(0, 0);
       autoSpeak();
       main.querySelector('[data-action="reveal"], [data-action="return"]')?.focus({preventScroll:true});
     } else if (action === 'answer') answerQuiz(Number(button.dataset.index));
@@ -255,6 +267,7 @@
     else if (target.id === 'hide-meanings') {
       meaningsHidden = target.checked;
       main.querySelectorAll('[data-meaning]').forEach(element => { element.hidden = meaningsHidden; });
+      main.querySelectorAll('[data-meaning-prompt]').forEach(element => { element.hidden = !meaningsHidden; });
     } else if (target.dataset.action === 'known') {
       const pkg = findPackage(target.dataset.pkg);
       const word = Core.studyUnit(pkg, target.dataset.day).words[Number(target.dataset.index)];
@@ -332,14 +345,19 @@
     // Rapid back/forward navigation can queue several events before rendering.
     // Honor each departure, then render only the most recent destination.
     if (session && session.route !== destination) session = null;
+    if (event.oldURL && new URL(event.oldURL).hash === '#/search' && document.documentElement.dataset.page === 'search') rememberSearch();
     if (destination !== location.hash) return;
     if (session?.answered) session = null;
     quizAnnouncement.textContent = '';
     if (destination.startsWith('#/exam')) ensureExamBanks();
+    const targetedDay = /^#\/day\/[^/]+\/[^/]+\/w(?:\/|$)/.test(destination);
+    if (targetedDay) searchDayFocused = '';
+    if (targetedDay) window.scrollTo(0, 0);
     render();
     autoSpeak();
-    main.focus({preventScroll:true});
-    if (destination === '#/home') {
+    if (!targetedDay || searchDayFocused !== destination) main.focus({preventScroll:true});
+    if (destination === '#/search') restoreSearch();
+    else if (destination === '#/home') {
       const position = homePositions.get(selectedPackage) || 0;
       restoringHome = true;
       window.scrollTo(0, position);
@@ -347,7 +365,7 @@
         if (location.hash === '#/home') window.scrollTo(0, position);
         restoringHome = false;
       });
-    } else window.scrollTo(0, 0);
+    } else if (!targetedDay) window.scrollTo(0, 0);
   });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) stopLcReview();

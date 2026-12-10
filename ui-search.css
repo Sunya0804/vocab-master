@@ -1,0 +1,10 @@
+/* Compact result cards: one link, one matched meaning, no nested controls. */
+.search-result-title{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.search-result .search-match-meaning{font-size:1rem;line-height:1.5}
+.search-result .search-pos{color:var(--secondary);font-size:.8125rem;font-weight:600;margin-inline-end:.35em}
+.search-result .search-match-form small{margin-inline-end:.35em}
+.search-result .search-match-form strong{font-size:1rem}
+.search-match-example{color:var(--secondary)}
+.search-location{margin-top:3px}
+.search-result mark{padding:0 .08em;background:var(--highlight);color:var(--ink);border-radius:2px}
+.search-day-target{outline:2px solid var(--primary);outline-offset:2px;border-radius:8px;scroll-margin-block:24px}

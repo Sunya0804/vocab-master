@@ -1,5 +1,13 @@
 /* Study screens: home, word list, Day, cards, multiple-choice quiz, example cloze and wrong-answer notes. */
   'use strict';
+  // The card ratings sit above the mobile tab bar, even when text sizing changes the tab height.
+  if (typeof ResizeObserver === 'function') {
+    const tabBar = document.querySelector('.bottom-nav');
+    if (tabBar) new ResizeObserver(() => {
+      document.documentElement.style.setProperty('--study-tabs-height', `${tabBar.getBoundingClientRect().height}px`);
+    }).observe(tabBar);
+  }
+
   // The home list shows the wordbook's topics instead of Days (only when it has topics).
   let topicView = false;
 
@@ -78,10 +86,19 @@
     if (!unit) return empty('해당 Day를 찾을 수 없어요', '단어장에서 학습할 Day를 선택해 주세요.');
     const {words, label} = unit;
     const clozeCount = words.filter(word => clozeFor({pkgId:pkg.id, word})).length;
-    return `${back('#/home')}${intro(pkg.name, label, `${words.length}개 단어 · 카드 · 퀴즈 · 예문 빈칸 · 받아쓰기 · 듣기`)}
-      <div class="stack"><button class="primary" data-action="start-cards" data-pkg="${escape(pkg.id)}" data-day="${day}">카드 학습 시작 ${icon('arrow-right')}</button><div class="button-row"><button data-action="start-quiz" data-pkg="${escape(pkg.id)}" data-day="${day}" data-mode="en2ko">퀴즈 ${languageShort(pkg.id)} ${icon('arrow-right')} 한</button><button data-action="start-quiz" data-pkg="${escape(pkg.id)}" data-day="${day}" data-mode="ko2en">퀴즈 한 ${icon('arrow-right')} ${languageShort(pkg.id)}</button></div><button class="secondary" data-action="start-cloze" data-pkg="${escape(pkg.id)}" data-day="${day}" ${!clozeCount ? 'disabled' : ''}>예문 빈칸${clozeCount && clozeCount < words.length ? ` · ${clozeCount}문제` : ''} ${icon('arrow-right')}</button>${!clozeCount ? '<p class="session-note">예문에서 단어를 찾지 못해 예문 빈칸 문제를 만들 수 없어요.</p>' : ''}<button class="secondary" data-action="start-dictation" data-pkg="${escape(pkg.id)}" data-day="${day}" ${!supportsSpeech ? 'disabled' : ''}>받아쓰기</button><button class="secondary" data-action="start-listen" data-pkg="${escape(pkg.id)}" data-day="${day}" aria-label="${escape(label)} 듣기" ${!supportsSpeech ? 'disabled' : ''}>${icon('headphones')} 듣기</button>${!supportsSpeech ? '<p class="session-note">이 브라우저는 음성 합성을 지원하지 않아요.</p>' : ''}</div>
+    const origin = `data-pkg="${escape(pkg.id)}" data-day="${escape(day)}"`;
+    const short = languageShort(pkg.id);
+    return `<header class="day-intro">${back('#/home')}${intro(pkg.name, label, `${words.length}개 단어`)}</header>
+      <div class="day-actions"><button class="primary day-cards-cta" data-action="start-cards" ${origin}>카드 학습 시작 ${icon('arrow-right')}</button>
+        <div class="day-alt-modes" role="group" aria-label="다른 학습 방식">
+          <div class="day-quiz-modes"><button data-action="start-quiz" ${origin} data-mode="en2ko">퀴즈 ${short} ${icon('arrow-right')} 한</button><button data-action="start-quiz" ${origin} data-mode="ko2en">퀴즈 한 ${icon('arrow-right')} ${short}</button></div>
+          <div class="day-extra-modes"><button class="secondary" data-action="start-cloze" ${origin} ${!clozeCount ? 'disabled aria-describedby="day-no-cloze"' : ''}>예문 빈칸${clozeCount && clozeCount < words.length ? ` <small>· ${clozeCount}문제</small>` : ''}</button><button class="secondary" data-action="start-dictation" ${origin} ${!supportsSpeech ? 'disabled aria-describedby="day-no-speech"' : ''}>받아쓰기</button><button class="secondary" data-action="start-listen" ${origin} aria-label="${escape(label)} 듣기" ${!supportsSpeech ? 'disabled aria-describedby="day-no-speech"' : ''}>${icon('headphones')} 듣기</button></div>
+        </div>
+        ${!clozeCount ? '<p class="session-note" id="day-no-cloze">예문에서 단어를 찾지 못해 예문 빈칸 문제를 만들 수 없어요.</p>' : ''}
+        ${!supportsSpeech ? '<p class="session-note" id="day-no-speech">이 브라우저는 음성 합성을 지원하지 않아요.</p>' : ''}
+      </div>
       ${/^german-(?:a[12]|b[12]|c[12])$/.test(pkg.id) ? '<details class="german-guide"><summary>독일어 문법 표시 읽기</summary><p><b>관사와 성:</b> 사전형에서 der는 남성, die는 여성, das는 중성이에요. 문법상 성은 사람이나 동물의 성별과 항상 같지 않아요. 예: das Mädchen(소녀).</p><p><b>복수:</b> 주격 복수 관사는 die예요. 같은 단어라도 뜻에 따라 복수형이 다를 수 있어요. die Bank는 은행이면 Banken, 벤치면 Bänke예요.</p><p><b>분리 동사·격:</b> anrufen(전화하다)은 평서문에서 Ich rufe dich an.처럼 갈라져요. mit는 여격, für는 대격과 쓰여요.</p></details>' : ''}
-      <div class="section-heading"><h2>오늘의 단어 <span class="pill">${words.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
+      <div class="section-heading day-word-heading"><h2>오늘의 단어 <span class="pill">${words.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
       <ul class="word-list">${words.map((word, index) => `<li class="word-row"><div class="word-content">${wordHTML(word, meaningsHidden, true, pkg.id, {showConfused:true})}</div>${speaker(word[0], pkg.id)}${starButton(word, pkg.id)}<label class="check-label"><input type="checkbox" data-action="known" data-pkg="${escape(pkg.id)}" data-day="${day}" data-index="${index}" aria-label="${escape(word[0])} 알아요" ${isKnown(pkg.id, word) ? 'checked' : ''}></label></li>`).join('')}</ul>`;
   }
 
@@ -135,10 +152,18 @@
           <button data-action="return">돌아가기</button></div>`;
     }
     const item = s.items[s.index];
-    return `${back(s.returnHash, '학습 나가기')}<div class="session-top"><span class="pill">${escape(s.label)}</span><p>카드 <strong>${s.index + 1}</strong> / ${s.items.length}</p></div>${meter(s.index, s.items.length, '카드 학습 진행')}
-      <section class="study-card ${s.revealed ? 'is-revealed' : ''}" aria-label="학습 카드"><button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-label="${escape(item.word[0])}, ${s.revealed ? escape(item.word[1]) : '탭해서 뜻 보기'}"><span class="eyebrow">${s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(item.pkgId))}">${escape(item.word[0])}</span>${s.revealed ? `${posBadge(item.word)}<span class="card-meaning">${escape(item.word[1])}</span>` : '<span class="card-hint">카드를 탭하면 뜻이 나타나요</span>'}</button>${s.revealed ? `${wordGrammarHTML(item.word, item.pkgId)}${exampleHTML(item.word, false, true, item.pkgId)}${sensesHTML(item.word, false, true, item.pkgId)}${wordRelHTML(item.word, item.pkgId, false, true)}` : ''}</section>
-      <div class="card-bottom"><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(item.word[0], item.pkgId)}${starButton(item.word, item.pkgId)}</div>
-      <div class="study-actions"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${unknownLabel}</button><button data-action="card-answer" data-answer="confused">헷갈려요</button><button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${knownLabel}</button></div><p class="session-note">${s.review ? '잊었거나 헷갈리는 단어는 내일 다시 나와요.' : '헷갈리는 단어는 모아 두고 다시 학습할 수 있어요.'}</p>`;
+    const {word, pkgId} = item;
+    const grammar = s.revealed ? wordGrammarHTML(word, pkgId) : '';
+    const relations = s.revealed ? wordRelHTML(word, pkgId) : '';
+    return `<div class="card-run-head">${back(s.returnHash, '학습 나가기')}<div class="session-top"><span class="pill">${escape(s.label)}</span><p>카드 <strong>${s.index + 1}</strong> / ${s.items.length}</p></div>${meter(s.index, s.items.length, '카드 학습 진행')}</div>
+      <section class="study-card card-run ${s.revealed ? 'is-revealed' : ''}" aria-label="학습 카드">
+        <button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-controls="card-revealed" aria-label="${escape(word[0])}, ${s.revealed ? '뜻 가리기' : '탭해서 뜻 보기'}"><span class="eyebrow">${s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</span>${s.revealed ? '' : '<span class="card-hint">카드를 탭하면 뜻이 나타나요</span>'}</button>
+        <div class="card-run-revealed" id="card-revealed"${s.revealed ? '' : ' hidden'}>${s.revealed ? wordMeaningHTML(word, pkgId, false, true, {withExamples:true, senseExamples:true}) : ''}</div>
+        <div class="card-bottom card-run-controls"><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</div>
+        <div class="study-actions card-rating-dock" role="group" aria-label="기억 여부 선택"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${unknownLabel}</button><button data-action="card-answer" data-answer="confused">헷갈려요</button><button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${knownLabel}</button></div>
+        ${grammar || relations ? `<div class="card-lookup-more">${grammar ? `<details><summary>문법 보기</summary>${grammar}</details>` : ''}${relations}</div>` : ''}
+      </section><p class="session-note">${s.review ? '잊었거나 헷갈리는 단어는 내일 다시 나와요.' : '헷갈리는 단어는 모아 두고 다시 학습할 수 있어요.'}</p>`;
+
   }
 
   function renderQuiz() {

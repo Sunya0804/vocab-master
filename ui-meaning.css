@@ -1,0 +1,62 @@
+/* A pill labels the part of speech; a definition is ordinary, wrapping text. */
+.word-meaning {
+  display: grid;
+  gap: .3rem;
+  width: 100%;
+  min-width: 0;
+  margin-top: .35rem;
+  text-align: left;
+}
+.word-meaning[hidden] { display: none; }
+.word-meaning-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25rem .5rem;
+  min-width: 0;
+  line-height: 1.6;
+}
+.word-meaning-row .pos-badge {
+  align-self: baseline;
+  flex: 0 1 auto;
+  max-width: 100%;
+  white-space: normal;
+}
+.word-meaning-row .word-meaning-text {
+  color: var(--ink);
+  flex: 1 1 8rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: .875rem;
+  font-weight: 400;
+}
+.word-meaning-row.is-primary .word-meaning-text { font-weight: 500; }
+.study-card .word-meaning-row.is-primary .word-meaning-text,
+.listen-card .word-meaning-row.is-primary .word-meaning-text { font-size: 1rem; }
+.listen-card .word-meaning-row .pos-badge,
+.word-senses .word-meaning-row .pos-badge { margin: 0; }
+.word-meaning-text .meaning-match {
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--primary);
+  text-decoration-thickness: .14em;
+  text-underline-offset: .18em;
+}
+.meaning-examples {
+  margin-top: .35rem;
+  color: var(--secondary);
+  font-size: .8125rem;
+}
+.meaning-examples summary { cursor: pointer; }
+.meaning-example .word-example {
+  border: 0;
+  margin-top: .15rem;
+  padding: 0;
+}
+.meaning-example + .meaning-example { margin-top: .5rem; }
+.meaning-example-label {
+  font-size: .8125rem;
+  font-weight: 500;
+  line-height: 1.5;
+}

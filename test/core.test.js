@@ -1057,7 +1057,7 @@ test('related-word rendering supports all groups, expansion, hiding, escaping an
     ['유의어', 'achievement', '성취'], ['반의어', 'failure', '실패'],
     ['원형', 'succeed', '성공하다'], ['헷갈리는 단어', 'successive', '연속적인']
   ]) assert.match(html, new RegExp(`<dt>${label}</dt><dd><ul><li><span lang="en-US">${head}</span>.*<span lang="ko">${meaning}</span>`));
-  assert.match(html, /aria-label="품사 동"/);
+  assert.match(html, /aria-label="품사 동사"/);
   assert.match(vm.runInContext(`wordRelHTML(fixture.words[0], fixture.id, true, true)`, context), /<details class="word-rel" data-meaning hidden open>/);
   assert.equal(vm.runInContext(`wordRelHTML(fixture.words[1], fixture.id)`, context), '');
   assert.equal(vm.runInContext(`wordRelHTML(fixture.words[2], fixture.id)`, context), '');

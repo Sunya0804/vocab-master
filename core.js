@@ -796,6 +796,93 @@
     return results;
   }
 
+  // A richer view for Search without changing the established searchWords result shape.
+  // Search rows/annotations are read-only; nothing in this index is persisted.
+  var searchDetailsCache = new WeakMap();
+  function normalizeSearchExact(value) {
+    return String(value || '').normalize('NFC').toLowerCase().trim().replace(/\s+/g, ' ');
+  }
+  function searchMatches(packages, query, decorate) {
+    var raw = normalizeSearchExact(query);
+    if (!raw) return [];
+    var hits = [];
+    packages.forEach(function (pkg) {
+      if (!Array.isArray(pkg.words)) return;
+      var lang = /^de/i.test(pkg.lang || '');
+      var german = lang || (!pkg.lang && !/^(?:toeic|suneung|teps)$/.test(pkg.id) && /^(?:der|die|das)\s/i.test(raw));
+      var norm = normalizeSearch(raw, german), terms = norm.split(' ').filter(Boolean);
+      if (!terms.length) return;
+      var exact = german ? raw.replace(/^(?:der|die|das)\s+/, '') : raw;
+      var list = searchDetailsCache.get(pkg);
+      if (!list || list.words !== pkg.words || list.length !== pkg.words.length || list.decorate !== decorate) {
+        list = {words:pkg.words, length:pkg.words.length, decorate:decorate, modes:{}};
+        searchDetailsCache.set(pkg, list);
+      }
+      var entries = list.modes[german] ||= pkg.words.map(function (word, index) {
+        var meta = decorate ? decorate(word, pkg, index) || {} : {};
+        var base = word.slice(1, 5);
+        var reviewed = (meta.senses || []).map(function (row) { return [row[1], row[0], row[2], row[3]]; });
+        var textKey = function (s) { return String(s || '').normalize('NFKC').trim().replace(/\s+/g, ' '); };
+        var original = wordSenses(word).map(function (row) {
+          // Only attach a reviewed POS when the same exact gloss identifies it unambiguously.
+          var pos = new Set([base, ...reviewed].filter(function (r) {
+            return textKey(r[0]) === textKey(row[0]) && r[1];
+          }).map(function (r) { return r[1]; }));
+          return [row[0], pos.size === 1 ? [...pos][0] : '', row[1], row[2]];
+        });
+        var head = normalizeSearch(word[0], german);
+        var exactHead = normalizeSearchExact(word[0]);
+        if (german) exactHead = exactHead.replace(/^(?:der|die|das)\s+/, '');
+        var plurals = lang ? (meta.plurals || []).filter(function (r) {
+          // Accept full forms only, never shorthand such as -, -en, or explanatory labels.
+          return typeof r[0] === 'string' && /^\p{L}[\p{L}\u0300-\u036f '-]*\p{L}$|^\p{L}$/u.test(r[0]);
+        }).map(function (r) {
+          return {text:r[0], exact:normalizeSearchExact(r[0]), norm:normalizeSearch(r[0], true), pos:r[1], gloss:r[2]};
+        }) : [];
+        var rows = [base, ...reviewed, ...original].map(function (row) {
+          return {gloss:row[0], pos:row[1], example:row[2], translation:row[3],
+            normGloss:normalizeSearch(row[0], german),
+            normEx:normalizeSearch(row[2], german), normKo:normalizeSearch(row[3], german)};
+        });
+        return {head:head, exactHead:exactHead, rows:rows, plurals:plurals,
+          flat:[head, normalizeSearch(word[2], german), ...rows.flatMap(function (r) { return [r.normGloss, r.normEx, r.normKo]; })].join(' ')};
+      });
+      var includes = function (s) { return terms.every(function (t) { return s.includes(t); }); };
+      pkg.words.forEach(function (word, index) {
+        var e = entries[index];
+        var plural = e.plurals.find(function (p) { return p.exact === exact; }) ||
+          e.plurals.find(function (p) { return p.norm === norm; });
+        if (!plural && !includes(e.flat)) return;
+        var row = e.rows[0], kind = 'word', field = '', rank = 5;
+        if (e.exactHead === exact) rank = 0;
+        else if (plural) {
+          row = {gloss:plural.gloss || row.gloss, pos:plural.pos || row.pos}; kind = 'plural'; field = plural.text;
+          rank = plural.exact === exact ? 0 : 1;
+        } else if (e.head === norm) rank = 1;
+        else {
+          var found = e.rows.find(function (r) { return r.normGloss === norm; }) ||
+            e.rows.find(function (r) { return includes(r.normGloss); });
+          if (found) { row = found; kind = 'gloss'; rank = 2; }
+          else if ((found = e.rows.find(function (r) { return includes(r.normEx) || includes(r.normKo); }))) {
+            row = found; kind = 'example';
+            field = includes(row.normKo) ? 'ko' : 'source'; rank = 4;
+          } else if (includes(e.head)) rank = 3;
+        }
+        hits.push({pkgId:pkg.id,pkgName:pkg.name,day:Math.floor(index / 20),index:index % 20,word:word,
+          match:{kind:kind,field:field,gloss:row.gloss,pos:row.pos,example:row.example,translation:row.translation},
+          rank:rank,cefr:pkg.cefr});
+      });
+    });
+    var germanSeen = new Set();
+    return hits.sort(function (a, b) { return a.rank - b.rank; }).filter(function (result) {
+      if (!result.cefr) return true;
+      var key = JSON.stringify(result.word.slice(0, 2));
+      if (germanSeen.has(key)) return false;
+      germanSeen.add(key);
+      return true;
+    }).map(function ({rank, cefr, ...result}) { return result; });
+  }
+
   // Statistics derive from existing persisted records; no new backup schema is needed.
   function learningStats(state, packages, exam, mock) {
     var books = packages.map(function (pkg) {
@@ -944,6 +1031,7 @@
     lcSentences: lcSentences,
     normalizeSearch: normalizeSearch,
     searchWords: searchWords,
+    searchMatches: searchMatches,
     learningStats: learningStats,
     dictationAnswer: dictationAnswer,
     mockScore: mockScore,

@@ -148,7 +148,14 @@
   const empty = (title, description, href = '#/home', label = '단어장 보기') => `<div class="empty-state"><div class="empty-symbol" aria-hidden="true">${icon('book-open')}</div><h1>${escape(title)}</h1><p>${escape(description)}</p><a class="button-link" href="${escape(href)}">${escape(label)}</a></div>`;
 
   const starButton = (word, pkgId) => `<button class="icon-button star-button" data-action="star" data-pkg="${escape(pkgId)}" data-word="${escape(word[0])}" aria-pressed="${isStarred(pkgId, word)}" aria-label="${escape(word[0])} ${isStarred(pkgId, word) ? '내 단어장에서 빼기' : '내 단어장에 담기'}">${icon('star')}</button>`;
-  const posBadge = word => word[2] ? `<span class="pos-badge" aria-label="품사 ${escape(word[2])}">${escape(word[2])}</span>` : '';
+  const posLabels = Object.freeze({명:'명사', 동:'동사', 형:'형용사', 부:'부사', 접:'접속사', 전:'전치사',
+    감:'감탄사', 대:'대명사', 관:'관사', 수:'수사', 조:'조사', 한:'한정사'});
+  function posBadge(word) {
+    const names = typeof word[2] === 'string' ? word[2].split(/[/,·]/).map(x => x.trim()).filter(Boolean)
+      .map(x => Object.hasOwn(posLabels, x) ? posLabels[x] : x) : [];
+    const label = [...new Set(names)].join(' / ');
+    return label ? `<span class="pos-badge" aria-label="품사 ${escape(label)}">${escape(label)}</span>` : '';
+  }
 
   function highlightedExample(word, pkgId) {
     const stems = Core.exampleStems(word[0], packageLang(pkgId).startsWith('de'));
@@ -179,15 +186,50 @@
   const wordDetails = (word, pkgId) => globalThis.VocabLexical?.lookup(word, pkgId || selectedPackage);
   const additionalSenses = (word, pkgId) => globalThis.VocabLexical?.senseRows(wordDetails(word, pkgId)) || [];
 
-  function sensesHTML(word, hidden = false, withSpeech = false, pkgId) {
+  const lexicalTextKey = text => typeof text === 'string' ? text.normalize('NFKC').trim().replace(/\s+/g, ' ') : '';
+
+  // Account for both reviewed additions and pre-existing legacy example senses. Do not
+  // derive new pairs by splitting the old gloss or guessing an alternate sense's POS.
+  function otherMeaningRows(word, pkgId) {
     const reviewed = additionalSenses(word, pkgId);
-    const glossKey = gloss => gloss.normalize('NFKC').trim().replace(/\s+/g, ' ');
-    const labels = new Set(reviewed.map(([,gloss]) => glossKey(gloss)));
-    const original = Core.wordSenses(word).filter(([gloss]) => !labels.has(glossKey(gloss)));
-    const senses = [...reviewed, ...original.map(row => ['', ...row])];
+    const labels = new Set(reviewed.map(([,gloss]) => lexicalTextKey(gloss)));
+    const original = Core.wordSenses(word).filter(([gloss]) => !labels.has(lexicalTextKey(gloss)));
+    const seen = new Set([JSON.stringify([lexicalTextKey(word[2]), lexicalTextKey(word[1])])]);
+    return [...reviewed, ...original.map(row => ['', ...row])].filter(([pos, gloss, ex, exKo]) => {
+      const key = JSON.stringify([lexicalTextKey(pos), lexicalTextKey(gloss)]);
+      if (seen.has(key) || (!pos && lexicalTextKey(gloss) === lexicalTextKey(word[1]) && !ex && !exKo)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
+
+  function meaningRowHTML(word, pos, gloss, primary = false, highlight = null) {
+    const label = escape(gloss);
+    const match = typeof highlight === 'string' && lexicalTextKey(highlight)
+      && lexicalTextKey(gloss).toLowerCase() === lexicalTextKey(highlight).toLowerCase();
+    return `<span class="word-meaning-row${primary ? ' is-primary' : ''}">${posBadge([word[0], gloss, pos])}<span class="word-meaning-text" lang="ko">${match ? `<mark class="meaning-match">${label}</mark>` : label}</span></span>`;
+  }
+
+  // Definitions are never locked behind <details>. Only examples may be collapsed.
+  // inline is phrasing content for link/button parents; no interactive descendants.
+  function wordMeaningHTML(word, pkgId, hidden = false, withSpeech = false,
+    {showSenses = true, senseExamples = false, withExamples = false, highlight = null, inline = false} = {}) {
+    const extras = showSenses ? otherMeaningRows(word, pkgId) : [];
+    const fullExampleSets = [
+      ...(withExamples ? [word] : []),
+      ...(senseExamples ? extras.map(([pos, gloss, ex, exKo]) => [word[0], gloss, pos, ex, exKo]) : [])
+    ].filter(row => row[3] || row[4]);
+    const examples = !inline && fullExampleSets.length ? `<details class="meaning-examples"><summary>예문 보기</summary>${fullExampleSets.map(row =>
+      `<div class="meaning-example">${fullExampleSets.length > 1 ? `<p class="meaning-example-label" lang="ko">${escape(row[1])}</p>` : ''}${exampleHTML(row, hidden, withSpeech, pkgId)}</div>`).join('')}</details>` : '';
+    const tag = inline ? 'span' : 'div';
+    return `<${tag} class="word-meaning" data-meaning${hidden ? ' hidden' : ''}>${meaningRowHTML(word, word[2], word[1], true, highlight)}${extras.map(([pos, gloss]) => meaningRowHTML(word, pos, gloss, false, highlight)).join('')}${examples}</${tag}>`;
+  }
+
+  function sensesHTML(word, hidden = false, withSpeech = false, pkgId) {
+    const senses = otherMeaningRows(word, pkgId);
     if (!senses.length) return '';
     return `<div class="word-senses" data-meaning${hidden ? ' hidden' : ''}><p class="senses-label">다른 뜻·품사</p><ul>${senses.map(([pos, sense, ex, exKo]) =>
-      `<li>${posBadge([word[0], sense, pos])}<p class="sense-meaning" lang="ko">${escape(sense)}</p>${exampleHTML([word[0], sense, pos, ex, exKo], hidden, withSpeech, pkgId)}</li>`).join('')}</ul></div>`;
+      `<li>${meaningRowHTML(word, pos, sense)}${exampleHTML([word[0], sense, pos, ex, exKo], hidden, withSpeech, pkgId)}</li>`).join('')}</ul></div>`;
   }
 
   function wordGrammarHTML(word, pkgId, hidden = false) {
@@ -195,36 +237,61 @@
     const reviewed = wordDetails(word, pkgId)?.grammar;
     const details = [];
     const articles = {der:'남성', die:'여성', das:'중성'};
-    const formRows = Array.isArray(reviewed?.bySense) ? reviewed.bySense.filter(row => row?.gloss
-      && (Object.hasOwn(articles, row.article) || row.plural?.length || row.singularOnly || row.usage)) : [];
-    // Don't present a mixed plural list as interchangeable when a reviewed meaning-to-form map is available.
-    const hasMappedForms = formRows.some(row => (Array.isArray(row.plural) && row.plural.length) || row.singularOnly);
+    const isArticle = article => Object.hasOwn(articles, article);
+    const articleDisplay = article => `${article} · ${articles[article]}`;
+    const splitRows = Array.isArray(reviewed?.bySense) ? reviewed.bySense.filter(row => row?.gloss
+      && (isArticle(row.article) || row.plural?.length || row.singularOnly || row.usage)) : [];
+    const rowArticles = new Set(splitRows.map(row => row.article).filter(isArticle));
+    // Promote a common article to the summary, but preserve lexical article contrasts per sense.
+    const commonArticle = !info?.pluralOnly && rowArticles.size <= 1
+      && (!rowArticles.size || !isArticle(info?.article) || rowArticles.has(info.article))
+      ? isArticle(info?.article) ? info.article : [...rowArticles][0]
+      : null;
+    const hasMappedForms = splitRows.some(row => (Array.isArray(row.plural) && row.plural.length) || row.singularOnly);
     if (info && typeof info === 'object') {
       if (info.cefr) details.push(`목록 기준 ${info.cefr}`);
       if (info.pluralOnly) details.push('복수형 명사');
-      else if (Object.hasOwn(articles, info.article)) details.push(`${info.article} · ${articles[info.article]}`);
-      if (Array.isArray(info.plural) && info.plural.length) {
-        if (!hasMappedForms) details.push(`복수: ${info.plural.join(' / ')}`);
-      } else if (info.singularOnly && !formRows.length) details.push('이 뜻에서는 단수로 사용');
-      else if (info.pluralNote && !formRows.length) details.push(info.pluralNote);
+    }
+    if (commonArticle) details.push(articleDisplay(commonArticle));
+    if (info && typeof info === 'object') {
+      if (!hasMappedForms) {
+        if (Array.isArray(info.plural) && info.plural.length) details.push(`복수: ${info.plural.join(' / ')}`);
+        else if (info.singularOnly) details.push('이 뜻에서는 단수로 사용');
+        else if (info.pluralNote) details.push(info.pluralNote);
+      }
       if (info.reflexive) details.push('재귀 용법 있음');
       if (info.boundForm) details.push('활용·결합 어간');
       if (Array.isArray(info.regions)) details.push(info.regions.map(region => ({D:'독일', A:'오스트리아', CH:'스위스'})[region] || region).join('·'));
-      if (info.usage) details.push(info.usage);
+      // Suppress only the exact base note proven to be covered by the reviewed grammar.
+      if (info.usage && reviewed?.supersedesUsage !== info.usage) details.push(info.usage);
     }
     if (typeof reviewed?.separable === 'boolean') details.push(reviewed.separable ? '분리 동사' : '비분리 동사');
     if (reviewed?.perfect) details.push(`완료형: ${reviewed.perfect}`);
     if (reviewed?.complement) details.push(`격·전치사: ${reviewed.complement}`);
     if (reviewed?.usage) details.push(reviewed.usage);
+    // Reviewed German word families are structured. Keep a related form here only
+    // when it is not already shown by the matched legacy relation entry.
+    if (Array.isArray(reviewed?.family)) {
+      const oldForms = new Set((globalThis.VocabRelations?.lookup(word, packageLang(pkgId))?.forms || [])
+        .map(({term}) => lexicalTextKey(term?.word)));
+      const uniqueFamily = reviewed.family.filter(term => Array.isArray(term) && term.length === 2
+        && term.every(x => typeof x === 'string' && x.trim()) && !oldForms.has(lexicalTextKey(term[0])));
+      if (uniqueFamily.length) details.push(`함께 외울 어족: ${uniqueFamily.map(([head, gloss]) => `${head}(${gloss})`).join(' · ')}.`);
+    }
     if (Array.isArray(reviewed?.notes)) details.push(...reviewed.notes.filter(note => typeof note === 'string' && note));
-    const bySense = formRows.map(row => {
+    const seen = new Set();
+    const bySense = splitRows.map(row => {
       const formats = [];
-      if (Object.hasOwn(articles, row.article)) formats.push(`${row.article} · ${articles[row.article]}`);
-      if (Array.isArray(row.plural) && row.plural.length) formats.push(`복수: ${row.plural.join(' / ')}`);
+      if (isArticle(row.article) && row.article !== commonArticle && !info?.pluralOnly) formats.push(articleDisplay(row.article));
+      if (Array.isArray(row.plural) && row.plural.length) formats.push(`복수: ${[...new Set(row.plural)].join(' / ')}`);
       if (row.singularOnly) formats.push('단수로 사용');
       if (row.usage) formats.push(row.usage);
+      if (!formats.length) return '';
+      const key = JSON.stringify([row.gloss,...formats].map(lexicalTextKey));
+      if (seen.has(key)) return '';
+      seen.add(key);
       return `<li><b>${escape(row.gloss)}</b> · ${escape(formats.join(' · '))}</li>`;
-    });
+    }).filter(Boolean);
     const summary = details.length ? `<p class="word-grammar" lang="ko" data-meaning${hidden ? ' hidden' : ''}>${escape([...new Set(details)].join(' · '))}</p>` : '';
     return summary + (bySense.length ? `<div class="word-grammar lexical-grammar" lang="ko" data-meaning${hidden ? ' hidden' : ''}><b>뜻별 문법</b><ul>${bySense.join('')}</ul></div>` : '');
   }
@@ -232,17 +299,44 @@
   function reviewedRelationsHTML(word, pkgId, hidden, expanded) {
     const relations = wordDetails(word, pkgId)?.relations;
     if (!Array.isArray(relations) || !relations.length) return '';
-    const lang = escape(packageLang(pkgId)), rows = [];
+    const lang = escape(packageLang(pkgId));
+    const categories = [['유의어','syn'],['반의어','ant'],['혼동 주의','confuse'],['기본형·같은 계열','forms']];
+    const senses = new Map();
     for (const rel of relations) {
       if (!rel?.gloss || !rel.pos) continue;
-      const groups = [['유의어',rel.syn],['반의어',rel.ant],['혼동 주의',rel.confuse],['기본형·같은 계열',rel.forms]];
-      const entries = groups.map(([label, values]) => {
-        const lines = Array.isArray(values) ? values.filter(x => Array.isArray(x) && x[0] && x[1]).map(([head,ko,pos,note]) =>
-          `<li><span lang="${lang}">${escape(head)}</span> ${pos ? posBadge([head,ko,pos]) : ''} <span lang="ko">${escape(ko)}</span>${note ? ` <small class="relation-note">${escape(note)}</small>` : ''}</li>`).join('') : '';
-        return lines ? `<div><dt>${label}</dt><dd><ul>${lines}</ul></dd></div>` : '';
-      }).join('');
-      if (entries) rows.push(`<section class="reviewed-relation-sense"><p class="relation-sense">‘${escape(rel.gloss)}’ ${posBadge([word[0],rel.gloss,rel.pos])}</p><dl>${entries}</dl>${rel.note ? `<p class="relation-note">${escape(rel.note)}</p>` : ''}</section>`);
+      const key = JSON.stringify([rel.gloss,rel.pos].map(lexicalTextKey));
+      const sense = senses.get(key) || {gloss:rel.gloss, pos:rel.pos, groups:new Map(), notes:new Map()};
+      const validTarget = x => Array.isArray(x) && x[0] && x[1];
+      const targets = categories.flatMap(([, field]) => (Array.isArray(rel[field]) ? rel[field] : []).filter(validTarget));
+      let hasEntries = false;
+      for (const [label, field] of categories) {
+        const values = rel[field];
+        if (!Array.isArray(values)) continue;
+        const group = sense.groups.get(label) || new Map();
+        for (const x of values) {
+          if (!validTarget(x)) continue;
+          // A note about one target belongs alongside it. A shared note stays below the group.
+          const entry = [x[0], x[1], x[2], x[3] || (targets.length === 1 ? rel.note : '')];
+          const key = JSON.stringify(entry.map(lexicalTextKey));
+          group.set(key, entry);
+          hasEntries = true;
+        }
+        if (group.size) sense.groups.set(label,group);
+      }
+      if (hasEntries) {
+        if (rel.note && (targets.length !== 1 || targets[0][3])) sense.notes.set(lexicalTextKey(rel.note), rel.note);
+        senses.set(key,sense);
+      }
     }
+    const rows = [...senses.values()].map(({gloss,pos,groups,notes}) => {
+      const entries = categories.map(([label]) => {
+        if (!groups.has(label)) return '';
+        const lines = [...groups.get(label).values()].map(([head,ko,pos,note]) =>
+          `<li><span lang="${lang}">${escape(head)}</span> ${pos ? posBadge([head,ko,pos]) : ''} <span lang="ko">${escape(ko)}</span>${note ? ` <small class="relation-note">${escape(note)}</small>` : ''}</li>`).join('');
+        return `<div><dt>${label}</dt><dd><ul>${lines}</ul></dd></div>`;
+      }).join('');
+      return `<section class="reviewed-relation-sense"><p class="relation-sense">‘${escape(gloss)}’ ${posBadge([word[0],gloss,pos])}</p><dl>${entries}</dl>${[...notes.values()].map(note => `<p class="relation-note">${escape(note)}</p>`).join('')}</section>`;
+    });
     return rows.length ? `<details class="word-rel reviewed-word-rel" data-meaning${hidden ? ' hidden' : ''}${expanded ? ' open' : ''}><summary>뜻별 관련 단어</summary>${rows.join('')}</details>` : '';
   }
 
@@ -250,10 +344,10 @@
     const lang = packageLang(pkgId);
     const data = globalThis.VocabRelations?.lookup(word, lang);
     if (!data) return '';
-    const term = t => `<span lang="${escape(lang)}">${escape(t.word)}</span> <span class="relation-gloss" lang="ko">${escape(t.pos)} · ${escape(t.gloss)}</span>`;
+    const term = t => `<span lang="${escape(lang)}">${escape(t.word)}</span> ${posBadge([t.word,t.gloss,t.pos])} <span class="relation-gloss" lang="ko">${escape(t.gloss)}</span>`;
     const group = (name, rows) => rows.length ? `<dt>${name}</dt><dd><ul>${rows.map(item => `<li>${item}</li>`).join('')}</ul></dd>` : '';
     const links = key => data[key].map(({terms, note}) => terms.map(term).join(' / ') + (note ? ` <small class="relation-note">${escape(note)}</small>` : ''));
-    return `<details class="word-relations" data-meaning ${hidden ? 'hidden' : ''}><summary>단어 관계 보기</summary><p class="relation-sense">‘${escape(data.sense.gloss)}’(${escape(data.sense.pos)}) 뜻 기준</p><dl class="relation-groups">${group('유의어', links('synonyms'))}${group('반의어', links('antonyms'))}${group('기본형·같은 계열', data.forms.map(({term:t, role}) => `<small>${role}</small> ${term(t)}`))}${group('혼동 주의', links('confusables'))}</dl></details>`;
+    return `<details class="word-relations" data-meaning ${hidden ? 'hidden' : ''}><summary>단어 관계 보기</summary><p class="relation-sense">‘${escape(data.sense.gloss)}’ ${posBadge([word[0],data.sense.gloss,data.sense.pos])} 뜻 기준</p><dl class="relation-groups">${group('유의어', links('synonyms'))}${group('반의어', links('antonyms'))}${group('기본형·같은 계열', data.forms.map(({term:t, role}) => `<small>${role}</small> ${term(t)}`))}${group('혼동 주의', links('confusables'))}</dl></details>`;
   }
 
   function wordRelHTML(word, pkgId, hidden = false, expanded = false) {
@@ -273,7 +367,9 @@
   }
 
   function wordHTML(word, hidden = false, withSpeech = false, pkgId, {showConfused = false, expandRelations = false} = {}) {
-    return `<div class="word-title"><h3 class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</h3>${posBadge(word)}${showConfused ? confusedBadge(word, pkgId) : ''}</div><p data-meaning ${hidden ? 'hidden' : ''}>${escape(word[1])}</p>${wordGrammarHTML(word, pkgId, hidden)}${exampleHTML(word, hidden, withSpeech, pkgId)}${sensesHTML(word, hidden, withSpeech, pkgId)}${wordRelHTML(word, pkgId, hidden, expandRelations)}`;
+    // The source example is an optional cue in self-test mode, not a translated answer.
+    const prompt = withSpeech && word[3] ? `<div data-meaning-prompt${hidden ? '' : ' hidden'}>${exampleHTML(word.slice(0, 4), false, withSpeech, pkgId)}</div>` : '';
+    return `<div class="word-title"><h3 class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</h3>${showConfused ? confusedBadge(word, pkgId) : ''}</div>${wordMeaningHTML(word, pkgId, hidden, withSpeech, {withExamples:true, senseExamples:true})}${prompt}${wordGrammarHTML(word, pkgId, hidden)}${wordRelHTML(word, pkgId, hidden, expandRelations)}`;
   }
 
   function wrongWord(entry) {
