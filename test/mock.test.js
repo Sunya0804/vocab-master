@@ -16,9 +16,17 @@ const [lo, hi] = (process.env.MOCK_RANGE || `1-${Core.mockTestCount}`).split('-'
 const files = Array.from({length:hi - lo + 1}, (_, i) => [lo + i, `questions/mock/mock-${lo + i}.json`]);
 files.push([1, 'test/fixtures/mock-1.json']);
 
+const readJs = file => fs.readFileSync(path.join(root, 'js', file), 'utf8');
+const {validateBank, formatReading} = vm.runInNewContext(readJs('exam.js') + readJs('mock.js') + `
+  ({validateBank: validMockTest, formatReading: readingPassage})`, {
+  Core, isObject:value=>!!value && typeof value==='object' && !Array.isArray(value), escape:String
+});
+const readBank = n => JSON.parse(fs.readFileSync(path.join(root, 'questions/mock', `mock-${n}.json`), 'utf8'));
+
 const publishedPhotos = new Set();
 for (const [n, file] of files) test(`${file}: test ${n}, part counts, 200 questions, answers, Part 1 images`, () => {
   const data = JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
+  assert.ok(validateBank(data, n), `app rejected ${file}`);
   assert.equal(data.version, 1);
   assert.equal(data.test, n);
   if (n > 20) assert.doesNotMatch(JSON.stringify(data), /[?]{3,}|\uFFFD/, 'damaged text');
@@ -63,6 +71,35 @@ for (const [n, file] of files) test(`${file}: test ${n}, part counts, 200 questi
   assert.equal(total, 200, 'questions');
   const lc = ['1', '2', '3', '4'].reduce((sum, part) => sum + data.parts[part].reduce((s, item) => s + (item.questions || [item]).length, 0), 0);
   assert.equal(lc, 100, 'LC questions');
+});
+
+test('mock accepts known legacy metadata only with complete, renderable content', () => {
+  const data22 = readBank(22), notice = data22.parts[7][4];
+  assert.match(formatReading(notice, 7, true, -1).translation, /브린들무어 워터/);
+  notice.passagesKo[0].heading = notice.passagesKo[0].heading[0];
+  assert.equal(validateBank(data22, 22), false, 'invalid heading still fails');
+
+  const data49 = readBank(49), form = data49.parts[7][10];
+  const rendered = formatReading(form, 7, true, -1);
+  assert.match(rendered.direction, /notice and form excerpt/);
+  assert.match(rendered.passage, /four items/);
+  assert.match(rendered.translation, /네 가지 품목/);
+  form.passages[1].type = 'form';
+  assert.equal(validateBank(data49, 49), false, 'a tabular form still needs a table');
+  form.passages[1].type = 'form-notes';
+  form.passages[1].body = [];
+  assert.equal(validateBank(data49, 49), false, 'a form excerpt needs its body');
+
+  const data70 = readBank(70), ad = data70.parts[7][13].passages.find(p => p.type === 'ad');
+  ad.table[1].pop();
+  assert.equal(validateBank(data70, 70), false, 'ragged optional tables still fail');
+
+  const data82 = readBank(82), set = data82.parts[3][1];
+  set.questions[0].type = 'not-a-type';
+  assert.equal(validateBank(data82, 82), false, 'unknown metadata still fails');
+  set.questions[0].type = 'where';
+  set.script[0].t = '';
+  assert.equal(validateBank(data82, 82), false, 'missing listening content still fails');
 });
 
 test('mock choice order preserves stored answers across questions, LC narration and results', () => {

@@ -3,15 +3,24 @@
   const EXAM_KEY = 'vocab-master-exam';
   // size = one real test's share (Part 7: 10 single + 5 multi sets); per = questions per set when fixed.
   const EXAM_PARTS = {1:{name:'사진 묘사', total:60, size:6}, 2:{name:'질의응답 듣기', total:200, size:25}, 3:{name:'짧은 대화', total:156, size:13, sets:true, per:3}, 4:{name:'짧은 담화', total:120, size:10, sets:true, per:3}, 5:{name:'단문 빈칸', total:300, size:30}, 6:{name:'장문 빈칸', total:128, size:4, sets:true, per:4, reading:true}, 7:{name:'독해', total:162, size:15, sets:true, reading:true}};
-  const EXAM_P1_TRAPS = {action:'동작 혼동', being:'진행 수동(being) 함정', wearing:'입는 중 vs 입은 상태', absent:'사진에 없는 사물', sound:'유사 발음', position:'위치·수 오류', association:'연상 단어'};
+  const EXAM_P1_TRAPS = {action:'동작 혼동', being:'진행 수동(being) 함정', wearing:'입는 중 vs 입은 상태', absent:'사진에 없는 사물', sound:'유사 발음', position:'위치·수 오류', association:'연상 단어',
+    'wrong-action':'동작 혼동', 'wrong-position':'위치 혼동', 'wrong-state':'상태 혼동', 'related-object':'연상 사물', object:'사물 혼동', person:'인물 혼동', number:'수량 혼동', place:'장소 혼동'};
   const EXAM_P6_DOCS = {email:'e-mail', memo:'memo', notice:'notice', article:'article', advertisement:'advertisement', letter:'letter', webpage:'Web page', invitation:'invitation'};
-  const EXAM_P6_TYPES = ['vocab', 'tense', 'pos', 'connector', 'pronoun', 'relative', 'sentence'];
-  const EXAM_P7_TYPES = ['detail', 'inference', 'purpose', 'not-true', 'synonym', 'intention', 'insertion', 'speaker'];
-  const EXAM_P7_DOCS = ['email', 'letter', 'memo', 'notice', 'article', 'advertisement', 'webpage', 'review', 'announcement'];
-  const EXAM_SET_TYPES = {topic:'주제·목적', speaker:'화자·장소', detail:'세부 정보', reason:'이유·문제', suggest:'제안·요청', next:'다음 할 일', inference:'추론', intention:'화자 의도', graphic:'시각 자료'};
+  const EXAM_P6_TYPES = ['vocab', 'tense', 'pos', 'connector', 'pronoun', 'relative', 'sentence', 'verb', 'prep-conj'];
+  const EXAM_DETAIL_TYPES = {where:'장소', when:'시점', who:'인물', condition:'조건'};
+  const EXAM_P7_TYPES = ['detail', 'inference', 'infer', 'purpose', 'not-true', 'synonym', 'intention', 'insertion', 'speaker',
+    'topic', 'reason', 'suggest', 'next', ...Object.keys(EXAM_DETAIL_TYPES)];
+  // Published mock banks use both canonical and older granular document names.
+  const EXAM_P7_TEXT_DOCS = {
+    email:'e-mail', letter:'letter', memo:'memo', notice:'notice', article:'article', advertisement:'advertisement', webpage:'Web page',
+    review:'review', announcement:'announcement', ad:'advertisement', web:'Web page', report:'report', instructions:'instruction sheet',
+    message:'message', manual:'manual', invoice:'invoice', schedule:'schedule', directory:'directory', receipt:'receipt', 'form-notes':'form excerpt'
+  };
+  const EXAM_P7_KINDS = {...EXAM_P7_TEXT_DOCS, form:'form', text:'text-message chain', chat:'online chat discussion'};
+  const EXAM_SET_TYPES = {topic:'주제·목적', speaker:'화자·장소', detail:'세부 정보', reason:'이유·문제', suggest:'제안·요청', next:'다음 할 일', inference:'추론', intention:'화자 의도', graphic:'시각 자료', ...EXAM_DETAIL_TYPES};
   const EXAM_TALKS = {conversation:'conversation', telephone:'telephone message', announcement:'announcement', meeting:'excerpt from a meeting', advertisement:'advertisement', broadcast:'broadcast', tour:'tour', speech:'speech'};
   const EXAM_SPEAKERS = {M:'남자', W:'여자', M2:'남자 2', W2:'여자 2'};
-  const EXAM_TYPES = {pos:'품사', verb:'동사', 'prep-conj':'전치사·접속사', pronoun:'대명사', relative:'관계사·명사절', comparison:'비교·기타 문법', vocab:'어휘', wh:'의문사 질문', yesno:'일반 의문문', 'negative-tag':'부정·부가 의문문', choice:'선택 의문문', request:'요청·제안', statement:'평서문', ...EXAM_SET_TYPES, purpose:'목적', 'not-true':'사실 불일치', synonym:'동의어', insertion:'문장 위치', tense:'시제', connector:'연결어', sentence:'문장 고르기', single:'1인 사진', group:'2인 이상 사진', object:'사물·풍경 사진'};
+  const EXAM_TYPES = {pos:'품사', verb:'동사', 'prep-conj':'전치사·접속사', pronoun:'대명사', relative:'관계사·명사절', comparison:'비교·기타 문법', vocab:'어휘', wh:'의문사 질문', yesno:'일반 의문문', 'negative-tag':'부정·부가 의문문', choice:'선택 의문문', request:'요청·제안', statement:'평서문', ...EXAM_SET_TYPES, infer:'추론', purpose:'목적', 'not-true':'사실 불일치', synonym:'동의어', insertion:'문장 위치', tense:'시제', connector:'연결어', sentence:'문장 고르기', single:'1인 사진', group:'2인 이상 사진', object:'사물·풍경 사진'};
   const EXAM_TRAPS = {'repeat-word':'질문 단어 반복', 'similar-sound':'유사 발음', 'wh-mismatch':'다른 의문사 응답', 'yes-no-to-wh':'의문사 질문에 예·아니요 응답', 'related-word':'연상 단어', 'wrong-subject':'주체·시제 불일치'};
   const EXAM_LEVELS = ['전체', '쉬움', '보통', '어려움'];
   const examBanks = Object.fromEntries(Object.keys(EXAM_PARTS).map(part => [part, {status:'idle', questions:[]}]));
@@ -80,14 +89,18 @@
       && set.questions.every((q, index) => validChoices(q) && q.blank === index + 1 && EXAM_P6_TYPES.includes(q.type));
   }
 
-  const validPassage = p => isObject(p) && filled(p.title) && (['text', 'chat'].includes(p.type)
-    ? Array.isArray(p.lines) && p.lines.length > 0 && p.lines.every(line => isObject(line) && filled(line.time) && filled(line.name) && filled(line.t))
-    : (p.heading == null || strings(p.heading)) && (p.type === 'form' ? validTable(p.table) && (p.body == null || strings(p.body))
-      : EXAM_P7_DOCS.includes(p.type) && strings(p.body) && p.body.length > 0));
+  const validPassage = p => isObject(p) && typeof p.type === 'string' && filled(p.title) && (p.heading == null || strings(p.heading))
+    && (p.table == null || validTable(p.table) && p.table[0].length > 0)
+    && (['text', 'chat'].includes(p.type)
+      ? Array.isArray(p.lines) && p.lines.length > 0 && p.lines.every(line => isObject(line) && filled(line.time) && filled(line.name) && filled(line.t))
+        && (p.body == null || strings(p.body))
+      : p.lines == null && (p.type === 'form' ? validTable(p.table) && (p.body == null || strings(p.body))
+        : Object.hasOwn(EXAM_P7_TEXT_DOCS, p.type) && strings(p.body) && p.body.length > 0));
   // Translations mirror the passage: same lines, heading, body and table shape.
   const validPassageKo = (ko, p) => isObject(ko) && filled(ko.title)
-    && (!p.lines || strings(ko.lines, p.lines.length)) && (!p.heading || strings(ko.heading, p.heading.length))
-    && (!p.body || strings(ko.body, p.body.length)) && (!p.table || validTable(ko.table) && ko.table.length === p.table.length);
+    && (!p.lines || strings(ko.lines, p.lines.length)) && (p.heading ? strings(ko.heading, p.heading.length) : ko.heading == null || strings(ko.heading))
+    && (p.body ? strings(ko.body, p.body.length) : ko.body == null || strings(ko.body))
+    && (p.table ? validTable(ko.table) && ko.table.length === p.table.length && ko.table[0].length === p.table[0].length : ko.table == null);
 
   function validPart7(set) {
     const count = {single:1, double:2, triple:3}[set.setType];
@@ -337,7 +350,6 @@
 
   // Part 7 directions name the documents: "the following e-mail and order form".
   // Directions name document kinds as the test does ("the following e-mail and form", "two e-mails"), not their titles.
-  const EXAM_P7_KINDS = {...EXAM_P6_DOCS, review:'review', announcement:'announcement', form:'form', text:'text-message chain', chat:'online chat discussion'};
   const docList = passages => {
     const kinds = passages.map(p => EXAM_P7_KINDS[p.type]);
     if (kinds.length > 1 && kinds.every(kind => kind === kinds[0])) return `${kinds.length === 2 ? 'two' : 'three'} ${kinds[0]}s`;
