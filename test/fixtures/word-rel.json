@@ -1,0 +1,19 @@
+{
+  "id": "word-rel-demo",
+  "name": "관련 단어 테스트",
+  "words": [
+    ["success", "성공", "명", "We celebrated our success.", "우리는 성공을 축하했다."],
+    ["failure", "실패", "명", "Failure taught us a lesson.", "실패에서 교훈을 얻었다."],
+    ["achievement", "성취", "명", "It was a great achievement.", "그것은 큰 성취였다."],
+    ["successive", "연속적인", "형", "They won three successive games.", "그들은 세 경기 연속으로 이겼다."]
+  ],
+  "wordRel": {
+    "success": {
+      "syn": [["achievement", "성취"]],
+      "ant": [["failure", "실패"]],
+      "base": ["succeed", "동", "성공하다"],
+      "confuse": [["successive", "연속적인"], ["successful", "성공한"]]
+    },
+    "achievement": {"syn": [], "ant": [], "confuse": []}
+  }
+}

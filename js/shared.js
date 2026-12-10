@@ -112,6 +112,7 @@
   const wrongEntries = () => Object.entries(state.wrong).sort((a, b) => b[1].miss - a[1].miss || a[1].en.localeCompare(b[1].en));
   const isKnown = (pkg, word) => !!state.known[Core.wordId(pkg, word[0])];
   const isStarred = (pkg, word) => !!state.stars[Core.wordId(pkg, word[0])];
+  const confusedBadge = (word, pkgId) => state.confused?.[Core.wordId(pkgId, word)] ? '<span class="pill confused-badge">헷갈림</span>' : '';
   // Review, starred and other cross-wordbook lists keep {pkg, en}; the word itself comes from its loaded package.
   const savedWord = entry => findPackage(entry.pkg)?.words?.find(word => Core.wordId(entry.pkg, word[0]) === Core.wordId(entry.pkg, entry.en));
   // Due words whose wordbook still exists; packages of built-ins may not be loaded yet.
@@ -198,8 +199,23 @@
     return details.length ? `<p class="word-grammar" lang="ko" data-meaning ${hidden ? 'hidden' : ''}>${escape(details.join(' · '))}</p>` : '';
   }
 
-  function wordHTML(word, hidden = false, withSpeech = false, pkgId) {
-    return `<div class="word-title"><h3 class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</h3>${posBadge(word)}</div><p data-meaning ${hidden ? 'hidden' : ''}>${escape(word[1])}</p>${wordGrammarHTML(word, pkgId, hidden)}${exampleHTML(word, hidden, withSpeech, pkgId)}${sensesHTML(word, hidden, withSpeech, pkgId)}`;
+  function wordRelHTML(word, pkgId, hidden = false, expanded = false) {
+    const rel = findPackage(pkgId || selectedPackage)?.wordRel?.[word[0]];
+    if (!rel || typeof rel !== 'object') return '';
+    const base = Array.isArray(rel.base) ? [[rel.base[0], rel.base[2], rel.base[1]]] : [];
+    const lang = escape(packageLang(pkgId));
+    const groups = [['유의어', rel.syn], ['반의어', rel.ant], ['원형', base], ['헷갈리는 단어', rel.confuse]];
+    const rows = groups.map(([label, entries]) => {
+      if (!Array.isArray(entries)) return '';
+      const words = entries.filter(entry => Array.isArray(entry) && entry[0] && entry[1]).map(([head, meaning, pos]) =>
+        `<li><span lang="${lang}">${escape(head)}</span>${pos ? ` ${posBadge([head, meaning, pos])}` : ''} <span lang="ko">${escape(meaning)}</span></li>`);
+      return words.length ? `<div><dt>${label}</dt><dd><ul>${words.join('')}</ul></dd></div>` : '';
+    }).join('');
+    return rows ? `<details class="word-rel" data-meaning${hidden ? ' hidden' : ''}${expanded ? ' open' : ''}><summary>관련 단어</summary><dl>${rows}</dl></details>` : '';
+  }
+
+  function wordHTML(word, hidden = false, withSpeech = false, pkgId, {showConfused = false, expandRelations = false} = {}) {
+    return `<div class="word-title"><h3 class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</h3>${posBadge(word)}${showConfused ? confusedBadge(word, pkgId) : ''}</div><p data-meaning ${hidden ? 'hidden' : ''}>${escape(word[1])}</p>${wordGrammarHTML(word, pkgId, hidden)}${exampleHTML(word, hidden, withSpeech, pkgId)}${sensesHTML(word, hidden, withSpeech, pkgId)}${wordRelHTML(word, pkgId, hidden, expandRelations)}`;
   }
 
   function wrongWord(entry) {

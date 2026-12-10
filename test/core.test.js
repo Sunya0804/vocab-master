@@ -387,10 +387,11 @@ for (const mode of ['en2ko', 'ko2en']) {
 test('defaultState returns independent empty containers', () => {
   const first = Core.defaultState();
   const second = Core.defaultState();
-  const empty = { known: {}, wrong: {}, custom: [], progress: {}, review: {}, stars: {}, activity: {}, daily: { goal: 20 } };
+  const empty = { known: {}, wrong: {}, confused: {}, custom: [], progress: {}, review: {}, stars: {}, activity: {}, daily: { goal: 20 } };
   assert.deepEqual(first, empty);
   first.known.word = true;
   first.wrong.word = {};
+  first.confused.word = {};
   first.custom.push({});
   first.progress.day = {};
   first.review.word = {};
@@ -992,6 +993,80 @@ test('new backup fields reject impossible dates, mismatched ids and invalid cont
   assert.deepEqual(Core.loadState(store).review, {});
 });
 
+test('recordConfused removes known status, schedules tomorrow and keeps a separate count from wrong answers', () => {
+  const state = Core.defaultState(), word = ['success', '성공'], id = 'toeic:success';
+  state.known[id] = true;
+  state.review[id] = {pkg:'toeic', en:'success', step:3, due:'2026-05-01'};
+  assert.equal(Core.recordConfused(state, 'toeic', word, '2026-05-01'), state);
+  assert.equal(state.known[id], undefined);
+  assert.deepEqual(state.wrong, {});
+  assert.deepEqual(state.review[id], {pkg:'toeic', en:'success', step:0, due:'2026-05-02'});
+  assert.equal(state.activity['2026-05-01'].reviewed, 1);
+  Core.recordAnswer(state, 'toeic', word, false, '2026-05-01');
+  Core.recordAnswer(state, 'toeic', word, true, '2026-05-01');
+  Core.recordConfused(state, 'toeic', word, '2026-05-01');
+  assert.deepEqual(state.confused[id], {pkg:'toeic', en:'success', ko:'성공', count:2, streak:0});
+  assert.equal(state.wrong[id].miss, 1);
+  assert.equal(state.wrong[id].streak, 0);
+});
+
+test('confused words graduate after two consecutive correct answers or an explicit known card', () => {
+  const state = Core.defaultState(), word = ['success', '성공'], id = 'toeic:success';
+  const today = '2026-05-01';
+  Core.recordConfused(state, 'toeic', word, today);
+  Core.recordAnswer(state, 'toeic', word, true, today);
+  assert.equal(state.confused[id].streak, 1);
+  Core.recordAnswer(state, 'toeic', word, false, today);
+  assert.equal(state.confused[id].streak, 0);
+  Core.markKnown(state, 'toeic', word, true, today, {review:true});
+  assert.equal(state.confused[id].streak, 1);
+  Core.recordAnswer(state, 'toeic', word, true, today);
+  assert.equal(state.confused[id], undefined);
+  Core.recordConfused(state, 'toeic', word, today);
+  Core.markKnown(state, 'toeic', word, true, today);
+  assert.equal(state.confused[id], undefined);
+  assert.equal(state.known[id], true);
+});
+
+test('confused state round-trips, accepts old backups and drops malformed entries', () => {
+  const state = Core.defaultState(), store = storage(), id = 'toeic:success';
+  Core.recordConfused(state, 'toeic', ['success', '성공'], '2026-05-01');
+  assert.equal(Core.saveState(store, state), true);
+  assert.deepEqual(Core.loadState(store).confused, state.confused);
+  assert.equal(Core.validLearningFields(state), true);
+  const {confused, ...legacy} = state;
+  assert.equal(Core.validLearningFields(legacy), true);
+  assert.deepEqual(Core.loadState(storage({'vocab-master-v1':JSON.stringify(legacy)})).confused, {});
+  const bad = {...state, confused:{...confused, 'toeic:failure':{...confused[id], en:'failure', count:'2'}}};
+  const badRaw = JSON.stringify(bad);
+  const badStore = storage({'vocab-master-v1':badRaw});
+  assert.equal(Core.validLearningFields(bad), false);
+  assert.deepEqual(Core.loadState(badStore).confused, confused);
+  assert.equal(badStore.getItem('vocab-master-v1-corrupt'), badRaw);
+  assert.deepEqual(Core.mergeState(legacy, state, legacy).confused, confused);
+});
+
+test('related-word rendering supports all groups, expansion, hiding, escaping and absent data', () => {
+  const pkg = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures/word-rel.json'), 'utf8'));
+  const context = vm.createContext({window:{}, document:{querySelector:() => ({})}});
+  context.fixture = pkg;
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '../js/shared.js'), 'utf8'), context);
+  const html = vm.runInContext(`builtins = [fixture]; state = {custom:[]}; wordRelHTML(fixture.words[0], fixture.id)`, context);
+  assert.match(html, /^<details class="word-rel" data-meaning><summary>관련 단어<\/summary>/);
+  for (const [label, head, meaning] of [
+    ['유의어', 'achievement', '성취'], ['반의어', 'failure', '실패'],
+    ['원형', 'succeed', '성공하다'], ['헷갈리는 단어', 'successive', '연속적인']
+  ]) assert.match(html, new RegExp(`<dt>${label}</dt><dd><ul><li><span lang="en-US">${head}</span>.*<span lang="ko">${meaning}</span>`));
+  assert.match(html, /aria-label="품사 동"/);
+  assert.match(vm.runInContext(`wordRelHTML(fixture.words[0], fixture.id, true, true)`, context), /<details class="word-rel" data-meaning hidden open>/);
+  assert.equal(vm.runInContext(`wordRelHTML(fixture.words[1], fixture.id)`, context), '');
+  assert.equal(vm.runInContext(`wordRelHTML(fixture.words[2], fixture.id)`, context), '');
+  assert.equal(vm.runInContext(`wordRelHTML(fixture.words[0], 'unknown')`, context), '');
+  const partial = vm.runInContext(`fixture.wordRel.failure = {ant:[['<good>', '좋음 & 만족']]}; wordRelHTML(fixture.words[1], fixture.id)`, context);
+  assert.match(partial, /&lt;good&gt;.*좋음 &amp; 만족/);
+  assert.doesNotMatch(partial, /<dt>(유의어|원형|헷갈리는 단어)<\/dt>/);
+});
+
 test('concurrent tab merge preserves unrelated records, deletions and daily activity increments', () => {
   const base = Core.defaultState();
   Core.toggleStar(base, 'a', 'removed');
@@ -1007,6 +1082,16 @@ test('concurrent tab merge preserves unrelated records, deletions and daily acti
   assert.equal(result.activity['2026-05-01'].learned, 2);
   assert.equal(result.activity['2026-05-01'].studied, 2);
   assert.equal(Object.keys(base.stars).length, 1, 'inputs unchanged');
+});
+
+test('concurrent tab merge preserves new confused words and does not resurrect removed words', () => {
+  const base = Core.defaultState(), date = '2026-05-01';
+  Core.recordConfused(base, 'a', ['removed', '삭제'], date);
+  const local = JSON.parse(JSON.stringify(base)), remote = JSON.parse(JSON.stringify(base));
+  delete remote.confused['a:removed'];
+  Core.recordConfused(local, 'a', ['local', '로컬'], date);
+  Core.recordConfused(remote, 'a', ['remote', '원격'], date);
+  assert.deepEqual(Object.keys(Core.mergeState(base, local, remote).confused).sort(), ['a:local', 'a:remote']);
 });
 
 console.log('\n' + passed + ' passed, ' + failed + ' failed');

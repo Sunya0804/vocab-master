@@ -132,7 +132,7 @@ html[data-page] main:has(.exam-reading){max-width:1180px}
 .hero-words li{grid-template-columns:1fr;gap:2px}
 .day-list{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 .day-list .level-heading{grid-column:1/-1}
-html:is([data-page=day],[data-page=wrong]) .word-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+html:is([data-page=day],[data-page=wrong],[data-page=confused]) .word-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
 html[data-page=day] main>.stack{max-width:720px}
 }
 /* Foldables and tablets (ui-21): an unfolded Galaxy Z Fold is ~840x900 portrait. 700-1023px gets a centred column, 2-up lists and a centred bottom bar; layout is CSS only, so fold/unfold resizes never re-render or reset a session. */
@@ -154,7 +154,7 @@ html[data-page] main:has(.exam-reading){max-width:1180px}
 html[data-page=day] main>.stack{max-width:720px}
 .bottom-nav{width:min(100%,560px);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0}
 .day-list{grid-template-columns:repeat(2,minmax(0,1fr))}.day-list .level-heading{grid-column:1/-1}
-html:is([data-page=day],[data-page=wrong]) .word-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+html:is([data-page=day],[data-page=wrong],[data-page=confused]) .word-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
 }
 /* Hinge: where the browser reports two side-by-side segments, put the passage/question split on the fold (main's left edge is --reading-left). Ignored elsewhere. */
 @media(horizontal-viewport-segments:2) and (min-width:700px){
@@ -170,7 +170,7 @@ html[data-page] main:has(.exam-reading){max-width:none;margin:0;padding-inline:3
 /* Install banner (js/install.js): sits above the bottom nav on phones, bottom-right on wide screens. */
 .install-banner{position:fixed;z-index:20;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom));width:min(calc(100% - 32px),448px);display:grid;gap:12px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow-float)}.install-banner p{font-size:14px;color:var(--ink)}.install-actions{display:flex;gap:8px}.install-actions button{flex:1}
 @media (min-width:1024px){.install-banner{left:auto;right:24px;transform:none;bottom:24px}}
-.today-card{display:grid;gap:16px}.today-card .hero-heading{padding-bottom:0;border-bottom:0}.streak-week{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:12px;color:var(--muted)}.streak-week li::before{content:"";display:block;height:8px;margin-bottom:4px;border-radius:4px;background:var(--raised)}.streak-week li.is-active{color:var(--ink)}.streak-week li.is-active::before{background:var(--primary)}.today-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid var(--line)}.today-row p{min-width:0}.today-row small{display:block;font-size:13px;color:var(--secondary);word-break:keep-all;overflow-wrap:break-word}.today-row .button-link{flex:none;min-width:96px}.today-goal .hero-meta{margin-bottom:8px}.starred-link{margin:-16px 0 32px}.star-mark{color:var(--primary)}.star-mark .icon{width:24px;height:24px;fill:currentColor}.star-button[aria-pressed=true]{color:var(--primary)}.star-button[aria-pressed=true] .icon{fill:currentColor}.starred-from{font-size:12px;color:var(--muted)}
+.today-card{display:grid;gap:16px}.today-card .hero-heading{padding-bottom:0;border-bottom:0}.streak-week{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:12px;color:var(--muted)}.streak-week li::before{content:"";display:block;height:8px;margin-bottom:4px;border-radius:4px;background:var(--raised)}.streak-week li.is-active{color:var(--ink)}.streak-week li.is-active::before{background:var(--primary)}.today-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid var(--line)}.today-row p{min-width:0}.today-row small{display:block;font-size:13px;color:var(--secondary);word-break:keep-all;overflow-wrap:break-word}.today-row .button-link{flex:none;min-width:96px}.today-goal .hero-meta{margin-bottom:8px}.star-mark{color:var(--primary)}.star-mark .icon{width:24px;height:24px;fill:currentColor}.star-button[aria-pressed=true]{color:var(--primary)}.star-button[aria-pressed=true] .icon{fill:currentColor}.starred-from{font-size:12px;color:var(--muted)}
 
 /* Mock weaknesses and post-grading LC review use the existing theme tokens. */
 .exam-type-filter { display: grid; gap: 8px; margin: 16px 0; color: var(--muted); font-size: .875rem; }
@@ -204,4 +204,25 @@ html[data-page] main:has(.exam-reading){max-width:none;margin:0;padding-inline:3
 .dictation-card{display:grid;gap:16px;margin:24px 0;padding:24px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;text-align:center}.dictation-card h1{font-size:20px}#dictation-feedback>button{margin-top:16px}
 @media(min-width:760px){html:is([data-page=search],[data-page=stats]) main{max-width:1000px}.stats-books{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1024px){.brand-bar .header-search{position:fixed;left:24px;bottom:24px;z-index:12}}
+
+.saved-wordbook-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:-16px 0 32px}
+.saved-wordbook-links .day-card{grid-template-columns:32px minmax(0,1fr) 18px;gap:6px;padding:12px 10px}
+.saved-wordbook-links .day-number{width:32px;height:42px}
+.saved-wordbook-links .day-title{margin:0}
+.saved-wordbook-links .day-title strong{white-space:normal;overflow-wrap:anywhere}
+.saved-wordbook-links .day-meta{margin-top:4px}
+.study-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.study-actions button{padding-inline:6px;white-space:nowrap}
+.study-actions button>.icon{margin-inline:0 2px}
+@media(max-width:350px){.study-actions button>.icon{display:none}}
+.word-rel{width:100%;min-width:0;text-align:left;font-size:13px;color:var(--secondary);overflow-wrap:anywhere}
+.word-rel summary{padding-block:6px;cursor:pointer}
+.word-rel dl{display:grid;gap:8px;margin:4px 0 0}
+.word-rel dt{font-weight:600;color:var(--ink)}
+.word-rel dd{margin:0}
+.study-card .word-rel{border-top:1px solid var(--line);margin-top:12px;padding-top:8px}
+.search-result:has(+ .word-rel){border-radius:12px 12px 0 0}
+.search-results li>.word-rel{border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;background:var(--surface);padding:4px 16px 8px}
+.search-result .confused-badge{font-size:12px}
+.stats-summary+.stats-summary{margin-top:12px}
 .mock-more{margin-top:12px}.mock-more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--secondary);font-size:15px}.mock-more .mock-cards{margin-top:4px}

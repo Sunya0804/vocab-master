@@ -225,7 +225,7 @@
 
   // review: {id: {pkg, en, step, due}} · stars: {id: {pkg, en}} · activity: {"YYYY-MM-DD": {learned, reviewed, exam}} · daily: {goal}
   function defaultState() {
-    return { known: {}, wrong: {}, custom: [], progress: {}, review: {}, stars: {}, activity: {}, daily: { goal: DEFAULT_GOAL } };
+    return { known: {}, wrong: {}, confused: {}, custom: [], progress: {}, review: {}, stars: {}, activity: {}, daily: { goal: DEFAULT_GOAL } };
   }
 
   var DEFAULT_GOAL = 20;
@@ -245,6 +245,10 @@
   }
 
   var learningChecks = {
+    confused: function (id, e) {
+      return validSavedWord(id, e) && typeof e.ko === 'string' && !!e.ko.trim()
+        && Number.isSafeInteger(e.count) && e.count > 0 && Number.isSafeInteger(e.streak) && e.streak >= 0;
+    },
     review: function (id, e) { return validSavedWord(id, e) && Number.isInteger(e.step) && e.step >= 0 && e.step < REVIEW_INTERVALS.length && validDay(e.due); },
     stars: validSavedWord,
     activity: function (day, e) { return validDay(day) && isRecord(e) && ['learned', 'reviewed', 'exam'].every(function (k) { return Number.isSafeInteger(e[k]) && e[k] >= 0; }) && (e.studied === undefined || Number.isSafeInteger(e.studied) && e.studied >= 0); }
@@ -338,6 +342,11 @@
   function recordAnswer(state, pkgId, word, correct, today) {
     scheduleReview(state, pkgId, word, correct, today || localDay());
     var id = wordId(pkgId, word);
+    var confused = state.confused?.[id];
+    if (confused) {
+      confused.streak = correct ? confused.streak + 1 : 0;
+      if (confused.streak >= 2) delete state.confused[id];
+    }
     var entry = state.wrong[id];
     if (!correct) {
       state.wrong[id] = {
@@ -362,11 +371,23 @@
     return state;
   }
 
-  function markKnown(state, pkgId, word, known, today) {
+  function markKnown(state, pkgId, word, known, today, { review = false } = {}) {
     if (known) {
-      state.known[wordId(pkgId, word)] = true;
+      var id = wordId(pkgId, word);
+      state.known[id] = true;
+      if (!review && state.confused) delete state.confused[id];
       recordAnswer(state, pkgId, word, true, today);
     } else recordAnswer(state, pkgId, word, false, today);
+    return state;
+  }
+
+  function recordConfused(state, pkgId, word, today) {
+    scheduleReview(state, pkgId, word, false, today || localDay());
+    var id = wordId(pkgId, word);
+    var confused = state.confused || (state.confused = {});
+    confused[id] = { pkg: pkgId, en: canonicalWord(pkgId, word[0]), ko: word[1], count: (confused[id]?.count || 0) + 1, streak: 0 };
+    delete state.known[id];
+    if (state.wrong[id]) state.wrong[id].streak = 0;
     return state;
   }
 
@@ -459,18 +480,20 @@
   function mergeState(base, local, remote) {
     var merged = JSON.parse(JSON.stringify(remote));
     var equal = function (a, b) { return JSON.stringify(a) === JSON.stringify(b); };
-    ['known', 'wrong', 'progress', 'review', 'stars', 'activity'].forEach(function (field) {
-      Object.keys(Object.assign({}, base[field], local[field])).forEach(function (id) {
-        if (equal(base[field][id], local[field][id])) return;
-        if (local[field][id] === undefined) delete merged[field][id];
+    ['known', 'wrong', 'confused', 'progress', 'review', 'stars', 'activity'].forEach(function (field) {
+      var baseEntries = base[field] || {}, localEntries = local[field] || {};
+      if (!merged[field]) merged[field] = {};
+      Object.keys(Object.assign({}, baseEntries, localEntries)).forEach(function (id) {
+        if (equal(baseEntries[id], localEntries[id])) return;
+        if (localEntries[id] === undefined) delete merged[field][id];
         else if (field === 'activity') {
-          var before = base[field][id] || {}, after = local[field][id], latest = merged[field][id] || {};
+          var before = baseEntries[id] || {}, after = localEntries[id], latest = merged[field][id] || {};
           merged[field][id] = Object.assign({}, after);
           ['learned', 'reviewed', 'exam', 'studied'].forEach(function (kind) {
             if (kind === 'studied' && after[kind] === undefined && latest[kind] === undefined) return;
             merged[field][id][kind] = Math.max(0, (latest[kind] || 0) + (after[kind] || 0) - (before[kind] || 0));
           });
-        } else merged[field][id] = JSON.parse(JSON.stringify(local[field][id]));
+        } else merged[field][id] = JSON.parse(JSON.stringify(localEntries[id]));
       });
     });
     if (!equal(base.daily, local.daily)) merged.daily = Object.assign({}, local.daily);
@@ -807,7 +830,7 @@
       var lc = mockScore(attempt.lc), rc = mockScore(attempt.rc);
       return {test:attempt.test, at:attempt.at, lc:lc, rc:rc, total:lc + rc};
     });
-    return {books:books, wrong:Object.keys(state.wrong).length, parts:parts, scores:scores};
+    return {books:books, wrong:Object.keys(state.wrong).length, confused:Object.keys(state.confused || {}).length, parts:parts, scores:scores};
   }
 
   function dictationAnswer(word) {
@@ -957,6 +980,7 @@
     toggleStar: toggleStar,
     streak: streak,
     recordAnswer: recordAnswer,
+    recordConfused: recordConfused,
     markKnown: markKnown,
     loadState: loadState,
     saveState: saveState

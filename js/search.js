@@ -38,7 +38,9 @@ function searchResultsHTML() {
   const shown = results.slice(0, searchLimit);
   return `<p class="session-note">${escape(discoveryNotice())}</p>${discoveryFinished && packages().some(pkg => !packageReady(pkg)) ? '<button data-action="discover-retry">다시 불러오기</button>' : ''}
     <p class="search-count" role="status">${searchQuery.trim() ? `검색 결과 ${results.length}개${results.length > shown.length ? ` · ${shown.length}개 표시` : ''}` : '단어, 뜻 또는 예문을 입력해 주세요.'}</p>
-    ${shown.length ? `<ul class="search-results">${shown.map(result => `<li><a class="search-result" href="${dayHash(result.pkgId, result.day)}"><strong lang="${escape(packageLang(result.pkgId))}">${escape(result.word[0])}</strong><span>${escape(result.word[1])}</span><small>${escape(result.pkgName)} · Day ${result.day + 1}</small></a></li>`).join('')}</ul>${shown.length < results.length ? '<button class="secondary full" data-action="search-more">검색 결과 더 보기</button>' : ''}` : searchQuery.trim() ? '<p class="session-note">일치하는 단어가 없어요. 다른 단어나 뜻으로 검색해 보세요.</p>' : ''}`;
+    ${shown.length ? `<ul class="search-results">${shown.map(({pkgId, pkgName, day, word}) => `<li>
+      <a class="search-result" href="${dayHash(pkgId, day)}"><div class="word-title"><strong lang="${escape(packageLang(pkgId))}">${escape(word[0])}</strong>${confusedBadge(word, pkgId)}</div><span>${escape(word[1])}</span><small>${escape(pkgName)} · Day ${day + 1}</small></a>
+      ${wordRelHTML(word, pkgId)}</li>`).join('')}</ul>${shown.length < results.length ? '<button class="secondary full" data-action="search-more">검색 결과 더 보기</button>' : ''}` : searchQuery.trim() ? '<p class="session-note">일치하는 단어가 없어요. 다른 단어나 뜻으로 검색해 보세요.</p>' : ''}`;
 }
 
 function updateSearchResults() {
