@@ -1,0 +1,52 @@
+{
+  "rows": 10804,
+  "distinct_heads": 7817,
+  "multiword_heads": 1649,
+  "indexed_heads": 6446,
+  "unmatched_heads": 1371,
+  "corrected_heads": 1344,
+  "new_meanings_across_rows": 2619,
+  "distinct_tagged_missing_head_pos_remaining_in_at_least_one_package": 86,
+  "non_unique_within_POS_signals_not_exhaustive_semantic_labels": 5720,
+  "by_package": {
+    "toeic": {
+      "indexed": 4466,
+      "within_POS_multiple_synsets": 3076,
+      "changed": 738,
+      "additional_senses": 959,
+      "unmatched-phrase": 1218,
+      "possible_additional_POS": 415,
+      "possible_additional_tagged_POS": 40,
+      "unmatched-single": 120
+    },
+    "suneung": {
+      "indexed": 2970,
+      "changed": 760,
+      "additional_senses": 1008,
+      "possible_additional_POS": 410,
+      "within_POS_multiple_synsets": 2573,
+      "possible_additional_tagged_POS": 62,
+      "unmatched-single": 30
+    },
+    "teps": {
+      "indexed": 1989,
+      "changed": 479,
+      "additional_senses": 652,
+      "within_POS_multiple_synsets": 1656,
+      "possible_additional_POS": 198,
+      "possible_additional_tagged_POS": 28,
+      "unmatched-single": 11
+    }
+  },
+  "added_by_input": {
+    "native": 254,
+    "primary": 381,
+    "c": 303,
+    "cross": 245,
+    "family": 93,
+    "a": 424,
+    "b": 340,
+    "extra": 134,
+    "d": 445
+  }
+}

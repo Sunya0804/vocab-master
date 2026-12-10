@@ -33,14 +33,16 @@ function discoveryNotice(readyText = '기본 단어장과 가져온 단어장 �
     : missing ? `${missing}개 단어장을 불러오지 못했어요. 연결을 확인하고 다시 시도해 주세요.` : readyText;
 }
 
+const lexicalSearchFields = (word, pkgId) => additionalSenses(word, pkgId).flatMap(([, gloss, ex, exKo]) => [gloss, ex, exKo]);
+
 function searchResultsHTML() {
-  const results = Core.searchWords(packages(), searchQuery);
+  const results = Core.searchWords(packages(), searchQuery, lexicalSearchFields);
   const shown = results.slice(0, searchLimit);
   return `<p class="session-note">${escape(discoveryNotice())}</p>${discoveryFinished && packages().some(pkg => !packageReady(pkg)) ? '<button data-action="discover-retry">다시 불러오기</button>' : ''}
     <p class="search-count" role="status">${searchQuery.trim() ? `검색 결과 ${results.length}개${results.length > shown.length ? ` · ${shown.length}개 표시` : ''}` : '단어, 뜻 또는 예문을 입력해 주세요.'}</p>
     ${shown.length ? `<ul class="search-results">${shown.map(({pkgId, pkgName, day, word}) => `<li>
       <a class="search-result" href="${dayHash(pkgId, day)}"><div class="word-title"><strong lang="${escape(packageLang(pkgId))}">${escape(word[0])}</strong>${confusedBadge(word, pkgId)}</div><span>${escape(word[1])}</span><small>${escape(pkgName)} · Day ${day + 1}</small></a>
-      ${wordRelHTML(word, pkgId)}</li>`).join('')}</ul>${shown.length < results.length ? '<button class="secondary full" data-action="search-more">검색 결과 더 보기</button>' : ''}` : searchQuery.trim() ? '<p class="session-note">일치하는 단어가 없어요. 다른 단어나 뜻으로 검색해 보세요.</p>' : ''}`;
+      ${additionalSenses(word, pkgId).length ? `<details class="search-senses"><summary>다른 뜻·품사</summary>${sensesHTML(word, false, false, pkgId)}</details>` : ''}${wordRelHTML(word, pkgId)}</li>`).join('')}</ul>${shown.length < results.length ? '<button class="secondary full" data-action="search-more">검색 결과 더 보기</button>' : ''}` : searchQuery.trim() ? '<p class="session-note">일치하는 단어가 없어요. 다른 단어나 뜻으로 검색해 보세요.</p>' : ''}`;
 }
 
 function updateSearchResults() {

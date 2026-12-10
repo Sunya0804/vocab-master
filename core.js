@@ -760,21 +760,21 @@
   // Loaded word rows are immutable; imports/restores replace the word array.
   // Cache derived text only, so repeated keystrokes do not renormalize every example.
   var searchIndexes = new WeakMap();
-  function searchFields(words, german) {
-    var cached = searchIndexes.get(words), mode = german ? 'german' : 'default';
+  function searchFields(words, german, withSenses, extraKey) {
+    var cached = searchIndexes.get(words), mode = (german ? 'german' : 'default') + (withSenses ? ':' + extraKey : '');
     if (!cached || cached.length !== words.length) {
       cached = {length:words.length};
       searchIndexes.set(words, cached);
     }
-    if (!cached[mode]) cached[mode] = words.map(function (word) {
-      return word.slice(0, 5).concat(wordSenses(word).flat()).map(function (field) {
+    if (!cached[mode] || cached[mode].callback !== withSenses) cached[mode] = {callback: withSenses, fields: words.map(function (word) {
+      return word.slice(0, 5).concat(wordSenses(word).flat(), withSenses ? withSenses(word, extraKey) : []).map(function (field) {
         return normalizeSearch(field, german);
       }).join(' ');
-    });
-    return cached[mode];
+    })};
+    return cached[mode].fields;
   }
 
-  function searchWords(packages, query) {
+  function searchWords(packages, query, extraFields) {
     if (!String(query || '').trim()) return [];
     // German books are cumulative (B1 contains A1 and A2), so one German word is listed once, in the first book that has it.
     var results = [], germanSeen = new Set();
@@ -785,7 +785,7 @@
       var german = /^de/i.test(pkg.lang || '') || (!pkg.lang && /^(?:der|die|das)\s/i.test(String(query).trim()));
       var terms = normalizeSearch(query, german).split(' ').filter(Boolean);
       if (!terms.length) return;
-      var fields = searchFields(pkg.words, german);
+      var fields = searchFields(pkg.words, german, extraFields || null, pkg.id);
       pkg.words.forEach(function (word, index) {
         if (terms.every(function (term) { return fields[index].includes(term); })) {
           if (pkg.cefr) { var key = word[0] + " " + word[1]; if (germanSeen.has(key)) return; germanSeen.add(key); }
