@@ -199,9 +199,19 @@
     return details.length ? `<p class="word-grammar" lang="ko" data-meaning ${hidden ? 'hidden' : ''}>${escape(details.join(' · '))}</p>` : '';
   }
 
+  function wordRelationsHTML(word, pkgId, hidden = false) {
+    const lang = packageLang(pkgId);
+    const data = globalThis.VocabRelations?.lookup(word, lang);
+    if (!data) return '';
+    const term = t => `<span lang="${escape(lang)}">${escape(t.word)}</span> <span class="relation-gloss" lang="ko">${escape(t.pos)} · ${escape(t.gloss)}</span>`;
+    const group = (name, rows) => rows.length ? `<dt>${name}</dt><dd><ul>${rows.map(item => `<li>${item}</li>`).join('')}</ul></dd>` : '';
+    const links = key => data[key].map(({terms, note}) => terms.map(term).join(' / ') + (note ? ` <small class="relation-note">${escape(note)}</small>` : ''));
+    return `<details class="word-relations" data-meaning ${hidden ? 'hidden' : ''}><summary>단어 관계 보기</summary><p class="relation-sense">‘${escape(data.sense.gloss)}’(${escape(data.sense.pos)}) 뜻 기준</p><dl class="relation-groups">${group('유의어', links('synonyms'))}${group('반의어', links('antonyms'))}${group('기본형·같은 계열', data.forms.map(({term:t, role}) => `<small>${role}</small> ${term(t)}`))}${group('혼동 주의', links('confusables'))}</dl></details>`;
+  }
+
   function wordRelHTML(word, pkgId, hidden = false, expanded = false) {
     const rel = findPackage(pkgId || selectedPackage)?.wordRel?.[word[0]];
-    if (!rel || typeof rel !== 'object') return '';
+    if (!rel || typeof rel !== 'object') return wordRelationsHTML(word, pkgId, hidden);
     const base = Array.isArray(rel.base) ? [[rel.base[0], rel.base[2], rel.base[1]]] : [];
     const lang = escape(packageLang(pkgId));
     const groups = [['유의어', rel.syn], ['반의어', rel.ant], ['원형', base], ['헷갈리는 단어', rel.confuse]];
@@ -211,7 +221,7 @@
         `<li><span lang="${lang}">${escape(head)}</span>${pos ? ` ${posBadge([head, meaning, pos])}` : ''} <span lang="ko">${escape(meaning)}</span></li>`);
       return words.length ? `<div><dt>${label}</dt><dd><ul>${words.join('')}</ul></dd></div>` : '';
     }).join('');
-    return rows ? `<details class="word-rel" data-meaning${hidden ? ' hidden' : ''}${expanded ? ' open' : ''}><summary>관련 단어</summary><dl>${rows}</dl></details>` : '';
+    return rows ? `<details class="word-rel" data-meaning${hidden ? ' hidden' : ''}${expanded ? ' open' : ''}><summary>관련 단어</summary><dl>${rows}</dl></details>` : wordRelationsHTML(word, pkgId, hidden);
   }
 
   function wordHTML(word, hidden = false, withSpeech = false, pkgId, {showConfused = false, expandRelations = false} = {}) {

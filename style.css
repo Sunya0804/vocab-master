@@ -226,3 +226,15 @@ html[data-page] main:has(.exam-reading){max-width:none;margin:0;padding-inline:3
 .search-result .confused-badge{font-size:12px}
 .stats-summary+.stats-summary{margin-top:12px}
 .mock-more{margin-top:12px}.mock-more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--secondary);font-size:15px}.mock-more .mock-cards{margin-top:4px}
+
+/* Local, sense-checked word relations. */
+.word-relations{width:100%;margin-top:12px;padding:0 12px;text-align:left;color:var(--secondary);background:var(--raised);border-radius:10px;overflow-wrap:anywhere}
+.word-relations>summary{min-height:44px;align-content:center;cursor:pointer;font-size:13px;font-weight:600;color:var(--ink)}
+.word-relations>summary:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.relation-groups{margin:0;padding:0 0 12px;font-size:13px;line-height:1.6}
+.relation-groups dt{margin-top:6px;color:var(--ink);font-weight:600}
+.relation-groups dd{margin:2px 0 8px}
+.relation-gloss,.relation-note{color:var(--secondary)}
+.word-relations .relation-sense{margin:0 0 6px;font-size:12px;color:var(--secondary)}
+.relation-groups li+li{margin-top:6px}
+.relation-groups .relation-note{display:block;margin-top:2px}
