@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 126,
   "parts": {
@@ -4547,7 +4548,7 @@
             "body": [
               "안녕하세요.",
               "시식대에 달린 투명 차단판은 사용한 쟁반을 새 시식품을 제공하는 면에서 떨어뜨려 두려고 설치했습니다. 오늘 오후 근무가 끝날 때까지 그대로 두세요. 내일 설치 기사가 조금 더 높은 것으로 교체할 예정이며 새 제품은 이미 창고에서 포장을 풀었습니다.",
-              "예약을 잡을 필요는 없습니다. 개점 전에 기사가 방문합니다. 새 차단판마다 집게를 조일 때까지 양 끝 구간에 쟁반이 없어야 한다고 오전 팀에 전달해 주세요.",
+              "예약을 잡을 필요는 없습니다. 개점 전에 기사가 방문합니다. 새 차단판마다 집게를 조일 때까지 양 끝 구간에 쟁반이 없을 것이라고 오전 팀에 전달해 주세요.",
               "감사합니다.\n우리엘"
             ]
           }
@@ -4578,7 +4579,7 @@
             "type": "detail",
             "q": "What does Mr. Sennik ask the team leads to do?",
             "choices": [
-              "Tell coworkers to keep part of the counter empty.",
+              "Tell coworkers that both ends of the counter will be free of trays.",
               "Unpack the taller shields in the stockroom.",
               "Confirm the installer's arrival by telephone.",
               "Remove the old shields before closing today."
@@ -4586,14 +4587,14 @@
             "answer": 0,
             "ko": {
               "choices": [
-                "동료들에게 시식대 일부를 비워 두라고 알린다.",
+                "동료들에게 시식대 양끝에 쟁반이 없을 것이라고 알린다.",
                 "창고에서 더 높은 차단판의 포장을 푼다.",
                 "기사의 방문을 전화로 확인한다.",
                 "오늘 영업 종료 전에 기존 차단판을 없앤다."
               ],
               "q": "세닉 씨는 팀 책임자에게 무엇을 해 달라고 하는가?"
             },
-            "explain": "(A) ‘Please let the morning team know’ 뒤에 ‘the two end sections to be clear of trays’가 이어지므로 양끝에 쟁반을 두지 말라고 전달한다. (B)는 교체품의 포장은 이미 풀었다, (C)는 업체와 예약을 잡을 필요가 없다, (D)는 기존 판은 오늘 근무가 끝날 때까지 남겨 둔다. ‘clear of’는 어떤 물건이 없이 비어 있는 상태를 뜻한다."
+            "explain": "(A) ‘Please let the morning team know’ 뒤에 ‘the two end sections to be clear of trays’가 이어지므로 양끝에 쟁반이 없는 상태가 될 것이라고 알려 준다. (B)는 교체품의 포장은 이미 풀었다, (C)는 업체와 예약을 잡을 필요가 없다, (D)는 기존 판은 오늘 근무가 끝날 때까지 남겨 둔다. ‘clear of’는 어떤 물건이 없이 비어 있는 상태를 뜻한다."
           }
         ]
       },

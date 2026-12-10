@@ -1,4 +1,5 @@
 {
+ "revision": 1,
  "version": 1,
  "test": 124,
  "parts": {
@@ -530,18 +531,18 @@
     "choices": [
      "I returned the key this morning.",
      "The counter is beside the main entrance.",
-     "It's shut only on Sundays."
+     "Every day except Sunday."
     ],
     "answer": 2,
     "ko": {
      "choices": [
       "오늘 아침에 열쇠를 돌려줬어요.",
       "카운터는 정문 옆에 있어요.",
-      "일요일에만 운영을 안 해요."
+      "일요일을 제외하고 매일요."
      ],
      "q": "키오스크는 어느 요일에 반납을 받나요?"
     },
-    "explain": "(C)의 “It's shut only on Sundays”는 일요일에만 키오스크가 닫혀 그 외 요일에 반품을 받는다는 뜻이다. (A)는 아침에 열쇠를 반납했다는 말이고, (B)는 카운터 위치라 반품 가능한 요일을 알려 주지 않는다. shut은 여기서 ‘문을 닫은’이다.",
+    "explain": "(C)는 반납 가능한 요일을 알려 준다. (A)는 개인이 열쇠를 반납한 시점이고, (B)는 창구의 위치다.",
     "trap": [
      "wh-mismatch",
      "repeat-word"

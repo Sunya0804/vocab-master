@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 78,
   "parts": {
@@ -634,7 +635,7 @@
         "q": "The restaurant doesn't rent its wine glasses, does it?",
         "choices": [
           "The wine bottles were left on the counter.",
-          "They'll lend you the trays but nothing made of glass.",
+          "They rent out trays, but not glassware.",
           "The restaurant was renovated last winter."
         ],
         "answer": 1,
@@ -642,11 +643,11 @@
           "q": "그 식당에서 와인 잔은 대여하지 않죠?",
           "choices": [
             "와인 병은 카운터 위에 놓여 있었어요.",
-            "쟁반은 빌려주지만 유리 제품은 전혀 안 빌려줘요.",
+            "쟁반은 대여하지만 유리 식기는 대여하지 않아요.",
             "그 식당은 지난겨울에 내부를 새로 단장했어요."
           ]
         },
-        "explain": "(B) “They'll lend you the trays but nothing made of glass”는 쟁반만 빌려 주고 잔 같은 유리 제품은 빌려 주지 않는다는 뜻이다. (A)는 병을 놓은 장소이고 (C)의 지난겨울은 식당 내부를 단장한 때다. lend 빌려주다.",
+        "explain": "(B)는 대여 품목이 쟁반이고 와인 잔 같은 유리 식기는 제외된다고 답한다. (A) 와인 병을 둔 장소와 (C) 식당의 단장 시기는 대여 여부와 무관하다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",

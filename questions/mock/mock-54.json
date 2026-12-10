@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 54,
   "parts": {
@@ -2500,7 +2501,7 @@
           },
           {
             "s": "W",
-            "t": "The route was requested by local employers who say many staff cannot reach the park after the early shift ends."
+            "t": "Local employers requested the route because many evening-shift workers have no way to get to the park after the daytime buses stop."
           },
           {
             "s": "W",
@@ -2515,7 +2516,7 @@
           "좋은 아침입니다. 오웰 라디오의 마르타 헤일이 아침 뉴스와 교통 소식을 전합니다.",
           "교통 당국이 다음 달 초부터 탄필드 산업단지를 오가는 새 버스 노선을 신설합니다.",
           "버스는 평일 저녁 6시부터 8시까지 20분 간격으로 운행합니다.",
-          "지역 고용주들이 요청한 노선입니다. 이른 시간대 근무조의 근무가 끝난 뒤 직원들이 단지에 오기 어렵다고 했습니다.",
+          "낮 버스 운행이 끝나면 저녁 근무조 직원들이 산업단지에 오기 어려워 지역 고용주들이 이 노선을 요청했습니다.",
           "정문 밖, 기존 셔틀 정류장 바로 옆에 새 정류장이 생깁니다.",
           "전체 시간표는 월요일 아침부터 교통 당국 누리집에서 확인할 수 있습니다."
         ],
@@ -2546,7 +2547,7 @@
             "type": "reason",
             "q": "Why was the route added?",
             "choices": [
-              "Workers couldn't reach the park after early shifts",
+              "Evening-shift workers lacked transport to the park.",
               "The old buses were too fast",
               "The radio requested it",
               "The shuttle stop was removed"
@@ -2555,13 +2556,13 @@
             "ko": {
               "q": "노선이 신설된 이유는 무엇인가?",
               "choices": [
-                "이른 근무조가 끝난 뒤 직원들이 단지에 오기 어려워서",
+                "저녁 근무조가 단지로 출근할 교통편이 부족해서",
                 "기존 버스가 너무 빨라서",
                 "라디오가 요청해서",
                 "셔틀 정류장이 없어져서"
               ]
             },
-            "explain": "“many staff cannot reach the park after the early shift ends”에서 이른 근무조가 끝난 뒤 산업 단지에 갈 교통편이 부족하다는 고용주들의 요청으로 노선을 만들었다. 정답은 (A)다. (B) 기존 버스 속도 문제가 아니고, (C) 라디오 방송국이 요구하지 않았으며, (D) 기존 셔틀 정류장은 남아 있다. 핵심 표현은 industrial park(산업 단지)이다."
+            "explain": "낮 버스가 끊겨 저녁 근무조가 출근하기 어렵다는 고용주들의 요청이 노선 신설의 이유이므로 (A)다. 기존 버스 속도, 방송국의 요청이나 셔틀 정류장 철거 때문이 아니다."
           },
           {
             "type": "detail",

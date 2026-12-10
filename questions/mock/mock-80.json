@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 80,
   "parts": {
@@ -425,7 +426,7 @@
         "type": "yesno",
         "q": "Does that van take luggage with oversized wheels?",
         "choices": [
-          "We carried a bicycle in it last weekend.",
+          "They took my large-wheeled suitcase yesterday.",
           "The van leaves from the east parking lot.",
           "We have the same wheels in stock."
         ],
@@ -433,12 +434,12 @@
         "ko": {
           "q": "그 승합차에 바퀴가 큰 여행 가방을 실을 수 있나요?",
           "choices": [
-            "지난 주말에 그 차에 자전거를 실었어요.",
+            "어제 제 큰 바퀴가 달린 여행 가방도 실어 줬어요.",
             "승합차는 동쪽 주차장에서 출발해요.",
             "같은 바퀴의 재고가 있어요."
           ]
         },
-        "explain": "(A) “We carried a bicycle in it last weekend”는 이 차에 자전거를 실은 사례다. 큰 바퀴 달린 짐을 넣을 수 있음을 간접적으로 답한다. (B)의 출발 장소와 (C)의 바퀴 재고는 차량 적재 능력과 다르다. oversized wheel 일반 크기보다 큰 바퀴.",
+        "explain": "(A)는 같은 종류의 여행 가방을 실어 준 사례로 간접적으로 답한다. (B)는 출발 장소, (C)는 바퀴 재고를 말한다.",
         "difficulty": 3,
         "trap": [
           "related-word",

@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 20,
   "parts": {
@@ -684,15 +685,15 @@
         "difficulty": 3,
         "q": "Should we hire one full-time worker or two part-timers?",
         "choices": [
-          "Our budget only covers one salary.",
+          "We have approval for only one hire.",
           "It's higher than last year.",
           "That's part of the plan."
         ],
         "answer": 0,
         "ko": {
-          "q": "정규직 한 명을 뽑을까요, 시간제 두 명을 뽑을까요?",
+          "q": "전일제 직원 한 명을 뽑을까요, 시간제 직원 두 명을 뽑을까요?",
           "choices": [
-            "예산이 한 명 급여만 감당돼요.",
+            "한 명만 채용하도록 승인받았어요.",
             "작년보다 높아요.",
             "그것도 계획의 일부예요."
           ]
@@ -701,7 +702,7 @@
           "similar-sound",
           "repeat-word"
         ],
-        "explain": "“Our budget only covers one salary”는 예산이 급여 한 명분만 감당한다는 뜻이다. 채용 인원에 적용할 제약인 (A)다. (B) 작년보다 높다는 말에는 가능한 인원이 없고, (C)는 무엇을 계획에 넣었는지 불명확하다.",
+        "explain": "“approval for only one hire”는 고용 가능한 인원이 한 명뿐이라는 뜻이므로 전일제 직원 한 명을 뽑는 쪽을 지지하는 (A)가 맞다. (B)는 무엇이 높아졌는지, (C)는 어느 선택이 계획에 포함됐는지 말하지 않는다.",
         "test": 20,
         "id": "m-p2-20-20"
       },

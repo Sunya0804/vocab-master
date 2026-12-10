@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 129,
   "parts": {
@@ -3068,11 +3069,11 @@
           },
           {
             "s": "M",
-            "t": "We need to know where it will be traveling before we close the order."
+            "t": "Will you carry the recorder yourself or send it by courier?"
           },
           {
             "s": "M",
-            "t": "Let the box tell us what comes next."
+            "t": "That will help us match the case to the job."
           }
         ],
         "scriptKo": [
@@ -3080,8 +3081,8 @@
           "교체 스위치는 작동하지만 기존 케이스에 들어간 자국이 있어 뚜껑을 닫으면 스위치에 걸립니다.",
           "해당 케이스는 이제 재고가 없습니다.",
           "개인적으로 사용하면 부드러운 커버로 보호할 수 있습니다. 기기를 배송할 일이 있으면 더 큰 단단한 케이스를 요청할 수 있습니다. 필요하시면 미리 하나를 따로 둘 수 있습니다.",
-          "주문을 마무리하기 전에 기기가 어떤 경로로 이동할지 알아야 합니다.",
-          "상자가 다음 일을 알려 주게 하죠."
+          "녹음기를 직접 들고 다니실 건가요, 아니면 택배로 보내실 건가요?",
+          "그걸 알면 용도에 맞는 케이스를 골라 드릴 수 있습니다."
         ],
         "graphic": null,
         "questions": [
@@ -3129,7 +3130,7 @@
           },
           {
             "type": "intention",
-            "q": "What does “Let the box tell us what comes next” mean?",
+            "q": "What does the speaker mean by \"match the case to the job\"?",
             "choices": [
               "The customer needs to mail the empty box back first.",
               "The next step depends on how the item travels.",
@@ -3144,9 +3145,9 @@
                 "사무소에서 용기에 인쇄한 지침을 보낸다.",
                 "케이스 모양을 보면 스위치가 왜 망가졌는지 알 수 있다."
               ],
-              "q": "“상자가 다음 일을 알려 주게 하죠”는 무슨 뜻인가?"
+              "q": "화자가 “용도에 맞는 케이스를 고른다”라고 한 뜻은 무엇인가?"
             },
-            "explain": "(B) ‘We need to know where it will be traveling’에 따라 이동 방식이 정해져야 덮개나 케이스를 골라 주문을 끝낼 수 있다는 뜻이다. (A)는 빈 상자를 먼저 돌려받을 필요가 없다, (C)는 포장 겉면에 지침을 인쇄한다는 말이 아니다, (D)는 케이스 모양이 스위치 고장의 원인을 진단하는 게 아니다. ‘set aside’는 특정 사람이 쓸 수 있게 따로 남겨 두다라는 뜻이다."
+            "explain": "직접 휴대할지 택배로 보낼지 물은 다음 한 말이다. 운반 방식에 따라 커버나 하드 케이스를 고른다는 (B)가 맞다. 빈 상자 반송이나 인쇄된 안내, 고장 원인에 관한 말이 아니다."
           }
         ]
       },

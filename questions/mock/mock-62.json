@@ -371,26 +371,26 @@
       {
         "type": "wh",
         "difficulty": 1,
-        "q": "When does my passport need to be renewed?",
+        "q": "When should I renew my passport for our next business trip?",
         "choices": [
           "Passports are processed downtown.",
           "Yes, yours is still valid.",
-          "Six months before it expires."
+          "Before we apply for the visas next month."
         ],
         "answer": 2,
         "ko": {
-          "q": "제 여권은 언제 갱신해야 하나요?",
+          "q": "다음 출장을 위해 여권을 언제 갱신하면 될까요?",
           "choices": [
             "여권은 시내에서 발급해요.",
             "네, 아직 유효해요.",
-            "만료되기 6개월 전이에요."
+            "다음 달에 비자를 신청하기 전에요."
           ]
         },
         "trap": [
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "“Six months before it expires”(만료되기 6개월 전)라고 필요한 시점을 말한 (C)다. (A) 도심 처리처는 어디인지 답하고, (B)는 Yes로 현재 유효 여부를 확인한다. When은 여권을 언제 갱신해야 하는지 묻는다. expire는 유효기간이 끝나다라는 뜻이다.",
+        "explain": "(C)는 예정된 비자 신청을 기준으로 이 출장에 필요한 갱신 시점을 알려 준다. (A)는 처리 장소, (B)는 현재 여권의 유효 여부에 대한 말이다.",
         "test": 62,
         "id": "m-p2-62-08"
       },
@@ -764,7 +764,7 @@
         "q": "The adapter I bought doesn't fit these outlets.",
         "choices": [
           "Adapters are cheap at the airport.",
-          "The front desk lends out converters.",
+          "Reception has the right plug adapters.",
           "The outlet is behind the desk."
         ],
         "answer": 1,
@@ -772,7 +772,7 @@
           "q": "제가 산 어댑터가 이 콘센트에 안 맞아요.",
           "choices": [
             "어댑터는 공항에서 싸게 팔아요.",
-            "프런트에서 변환기를 빌려 드려요.",
+            "프런트에 이 콘센트에 맞는 플러그 어댑터가 있어요.",
             "콘센트는 카운터 뒤에 있어요."
           ]
         },
@@ -780,7 +780,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“The front desk lends out converters”(프런트에서 변환기를 빌려줘요)라는 (B)가 갖고 온 어댑터가 맞지 않는 문제를 해결한다. (A) 공항 물건이 싸다는 말에는 호환 여부가 없고, (C) 콘센트 위치를 옮겨 찾아도 맞는 플러그가 생기지 않는다. lend out은 빌려주다라는 뜻이다.",
+        "explain": "(B)는 플러그 모양이 맞지 않는 문제를 해결할 수 있는 어댑터를 구할 곳을 알려 준다. (A)는 공항 가격, (C)는 콘센트 위치에 관한 말이다.",
         "test": 62,
         "id": "m-p2-62-23"
       },
@@ -1884,7 +1884,7 @@
           },
           {
             "s": "M",
-            "t": "I'd rather not lose the whole amount. Could my sister use the credit instead?"
+            "t": "I'd rather not lose half the deposit. Could my sister use the credit instead?"
           },
           {
             "s": "W",
@@ -1900,7 +1900,7 @@
           "안타까워요. 보증금은 800달러였고 최종 결제일은 아직 오지 않았어요.",
           "취소 규정은 어떻게 되나요? 18일 남았어요.",
           "30일 이내에는 보증금의 50퍼센트를 환불하거나, 전액을 1년 유효한 크레딧으로 쓸 수 있어요.",
-          "전액을 잃고 싶지는 않아요. 제 여동생이 크레딧을 쓸 수 있을까요?",
+          "보증금의 절반을 포기하고 싶지는 않아요. 제 여동생이 대신 크레딧을 쓸 수 있을까요?",
           "크레딧은 한 번 양도할 수 있어요. 여동생분 이름으로 바꿔 드릴 수 있지만 12개월 안에 예약해야 해요.",
           "그럼 크레딧으로 할게요. 오늘 저녁에 여동생 정보를 보낼게요."
         ],
@@ -1950,21 +1950,21 @@
           },
           {
             "type": "intention",
-            "q": "What does the client mean when he says, \"I'd rather not lose the whole amount\"?",
+            "q": "What does the client mean when he says, \"I'd rather not lose half the deposit\"?",
             "choices": [
               "He wants a full cash refund.",
               "He plans to sue the agency.",
               "He wants to delay the surgery.",
-              "He does not want to forfeit the deposit."
+              "He wants to preserve the full value as credit."
             ],
             "answer": 3,
             "ko": {
-              "q": "고객이 \"전액을 잃고 싶지는 않아요\"라고 한 말은 무슨 뜻인가?",
+              "q": "고객이 “보증금의 절반을 포기하고 싶지는 않아요”라고 한 뜻은 무엇인가?",
               "choices": [
                 "전액 현금 환불을 원한다.",
                 "여행사를 고소할 생각이다.",
                 "수술을 미루려 한다.",
-                "보증금을 그냥 잃고 싶지 않다."
+                "보증금 전액을 크레딧으로 남기고 싶다."
               ]
             },
             "explain": "“could my sister use the credit instead?”(대신 여동생이 크레딧을 써도 되나요?)라며 전액을 다른 예약에 살리려 하므로 (D)다. (A) 전액 현금 환급을 요구하지 않고, (B) 여행사를 고소하거나 (C) 수술을 미루려는 뜻도 아니다. forfeit는 권리나 돈을 잃다라는 뜻이다."
@@ -4319,10 +4319,10 @@
             "blank": 4,
             "type": "connector",
             "choices": [
-              "However,",
-              "Otherwise,",
-              "In addition,",
-              "For example,"
+              "However",
+              "Otherwise",
+              "In addition",
+              "For example"
             ],
             "ko": {
               "choices": [
@@ -4391,10 +4391,10 @@
             "blank": 2,
             "type": "connector",
             "choices": [
-              "Therefore,",
-              "For instance,",
-              "Even so,",
-              "Similarly,"
+              "Therefore",
+              "For instance",
+              "Even so",
+              "Similarly"
             ],
             "ko": {
               "choices": [

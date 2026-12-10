@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 28,
   "parts": {
@@ -646,7 +647,7 @@
         "q": "The workshop fees include printed materials, don't they?",
         "choices": [
           "The workshop is on Friday.",
-          "Only the online version does.",
+          "No, just a downloadable copy.",
           "About thirty people registered."
         ],
         "answer": 1,
@@ -654,7 +655,7 @@
           "q": "워크숍 참가비에 인쇄물이 포함되죠?",
           "choices": [
             "워크숍은 금요일에 열려요.",
-            "인쇄물은 온라인 과정에만 포함돼요.",
+            "아니요, 내려받을 수 있는 자료만 포함돼요.",
             "서른 명 정도 등록했어요."
           ]
         },
@@ -662,7 +663,7 @@
           "wh-mismatch",
           "related-word"
         ],
-        "explain": "(B) “Only the online version does”로 인쇄물이 포함된 것은 온라인 과정뿐이라고 조건을 좁힙니다. (A)는 연수 날짜, (C)는 등록 인원이어서 요금에 포함되는 항목을 밝히지 않습니다. include는 ‘포함하다’입니다.",
+        "explain": "(B)는 참가비에 인쇄물은 포함되지 않고 내려받을 자료만 제공된다고 답한다. (A) 개최일과 (C) 등록 인원은 요금에 포함되는 항목이 아니다.",
         "test": 28,
         "id": "m-p2-28-16",
         "choiceOrder": [

@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 87,
   "parts": {
@@ -244,14 +245,14 @@
         "difficulty": 3,
         "q": "Are seats still available for the stained glass workshop?",
         "choices": [
-          "All the tables were booked by noon.",
+          "The last place went at noon.",
           "Use a soft cloth when cleaning the glass.",
           "The folding seats go against that wall."
         ],
         "answer": 0,
         "ko": {
           "choices": [
-            "정오까지 작업대가 모두 예약됐어요.",
+            "정오에 마지막 자리까지 예약됐어요.",
             "유리를 닦을 때는 부드러운 천을 사용하세요.",
             "접이식 의자는 저 벽에 붙여 놓아요."
           ],
@@ -261,7 +262,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "(A) “All the tables were booked by noon”이라 정오에 이미 작업대가 다 찼다는 뜻이다. (B)는 유리를 닦는 방법이고 (C)는 의자 배치여서 워크숍 빈자리 여부를 답하지 않는다. available 이용할 수 있는."
+        "explain": "(A)는 정오에 마지막 자리가 예약되어 더는 신청할 수 없다는 뜻이다. (B)는 유리 관리 방법이고, (C)는 접이식 의자를 보관하는 장소다."
       },
       {
         "id": "m-p2-87-04",
@@ -2915,7 +2916,7 @@
           },
           {
             "s": "M",
-            "t": "Let's leave the choir in the rehearsal room."
+            "t": "Let's skip the roll call of figures this time."
           },
           {
             "s": "M",
@@ -2932,7 +2933,7 @@
         ],
         "scriptKo": [
           "지난 검토 회의에서는 모두가 주문 페이지에서 이미 본 주문을 읽느라 20분을 보냈습니다.",
-          "합창단은 연습실에 두고 옵시다.",
+          "이번에는 수치를 하나하나 읽는 순서는 건너뛰죠.",
           "오늘 회의에서는 논의가 필요하다고 누군가 표시한 주문부터 보려고 합니다. 평소 집계 수치는 각자 화면에 남겨 두면 됩니다.",
           "표시된 주문을 꺼낼 때 경위를 설명하기 전에 회의에서 어떤 결정을 받아야 하는지 말해 주세요.",
           "고객의 옛 은행 계좌로 보증금이 환불된 건을 서비스팀에서 첫 안건으로 올렸습니다. 지점장들이 들어오면 그 건부터 시작하겠습니다."
@@ -2941,7 +2942,7 @@
         "questions": [
           {
             "type": "intention",
-            "q": "Why does the speaker say, \"Let's leave the choir in the rehearsal room\"?",
+            "q": "Why does the speaker say, \"Let's skip the roll call of figures this time\"?",
             "choices": [
               "To suggest inviting more people to the review",
               "To postpone a discussion about room availability",
@@ -2956,9 +2957,9 @@
                 "모두가 이미 볼 수 있는 수치를 되풀이하지 않게 하려고",
                 "지점장 무리를 밖으로 내보내려고"
               ],
-              "q": "화자는 왜 “합창단은 연습실에 두고 옵시다”라고 말하는가?"
+              "q": "화자는 왜 “이번에는 수치를 하나하나 읽는 순서는 건너뛰죠”라고 하는가?"
             },
-            "explain": "(C) “The regular numbers can stay on everyone's screen”이라는 다음 말로 이미 본 수치를 되풀이하지 말자는 뜻을 알 수 있다. (A)의 참석자 추가, (B)의 방 예약, (D)의 지점장 퇴실은 합창단 비유를 문자 그대로 읽었다. flagged 표시된."
+            "explain": "주문 페이지에서 다 본 수치를 다시 읽는 데 지난 회의 시간을 썼다고 한 뒤에 나온 말이다. 반복을 줄이고 논의가 필요한 주문부터 보자는 (C)가 맞다. 참석자를 늘리거나 회의실·자리 배치를 바꾸려는 말이 아니다."
           },
           {
             "type": "suggest",
