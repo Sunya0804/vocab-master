@@ -22,13 +22,13 @@
     toastTimer = setTimeout(() => { element.hidden = true; }, 3600);
   }
 
-  function persist({saveSelection = false, replaceState = false} = {}) {
+  function persist({saveSelection = false, replaceState = false, confidenceId} = {}) {
     let previous;
     try {
       previous = ['vocab-master-v1', 'vocab-master-preferences-v1'].map(key => [key, storage.getItem(key)]);
       if (!replaceState && savedState) {
         const settings = state.settings;
-        state = Core.mergeState(savedState, state, Core.loadState(storage));
+        state = Core.mergeState(savedState, state, Core.loadState(storage), confidenceId);
         state.settings = settings;
       }
       if (Core.saveState(storage, state) === false) throw new Error('Storage unavailable');
@@ -198,8 +198,18 @@
     return details.length ? `<p class="word-grammar" lang="ko" data-meaning ${hidden ? 'hidden' : ''}>${escape(details.join(' · '))}</p>` : '';
   }
 
+  function wordRelationsHTML(word, pkgId, hidden = false) {
+    const lang = packageLang(pkgId);
+    const data = globalThis.VocabRelations?.lookup(word, lang);
+    if (!data) return '';
+    const term = t => `<span lang="${escape(lang)}">${escape(t.word)}</span> <span class="relation-gloss" lang="ko">${escape(t.pos)} · ${escape(t.gloss)}</span>`;
+    const group = (name, rows) => rows.length ? `<dt>${name}</dt><dd><ul>${rows.map(item => `<li>${item}</li>`).join('')}</ul></dd>` : '';
+    const links = key => data[key].map(({terms, note}) => terms.map(term).join(' / ') + (note ? ` <small class="relation-note">${escape(note)}</small>` : ''));
+    return `<details class="word-relations" data-meaning ${hidden ? 'hidden' : ''}><summary>단어 관계 보기</summary><p class="relation-sense">‘${escape(data.sense.gloss)}’(${escape(data.sense.pos)}) 뜻 기준</p><dl class="relation-groups">${group('유의어', links('synonyms'))}${group('반의어', links('antonyms'))}${group('기본형·같은 계열', data.forms.map(({term:t, role}) => `<small>${role}</small> ${term(t)}`))}${group('혼동 주의', links('confusables'))}</dl></details>`;
+  }
+
   function wordHTML(word, hidden = false, withSpeech = false, pkgId) {
-    return `<div class="word-title"><h3 class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</h3>${posBadge(word)}</div><p data-meaning ${hidden ? 'hidden' : ''}>${escape(word[1])}</p>${wordGrammarHTML(word, pkgId, hidden)}${exampleHTML(word, hidden, withSpeech, pkgId)}${sensesHTML(word, hidden, withSpeech, pkgId)}`;
+    return `<div class="word-title"><h3 class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</h3>${posBadge(word)}</div><p data-meaning ${hidden ? 'hidden' : ''}>${escape(word[1])}</p>${wordGrammarHTML(word, pkgId, hidden)}${exampleHTML(word, hidden, withSpeech, pkgId)}${sensesHTML(word, hidden, withSpeech, pkgId)}${wordRelationsHTML(word, pkgId, hidden)}`;
   }
 
   function wrongWord(entry) {

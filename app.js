@@ -22,6 +22,7 @@
       const needed = page === 'home' || !page ? [(findPackage(selectedPackage) || packages()[0])?.id]
         : ['day','cards','quiz','cloze','listen','dictation'].includes(page) ? [parts[1]]
         : page === 'wrong' ? [...new Set(Object.values(state.wrong).map(entry => entry.pkg))]
+        : page === 'confusing' ? [...new Set(Object.values(state.confusing).map(entry => entry.pkg))]
         : page === 'review' ? [...new Set(dueEntries().map(entry => entry.pkg))]
         : page === 'starred' ? [...new Set(Object.values(state.stars).map(entry => entry.pkg))] : [];
       const pending = builtins.filter(pkg => needed.includes(pkg.id) && !packageReady(pkg));
@@ -44,6 +45,7 @@
       else if (page === 'wrong') html = renderWrong();
       else if (page === 'settings') html = renderSettings();
       else if (page === 'starred') html = renderStarred();
+      else if (page === 'confusing') html = renderConfusing();
       else if (page === 'review') {
         if (!session || session.route !== location.hash) {
           const items = dueEntries().map(entry => ({pkgId:entry.pkg, word:savedWord(entry)})).filter(item => item.word).slice(0, 50);
@@ -81,7 +83,7 @@
           html = renderSession();
         }
       } else if (page === 'practice' && session?.route === location.hash) html = renderSession();
-      else html = empty('학습을 새로 시작해 주세요', '이전 복습 화면은 새로고침하면 종료돼요. 저장된 기록은 오답노트에서 확인하세요.', '#/wrong', '오답노트 보기');
+      else html = empty('학습을 새로 시작해 주세요', '복습 화면은 새로고침하면 종료돼요. 저장한 단어는 헷갈리는 단어와 오답노트에 남아 있어요.', '#/home', '단어장으로');
       main.innerHTML = html;
       if (page === 'listen') {
         // Share the persistent announcement node outside main with the quiz screen.
@@ -94,7 +96,7 @@
       }
       main.setAttribute('aria-busy', 'false');
       updateNavigation(page === 'exam' ? 'exam' : page === 'settings' ? 'settings' : page === 'wrong' || (page === 'practice' && session?.returnHash === '#/wrong') ? 'wrong' : 'home');
-      document.title = `${page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? '문제' : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '내 단어장' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
+      document.title = `${page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? '문제' : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '내 단어장' : page === 'confusing' ? '헷갈리는 단어' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
     } catch (_) {
       main.innerHTML = empty('화면을 불러오지 못했어요', '단어장으로 돌아가 다시 시도해 주세요.');
       main.setAttribute('aria-busy', 'false');
@@ -173,19 +175,28 @@
     else if (action === 'reveal') { session.revealed = !session.revealed; render(); main.querySelector('[data-action="reveal"]')?.focus({preventScroll:true}); }
     else if (action === 'card-answer' && session?.type === 'cards' && !session.finished) {
       const item = session.items[session.index];
-      const known = button.dataset.known === 'true';
-      Core.markKnown(state, item.pkgId, item.word, known);
-      session[known ? 'known' : 'unknown'].push(item);
+      const rating = button.dataset.known;
+      if (!['true', 'false', 'confusing'].includes(rating)) return;
+      const group = rating === 'true' ? 'known' : rating === 'confusing' || session.review ? 'confusing' : 'unknown';
+      if (group === 'confusing') Core.markConfusing(state, item.pkgId, item.word, Core.localDay(), session.review);
+      else Core.markKnown(state, item.pkgId, item.word, group === 'known');
+      const wasRevealed = session.revealed;
+      session[group].push(item);
       session.index++;
       session.revealed = false;
       if (session.index >= session.items.length) completeSession();
-      persist();
+      if (!persist({confidenceId:Core.wordId(item.pkgId, item.word)})) {
+        // Do not show a saved rating or advance the card on a failed write.
+        if (savedState) state = JSON.parse(JSON.stringify(savedState));
+        session[group].pop(); session.index--; session.revealed = wasRevealed; session.finished = false;
+        return;
+      }
       render();
       autoSpeak();
       main.querySelector('[data-action="reveal"], [data-action="return"]')?.focus({preventScroll:true});
     } else if (action === 'answer') answerQuiz(Number(button.dataset.index));
     else if (action === 'return') location.hash = session.returnHash;
-    else if (action === 'unknown-quiz') startSession('quiz', session.unknown, {returnHash:session.returnHash, label:'모르는 단어 복습'});
+    else if (action === 'unknown-quiz') startSession('quiz', session.review ? session.confusing : session.unknown, {returnHash:session.returnHash, label:session.review ? '다시 볼 단어 복습' : '모르는 단어 복습'});
     else if (action === 'retry-quiz') startSession(session.type, session.missed, {returnHash:session.returnHash, mode:session.mode, label:'틀린 단어 재도전'});
     else if (action === 'wrong-cards') startSession('cards', reviewItems());
     else if (action === 'wrong-quiz') startSession('quiz', reviewItems());
@@ -199,12 +210,22 @@
       }
       toast(starred ? '내 단어장에 담았어요.' : '내 단어장에서 뺐어요.');
     }
+    else if (action === 'confusing-cards' || action === 'confusing-quiz') startSession(action === 'confusing-cards' ? 'cards' : 'quiz', confusingItems(), {returnHash:'#/confusing', label:'헷갈리는 단어'});
+    else if (action === 'remove-confusing') {
+      const id = button.dataset.id, old = state.confusing[id];
+      if (!old) return;
+      delete state.confusing[id];
+      if (!persist()) { state.confusing[id] = old; return; }
+      render();
+      (main.querySelector('[data-action="remove-confusing"]') || main.querySelector('a[href="#/home"]'))?.focus({preventScroll:true});
+      toast('헷갈리는 단어에서 뺐어요.');
+    }
     else if (action === 'starred-cards') startSession('cards', starredItems(), {returnHash:'#/starred', label:'내 단어장'});
     else if (action === 'starred-quiz') startSession('quiz', starredItems(), {returnHash:'#/starred', mode:button.dataset.mode, label:'내 단어장'});
     else if (action === 'delete-wrong') { delete state.wrong[button.dataset.id]; persist(); render(); toast('오답노트에서 지웠어요.'); }
     else if (action === 'clear-wrong' && confirm('오답노트를 모두 비울까요?')) { state.wrong = {}; persist(); render(); toast('오답노트를 비웠어요.'); }
     else if (action === 'delete-package') deletePackage(pkgId);
-    else if (action === 'reset' && confirm('아는 단어, 오답노트, Day별 기록, 복습 일정과 연속 학습 기록을 모두 초기화할까요? 가져온 단어장, 내 단어장과 하루 목표는 유지됩니다.')) {
+    else if (action === 'reset' && confirm('아는 단어, 헷갈리는 단어, 오답노트, Day별 기록, 복습 일정과 연속 학습 기록을 모두 초기화할까요? 가져온 단어장, 내 단어장과 하루 목표는 유지됩니다.')) {
       state = {...Core.defaultState(), custom:state.custom, stars:state.stars, daily:state.daily, settings:state.settings || {autoSpeak:false}};
       session = null;
       persist({replaceState:true}); render(); toast('학습 기록을 초기화했어요.');
@@ -244,13 +265,20 @@
       const pkg = findPackage(target.dataset.pkg);
       const word = Core.studyUnit(pkg, target.dataset.day).words[Number(target.dataset.index)];
       if (target.checked) {
+        delete state.confusing[Core.wordId(pkg.id, word)];
         state.known[Core.wordId(pkg.id, word[0])] = true;
         Core.scheduleReview(state, pkg.id, word, true, Core.localDay());
       } else {
         delete state.known[Core.wordId(pkg.id, word[0])];
         if (state.review[Core.wordId(pkg.id, word[0])]) Core.scheduleReview(state, pkg.id, word, false, Core.localDay());
       }
-      persist(); updateNavigation('home');
+      if (!persist({confidenceId:Core.wordId(pkg.id, word)})) {
+        if (savedState) state = JSON.parse(JSON.stringify(savedState));
+        target.checked = isKnown(pkg.id, word);
+        return;
+      }
+      if (target.checked) target.closest('.word-row')?.querySelector('.confidence-tag')?.remove();
+      updateNavigation('home');
     } else if (target.id === 'daily-goal' && Number.isInteger(Number(target.value)) && Number(target.value) >= 1 && Number(target.value) <= 200) {
       state.daily = {goal:Number(target.value)};
       if (persist()) toast(`하루 목표를 새 단어 ${state.daily.goal}개로 바꿨어요.`);
@@ -397,7 +425,7 @@
 
   async function init() {
     Core = window.Core;
-    const required = ['chunkDays','dayLevels','wordId','shuffle','buildQuiz','parseImport','defaultState','recordAnswer','markKnown','loadState','saveState','selectExamQuestions','validExamState','recordExamAnswer','examStats','examSetStats','mockScore','validMockState','wordSenses','localDay','addDays','logActivity','scheduleReview','seedReviews','dueReviews','toggleStar','streak','validLearningFields','mergeState'];
+    const required = ['chunkDays','dayLevels','wordId','shuffle','buildQuiz','parseImport','defaultState','recordAnswer','markKnown','markConfusing','loadState','saveState','selectExamQuestions','validExamState','recordExamAnswer','examStats','examSetStats','mockScore','validMockState','wordSenses','localDay','addDays','logActivity','scheduleReview','seedReviews','dueReviews','toggleStar','streak','validLearningFields','mergeState'];
     if (!Core || required.some(name => typeof Core[name] !== 'function')) {
       main.innerHTML = empty('학습 기능을 준비하고 있어요', 'Core 모듈이 준비되면 새로고침해 주세요.');
       main.setAttribute('aria-busy', 'false');

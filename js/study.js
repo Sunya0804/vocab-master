@@ -14,6 +14,7 @@
     const next = allowed.find(index => !state.progress[`${pkg.id}:${index}`]?.studied) ?? -1;
     const resume = next < 0 ? allowed[0] ?? 0 : next;
     const stars = Object.keys(state.stars).length;
+    const confusing = confusingItems(true).length;
     const target = goal + done.reviewed + due, reached = Math.min(done.learned, goal) + done.reviewed;
     const weekday = ['일', '월', '화', '수', '목', '금', '토'];
     return `<section class="hero today-card" aria-label="오늘 할 것"><div class="hero-heading"><h2>오늘 할 것</h2><span>${count ? `연속 ${count}일 학습` : '오늘 첫 학습을 시작해요'}</span></div>
@@ -24,7 +25,8 @@
       <div class="today-row"><p><strong>복습 ${due}개</strong><small>${due ? `오늘 다시 볼 단어예요${due > 50 ? ' · 한 번에 50개씩' : ''}` : '오늘 복습할 단어를 모두 마쳤어요'}</small></p>${due ? `<a class="button-link primary" href="#/review">복습 시작</a>` : ''}</div>
       <div class="today-row"><p><strong>${next < 0 ? '모든 Day를 마쳤어요' : `Day ${String(next + 1).padStart(2, '0')} 이어서 학습`}</strong><small>${escape(pkg.name)} · ${days[resume]?.length || 0}단어</small></p><a class="button-link" href="${dayHash(pkg.id, resume)}">${next < 0 ? '다시 학습' : '학습'}</a></div>
       <div class="today-goal"><div class="hero-meta"><span>하루 목표 · 새 단어 ${Math.min(done.learned, goal)}/${goal} · 복습 ${done.reviewed}/${done.reviewed + due}</span><span>${target ? Math.round(reached / target * 100) : 100}%</span></div>${meter(reached, target, '하루 목표 진행')}</div></section>
-      <a class="day-card starred-link" href="#/starred"><span class="day-number star-mark" aria-hidden="true">${icon('star')}</span><div><div class="day-title"><strong>내 단어장</strong></div><div class="day-meta"><span>${stars ? `별표한 단어 ${stars}개` : '단어 옆 별표를 누르면 여기에 모여요'}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>`;
+      <a class="day-card starred-link" href="#/starred"><span class="day-number star-mark" aria-hidden="true">${icon('star')}</span><div><div class="day-title"><strong>내 단어장</strong></div><div class="day-meta"><span>${stars ? `별표한 단어 ${stars}개` : '단어 옆 별표를 누르면 여기에 모여요'}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
+      <a class="day-card confusing-link" href="#/confusing"><span class="day-number" aria-hidden="true">${icon('rotate-ccw')}</span><div><div class="day-title"><strong>헷갈리는 단어</strong></div><div class="day-meta"><span>${confusing ? `다시 볼 단어 ${confusing}개` : '카드에서 헷갈려요를 누르면 여기에 모여요'}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>`;
   }
 
   function renderHome() {
@@ -77,13 +79,13 @@
     return `${back('#/home')}${intro(pkg.name, label, `${words.length}개 단어 · 카드 · 퀴즈 · 예문 빈칸 · 받아쓰기 · 듣기`)}
       <div class="stack"><button class="primary" data-action="start-cards" data-pkg="${escape(pkg.id)}" data-day="${day}">카드 학습 시작 ${icon('arrow-right')}</button><div class="button-row"><button data-action="start-quiz" data-pkg="${escape(pkg.id)}" data-day="${day}" data-mode="en2ko">퀴즈 ${languageShort(pkg.id)} ${icon('arrow-right')} 한</button><button data-action="start-quiz" data-pkg="${escape(pkg.id)}" data-day="${day}" data-mode="ko2en">퀴즈 한 ${icon('arrow-right')} ${languageShort(pkg.id)}</button></div><button class="secondary" data-action="start-cloze" data-pkg="${escape(pkg.id)}" data-day="${day}" ${!clozeCount ? 'disabled' : ''}>예문 빈칸${clozeCount && clozeCount < words.length ? ` · ${clozeCount}문제` : ''} ${icon('arrow-right')}</button>${!clozeCount ? '<p class="session-note">예문에서 단어를 찾지 못해 예문 빈칸 문제를 만들 수 없어요.</p>' : ''}<button class="secondary" data-action="start-dictation" data-pkg="${escape(pkg.id)}" data-day="${day}" ${!supportsSpeech ? 'disabled' : ''}>받아쓰기</button><button class="secondary" data-action="start-listen" data-pkg="${escape(pkg.id)}" data-day="${day}" aria-label="${escape(label)} 듣기" ${!supportsSpeech ? 'disabled' : ''}>${icon('headphones')} 듣기</button>${!supportsSpeech ? '<p class="session-note">이 브라우저는 음성 합성을 지원하지 않아요.</p>' : ''}</div>
       <div class="section-heading"><h2>오늘의 단어 <span class="pill">${words.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
-      <ul class="word-list">${words.map((word, index) => `<li class="word-row"><div class="word-content">${wordHTML(word, meaningsHidden, true, pkg.id)}</div>${speaker(word[0], pkg.id)}${starButton(word, pkg.id)}<label class="check-label"><input type="checkbox" data-action="known" data-pkg="${escape(pkg.id)}" data-day="${day}" data-index="${index}" aria-label="${escape(word[0])} 알아요" ${isKnown(pkg.id, word) ? 'checked' : ''}></label></li>`).join('')}</ul>`;
+      <ul class="word-list">${words.map((word, index) => `<li class="word-row"><div class="word-content">${wordHTML(word, meaningsHidden, true, pkg.id)}${state.confusing[Core.wordId(pkg.id, word)] ? '<small class="confidence-tag">헷갈리는 단어</small>' : ''}</div>${speaker(word[0], pkg.id)}${starButton(word, pkg.id)}<label class="check-label"><input type="checkbox" data-action="known" data-pkg="${escape(pkg.id)}" data-day="${day}" data-index="${index}" aria-label="${escape(word[0])} 알아요" ${isKnown(pkg.id, word) ? 'checked' : ''}></label></li>`).join('')}</ul>`;
   }
 
   function startSession(type, items, options = {}) {
     if (!items.length) { toast('학습할 단어가 없어요.'); return; }
     const route = options.route || `#/practice/${type}/${++practiceId}`;
-    const next = {type, route, items, index:0, revealed:false, known:[], unknown:[], missed:[], correct:0, answered:false, selected:null, finished:false, mode:options.mode || 'en2ko', returnHash:options.returnHash || '#/wrong', label:options.label || '오답 복습', dayKey:options.dayKey || null, review:!!options.review};
+    const next = {type, route, items, index:0, revealed:false, known:[], unknown:[], confusing:[], missed:[], correct:0, answered:false, selected:null, finished:false, mode:options.mode || 'en2ko', returnHash:options.returnHash || '#/wrong', label:options.label || '오답 복습', dayKey:options.dayKey || null, review:!!options.review};
     if (type === 'quiz') {
       // Each word uses the FULL pool of its own package, including mixed-package reviews.
       next.questions = Core.shuffle(items.flatMap(item => {
@@ -119,13 +121,19 @@
   function renderCards() {
     const s = session;
     if (s.index >= s.items.length) {
-      return `${back(s.returnHash, '돌아가기')}${intro('', '카드 학습 결과')}<section class="result-hero"><span class="result-icon" aria-hidden="true">${icon('check')}</span><h2>카드 학습을 마쳤어요</h2><p>${escape(s.label)} · ${s.items.length}단어</p><div class="result-counts"><div><strong>${s.known.length}</strong><span>${icon('check')} 알아요</span></div><div><strong>${s.unknown.length}</strong><span>${icon('rotate-ccw')} 몰라요</span></div></div></section><div class="stack"><button class="secondary" data-action="unknown-quiz" ${!s.unknown.length ? 'disabled' : ''}>모르는 단어 퀴즈${s.unknown.length ? ` · ${s.unknown.length}개` : ''}</button><button data-action="return">돌아가기</button></div>${!s.unknown.length ? '<p class="session-note">모든 단어를 알고 있어요. 퀴즈로도 확인해 보세요.</p>' : '<p class="session-note">모르는 단어는 오답노트에도 모아 두었어요.</p>'}`;
+      const counts = s.review
+        ? [[s.known.length, '기억나요'], [s.confusing.length, '헷갈려요']]
+        : [[s.unknown.length, '몰라요'], [s.confusing.length, '헷갈려요'], [s.known.length, '알아요']];
+      const retry = s.review ? s.confusing : s.unknown;
+      return `${back(s.returnHash, '돌아가기')}${intro('', '카드 학습 결과')}<section class="result-hero"><span class="result-icon" aria-hidden="true">${icon('check')}</span><h2>카드 학습을 마쳤어요</h2><p>${escape(s.label)} · ${s.items.length}단어</p><div class="result-counts">${counts.map(([n, label]) => `<div><strong>${n}</strong><span>${label}</span></div>`).join('')}</div></section>
+        <div class="stack"><button class="secondary" data-action="unknown-quiz" ${!retry.length ? 'disabled' : ''}>${s.review ? '다시 볼 단어' : '모르는 단어'} 퀴즈${retry.length ? ` · ${retry.length}개` : ''}</button>${s.confusing.length ? '<a class="button-link" href="#/confusing">헷갈리는 단어 모아보기</a>' : ''}<button data-action="return">돌아가기</button></div>
+        <p class="session-note">${s.confusing.length ? '헷갈린 단어를 따로 모아 두었어요. ' : ''}${s.unknown.length ? '모르는 단어는 오답노트에서도 확인할 수 있어요.' : s.known.length === s.items.length ? '모든 단어를 기억했어요. 퀴즈로도 확인해 보세요.' : ''}</p>`;
     }
     const item = s.items[s.index];
     return `${back(s.returnHash, '학습 나가기')}<div class="session-top"><span class="pill">${escape(s.label)}</span><p>카드 <strong>${s.index + 1}</strong> / ${s.items.length}</p></div>${meter(s.index, s.items.length, '카드 학습 진행')}
-      <section class="study-card ${s.revealed ? 'is-revealed' : ''}" aria-label="학습 카드"><button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-label="${escape(item.word[0])}, ${s.revealed ? escape(item.word[1]) : '탭해서 뜻 보기'}"><span class="eyebrow">${s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(item.pkgId))}">${escape(item.word[0])}</span>${s.revealed ? `${posBadge(item.word)}<span class="card-meaning">${escape(item.word[1])}</span>` : '<span class="card-hint">카드를 탭하면 뜻이 나타나요</span>'}</button>${s.revealed ? `${wordGrammarHTML(item.word, item.pkgId)}${exampleHTML(item.word, false, true, item.pkgId)}${sensesHTML(item.word, false, true, item.pkgId)}` : ''}</section>
+      <section class="study-card ${s.revealed ? 'is-revealed' : ''}" aria-label="학습 카드"><button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-label="${escape(item.word[0])}, ${s.revealed ? escape(item.word[1]) : '탭해서 뜻 보기'}"><span class="eyebrow">${s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(item.pkgId))}">${escape(item.word[0])}</span>${s.revealed ? `${posBadge(item.word)}<span class="card-meaning">${escape(item.word[1])}</span>` : '<span class="card-hint">카드를 탭하면 뜻이 나타나요</span>'}</button>${s.revealed ? `${wordGrammarHTML(item.word, item.pkgId)}${exampleHTML(item.word, false, true, item.pkgId)}${sensesHTML(item.word, false, true, item.pkgId)}${wordRelationsHTML(item.word, item.pkgId)}` : ''}</section>
       <div class="card-bottom"><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(item.word[0], item.pkgId)}${starButton(item.word, item.pkgId)}</div>
-      <div class="button-row study-actions"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${s.review ? '헷갈려요' : '몰라요'}</button><button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${s.review ? '기억나요' : '알아요'}</button></div><p class="session-note">${s.review ? '기억나면 다음 복습이 더 멀어지고, 헷갈리면 내일 다시 나와요.' : '모르는 단어는 오답노트에서 다시 만나요.'}</p>`;
+      <div class="button-row study-actions"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${s.review ? '헷갈려요' : '몰라요'}</button>${s.review ? '' : '<button class="confusing-answer" data-action="card-answer" data-known="confusing">헷갈려요</button>'}<button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${s.review ? '기억나요' : '알아요'}</button></div><p class="session-note">${s.review ? '기억나면 복습 간격이 늘어요. 헷갈리면 오답노트와 헷갈리는 단어에 기록하고 내일 다시 보여 줘요.' : '몰라요는 오답노트에, 헷갈려요는 헷갈리는 단어에 따로 모여요.'}</p>`;
   }
 
   function renderQuiz() {
@@ -239,6 +247,35 @@
       <div class="section-heading"><h2>별표한 단어 <span class="pill">${items.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
       <ul class="word-list">${items.map(({pkgId, word}) => `<li class="word-row"><div class="word-content">${wordHTML(word, meaningsHidden, true, pkgId)}<small class="starred-from">${escape(findPackage(pkgId)?.name || '')}</small></div>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</li>`).join('')}</ul>`
       : empty('아직 별표한 단어가 없어요', '단어 목록이나 카드에서 별표를 누르면 여기에 모여요.')}`;
+  }
+
+  // Keep package identity even when two books contain the same spelling. An
+  // unopened built-in still counts on Home and is lazy-loaded on this list.
+  function confusingItems(includeUnloaded = false) {
+    const byPackage = new Map();
+    return Object.values(state.confusing).flatMap(entry => {
+      const pkg = findPackage(entry.pkg);
+      if (!packageReady(pkg)) return includeUnloaded && pkg ? [{pkgId:pkg.id, word:null}] : [];
+      if (!byPackage.has(pkg.id)) {
+        const words = new Map();
+        for (const word of pkg.words) {
+          const id = Core.wordId(pkg.id, word);
+          if (!words.has(id)) words.set(id, word);
+        }
+        byPackage.set(pkg.id, words);
+      }
+      const word = byPackage.get(pkg.id).get(Core.wordId(pkg.id, entry.en));
+      return word ? [{pkgId:pkg.id, word}] : [];
+    });
+  }
+
+  function renderConfusing() {
+    const items = confusingItems();
+    return `${back('#/home')}${intro('', '헷갈리는 단어', '카드에서 헷갈려요로 표시한 단어 · 모든 단어장 통합')}${items.length ? `<div class="button-row"><button class="primary" data-action="confusing-cards">이 단어만 카드 복습</button><button class="secondary" data-action="confusing-quiz">이 단어만 퀴즈</button></div>
+      <p class="session-note">카드에서 알아요나 몰라요를 고르면 이 목록에서 빠져요. 퀴즈 결과는 별도로 기록해요.</p>
+      <div class="section-heading"><h2>다시 볼 단어 <span class="pill">${items.length}개</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
+      <ul class="word-list">${items.map(({pkgId, word}) => `<li class="word-row"><div class="word-content">${wordHTML(word, meaningsHidden, true, pkgId)}<small class="starred-from">${escape(findPackage(pkgId).name)}</small></div>${speaker(word[0], pkgId)}<button class="icon-button" data-action="remove-confusing" data-id="${escape(Core.wordId(pkgId, word))}" aria-label="${escape(findPackage(pkgId).name)}의 ${escape(word[0])} 헷갈리는 단어에서 빼기">${icon('x')}</button></li>`).join('')}</ul>`
+      : empty('아직 헷갈리는 단어가 없어요', '카드 학습에서 헷갈려요를 누르면 여기서 따로 복습할 수 있어요.')}`;
   }
 
   function reviewItems() { return wrongEntries().map(([, word]) => ({pkgId:word.pkg, word:wrongWord(word)})); }

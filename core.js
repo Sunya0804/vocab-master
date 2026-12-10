@@ -225,7 +225,7 @@
 
   // review: {id: {pkg, en, step, due}} · stars: {id: {pkg, en}} · activity: {"YYYY-MM-DD": {learned, reviewed, exam}} · daily: {goal}
   function defaultState() {
-    return { known: {}, wrong: {}, custom: [], progress: {}, review: {}, stars: {}, activity: {}, daily: { goal: DEFAULT_GOAL } };
+    return { known: {}, wrong: {}, confusing: {}, custom: [], progress: {}, review: {}, stars: {}, activity: {}, daily: { goal: DEFAULT_GOAL } };
   }
 
   var DEFAULT_GOAL = 20;
@@ -247,6 +247,7 @@
   var learningChecks = {
     review: function (id, e) { return validSavedWord(id, e) && Number.isInteger(e.step) && e.step >= 0 && e.step < REVIEW_INTERVALS.length && validDay(e.due); },
     stars: validSavedWord,
+    confusing: validSavedWord,
     activity: function (day, e) { return validDay(day) && isRecord(e) && ['learned', 'reviewed', 'exam'].every(function (k) { return Number.isSafeInteger(e[k]) && e[k] >= 0; }) && (e.studied === undefined || Number.isSafeInteger(e.studied) && e.studied >= 0); }
   };
 
@@ -362,7 +363,20 @@
     return state;
   }
 
+  // Confidence is the learner's self-assessment, independent of quiz mistakes.
+  // The spaced-review negative is an actual failed recall (old miss/SRS semantics);
+  // the middle rating on an ordinary card only schedules another look tomorrow.
+  function markConfusing(state, pkgId, word, today, missedRecall) {
+    var id = wordId(pkgId, word);
+    if (missedRecall) recordAnswer(state, pkgId, word, false, today);
+    else scheduleReview(state, pkgId, word, false, today || localDay());
+    delete state.known[id];
+    state.confusing[id] = { pkg: pkgId, en: canonicalWord(pkgId, word[0]) };
+    return state;
+  }
+
   function markKnown(state, pkgId, word, known, today) {
+    delete state.confusing[wordId(pkgId, word)];
     if (known) {
       state.known[wordId(pkgId, word)] = true;
       recordAnswer(state, pkgId, word, true, today);
@@ -438,7 +452,11 @@
         }
       });
       if (discarded) backupCorrupt(storage, raw);
-      return migrateToeicAliases(state);
+      migrateToeicAliases(state);
+      // A self-rating cannot be both known and confusing, even in a malformed
+      // or manually combined backup. Prefer keeping a word marked for review.
+      Object.keys(state.confusing).forEach(function (id) { delete state.known[id]; });
+      return state;
     } catch (error) {
       backupCorrupt(storage, raw);
       return defaultState();
@@ -456,10 +474,27 @@
 
   // Rebase only this tab's changes onto the latest saved state. Deletions are
   // changes too; an unchanged stale tab must not resurrect a removed star.
-  function mergeState(base, local, remote) {
+  function mergeState(base, local, remote, confidenceId) {
     var merged = JSON.parse(JSON.stringify(remote));
     var equal = function (a, b) { return JSON.stringify(a) === JSON.stringify(b); };
-    ['known', 'wrong', 'progress', 'review', 'stars', 'activity'].forEach(function (field) {
+    merged.confusing = merged.confusing || {};
+    var wasConfusing = base.confusing || {}, nowConfusing = local.confusing || {};
+    // A repeated explicit self-rating still wins when another tab changed
+    // this same word after the local snapshot. Unrelated writes do not win.
+    var ratingIds = new Set(Object.keys(Object.assign({}, base.known, local.known, wasConfusing, nowConfusing)));
+    if (confidenceId) ratingIds.add(confidenceId);
+    ratingIds.forEach(function (id) {
+      var explicit = id === confidenceId;
+      if (explicit || !equal(base.known[id], local.known[id])) {
+        if (local.known[id] === undefined) delete merged.known[id]; else merged.known[id] = local.known[id];
+        if (local.known[id]) delete merged.confusing[id];
+      }
+      if (explicit || !equal(wasConfusing[id], nowConfusing[id])) {
+        if (!nowConfusing[id]) delete merged.confusing[id];
+        else { merged.confusing[id] = Object.assign({}, nowConfusing[id]); delete merged.known[id]; }
+      }
+    });
+    ['wrong', 'progress', 'review', 'stars', 'activity'].forEach(function (field) {
       Object.keys(Object.assign({}, base[field], local[field])).forEach(function (id) {
         if (equal(base[field][id], local[field][id])) return;
         if (local[field][id] === undefined) delete merged[field][id];
@@ -958,6 +993,7 @@
     streak: streak,
     recordAnswer: recordAnswer,
     markKnown: markKnown,
+    markConfusing: markConfusing,
     loadState: loadState,
     saveState: saveState
   };
