@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 131,
   "parts": {
@@ -245,19 +246,19 @@
         "q": "Where will the substitute presenter wait?",
         "choices": [
           "She's giving the opening presentation.",
-          "In the room across from the main studio.",
+          "Across from the main studio.",
           "The presenter waited twenty minutes."
         ],
         "answer": 1,
         "ko": {
           "choices": [
             "그분이 개회 발표를 해요.",
-            "주 스튜디오 맞은편 방이에요.",
+            "주 스튜디오 맞은편이요.",
             "발표자가 20분간 기다렸어요."
           ],
           "q": "대체 발표자는 어디서 대기하나요?"
         },
-        "explain": "대체 발표자의 대기 장소는 (B)의 “In the room across from the main studio”대로 주 스튜디오 맞은편 방이다. (A)는 그가 개회 발표를 맡았다는 말이고, (C)는 발표자가 기다린 시간이다. across from은 ‘~의 맞은편에’라는 뜻이다.",
+        "explain": "(B)는 대체 발표자가 기다릴 장소를 알려 준다. (A)는 발표 순서, (C)는 기다린 시간을 말한다.",
         "trap": [
           "repeat-word",
           "wh-mismatch"

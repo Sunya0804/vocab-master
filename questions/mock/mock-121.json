@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 121,
   "parts": {
@@ -244,18 +245,18 @@
         "choices": [
           "Someone left last night.",
           "We fold them after every rehearsal.",
-          "Yes, as long as you keep the hallway clear."
+          "Yes, but keep the hallway clear."
         ],
         "answer": 2,
         "ko": {
           "choices": [
             "어젯밤에 누군가 떠났어요.",
             "리허설이 끝날 때마다 접어요.",
-            "네, 복도를 비워 둔다면요."
+            "네. 다만 복도는 비워 두세요."
           ],
           "q": "이 접이식 가림막을 여기 오늘 밤 동안 둬도 되나요?"
         },
-        "explain": "밤새 가림막을 둘 수 있는지에 (C)는 “as long as you keep the hallway clear”라며 통로를 비워 두는 조건으로 허락한다. (A)는 사람이 어젯밤 떠난 일이고 (B)는 리허설 뒤 가림막을 접는 관행이다. as long as는 여기서 ‘~하는 조건으로’다.",
+        "explain": "가림막을 밤새 둘 수 있느냐는 질문에 (C)가 통로를 막지 않는 조건으로 허락한다. (A)는 누군가 떠난 시점, (B)는 리허설 뒤 가림막을 접는 관행이다.",
         "trap": [
           "repeat-word",
           "similar-sound"

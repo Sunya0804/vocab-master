@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 141,
   "parts": {
@@ -190,19 +191,19 @@
         "q": "Why was the curtain lowered before the demonstration ended?",
         "choices": [
           "The demonstration took twenty minutes.",
-          "The UV lamp had to warm up behind it.",
+          "The UV lamp needed warming up.",
           "The curtains were replaced last month."
         ],
         "ko": {
           "choices": [
             "시연은 20분 걸렸어요.",
-            "그 뒤에서 자외선 램프를 예열해야 했어요.",
+            "자외선 램프를 예열해야 했어요.",
             "커튼은 지난달에 교체했어요."
           ],
           "q": "시연이 끝나기 전에 왜 커튼을 내렸나요?"
         },
         "answer": 1,
-        "explain": "(B)가 맞다. “had to warm up behind it”은 커튼 뒤에서 램프를 예열해야 했다는 이유다. (A)는 시연 시간, (C)는 교체 시점을 답한다. lower the curtain은 커튼을 내리다라는 뜻이다.",
+        "explain": "(B)는 램프를 예열하려고 커튼을 내렸다는 이유다. (A)는 시연 시간, (C)는 커튼 교체 시점을 말한다.",
         "difficulty": 3,
         "trap": [
           "similar-sound",

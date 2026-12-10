@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 81,
   "parts": {
@@ -322,7 +323,7 @@
         "q": "Could you switch this reservation to the afternoon departure?",
         "choices": [
           "The system is backed up every evening.",
-          "There's space on the two o'clock coach. Let me pull up your booking.",
+          "There's room at two.",
           "The afternoon bus is painted white."
         ],
         "answer": 1,
@@ -330,11 +331,11 @@
           "q": "이 예약을 오후 출발편으로 바꿔 주시겠어요?",
           "choices": [
             "시스템은 저녁마다 백업해요.",
-            "두 시 버스에 자리가 있습니다. 손님의 예약을 찾아볼게요.",
+            "두 시 출발편에 자리가 있어요.",
             "오후 버스는 흰색으로 칠했어요."
           ]
         },
-        "explain": "(B) “There's space on the two o'clock coach”라는 말은 오후 2시 버스에 자리가 있어 변경할 수 있다는 뜻이다. (A)의 저녁 백업은 예약 처리와 다른 작업이고 (C)의 차량 색상은 오후 좌석을 잡아 주지 않는다. pull up a booking 예약 내역을 화면에 불러오다.",
+        "explain": "(B)는 오후 출발편으로 바꿔 달라는 요청에 이용 가능한 시간을 말해 준다. (A)의 백업 시각과 (C)의 버스 색상은 요청과 무관하다.",
         "difficulty": 2,
         "trap": [
           "repeat-word",

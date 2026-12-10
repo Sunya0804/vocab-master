@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 1,
   "parts": {
@@ -244,7 +245,7 @@
         "difficulty": 2,
         "q": "Sales commissions exclude refunded purchases, don't they?",
         "choices": [
-          "That's right. We don't earn any commission on refunded orders.",
+          "Right. Refunded orders don't count.",
           "The commission meets every other Tuesday.",
           "Purchases can be refunded within thirty days."
         ],
@@ -252,7 +253,7 @@
         "ko": {
           "q": "판매 수수료 계산에는 환불된 구매 건을 빼죠?",
           "choices": [
-            "맞아요. 환불된 주문에는 수수료가 발생하지 않아요.",
+            "맞아요. 환불된 주문은 제외돼요.",
             "위원회는 격주 화요일에 모여요.",
             "구매한 물품은 30일 안에 환불할 수 있어요."
           ]
@@ -261,7 +262,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“We don't earn any commission on refunded orders”는 환불 건에 수수료가 붙지 않는다는 뜻이므로 (A)가 질문의 전제를 확인한다. (B)는 commission을 위원회라는 뜻으로 사용하고 (C)는 환불 기한을 설명한다. sales commission은 판매 실적에 따른 수수료다."
+        "explain": "환불된 주문은 실적에 넣지 않는다는 (A)가 판매 수수료 산정 방법을 확인해 준다. (B)의 commission은 위원회이고, (C)는 환불 기한을 설명한다."
       },
       {
         "id": "m-p2-1-04",

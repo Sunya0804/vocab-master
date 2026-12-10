@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 31,
   "parts": {
@@ -310,7 +311,7 @@
         "q": "Where should the vendor drop off the floral arrangements?",
         "choices": [
           "By four this afternoon.",
-          "At the service entrance on Oak Street.",
+          "At the service entrance.",
           "The lilies, I believe."
         ],
         "answer": 1,
@@ -318,7 +319,7 @@
           "q": "업체가 꽃 장식을 어디에 내려놓아야 하나요?",
           "choices": [
             "오늘 오후 4시까지요.",
-            "오크 스트리트에 있는 서비스 출입구예요.",
+            "납품용 출입구요.",
             "백합일 거예요."
           ]
         },
@@ -326,7 +327,7 @@
           "wh-mismatch",
           "wh-mismatch"
         ],
-        "explain": "(B) “At the service entrance on Oak Street”가 꽃 장식을 납품할 장소입니다. (A)는 시각이고, (C)는 가져오는 꽃의 종류입니다. service entrance는 ‘납품 및 직원용 출입구’입니다.",
+        "explain": "(B)는 꽃 장식을 내려놓을 곳을 알려 준다. (A)는 납품 시각, (C)는 꽃 종류이므로 장소 질문에 답하지 않는다.",
         "test": 31,
         "id": "m-p2-31-05",
         "choiceOrder": [

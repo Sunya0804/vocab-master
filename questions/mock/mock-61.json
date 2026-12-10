@@ -191,7 +191,7 @@
         "difficulty": 2,
         "q": "How do I change the dates on my reservation?",
         "choices": [
-          "The booking site is down, so call the front desk.",
+          "Call the front desk.",
           "Your reservation is for two nights.",
           "Yes, the dates can be changed."
         ],
@@ -199,7 +199,7 @@
         "ko": {
           "q": "예약 날짜는 어떻게 변경하나요?",
           "choices": [
-            "예약 사이트가 작동하지 않으니 프런트에 전화하세요.",
+            "프런트에 전화하세요.",
             "예약은 2박으로 되어 있어요.",
             "네, 날짜는 변경할 수 있어요."
           ]
@@ -208,9 +208,14 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "“The booking site is down, so call the front desk”(예약 사이트가 작동하지 않아 프런트에 전화하라)라는 (A)가 날짜 변경 방법이다. (B)는 기존 예약 일수다. (C)의 Yes는 변경 가능 여부를 확인할 뿐, How가 묻는 변경 방법은 설명하지 않는다. be down은 서비스가 작동하지 않는 상태다.",
+        "explain": "(A)는 예약 날짜를 변경하기 위해 연락할 곳을 안내한다. (B)는 예약 일수이고, (C)는 변경이 가능하다는 말일 뿐 방법은 아니다.",
         "test": 61,
-        "id": "m-p2-61-01"
+        "id": "m-p2-61-01",
+        "choiceOrder": [
+          2,
+          1,
+          0
+        ]
       },
       {
         "type": "wh",
@@ -236,7 +241,12 @@
         ],
         "explain": "“A king room with a city view”(도시 전망 킹룸)라는 (B)가 회의 요금에 포함되는 객실이다. (A)는 행사 시작일이고 (C)는 여름 가격 변동이다. come with는 가격이나 상품에 함께 포함되다이다.",
         "test": 61,
-        "id": "m-p2-61-02"
+        "id": "m-p2-61-02",
+        "choiceOrder": [
+          1,
+          0,
+          2
+        ]
       },
       {
         "type": "wh",
@@ -262,7 +272,12 @@
         ],
         "explain": "“At six thirty every morning”(매일 아침 6시 반에)라는 (C)가 뷔페 시작 시각이다. (A)는 음식 배치 구역 수다. (B)는 Yes로 조식 포함 여부에 답해 When이 묻는 뷔페 시작 시간에는 맞지 않는다. breakfast buffet는 뷔페식 조식이다.",
         "test": 61,
-        "id": "m-p2-61-03"
+        "id": "m-p2-61-03",
+        "choiceOrder": [
+          0,
+          2,
+          1
+        ]
       },
       {
         "type": "wh",
@@ -314,7 +329,12 @@
         ],
         "explain": "“I’ll ask housekeeping and call you back”(객실 담당에 물어본 후 다시 전화하겠다)라는 (C)가 늦은 퇴실 요청에 대한 조치다. (A)는 계산서 사본에 관한 제안이고 (B)는 방의 방향을 말한다. call back은 다시 연락하다이다.",
         "test": 61,
-        "id": "m-p2-61-05"
+        "id": "m-p2-61-05",
+        "choiceOrder": [
+          2,
+          1,
+          0
+        ]
       },
       {
         "type": "request",
@@ -340,7 +360,12 @@
         ],
         "explain": "“Give us twenty minutes”(20분 정도 기다려 달라)라는 (B)는 수건을 보내 달라는 요청에 소요 시간을 답한다. (A)는 평소 수건 교체 주기, (C)는 객실 전망이다. short-staffed는 업무에 필요한 인력이 부족한이다.",
         "test": 61,
-        "id": "m-p2-61-06"
+        "id": "m-p2-61-06",
+        "choiceOrder": [
+          0,
+          2,
+          1
+        ]
       },
       {
         "type": "choice",
@@ -366,7 +391,12 @@
         ],
         "explain": "“Separate, please”(따로 계산해 주세요)라는 (A)가 동료의 요금과 나누자는 선택이다. (B)는 조식 포함 여부고 (C)는 영수증의 객실 번호를 말한다. separate bills는 각각의 계산서다.",
         "test": 61,
-        "id": "m-p2-61-07"
+        "id": "m-p2-61-07",
+        "choiceOrder": [
+          2,
+          1,
+          0
+        ]
       },
       {
         "type": "wh",
@@ -392,7 +422,12 @@
         ],
         "explain": "“The concierge desk handles bookings”(컨시어지 데스크에서 예약을 맡는다)라는 (B)가 표를 구할 곳을 알려 준다. (A)의 두 시간은 유람 시간이고 (C)의 20달러는 표 가격이다. handle bookings는 예약을 받아 처리하다이다.",
         "test": 61,
-        "id": "m-p2-61-08"
+        "id": "m-p2-61-08",
+        "choiceOrder": [
+          1,
+          0,
+          2
+        ]
       },
       {
         "type": "wh",
@@ -444,7 +479,12 @@
         ],
         "explain": "“Only service animals, I’m afraid”(죄송하지만 장애인 보조 동물만 됩니다)라는 (A)가 객실 출입 범위를 알려 준다. (B)는 개조 시점이고 (C)는 반려견 공원 위치다. service animal은 장애가 있는 사람을 보조하는 동물이다.",
         "test": 61,
-        "id": "m-p2-61-10"
+        "id": "m-p2-61-10",
+        "choiceOrder": [
+          1,
+          0,
+          2
+        ]
       },
       {
         "type": "wh",
@@ -470,7 +510,12 @@
         ],
         "explain": "“Every half hour starting at five”(5시부터 30분마다)라는 (C)가 출발 시각과 배차 간격을 준다. (A)의 열두 명은 정원이다. (B)는 Yes로 목적지가 공항임을 확인해 When에 필요한 출발 시각을 알려 주지 않는다. starting at은 ~부터 시작해서이다.",
         "test": 61,
-        "id": "m-p2-61-11"
+        "id": "m-p2-61-11",
+        "choiceOrder": [
+          0,
+          2,
+          1
+        ]
       },
       {
         "type": "wh",
@@ -496,7 +541,12 @@
         ],
         "explain": "“It holds up to forty people”(최대 40명을 받을 수 있다)라는 (B)가 수용 인원이다. (A)의 중간층은 방의 위치다. (C)의 Yes는 목요일 예약 가능 여부에 답하지만, What이 묻는 것은 좌석 수다. seating capacity는 앉을 수 있는 최대 인원이다.",
         "test": 61,
-        "id": "m-p2-61-12"
+        "id": "m-p2-61-12",
+        "choiceOrder": [
+          1,
+          0,
+          2
+        ]
       },
       {
         "type": "negative-tag",
@@ -522,7 +572,12 @@
         ],
         "explain": "“It is; the schedule changed last month”(문을 열고 지난달 일정이 바뀌었다)라는 (A)가 월요일 휴무라는 추측을 바로잡는다. (B)의 치료실 수는 운영일이 아니며 (C)는 월요일 손님이 적다고만 한다. schedule changed는 운영 일정이 바뀌었다는 말이다.",
         "test": 61,
-        "id": "m-p2-61-13"
+        "id": "m-p2-61-13",
+        "choiceOrder": [
+          1,
+          0,
+          2
+        ]
       },
       {
         "type": "wh",
@@ -574,7 +629,12 @@
         ],
         "explain": "“Certainly. Which room is it for?”(물론이죠, 어느 객실인가요?)라는 (C)는 부탁을 수락하고 필요한 정보를 묻는다. (A)는 6시 이후 비용 이야기, (B)는 객실 전화기 위치다. wake-up call은 정해진 시각에 깨워 주는 전화다.",
         "test": 61,
-        "id": "m-p2-61-15"
+        "id": "m-p2-61-15",
+        "choiceOrder": [
+          2,
+          1,
+          0
+        ]
       },
       {
         "type": "yesno",
@@ -652,7 +712,12 @@
         ],
         "explain": "“They added a Sunday pickup”(일요일 수거를 추가했다)이라는 (B)가 이제 일요일에도 운영함을 알린다. (A)는 세탁실 층수이고 (C)는 어제 셔츠를 받은 일이다. pickup은 이 경우 세탁물을 가지러 오는 서비스다.",
         "test": 61,
-        "id": "m-p2-61-18"
+        "id": "m-p2-61-18",
+        "choiceOrder": [
+          0,
+          2,
+          1
+        ]
       },
       {
         "type": "request",
@@ -704,7 +769,12 @@
         ],
         "explain": "“Only the two corner suites do”(모서리 스위트룸 두 곳만 연결된다)라는 (B)가 객실 사이 문으로 오갈 수 있는 범위를 말한다. (A)는 도색 작업, (C)는 외부에서 들어가는 출입 방식이다. connecting rooms는 객실 사이 문으로 이어진 방이다.",
         "test": 61,
-        "id": "m-p2-61-20"
+        "id": "m-p2-61-20",
+        "choiceOrder": [
+          0,
+          2,
+          1
+        ]
       },
       {
         "type": "statement",
@@ -756,7 +826,12 @@
         ],
         "explain": "“The booking was under a different name”(다른 이름으로 예약했다)라는 (A)가 본인 계정에 포인트가 붙지 않은 사유다. (B)의 2년은 유효기간이고 (C)의 3시는 입실 시간이다. under a name은 그 이름으로 등록되어라는 뜻이다.",
         "test": 61,
-        "id": "m-p2-61-22"
+        "id": "m-p2-61-22",
+        "choiceOrder": [
+          1,
+          0,
+          2
+        ]
       },
       {
         "type": "wh",
@@ -782,7 +857,12 @@
         ],
         "explain": "“There’s a wedding in the ballroom tonight”(오늘 밤 연회장에서 결혼식이 있다)라는 (C)가 소음 원인을 알려 준다. (A)는 객실 수다. (B)의 Yes는 음악이 시끄럽다는 확인이어서 원인을 묻는 Why의 답이 될 수 없다. ballroom은 큰 행사를 여는 연회장이다.",
         "test": 61,
-        "id": "m-p2-61-23"
+        "id": "m-p2-61-23",
+        "choiceOrder": [
+          2,
+          1,
+          0
+        ]
       },
       {
         "type": "statement",
@@ -834,7 +914,12 @@
         ],
         "explain": "“The shuttle, unless you’re in a hurry”(급하지 않으면 셔틀)라는 (A)가 두 교통편 중 하나를 조건부로 권한다. (B)는 택시가 서는 곳, (C)는 일찍 출발하자는 말이다. in a hurry는 서둘러야 하는 상태다.",
         "test": 61,
-        "id": "m-p2-61-25"
+        "id": "m-p2-61-25",
+        "choiceOrder": [
+          1,
+          0,
+          2
+        ]
       }
     ],
     "3": [

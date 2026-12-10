@@ -1,4 +1,5 @@
 {
+  "revision": 1,
   "version": 1,
   "test": 111,
   "parts": {
@@ -244,7 +245,7 @@
         "type": "wh",
         "q": "Who is driving the repair van this afternoon?",
         "choices": [
-          "Mr. Nallston is the only one with the keys.",
+          "Only Mr. Nallston has keys.",
           "We had it repaired in March.",
           "The van has a sliding door."
         ],
@@ -252,12 +253,12 @@
         "ko": {
           "q": "오늘 오후에 수리용 밴은 누가 운전하나요?",
           "choices": [
-            "낼스턴 씨만 그 열쇠를 갖고 있어요.",
+            "낼스턴 씨만 열쇠를 갖고 있어요.",
             "3월에 수리했어요.",
             "밴에는 미닫이문이 달렸어요."
           ]
         },
-        "explain": "(A) “Mr. Nallston is the only one with the keys”는 밴 열쇠를 가진 사람이 날스턴 씨뿐이므로 오늘 오후 운전할 사람을 그로 짐작할 수 있다는 뜻이다. (B) 차량을 수리한 시점을 말한다, (C) 밴의 문 종류를 설명한다. repair van은 ‘수리 작업용 밴’이다.",
+        "explain": "(A)는 수리 차량 열쇠를 가진 유일한 사람을 말해 운전자를 짐작하게 한다. (B)는 수리 시점, (C)는 차량 문에 관한 설명이다.",
         "trap": [
           "related-word",
           "repeat-word"
