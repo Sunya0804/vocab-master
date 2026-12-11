@@ -40,7 +40,7 @@ if (exists('questions/toeic-part1.json')) test('part 1: fields, choices, traps, 
     assert.ok(['single', 'group', 'object'].includes(q.photoType), `${q.id} photoType`);
     assert.ok(places.has(q.place), `${q.id} place`);
     assert.ok(filled(q.alt), `${q.id} alt`);
-    assert.match(q.image, /^images\/part1\/[\w.-]+\.webp$/, `${q.id} image path`);
+    assert.match(q.image, /^images\/(?:part1|mock)\/[\w.-]+\.webp$/, `${q.id} image path`);
     assert.ok(exists(q.image), `${q.id} image file ${q.image}`);
     assert.ok(Array.isArray(q.trap) && q.trap.length === 3 && q.trap.every(t => traps.has(t)), `${q.id} trap`);
     choices(q, q.id);

@@ -1,7 +1,10 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v62-isolated-learning';
+const CACHE_VERSION = 'vocab-master-shell-v63-toeic-practice';
 const PACKAGE_CACHE = 'vocab-master-packages';
 const QUESTION_CACHE = 'vocab-master-questions';
+// The expanded banks keep their own cache so a first online visit to the
+// updated shell cannot pick up the smaller v62 bank from the mock cache.
+const PRACTICE_CACHE = 'vocab-master-practice-v63';
 const QUESTION_FILES = [1, 2, 3, 4, 5, 6, 7].map(part => `questions/toeic-part${part}.json`);
 const SCOPE = self.registration.scope;
 const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './app.js', './js/search.js', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
@@ -30,7 +33,7 @@ async function precachePackages() {
 
 async function precacheQuestions() {
   try {
-    const cache = await caches.open(QUESTION_CACHE);
+    const cache = await caches.open(PRACTICE_CACHE);
     await Promise.allSettled(QUESTION_FILES.map(async file => {
       const request = reloadRequest(`./${file}`);
       const response = await fetch(request);
@@ -51,7 +54,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const names = await caches.keys();
-    await Promise.all(names.filter(name => name.startsWith('vocab-master-') && ![CACHE_VERSION, PACKAGE_CACHE, QUESTION_CACHE].includes(name)).map(name => caches.delete(name)));
+    await Promise.all(names.filter(name => name.startsWith('vocab-master-') && ![CACHE_VERSION, PACKAGE_CACHE, QUESTION_CACHE, PRACTICE_CACHE].includes(name)).map(name => caches.delete(name)));
     await self.clients.claim();
   })());
 });
@@ -64,18 +67,28 @@ self.addEventListener('fetch', event => {
   const isPackage = relative.startsWith('packages/');
   // Part 1 photos, mock tests and their photos are cached once opened, like question files, so they open offline.
   const isMock = /^questions\/mock\/mock-[1-9]\d*\.json$/.test(relative);
-  const isQuestion = isMock || QUESTION_FILES.includes(relative) || /^images\/(?:part1|mock)\/[\w.-]+\.webp$/.test(relative);
+  const isPractice = QUESTION_FILES.includes(relative);
+  const isQuestion = isMock || isPractice || /^images\/(?:part1|mock)\/[\w.-]+\.webp$/.test(relative);
   const isShell = APP_SHELL.some(asset => asset.slice(2) === relative);
   if (!isPackage && !isQuestion && !isShell && request.mode !== 'navigate') return;
   event.respondWith((async () => {
     if (isPackage || isQuestion) {
-      const cache = await caches.open(isQuestion ? QUESTION_CACHE : PACKAGE_CACHE);
+      const cache = await caches.open(isPractice ? PRACTICE_CACHE : isQuestion ? QUESTION_CACHE : PACKAGE_CACHE);
       const key = new Request(url.origin + url.pathname);
       const network = (async () => {
         const response = await fetch(new Request(request, {cache:'no-cache'}));
         if (response.ok) await cache.put(key, response.clone()).catch(() => {});
         return response;
       })();
+      if (isPractice) {
+        event.waitUntil(network.catch(() => {}));
+        const cached = await cache.match(key);
+        if (cached) return cached;
+        // If upgrade precaching was interrupted, try the online bank before
+        // falling back to an older offline copy; never copy that into v63.
+        try { const response = await network; if (response.ok) return response; } catch (_) {}
+        return await (await caches.open(QUESTION_CACHE)).match(key) || await network;
+      }
       // Prefer current catalogs and mock questions so revised image paths take effect online.
       if (isMock || relative === 'packages/index.json') {
         try { const response = await network; if (response.ok) return response; } catch (_) {}
