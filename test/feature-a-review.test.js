@@ -17,7 +17,7 @@ function ui(store=memory(), initial=Core.defaultState(), hash='#/home') {
     location:{hash,protocol:'http:'},history:{},navigator:{onLine:true},setTimeout(){return 0;},clearTimeout(){},console,confirm:()=>true,CSS:{escape:v=>v}};
   const files=['js/shared.js','js/study.js','js/listen.js','js/exam.js','js/mock.js','js/settings.js','js/search.js','js/stats.js','js/dictation.js','app.js'];
   const code=files.map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n');
-  vm.runInNewContext(code.replace('  init();',"globalThis.ui={\nsetup(core,st,io,pkgs) {Core=core;state=st;storage=io;preferenceStorage={getItem:k=>io.getItem(k.replace('vocab-master-v1','vocab-master-preferences-v1')),setItem:(k,v)=>io.setItem(k.replace('vocab-master-v1','vocab-master-preferences-v1'),v)};builtins=pkgs;selectedPackage=pkgs[0].id;ready=true;savedState=JSON.parse(JSON.stringify(st));},\nstar(w) {Core.toggleStar(state,'demo',w);return persist();},\nstudy(w) {Core.scheduleReview(state,'demo',w,true,Core.localDay());return persist();},\nlevel(name) {selectedLevels.demo=name;}, renderHome,renderStarred,render,restoreBackup,\nget state(){return state;},get session(){return session;},get toast(){return document.querySelector('#toast').textContent;}\n};"),context);
+  vm.runInNewContext(code.replace('  init();',"globalThis.ui={\nsetup(core,st,io,pkgs) {Core=core;state=st;storage=io;preferenceStorage={getItem:k=>io.getItem(k.replace('vocab-master-v1','vocab-master-preferences-v1')),setItem:(k,v)=>io.setItem(k.replace('vocab-master-v1','vocab-master-preferences-v1'),v)};builtins=pkgs;selectedPackage=pkgs[0].id;ready=true;savedState=JSON.parse(JSON.stringify(st));},\nstar(w) {Core.toggleStar(state,'demo',w);return persist();},\nstudy(w) {Core.scheduleReview(state,'demo',w,true,Core.localDay());return persist();},\nlevel(name) {selectedLevels.demo=name;}, openLearningStore, renderHome,renderStarred,render,restoreBackup,\nget state(){return state;},get session(){return session;},get toast(){return document.querySelector('#toast').textContent;}\n};"),context);
   context.ui.setup(Core,initial,store,[pkg]);
   return {api:context.ui,context,handlers};
 }
@@ -84,4 +84,39 @@ test('review answers count once and missing words do not inflate the home due co
   assert.equal(api.state.review['demo:word0'].due,Core.addDays(today,1));
   assert.equal(api.state.activity[today].reviewed,1);
   assert.match(api.renderHome(),/복습 0개/);
+});
+
+test('learning namespace promotes once and never reimports writes by an old app',()=>{
+  const store=memory();
+  const legacy=Core.defaultState();
+  legacy.daily.goal=35;
+  legacy.known['toeic:bottle']=true;
+  Core.saveState(store,legacy);
+  const before=store.getItem('vocab-master-v1');
+  const {api}=ui(store);
+  const upgraded=api.openLearningStore(store);
+  assert.equal(Core.loadState(upgraded).daily.goal,35);
+  assert.ok(Core.loadState(upgraded).review['toeic:bottle']);
+  assert.equal(store.getItem('vocab-master-v1'),before,'historical data is untouched');
+
+  const upgradedState=Core.loadState(upgraded);
+  upgradedState.daily.goal=40;
+  Core.saveState(upgraded,upgradedState);
+  const snapshot=store.getItem('vocab-master-learning-v2');
+  Core.saveState(store,{...legacy,daily:{goal:20}});
+  assert.equal(Core.loadState(api.openLearningStore(store)).daily.goal,40);
+  assert.equal(store.getItem('vocab-master-learning-v2'),snapshot);
+});
+
+test('failed learning promotion keeps legacy bytes and can be retried',()=>{
+  const store=memory();
+  const legacy={...Core.defaultState(),daily:{goal:35}};
+  Core.saveState(store,legacy);
+  const raw=store.getItem('vocab-master-v1');
+  const blocked={...store,setItem(){throw new Error('quota');}};
+  const {api}=ui(store);
+  assert.throws(()=>api.openLearningStore(blocked),/Learning migration unavailable/);
+  assert.equal(store.getItem('vocab-master-v1'),raw);
+  assert.equal(store.getItem('vocab-master-learning-v2'),null);
+  assert.equal(Core.loadState(api.openLearningStore(store)).daily.goal,35);
 });

@@ -6,6 +6,12 @@
   const path = value => encodeURIComponent(value);
   const supportsSpeech = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   let Core, state, storage, preferenceStorage, builtins = [], selectedPackage = '', session = null;
+  const LEGACY_LEARNING_KEY = 'vocab-master-v1';
+  const LEARNING_KEY = 'vocab-master-learning-v2';
+  const PREFERENCE_KEY = 'vocab-master-preferences-v1';
+  let learningStorage;
+  const studyStore = () => learningStorage || storage;
+  const studyKeys = () => [learningStorage ? LEARNING_KEY : LEGACY_LEARNING_KEY, PREFERENCE_KEY];
   let savedState = null;
   let selectedLevels = Object.create(null);
   // Last wordbook per language name, so the language switch returns to it.
@@ -25,13 +31,13 @@
   function persist({saveSelection = false, replaceState = false} = {}) {
     let previous;
     try {
-      previous = ['vocab-master-v1', 'vocab-master-preferences-v1'].map(key => [key, storage.getItem(key)]);
+      previous = studyKeys().map(key => [key, storage.getItem(key)]);
       if (!replaceState && savedState) {
         const settings = state.settings;
-        state = Core.mergeState(savedState, state, Core.loadState(storage));
+        state = Core.mergeState(savedState, state, Core.loadState(studyStore()));
         state.settings = settings;
       }
-      if (Core.saveState(storage, state) === false) throw new Error('Storage unavailable');
+      if (Core.saveState(studyStore(), state) === false) throw new Error('Storage unavailable');
       // Core normalizes the four SPEC state fields. Use the same Core storage
       // wrapper with a separate namespace for this UI-only preference.
       const preferences = Core.loadState(preferenceStorage);
@@ -63,10 +69,31 @@
     }
   }
 
+  function openLearningStore(io) {
+    // v60 and older running tabs only know the legacy key and may rewrite it
+    // with a reduced schema. After cutover, no earlier app can touch v2.
+    const adapter = {
+      getItem: key => io.getItem(key.replace(LEGACY_LEARNING_KEY, LEARNING_KEY)),
+      setItem: (key, value) => io.setItem(key.replace(LEGACY_LEARNING_KEY, LEARNING_KEY), value)
+    };
+    if (io.getItem(LEARNING_KEY) === null) {
+      const legacy = io.getItem(LEGACY_LEARNING_KEY);
+      const loaded = Core.loadState({
+        getItem: key => key === LEGACY_LEARNING_KEY ? legacy : adapter.getItem(key),
+        setItem: adapter.setItem
+      });
+      Core.seedReviews(loaded, Core.localDay());
+      // Never allow a failed migration to look like an empty or saved profile.
+      // Leave the source unchanged, including malformed bytes for recovery.
+      if (io.getItem(LEARNING_KEY) === null && !Core.saveState(adapter, loaded)) throw new Error('Learning migration unavailable');
+    }
+    return adapter;
+  }
+
   function loadSavedState({restoreSelection = false} = {}) {
-    const loaded = Core.loadState(storage);
-    // First run after review scheduling: spread the existing "known" words over the coming days.
-    if (Core.seedReviews(loaded, Core.localDay())) Core.saveState(storage, loaded);
+    const loaded = Core.loadState(studyStore());
+    // Backups or prior versions may only have the learner's known flags.
+    if (Core.seedReviews(loaded, Core.localDay())) Core.saveState(studyStore(), loaded);
     const preferences = Core.loadState(preferenceStorage);
     loaded.settings = {autoSpeak:!!preferences.known['preferences:autoSpeak']};
     // Restore shared defaults only on startup; live UI choices belong to this tab.

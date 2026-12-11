@@ -140,7 +140,7 @@
       const checkpoint = run.checkpoint;
       let previousState, previousSavedState;
       if (checkpoint) {
-        const disk = Core.loadState(storage);
+        const disk = Core.loadState(studyStore());
         const livePkg = builtins.find(pkg => pkg.id === checkpoint.pkg) || disk.custom.find(pkg => pkg.id === checkpoint.pkg);
         const liveUnit = livePkg && Core.studyUnit(livePkg, checkpoint.unit);
         const onDisk = liveUnit && Core.cardDraftFor(disk, checkpoint.pkg, checkpoint.unit, liveUnit.words);
@@ -207,7 +207,7 @@
     const route = location.hash;
     withCardSaveLock(() => {
       if (route !== location.hash) return;
-      const disk = Core.loadState(storage), latest = Core.cardDraftFor(disk, pkgId, day, unit.words);
+      const disk = Core.loadState(studyStore()), latest = Core.cardDraftFor(disk, pkgId, day, unit.words);
       if (!sameCardDraft(latest, before)) {
         state = loadSavedState(); render(); toast('이어 풀기 위치가 바뀌었어요. 다시 선택해 주세요.'); return;
       }
@@ -496,7 +496,12 @@
       examState = loadExamState();
       if (event.key === EXAM_KEY) { if (location.hash.startsWith('#/exam')) render(); return; }
     }
-    if (!ready || event.storageArea !== storage || ![null, 'vocab-master-v1', 'vocab-master-preferences-v1'].includes(event.key)) return;
+    if (!ready || event.storageArea !== storage) return;
+    if (event.key === LEGACY_LEARNING_KEY) {
+      toast('이전 버전 탭의 학습은 새 기록에 합쳐지지 않아요. 열려 있는 단어장 탭을 새로고침해 주세요.');
+      return;
+    }
+    if (![null, LEARNING_KEY, PREFERENCE_KEY].includes(event.key)) return;
     clearTimeout(storageRefreshTimer);
     storageRefreshTimer = setTimeout(() => {
       const activeId = document.activeElement?.id;
@@ -527,16 +532,19 @@
     }
     try {
       storage = window.localStorage;
+      learningStorage = typeof navigator.locks?.request === 'function'
+        ? await navigator.locks.request('vocab-master-card-ratings', () => openLearningStore(storage))
+        : openLearningStore(storage);
       preferenceStorage = {
-        getItem: key => storage.getItem(key.replace('vocab-master-v1', 'vocab-master-preferences-v1')),
-        setItem: (key, value) => storage.setItem(key.replace('vocab-master-v1', 'vocab-master-preferences-v1'), value)
+        getItem: key => storage.getItem(key.replace(LEGACY_LEARNING_KEY, PREFERENCE_KEY)),
+        setItem: (key, value) => storage.setItem(key.replace(LEGACY_LEARNING_KEY, PREFERENCE_KEY), value)
       };
       state = loadSavedState({restoreSelection:true});
       listenSettings = loadListenSettings();
       examState = loadExamState();
       mockState = loadMockState();
     } catch (_) {
-      main.innerHTML = empty('저장 공간에 접근할 수 없어요', '브라우저에서 이 사이트의 저장 공간을 허용한 뒤 새로고침해 주세요.');
+      main.innerHTML = empty('저장 공간에 접근할 수 없어요', '이 사이트의 저장 권한과 남은 공간을 확인한 뒤 새로고침해 주세요.');
       main.setAttribute('aria-busy', 'false');
       return;
     }

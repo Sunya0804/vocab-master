@@ -92,11 +92,11 @@
       if (!Core.validMockState(restoredMock)) throw new BackupError('모의고사 기록의 형식이 올바르지 않아요.');
       if (!confirm('백업으로 복원할까요? 현재 학습 기록과 가져온 단어장이 백업 내용으로 교체됩니다.')) return;
       // Feed the validated payload through Core's storage boundary as well.
-      const restored = Core.loadState({getItem:key => key === 'vocab-master-v1' ? JSON.stringify(value) : null, setItem:() => {}});
+      const restored = Core.loadState({getItem:key => key === LEGACY_LEARNING_KEY ? JSON.stringify(value) : null, setItem:() => {}});
       // Backups from before review scheduling carry only "known" words.
       Core.seedReviews(restored, Core.localDay());
       const previous = state, previousExam = examState, previousMock = mockState;
-      const before = ['vocab-master-v1', 'vocab-master-preferences-v1', EXAM_KEY, MOCK_KEY].map(key => [key, storage.getItem(key)]);
+      const before = [...studyKeys(), EXAM_KEY, MOCK_KEY].map(key => [key, storage.getItem(key)]);
       state = restored;
       state.settings = value.settings || {autoSpeak:false};
       try {
