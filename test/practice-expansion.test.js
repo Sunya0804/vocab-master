@@ -26,14 +26,14 @@ test('all seven practice banks have twice their baseline content with unchanged 
   let all=0;
   for (let p=1;p<=7;p++) {
     const a=bank(p),n=baseline[p-1],m=baselinePositions[p-1];
-    assert.equal(a.length,n*4,`Part ${p} entries`);
+    assert.equal(a.length,n*8,`Part ${p} entries`);
     assert.equal(slots(a.slice(n,n*2)),m,`Part ${p} new graded positions`);
     const hash=createHash('sha256').update(JSON.stringify(a.slice(0,n))).digest('hex');
     assert.equal(hash,originalSignatures[p-1],`Part ${p} original data`);
     a.forEach((q,i)=>assert.equal(q.id,`p${p}-${String(i+1).padStart(3,'0')}`));
     all+=slots(a);
   }
-  assert.equal(all,7980);
+  assert.equal(all,15960);
 });
 test('new Part 2 spreads keys evenly, retains type mix and uses unique prompts',()=>{
   const a=bank(2),n=baseline[1],more=a.slice(n,n*2);
@@ -76,7 +76,7 @@ test('every additional graded position has a valid unique persistent ID and is i
     assert.equal(stats(before).firstAccuracy,old.firstAccuracy);
   }
   assert.ok(Core.validExamState(totalHistory));
-  assert.equal(Object.keys(records).length,7980);
+  assert.equal(Object.keys(records).length,15960);
 });
 const words=s=>s.join(' ').trim().split(/\s+/).filter(Boolean).length;
 test('added reading passages retain established TOEIC practice lengths and document structure',()=>{
