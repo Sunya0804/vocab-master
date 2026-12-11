@@ -1,10 +1,10 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v63-toeic-practice';
+const CACHE_VERSION = 'vocab-master-shell-v64-toeic-drawings';
 const PACKAGE_CACHE = 'vocab-master-packages';
 const QUESTION_CACHE = 'vocab-master-questions';
 // The expanded banks keep their own cache so a first online visit to the
-// updated shell cannot pick up the smaller v62 bank from the mock cache.
-const PRACTICE_CACHE = 'vocab-master-practice-v63';
+// updated shell cannot pick up an older practice bank from the mock cache.
+const PRACTICE_CACHE = 'vocab-master-practice-v64';
 const QUESTION_FILES = [1, 2, 3, 4, 5, 6, 7].map(part => `questions/toeic-part${part}.json`);
 const SCOPE = self.registration.scope;
 const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './app.js', './js/search.js', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
@@ -68,7 +68,7 @@ self.addEventListener('fetch', event => {
   // Part 1 photos, mock tests and their photos are cached once opened, like question files, so they open offline.
   const isMock = /^questions\/mock\/mock-[1-9]\d*\.json$/.test(relative);
   const isPractice = QUESTION_FILES.includes(relative);
-  const isQuestion = isMock || isPractice || /^images\/(?:part1|mock)\/[\w.-]+\.webp$/.test(relative);
+  const isQuestion = isMock || isPractice || /^images\/(?:part1|part1-drawn|mock)\/[\w.-]+\.webp$/.test(relative);
   const isShell = APP_SHELL.some(asset => asset.slice(2) === relative);
   if (!isPackage && !isQuestion && !isShell && request.mode !== 'navigate') return;
   event.respondWith((async () => {
@@ -85,7 +85,7 @@ self.addEventListener('fetch', event => {
         const cached = await cache.match(key);
         if (cached) return cached;
         // If upgrade precaching was interrupted, try the online bank before
-        // falling back to an older offline copy; never copy that into v63.
+        // falling back to an older offline copy; never copy that into v64.
         try { const response = await network; if (response.ok) return response; } catch (_) {}
         return await (await caches.open(QUESTION_CACHE)).match(key) || await network;
       }

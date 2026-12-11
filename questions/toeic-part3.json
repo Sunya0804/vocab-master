@@ -9825,7 +9825,7 @@
             "The narrow windows need two layers.",
             "The supplier rejected the designer's sample.",
             "The entrance drawing was lost.",
-            "One window is wider than the available stock allows."
+            "There is not enough fabric for all three windows."
           ],
           "answer": 3,
           "ko": {
@@ -9834,7 +9834,7 @@
               "좁은 창에 두 겹이 필요하다.",
               "공급업체가 견본을 거절했다.",
               "입구 도면이 없어졌다.",
-              "넓은 창 하나에 쓸 재고가 부족하다."
+              "창 세 개에 쓸 원단이 충분하지 않다."
             ]
           },
           "explain": "재고는 좁은 창 두 개 분량뿐이고 입구 위 넓은 창에는 한 롤 더 필요하다."
@@ -10142,22 +10142,22 @@
           "type": "intention",
           "q": "What does the first man mean by \"Enthusiasm isn't permission\"?",
           "choices": [
-            "The baker disliked the recording.",
-            "Listeners should pay a fee.",
-            "A positive comment cannot replace authorization.",
-            "The project must be canceled."
+            "The baker must approve the interview transcript.",
+            "The grandchildren must agree to appear online.",
+            "The baker hasn't authorized online access to her interview.",
+            "The reading room needs a new release as well."
           ],
           "answer": 2,
           "ko": {
             "q": "첫 번째 남자가 “반가워한다는 게 동의한 건 아니죠”라고 말한 의도는 무엇인가?",
             "choices": [
-              "제빵사가 녹음을 싫어했다.",
-              "청취자가 요금을 내야 한다.",
-              "긍정적인 말이 정식 동의를 대신하지 못한다.",
-              "프로젝트를 취소해야 한다."
+              "제빵사가 인터뷰 녹취록을 승인해야 한다.",
+              "손주들이 온라인에 등장하는 데 동의해야 한다.",
+              "제빵사는 자기 인터뷰의 온라인 공개를 아직 허락하지 않았다.",
+              "열람실에서도 새로운 동의서가 필요하다."
             ]
           },
-          "explain": "손주들이 좋아하겠다는 말을 했어도 온라인 공개에 서면 동의한 것은 아니라는 뜻이다."
+          "explain": "제빵사가 이미 동의한 범위는 열람실에서의 이용이다. 손주들이 좋아할 것이라는 말은 온라인 공개에 필요한 별도 동의가 아니다."
         },
         {
           "type": "suggest",
@@ -11828,7 +11828,7 @@
         },
         {
           "s": "M",
-          "t": "The catalog has three models with larger labels. Does the office want a wall unit or one that can stand on a desk?"
+          "t": "The catalog has four models with larger labels. Does the office want a wall unit or one that can stand on a desk?"
         },
         {
           "s": "W",
@@ -11836,7 +11836,7 @@
         },
         {
           "s": "M",
-          "t": "Only one line in this table meets both conditions. It costs a little more than the desk model."
+          "t": "Only one line in this table meets both conditions. It costs a little more than the desk model with forty hooks."
         },
         {
           "s": "W",
@@ -11849,9 +11849,9 @@
       ],
       "scriptKo": [
         "지점 한 곳의 열쇠 보관함을 교체해야 해요. 기존 것은 수납량은 충분한데 고리 번호가 너무 작아요.",
-        "큰 라벨이 달린 것이 세 종류 있어요. 벽걸이형이 필요한가요, 탁상형이 필요한가요?",
+        "큰 라벨이 달린 모델은 카탈로그에 네 종류 있어요. 벽걸이형이 필요한가요, 탁상형이 필요한가요?",
         "벽걸이형이요. 안내 데스크는 이미 비좁고 열쇠 마흔 개는 들어가야 해요.",
-        "표에서 두 조건을 충족하는 건 하나뿐이네요. 탁상형보다 조금 비싸요.",
+        "표에서 두 조건을 충족하는 건 하나뿐이네요. 고리가 마흔 개인 탁상형보다 조금 비싸요.",
         "괜찮아요. 주문하기 전에 고정 나사가 포함됐는지 물어봐 주세요. 지난번엔 따로 샀거든요.",
         "오늘 오전에 사무실 배송 주소와 함께 문의할게요."
       ],
@@ -12248,22 +12248,22 @@
           "type": "intention",
           "q": "Why does the woman say, \"That shelf could earn its keep\"?",
           "choices": [
-            "She suggests charging for bags.",
-            "She doubts the shelf will fit.",
-            "She wants to sell the shelf.",
-            "She sees a useful role for an idle space."
+            "Customers could collect their tickets from the shelf.",
+            "The machine could take cash at the shelf.",
+            "A second machine could stand on the shelf.",
+            "Customers could put their tickets away there after buying them."
           ],
           "answer": 3,
           "ko": {
             "q": "여자는 왜 “그 선반이 제 몫을 하겠네요”라고 말하는가?",
             "choices": [
-              "가방에 요금을 매기자고 한다.",
-              "선반이 맞지 않을까 걱정한다.",
-              "선반을 팔고 싶다.",
-              "놀고 있던 공간의 용도를 찾았다고 본다."
+              "손님들이 그 선반에서 발권한 표를 수령할 수 있다.",
+              "그 선반에서 발권기가 현금을 받을 수 있다.",
+              "두 번째 발권기를 선반 위에 둘 수 있다.",
+              "손님들이 표를 산 뒤 선반으로 이동해 지갑에 넣을 수 있다."
             ]
           },
-          "explain": "비어 있던 선반을 표와 가방을 정리하는 곳으로 쓰면 혼잡을 줄일 수 있다는 뜻이다."
+          "explain": "지연은 발권 중이 아니라 구매한 표를 지갑에 넣는 동안 생긴다. 선반은 발권기나 표 수령대를 옮길 곳이 아니라 구매 후 비켜서서 정리할 곳이다."
         }
       ]
     },
@@ -12594,7 +12594,7 @@
           "q": "When will the smaller cases be moved?",
           "choices": [
             "After the lift is repaired",
-            "After the morning tour",
+            "After the morning tour group leaves",
             "Before the globe is unloaded",
             "While the steps are closed"
           ],
@@ -12603,7 +12603,7 @@
             "q": "작은 상자들은 언제 옮길 것인가?",
             "choices": [
               "승강기를 수리한 뒤",
-              "오전 관람단이 나간 뒤",
+              "오전 관람 단체가 떠난 후",
               "지구본을 내리기 전",
               "계단을 폐쇄한 사이"
             ]
@@ -14242,22 +14242,22 @@
           "type": "intention",
           "q": "Why does the woman say, \"A thank-you usually means goodbye\"?",
           "choices": [
-            "A reminder sounded impolite.",
-            "She did not enjoy the video.",
-            "The wording suggests nothing more is required.",
-            "She wants to stop discussing the course."
+            "Staff thought the video was asking for feedback.",
+            "Personnel had already received a notification.",
+            "Staff closed the page before submitting their results.",
+            "The final video was meant to be optional."
           ],
           "answer": 2,
           "ko": {
             "q": "여자는 왜 “감사 인사는 보통 끝이라는 뜻이잖아요”라고 말하는가?",
             "choices": [
-              "독촉 메일이 무례했다.",
-              "영상을 마음에 들어 하지 않았다.",
-              "문구가 더 할 일이 없다는 인상을 준다.",
-              "교육 논의를 끝내고 싶다."
+              "직원들은 동영상에 대한 의견을 요청한다고 생각했다.",
+              "인사팀에는 이미 수료 알림이 전달되었다.",
+              "직원들은 결과를 제출하기 전에 페이지를 닫았다.",
+              "마지막 동영상은 선택 사항으로 기획되었다."
             ]
           },
-          "explain": "감사 문구가 종료 안내처럼 보여 아래에 추가 버튼이 있으리라고 예상하지 못했다는 뜻이다."
+          "explain": "감사 문구를 본 직원이 종료 화면으로 오해해 창을 닫았다. 영상을 끝까지 보는 것만으로는 아래 버튼이 결과를 인사팀에 보내지 않는다."
         },
         {
           "type": "detail",
@@ -14802,22 +14802,22 @@
           "type": "intention",
           "q": "What does the woman mean by \"the rent tells only half the story\"?",
           "choices": [
-            "Half the rent has already been paid.",
-            "Costs also affect which offer is better.",
-            "The bookshop needs half the space.",
-            "The station will split the shop."
+            "New shelves would reduce income from the bookshop.",
+            "Plumbing costs could offset the florist's higher rent.",
+            "The station would collect rent from both businesses.",
+            "The bookshop offered more because it could open sooner."
           ],
           "answer": 1,
           "ko": {
             "q": "여자가 “임대료만으로는 다 알 수 없다”고 한 뜻은 무엇인가?",
             "choices": [
-              "임대료 절반이 이미 납부됐다.",
-              "비용도 어느 제안이 나은지에 영향을 준다.",
-              "서점에는 공간의 절반만 필요하다.",
-              "역에서 점포를 나눌 예정이다."
+              "새 책장을 설치하면 서점에서 얻을 수익이 줄어든다.",
+              "수도 공사비가 꽃집의 더 높은 임대료 수입을 상쇄할 수 있다.",
+              "역은 두 업체 모두에게서 임대료를 받게 된다.",
+              "서점은 더 빨리 입점할 수 있어 임대료도 더 높게 제시했다."
             ]
           },
-          "explain": "높은 월세를 받아도 수도 공사비가 생기므로 실제 수익을 비교해야 한다는 의미이다."
+          "explain": "꽃집은 더 높은 월세를 제안했지만 집주인이 외부 수도를 설치해야 한다. 기존 선반을 그대로 쓸 수 있는 쪽은 서점이다."
         },
         {
           "type": "detail",
@@ -15201,7 +15201,7 @@
         },
         {
           "s": "M",
-          "t": "There's our opening. If we reduce the logo a little, there's room to print the name in two larger words."
+          "t": "There's our opening. If we reduce the logo a little, we can print the name in larger letters."
         },
         {
           "s": "W",
@@ -15220,7 +15220,7 @@
         "봉사 박람회 명찰 견본 봤어요? 손에 들면 이름이 잘 보이지만 카운터 건너편에선 로고만 보여요.",
         "후원사가 비용을 냈으니 로고를 완전히 없앨 수는 없어요. 이름 아래로 옮겨 볼까요?",
         "계약상 로고는 위에 있어야 해요. 그렇다고 이름보다 커야 한다는 조항은 없어요.",
-        "그게 방법이네요. 로고를 조금 줄이면 이름 두 단어를 더 크게 넣을 수 있어요.",
+        "그게 방법이네요. 로고를 조금 줄이면 이름을 더 큰 글자로 인쇄할 수 있어요.",
         "그렇게 하나 만들어 제 재킷에 달게요. 방문객 위치에 서서 읽어 보세요.",
         "이번엔 전체 인쇄를 승인하기 전에 그렇게 해 봐요.",
         "좋아요. 화면으로 보는 것만으로는 부족했네요."
@@ -15273,7 +15273,7 @@
           "type": "suggest",
           "q": "How will the revised badge be tested?",
           "choices": [
-            "By reading it on a person from visitor distance",
+            "By reading the worn badge from across the counter",
             "By mailing it to every visitor",
             "By printing a full batch first",
             "By enlarging it on a screen"
@@ -15282,7 +15282,7 @@
           "ko": {
             "q": "수정 명찰은 어떻게 시험할 것인가?",
             "choices": [
-              "착용한 상태에서 방문객 거리로 떨어져 읽는다",
+              "다른 사람이 명찰을 단 상태에서 카운터 건너편에서 읽는다",
               "모든 방문객에게 우편 발송한다",
               "먼저 전체 물량을 인쇄한다",
               "화면에서 확대한다"
@@ -16397,22 +16397,22 @@
           "type": "intention",
           "q": "Why does the woman say, \"A border may be all it takes\"?",
           "choices": [
-            "A white border is already finished.",
-            "The entire sign should be replaced.",
-            "A small background change may solve the problem.",
-            "The painter should finish sooner."
+            "A pale border should go directly over each letter.",
+            "White lettering should replace the entire sign.",
+            "A pale strip around the sign could improve contrast.",
+            "The shopfront should match the color of the lettering."
           ],
           "answer": 2,
           "ko": {
             "q": "여자는 왜 “테두리만 있어도 되겠네요”라고 말하는가?",
             "choices": [
-              "흰 테두리가 이미 완성됐다.",
-              "간판 전체를 교체해야 한다.",
-              "배경만 조금 바꿔도 해결될 수 있다.",
-              "도장공이 더 빨리 마쳐야 한다."
+              "글자 하나하나 바로 위에 밝은색 테두리를 칠해야 한다.",
+              "간판 전체를 흰색 글자가 있는 새것으로 바꿔야 한다.",
+              "간판 둘레의 밝은 띠로 대비를 높일 수 있다.",
+              "가게 전면을 글자와 같은 색으로 맞춰야 한다."
             ]
           },
-          "explain": "흰 종이띠로 대비가 생겨 잘 보였으므로 글자를 다시 만들기보다 주변에 밝은 띠만 칠해 보자는 뜻이다."
+          "explain": "글자 위가 아니라 간판 뒤에 흰 종이를 대자 거리에서 잘 보였다. 간판이나 글자를 다시 만들지 말고 주변을 밝게 칠해 보려는 것이다."
         },
         {
           "type": "detail",
@@ -17421,22 +17421,22 @@
           "type": "intention",
           "q": "What does the woman mean by \"The display space isn't the journey\"?",
           "choices": [
-            "The reading room will change buildings.",
-            "The route into the room also matters.",
-            "The measurements should be in another unit.",
-            "The bookcase will be displayed outdoors."
+            "Moving the display nearer the entrance would attract readers.",
+            "An assembled bookcase might not fit around the corner.",
+            "The destination needs a second exit for large deliveries.",
+            "The reading room is too small for the finished bookcase."
           ],
           "answer": 1,
           "ko": {
             "q": "여자가 “놓을 자리만이 전부가 아니다”라고 한 의미는 무엇인가?",
             "choices": [
-              "열람실이 다른 건물로 옮긴다.",
-              "방 안까지 옮기는 경로도 중요하다.",
-              "다른 단위로 치수를 재야 한다.",
-              "책장을 실외에 전시할 것이다."
+              "전시물을 입구 가까이 옮기면 독자의 눈길을 끌 수 있다.",
+              "조립된 책장은 복도의 모퉁이를 통과하지 못할 수 있다.",
+              "큰 물건을 배송하려면 목적지 방에 두 번째 출구가 필요하다.",
+              "열람실은 완성된 책장을 놓기에는 너무 좁다."
             ]
           },
-          "explain": "최종 공간에는 들어가도 중간의 급한 모퉁이를 돌아 반입하지 못할 수 있다는 뜻이다."
+          "explain": "놓을 공간 자체의 폭은 충분하다. 여자가 걱정하는 것은 완성된 긴 책장이 입구와 열람실 사이의 급한 모퉁이를 돌아갈 수 있는지다."
         },
         {
           "type": "graphic",
@@ -18567,22 +18567,22 @@
           "type": "intention",
           "q": "What does the man mean by \"The old track can wait on the shelf\"?",
           "choices": [
-            "Replace the gallery speakers.",
-            "Move the bowl to a shelf.",
-            "Keep the audio for possible use later.",
-            "Play the guide more slowly."
+            "Use the original recording while the bowl is away.",
+            "Record a new description of the original signature.",
+            "Save the recording until the original exhibit returns.",
+            "Attach the old recording to the loan item's record."
           ],
           "answer": 2,
           "ko": {
             "q": "남자가 “옛 안내는 일단 보관해 두면 된다”고 한 의미는 무엇인가?",
             "choices": [
-              "전시실 스피커를 교체한다.",
-              "그릇을 선반으로 옮긴다.",
-              "나중에 다시 쓸 수 있도록 저장한다.",
-              "안내를 더 느리게 재생한다."
+              "원래 그릇이 없는 동안에도 기존 녹음을 사용한다.",
+              "소장품의 서명에 대한 새 안내를 녹음한다.",
+              "원래 전시물이 돌아올 때까지 기존 녹음을 보관한다.",
+              "기존 녹음을 대여품의 기록에 연결한다."
             ]
           },
-          "explain": "원래 그릇이 돌아오면 다시 사용할 수 있으므로 삭제하지 말고 소장 번호 아래에 보관하라는 뜻이다."
+          "explain": "기존 녹음은 대여품에는 맞지 않지만 수선 중인 소장품에는 여전히 맞는다. 대여품이 아닌 원래 그릇의 소장 번호로 보관하도록 했다."
         },
         {
           "type": "detail",

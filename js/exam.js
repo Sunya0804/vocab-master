@@ -179,7 +179,7 @@
       ? [...Core.selectExamQuestions(pool.filter(set => set.setType === 'single'), 10, examDifficulty), ...Core.selectExamQuestions(pool.filter(set => set.setType !== 'single'), 5, examDifficulty)]
       : Core.selectExamQuestions(pool, mode === 'wrong' ? pool.length : EXAM_PARTS[part].size, examDifficulty);
     if (EXAM_ORDER[part]) questions = questions.sort((a, b) => EXAM_ORDER[part](a) - EXAM_ORDER[part](b));
-    examSession = {type:examTypeFilter[part] || '', route:`#/exam/${part}/${mode}`, part, mode, questions, index:0, selected:null, answered:false, finished:false, results:[], picks:examPicks(questions[0]), active:0, audioPlaying:false, audioStatus:examAudioIdle(part), heard:false, audioFallback:false};
+    examSession = {type:examTypeFilter[part] || '', route:`#/exam/${part}/${mode}`, part, mode, questions, index:0, selected:null, answered:false, finished:false, results:[], skipped:0, picks:examPicks(questions[0]), active:0, audioPlaying:false, audioStatus:examAudioIdle(part), heard:false, audioFallback:false};
     if (questions[0]?.questions) examSession.active = examTargets(questions[0])[0] ?? 0;
   }
 
@@ -283,10 +283,12 @@
 
   function renderExamResult() {
     const s = examSession, right = s.results.filter(r => r.correct).length;
-    const items = (EXAM_PARTS[s.part].sets ? Core.examSetStats(s.questions, {}).items : s.questions).filter(q => examMatchesType(s.part, q, s.type));
+    const attempted = s.skipped ? new Set(s.results.map(r => r.id)) : null;
+    const items = (EXAM_PARTS[s.part].sets ? Core.examSetStats(s.questions, {}).items : s.questions)
+      .filter(q => examMatchesType(s.part, q, s.type) && (!attempted || attempted.has(q.id)));
     const types = [...new Set(items.map(examQuestionType))];
     return `${back('#/exam', '문제 홈')}${intro('', `Part ${s.part} 결과`, s.mode === 'wrong' ? '틀린 문제 다시 풀기' : '실전 세트')}
-      <section class="result-hero"><div class="result-score">${Math.round(right / items.length * 100)}<small>%</small></div><p>${items.length}문항 중 ${right}문항 정답</p></section>
+      <section class="result-hero"><div class="result-score">${items.length ? Math.round(right / items.length * 100) + '<small>%</small>' : '–'}</div><p>${items.length ? `${items.length}문항 중 ${right}문항 정답` : '채점한 문항이 없어요'}</p>${s.skipped ? `<p>그림을 불러오지 못해 ${s.skipped}문항을 채점 없이 건너뛰었어요.</p>` : ''}</section>
       <section class="exam-card"><h2>유형별 정답</h2><dl class="exam-type-results">${types.map(type => `<div><dt>${escape(EXAM_TYPES[type])}</dt><dd>${s.results.filter(r => r.type === type && r.correct).length} / ${items.filter(q => examQuestionType(q) === type).length}</dd></div>`).join('')}</dl></section>
       <div class="stack exam-result-actions"><button class="secondary full" data-action="exam-start" data-part="${s.part}" data-mode="wrong" ${!examPool(s.part, true).length ? 'disabled' : ''}>틀린 ${EXAM_PARTS[s.part].sets ? '세트' : '문제'} 다시 풀기</button><a class="button-link full" href="#/exam">문제 홈으로</a></div>`;
   }
@@ -303,14 +305,14 @@
     const q = s.questions[s.index], fallback = !supportsSpeech || s.audioFallback;
     const correct = s.selected === q.answer, traps = part === 1 ? EXAM_P1_TRAPS : EXAM_TRAPS;
     const listening = part === 1
-      ? `<div class="exam-listening-heading">${icon('headphones')}<h1>사진 묘사</h1></div><p class="exam-instruction">네 문장을 듣고 사진을 가장 잘 묘사한 것을 고르세요</p><img class="exam-photo" src="${escape(q.image)}" alt="${escape(q.alt)}" width="1024" height="768">`
+      ? `<div class="exam-listening-heading">${icon('headphones')}<h1>그림 묘사</h1></div><p class="exam-instruction">네 문장을 듣고 그림을 가장 잘 묘사한 것을 고르세요</p><img class="exam-photo" data-practice-photo="${escape(q.id)}" src="${escape(q.image)}" alt="${escape(q.alt)}" width="1024" height="768"><div class="practice-photo-notice exam-note" data-practice-photo-panel ${s.answered ? 'hidden' : ''}><p role="status" data-practice-photo-status>그림을 불러오는 중이에요.</p><div class="button-row" data-practice-photo-actions hidden><button class="secondary" data-action="exam-photo-retry">그림 다시 불러오기</button><button class="secondary" data-action="exam-photo-skip">채점 없이 건너뛰기</button></div></div>`
       : `<div class="exam-listening-heading">${icon('headphones')}<h1>질문과 응답 듣기</h1></div><p class="exam-instruction">질문과 세 응답을 듣고 알맞은 답을 고르세요</p>`;
     return `${back('#/exam', '문제 홈')}<div class="session-top"><span class="pill">Part ${part} · ${s.type ? escape(EXAM_TYPES[s.type]) + ' 연습' : mode === 'wrong' ? '틀린 문제' : '실전 세트'}</span><p>${s.index + 1} / ${s.questions.length}</p></div>${meter(s.index, s.questions.length, '문제 풀이 진행')}${s.type ? `<p class="exam-note">${escape(EXAM_TYPES[s.type])} 유형만 답하고 채점해요.</p>` : ''}
       <section class="exam-question" data-question-id="${escape(q.id)}">${part === 5 ? `<p class="exam-instruction">빈칸에 들어갈 말을 고르세요</p><h1 class="exam-stem" lang="en">${q.q.split('-------').map(escape).join('<span class="exam-blank"><span aria-hidden="true">-------</span><span class="sr-only">빈칸</span></span>')}</h1>`
         : `${listening}<div class="button-row exam-audio-controls"><button id="exam-replay" class="secondary" data-action="exam-audio" aria-label="Part ${part} ${part === 1 ? '보기' : '질문과 응답'} ${s.heard ? '다시 듣기' : '듣기'}" ${!supportsSpeech ? 'disabled' : ''}>${icon('volume-2')} ${s.heard ? '다시 듣기' : part === 1 ? '보기 듣기' : '문제 듣기'}</button>${s.audioPlaying ? '<button data-action="exam-audio-stop" aria-label="문제 음성 정지">정지</button>' : ''}</div><p class="exam-note exam-audio-status">${fallback ? `음성을 재생할 수 없어 ${part === 1 ? '보기 문장을' : '스크립트를'} 표시해요` : escape(s.audioStatus)}</p>${fallback && !s.answered ? renderExamScript(q, false) : ''}`}
       <div class="choices ${part <= 2 ? `exam-letter-choices${part === 1 ? ' is-four' : ''}` : ''}">${q.choices.map((text, index) => {
         const letter = String.fromCharCode(65 + index), isRight = s.answered && index === q.answer, isWrong = s.answered && index === s.selected && !correct;
-        return `<button id="exam-choice-${index}" class="choice exam-choice ${isRight ? 'correct' : ''} ${isWrong ? 'incorrect' : ''}" data-action="exam-answer" data-index="${index}" aria-label="${letter} ${part === 5 ? escape(text) : part === 1 ? '보기' : '응답'} 선택${isRight ? ', 정답' : isWrong ? ', 오답' : ''}" aria-disabled="${s.answered}"><span class="choice-number">${letter}</span>${part === 5 ? `<span class="choice-text" lang="en">${escape(text)}</span>` : ''}<span class="choice-result">${isRight ? `${icon('check')} 정답` : isWrong ? `${icon('x')} 오답` : ''}</span></button>`;
+        return `<button id="exam-choice-${index}" class="choice exam-choice ${isRight ? 'correct' : ''} ${isWrong ? 'incorrect' : ''}" data-action="exam-answer" data-index="${index}" aria-label="${letter} ${part === 5 ? escape(text) : part === 1 ? '보기' : '응답'} 선택${isRight ? ', 정답' : isWrong ? ', 오답' : ''}" aria-disabled="${s.answered || part === 1}" ${part === 1 && !s.answered ? 'disabled' : ''}><span class="choice-number">${letter}</span>${part === 5 ? `<span class="choice-text" lang="en">${escape(text)}</span>` : ''}<span class="choice-result">${isRight ? `${icon('check')} 정답` : isWrong ? `${icon('x')} 오답` : ''}</span></button>`;
       }).join('')}</div></section>
       ${s.answered ? `<section id="exam-feedback" class="exam-feedback ${correct ? 'is-correct' : 'is-incorrect'}" tabindex="-1"><h2>${icon(correct ? 'check' : 'x')} ${correct ? '정답입니다' : '오답입니다'} <span>정답 (${String.fromCharCode(65 + q.answer)})</span></h2>${part === 5 ? `<p class="exam-translation" lang="ko">${escape(q.ko)}</p>` : renderExamScript(q, true, {part, entry:q.id})}<h3>해설 · ${escape(EXAM_TYPES[examQuestionType(q)])}</h3><p>${escape(q.explain)}</p>${part <= 2 ? `<h3>오답 함정</h3><ul class="exam-traps">${[...new Set(q.trap)].map(tag => `<li>${escape(traps[tag])}</li>`).join('')}</ul>` : ''}</section><button id="exam-next" class="secondary full" data-action="exam-next">${s.index === s.questions.length - 1 ? '결과 보기' : '다음 문제'} ${icon('arrow-right')}</button>`
         : `<p class="exam-note">숫자 ${part === 2 ? '1~3 또는 A~C' : '1~4 또는 A~D'}로 답 선택 · 답한 뒤 Enter로 다음</p>`}`;
@@ -456,11 +458,64 @@
     document.querySelector('#exam-feedback')?.focus({preventScroll:true});
   }
 
+  // A scored picture question must have real visual evidence; do not let a
+  // missing or still-loading image create even a keyboard first attempt.
+  function practicePhotoReady() {
+    const img = main.querySelector('[data-practice-photo]');
+    return !!img && img.dataset.practicePhoto === examSession?.questions[examSession.index]?.id
+      && img.complete && img.naturalWidth > 0;
+  }
+
+  function bindPracticePhoto() {
+    const img = main.querySelector('[data-practice-photo]');
+    if (!img || examSession?.answered) return;
+    const panel = main.querySelector('[data-practice-photo-panel]');
+    const status = panel.querySelector('[data-practice-photo-status]');
+    const actions = panel.querySelector('[data-practice-photo-actions]');
+    function refresh(failed) {
+      if (!img.isConnected) return;
+      const loaded = practicePhotoReady();
+      img.dataset.failed = String(!loaded && failed);
+      img.hidden = !loaded && failed;
+      panel.hidden = loaded;
+      actions.hidden = loaded || !failed;
+      status.textContent = failed ? '그림을 불러오지 못했어요. 연결을 확인하고 다시 시도하거나 이 문항을 건너뛸 수 있어요.' : '그림을 불러오는 중이에요.';
+      for (const button of main.querySelectorAll('[data-action="exam-answer"]')) {
+        button.disabled = !loaded;
+        button.setAttribute('aria-disabled', String(!loaded));
+      }
+    }
+    const watchTimeout = () => setTimeout(() => {
+      if (img.isConnected && !practicePhotoReady()) refresh(true);
+    }, 8000);
+    let deadline = watchTimeout();
+    const settle = failed => { clearTimeout(deadline); refresh(failed); };
+    img.addEventListener('load', () => settle(false));
+    img.addEventListener('error', () => settle(true));
+    if (img.complete) settle(!img.naturalWidth);
+    panel.querySelector('[data-action="exam-photo-retry"]').addEventListener('click', () => {
+      const path = examSession?.questions[examSession.index]?.image;
+      if (!path) return;
+      refresh(false);
+      clearTimeout(deadline);
+      deadline = watchTimeout();
+      img.src = path + '?retry=' + Date.now();
+    });
+  }
+
+  function skipPracticePhoto() {
+    const s = examSession, img = main.querySelector('[data-practice-photo]');
+    if (!s || s.part !== 1 || s.route !== location.hash || s.answered || s.finished || practicePhotoReady()
+      || img?.dataset.failed !== 'true') return;
+    s.skipped++;
+    advanceExam(s);
+  }
+
   function answerExam(index) {
     const s = examSession;
     if (!s || s.route !== location.hash || s.finished || s.answered || EXAM_PARTS[s.part].sets || !Number.isInteger(index)) return;
     const q = s.questions[s.index];
-    if (!q || index < 0 || index >= q.choices.length) return;
+    if (!q || index < 0 || index >= q.choices.length || s.part === 1 && !practicePhotoReady()) return;
     stopExamAudio('답변 완료 · 다시 듣기로 음성을 확인할 수 있어요');
     s.selected = index;
     s.answered = true;
@@ -477,6 +532,10 @@
   function nextExam() {
     const s = examSession;
     if (!s || s.route !== location.hash || !s.answered || s.finished) return;
+    advanceExam(s);
+  }
+
+  function advanceExam(s) {
     stopExamAudio();
     if (s.index === s.questions.length - 1) s.finished = true;
     else { s.index++; s.selected = null; s.answered = false; s.heard = false; s.picks = examPicks(s.questions[s.index]); s.active = s.questions[s.index]?.questions ? examTargets(s.questions[s.index])[0] ?? 0 : 0; s.audioFallback = false; s.audioStatus = examAudioIdle(s.part); }

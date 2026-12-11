@@ -96,6 +96,7 @@
       } else if (page === 'practice' && session?.route === location.hash) html = renderSession();
       else html = empty('학습을 새로 시작해 주세요', '이전 복습 화면은 새로고침하면 종료돼요. 저장된 기록은 오답노트에서 확인하세요.', '#/wrong', '오답노트 보기');
       main.innerHTML = html;
+      if (page === 'exam') bindPracticePhoto();
       if (page === 'listen') {
         // Share the persistent announcement node outside main with the quiz screen.
         const announcement = listening ? `${listening.index + 1}/${listening.words.length} ${listening.words[listening.index][0]}` : '';
@@ -240,6 +241,7 @@
     else if (action === 'exam-pick') pickExam(Number(button.dataset.q), Number(button.dataset.index));
     else if (action === 'exam-grade') gradeExamSet();
     else if (action === 'exam-next') nextExam();
+    else if (action === 'exam-photo-skip') skipPracticePhoto();
     else if (action === 'exam-audio') playExamAudio();
     else if (action === 'exam-audio-stop') { stopExamAudio('재생 정지 · 다시 듣기를 누르면 처음부터 읽어요'); refreshExam(); }
     else if (action === 'mock-start') startMock(Number(button.dataset.test));

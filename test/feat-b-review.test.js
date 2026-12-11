@@ -14,7 +14,7 @@ function application() {
   let nextTimer = 0;
   const typeSelect = {focus:() => { effects.focused = true; }};
   const main = {addEventListener:(name, fn) => { mainEvents[name] = fn; }, focus:() => {},
-    querySelector:selector => selector.startsWith('[data-exam-type=') ? typeSelect : null};
+    querySelector:selector => selector.startsWith('[data-exam-type=') ? typeSelect : selector === '[data-practice-photo]' ? effects.photo ?? null : null};
   const context = vm.createContext({Core, console, noteActivity(){}, URL, effects, fixture, main, ready:false, session:null, selectedPackage:'',
     quizTimer:null, history:{}, homePositions:new Map(), restoringHome:false,
     location:{hash:'#/exam'}, supportsSpeech:true, quizAnnouncement:{textContent:''},
@@ -46,6 +46,7 @@ const test = (name, run) => tests.push({name, run});
 test('photo-type practice retains its type name and correct count on the result screen', () => {
   const a = application();
   a.context.photo = JSON.parse(read('questions/toeic-part1.json')).questions[0];
+  a.effects.photo = {dataset:{practicePhoto:a.context.photo.id},complete:true,naturalWidth:960};
   a.run("location.hash = '#/exam/1/set'; examBanks[1].questions = [photo]; examBanks[1].status = 'ready'; examTypeFilter[1] = photo.photoType; makeExamSession(1,'set'); answerExam(examSession.questions[0].answer);");
   assert.ok(a.run("renderExamPage(1, 'set')").includes('해설 · 1인 사진'));
   a.run('nextExam()');
