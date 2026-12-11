@@ -148,10 +148,10 @@ test('both quiz directions and learning records work with all three advanced pac
       });
     }
     const state=Core.defaultState(), row=selected[0];Core.recordAnswer(state,pkg.id,row,false);
-    const entry=state.wrong[Core.wordId(pkg.id,row[0])];
+    const entry=state.wrong[Core.learningWordId(pkg.id,row)];
     assert.deepEqual([entry.en,entry.ko,entry.pos,entry.ex,entry.exKo],row);
     Core.recordAnswer(state,pkg.id,row,true);Core.recordAnswer(state,pkg.id,row,true);
-    assert.equal(state.wrong[Core.wordId(pkg.id,row[0])],undefined);
+    assert.equal(state.wrong[Core.learningWordId(pkg.id,row)],undefined);
   });
 });
 console.log(`${passed} advanced German corpus checks passed.`);

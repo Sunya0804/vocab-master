@@ -1,0 +1,14 @@
+.context-practice{display:grid;gap:16px;max-width:44rem;margin-block-start:16px}
+.context-practice-link{display:block;margin-block:4px;color:var(--ink)}
+.context-practice .eyebrow{margin-block-end:4px}
+.context-prompt,.context-feedback{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:clamp(12px,3vw,20px);display:grid;gap:8px}
+.context-example{font-size:1.125rem;line-height:1.6;overflow-wrap:anywhere}
+.context-example strong{background:var(--highlight);border-radius:2px;padding-inline:.14em}
+.context-choices{display:grid;gap:8px}
+.context-choice{text-align:start;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.context-choice.is-correct,.context-feedback.is-correct{border-color:var(--success);background:var(--success-bg);color:var(--ink)}
+.context-choice.is-incorrect,.context-feedback.is-incorrect{border-color:var(--danger);background:var(--danger-bg);color:var(--ink)}
+.context-feedback-meaning{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.context-feedback h2,.context-practice h2[tabindex],#context-result{scroll-margin:16px}
+.context-source{text-decoration:underline;text-underline-offset:.15em}
+.context-note{color:var(--secondary)}

@@ -40,7 +40,7 @@ test('home shows today card: due reviews, next Day, goal and 7-day streak', () =
   assert.match(html, /오늘 할 것/);
   assert.match(html, /복습 2개/, 'deleted wordbooks and future reviews are not counted');
   assert.match(html, /href="#\/review"/);
-  assert.match(html, /Day 02 이어서 학습/);
+  assert.match(html, /Day 02 학습 시작/);
   assert.match(html, /연속 2일 학습/);
   assert.match(html, /새 단어 3\/20 · 복습 1\/3/);
   assert.equal((html.match(/<li class="is-active"/g) || []).length, 2);

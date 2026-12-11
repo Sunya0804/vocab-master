@@ -1,10 +1,11 @@
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
-    module.exports = factory();
+    var catalog = require('./js/german-progress-data.js');
+    module.exports = factory(function () { return catalog; });
   } else {
-    root.Core = factory();
+    root.Core = factory(function () { return root.VocabGermanProgress; });
   }
-}(typeof window !== 'undefined' ? window : globalThis, function () {
+}(typeof window !== 'undefined' ? window : globalThis, function (germanCatalog) {
   'use strict';
 
   var STATE_KEY = 'vocab-master-v1';
@@ -102,6 +103,91 @@
 
   function wordId(pkgId, word) {
     return pkgId + ':' + canonicalWord(pkgId, Array.isArray(word) ? word[0] : word);
+  }
+
+  // wordId is still the identity of a displayed card, star, or search destination.
+  function learningWordId(pkgId, word) {
+    return germanCatalog()?.lookup(pkgId, word)?.id || wordId(pkgId, word);
+  }
+
+  function learningBooks(id) {
+    return germanCatalog()?.get(id)?.books || [];
+  }
+
+  function learningKnown(state, pkgId, word) {
+    return !!state.known[learningWordId(pkgId, word)];
+  }
+
+  var GERMAN_FIELDS = ['known', 'review', 'wrong', 'confused'];
+  function germanLegacyEntry(field, id, entry, card) {
+    if (field === 'known') return typeof entry === 'boolean';
+    if (field === 'wrong' && !isWrongEntry(entry)) return false;
+    if (field !== 'wrong' && !learningChecks[field](id, entry)) return false;
+    return id === wordId(entry.pkg, entry.en) && entry.en === card.head
+      && (field === 'review' || entry.ko === card.gloss)
+      && (field !== 'wrong' || !entry.pos || entry.pos === card.pos);
+  }
+
+  function validGermanHistory(value) {
+    if (!isRecord(value)) return false;
+    var catalog = germanCatalog();
+    return Object.keys(value).every(function (field) {
+      if (!GERMAN_FIELDS.includes(field) || !isRecord(value[field])) return false;
+      return Object.entries(value[field]).every(function ([id, entry]) {
+        var card = catalog?.legacy(id);
+        return card && germanLegacyEntry(field, id, entry, card);
+      });
+    });
+  }
+
+  // Keep the original per-book keys/payloads in a read-only archive, but never use
+  // them to revive active state after a subsequent Learn/Forget action. Legacy
+  // files contain no reliable per-word edit timestamp; use conservative outcomes.
+  function migrateGermanProgress(state) {
+    var catalog = germanCatalog();
+    if (!catalog) return state;
+    var touched = new Map(), ambiguous = new Set();
+    GERMAN_FIELDS.forEach(function (field) {
+      Object.entries(state[field]).forEach(function ([id, entry]) {
+        var card = catalog.legacy(id);
+        if (!card) return;
+        if (!germanLegacyEntry(field, id, entry, card)) {
+          if (field !== 'known') ambiguous.add(card.id);
+          return; // Do not combine legacy evidence for a mismatched Korean gloss or POS.
+        }
+        var archive = state.germanLegacy || (state.germanLegacy = {});
+        var values = archive[field] || (archive[field] = {});
+        if (!Object.hasOwn(values, id)) values[id] = entry;
+        var group = touched.get(card.id) || {};
+        (group[field] || (group[field] = [])).push(entry);
+        touched.set(card.id, group);
+        delete state[field][id];
+      });
+    });
+    touched.forEach(function (group, id) {
+      var safeSum = function (items, key) {
+        return items.reduce(function (total, item) { return Math.min(Number.MAX_SAFE_INTEGER, total + item[key]); }, 0);
+      };
+      var reviews = (group.review || []).concat(state.review[id] || []);
+      if (reviews.length) {
+        var earliest = reviews.reduce(function (a, b) { return b.due < a.due ? b : a; });
+        var merged = Object.assign({}, earliest, {step:Math.min(...reviews.map(entry => entry.step))});
+        if (state.review[id]?.introduced) merged.introduced = state.review[id].introduced;
+        if (state.review[id]?.lastReviewed) merged.lastReviewed = state.review[id].lastReviewed;
+        state.review[id] = merged;
+      }
+      ['wrong', 'confused'].forEach(function (field) {
+        var values = (group[field] || []).concat(state[field][id] || []);
+        if (!values.length) return;
+        var key = field === 'wrong' ? 'miss' : 'count';
+        state[field][id] = Object.assign({}, state[field][id] || values[0],
+          {[key]:safeSum(values,key), streak:Math.min(...values.map(entry => entry.streak))});
+      });
+      var unresolved = ambiguous.has(id) || !!state.confused[id] || state.wrong[id]?.miss > 0 || group.known?.includes(false);
+      if (unresolved) delete state.known[id];
+      else if (group.known?.includes(true)) state.known[id] = true;
+    });
+    return state;
   }
 
   function shuffle(arr, rand = Math.random) {
@@ -225,7 +311,42 @@
 
   // review: {id: {pkg, en, step, due}} · stars: {id: {pkg, en}} · activity: {"YYYY-MM-DD": {learned, reviewed, exam}} · daily: {goal}
   function defaultState() {
-    return { known: {}, wrong: {}, confused: {}, custom: [], progress: {}, review: {}, stars: {}, activity: {}, daily: { goal: DEFAULT_GOAL } };
+    return { known: {}, wrong: {}, confused: {}, custom: [], progress: {}, cardDrafts: {}, review: {}, stars: {}, activity: {}, daily: { goal: DEFAULT_GOAL } };
+  }
+
+  // Store a small, exact sequence signature separately from scored Day completion.
+  // Saving it with known/wrong/review data makes each rating one state write.
+  var CARD_DRAFT_WORD_LIMIT = 100;
+  var CARD_DRAFT_SIGNATURE_LIMIT = 96 * 1024;
+  function cardUnitKey(key) {
+    var match = /^(t?)(\d+)$/.exec(String(key));
+    var n = match ? Number(match[2]) : NaN;
+    return Number.isSafeInteger(n) ? match[1] + n : null;
+  }
+
+  function cardDeckSignature(words) {
+    if (!Array.isArray(words) || words.length < 2 || words.length > CARD_DRAFT_WORD_LIMIT) return null;
+    if (words.some(function (word) { return !Array.isArray(word) || typeof word[0] !== 'string' || typeof word[1] !== 'string'; })) return null;
+    var signature = JSON.stringify(words.map(function (word) { return [word[0], word[1], typeof word[2] === 'string' ? word[2] : '']; }));
+    return signature.length <= CARD_DRAFT_SIGNATURE_LIMIT ? signature : null;
+  }
+
+  function validCardDraft(key, value) {
+    return isRecord(value) && value.version === 1 && typeof value.pkg === 'string' && /^[\w.-]{1,128}$/.test(value.pkg)
+      && typeof value.unit === 'string' && cardUnitKey(value.unit) === value.unit && key === value.pkg + ':' + value.unit
+      && typeof value.token === 'string' && /^[\w-]{1,96}$/.test(value.token)
+      && Number.isSafeInteger(value.updatedAt) && value.updatedAt > 0
+      && Number.isInteger(value.total) && value.total > 1 && value.total <= CARD_DRAFT_WORD_LIMIT
+      && typeof value.deck === 'string' && value.deck.length > 0 && value.deck.length <= CARD_DRAFT_SIGNATURE_LIMIT
+      && Array.isArray(value.answers) && value.answers.length > 0 && value.answers.length < value.total
+      && value.answers.every(function (answer) { return ['known','unknown','confused'].includes(answer); });
+  }
+
+  function cardDraftFor(state, pkgId, day, words) {
+    var unit = cardUnitKey(day), key = pkgId + ':' + unit;
+    var draft = unit !== null && state.cardDrafts && state.cardDrafts[key];
+    if (!validCardDraft(key, draft) || !Array.isArray(words) || words.length !== draft.total) return null;
+    return cardDeckSignature(words) === draft.deck ? draft : null;
   }
 
   var DEFAULT_GOAL = 20;
@@ -241,23 +362,26 @@
 
   function validSavedWord(id, e) {
     return isRecord(e) && typeof e.pkg === 'string' && !!e.pkg.trim() && typeof e.en === 'string' && !!e.en.trim()
-      && id === wordId(e.pkg, e.en);
+      && (id === wordId(e.pkg, e.en) || germanCatalog()?.legacy(wordId(e.pkg, e.en))?.id === id);
   }
 
   var learningChecks = {
+    cardDrafts: validCardDraft,
     confused: function (id, e) {
       return validSavedWord(id, e) && typeof e.ko === 'string' && !!e.ko.trim()
         && Number.isSafeInteger(e.count) && e.count > 0 && Number.isSafeInteger(e.streak) && e.streak >= 0;
     },
-    review: function (id, e) { return validSavedWord(id, e) && Number.isInteger(e.step) && e.step >= 0 && e.step < REVIEW_INTERVALS.length && validDay(e.due); },
-    stars: validSavedWord,
+    review: function (id, e) { return validSavedWord(id, e) && Number.isInteger(e.step) && e.step >= 0
+      && e.step < REVIEW_INTERVALS.length && validDay(e.due)
+      && (e.introduced === undefined || validDay(e.introduced)) && (e.lastReviewed === undefined || validDay(e.lastReviewed)); },
+    stars: function (id, e) { return validSavedWord(id, e) && id === wordId(e.pkg, e.en); },
     activity: function (day, e) { return validDay(day) && isRecord(e) && ['learned', 'reviewed', 'exam'].every(function (k) { return Number.isSafeInteger(e[k]) && e[k] >= 0; }) && (e.studied === undefined || Number.isSafeInteger(e.studied) && e.studied >= 0); }
   };
 
   function validLearningFields(value) {
     return Object.keys(learningChecks).every(function (key) {
       return value[key] === undefined || isRecord(value[key]) && Object.keys(value[key]).every(function (id) { return learningChecks[key](id, value[key][id]); });
-    }) && (value.daily === undefined || isRecord(value.daily) && Number.isInteger(value.daily.goal) && value.daily.goal >= 1 && value.daily.goal <= 200);
+    }) && (value.germanLegacy === undefined || validGermanHistory(value.germanLegacy)) && (value.daily === undefined || isRecord(value.daily) && Number.isInteger(value.daily.goal) && value.daily.goal >= 1 && value.daily.goal <= 200);
   }
 
   // Device-local calendar date, so a streak day ends at the learner's midnight.
@@ -282,10 +406,11 @@
   // (a Day's cards and quizzes answer it several times in one sitting). Wrong always returns to 1 day.
   function scheduleReview(state, pkgId, word, correct, today) {
     logActivity(state, today, 'studied');
-    var id = wordId(pkgId, word);
-    var entry = state.review[id];
+    var id = learningWordId(pkgId, word);
+    var entry = state.review[id], shared = id !== wordId(pkgId, word);
     if (!entry) {
       state.review[id] = { pkg: pkgId, en: canonicalWord(pkgId, Array.isArray(word) ? word[0] : word), step: 0, due: addDays(today, REVIEW_INTERVALS[0]) };
+      if (shared) state.review[id].introduced = today;
       logActivity(state, today, 'learned');
       return state;
     }
@@ -297,7 +422,11 @@
       entry.step = Math.min(entry.step + 1, REVIEW_INTERVALS.length - 1);
       entry.due = addDays(today, REVIEW_INTERVALS[entry.step]);
     }
-    if (wasDue) logActivity(state, today, 'reviewed');
+    if (shared) entry.pkg = pkgId; // Review in the last-used book; the row is exact in both books.
+    if (wasDue && (!shared || entry.lastReviewed !== today)) {
+      if (shared) entry.lastReviewed = today;
+      logActivity(state, today, 'reviewed');
+    }
     return state;
   }
 
@@ -314,7 +443,20 @@
     Object.keys(state.known).forEach(function (id) {
       var at = id.indexOf(':');
       if (!state.known[id] || state.review[id] || at < 1 || at === id.length - 1) return;
-      state.review[id] = { pkg: id.slice(0, at), en: id.slice(at + 1), step: 0, due: addDays(today, 1 + Math.floor(count / 30)) };
+      var card = germanCatalog()?.get(id);
+      if (id.startsWith('de-card:') && !card) return; // Unknown version; never seed an invalid destination.
+      var pkg = card?.books.find(book => state.germanLegacy?.known?.[wordId(book, card.head)] === true) || card?.books[0];
+      state.review[id] = { pkg: pkg || id.slice(0, at), en: card?.head || id.slice(at + 1),
+        step: 0, due: addDays(today, 1 + Math.floor(count / 30)) };
+      count += 1;
+    });
+    // Earliest backup versions kept misses but no schedules. Still give a
+    // migrated unresolved German card a review, rather than treating it as new.
+    var unfinished = new Set(Object.keys(state.wrong).concat(Object.keys(state.confused || {})));
+    unfinished.forEach(function (id) {
+      var card = germanCatalog()?.get(id), record = state.confused?.[id] || state.wrong[id];
+      if (!card || state.review[id] || !record || !card.books.includes(record.pkg)) return;
+      state.review[id] = {pkg:record.pkg, en:card.head, step:0, due:addDays(today, 1 + Math.floor(count / 30))};
       count += 1;
     });
     return count;
@@ -341,7 +483,7 @@
   // Answer/card actions update the supplied state so UI callers can save that same object.
   function recordAnswer(state, pkgId, word, correct, today) {
     scheduleReview(state, pkgId, word, correct, today || localDay());
-    var id = wordId(pkgId, word);
+    var id = learningWordId(pkgId, word);
     var confused = state.confused?.[id];
     if (confused) {
       confused.streak = correct ? confused.streak + 1 : 0;
@@ -373,7 +515,7 @@
 
   function markKnown(state, pkgId, word, known, today, { review = false } = {}) {
     if (known) {
-      var id = wordId(pkgId, word);
+      var id = learningWordId(pkgId, word);
       state.known[id] = true;
       if (!review && state.confused) delete state.confused[id];
       recordAnswer(state, pkgId, word, true, today);
@@ -381,9 +523,23 @@
     return state;
   }
 
+  // Day-page checkbox keeps its existing semantics (no artificial quiz miss).
+  function setLearningKnown(state, pkgId, word, checked, today = localDay()) {
+    var id = learningWordId(pkgId, word);
+    if (checked) {
+      state.known[id] = true;
+      delete state.confused[id];
+      scheduleReview(state, pkgId, word, true, today);
+    } else {
+      delete state.known[id];
+      if (state.review[id]) scheduleReview(state, pkgId, word, false, today);
+    }
+    return state;
+  }
+
   function recordConfused(state, pkgId, word, today) {
     scheduleReview(state, pkgId, word, false, today || localDay());
-    var id = wordId(pkgId, word);
+    var id = learningWordId(pkgId, word);
     var confused = state.confused || (state.confused = {});
     confused[id] = { pkg: pkgId, en: canonicalWord(pkgId, word[0]), ko: word[1], count: (confused[id]?.count || 0) + 1, streak: 0 };
     delete state.known[id];
@@ -458,8 +614,12 @@
           entry.exKo = entry.exKo || '';
         }
       });
+      if (parsed.germanLegacy !== undefined) {
+        if (!germanCatalog() || validGermanHistory(parsed.germanLegacy)) state.germanLegacy = parsed.germanLegacy;
+        else discarded = true;
+      }
       if (discarded) backupCorrupt(storage, raw);
-      return migrateToeicAliases(state);
+      return migrateGermanProgress(migrateToeicAliases(state));
     } catch (error) {
       backupCorrupt(storage, raw);
       return defaultState();
@@ -480,7 +640,7 @@
   function mergeState(base, local, remote) {
     var merged = JSON.parse(JSON.stringify(remote));
     var equal = function (a, b) { return JSON.stringify(a) === JSON.stringify(b); };
-    ['known', 'wrong', 'confused', 'progress', 'review', 'stars', 'activity'].forEach(function (field) {
+    ['known', 'wrong', 'confused', 'progress', 'cardDrafts', 'review', 'stars', 'activity'].forEach(function (field) {
       var baseEntries = base[field] || {}, localEntries = local[field] || {};
       if (!merged[field]) merged[field] = {};
       Object.keys(Object.assign({}, baseEntries, localEntries)).forEach(function (id) {
@@ -496,6 +656,29 @@
         } else merged[field][id] = JSON.parse(JSON.stringify(localEntries[id]));
       });
     });
+    // Two tabs can see the same first introduction/due review before either saves.
+    // Use the canonical review ID's first-seen marker to avoid counting it twice.
+    Object.entries(local.review || {}).forEach(function ([id, entry]) {
+      var latest = remote.review?.[id], prior = base.review?.[id], target = merged.review[id];
+      if (!germanCatalog()?.get(id) || !latest || !target) return;
+      var subtract = function (day, field) {
+        if (merged.activity[day]?.[field] > 0) merged.activity[day][field] -= 1;
+      };
+      if (!prior && entry.introduced && latest.introduced) {
+        target.introduced = entry.introduced < latest.introduced ? entry.introduced : latest.introduced;
+        subtract(entry.introduced > latest.introduced ? entry.introduced : latest.introduced, 'learned');
+      }
+      if (entry.lastReviewed && entry.lastReviewed !== prior?.lastReviewed && entry.lastReviewed === latest.lastReviewed) {
+        subtract(entry.lastReviewed,'reviewed');
+      }
+    });
+    if (local.germanLegacy) {
+      merged.germanLegacy ||= {};
+      GERMAN_FIELDS.forEach(function (field) {
+        if (local.germanLegacy[field]) merged.germanLegacy[field] =
+          Object.assign({}, local.germanLegacy[field], merged.germanLegacy[field]);
+      });
+    }
     if (!equal(base.daily, local.daily)) merged.daily = Object.assign({}, local.daily);
     var packages = new Map(remote.custom.map(function (pkg) { return [pkg.id, pkg]; }));
     var old = new Map(base.custom.map(function (pkg) { return [pkg.id, pkg]; }));
@@ -892,7 +1075,7 @@
       }).length : null;
       var seen = new Set();
       var known = loaded ? pkg.words.filter(function (word) {
-        var id = wordId(pkg.id, word[0]);
+        var id = learningWordId(pkg.id, word);
         if (seen.has(id)) return false;
         seen.add(id);
         return !!state.known[id];
@@ -1049,9 +1232,16 @@
     recordExamAnswer: recordExamAnswer,
     examStats: examStats,
     chunkDays: chunkDays,
+    cardUnitKey: cardUnitKey,
+    cardDeckSignature: cardDeckSignature,
+    cardDraftFor: cardDraftFor,
     dayLevels: dayLevels,
     studyUnit: studyUnit,
     wordId: wordId,
+    learningWordId: learningWordId,
+    learningKnown: learningKnown,
+    learningBooks: learningBooks,
+    setLearningKnown: setLearningKnown,
     shuffle: shuffle,
     makeChoices: makeChoices,
     buildQuiz: buildQuiz,

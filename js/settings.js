@@ -29,7 +29,7 @@
     if (!pkg || !state.custom.some(item => item.id === id) || !confirm(`“${pkg.name}” 단어장과 관련 학습 기록을 삭제할까요?`)) return;
     state.custom = state.custom.filter(item => item.id !== id);
     pkg.words.forEach(word => { delete state.known[Core.wordId(id, word[0])]; });
-    Object.keys(state.progress).forEach(key => { if (key.startsWith(`${id}:`)) delete state.progress[key]; });
+    for (const field of ['progress', 'cardDrafts']) Object.keys(state[field] || {}).forEach(key => { if (key.startsWith(`${id}:`)) delete state[field][key]; });
     for (const field of ['wrong', 'confused', 'review', 'stars']) Object.keys(state[field]).forEach(key => { if (state[field][key].pkg === id) delete state[field][key]; });
     delete selectedLevels[id];
     if (selectedPackage === id) selectedPackage = packages()[0]?.id || '';

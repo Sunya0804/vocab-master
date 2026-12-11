@@ -110,15 +110,23 @@
   }
   const findPackage = id => packages().find(pkg => pkg.id === id);
   const wrongEntries = () => Object.entries(state.wrong).sort((a, b) => b[1].miss - a[1].miss || a[1].en.localeCompare(b[1].en));
-  const isKnown = (pkg, word) => !!state.known[Core.wordId(pkg, word[0])];
+  const isKnown = (pkg, word) => Core.learningKnown(state, pkg, word);
   const isStarred = (pkg, word) => !!state.stars[Core.wordId(pkg, word[0])];
-  const confusedBadge = (word, pkgId) => state.confused?.[Core.wordId(pkgId, word)] ? '<span class="pill confused-badge">헷갈림</span>' : '';
+  const confusedBadge = (word, pkgId) => state.confused?.[Core.learningWordId(pkgId, word)] ? '<span class="pill confused-badge">헷갈림</span>' : '';
   // Review, starred and other cross-wordbook lists keep {pkg, en}; the word itself comes from its loaded package.
-  const savedWord = entry => findPackage(entry.pkg)?.words?.find(word => Core.wordId(entry.pkg, word[0]) === Core.wordId(entry.pkg, entry.en));
+  const savedWord = entry => findPackage(entry.pkg)?.words?.find(word => Core.learningBooks(entry.id).length
+    ? word[0] === entry.en && Core.learningWordId(entry.pkg, word) === entry.id
+    : Core.wordId(entry.pkg, word[0]) === Core.wordId(entry.pkg, entry.en));
   // Due words whose wordbook still exists; packages of built-ins may not be loaded yet.
-  const dueEntries = () => Core.dueReviews(state, Core.localDay()).filter(entry => {
+  const dueEntries = () => Core.dueReviews(state, Core.localDay()).flatMap(entry => {
     const pkg = findPackage(entry.pkg);
-    return pkg && (!packageReady(pkg) || savedWord(entry));
+    if (packageReady(pkg) && savedWord(entry)) return [entry];
+    // If this exact shared card is available in an already-loaded level (including
+    // offline), use it rather than blocking the review on the original package.
+    const cached = Core.learningBooks(entry.id).find(id => findPackage(id)?.words?.some(word =>
+      word[0] === entry.en && Core.learningWordId(id, word) === entry.id));
+    if (cached) return [{...entry, pkg:cached}];
+    return pkg && !packageReady(pkg) ? [entry] : [];
   });
   function noteActivity(kind) { Core.logActivity(state, Core.localDay(), kind); persist(); }
   const dayHash = (pkg, day) => `#/day/${path(pkg)}/${day}`;

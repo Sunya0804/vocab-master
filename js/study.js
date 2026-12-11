@@ -11,6 +11,17 @@
   // The home list shows the wordbook's topics instead of Days (only when it has topics).
   let topicView = false;
 
+  function currentCardDraft(pkg) {
+    const candidates = Object.values(state.cardDrafts || {}).filter(draft => draft?.pkg === pkg.id)
+      .sort((a, b) => b.updatedAt - a.updatedAt);
+    for (const candidate of candidates) {
+      const unit = Core.studyUnit(pkg, candidate.unit);
+      const draft = unit && Core.cardDraftFor(state, pkg.id, candidate.unit, unit.words);
+      if (draft) return {draft, label:unit.label};
+    }
+    return null;
+  }
+
   // "오늘 할 것": due reviews, the first unfinished Day of this wordbook, the daily goal and the streak.
   function todayCard(pkg) {
     const today = Core.localDay(), done = state.activity[today] || {learned:0, reviewed:0};
@@ -21,6 +32,7 @@
     const allowed = days.map((_, index) => index).filter(index => !levels.includes(chosen) || levels[index] === chosen);
     const next = allowed.find(index => !state.progress[`${pkg.id}:${index}`]?.studied) ?? -1;
     const resume = next < 0 ? allowed[0] ?? 0 : next;
+    const inProgress = currentCardDraft(pkg);
     const stars = Object.keys(state.stars).length;
     const confused = Object.keys(state.confused).length;
     const target = goal + done.reviewed + due, reached = Math.min(done.learned, goal) + done.reviewed;
@@ -31,7 +43,8 @@
         return `<li class="${active ? 'is-active' : ''}" aria-label="${escape(label)} ${active ? '학습함' : '학습 안 함'}">${escape(label)}</li>`;
       }).join('')}</ol>
       <div class="today-row"><p><strong>복습 ${due}개</strong><small>${due ? `오늘 다시 볼 단어예요${due > 50 ? ' · 한 번에 50개씩' : ''}` : '오늘 복습할 단어를 모두 마쳤어요'}</small></p>${due ? `<a class="button-link primary" href="#/review">복습 시작</a>` : ''}</div>
-      <div class="today-row"><p><strong>${next < 0 ? '모든 Day를 마쳤어요' : `Day ${String(next + 1).padStart(2, '0')} 이어서 학습`}</strong><small>${escape(pkg.name)} · ${days[resume]?.length || 0}단어</small></p><a class="button-link" href="${dayHash(pkg.id, resume)}">${next < 0 ? '다시 학습' : '학습'}</a></div>
+      ${inProgress ? `<div class="today-row"><p><strong>${escape(inProgress.label)} 카드 학습 중</strong><small>${inProgress.draft.answers.length} / ${inProgress.draft.total}장 평가함</small></p><a class="button-link${due ? '' : ' primary'}" href="${cardStudyHash(pkg.id, inProgress.draft.unit)}">이어 풀기</a></div>`
+        : `<div class="today-row"><p><strong>${next < 0 ? '모든 Day를 마쳤어요' : `Day ${String(next + 1).padStart(2, '0')} 학습 시작`}</strong><small>${escape(pkg.name)} · ${days[resume]?.length || 0}단어</small></p><a class="button-link${!due && next >= 0 ? ' primary' : ''}" href="${dayHash(pkg.id, resume)}">${next < 0 ? '다시 학습' : '학습'}</a></div>`}
       <div class="today-goal"><div class="hero-meta"><span>하루 목표 · 새 단어 ${Math.min(done.learned, goal)}/${goal} · 복습 ${done.reviewed}/${done.reviewed + due}</span><span>${target ? Math.round(reached / target * 100) : 100}%</span></div>${meter(reached, target, '하루 목표 진행')}</div></section>
       <div class="saved-wordbook-links">
         <a class="day-card" href="#/starred"><span class="day-number star-mark" aria-hidden="true">${icon('star')}</span><div><div class="day-title"><strong>내 단어장</strong></div><div class="day-meta"><span>${stars ? `별표한 단어 ${stars}개` : '단어 옆 별표를 누르면 여기에 모여요'}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
@@ -81,6 +94,17 @@
       }).join('')}</div>`;
   }
 
+  const cardStudyHash = (pkgId, day) => `#/cards/${path(pkgId)}/${escape(day)}`;
+
+  function cardCheckpoint(pkgId, day, words) {
+    const unit = Core.cardUnitKey(day), deck = Core.cardDeckSignature(words);
+    if (unit === null || !deck || !/^[\w.-]{1,128}$/.test(pkgId)) return null;
+    const stored = Core.cardDraftFor(state, pkgId, unit, words);
+    return {key:`${pkgId}:${unit}`, pkg:pkgId, unit, deck, total:words.length, stored,
+      token:stored?.token || globalThis.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2)}`,
+      answers:stored ? [...stored.answers] : []};
+  }
+
   // day: unit key from the route (Day number or "t<n>" topic); unit: Core.studyUnit(pkg, day).
   function renderDay(pkg, day, unit = Core.studyUnit(pkg, day)) {
     if (!unit) return empty('해당 Day를 찾을 수 없어요', '단어장에서 학습할 Day를 선택해 주세요.');
@@ -88,12 +112,16 @@
     const clozeCount = words.filter(word => clozeFor({pkgId:pkg.id, word})).length;
     const origin = `data-pkg="${escape(pkg.id)}" data-day="${escape(day)}"`;
     const short = languageShort(pkg.id);
+    const cardDraft = Core.cardDraftFor(state, pkg.id, day, words);
+    const progress = cardDraft ? `<div class="day-card-resume"><small id="day-card-progress">${cardDraft.answers.length} / ${cardDraft.total}장 평가함</small><button class="day-card-restart" data-action="restart-cards" ${origin}>처음부터</button></div>` : '';
     return `<header class="day-intro">${back('#/home')}${intro(pkg.name, label, `${words.length}개 단어`)}</header>
-      <div class="day-actions"><button class="primary day-cards-cta" data-action="start-cards" ${origin}>카드 학습 시작 ${icon('arrow-right')}</button>
+      <div class="day-actions"><button class="primary day-cards-cta" data-action="start-cards" ${origin}${cardDraft ? ' aria-describedby="day-card-progress"' : ''}>${cardDraft ? '카드 이어 풀기' : '카드 학습 시작'} ${icon('arrow-right')}</button>
+        ${progress}
         <div class="day-alt-modes" role="group" aria-label="다른 학습 방식">
           <div class="day-quiz-modes"><button data-action="start-quiz" ${origin} data-mode="en2ko">퀴즈 ${short} ${icon('arrow-right')} 한</button><button data-action="start-quiz" ${origin} data-mode="ko2en">퀴즈 한 ${icon('arrow-right')} ${short}</button></div>
           <div class="day-extra-modes"><button class="secondary" data-action="start-cloze" ${origin} ${!clozeCount ? 'disabled aria-describedby="day-no-cloze"' : ''}>예문 빈칸${clozeCount && clozeCount < words.length ? ` <small>· ${clozeCount}문제</small>` : ''}</button><button class="secondary" data-action="start-dictation" ${origin} ${!supportsSpeech ? 'disabled aria-describedby="day-no-speech"' : ''}>받아쓰기</button><button class="secondary" data-action="start-listen" ${origin} aria-label="${escape(label)} 듣기" ${!supportsSpeech ? 'disabled aria-describedby="day-no-speech"' : ''}>${icon('headphones')} 듣기</button></div>
         </div>
+        ${typeof contextPracticeLink === 'function' ? contextPracticeLink(pkg, day, unit) : ''}
         ${!clozeCount ? '<p class="session-note" id="day-no-cloze">예문에서 단어를 찾지 못해 예문 빈칸 문제를 만들 수 없어요.</p>' : ''}
         ${!supportsSpeech ? '<p class="session-note" id="day-no-speech">이 브라우저는 음성 합성을 지원하지 않아요.</p>' : ''}
       </div>
@@ -106,6 +134,12 @@
     if (!items.length) { toast('학습할 단어가 없어요.'); return; }
     const route = options.route || `#/practice/${type}/${++practiceId}`;
     const next = {type, route, items, index:0, revealed:false, known:[], unknown:[], confused:[], missed:[], correct:0, answered:false, selected:null, finished:false, mode:options.mode || 'en2ko', returnHash:options.returnHash || '#/wrong', label:options.label || '오답 복습', dayKey:options.dayKey || null, review:!!options.review};
+    if (type === 'cards' && options.checkpoint) {
+      next.checkpoint = options.checkpoint;
+      next.index = next.checkpoint.answers.length;
+      // Rebuild the session summary queues without regrading any saved ratings.
+      next.checkpoint.answers.forEach((answer, i) => next[answer].push(items[i]));
+    }
     if (type === 'quiz') {
       // Each word uses the FULL pool of its own package, including mixed-package reviews.
       next.questions = Core.shuffle(items.flatMap(item => {

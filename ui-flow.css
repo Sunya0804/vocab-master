@@ -94,3 +94,19 @@
 @media (max-width: 699px) {
   .card-rating-dock { width: min(100%, 480px); }
 }
+
+.day-card-resume {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.day-card-resume small { font-variant-numeric: tabular-nums; }
+.day-card-restart {
+  min-height: 44px;
+  padding: 6px 10px;
+  font-size: 13px;
+  color: var(--secondary);
+  background: transparent;
+}

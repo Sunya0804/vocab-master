@@ -95,7 +95,7 @@ test('both quiz directions and wrong-note persistence preserve German metadata',
   }
   const state = Core.defaultState();
   Core.recordAnswer(state, all.id, words[0],false);
-  const entry = state.wrong[Core.wordId(all.id,words[0][0])];
+  const entry = state.wrong[Core.learningWordId(all.id,words[0])];
   assert.deepEqual([entry.en,entry.ko,entry.pos,entry.ex,entry.exKo],words[0]);
 });
 

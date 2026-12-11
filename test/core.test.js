@@ -387,13 +387,14 @@ for (const mode of ['en2ko', 'ko2en']) {
 test('defaultState returns independent empty containers', () => {
   const first = Core.defaultState();
   const second = Core.defaultState();
-  const empty = { known: {}, wrong: {}, confused: {}, custom: [], progress: {}, review: {}, stars: {}, activity: {}, daily: { goal: 20 } };
+  const empty = { known: {}, wrong: {}, confused: {}, custom: [], progress: {}, cardDrafts: {}, review: {}, stars: {}, activity: {}, daily: { goal: 20 } };
   assert.deepEqual(first, empty);
   first.known.word = true;
   first.wrong.word = {};
   first.confused.word = {};
   first.custom.push({});
   first.progress.day = {};
+  first.cardDrafts.day = {};
   first.review.word = {};
   first.daily.goal = 5;
   assert.deepEqual(second, empty);

@@ -21,7 +21,7 @@
       document.documentElement.dataset.page = !page ? 'home' : page === 'exam' && parts[1] ? 'exam-sub' : page;
       // Fetch only the built-in packages this screen reads; show the loading state meanwhile.
       const needed = page === 'home' || !page ? [(findPackage(selectedPackage) || packages()[0])?.id]
-        : ['day','cards','quiz','cloze','listen','dictation'].includes(page) ? [parts[1]]
+        : ['day','cards','quiz','cloze','listen','dictation','context'].includes(page) ? [parts[1]]
         : page === 'wrong' ? [...new Set(Object.values(state.wrong).map(entry => entry.pkg))]
         : page === 'confused' ? [...new Set(Object.values(state.confused).map(entry => entry.pkg))]
         : page === 'review' ? [...new Set(dueEntries().map(entry => entry.pkg))]
@@ -46,6 +46,7 @@
       let html;
       if (page === 'home' || !page) html = renderHome();
       else if (page === 'search') html = renderSearch();
+      else if (page === 'context') html = renderContextPractice(parts[1], parts[2], parts.length === 3);
       else if (page === 'stats') html = renderStats();
       else if (page === 'wrong') html = renderWrong();
       else if (page === 'confused') html = renderConfused();
@@ -87,7 +88,7 @@
         else {
           if (!session || session.route !== location.hash) {
             // Cloze scores stay out of the Day's quiz best record.
-            startSession(page, unit.words.map(word => ({pkgId:pkg.id, word})), {route:location.hash, mode:parts[3] === 'ko2en' ? 'ko2en' : 'en2ko', returnHash:dayHash(pkg.id, day), label:unit.label, dayKey:page === 'cloze' ? null : `${pkg.id}:${day}`});
+            startSession(page, unit.words.map(word => ({pkgId:pkg.id, word})), {route:location.hash, mode:parts[3] === 'ko2en' ? 'ko2en' : 'en2ko', returnHash:dayHash(pkg.id, day), label:unit.label, dayKey:page === 'cloze' ? null : `${pkg.id}:${day}`, checkpoint:page === 'cards' ? cardCheckpoint(pkg.id, day, unit.words) : null});
             return;
           }
           html = renderSession();
@@ -107,11 +108,116 @@
       main.setAttribute('aria-busy', 'false');
       if (searchIndex >= 0) focusSearchDay(searchIndex, location.hash);
       updateNavigation(page === 'exam' ? 'exam' : page === 'settings' ? 'settings' : page === 'wrong' || (page === 'practice' && session?.returnHash === '#/wrong') ? 'wrong' : 'home');
-      document.title = `${page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? '문제' : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'confused' ? '헷갈리는 단어' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '내 단어장' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
+      document.title = `${page === 'context' ? '문맥 뜻 연습' : page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? '문제' : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'confused' ? '헷갈리는 단어' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '내 단어장' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
     } catch (_) {
       main.innerHTML = empty('화면을 불러오지 못했어요', '단어장으로 돌아가 다시 시도해 주세요.');
       main.setAttribute('aria-busy', 'false');
     }
+  }
+
+  const sameCardDraft = (a, b) => !a && !b || !!a && !!b && a.token === b.token
+    && a.answers.length === b.answers.length && a.answers.every((answer, i) => answer === b.answers[i]);
+
+  function withCardSaveLock(save) {
+    // Cross-tab serialization where supported; every save also checks the latest draft.
+    if (typeof navigator.locks?.request === 'function') {
+      let entered = false;
+      void navigator.locks.request('vocab-master-card-ratings', () => { entered = true; save(); })
+        .catch(() => {
+          // Some restricted browser contexts expose the API but deny lock requests.
+          // Never replay a callback that already started; it may have saved.
+          if (!entered) save();
+          else toast('카드 진행을 저장하지 못했어요. 다시 눌러 주세요.');
+        });
+    } else save();
+  }
+
+  function rateCard(button) {
+    const run = session, position = run.index;
+    const answer = button.dataset.answer === 'confused' ? 'confused' : button.dataset.known === 'true' ? 'known' : 'unknown';
+    const save = () => {
+      if (session !== run || run.index !== position || run.finished || run.route !== location.hash) return;
+      const checkpoint = run.checkpoint;
+      let previousState, previousSavedState;
+      if (checkpoint) {
+        const disk = Core.loadState(storage);
+        const livePkg = builtins.find(pkg => pkg.id === checkpoint.pkg) || disk.custom.find(pkg => pkg.id === checkpoint.pkg);
+        const liveUnit = livePkg && Core.studyUnit(livePkg, checkpoint.unit);
+        const onDisk = liveUnit && Core.cardDraftFor(disk, checkpoint.pkg, checkpoint.unit, liveUnit.words);
+        if (!liveUnit || Core.cardDeckSignature(liveUnit.words) !== checkpoint.deck || !sameCardDraft(onDisk, checkpoint.stored)) {
+          state = loadSavedState();
+          session = null;
+          render();
+          window.scrollTo?.(0, 0);
+          main.querySelector('[data-action="reveal"]')?.focus({preventScroll:true});
+          toast('다른 탭 또는 단어장의 최신 카드 진행을 불러왔어요.');
+          return;
+        }
+        // Apply this rating to the same state version used to verify the draft.
+        previousState = {...disk, settings:state.settings};
+        previousSavedState = JSON.parse(JSON.stringify(previousState));
+        state = JSON.parse(JSON.stringify(previousState));
+        savedState = previousSavedState;
+      }
+      const item = run.items[position];
+      if (answer === 'confused') Core.recordConfused(state, item.pkgId, item.word);
+      else Core.markKnown(state, item.pkgId, item.word, answer === 'known', undefined, {review:run.review});
+      const revealed = run.revealed;
+      run[answer].push(item);
+      run.index++;
+      run.revealed = false;
+      if (run.index >= run.items.length) completeSession();
+      let nextDraft;
+      if (checkpoint) {
+        if (run.finished) delete state.cardDrafts[checkpoint.key];
+        else {
+          nextDraft = {version:1, pkg:checkpoint.pkg, unit:checkpoint.unit, deck:checkpoint.deck, total:checkpoint.total,
+            token:checkpoint.token, answers:[...checkpoint.answers, answer], updatedAt:Date.now()};
+          state.cardDrafts[checkpoint.key] = nextDraft;
+        }
+      }
+      const persisted = persist();
+      if (checkpoint && !persisted) {
+        state = previousState;
+        savedState = previousSavedState;
+        run.index = position;
+        run[answer].pop();
+        run.finished = false;
+        run.revealed = revealed;
+        return;
+      }
+      if (nextDraft) {
+        checkpoint.stored = nextDraft;
+        checkpoint.answers = nextDraft.answers;
+      }
+      render();
+      window.scrollTo?.(0, 0);
+      autoSpeak();
+      main.querySelector('[data-action="reveal"], [data-action="return"]')?.focus({preventScroll:true});
+    };
+    if (run.checkpoint) withCardSaveLock(save); else save();
+  }
+
+  function restartDayCards(pkgId, day) {
+    const pkg = findPackage(pkgId), unit = pkg && Core.studyUnit(pkg, day);
+    if (!unit) return;
+    const before = Core.cardDraftFor(state, pkgId, day, unit.words);
+    if (!before) { location.hash = cardStudyHash(pkgId, day); return; }
+    if (!confirm('이 카드 학습을 처음부터 시작할까요? 지금 이어 풀기 위치만 지워지고 이미 기록된 학습 결과는 유지돼요.')) return;
+    const route = location.hash;
+    withCardSaveLock(() => {
+      if (route !== location.hash) return;
+      const disk = Core.loadState(storage), latest = Core.cardDraftFor(disk, pkgId, day, unit.words);
+      if (!sameCardDraft(latest, before)) {
+        state = loadSavedState(); render(); toast('이어 풀기 위치가 바뀌었어요. 다시 선택해 주세요.'); return;
+      }
+      state = {...disk, settings:state.settings};
+      savedState = JSON.parse(JSON.stringify(state));
+      const key = `${pkgId}:${latest.unit}`;
+      delete state.cardDrafts[key];
+      if (!persist()) { state.cardDrafts[key] = latest; return; }
+      location.hash = cardStudyHash(pkgId, day);
+    });
   }
 
   // toggle does not bubble; capture it so the folded mock list stays open across re-renders.
@@ -171,7 +277,8 @@
       if (pkg && languageName(selectedPackage) !== button.dataset.language) { selectedPackage = pkg.id; persist({saveSelection:true}); render(); }
       main.querySelector(`[data-action="pick-language"][data-language="${CSS.escape(button.dataset.language)}"]`)?.focus({preventScroll:true});
     }
-    else if (action === 'start-cards') location.hash = `#/cards/${path(pkgId)}/${day}`;
+    else if (action === 'start-cards') location.hash = cardStudyHash(pkgId, day);
+    else if (action === 'restart-cards') restartDayCards(pkgId, day);
     else if (action === 'start-cloze') location.hash = `#/cloze/${path(pkgId)}/${day}`;
     else if (action === 'cloze-hint' && session?.type === 'cloze' && !session.answered) {
       session.hint++;
@@ -184,21 +291,8 @@
     }
     else if (action === 'start-quiz') location.hash = `#/quiz/${path(pkgId)}/${day}/${button.dataset.mode}`;
     else if (action === 'reveal') { session.revealed = !session.revealed; render(); main.querySelector('[data-action="reveal"]')?.focus({preventScroll:true}); }
-    else if (action === 'card-answer' && session?.type === 'cards' && !session.finished) {
-      const item = session.items[session.index];
-      const answer = button.dataset.answer === 'confused' ? 'confused' : button.dataset.known === 'true' ? 'known' : 'unknown';
-      if (answer === 'confused') Core.recordConfused(state, item.pkgId, item.word);
-      else Core.markKnown(state, item.pkgId, item.word, answer === 'known', undefined, {review:session.review});
-      session[answer].push(item);
-      session.index++;
-      session.revealed = false;
-      if (session.index >= session.items.length) completeSession();
-      persist();
-      render();
-      window.scrollTo?.(0, 0);
-      autoSpeak();
-      main.querySelector('[data-action="reveal"], [data-action="return"]')?.focus({preventScroll:true});
-    } else if (action === 'answer') answerQuiz(Number(button.dataset.index));
+    else if (action === 'card-answer' && session?.type === 'cards' && !session.finished) rateCard(button);
+    else if (action === 'answer') answerQuiz(Number(button.dataset.index));
     else if (action === 'return') location.hash = session.returnHash;
     else if (action === 'unknown-quiz') startSession('quiz', session.unknown, {returnHash:session.returnHash, label:'모르는 단어 복습'});
     else if (action === 'session-confused-quiz') startSession('quiz', session.confused, {returnHash:session.returnHash, label:'헷갈리는 단어'});
@@ -271,15 +365,7 @@
     } else if (target.dataset.action === 'known') {
       const pkg = findPackage(target.dataset.pkg);
       const word = Core.studyUnit(pkg, target.dataset.day).words[Number(target.dataset.index)];
-      const id = Core.wordId(pkg.id, word);
-      if (target.checked) {
-        state.known[id] = true;
-        delete state.confused[id];
-        Core.scheduleReview(state, pkg.id, word, true, Core.localDay());
-      } else {
-        delete state.known[id];
-        if (state.review[id]) Core.scheduleReview(state, pkg.id, word, false, Core.localDay());
-      }
+      Core.setLearningKnown(state, pkg.id, word, target.checked);
       if (persist() && target.checked) target.closest('.word-row')?.querySelector('.confused-badge')?.remove();
       updateNavigation('home');
     } else if (target.id === 'daily-goal' && Number.isInteger(Number(target.value)) && Number(target.value) >= 1 && Number(target.value) <= 200) {
@@ -433,7 +519,7 @@
 
   async function init() {
     Core = window.Core;
-    const required = ['chunkDays','dayLevels','wordId','shuffle','buildQuiz','parseImport','defaultState','recordAnswer','recordConfused','markKnown','loadState','saveState','selectExamQuestions','validExamState','recordExamAnswer','examStats','examSetStats','mockScore','validMockState','wordSenses','localDay','addDays','logActivity','scheduleReview','seedReviews','dueReviews','toggleStar','streak','validLearningFields','mergeState'];
+    const required = ['chunkDays','dayLevels','wordId','cardUnitKey','cardDeckSignature','cardDraftFor','shuffle','buildQuiz','parseImport','defaultState','recordAnswer','recordConfused','markKnown','loadState','saveState','selectExamQuestions','validExamState','recordExamAnswer','examStats','examSetStats','mockScore','validMockState','wordSenses','localDay','addDays','logActivity','scheduleReview','seedReviews','dueReviews','toggleStar','streak','validLearningFields','mergeState'];
     if (!Core || required.some(name => typeof Core[name] !== 'function')) {
       main.innerHTML = empty('학습 기능을 준비하고 있어요', 'Core 모듈이 준비되면 새로고침해 주세요.');
       main.setAttribute('aria-busy', 'false');

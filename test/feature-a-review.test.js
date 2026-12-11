@@ -25,7 +25,7 @@ test('today continuation stays in selected level, including completed-level rest
   const state=Core.defaultState(),{api}=ui(undefined,state);
   const leveled={...pkg,levels:[{name:'기초',days:1},{name:'심화',days:2}]};
   api.setup(Core,state,memory(),[leveled]);api.level('심화');
-  assert.match(api.renderHome(), /Day 02 이어서 학습/);
+  assert.match(api.renderHome(), /Day 02 학습 시작/);
   assert.match(api.renderHome(), /href="#\/day\/demo\/1"/);
   state.progress['demo:1']={studied:true};state.progress['demo:2']={studied:true};
   assert.match(api.renderHome(), /모든 Day를 마쳤어요/);
