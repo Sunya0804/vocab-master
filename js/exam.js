@@ -143,7 +143,6 @@
 
   function ensureExamBanks() {
     for (const part of Object.keys(EXAM_PARTS).map(Number)) if (examBanks[part].status === 'idle') void loadExamBank(part);
-    checkMockBanks();
   }
 
   let examTypeFilter = {};

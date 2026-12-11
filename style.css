@@ -225,6 +225,14 @@ html[data-page] main:has(.exam-reading){max-width:none;margin:0;padding-inline:3
 .search-results li>.word-rel{border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;background:var(--surface);padding:4px 16px 8px}
 .search-result .confused-badge{font-size:12px}
 .stats-summary+.stats-summary{margin-top:12px}
+/* Jump straight to a mock without unfolding the full inventory. */
+.mock-jump-form{display:grid;gap:6px;max-width:320px;margin:12px 0 16px}
+.mock-jump-form label{font-size:14px;font-weight:600}
+.mock-jump-fields{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.mock-jump-fields input{width:100%;min-width:0;min-height:44px}
+.mock-jump-fields button{min-height:44px}
+.mock-jump-form [role="status"]{margin:0;color:var(--secondary);font-size:13px}
+.mock-jump-form [role="status"]:empty{display:none}
 .mock-more{margin-top:12px}.mock-more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--secondary);font-size:15px}.mock-more .mock-cards{margin-top:4px}
 
 /* Local, sense-checked word relations. */

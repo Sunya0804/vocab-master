@@ -37,7 +37,7 @@
   }
 
   async function exportBackup() {
-    const blob = new Blob([JSON.stringify({version:1, exportedAt:new Date().toISOString(), state, exam:examState, mock:mockState}, null, 2)], {type:'application/json'});
+    const blob = new Blob([JSON.stringify({version:1, exportedAt:new Date().toISOString(), state, exam:examState, mock:loadMockState(), mockStorageSchema:2}, null, 2)], {type:'application/json'});
     const fileName = `vocab-master-${new Date().toISOString().slice(0, 10)}.json`;
     try {
       const mobile = navigator.userAgentData?.mobile === true || window.matchMedia?.('(pointer: coarse)').matches;
@@ -88,7 +88,7 @@
       const restoredExam = json.exam === undefined ? examState : json.exam;
       if (!Core.validExamState(restoredExam)) throw new BackupError('문제 학습 기록의 형식이 올바르지 않아요.');
       // Backups made before mock tests existed keep the current mock records.
-      const restoredMock = json.mock === undefined ? mockState : json.mock;
+      const restoredMock = json.mock === undefined ? mockState : mergeMockBackup(json.mock, json.mockStorageSchema === 2, loadMockState());
       if (!Core.validMockState(restoredMock)) throw new BackupError('모의고사 기록의 형식이 올바르지 않아요.');
       if (!confirm('백업으로 복원할까요? 현재 학습 기록과 가져온 단어장이 백업 내용으로 교체됩니다.')) return;
       // Feed the validated payload through Core's storage boundary as well.
@@ -96,12 +96,12 @@
       // Backups from before review scheduling carry only "known" words.
       Core.seedReviews(restored, Core.localDay());
       const previous = state, previousExam = examState, previousMock = mockState;
-      const before = [...studyKeys(), EXAM_KEY, MOCK_KEY].map(key => [key, storage.getItem(key)]);
+      const before = [...studyKeys(), EXAM_KEY, ...mockStorageKeys].map(key => [key, storage.getItem(key)]);
       state = restored;
       state.settings = value.settings || {autoSpeak:false};
       try {
         storage.setItem(EXAM_KEY, JSON.stringify(restoredExam));
-        storage.setItem(MOCK_KEY, JSON.stringify(restoredMock));
+        if (json.mock !== undefined) replaceMockState(restoredMock);
         if (!persist({replaceState:true})) throw new Error('Restore unavailable');
       } catch (_) {
         state = previous;

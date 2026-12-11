@@ -396,12 +396,18 @@
   });
 
   main.addEventListener('input', event => {
+    if (event.target.id === 'mock-jump-round') {
+      event.target.removeAttribute('aria-invalid');
+      const note = document.getElementById('mock-jump-note');
+      if (note) note.textContent = '';
+    }
     if (event.target.id === 'cloze-input' && session?.type === 'cloze') session.input = event.target.value;
     if (event.target.id === 'import-name') draft.name = event.target.value;
     if (event.target.id === 'import-text') { draft.text = event.target.value; updatePreview(); }
   });
 
   main.addEventListener('submit', event => {
+    if (event.target.id === 'mock-jump-form') { event.preventDefault(); jumpToMock(event.target); return; }
     if (event.target.id === 'cloze-form') { event.preventDefault(); gradeCloze(); return; }
     if (event.target.id !== 'import-form') return;
     event.preventDefault();

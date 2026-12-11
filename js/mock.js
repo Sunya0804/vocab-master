@@ -9,41 +9,66 @@
   const MOCK_RC_MS = 75 * 60 * 1000;
   // Silence after each Part 1/2 item and after each Part 3/4 question, as on the test.
   const MOCK_GAP = {item:5000, question:8000};
-  const mockBanks = Object.fromEntries(MOCK_TESTS.map(n => [n, {status:'idle', units:[], items:[]}]));
+  // The release includes complete files for every listed round. Read the selected bank on demand.
+  const mockBanks = Object.fromEntries(MOCK_TESTS.map(n => [n, {status:'available', units:[], items:[]}]));
   let mockState = {attempts:[], progress:{}}, mockRun = null;
   let mockAudioGeneration = 0, mockAudioTimer, mockVoiceCleanup = null, mockClock;
 
-  function loadMockState() {
+  // Keep rounds understood by v66 in its original key. An old offline tab can
+  // still save its legacy snapshot, but it cannot overwrite a new-round draft.
+  const MOCK_LEGACY_LIMIT = 145;
+  const MOCK_NEW_KEY = 'vocab-master-mock-wave2';
+  const mockStorageKeys = [MOCK_KEY, MOCK_NEW_KEY];
+  const mockKeyFor = test => Number(test) <= MOCK_LEGACY_LIMIT ? MOCK_KEY : MOCK_NEW_KEY;
+
+  function readMockPartition(key) {
     let raw;
     try {
-      raw = storage.getItem(MOCK_KEY);
+      raw = storage.getItem(key);
       if (!raw) return {attempts:[], progress:{}};
       const value = JSON.parse(raw);
       if (!Core.validMockState(value)) throw new Error('Invalid mock state');
       return value;
     } catch (_) {
-      if (raw) try { storage.setItem(MOCK_KEY + '-corrupt', raw); } catch (_) { /* Keep the current storage. */ }
+      if (raw) try { storage.setItem(key + '-corrupt', raw); } catch (_) { /* Keep the current storage. */ }
       return {attempts:[], progress:{}};
     }
   }
 
-  function saveMockState() {
-    try { storage.setItem(MOCK_KEY, JSON.stringify(mockState)); }
-    catch (_) { toast('모의고사 기록을 저장하지 못했어요. 저장 공간을 확인해 주세요.'); }
+  function loadMockState() {
+    const legacy = readMockPartition(MOCK_KEY), extension = readMockPartition(MOCK_NEW_KEY);
+    return {attempts:[...legacy.attempts, ...extension.attempts].sort((a,b) => a.at-b.at),
+      progress:{...legacy.progress, ...extension.progress}};
   }
 
-  // Home cards only need to know whether a test exists; HEAD avoids downloading the full tests.
-  function checkMockBanks() {
-    for (const n of MOCK_TESTS) {
-      const bank = mockBanks[n];
-      if (bank.status !== 'idle') continue;
-      bank.status = 'checking';
-      fetch(`./questions/mock/mock-${n}.json`, {method:'HEAD'})
-        .then(response => { if (bank.status === 'checking') bank.status = response.status === 404 ? 'empty' : 'available'; })
-        // Offline: the file may still be in the cache from an earlier visit, so let the card try.
-        .catch(() => { if (bank.status === 'checking') bank.status = 'available'; })
-        .finally(() => { if (location.hash === '#/exam') render(); });
-    }
+  function mergeMockBackup(value, includesNewRounds, current) {
+    if (value === undefined) return current;
+    if (includesNewRounds || !Core.validMockState(value) ||
+        value.attempts.some(a => a.test > MOCK_LEGACY_LIMIT) ||
+        Object.keys(value.progress).some(test => Number(test) > MOCK_LEGACY_LIMIT)) return value;
+    // A v66 backup predates the new partition; restoring it must not erase
+    // later-round attempts or drafts that could not be present in that file.
+    const currentNew = current.attempts.filter(a => a.test > MOCK_LEGACY_LIMIT);
+    const currentDrafts = Object.entries(current.progress).filter(([test]) => Number(test) > MOCK_LEGACY_LIMIT);
+    return {attempts:[...value.attempts, ...currentNew].sort((a,b) => a.at-b.at),
+      progress:{...value.progress, ...Object.fromEntries(currentDrafts)}};
+  }
+
+  function replaceMockState(value) {
+    for (const key of mockStorageKeys) storage.setItem(key, JSON.stringify({
+      attempts:value.attempts.filter(a => mockKeyFor(a.test) === key),
+      progress:Object.fromEntries(Object.entries(value.progress).filter(([test]) => mockKeyFor(test) === key))
+    }));
+  }
+
+  function saveMockState(test) {
+    try {
+      const key = mockKeyFor(test), latest = readMockPartition(key);
+      latest.attempts = [...latest.attempts.filter(a => a.test !== test), ...mockState.attempts.filter(a => a.test === test)].sort((a,b) => a.at-b.at);
+      if (mockState.progress[test]) latest.progress[test] = mockState.progress[test];
+      else delete latest.progress[test];
+      storage.setItem(key, JSON.stringify(latest));
+    } catch (_) { toast('모의고사 기록을 저장하지 못했어요. 저장 공간을 확인해 주세요.'); }
   }
 
   const validMockChoiceOrder = q => q.choiceOrder === undefined || Array.isArray(q.choiceOrder)
@@ -68,13 +93,10 @@
     const {choiceOrder:order} = q;
     if (!order) return q;
     const letterFor = value => String.fromCharCode(65 + order.indexOf(value.charCodeAt(0) - 65));
-    const explain = q.explain.replace(/\(([A-D])\)|\b([A-D])(?=[은는이가]|번 보기)|((?:정답은|정답이|따라서)\s*)([A-D])(?=\s|[,.이다가]|$)/g,
-      (match, wrapped, bare, prefix, trailing) => {
-        const value = wrapped || bare || trailing;
-        if (value.charCodeAt(0) - 65 >= order.length) return match;
-        const label = letterFor(value);
-        return wrapped ? `(${label})` : (prefix || '') + label;
-      });
+    // Only a leading parenthesized answer label denotes an option. Bare letters
+    // elsewhere can name a chart row, shipment, or variable (e.g. "C는 38달러").
+    const explain = q.explain.replace(/^\(([A-D])\)/, (match, value) =>
+      value.charCodeAt(0) - 65 < order.length ? `(${letterFor(value)})` : match);
     const ko = Array.isArray(q.ko?.choices) ? {...q.ko, choices:order.map(index => q.ko.choices[index])} : q.ko;
     return {...q, choices:order.map(index => q.choices[index]), ko, explain, answer:order.indexOf(q.answer)};
   }
@@ -121,9 +143,24 @@
   const attemptsFor = n => mockState.attempts.filter(a => a.test === n);
   const scoreOf = attempt => ({lc:Core.mockScore(attempt.lc), rc:Core.mockScore(attempt.rc)});
 
+  function jumpToMock(form) {
+    const input = form.querySelector('#mock-jump-round');
+    const note = form.querySelector('#mock-jump-note');
+    const value = input.value.trim(), round = Number(value);
+    if (!/^[0-9]{1,3}$/.test(value) || !Object.hasOwn(mockBanks, round)) {
+      input.setAttribute('aria-invalid', 'true');
+      note.textContent = `1~${MOCK_TESTS.length} 사이의 회차 번호를 입력해 주세요.`;
+      input.focus();
+      return;
+    }
+    input.removeAttribute('aria-invalid');
+    note.textContent = '';
+    location.hash = `#/exam/mock/${round}`;
+  }
+
   function renderMockHome() {
     for (const n of new Set(mockState.attempts.map(a => a.test))) {
-      if (['idle', 'checking', 'available'].includes(mockBanks[n].status)) void loadMockTest(n);
+      if (['idle', 'available'].includes(mockBanks[n].status)) void loadMockTest(n);
     }
     // Tests in progress or already taken stay visible, topped up to five; the rest fold away.
     const touched = n => mockState.progress[n] || attemptsFor(n).length;
@@ -132,16 +169,19 @@
     shown.sort((a, b) => a - b);
     const rest = MOCK_TESTS.filter(n => !shown.includes(n));
     return `<section class="mock-home" aria-labelledby="mock-title"><h2 id="mock-title">실전 모의고사</h2><p class="exam-note">200문항 · LC 약 45분 음성이 이어서 나오고 RC는 75분이에요. 모두 새로 쓴 문제예요.</p>
+      <form id="mock-jump-form" class="mock-jump-form"><label for="mock-jump-round">회차 번호</label><div class="mock-jump-fields">
+        <input id="mock-jump-round" inputmode="numeric" autocomplete="off" aria-describedby="mock-jump-note" placeholder="1~${MOCK_TESTS.length}"><button type="submit" class="secondary">이동</button>
+      </div><p id="mock-jump-note" role="status"></p></form>
       ${mockCards(shown)}${rest.length ? `<details class="mock-more" data-mock-more${mockListOpen ? ' open' : ''}><summary>나머지 ${rest.length}회 펼쳐 보기</summary>${mockCards(rest)}</details>` : ''}${renderMockWeakness()}</section>`;
   }
 
   function mockCards(tests) {
     return `<div class="mock-cards">${tests.map(n => {
         const bank = mockBanks[n], latest = attemptsFor(n).at(-1), progress = mockState.progress[n];
-        const empty = bank.status === 'empty', checking = bank.status === 'idle' || bank.status === 'checking';
-        const status = empty ? '준비 중' : checking ? '확인 중' : progress ? `이어 풀기 · ${Object.keys(progress.answers).length}/200` : '응시하기';
+        const empty = bank.status === 'empty';
+        const status = empty ? '준비 중' : progress ? `이어 풀기 · ${Object.keys(progress.answers).length}/200` : '응시하기';
         const score = latest && scoreOf(latest);
-        return `<div class="mock-card${empty ? ' is-empty' : ''}" data-mock-test="${n}">${empty || checking ? `<span class="mock-card-title">${n}회</span>` : `<a class="mock-card-title" href="#/exam/mock/${n}">${n}회</a>`}
+        return `<div class="mock-card${empty ? ' is-empty' : ''}" data-mock-test="${n}">${empty ? `<span class="mock-card-title">${n}회</span>` : `<a class="mock-card-title" href="#/exam/mock/${n}">${n}회</a>`}
           <span class="mock-card-status">${status}</span>${score ? `<a class="mock-card-score" href="#/exam/mock/${n}/result">최근 ${score.lc + score.rc}점 · ${day(latest.at)}</a>` : ''}</div>`;
       }).join('')}</div>`;
   }
@@ -174,12 +214,53 @@
         ? '이어서 풀던 회차와 현재 문제판이 달라요. 저장된 선택은 유지되지만 일부 문제·보기 표현이나 순서가 달라졌을 수 있어요. 원하면 처음부터 다시 풀 수 있어요.'
         : '응시 당시와 현재 문제판이 달라요. 제출 당시 점수와 선택 기록은 유지되고, 아래 복습에는 현재 문제·보기·해설이 표시돼요.'}</p>`;
 
-  function startMock(n) {
-    if (!MOCK_TESTS.includes(n) || mockBanks[n].status !== 'ready') return;
+  // Load only the six images belonging to the chosen exam, before timed audio.
+  const readyMockPhotos = new Set(), pendingMockPhotos = new Map();
+  const startingMocks = new Set();
+  function ensureMockPhoto(path) {
+    if (readyMockPhotos.has(path)) return Promise.resolve(true);
+    if (pendingMockPhotos.has(path)) return pendingMockPhotos.get(path);
+    const img = new Image();
+    const load = new Promise(resolve => {
+      let timer, settled = false;
+      const finish = ok => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        img.onload = img.onerror = null;
+        if (ok) readyMockPhotos.add(path);
+        resolve(ok);
+      };
+      timer = setTimeout(() => finish(false), 12000);
+      img.onerror = () => finish(false);
+      img.onload = () => finish(img.naturalWidth > 0);
+      img.src = path;
+    }).finally(() => pendingMockPhotos.delete(path));
+    pendingMockPhotos.set(path, load);
+    return load;
+  }
+  async function verifyMockPhotos(n) {
+    const entries = mockBanks[n].lc.filter(unit => unit.part === 1);
+    return (await Promise.all(entries.map(unit => ensureMockPhoto(unit.entry.image)))).every(Boolean);
+  }
+  async function startMock(n) {
+    if (!MOCK_TESTS.includes(n) || mockBanks[n].status !== 'ready' || startingMocks.has(n)) return;
     if (progressOf(n) && !confirm(`${n}회 진행 기록을 지우고 처음부터 시작할까요?`)) return;
+    if (n > MOCK_LEGACY_LIMIT) {
+      const routeBeforeCheck = location.hash;
+      startingMocks.add(n);
+      let ready = false;
+      try { ready = await verifyMockPhotos(n); }
+      finally { startingMocks.delete(n); }
+      if (location.hash !== routeBeforeCheck) return;
+      if (!ready) {
+        toast('Part 1 그림 6장을 모두 불러와야 시작할 수 있어요. 연결을 확인하고 다시 시도해 주세요.');
+        return;
+      }
+    }
     stopMock();
     mockState.progress[n] = {answers:{}, section:'lc', unit:0, rcEndsAt:null, revision:mockBanks[n].revision ?? 0};
-    saveMockState();
+    saveMockState(n);
     const route = `#/exam/mock/${n}`;
     mockRun = null;
     if (location.hash !== route) { location.hash = route; return; }
@@ -284,8 +365,18 @@
   function answerMock(no, index) {
     const p = mockRun && progressOf(mockRun.test), item = p && mockBanks[mockRun.test].items[no];
     if (!item || !Number.isInteger(index) || index < 0 || index >= choiceCount(item.part) || mockLocked(no, p)) return;
+    if (item.part === 1 && !readyMockPhotos.has(item.unit.entry.image)) {
+      const path = item.unit.entry.image;
+      const img = document.querySelector('.mock-unit .exam-photo');
+      if (img?.getAttribute('src') === path && img.complete && img.naturalWidth > 0) readyMockPhotos.add(path);
+      else {
+        void ensureMockPhoto(path);
+        toast('그림을 먼저 불러온 뒤 답을 선택해 주세요. 아직 답은 저장되지 않았어요.');
+        return;
+      }
+    }
     p.answers[no] = item.q.choiceOrder?.[index] ?? index;
-    saveMockState();
+    saveMockState(mockRun.test);
     noteActivity('exam');
     refreshMock();
   }
@@ -296,7 +387,7 @@
     const units = unitsOf(mockBanks[mockRun.test], p.section), next = p.unit + step;
     if (next < 0 || next >= units.length) return;
     p.unit = next;
-    saveMockState();
+    saveMockState(mockRun.test);
     render();
     window.scrollTo(0, 0);
   }
@@ -306,7 +397,7 @@
     if (!item || item.unit.section !== p.section || p.section === 'lc' && !mockRun.fallback) return;
     p.unit = unitsOf(mockBanks[mockRun.test], p.section).indexOf(item.unit);
     mockRun.sheet = false;
-    saveMockState();
+    saveMockState(mockRun.test);
     render();
     // The first question of a set opens at its passage; later ones scroll to the question itself.
     if (item.no === item.unit.first) window.scrollTo(0, 0);
@@ -326,7 +417,7 @@
     stopMockAudio();
     p.section = 'rc-intro';
     p.unit = 0;
-    saveMockState();
+    saveMockState(mockRun.test);
     render();
     window.scrollTo(0, 0);
   }
@@ -337,7 +428,7 @@
     p.section = 'rc';
     p.unit = 0;
     p.rcEndsAt = Date.now() + MOCK_RC_MS;
-    saveMockState();
+    saveMockState(mockRun.test);
     render();
     window.scrollTo(0, 0);
   }
@@ -365,7 +456,7 @@
     const right = from => bank.items.slice(from, from + 100).filter(item => pickedMockChoice(item, p.answers) === item.q.answer).length;
     mockState.attempts.push({test:n, at:Date.now(), answers:p.answers, lc:right(1), rc:right(101), revision:p.revision ?? 0});
     delete mockState.progress[n];
-    saveMockState();
+    saveMockState(n);
     mockRun = null;
     if (timeUp) toast('시간이 끝나 답안을 제출했어요.');
     location.hash = `#/exam/mock/${n}/result`;
@@ -375,9 +466,24 @@
 
   const activeMockAudio = token => token === mockAudioGeneration && mockRun?.playing && mockRun.route === location.hash && !document.hidden;
 
-  function playMock() {
+  async function playMock() {
     const run = mockRun, p = run && progressOf(run.test);
     if (!p || p.section !== 'lc' || run.fallback || !supportsSpeech || document.hidden || run.route !== location.hash) return;
+    if (run.test > MOCK_LEGACY_LIMIT && mockBanks[run.test].lc.some(u => u.part === 1 && !readyMockPhotos.has(u.entry.image))) {
+      if (run.checkingPhotos) return;
+      run.checkingPhotos = true;
+      run.status = 'Part 1 그림을 확인하고 있어요';
+      refreshMock();
+      let ready = false;
+      try { ready = await verifyMockPhotos(run.test); }
+      finally { run.checkingPhotos = false; }
+      if (run !== mockRun || p !== progressOf(run.test) || p.section !== 'lc' || run.route !== location.hash || document.hidden) return;
+      if (!ready) {
+        run.status = 'Part 1 그림을 불러오지 못했어요. 연결을 확인하고 다시 시도해 주세요.';
+        refreshMock();
+        return;
+      }
+    }
     stopMockAudio();
     stopExamAudio();
     haltListening();
@@ -404,7 +510,7 @@
         done:() => {
           if (p.unit < mockBanks[run.test].lc.length - 1) {
             p.unit++;
-            saveMockState();
+            saveMockState(run.test);
             run.playing = false;
             render();
             window.scrollTo(0, 0);

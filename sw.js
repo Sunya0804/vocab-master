@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v66-toeic-practice';
+const CACHE_VERSION = 'vocab-master-shell-v67-mock-expansion';
 const PACKAGE_CACHE = 'vocab-master-packages';
 const QUESTION_CACHE = 'vocab-master-questions';
 // The expanded banks keep their own cache so a first online visit to the

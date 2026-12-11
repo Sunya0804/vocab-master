@@ -25,7 +25,7 @@ function renderStats() {
 
 window.addEventListener('storage', event => {
   if (!ready || location.hash !== '#/stats' || event.storageArea !== storage) return;
-  if (event.key === MOCK_KEY || event.key === null) mockState = loadMockState();
+  if (event.key === null || mockStorageKeys.includes(event.key)) mockState = loadMockState();
   if (event.key === EXAM_KEY || event.key === null) examState = loadExamState();
-  if ([null, MOCK_KEY, EXAM_KEY].includes(event.key)) render();
+  if ([null, ...mockStorageKeys, EXAM_KEY].includes(event.key)) render();
 });
