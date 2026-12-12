@@ -421,7 +421,7 @@
   }
 
   function saveExamState() {
-    try { storage.setItem(EXAM_KEY, JSON.stringify(examState)); }
+    try { storage.setItem(EXAM_KEY, JSON.stringify(examState)); globalThis.CloudSync?.changed(); }
     catch (_) { toast('문제 기록을 저장하지 못했어요. 저장 공간을 확인해 주세요.'); }
   }
 

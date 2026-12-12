@@ -335,7 +335,7 @@
       session = null;
       persist({replaceState:true}); render(); toast('학습 기록을 초기화했어요.');
     } else if (action === 'reset-exam' && confirm('문제 풀이 횟수, 첫 시도 정답률과 틀린 문제 기록을 모두 초기화할까요? 단어 학습 기록은 유지됩니다.')) {
-      try { storage.removeItem(EXAM_KEY); }
+      try { storage.removeItem(EXAM_KEY); globalThis.CloudSync?.changed(); }
       catch (_) { toast('문제 기록을 지우지 못했어요. 저장 공간과 브라우저 설정을 확인해 주세요.'); return; }
       stopExamAudio(); examSession = null; examState = {answers:{}};
       render(); toast('문제 기록을 초기화했어요.');
@@ -534,7 +534,10 @@
     }, 0);
   });
   window.addEventListener('offline', () => toast('오프라인이에요. 저장된 단어장은 계속 학습할 수 있어요.'));
-  window.addEventListener('online', () => toast('다시 연결되었어요.'));
+  window.addEventListener('online', () => {
+    toast('다시 연결되었어요.');
+    if (ready) globalThis.resumeCloudSync?.();
+  });
 
   async function init() {
     Core = window.Core;
@@ -581,6 +584,7 @@
       if (builtins.length < entries.length) toast('일부 단어장을 불러오지 못했어요. 연결 후 새로고침해 주세요.');
     } catch (_) { toast('기본 단어장을 불러오지 못했어요. 연결 후 새로고침해 주세요.'); }
     ready = true;
+    globalThis.resumeCloudSync?.();
     if (!location.hash || location.hash === '#main') history.replaceState(null, '', '#/home');
     if (location.hash.startsWith('#/exam') && !learningRouteBank(location.hash)) ensureExamBanks();
     render();
