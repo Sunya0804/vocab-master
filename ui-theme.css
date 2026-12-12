@@ -1,0 +1,41 @@
+/* Global palettes; the classic option keeps style.css tokens, including OS dark mode. */
+html[data-app-theme="indigo"]{
+  --bg:#edf1fd;--surface:#fff;--raised:#f6f7fe;--ink:#1e2643;--secondary:#4e5e79;--muted:#4e5e79;
+  --line:#d9e0f2;--primary:#4147b4;--primary-ink:#fff;--learning-soft:#e8eaff;--learning-on:#353a9b;
+  --success:#176140;--success-bg:#e7f5ec;--danger:#9a373d;--danger-bg:#fff0f0;
+  --highlight:#dce2ff;color-scheme:light
+}
+html[data-app-theme="sage"]{
+  --bg:#e9f1ea;--surface:#fffcf3;--raised:#f4f8ef;--ink:#202f25;--secondary:#4b6154;--muted:#4b6154;
+  --line:#d7e3d8;--primary:#18624e;--primary-ink:#fff;--learning-soft:#dcefe4;--learning-on:#175746;
+  --success:#176140;--success-bg:#e1f2e6;--danger:#9a373d;--danger-bg:#fff0e9;--highlight:#ddeddb;--shadow:0 1px 2px rgba(0,0,0,.05);color-scheme:light
+}
+html[data-app-theme="amber"]{
+  --bg:#20232d;--surface:#282d39;--raised:#303645;--ink:#f0f2f8;--secondary:#b9c1d1;--muted:#b9c1d1;
+  --line:#434b5e;--primary:#ffc57e;--primary-ink:#231a12;--learning-soft:#44362e;--learning-on:#ffcf99;
+  --success:#a9ecc6;--success-bg:#214131;--danger:#ffbebe;--danger-bg:#4f2e39;--highlight:#554031;--shadow:none;--shadow-segment:none;--shadow-float:0 8px 24px rgb(0 0 0 / 40%);color-scheme:dark
+}
+@media(prefers-color-scheme:dark){
+  html[data-app-theme="indigo"]{
+    --bg:#23273b;--surface:#2b3147;--raised:#333a52;--ink:#f0f2fa;--secondary:#c0c8dd;--muted:#b8c2d9;
+    --line:#4c5674;--primary:#bbc4ff;--primary-ink:#1c2341;--learning-soft:#3c4469;--learning-on:#d3d9ff;
+    --success:#abe8c1;--success-bg:#213d35;--danger:#ffc2c4;--danger-bg:#4b303c;--highlight:#444e78;color-scheme:dark
+  }
+  html[data-app-theme="sage"]{
+    --bg:#232e29;--surface:#293730;--raised:#34443c;--ink:#f0f4e8;--secondary:#c5d5c9;--muted:#bdcdbf;
+    --line:#4d6055;--primary:#9de2c4;--primary-ink:#183b2c;--learning-soft:#344f43;--learning-on:#b3ebd3;
+    --success:#b2e6b9;--success-bg:#294635;--danger:#ffbdbd;--danger-bg:#4c343a;--highlight:#3a5848;color-scheme:dark
+  }
+}
+html[data-app-theme="classic"]{--learning-soft:var(--raised);--learning-on:var(--primary)}
+.app-theme-control{margin-bottom:8px}
+.app-theme-preview{display:flex;align-items:center;gap:8px;padding:8px;width:max-content;background:var(--bg);border:1px solid var(--line);border-radius:8px;color:var(--ink)}
+.app-theme-preview span,.app-theme-preview i{display:block;width:20px;height:20px;border:1px solid var(--line);border-radius:6px}
+.app-theme-preview span{background:var(--surface)}.app-theme-preview i{background:var(--primary)}
+.settings-section .app-theme-status{margin:4px 0 0;font-size:.8rem}
+.settings-section .app-theme-status:empty{display:none}
+/* Match the settings palette for the independent sound preview controls. */
+.sound-previews{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.sound-previews button{flex:1 0 auto;min-height:44px;font-size:.8125rem;padding:6px 10px}
+.settings-section :is(.sound-help,.sound-status){margin:5px 0 0;color:var(--secondary);font-size:.8rem}
+.settings-section .sound-status:empty{display:none}

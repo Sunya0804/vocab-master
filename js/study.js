@@ -256,6 +256,7 @@
     if (s.index === s.questions.length - 1) completeSession();
     persist();
     render();
+    globalThis.AppSounds?.answer(s.lastCorrect);
     quizAnnouncement.textContent = `문제 ${s.index + 1}. ${s.lastCorrect ? '정답이에요' : `오답이에요. 정답: ${q.cloze.answer}`}`;
     main.querySelector('#cloze-next')?.focus({preventScroll:true});
   }
@@ -310,6 +311,7 @@
     });
     const feedback = correct ? '정답이에요' : `오답이에요. 정답: ${question.answer}`;
     main.querySelector('.answer-feedback').textContent = feedback;
+    globalThis.AppSounds?.answer(correct);
     quizAnnouncement.textContent = `문제 ${s.index + 1}. ${feedback}`;
     quizTimer = setTimeout(() => {
       if (session !== s || location.hash !== s.route) return;

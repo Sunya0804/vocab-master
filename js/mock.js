@@ -431,6 +431,7 @@
   function startMockRc() {
     const p = mockRun && progressOf(mockRun.test);
     if (!p || p.section !== 'rc-intro') return;
+    globalThis.AppSounds?.prepare();
     p.section = 'rc';
     p.unit = 0;
     p.rcEndsAt = Date.now() + MOCK_RC_MS;
@@ -465,6 +466,7 @@
     saveMockState(n);
     mockRun = null;
     if (timeUp) toast('시간이 끝나 답안을 제출했어요.');
+    globalThis.AppSounds?.complete();
     location.hash = `#/exam/mock/${n}/result`;
   }
 

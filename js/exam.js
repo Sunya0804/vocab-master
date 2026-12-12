@@ -453,7 +453,9 @@
     saveExamState();
     noteActivity('exam');
     render();
-    quizAnnouncement.textContent = `채점 완료. ${examTargets(set).length}문항 중 ${examTargets(set).filter(i => s.picks[i] === set.questions[i].answer).length}문항 정답`;
+    const targets=examTargets(set), right=targets.filter(i=>s.picks[i]===set.questions[i].answer).length;
+    globalThis.AppSounds?.answer(right===targets.length);
+    quizAnnouncement.textContent = `채점 완료. ${targets.length}문항 중 ${right}문항 정답`;
     document.querySelector('#exam-feedback')?.focus({preventScroll:true});
   }
 
@@ -524,6 +526,7 @@
     saveExamState();
     noteActivity('exam');
     render();
+    globalThis.AppSounds?.answer(correct);
     quizAnnouncement.textContent = `${correct ? '정답' : '오답'}. 정답 ${String.fromCharCode(65 + q.answer)}`;
     document.querySelector('#exam-next')?.focus({preventScroll:true});
   }

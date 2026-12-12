@@ -7,36 +7,6 @@
   };
   const LEVELS = {all:'전체', basic:'기초', intermediate:'중급', advanced:'고급'};
   const SET_SIZE = 10;
-  const THEME_KEY = 'vocab-master-learning-theme';
-  const THEMES = {indigo:'인디고 (기본)', sage:'세이지', amber:'앰버 (어두운 화면)'};
-  let themeOverride = null;
-  function theme() {
-    try {
-      const name = themeOverride ?? window.localStorage.getItem(THEME_KEY);
-      return Object.hasOwn(THEMES,name) ? name : 'indigo';
-    } catch (_) { return themeOverride ?? 'indigo'; }
-  }
-  function themeSetting() {
-    const selected=theme();
-    return '<section class="settings-section"><h2>문법·회화 화면</h2>'
-      + '<p id="learning-theme-help">이 브라우저에서 문법·회화 탭에만 적용돼요. 문제와 학습 기록은 바뀌지 않아요.</p>'
-      + '<div class="field learning-theme-control"><label class="field-label" for="learning-theme-select">화면 테마</label>'
-      + '<select id="learning-theme-select" aria-describedby="learning-theme-help">'
-      + Object.entries(THEMES).map(([id,label])=>'<option value="'+id+'"'+(id===selected?' selected':'')+'>'+label+'</option>').join('')
-      + '</select></div><div class="learning-theme-preview" data-learning-theme="'+selected+'"><span></span><b aria-hidden="true">Aa</b><i aria-hidden="true"></i></div>'
-      + '<p class="learning-theme-status" role="status" id="learning-theme-status"></p></section>';
-  }
-  function setTheme(event) {
-    if (event.target.id!=='learning-theme-select'||!Object.hasOwn(THEMES,event.target.value)) return;
-    const value=event.target.value;
-    let saved=true;
-    themeOverride=value;
-    try { window.localStorage.setItem(THEME_KEY,value); themeOverride=null; } catch (_) { saved=false; }
-    const preview=document.querySelector('.learning-theme-preview');
-    if(preview) preview.dataset.learningTheme=value;
-    const status=document.getElementById('learning-theme-status');
-    if(status) status.textContent=saved ? '테마를 저장했어요.' : '이 탭에 적용했어요. 브라우저가 저장을 허용하지 않아 다시 열면 유지되지 않아요.';
-  }
   const KINDS = {completion:'문장 완성', correction:'오류 고치기', equivalence:'같은 뜻 찾기', meaning:'문맥 속 의미', reply:'알맞은 응답', next:'대화 이어가기', intent:'말하는 의도', register:'알맞은 말투'};
   const NAV = [['toeic', '토익', '#/exam'], ['grammar', '문법', '#/exam/grammar'], ['conversation', '회화', '#/exam/conversation']];
   const makeView = () => ({level:'all', expanded:null, topicInfo:new Map(), run:null, entries:null, pending:null, error:null, notice:'', volatile:null, storageWarning:false, reveal:false});
@@ -262,7 +232,7 @@
         + (v.error.discard ? button('clear', '이어 풀기 위치만 지우기', {id:'learning-clear'}) : '')
         + button('catalog', '주제 목록으로', {id:'learning-error-back'}) + '</div></div>';
     } else view = v.run ? renderRun(bank,v) : catalog(bank,v);
-    return '<div class="learning-workspace" data-learning-theme="' + theme() + '" data-learning-bank="' + bank + '">' + nav(bank) + '<section class="learning-panel" aria-label="' + BANKS[bank].title + '"' + (v.pending || manifest.status==='loading' ? ' aria-busy="true"' : '') + '>' + view + '</section></div>';
+    return '<div class="learning-workspace" data-learning-bank="' + bank + '">' + nav(bank) + '<section class="learning-panel" aria-label="' + BANKS[bank].title + '"' + (v.pending || manifest.status==='loading' ? ' aria-busy="true"' : '') + '>' + view + '</section></div>';
   }
 
   function persist(bank, draft) {
@@ -399,6 +369,7 @@
       if (!entry) return;
       try {
         const {correct} = window.LearningBank.record(bank,entry,s.selected,s);
+        globalThis.AppSounds?.answer(correct);
         v.run = {...s,checked:true,correct:s.correct + Number(correct)};
         v.notice = '';
         v.volatile = null;
@@ -438,17 +409,7 @@
     refresh = rerender;
     host.addEventListener('click',click);
     host.addEventListener('change',selection);
-    host.addEventListener('change',setTheme);
     window.addEventListener('storage',event => {
-      if (event.key===THEME_KEY || event.key===null) {
-        const scope=host.querySelector('.learning-workspace');
-        const picker=host.querySelector('#learning-theme-select');
-        const preview=host.querySelector('.learning-theme-preview');
-        if (scope) scope.dataset.learningTheme=theme();
-        if (picker) picker.value=theme();
-        if (preview) preview.dataset.learningTheme=theme();
-        if (event.key!==null) return;
-      }
       if (!window.LearningBank || (event.key !== null && event.key !== window.LearningBank.KEY)) return;
       try { if (event.storageArea !== window.localStorage) return; } catch (_) { return; }
       const bank = currentBank();
@@ -470,5 +431,5 @@
       redraw(bank,'learning-heading');
     });
   }
-  window.LearningUI = Object.freeze({nav,render,mount,leave,bankFromHash,themeSetting});
+  window.LearningUI = Object.freeze({nav,render,mount,leave,bankFromHash});
 })();

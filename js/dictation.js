@@ -29,6 +29,7 @@ main.addEventListener('submit', event => {
   Core.recordAnswer(state, item.pkgId, item.word, s.lastCorrect);
   if (s.lastCorrect) s.correct++; else s.missed.push(item);
   persist(); render();
+  globalThis.AppSounds?.answer(s.lastCorrect);
   quizAnnouncement.textContent = s.lastCorrect ? '정답이에요' : `오답이에요. 정답: ${Core.dictationAnswer(item.word)}`;
   main.querySelector('[data-action="dictation-next"]')?.focus();
 });

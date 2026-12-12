@@ -176,7 +176,9 @@ main.addEventListener('click', event => {
       const choice = Number(button.dataset.contextIndex);
       if (!q.choices[choice]) return;
       s.answered = choice;
-      if (q.choices[choice] === q.sense) s.correct++;
+      const correct=q.choices[choice]===q.sense;
+      if (correct) s.correct++;
+      globalThis.AppSounds?.answer(correct);
       render();
       contextFocus('#context-feedback');
     } else if (button.dataset.contextAction === 'next' && s.answered !== null) {
