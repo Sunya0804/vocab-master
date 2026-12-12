@@ -31,11 +31,8 @@ html:is([data-page=search],[data-page=settings]) #main{
 .search-query:focus-within{outline:2px solid var(--primary);outline-offset:2px}
 #word-search{flex:1;min-width:0;min-height:44px;border:none;background:none;color:inherit;font:inherit;padding:0;outline:none}
 #word-search::-webkit-search-cancel-button{opacity:1;cursor:pointer}
-.search-language{grid-template-columns:repeat(2,1fr);gap:0;background:var(--segment);border-radius:10px;margin:0}
-.search-language button{background:none;border:3px solid transparent;color:var(--secondary);font:inherit;font-size:14px;border-radius:10px}
-.search-language button[aria-pressed=true]{
-  background:var(--surface);background-clip:padding-box;border-color:transparent;color:var(--ink);font-weight:500
-}
+#public-dictionary-form:has(#search-scope[hidden]){grid-template-columns:minmax(0,1fr) auto}
+#public-dictionary-form:has(#search-scope[hidden]) .search-query{grid-column:auto}
 #dictionary-suggestions:empty,#public-dictionary-result:empty{display:none}
 .suggestion-anchor{position:relative}
 #dictionary-suggestions:not(:empty){
@@ -56,11 +53,11 @@ html:is([data-page=search],[data-page=settings]) #main{
   display:block;position:relative;background:transparent;border:none;border-radius:14px;
   padding:12px 16px;color:var(--ink);line-height:1.5;min-height:44px
 }
-.search-result:has(>.search-result-title){padding-right:44px}
-.search-result:has(>.search-result-title)::after{
-  content:"";position:absolute;top:calc(50% - 3px);right:22px;width:7px;height:7px;
-  border:solid var(--secondary);border-width:1.5px 1.5px 0 0;transform:rotate(45deg)
+.search-results li:has(>.star-button){
+  display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:center;padding-right:8px
 }
+.search-results .search-result:has(+.star-button){padding-right:4px}
+.search-results .star-button{width:44px;height:44px}
 .search-result :is(strong,span),.search-result .search-match-meaning{font-size:inherit}
 .search-result strong{font-weight:500}
 .search-result-title{display:inline}
@@ -74,7 +71,6 @@ html:is([data-page=search],[data-page=settings]) #main{
 @media(min-width:600px){
   #public-dictionary-form{grid-template-columns:minmax(0,1fr) 180px auto}
   .search-query{grid-column:auto}
-  .search-language{width:186px}
   .search-groups{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
