@@ -22,7 +22,7 @@ function harness(init=false){
 }
 const tick=()=>new Promise(r=>setImmediate(r));
 test('automatic sound is opt-in, but previews can be played while muted',async()=>{
-  const h=harness();h.audio.answer(true);await tick();assert.equal(h.instances(),0);
+  const h=harness();h.audio.answer(true);h.audio.complete();await tick();assert.equal(h.instances(),0);
   h.preview('correct');await tick();assert.equal(h.instances(),1);
   assert.deepEqual(h.pitches,[523.25,783.99]);assert.equal(h.records.has(key),false);
 });

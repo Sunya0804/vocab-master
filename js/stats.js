@@ -200,11 +200,65 @@ function mobileStats(stats, books, trend) {
   </div>`;
 }
 
+function statsLevels(pkg) {
+  const names = Core.dayLevels(pkg);
+  if (!names.some(Boolean)) return '<small>레벨 구분이 없는 단어장이에요.</small>';
+  // Match the Day grouping on the home screen, including mixed CEFR Days.
+  const levels = new Map(), seen = new Set();
+  Core.chunkDays(pkg.words).forEach((words, index) => {
+    const name = names[index] || '기타';
+    if (!levels.has(name)) levels.set(name, {total:0, studied:0, known:0});
+    const level = levels.get(name);
+    level.total++;
+    if (state.progress[`${pkg.id}:${index}`]?.studied) level.studied++;
+    for (const word of words) {
+      const id = Core.learningWordId(pkg.id, word);
+      if (state.known[id] && !seen.has(id)) {
+        seen.add(id);
+        level.known++;
+      }
+    }
+  });
+  return `<table class="stats-levels"><caption>레벨별 진행</caption>
+    <thead><tr><th scope="col">레벨</th><th scope="col">학습한 Day</th><th scope="col">아는 단어</th></tr></thead>
+    <tbody>${Array.from(levels, ([name, level]) => `<tr><th scope="row">${escape(name)}</th>
+      <td>${level.studied} / ${level.total}</td><td>${level.known}개</td></tr>`).join('')}</tbody>
+  </table>`;
+}
+
+function statsBook(book, pkg) {
+  const title = `<h4>${escape(book.name)}</h4>`;
+  if (book.totalDays === null) {
+    return `<section class="stats-book">${title}<p>${discoveryFinished ? '저장되지 않은 단어장이에요. 연결 후 진행률을 확인해 주세요.' : '단어장을 불러오고 있어요.'}</p></section>`;
+  }
+  return `<section class="stats-book">${title}
+    ${meter(book.studiedDays, book.totalDays, `${book.name} 학습 진행률`)}
+    <p>학습한 Day ${book.studiedDays} / ${book.totalDays} · 아는 단어 ${book.known}개</p>
+    ${!book.studiedDays && !book.known ? '<small>아직 학습 기록이 없어요.</small>' : ''}
+    ${statsLevels(pkg)}
+  </section>`;
+}
+
+function statsBooks(books, list) {
+  const groups = {영어:[], 독일어:[]};
+  books.forEach((book, index) => {
+    const pkg = list[index];
+    const language = pkg.lang?.startsWith('de') ? '독일어' : '영어';
+    groups[language].push(statsBook(book, pkg));
+  });
+  return Object.entries(groups).map(([language, cards]) => `<section class="stats-language">
+    <h3>${language}</h3>
+    ${cards.length ? `<div class="stats-books">${cards.join('')}</div>` : `<p class="session-note">아직 ${language} 단어장이 없어요.</p>`}
+  </section>`).join('');
+}
+
 function renderStats() {
   void discoverWordbooks();
-  const stats = Core.learningStats(state, packages(), examState, mockState);
+  const list = packages();
+  const stats = Core.learningStats(state, list, examState, mockState);
   const books = `<div class="section-heading"><h2>단어장별 진행률</h2></div><p class="session-note">${escape(discoveryNotice('단어장마다 학습한 Day와 아는 단어 수예요.'))}</p>
-    ${discoveryFinished && packages().some(pkg => !packageReady(pkg)) ? '<button data-action="discover-retry">다시 불러오기</button>' : ''}<div class="stats-books">${stats.books.map(book => `<section class="stats-book"><h3>${escape(book.name)}</h3>${book.totalDays === null ? '<p>저장되지 않은 단어장이에요. 연결 후 진행률을 확인해 주세요.</p>' : `${meter(book.studiedDays, book.totalDays, `${book.name} 학습 진행률`)}<p>학습한 Day ${book.studiedDays} / ${book.totalDays} · 아는 단어 ${book.known}개</p>${!book.studiedDays && !book.known ? '<small>아직 학습 기록이 없어요.</small>' : ''}`}</section>`).join('') || '<p>단어장을 가져오면 진행률을 확인할 수 있어요.</p>'}</div>`;
+    ${discoveryFinished && list.some(pkg => !packageReady(pkg)) ? '<button data-action="discover-retry">다시 불러오기</button>' : ''}
+    ${statsBooks(stats.books, list)}`;
   const trend = stats.scores.length ? `<p class="session-note">회차별 최근 응시 기록 · 점수는 예상 환산치예요.</p><ul class="chart-legend"><li class="chart-lc">LC</li><li class="chart-rc">RC (점선)</li><li class="chart-total">합계</li></ul>${mockTrendSVG(stats.scores)}<div class="stats-table-wrap"><table class="stats-table"><caption class="sr-only">회차별 최근 점수</caption><thead><tr><th scope="col">회차</th><th scope="col">LC</th><th scope="col">RC</th><th scope="col">합계</th></tr></thead><tbody>${stats.scores.map(s => `<tr><th scope="row">${s.test}회</th><td>${s.lc}</td><td>${s.rc}</td><td>${s.total}</td></tr>`).join('')}</tbody></table></div>` : '';
   if (statsDesktop?.matches) return desktopStats(stats, books, trend);
   return mobileStats(stats, books, trend);
