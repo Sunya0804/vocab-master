@@ -1,0 +1,52 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function validCount(n) {
+      return n is int && n >= 1 && n <= 64;
+    }
+
+    // CloudMerge.partIds accepts exactly these five sections, each indexed from zero.
+    function validCounts(counts) {
+      let sections = ['state', 'custom', 'exam', 'mock', 'extraPractice'];
+      return counts is map
+        && counts.keys().hasAll(sections) && counts.keys().hasOnly(sections)
+        && validCount(counts.state) && validCount(counts.custom)
+        && validCount(counts.exam) && validCount(counts.mock)
+        && validCount(counts.extraPractice);
+    }
+
+    function validManifest(data) {
+      let fields = ['version', 'counts', 'hash', 'epoch'];
+      return data.keys().hasAll(fields) && data.keys().hasOnly(fields)
+        && data.version is int && data.version == 1
+        && validCounts(data.counts)
+        && data.hash is string && data.hash.matches('^[0-9a-f]{64}$')
+        && data.epoch is string
+        && data.epoch.matches('^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$');
+    }
+
+    function validPart(partId, data) {
+      // CloudMerge.split emits up to 512 KiB of UTF-8 per part. Allow 640 KiB.
+      return partId.matches('^(state|custom|exam|mock|extraPractice)-(0|[1-9]|[1-5][0-9]|6[0-3])$')
+        && data.keys().hasOnly(['text']) && data.keys().hasAll(['text'])
+        && data.text is string && data.text != ''
+        && data.text.toUtf8().size() <= 655360;
+    }
+
+    match /vocabMaster/{uid} {
+      allow get, delete: if owner(uid);
+      allow create, update: if owner(uid) && validManifest(request.resource.data);
+
+      match /parts/{partId} {
+        // Account deletion must be able to list and remove even orphaned parts.
+        allow get, list, delete: if owner(uid);
+        allow create, update: if owner(uid) && validPart(partId, request.resource.data);
+      }
+    }
+    // Unmatched paths and queries across user manifests have no allow rule.
+  }
+}
