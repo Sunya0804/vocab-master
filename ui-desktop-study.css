@@ -157,9 +157,8 @@
   .day-actions .day-card-resume { order: 1; }
   .day-actions + .german-guide { width: 100%; }
   .day-word-heading { width: 100%; margin: 20px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
-  .day-counts span { display: inline-block; padding: 8px 0; margin-right: 24px; color: var(--secondary); }
-  .day-counts span:first-child { color: var(--ink); font-weight: 500; border-bottom: 2px solid; }
-  .day-counts b { font-weight: 400; font-size: 12px; color: var(--muted); }
+  .day-counts { column-gap: 20px; }
+  .day-counts button:hover { color: var(--primary); }
   .day-word-heading .toggle-label { color: var(--secondary); min-height: 0; padding-bottom: 8px; }
   .day-word-heading input, .day-words.word-list input { width: 16px; height: 16px; accent-color: var(--primary); margin: 0; }
   html[data-page=day] .day-words.word-list {
@@ -173,7 +172,7 @@
     border-radius: 0 0 14px 14px;
     background: var(--surface);
   }
-  .day-columns[hidden], .day-words.word-list .word-row {
+  .day-columns[hidden], .day-words.word-list .word-row:where(:not([hidden])) {
     display: grid !important;
     grid-template-columns: var(--word-columns);
     align-items: center;
