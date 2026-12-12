@@ -631,9 +631,9 @@
     const answer=escape(q.cloze.answer), typed=escape(input.trim()), code=escape(lang);
     const picked=`<strong lang="${code}">${typed}</strong>`;
     const right=`<strong lang="${code}">${answer}</strong>`;
-    const publicCue=s.publicContrast;
+    const publicCue=s.publicContrast, hidden=!s.answered;
     let body;
-    if(info.spacing)body=`<p>단어 사이의 띄어쓰기를 확인해 보세요. 이 빈칸의 정답은 ${right}예요.</p>`;
+    if(info.spacing)body=`<p>단어 사이의 띄어쓰기를 확인해 보세요.${hidden?'':` 이 빈칸의 정답은 ${right}예요.`}</p>`;
     else if(info.unknown){
       if(publicCue?.status==='ready'){
         const sense=publicCue.data.entries.flatMap(part=>part.senses.map(sense=>({...sense,pos:part.pos}))).slice(0,3);
@@ -653,6 +653,8 @@
     }else body=`<p>${picked} · ${escape([info.pos,info.meaning].filter(Boolean).join(' · '))}</p>${info.usage?`<p>${escape(info.usage)}</p>`:''}
       ${info.example?`<p class="cloze-contrast-example"><small>${info.book?'단어장 예문':'앱 예문'}</small> · ${escape(info.example)}${info.translation?` · ${escape(info.translation)}`:''}</p>`:''}
       ${info.other?.length?`<details class="cloze-other-meanings"><summary>다른 뜻 보기</summary><ul>${info.other.map(other=>`<li>${escape([other.pos,other.meaning].filter(Boolean).join(' · '))}${other.example?` · ${escape(other.example)}`:''}</li>`).join('')}</ul></details>`:''}`;
+    // Until the learner gives up, name only what the typed word means, never the answer.
+    if(hidden)return `<aside class="cloze-contrast" aria-label="입력한 단어 설명">${body}</aside>`;
     return `<aside class="cloze-contrast" aria-label="오답 표현 설명">${body}
       <p>이 예문의 표현: ${right}${q.word[1]?` · ${escape(q.sense||q.word[1])}`:''}</p>
       ${info.targetNote?`<p>${escape(info.targetNote)}</p>`:''}
@@ -660,15 +662,15 @@
   }
 
   function refreshClozeContrast(s,q){
-    if(session!==s||location.hash!==s.route||s.questions[s.index]!==q||!s.answered)return;
+    if(session!==s||location.hash!==s.route||s.questions[s.index]!==q||!(s.answered||s.tried))return;
     const slot=main.querySelector('#cloze-contrast-slot');
-    if(slot)slot.innerHTML=clozeContrast(q,s.input,s);
+    if(slot)slot.innerHTML=clozeContrast(q,s.answered?s.input:s.tried,s);
   }
   function checkOtherClozeBooks(s,q) {
     const route=globalThis.ClozeRouting;
-    const initial=knownContrast(q,s.input);
+    const typed=s.answered?s.input:s.tried, initial=knownContrast(q,typed);
     const available=sameLanguageBooks(q.pkgId).filter(pkg=>!packageReady(pkg)&&pkg.file);
-    if(!route||!initial?.unknown||!available.length||s.input.trim().length>70)return;
+    if(!route||!initial?.unknown||!available.length||typed.trim().length>70)return;
     s.localContrastPending=true;refreshClozeContrast(s,q);
     clozeRoutingIndex ||= fetch('./data/cloze-lookup.json').then(r=>{
       if(!r.ok)throw Error('wordbook route index');
@@ -676,23 +678,24 @@
     }).catch(()=>{clozeRoutingIndex=null;return null;});
     void clozeRoutingIndex.then(async index=>{
       if(!index||session!==s||s.questions[s.index]!==q)return;
-      const ids=route.candidates(index,s.input,clozeLanguage(q.pkgId));
+      const ids=route.candidates(index,typed,clozeLanguage(q.pkgId));
       const shortlisted=available.filter(book=>ids.includes(book.id));
       // Books are lazy and often cumulative. Stop after the first exact registered match.
       for(const book of shortlisted){
         if(session!==s||s.questions[s.index]!==q)break;
         await loadPackages([book.id]);
-        if(!knownContrast(q,s.input)?.unknown)break;
+        if(!knownContrast(q,typed)?.unknown)break;
       }
     }).catch(()=>{}).finally(()=>{s.localContrastPending=false;refreshClozeContrast(s,q);});
   }
   async function lookupClozeContrast(){
     const s=session;
-    if(s?.type!=='cloze'||!s.answered||s.lastCorrect||s.skippedUnknown||s.publicContrast?.status==='loading'||!globalThis.PublicDictionary)return;
+    const typed=s?.answered?s.input:s?.tried;
+    if(s?.type!=='cloze'||!typed||s.lastCorrect||s.skippedUnknown||s.publicContrast?.status==='loading'||!globalThis.PublicDictionary)return;
     const q=s.questions[s.index],lang=clozeLanguage(q.pkgId);
-    if(!knownContrast(q,s.input)?.unknown)return;
+    if(!knownContrast(q,typed)?.unknown)return;
     s.publicContrast={status:'loading'};refreshClozeContrast(s,q);
-    const result=await PublicDictionary.lookup(lang,s.input);
+    const result=await PublicDictionary.lookup(lang,typed);
     if(session!==s||s.questions[s.index]!==q)return;
     s.publicContrast=result;refreshClozeContrast(s,q);
   }
@@ -722,16 +725,18 @@
       return `<span class="cloze-blank"><span aria-hidden="true">${shown ? escape(mask) : `빈칸 ${chars.filter(letter).length}글자`}</span><span class="sr-only">빈칸 ${chars.filter(letter).length}글자${shown ? `, ${escape(shown)}로 시작` : ''}</span></span>`;
     }).join('');
     const shape=`총 ${length}글자 · ${groups.length}단어`;
-    const feedback = !s.answered ? escape(s.notice || '예문 뜻을 보고 빈칸에 들어갈 단어를 입력해 주세요')
-      : s.lastCorrect ? `${icon('check')} 정답이에요 · 학습 완료`
+    const feedback = !s.answered ? s.tried && !s.notice ? `${icon('x')} 오답이에요 · 다시 입력하거나 모르겠어요를 눌러 정답을 확인하세요`
+        : escape(s.notice || '예문 뜻을 보고 빈칸에 들어갈 단어를 입력해 주세요')
+      : s.lastCorrect ? `${icon('check')} 정답이에요 · ${s.tries ? '다시 시도해서 맞혔어요' : '학습 완료'}`
       : s.skippedUnknown ? `${escape(s.notice || (repeatingReview(s) ? '다시 확인해 보세요' : '모르겠어요로 저장했어요'))} · 정답 <strong lang="${lang}">${escape(q.cloze.answer)}</strong>`
       : `${icon('x')} 오답이에요 · 정답 <strong lang="${lang}">${escape(q.cloze.answer)}</strong> · 내 답 <span lang="${lang}">${escape(s.input.trim())}</span>`;
     const prompt = `빈칸에 들어갈 ${escape(languageName(q.pkgId))} 단어`;
     return `${questionHeader(s, '예문 빈칸', '학습 나가기')}<div class="question-body cloze-body">
       <section class="cloze-card${s.answered ? ` is-${s.lastCorrect ? 'correct' : 'incorrect'}` : ''}" aria-label="예문 빈칸 문제"><div class="example-line"><p class="cloze-sentence" lang="${lang}">${sentence}</p>${s.answered ? speaker(q.exWord[3], q.pkgId) : ''}</div>${s.answered ? '' : `<p class="cloze-shape" id="cloze-shape">${shape}</p>`}${q.exWord[4] ? `<p class="cloze-translation" lang="ko">${escape(q.exWord[4])}</p>` : ''}${s.answered ? `<div class="cloze-word"><span class="english" lang="${lang}">${escape(q.word[0])}</span>${posBadge(q.word)}${speaker(q.word[0], q.pkgId)}</div><p class="card-meaning">${escape(q.word[1])}</p>${q.sense ? `<p class="cloze-sense">이 예문의 뜻 · ${escape(q.sense)}</p>` : ''}` : ''}</section>
       <div class="cloze-entry"><form id="cloze-form" class="cloze-form" novalidate><label class="sr-only" for="cloze-input">${prompt}</label><div class="cloze-row"><input id="cloze-input" type="text" placeholder="${prompt}" lang="${lang}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="${escape(s.input)}" aria-describedby="cloze-feedback${s.answered ? '' : ' cloze-shape'}" ${s.answered ? 'readonly' : ''}><button type="submit" class="primary" ${s.answered ? 'disabled' : ''}>확인</button></div></form>
-      <p id="cloze-feedback" class="answer-feedback${!s.answered && !s.notice ? ' sr-only' : ''}">${feedback}</p>
-      ${s.answered && !s.lastCorrect && !s.skippedUnknown ? `<div id="cloze-contrast-slot" aria-live="polite">${clozeContrast(q,s.input,s)}</div>` : ''}
+      <p id="cloze-feedback" class="answer-feedback${!s.answered && !s.notice && !s.tried ? ' sr-only' : ''}">${feedback}</p>
+      ${!s.answered && s.tried ? `<div id="cloze-contrast-slot" aria-live="polite">${clozeContrast(q,s.tried,s)}</div>`
+        : s.answered && !s.lastCorrect && !s.skippedUnknown ? `<div id="cloze-contrast-slot" aria-live="polite">${clozeContrast(q,s.input,s)}</div>` : ''}
       ${s.answered ? `<button class="primary" id="cloze-next" data-action="cloze-next">${s.index + 1 >= s.questions.length ? '결과 보기' : '다음 문제'} ${icon('arrow-right')}</button>` : `<div class="cloze-tools"><button class="secondary" type="button" data-action="cloze-unknown">모르겠어요</button><button class="secondary" id="cloze-hint" data-action="cloze-hint" ${s.hint >= maxHint ? 'disabled' : ''}>힌트 보기 · ${s.hint}/${maxHint}</button></div><p class="sr-only">힌트를 보면 첫 글자부터 최대 두 글자까지 보여요.</p>`}</div></div>`;
   }
 
@@ -740,14 +745,30 @@
     if (!s || s.type !== 'cloze' || s.answered || s.finished) return;
     const q = s.questions[s.index];
     if (!unknown && !s.input.trim()) { s.notice = '답을 입력해 주세요.'; render(); main.querySelector('#cloze-input')?.focus({preventScroll:true}); return; }
-    s.answered = true;
+    const right = !unknown && Core.clozeCorrect(s.input, q.cloze.answer, packageLang(q.pkgId).startsWith('de'));
     s.notice = '';
+    if (!unknown && !right) {
+      // Keep the answer hidden: explain the typed word and let the learner try again or give up.
+      s.tries = (s.tries || 0) + 1;
+      s.tried = s.input.trim();
+      s.publicContrast = null;
+      render();
+      checkOtherClozeBooks(s,q);
+      globalThis.AppSounds?.answer(false);
+      quizAnnouncement.textContent = `문제 ${s.index + 1}. 오답이에요. 다시 입력하거나 모르겠어요를 눌러 정답을 확인하세요.`;
+      const input = main.querySelector('#cloze-input');
+      input?.focus({preventScroll:true}); input?.select?.();
+      return;
+    }
+    s.answered = true;
     s.skippedUnknown=unknown;
-    s.lastCorrect = !unknown && Core.clozeCorrect(s.input, q.cloze.answer, packageLang(q.pkgId).startsWith('de'));
+    s.lastCorrect = right;
+    // Only a first-try answer counts as correct; a later fix still records the miss.
+    const firstTry = right && !s.tries;
     const repeat = repeatingReview(s);
     if (!repeat) {
-      Core.recordClozeAnswer(state,q.pkgId,q.word,s.lastCorrect,undefined,{unknown,example:q.exWord,sense:q.sense});
-      if (s.lastCorrect) s.correct++;
+      Core.recordClozeAnswer(state,q.pkgId,q.word,firstTry,undefined,{unknown,example:q.exWord,sense:q.sense});
+      if (firstTry) s.correct++;
       else {
         s.missed.push({pkgId:q.pkgId,word:q.word,savedCloze:{cloze:q.cloze,exWord:q.exWord,sense:q.sense}});
         if (s.review) s.questions.push(q);
@@ -758,7 +779,6 @@
     const saved=repeat || persist();
     if(!saved && unknown)s.notice='이 단어를 저장하지 못했어요.';
     render();
-    if(!unknown && !s.lastCorrect)checkOtherClozeBooks(s,q);
     if(!unknown)globalThis.AppSounds?.answer(s.lastCorrect);
     quizAnnouncement.textContent = `문제 ${s.index + 1}. ${s.lastCorrect ? '정답이에요' : `오답이에요. 정답: ${q.cloze.answer}`}`;
     main.querySelector('#cloze-next')?.focus({preventScroll:true});
@@ -767,7 +787,7 @@
   function nextCloze() {
     const s=session;
     if(s?.type!=='cloze'||!s.answered)return;
-    Object.assign(s,{index:s.index+1,answered:false,hint:0,input:'',notice:'',lastCorrect:null,skippedUnknown:false,publicContrast:null,localContrastPending:false});
+    Object.assign(s,{index:s.index+1,answered:false,hint:0,input:'',notice:'',lastCorrect:null,skippedUnknown:false,publicContrast:null,localContrastPending:false,tries:0,tried:''});
     render();
     main.querySelector('#cloze-input, [data-action="retry-quiz"]:not(:disabled), [data-action="return"]')?.focus({preventScroll:true});
   }

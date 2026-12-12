@@ -702,3 +702,28 @@ test('cloze keeps identical retry, skips missing examples and continues with car
   assert.equal(api.session.items[0].word[0],'paper');
   assert.match(context.reviewPicker(1),/value="cloze" checked/);
 });
+
+test('a wrong cloze answer hides the answer until the learner gives up, and records one miss',()=>{
+  const words=[['apple','사과','명사','An apple a day.'],['book','책','명사','Read the book.']];
+  const {api,main,context,start}=dailyReview(words);
+  start('cloze');
+  const s=api.session, q=s.questions[0], answer=q.cloze.answer;
+  const reviewBefore=JSON.stringify(api.state.review['demo:'+q.word[0]]);
+  s.input='zzz';context.gradeCloze();
+  assert.equal(s.answered,false);
+  assert.equal(s.tried,'zzz');
+  assert.match(main.innerHTML,/다시 입력하거나 모르겠어요를 눌러 정답을 확인하세요/);
+  assert.doesNotMatch(main.innerHTML.replace(/<input[^>]*>/g,''),new RegExp('>'+answer+'<'));
+  assert.equal(JSON.stringify(api.state.review['demo:'+q.word[0]]),reviewBefore);
+  s.input=answer;context.gradeCloze();
+  assert.equal(s.answered,true);
+  assert.match(main.innerHTML,/다시 시도해서 맞혔어요/);
+  assert.equal(s.correct,0);
+  assert.equal(s.missed.length,1);
+  context.nextCloze();
+  assert.equal(s.tries,0);
+  s.input='zzz';context.gradeCloze();
+  context.gradeCloze(true);
+  assert.equal(s.skippedUnknown,true);
+  assert.match(main.innerHTML,new RegExp('정답 <strong[^>]*>'+s.questions[1].cloze.answer));
+});
