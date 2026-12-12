@@ -129,6 +129,7 @@ function screenHarness() {
         builtins=[{id:'de', name:'독일어', lang:'de-DE', words:[['Größe','크기']]}]; ready=true; discoveryFinished=true;},
       route(hash) {location.hash=hash; render(); return main.innerHTML;},
       input(text) {session.input=text;}, getState() {return state;},
+      dictationDiff,
       books(value) {builtins=value;},
       mock() {mockState={attempts:[{test:1,at:1,answers:{},lc:80,rc:70}],progress:{}};},
       restore(value) {return restoreBackup({text:async () => JSON.stringify(value)});},
@@ -137,11 +138,12 @@ function screenHarness() {
     vm.runInContext(source, context, {filename:file});
   }
   context.memory = memory;
+  context.window.localStorage = memory;
   // This VM has no IndexedDB. Supply the committed snapshot boundary used by restore.
   context.snapshotRequest = async operation => operation({add(copy){context.snapshot=copy;return {result:1};}},[])?.result;
   context.screens.setup();
   return {ui:context.screens, element, saved, get snapshot(){return context.snapshot;}, submit(){for(const fn of handlers.submit) fn({target:{id:'dictation-form'}, preventDefault(){}});},
-    click(action){const button = {dataset:{action}, disabled:false}; for(const fn of handlers.click) fn({target:{closest(selector){
+    click(action,rate){const button = {dataset:{action,rate}, disabled:false}; for(const fn of handlers.click) fn({target:{closest(selector){
       const specific = /data-action="([\w-]+)"/.exec(selector); return !specific || specific[1] === action ? button : null;
     }}});},
     hide(){context.document.hidden=true; for(const fn of documentHandlers.visibilitychange || []) fn();},
@@ -178,6 +180,111 @@ test('dictation hides answers until graded, persists one miss, supports retry an
   h.ui.input('GROESSE'); h.submit();
   assert.equal(h.ui.getState().wrong['de:Größe'].streak, 1);
   assert.match(h.element.innerHTML, /정답이에요/);
+});
+
+test('dictation autoplays once per question or retry, respecting autoSpeak and the selected rate', () => {
+  const h = screenHarness();
+  h.ui.books([{id:'de', lang:'de-DE', name:'독일어', words:[['Größe','크기'],['Haus','집']]}]);
+  h.ui.getState().settings.autoSpeak = true;
+  const route = '#/dictation/de/0';
+  h.ui.route(route);
+  h.ui.route(route);
+  h.click('dictation-hint');
+  h.submit();
+  assert.equal(h.spoken.length,1);
+  assert.equal(h.spoken[0].lang,'de-DE');
+  assert.equal(h.spoken[0].rate,.85);
+  h.click('dictation-rate','0.7');
+  h.click('dictation-play');
+  assert.equal(h.spoken[1].rate,.7);
+  h.click('dictation-skip');
+  h.click('dictation-next');
+  assert.equal(h.spoken[2].rate,.7);
+  assert.notEqual(h.spoken[2].text,h.spoken[0].text);
+  h.click('dictation-skip');
+  h.click('dictation-next');
+  assert.equal(h.spoken.length,3);
+  h.click('dictation-retry');
+  assert.equal(h.spoken.length,4);
+  assert.doesNotMatch(h.element.innerHTML,/첫 글자/);
+});
+
+test('manual dictation remembers a device speed, rejects invalid rates and leaves listening alone', () => {
+  const h=screenHarness();
+  h.saved.set('vocab-master-listen','unchanged');
+  h.saved.set('vocab-master-dictation-rate','2');
+  h.ui.route('#/dictation/de/0');
+  assert.equal(h.spoken.length,0);
+  h.click('dictation-play');
+  assert.equal(h.spoken[0].rate,.85);
+  h.click('dictation-rate','1');
+  h.click('dictation-rate','1.2');
+  h.ui.route('#/dictation/de/00');
+  assert.equal(h.spoken.length,1);
+  assert.match(h.element.innerHTML,/data-rate="1" aria-pressed="true">1.0배/);
+  h.click('dictation-play');
+  assert.equal(h.spoken[1].rate,1);
+  assert.equal(h.saved.get('vocab-master-listen'),'unchanged');
+});
+
+test('a hint keeps typed input, reveals only the initial and marks even a correct result', () => {
+  const h=screenHarness();
+  h.ui.route('#/dictation/de/0');
+  h.ui.input('gr');
+  h.click('dictation-hint');
+  h.click('dictation-hint');
+  assert.match(h.element.innerHTML,/첫 글자 .*?>G<\/strong>/);
+  assert.match(h.element.innerHTML,/value="gr"/);
+  assert.doesNotMatch(h.element.innerHTML,/Größe|크기/);
+  h.ui.input('groesse');
+  h.submit();
+  h.click('dictation-next');
+  assert.match(h.element.innerHTML,/힌트를 쓴 문제 · 1개[\s\S]*1번[\s\S]*Größe[\s\S]*정답/);
+  assert.match(h.element.innerHTML,/1문제 중 1개 정답/);
+});
+
+test('skip discards typed text, grades once, reveals the answer and waits for Next', () => {
+  const h=screenHarness();
+  h.ui.route('#/dictation/de/0');
+  h.submit();
+  assert.match(h.element.innerHTML,/답을 입력해 주세요/);
+  h.ui.input('Größe');
+  h.click('dictation-hint');
+  h.click('dictation-skip');
+  h.click('dictation-skip');
+  h.submit();
+  assert.match(h.element.innerHTML,/입력 없음[\s\S]*Größe[\s\S]*크기/);
+  assert.equal(h.ui.getState().wrong['de:Größe'].miss,1);
+  assert.equal(h.focus(),'[data-action="dictation-next"]');
+  h.click('dictation-next');
+  assert.match(h.element.innerHTML,/힌트를 쓴 문제 · 1개[\s\S]*Größe[\s\S]*오답/);
+  h.click('dictation-retry');
+  h.ui.input('groesse');
+  h.submit();
+  h.click('dictation-next');
+  assert.doesNotMatch(h.element.innerHTML,/힌트를 쓴 문제/);
+  assert.equal(h.ui.getState().wrong['de:Größe'].streak,1);
+});
+
+test('spelling feedback aligns omissions, insertions and replacements and escapes typed HTML', () => {
+  const h=screenHarness();
+  const diff = (a,b,german=false) => JSON.parse(JSON.stringify(h.ui.dictationDiff(a,b,german)));
+  assert.deepEqual(diff('cat','cart').filter(pair=>pair[2]),[[null,'r',true]]);
+  assert.deepEqual(diff('cart','cat').filter(pair=>pair[2]),[['r',null,true]]);
+  assert.deepEqual(diff('GROESSX','Größe',true).filter(pair=>pair[2]),[['X','e',true]]);
+  assert.deepEqual(diff('Müller','Mueller',true).filter(pair=>pair[2]),[]);
+  assert.deepEqual(diff('a b','ab',true).filter(pair=>pair[2]),[[' ',null,true]]);
+  h.ui.route('#/dictation/de/0');
+  h.ui.input('groessx');
+  h.submit();
+  assert.match(h.element.innerHTML,/class="dictation-pair">ss<\/span><mark>x<\/mark>/);
+  assert.match(h.element.innerHTML,/class="dictation-pair">ß<\/span><mark>e<\/mark>/);
+  h.click('dictation-next');
+  h.click('dictation-retry');
+  h.ui.input('<img>');
+  h.submit();
+  assert.match(h.element.innerHTML,/내 답[\s\S]*<mark>&lt;<\/mark>[\s\S]*정답/);
+  assert.doesNotMatch(h.element.innerHTML,/<img>/);
 });
 
 test('dictation stops its speech when the document is hidden or the page is left', () => {
