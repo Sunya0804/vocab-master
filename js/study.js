@@ -171,9 +171,10 @@
         const title = group != null && (!position || units[position - 1].group !== group)
           ? `<h3 class="level-heading">${escape(group)}</h3>` : '';
         const active = String(key) === plan.active;
-        const note = active ? '오늘 학습' : count === words.length ? '완료' : progress?.studied ? '복습 남음' : count ? '학습 중' : '시작 전';
+        const inProgress = !progress?.studied && (progress?.studied === false || state.cardDrafts?.[`${pkg.id}:${key}`]);
+        const note = inProgress ? '학습 중' : active ? '오늘 학습' : progress?.studied ? (count === words.length ? '완료' : '복습 남음') : count ? '학습 중' : '시작 전';
         const sample = escape(words.slice(0, 3).map(word => word[0]).join(' · '));
-        return `${title}<a class="day-card" href="${dayHash(pkg.id, key)}" title="${sample}"${active ? ' aria-current="step"' : ''} aria-label="${escape(label)}, ${words.length}단어, 아는 단어 ${count}개, ${progress?.studied ? '학습 완료' : '학습 미완료'}, ${progress?.best != null ? `퀴즈 최고 ${progress.best}점` : '퀴즈 기록 없음'}">
+        return `${title}<a class="day-card" href="${dayHash(pkg.id, key)}" title="${sample}"${active ? ' aria-current="step"' : ''} aria-label="${escape(label)}, ${words.length}단어, 아는 단어 ${count}개, ${progress?.studied ? '학습 완료' : inProgress ? '학습 중' : '학습 미완료'}, ${progress?.best != null ? `퀴즈 최고 ${progress.best}점` : '퀴즈 기록 없음'}">
           <span class="day-number"><small>${byTopic ? 'Part' : 'Day'}</small>${escape(String(number || 1).padStart(2, '0'))}</span>
           <div><div class="day-title"><strong>${sample}</strong></div>
             <span class="study-wide day-percent" hidden>${count ? Math.round(count / words.length * 100) + '%' : ''}</span>
@@ -308,7 +309,7 @@
     if (session.dayKey) {
       const previous = state.progress[session.dayKey] || {};
       state.progress[session.dayKey] = session.type === 'cards'
-        ? {...previous, studied:true}
+        ? {...previous, studied:previous.studied === true || (session.index === session.items.length && session.unknown.length === 0)}
         : {...previous, best:Math.max(previous.best || 0, Math.round(session.correct / session.questions.length * 100))};
     }
   }
@@ -336,13 +337,16 @@
 
   function renderCards() {
     const s = session;
+    const undo = s.undo ? '<button class="card-undo" data-action="undo-card" aria-keyshortcuts="Z">되돌리기</button>' : '';
     const unknownLabel = s.review ? '잊었어요' : '몰라요';
     const knownLabel = s.review ? '기억나요' : '알아요';
     if (s.index >= s.items.length) {
       return `${back(s.returnHash, '돌아가기')}${intro('', '카드 학습 결과')}
-        <section class="result-hero"><span class="result-icon" aria-hidden="true">${icon('check')}</span><h2>카드 학습을 마쳤어요</h2><p>${escape(s.label)} · ${s.items.length}단어</p>
+        <section class="result-hero"><span class="result-icon" aria-hidden="true">${icon('check')}</span><h2>${s.unknown.length ? `${unknownLabel} 카드가 ${s.unknown.length}개 남았어요` : '카드 학습을 마쳤어요'}</h2><p>${escape(s.label)} · ${s.items.length}단어</p>
           <div class="result-counts"><div><strong>${s.known.length}</strong><span>${icon('check')} ${knownLabel}</span></div><div><strong>${s.confused.length}</strong><span>헷갈려요</span></div><div><strong>${s.unknown.length}</strong><span>${icon('rotate-ccw')} ${unknownLabel}</span></div></div>
         </section><div class="stack">
+          ${s.unknown.length ? `<button class="primary" data-action="unknown-cards">${unknownLabel} 단어 다시 보기 · ${s.unknown.length}개</button>` : ''}
+          ${undo}
           <button class="secondary" data-action="unknown-quiz" ${!s.unknown.length ? 'disabled' : ''}>모르는 단어 퀴즈${s.unknown.length ? ` · ${s.unknown.length}개` : ''}</button>
           <button class="secondary" data-action="session-confused-quiz" ${!s.confused.length ? 'disabled' : ''}>헷갈리는 단어 퀴즈${s.confused.length ? ` · ${s.confused.length}개` : ''}</button>
           <button data-action="return">돌아가기</button></div>`;
@@ -359,7 +363,7 @@
         <button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-controls="card-revealed" aria-label="${escape(word[0])}, ${s.revealed ? '뜻 가리기' : '탭해서 뜻 보기'}"><span class="eyebrow">${s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</span>${s.revealed ? '' : '<span class="card-hint"><span class="study-mobile">카드를 탭하면 뜻이 나타나요</span><span class="study-wide" hidden>뜻 보기</span></span>'}</button>
         <div class="card-run-revealed" id="card-revealed"${s.revealed ? '' : ' hidden'}>${s.revealed ? wordMeaningHTML(word, pkgId, false, true, {withExamples:true, senseExamples:true}) : ''}</div>
         ${s.revealed && (word[3] || word[4]) ? `<div class="study-wide card-example" hidden>${exampleHTML(word, false, true, pkgId)}</div>` : ''}
-        <div class="card-bottom card-run-controls"><span class="study-wide card-kind" hidden>${posBadge(word)}${level ? ` · ${escape(level)}` : ''}</span><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</div>
+        <div class="card-bottom card-run-controls">${undo}<span class="study-wide card-kind" hidden>${posBadge(word)}${level ? ` · ${escape(level)}` : ''}</span><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</div>
         <div class="study-actions card-rating-dock" role="group" aria-label="기억 여부 선택"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${unknownLabel}${retry}</button><button data-action="card-answer" data-answer="confused">헷갈려요${retry}</button><button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${knownLabel}${reviewHint(pkgId, word, true)}</button></div>
         ${grammar || relations ? `<div class="card-lookup-more">${grammar ? `<details><summary>문법 보기</summary>${grammar}</details>` : ''}${relations}</div>` : ''}
       </section>${cardSummary(s, knownLabel, unknownLabel)}
@@ -392,7 +396,7 @@
       const correct = s.answered && choice === question.answer;
       const incorrect = s.answered && choice === s.selected && choice !== question.answer;
       return `<button class="choice ${correct ? 'correct' : ''} ${incorrect ? 'incorrect' : ''}" data-action="answer" data-index="${index}" aria-disabled="${s.answered}"><span class="choice-number">${index + 1}</span><span class="choice-text">${escape(choice)}</span><span class="choice-result">${correct ? '정답' : incorrect ? '오답' : ''}</span></button>`;
-    }).join('')}</div><p class="answer-feedback">${s.answered ? s.selected === question.answer ? '정답이에요' : `정답: ${escape(question.answer)}` : '알맞은 답을 선택해 주세요'}</p><p class="session-note">오답은 2번 연속 맞히면 오답노트에서 졸업해요.</p></div>`;
+    }).join('')}</div><p class="answer-feedback">${s.answered ? s.selected === question.answer ? '정답이에요' : `정답: ${escape(question.answer)}` : '알맞은 답을 선택해 주세요'}</p><button class="primary full" data-action="quiz-next" aria-keyshortcuts="Enter"${s.answered && s.selected !== question.answer ? '' : ' hidden'}>다음</button><p class="session-note">오답은 2번 연속 맞히면 오답노트에서 졸업해요.</p></div>`;
   }
 
   let clozeRoutingIndex;
@@ -707,14 +711,25 @@
     main.querySelector('.answer-feedback').textContent = feedback;
     globalThis.AppSounds?.answer(correct);
     quizAnnouncement.textContent = `문제 ${s.index + 1}. ${feedback}`;
-    quizTimer = setTimeout(() => {
-      if (session !== s || location.hash !== s.route) return;
-      s.index++;
-      s.answered = false;
-      s.selected = null;
-      render();
-      main.querySelector('.choice, [data-action="retry-quiz"]:not(:disabled), [data-action="return"]')?.focus({preventScroll:true});
-    }, 800);
+    if (correct) quizTimer = setTimeout(() => nextQuiz(s), 800);
+    else {
+      const next = main.querySelector('[data-action="quiz-next"]');
+      next.hidden = false;
+      next.focus({preventScroll:true});
+      next.scrollIntoView?.({block:'nearest'});
+    }
+  }
+
+  function nextQuiz(s) {
+    // The final score is already saved, but the final feedback still needs dismissal.
+    if (!s || session !== s || s.type !== 'quiz' || !s.answered || location.hash !== s.route) return;
+    clearTimeout(quizTimer);
+    s.index++;
+    s.answered = false;
+    s.selected = null;
+    render();
+    window.scrollTo?.(0, 0);
+    main.querySelector('.choice, [data-action="retry-quiz"]:not(:disabled), [data-action="return"]')?.focus({preventScroll:true});
   }
 
   // 내 단어장: starred words of every wordbook, studied like a Day.

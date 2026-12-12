@@ -376,6 +376,7 @@
         const {correct} = window.LearningBank.record(bank,entry,s.selected,s);
         globalThis.AppSounds?.answer(correct);
         v.run = {...s,checked:true,correct:s.correct + Number(correct)};
+        noteActivity('exam');
         v.notice = '';
         v.volatile = null;
         v.storageWarning = false;

@@ -169,6 +169,64 @@
     } else save();
   }
 
+  // Capture only the entries a rating can change. Never roll back a whole book,
+  // other tabs' activity, or a star toggled between the rating and its undo.
+  function ratingEntries(source, id, run) {
+    const keys = ['known','wrong','confused','review'].map(field => [field, id]);
+    if (run.dayKey) keys.push(['progress', run.dayKey]);
+    if (run.checkpoint) keys.push(['cardDrafts', run.checkpoint.key]);
+    return keys.map(([field, key]) => {
+      const value = source[field][key];
+      return {field, key, value:value === undefined ? undefined : JSON.parse(JSON.stringify(value))};
+    });
+  }
+
+  function restoreRating(target, entries) {
+    for (const {field, key, value} of entries) {
+      if (value === undefined) delete target[field][key];
+      else target[field][key] = value;
+    }
+  }
+
+  function undoCard() {
+    const run = session, undo = run?.undo;
+    if (run?.type !== 'cards' || !undo) return;
+    withCardSaveLock(() => {
+      if (session !== run || run.undo !== undo || run.route !== location.hash) return;
+      const disk = Core.loadState(studyStore());
+      const day = disk.activity[undo.today];
+      const checkpoint = run.checkpoint;
+      const book = checkpoint && (builtins.find(pkg => pkg.id === checkpoint.pkg) || disk.custom.find(pkg => pkg.id === checkpoint.pkg));
+      const unit = book && Core.studyUnit(book, checkpoint.unit);
+      if ((checkpoint && (!unit || Core.cardDeckSignature(unit.words) !== checkpoint.deck))
+        || JSON.stringify(ratingEntries(disk, undo.id, run)) !== JSON.stringify(undo.after)
+        || !day || undo.increments.some(key => !day[key])) {
+        toast('저장된 학습 기록이 바뀌어 되돌릴 수 없어요.');
+        return;
+      }
+      const previous = state, baseline = savedState;
+      state = {...disk, settings:previous.settings};
+      savedState = JSON.parse(JSON.stringify(state));
+      restoreRating(state, undo.before);
+      for (const key of undo.increments) day[key]--;
+      if (!day.studied && undo.activity?.studied === undefined) delete day.studied;
+      if (!undo.activity && !Object.values(day).some(Boolean)) delete state.activity[undo.today];
+      if (!persist()) { state = previous; savedState = baseline; return; }
+      if (checkpoint) {
+        checkpoint.stored = state.cardDrafts[checkpoint.key] || null;
+        checkpoint.answers = [...(checkpoint.stored?.answers || [])];
+      }
+      run[undo.answer].pop();
+      run.index--;
+      run.revealed = undo.revealed;
+      run.finished = false;
+      run.undo = null;
+      render();
+      window.scrollTo?.(0, 0);
+      main.querySelector('[data-action="reveal"]')?.focus({preventScroll:true});
+    });
+  }
+
   function rateCard(button) {
     const run = session, position = run.index;
     const answer = button.dataset.answer === 'confused' ? 'confused' : button.dataset.known === 'true' ? 'known' : 'unknown';
@@ -197,8 +255,12 @@
         savedState = previousSavedState;
       }
       const item = run.items[position];
-      if (answer === 'confused') Core.recordConfused(state, item.pkgId, item.word);
-      else Core.markKnown(state, item.pkgId, item.word, answer === 'known', undefined, {review:run.review});
+      const id = Core.learningWordId(item.pkgId, item.word), today = Core.localDay();
+      const before = ratingEntries(state, id, run);
+      const activity = state.activity[today] && {...state.activity[today]};
+      if (answer === 'confused') Core.recordConfused(state, item.pkgId, item.word, today);
+      else Core.markKnown(state, item.pkgId, item.word, answer === 'known', today, {review:run.review});
+      const increments = ['studied','learned','reviewed'].filter(key => state.activity[today][key] > (activity?.[key] || 0));
       const revealed = run.revealed;
       run[answer].push(item);
       run.index++;
@@ -214,15 +276,22 @@
         }
       }
       const persisted = persist();
-      if (checkpoint && !persisted) {
-        state = previousState;
-        savedState = previousSavedState;
+      if (!persisted) {
+        if (checkpoint) {
+          state = previousState;
+          savedState = previousSavedState;
+        } else {
+          restoreRating(state, before);
+          if (activity) state.activity[today] = activity;
+          else delete state.activity[today];
+        }
         run.index = position;
         run[answer].pop();
         run.finished = false;
         run.revealed = revealed;
         return;
       }
+      run.undo = {id, today, answer, revealed, activity, increments, before, after:ratingEntries(state, id, run)};
       if (nextDraft) {
         checkpoint.stored = nextDraft;
         checkpoint.answers = nextDraft.answers;
@@ -328,7 +397,12 @@
     else if (action === 'start-quiz') location.hash = `#/quiz/${path(pkgId)}/${day}/${button.dataset.mode}`;
     else if (action === 'reveal') { session.revealed = !session.revealed; render(); main.querySelector('[data-action="reveal"]')?.focus({preventScroll:true}); }
     else if (action === 'card-answer' && session?.type === 'cards' && !session.finished) rateCard(button);
+    else if (action === 'undo-card') undoCard();
     else if (action === 'answer') answerQuiz(Number(button.dataset.index));
+    else if (action === 'quiz-next') nextQuiz(session);
+    else if (action === 'unknown-cards' && session?.type === 'cards' && session.finished) {
+      startSession('cards', session.unknown, {returnHash:session.returnHash, dayKey:session.dayKey, label:session.label, review:session.review});
+    }
     else if (action === 'return') location.hash = session.returnHash;
     else if (action === 'unknown-quiz') startSession('quiz', session.unknown, {returnHash:session.returnHash, label:'모르는 단어 복습'});
     else if (action === 'session-confused-quiz') startSession('quiz', session.confused, {returnHash:session.returnHash, label:'헷갈리는 단어'});
@@ -523,8 +597,41 @@
     }
   });
   document.addEventListener('keydown', event => {
-    if (examSession?.route === location.hash && examSession.questions.length && !examSession.finished && !event.repeat && !event.altKey && !event.ctrlKey && !event.metaKey
-      && !event.target.closest('input, select, textarea, [contenteditable]')) {
+    if (event.defaultPrevented || event.isComposing || event.target.closest('input, select, textarea, [contenteditable]')) return;
+    if (ready && session?.route === location.hash && !event.repeat && !event.altKey && !event.ctrlKey && !event.metaKey) {
+      const key = event.key;
+      if (session.type === 'quiz') {
+        if (!session.answered && /^[1-4]$/.test(key)) {
+          event.preventDefault();
+          answerQuiz(Number(key) - 1);
+          return;
+        }
+        if (key === 'Enter' && session.answered && session.selected !== session.questions[session.index].answer
+          && !event.target.closest('a, summary, button:not([data-action="quiz-next"]):not([data-action="answer"])')) {
+          event.preventDefault();
+          nextQuiz(session);
+          return;
+        }
+      } else if (session.type === 'cards') {
+        if ((key === 'z' || key === 'Z') && session.undo) {
+          event.preventDefault();
+          undoCard();
+          return;
+        }
+        if (!session.finished && /^[1-3]$/.test(key)) {
+          event.preventDefault();
+          main.querySelectorAll('[data-action="card-answer"]')[Number(key) - 1]?.click();
+          return;
+        }
+        if (!session.finished && (event.code === 'Space' || key === ' ')
+          && !event.target.closest('a, summary, button:not([data-action="reveal"])')) {
+          event.preventDefault();
+          main.querySelector('[data-action="reveal"]')?.click();
+          return;
+        }
+      }
+    }
+    if (examSession?.route === location.hash && examSession.questions.length && !examSession.finished && !event.repeat && !event.altKey && !event.ctrlKey && !event.metaKey) {
       const index = /^[1-4]$/.test(event.key) ? Number(event.key) - 1 : /^[a-d]$/i.test(event.key) ? event.key.toUpperCase().charCodeAt(0) - 65 : -1;
       if (index >= 0 && !examSession.answered && !EXAM_PARTS[examSession.part].sets && index < examSession.questions[examSession.index].choices.length) { event.preventDefault(); answerExam(index); return; }
       if (event.key === 'Enter' && examSession.answered && !event.target.closest('button, a, summary, [role="button"]')) { event.preventDefault(); nextExam(); return; }
