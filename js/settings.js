@@ -141,9 +141,13 @@
 
   const backupTimeKey = 'vocab-master-last-backup';
   function backupStatusHTML() {
-    const at = Number(storage.getItem(backupTimeKey));
+    let at, signedIn;
+    try {
+      at = Number(storage.getItem(backupTimeKey));
+      signedIn = accountStatus.email || storage.getItem(cloudMarker) === '1';
+    } catch (_) { return '마지막 백업을 확인할 수 없어요.'; }
     const days = at > 0 ? Math.max(0,Math.floor((Date.now()-at)/86400000)) : null;
-    const remind = !accountStatus.email && storage.getItem(cloudMarker) !== '1' && (days === null || days >= 14);
+    const remind = !signedIn && (days === null || days >= 14);
     return `마지막 백업: ${days === null ? '아직 없어요' : days+'일 전'}${remind ? '<br>학습 기록을 백업 파일로 저장해 주세요.' : ''}`;
   }
 
@@ -161,10 +165,12 @@
 
   function corruptKeys() {
     const keys = [];
-    for (let i = 0; i < storage.length; i++) {
-      const key = storage.key(i);
-      if (key?.startsWith('vocab-master-') && key.endsWith('-corrupt')) keys.push(key);
-    }
+    try {
+      for (let i = 0; i < storage.length; i++) {
+        const key = storage.key(i);
+        if (key?.startsWith('vocab-master-') && key.endsWith('-corrupt')) keys.push(key);
+      }
+    } catch (_) { return []; }
     return keys;
   }
 
@@ -177,6 +183,92 @@
     toast('손상 기록을 원본 그대로 내보냈어요.');
   }
 
+  // Approximate localStorage in UTF-16 bytes, including key names. Never read other apps' values.
+  function localRecordBytes() {
+    let bytes = 0;
+    for (let i = 0; i < storage.length; i++) {
+      const key = storage.key(i);
+      if (!key?.startsWith('vocab-master-')) continue;
+      const value = storage.getItem(key);
+      if (value !== null) bytes += 2 * (key.length + value.length);
+    }
+    return bytes;
+  }
+
+  async function cachedFileBytes(visit) {
+    const store = globalThis.caches;
+    if (!store) return null;
+    let bytes = 0;
+    for (const name of await store.keys()) {
+      if (!name.startsWith('vocab-master-')) continue;
+      const cache = await store.open(name);
+      const requests = await cache.keys();
+      // Limit concurrent body reads for large offline collections.
+      for (let i = 0; i < requests.length; i += 4) {
+        if (visit !== storageUsage) return null;
+        const sizes = await Promise.all(requests.slice(i, i + 4).map(async request => {
+          const response = await cache.match(request);
+          if (!response) return 0;
+          const length = response.headers.get('content-length');
+          if (!response.headers.has('content-encoding') && /^\d+$/.test(length)) return Number(length);
+          return (await response.blob()).size;
+        }));
+        for (const size of sizes) bytes += size;
+      }
+    }
+    return bytes;
+  }
+
+  async function estimatedStorage() {
+    const estimate = await navigator.storage?.estimate?.();
+    if (!Number.isFinite(estimate?.usage) || estimate.usage < 0 ||
+        !Number.isFinite(estimate.quota) || estimate.quota <= 0) return null;
+    return estimate;
+  }
+
+  function storageSize(bytes) {
+    if (bytes === undefined) return '계산 중…';
+    if (bytes === null) return '확인 불가';
+    if (bytes < 1000) return bytes + ' B';
+    const unit = bytes < 1e6 ? 'KB' : bytes < 1e9 ? 'MB' : 'GB';
+    return (bytes / {KB:1e3, MB:1e6, GB:1e9}[unit]).toLocaleString('ko-KR', {maximumFractionDigits:2}) + ' ' + unit;
+  }
+
+  function storageUsageHTML({local, cached, estimate}) {
+    const warn = local > 4e6 || (estimate && estimate.usage / estimate.quota > 0.8);
+    return `<h3>이 기기의 저장 공간 <small>추정치</small></h3>
+      <dl>
+        <div><dt>학습 기록</dt><dd>${storageSize(local)}</dd></div>
+        <div><dt>내려받은 단어장·앱 파일</dt><dd>${storageSize(cached)}</dd></div>
+        ${estimate ? `<div><dt>전체 사용량 / 한도</dt><dd>${storageSize(estimate.usage)} / ${storageSize(estimate.quota)}</dd></div>` : ''}
+      </dl>
+      ${estimate && estimate.usage < local + cached ? '<small>브라우저가 집계한 전체 사용량은 항목별 합계와 다를 수 있어요.</small>' : ''}
+      ${warn ? '<p>저장 공간 부족에 대비해 백업해 주세요.</p>' : ''}`;
+  }
+
+  // Settings can re-render on the same route. Keep a single snapshot until navigation.
+  let storageUsage = null;
+  window.addEventListener('hashchange', () => { storageUsage = null; });
+
+  function settingsStorageUsage() {
+    if (storageUsage) return storageUsage;
+    const visit = storageUsage = {};
+    async function measure(field, read) {
+      try { visit[field] = await read(visit); }
+      catch (_) { visit[field] = null; }
+      if (visit !== storageUsage) return;
+      const target = document.getElementById('storage-usage');
+      if (target) target.innerHTML = storageUsageHTML(visit);
+    }
+    setTimeout(() => {
+      if (visit !== storageUsage) return;
+      void measure('local', localRecordBytes);
+      void measure('cached', cachedFileBytes);
+      void measure('estimate', estimatedStorage);
+    }, 0);
+    return visit;
+  }
+
   function backupSettingsHTML() {
     const resets = [['reset','학습 기록'],['reset-exam','문제 기록'],['reset-extra-practice','문법·회화 기록']];
     return `<section class="settings-section" id="backup-settings" tabindex="-1"><h2>백업과 복원</h2>
@@ -184,6 +276,7 @@
         <p>읽지 못한 기록을 별도 파일로 저장할 수 있어요.</p>
         <button class="secondary" data-action="export-corrupt">손상 기록 내보내기</button></div>` : ''}
       <p id="backup-status" role="status">${backupStatusHTML()}</p>
+      <div id="storage-usage" role="status">${storageUsageHTML(settingsStorageUsage())}</div>
       <div class="settings-actions">
         <button data-action="export">백업 내보내기</button>
         <label class="file-choice">백업 파일 복원<input id="restore-file" type="file" accept=".json,application/json"></label>
@@ -202,8 +295,9 @@
   // downloaded at installation. Cache Storage is the source of truth on return.
   const offlineSet = {busy:false, total:0, saved:0, failed:[], error:''};
   function offlineSettingsHTML() {
-    if (!offlineSet.busy && !offlineSet.failed.length && !offlineSet.error && globalThis.caches) {
-      void downloadOfflineSet(true);
+    if (!offlineSet.busy && !offlineSet.failed.length && !offlineSet.error) {
+      try { if (globalThis.caches) void downloadOfflineSet(true); }
+      catch (_) { /* A browser may block access to Cache Storage. */ }
     }
     return `<section id="offline-settings" class="settings-section" tabindex="-1">
       <h2>오프라인용 전체 내려받기</h2>

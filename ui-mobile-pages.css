@@ -126,6 +126,15 @@ html:is([data-page=search],[data-page=settings]) #main{
   content:"";border-left:7px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent
 }
 :where(.settings-layout) .settings-section .sound-help{display:none}
+#storage-usage{padding:14px;border-radius:10px;background:var(--raised);font-size:14px}
+#storage-usage h3{display:flex;align-items:baseline;gap:6px;font-size:14px;font-weight:600;margin:0}
+#storage-usage small{color:var(--secondary);font-weight:400}
+#storage-usage>small{display:block;margin-top:8px;line-height:1.5;word-break:keep-all}
+#storage-usage dl{display:grid;gap:8px;margin:12px 0 0}
+#storage-usage dl>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;word-break:keep-all}
+#storage-usage dt{color:var(--secondary)}
+#storage-usage dd{margin:0 0 0 auto;text-align:right;font-variant-numeric:tabular-nums}
+#storage-usage p{margin:12px 0 0;color:var(--danger);word-break:keep-all}
 .settings-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .settings-actions :is(button,.file-choice){padding:6px;word-break:keep-all;text-align:center}
 .file-choice{position:relative;cursor:pointer;overflow:hidden}
