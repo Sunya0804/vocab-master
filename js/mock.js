@@ -25,7 +25,7 @@
   const mockKeyFor = test => Number(test) <= MOCK_LEGACY_LIMIT ? MOCK_KEY
     : Number(test) <= MOCK_WAVE2_LIMIT ? MOCK_NEW_KEY : MOCK_WAVE3_KEY;
 
-  function readMockPartition(key) {
+  function readMockPartition(key, forWrite = false) {
     let raw;
     try {
       raw = storage.getItem(key);
@@ -33,7 +33,9 @@
       const value = JSON.parse(raw);
       if (!Core.validMockState(value)) throw new Error('Invalid mock state');
       return value;
-    } catch (_) {
+    } catch (error) {
+      // Never replace unreadable history with an empty partition on a write.
+      if (forWrite) throw error;
       if (raw) try { storage.setItem(key + '-corrupt', raw); } catch (_) { /* Keep the current storage. */ }
       return {attempts:[], progress:{}};
     }
@@ -67,15 +69,46 @@
     }));
   }
 
-  function saveMockState(test) {
-    try {
-      const key = mockKeyFor(test), latest = readMockPartition(key);
-      latest.attempts = [...latest.attempts.filter(a => a.test !== test), ...mockState.attempts.filter(a => a.test === test)].sort((a,b) => a.at-b.at);
-      if (mockState.progress[test]) latest.progress[test] = mockState.progress[test];
-      else delete latest.progress[test];
+  const newMockId = () => globalThis.crypto?.randomUUID?.() ?? Date.now() + '-' + Math.random().toString(36).slice(2);
+  // Old drafts have no ID. All tabs resuming the same RC deadline must agree.
+  const mockAttemptId = (test, p) => p.attemptId || 'legacy-' + test + '-' + p.rcEndsAt;
+  function saveMockState(test, attempt = null) {
+    const key = mockKeyFor(test), p = mockState.progress[test];
+    if (!p) return false;
+    const draft = {...p, answers:{...p.answers}}, id = mockAttemptId(test, draft);
+    const write = () => {
+      const latest = readMockPartition(key, true);
+      const submitted = latest.attempts.some(a => a.test === test && a.attemptId === id);
+      if (attempt) {
+        if (!submitted) latest.attempts.push(attempt);
+        const current = latest.progress[test];
+        if (current && mockAttemptId(test, current) === id) delete latest.progress[test];
+      } else {
+        if (submitted) return true;
+        latest.progress[test] = draft;
+      }
       storage.setItem(key, JSON.stringify(latest));
-      globalThis.CloudSync?.changed();
-    } catch (_) { toast('모의고사 기록을 저장하지 못했어요. 저장 공간을 확인해 주세요.'); }
+      if (attempt) {
+        mockState.attempts = mockState.attempts.filter(a => mockKeyFor(a.test) !== key)
+          .concat(latest.attempts).sort((a,b) => a.at-b.at);
+        if (mockState.progress[test] === p) {
+          if (latest.progress[test]) mockState.progress[test] = latest.progress[test];
+          else delete mockState.progress[test];
+        }
+      }
+      try { globalThis.CloudSync?.changed(); }
+      catch (_) { toast('기기에 저장했지만 동기화를 시작하지 못했어요.'); }
+      return true;
+    };
+    const failed = () => {
+      toast('모의고사 기록을 저장하지 못했어요. 저장 공간을 확인해 주세요.');
+      return false;
+    };
+    // Serialize the entire read/modify/write across tabs sharing this storage key.
+    try {
+      const locks = globalThis.navigator?.locks;
+      return locks ? locks.request(key, write).catch(failed) : write();
+    } catch (_) { return failed(); }
   }
 
   const validMockChoiceOrder = q => q.choiceOrder === undefined || Array.isArray(q.choiceOrder)
@@ -236,6 +269,8 @@
   // ---- runner ----
 
   const progressOf = n => mockState.progress[n];
+  const mockSubmissions = new WeakMap();
+  const mockExpired = p => p.section === 'rc' && Date.now() >= p.rcEndsAt;
   const unitsOf = (bank, section) => section === 'lc' ? bank.lc : bank.rc;
   const differentMockRevision = (record, bank) => (record.revision ?? 0) !== (bank.revision ?? 0);
   const mockRevisionNotice = (record, bank, draft = false) => !differentMockRevision(record, bank) ? ''
@@ -288,7 +323,7 @@
       }
     }
     stopMock();
-    mockState.progress[n] = {answers:{}, section:'lc', unit:0, rcEndsAt:null, revision:mockBanks[n].revision ?? 0};
+    mockState.progress[n] = {attemptId:newMockId(), answers:{}, section:'lc', unit:0, rcEndsAt:null, revision:mockBanks[n].revision ?? 0};
     saveMockState(n);
     const route = `#/exam/mock/${n}`;
     mockRun = null;
@@ -307,10 +342,15 @@
     if (!mockRun || mockRun.route !== location.hash) mockRun = {route:location.hash, test:n, playing:false, status:'', fallback:!supportsSpeech, sheet:false};
     const p = progressOf(n);
     if (!p) return renderMockIntro(n);
-    if (p.section === 'rc') {
-      if (Date.now() >= p.rcEndsAt) { setTimeout(() => submitMock(n, true)); return '<div class="empty-state"><h1>시간이 끝났어요</h1><p>답안을 제출하고 있어요</p></div>'; }
-      startMockClock(n);
+    const status = mockSubmissions.get(p);
+    if (status === 'failed') return `<section class="mock-intro"><h1 role="alert">답안을 저장하지 못했어요</h1><p>답안은 이 탭에 남아 있어요. 창을 닫지 말고 저장 공간을 확인한 뒤 다시 제출해 주세요.</p><button class="primary full" data-action="mock-submit">다시 제출</button></section>`;
+    if (status || mockExpired(p)) {
+      if (!status) setTimeout(() => {
+        if (progressOf(n) === p && !mockSubmissions.has(p) && mockExpired(p)) submitMock(n, true);
+      });
+      return '<div class="empty-state" role="status"><h1>답안을 제출하고 있어요</h1></div>';
     }
+    if (p.section === 'rc') startMockClock(n);
     const revised = differentMockRevision(p, bank);
     const units = p.section === 'rc-intro' ? [] : unitsOf(bank, p.section);
     const unit = units[p.unit];
@@ -320,7 +360,7 @@
       ${p.section === 'rc' ? `<p class="mock-timer" role="timer" aria-label="남은 시간"><span>남은 시간 </span><svg class="mock-watch" width="0" height="0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg><span id="mock-timer">${clock(p.rcEndsAt - Date.now())}</span></p>` : ''}
       <div class="mock-tools">${p.section === 'rc' && !mockRun.sheet ? renderMockNav(units, p) : ''}<button data-action="mock-sheet" aria-pressed="${mockRun.sheet}">${mockRun.sheet ? '문제 보기' : '답안지'}</button>${p.section === 'rc' ? '<button class="primary" data-action="mock-submit">제출<span hidden>하기</span></button>' : ''}</div></div>`;
     if (mockRun.sheet) return top + renderMockSheet(n, p);
-    if (p.section === 'rc-intro') return `${top}<section class="mock-intro"><h1>LC가 끝났어요</h1><p>LC ${Object.keys(p.answers).filter(no => no <= 100).length}/100문항에 답했어요. 이제부터 LC 답은 바꿀 수 없어요.</p><p>RC는 75분이에요. 시간이 0이 되면 자동으로 제출돼요.</p><button class="primary full" data-action="mock-rc">RC 시작 (75분)</button></section>`;
+    if (p.section === 'rc-intro') return `${top}<section class="mock-intro"><h1>LC가 끝났어요</h1><p>LC ${Object.keys(p.answers).filter(no => no <= 100).length}/100문항에 답했어요. 이제부터 LC 답은 바꿀 수 없어요.</p>${mockTimeNotice}<p>시간이 0이 되면 자동으로 제출돼요.</p><button class="primary full" data-action="mock-rc">RC 시작 (75분)</button></section>`;
     return `${top}${meter(p.unit, units.length, `${p.section.toUpperCase()} 진행`)}${p.section === 'lc' ? renderMockLcControls() : ''}
       <section class="exam-question mock-unit" data-unit="${unit.first}">${renderMockUnit(n, unit, p)}${progress?.sheet || ''}</section>${p.section === 'lc' ? renderMockNav(units, p) : progress.nav}`;
   }
@@ -361,12 +401,14 @@
     return `<div hidden class="mock-mobile-nav">${move(-1)}<button data-action="mock-sheet">답안지 <span>${count}</span></button>${move(1)}</div>`;
   }
 
+  const mockTimeNotice = '<p class="exam-note">RC 75분은 화면을 나가도 계속 흘러요.</p>';
   function renderMockIntro(n) {
     const latest = attemptsFor(n).at(-1);
     return `${back('#/exam', '문제 홈')}${intro('', `실전 모의고사 ${n}회`, '200문항 · 약 2시간')}<section class="mock-intro">
       <ul><li><strong>LC 100문항 · 약 45분</strong> 시험처럼 음성이 끊김 없이 이어져요. 문항마다 다시 듣기는 없고 전체 일시정지만 있어요.</li>
       <li><strong>RC 100문항 · 75분</strong> 문항 사이를 자유롭게 오가요. 시간이 0이 되면 자동으로 제출돼요.</li>
       <li><strong>답안지</strong> 언제든 답을 확인하고, 안 푼 문항을 찾을 수 있어요.</li><li><strong>이어 풀기</strong> 중간에 나가도 이어서 풀 수 있어요.</li></ul>
+      ${mockTimeNotice}
       ${!supportsSpeech ? '<p class="exam-note">이 기기는 음성을 재생할 수 없어 LC 대본을 화면에 보여 줘요.</p>' : ''}
       <button class="primary full" data-action="mock-start" data-test="${n}">시작하기</button>${latest ? `<a class="button-link full" href="#/exam/mock/${n}/result">최근 결과 보기</a>` : ''}</section>`;
   }
@@ -465,6 +507,8 @@
 
   function answerMock(no, index) {
     const p = mockRun && progressOf(mockRun.test), item = p && mockBanks[mockRun.test].items[no];
+    if (p && mockSubmissions.has(p)) return;
+    if (p && mockExpired(p)) return submitMock(mockRun.test, true);
     if (!item || !Number.isInteger(index) || index < 0 || index >= choiceCount(item.part) || mockLocked(no, p)) return;
     if (item.part === 1 && !readyMockPhotos.has(item.unit.entry.image)) {
       const path = item.unit.entry.image;
@@ -549,20 +593,33 @@
 
   function submitMock(n, timeUp = false) {
     const p = progressOf(n), bank = mockBanks[n];
-    if (!p || bank.status !== 'ready') return;
-    if (!timeUp) {
+    if (!p || bank.status !== 'ready' || mockSubmissions.get(p) === 'saving') return;
+    const retry = mockSubmissions.get(p) === 'failed';
+    if (timeUp && retry) return;
+    timeUp = timeUp || mockExpired(p);
+    if (!timeUp && !retry) {
       const open = 200 - Object.keys(p.answers).length;
       if (!confirm(open ? `안 푼 문항이 ${open}개 있어요. 제출할까요?` : '답안을 제출할까요?')) return;
     }
     stopMock();
+    mockSubmissions.set(p, 'saving');
     const right = from => bank.items.slice(from, from + 100).filter(item => pickedMockChoice(item, p.answers) === item.q.answer).length;
-    mockState.attempts.push({test:n, at:Date.now(), answers:p.answers, lc:right(1), rc:right(101), revision:p.revision ?? 0});
-    delete mockState.progress[n];
-    saveMockState(n);
-    mockRun = null;
-    if (timeUp) toast('시간이 끝나 답안을 제출했어요.');
-    globalThis.AppSounds?.complete();
-    location.hash = `#/exam/mock/${n}/result`;
+    const attempt = {test:n, attemptId:mockAttemptId(n,p), at:Date.now(), answers:{...p.answers},
+      lc:right(1), rc:right(101), revision:p.revision ?? 0};
+    const finish = ok => {
+      if (!ok) {
+        mockSubmissions.set(p, 'failed');
+        if (location.hash === `#/exam/mock/${n}`) render();
+        return;
+      }
+      if (location.hash !== `#/exam/mock/${n}`) return;
+      mockRun = null;
+      if (timeUp) toast('시간이 끝나 답안을 제출했어요.');
+      globalThis.AppSounds?.complete();
+      location.hash = `#/exam/mock/${n}/result`;
+    };
+    const saved = saveMockState(n, attempt);
+    return saved?.then ? saved.then(finish) : finish(saved);
   }
 
   // ---- LC audio ----
@@ -669,7 +726,7 @@
           // One fold per part: with many misses, 200 unit rows made the page several screens long.
           const units = wrongUnits.filter(unit => unit.part === part);
           const count = units.reduce((sum, unit) => sum + mockBanks[n].items.slice(unit.first, unit.last + 1).filter(item => pickedMockChoice(item, answers) !== item.q.answer).length, 0);
-          return units.length ? `<details class="mock-review-part"><summary>Part ${part} ${escape(EXAM_PARTS[part].name)} · ${count}개</summary>${units.map(unit => renderMockReview(n, unit, answers)).join('')}</details>` : '';
+          return units.length ? `<details class="mock-review-part"><summary>Part ${part} ${escape(EXAM_PARTS[part].name)} · 오답 ${count}개</summary>${units.map(unit => renderMockReview(n, unit, answers)).join('')}</details>` : '';
         }).join('')}</section>
       ${attempts.length > 1 ? `<section class="exam-card"><h2>응시 기록</h2><dl class="exam-type-results">${attempts.slice().reverse().map(a => { const s = scoreOf(a); return `<div><dt>${day(a.at)}</dt><dd>${s.lc + s.rc}점 (LC ${a.lc} · RC ${a.rc})</dd></div>`; }).join('')}</dl></section>` : ''}
       <div class="stack exam-result-actions"><button class="secondary full" data-action="mock-start" data-test="${n}">다시 응시</button><a class="button-link full" href="#/exam">문제 홈으로</a></div>`;
@@ -695,6 +752,7 @@
     else if (unit.part <= 4) body = `${entry.graphic ? renderExamGraphic(entry.graphic, true) : ''}${renderSetScript(entry, true, review)}`;
     else { const {passage, translation} = readingPassage(entry, unit.part, true, -1, unit.first); body = `<div class="reading-passage">${passage}<details class="reading-ko"><summary>번역 보기</summary>${translation}</details></div>`; }
     const feedback = wrong.map(item => choices(item) + verdict(item)).join('');
-    return `<details class="mock-review-unit"><summary>Part ${unit.part} · ${unit.first === unit.last ? `${unit.first}번` : `${unit.first}–${unit.last}번 중 ${wrong.length}개`}</summary>
+    const summary = items.map(item => `<span>${item.no}번 ${wrong.includes(item) ? '오답' : '정답'}</span>`).join(' · ');
+    return `<details class="mock-review-unit"><summary><span>${summary}</span></summary>
       ${unit.part >= 6 ? `<div class="mock-review-reading">${body}<div>${feedback}</div></div>` : body + feedback}</details>`;
   }

@@ -114,7 +114,7 @@ test('mock choice order preserves stored answers across questions, LC narration 
     Core, data, no,
     isObject: value => !!value && typeof value === 'object' && !Array.isArray(value),
     location:{hash:'#/exam'},
-    storage:{setItem:(_, text) => { saved = JSON.parse(text); }},
+    storage:{getItem:()=>null, setItem:(_, text) => { saved = JSON.parse(text); }},
     escape:String,
     noteActivity:() => {}
   };
@@ -200,7 +200,7 @@ console.log(`${passed} passed`);
     isObject:value=>!!value && typeof value==='object' && !Array.isArray(value),
     escape:String, icon:()=>'', back:()=>'', intro:()=>'', day:()=>'', toast:()=>{},
     location:{hash:'#/exam/mock/37/result'}, clearTimeout:()=>{}, clearInterval:()=>{},
-    storage:{setItem:()=>{}}, haltListening:()=>{}, supportsSpeech:false
+    storage:{getItem:()=>null, setItem:()=>{}}, haltListening:()=>{}, supportsSpeech:false
   });
   assert.match(out.history, /응시 당시와 현재 문제판이 달라요/);
   assert.match(out.history, /LC 1\/100/);
