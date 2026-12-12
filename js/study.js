@@ -350,6 +350,53 @@
       ${steps ? `<nav class="day-steps" aria-label="Day 이동">${steps}</nav>` : ''}`;
   }
 
+  const reviewModeKey = 'vocab-master-review-mode';
+  const reviewModes = [
+    ['cards', '카드', '뜻을 떠올린 뒤 기억한 정도를 표시해요.'],
+    ['quiz', '퀴즈', '보기 네 개 중 알맞은 뜻을 골라요.'],
+    ['cloze', '예문 빈칸', '문장에 빠진 단어를 직접 입력해요.']
+  ];
+
+  function reviewPicker(count) {
+    let saved;
+    try { saved = storage.getItem(reviewModeKey); } catch (_) { /* Use the default in private mode. */ }
+    const mode = reviewModes.some(([id]) => id === saved) ? saved : 'cards';
+    return `<section class="review-picker">
+      ${back('#/home', '단어장으로')}
+      <h1>오늘의 복습 <span>${count}개</span></h1>
+      <form id="review-start">
+        <fieldset><legend>복습 방식</legend>
+          ${reviewModes.map(([id, label, detail]) => `<label>
+            <input type="radio" name="method" value="${id}" ${id === mode ? 'checked' : ''}>
+            <span><strong>${label}</strong><small>${detail}</small></span>
+          </label>`).join('')}
+        </fieldset>
+        <p>틀린 단어는 마지막에 한 번 더 나와요. 첫 답변만 복습 일정에 반영돼요.</p>
+        <button class="primary full" type="submit">복습 시작${count > 50 ? ' · 50개씩' : ''} ${icon('arrow-right')}</button>
+      </form>
+    </section>`;
+  }
+
+  function startReview(type) {
+    if (location.hash !== '#/review' || !reviewModes.some(([id]) => id === type)) return;
+    const items = dueEntries().filter(entry => entry.word).slice(0, 50).map(entry => ({pkgId:entry.pkg, word:entry.word}));
+    if (!items.length) { session = null; render(); return; }
+    try { storage.setItem(reviewModeKey, type); } catch (_) { toast('복습 방식은 이번에만 적용돼요.'); }
+    startSession(type, items, {route:location.hash, returnHash:'#/home', label:'오늘의 복습', review:true});
+    window.scrollTo?.(0, 0);
+    main.querySelector('[data-action="reveal"], .choice, #cloze-input')?.focus({preventScroll:true});
+  }
+
+  document.addEventListener?.('submit', event => {
+    if (event.target.id !== 'review-start') return;
+    event.preventDefault();
+    startReview(event.target.elements.method.value);
+  });
+
+  document.addEventListener?.('click', event => {
+    if (event.target.closest?.('[data-action="review-more"]') && session?.review && session.finished) startReview(session.type);
+  });
+
   function startSession(type, items, options = {}) {
     if (!items.length) { toast('학습할 단어가 없어요.'); return; }
     const route = options.route || `#/practice/${type}/${++practiceId}`;
@@ -373,7 +420,15 @@
     if (type === 'cloze') {
       next.questions = Core.shuffle(items.map(item => ({...item, ...(item.savedCloze||clozeFor(item))})).filter(question => question.cloze));
       Object.assign(next, {hint:0, hinted:0, input:'', notice:'', lastCorrect:null});
-      if (!next.questions.length) { toast('예문 빈칸 문제를 만들 수 있는 단어가 없어요.'); return; }
+      if (!next.review && !next.questions.length) { toast('예문 빈칸 문제를 만들 수 있는 단어가 없어요.'); return; }
+    }
+    if (next.review) {
+      if (next.questions && !next.questions.length) {
+        toast('이 단어들로 문제를 만들 수 없어 카드로 복습해요.');
+        return startSession('cards', items, options);
+      }
+      next.firstCount = next.questions?.length ?? items.length;
+      if (next.firstCount < items.length) toast('문제를 만들 수 없는 단어는 남은 복습에 보관해요.');
     }
     session = next;
     if (location.hash === route) render(); else location.hash = route;
@@ -418,12 +473,81 @@
     </aside>`;
   }
 
+  // Derive the tail from committed misses so undo and failed saves never leave a stale card.
+  function syncReviewCards(s) {
+    if (s.items.length !== s.firstCount + s.unknown.length) {
+      s.items = s.items.slice(0, s.firstCount).concat(s.unknown);
+    }
+    s.finished = s.index >= s.items.length;
+  }
+
+  const repeatingReview = s => s.review && s.index >= s.firstCount;
+  function reviewCount(s) {
+    if (!s.review || !s.firstCount) return '';
+    const count = s.type === 'cards' ? s.unknown.length : s.missed.length;
+    return count ? `<small class="review-count">재출제 ${count}개</small>` : '';
+  }
+
+  function finishRecall(s, undo) {
+    if (undo) {
+      s.index--;
+      s.revealed = s.recallUndo.revealed;
+      s.recallUndo = null;
+    } else {
+      s.recallUndo = {revealed:s.revealed};
+      s.undo = null;
+      s.index++;
+      s.revealed = false;
+    }
+    render();
+    window.scrollTo?.(0, 0);
+    main.querySelector('[data-action="reveal"], [data-action="review-more"], [data-action="return"]')?.focus({preventScroll:true});
+  }
+
+  // Keyboard ratings also click these buttons. Consume only second attempts
+  // before the main rating handler, without writing any study records.
+  document.addEventListener?.('click', event => {
+    const s = session;
+    if (s?.type !== 'cards' || !repeatingReview(s) || s.route !== location.hash) return;
+    const button = event.target.closest?.('button[data-action]');
+    const action = button?.dataset.action;
+    if ((action === 'card-answer' && !s.finished) || (action === 'undo-card' && s.recallUndo)) {
+      event.stopPropagation();
+      finishRecall(s, action === 'undo-card');
+    }
+  }, true);
+
+  document.addEventListener?.('keydown', event => {
+    if (!session?.recallUndo || session.route !== location.hash || event.defaultPrevented || event.isComposing
+      || event.repeat || event.ctrlKey || event.altKey || event.metaKey || !['Z','z'].includes(event.key)
+      || event.target.closest('input, select, textarea, [contenteditable]')) return;
+    event.preventDefault();
+    finishRecall(session, true);
+  });
+
+  function reviewResult(s, undo = '') {
+    const left = dueEntries().filter(entry => entry.word).length;
+    const cards = s.type === 'cards';
+    const misses = cards ? s.unknown.length : s.missed.length;
+    const summary = cards ? `기억나요 ${s.known.length} · 헷갈려요 ${s.confused.length} · 잊었어요 ${misses}`
+      : `첫 시도 ${s.firstCount}문제 중 ${s.correct}개 정답`;
+    return `${back(s.returnHash, '돌아가기')}${intro('', '오늘의 복습 결과')}
+      <section class="result-hero"><span class="result-icon" aria-hidden="true">${icon('check')}</span>
+        <h2>${s.firstCount}개 복습을 마쳤어요</h2><p>${summary}</p>
+        ${misses ? `<p>재출제 ${misses}개 완료 · 첫 답변만 기록했어요.</p>` : ''}
+      </section><div class="stack">
+        ${left ? `<button class="primary" data-action="review-more">남은 복습 ${left}개 이어서</button>` : ''}
+        ${undo}<button data-action="return">돌아가기</button>
+      </div>`;
+  }
+
   function renderCards() {
     const s = session;
-    const undo = s.undo ? '<button class="card-undo" data-action="undo-card" aria-keyshortcuts="Z">되돌리기</button>' : '';
+    const undo = s.undo || s.recallUndo ? '<button class="card-undo" data-action="undo-card" aria-keyshortcuts="Z">되돌리기</button>' : '';
     const unknownLabel = s.review ? '잊었어요' : '몰라요';
     const knownLabel = s.review ? '기억나요' : '알아요';
     if (s.index >= s.items.length) {
+      if (s.review) return reviewResult(s, undo);
       return `${back(s.returnHash, '돌아가기')}${intro('', '카드 학습 결과')}
         <section class="result-hero"><span class="result-icon" aria-hidden="true">${icon('check')}</span><h2>${s.unknown.length ? `${unknownLabel} 카드가 ${s.unknown.length}개 남았어요` : '카드 학습을 마쳤어요'}</h2><p>${escape(s.label)} · ${s.items.length}단어</p>
           <div class="result-counts"><div><strong>${s.known.length}</strong><span>${icon('check')} ${knownLabel}</span></div><div><strong>${s.confused.length}</strong><span>헷갈려요</span></div><div><strong>${s.unknown.length}</strong><span>${icon('rotate-ccw')} ${unknownLabel}</span></div></div>
@@ -440,15 +564,15 @@
     const grammar = s.revealed ? wordGrammarHTML(word, pkgId) : '';
     const relations = s.revealed ? wordRelHTML(word, pkgId) : '';
     const book = findPackage(pkgId);
-    const retry = reviewHint(pkgId, word, false);
+    const retry = repeatingReview(s) ? '' : reviewHint(pkgId, word, false);
     const level = book?.words && s.checkpoint && /^\d+$/.test(s.checkpoint.unit) ? Core.dayLevels(book)[s.checkpoint.unit] : null;
-    return `<div class="card-run-head"><a class="back-link" href="${escape(s.returnHash)}" aria-label="${s.dayKey ? escape(s.label) + '로 돌아가기' : '학습 나가기'}">${icon('arrow-left')} <span class="study-mobile">학습 나가기</span><span class="study-wide" hidden>${s.dayKey ? escape(s.label) + '로 돌아가기' : '학습 나가기'}</span></a><div class="session-top"><span class="pill"><span class="study-wide" hidden>${book ? escape(book.name) + ' · ' : ''}</span>${escape(s.label)}</span><p><span><span class="study-mobile">카드 </span><strong>${s.index + 1}</strong> / ${s.items.length}</span>${undo}</p></div>${meter(s.index, s.items.length, '카드 학습 진행')}</div>
+    return `<div class="card-run-head"><a class="back-link" href="${escape(s.returnHash)}" aria-label="${s.dayKey ? escape(s.label) + '로 돌아가기' : '학습 나가기'}">${icon('arrow-left')} <span class="study-mobile">학습 나가기</span><span class="study-wide" hidden>${s.dayKey ? escape(s.label) + '로 돌아가기' : '학습 나가기'}</span></a><div class="session-top"><span class="pill"><span class="study-wide" hidden>${book ? escape(book.name) + ' · ' : ''}</span>${repeatingReview(s) ? '다시 보기' : escape(s.label)}</span><p><span><span class="study-mobile">카드 </span><strong>${s.index + 1}</strong> / ${s.items.length}</span>${reviewCount(s)}${undo}</p></div>${meter(s.index, s.items.length, '카드 학습 진행')}</div>
       <section class="study-card card-run ${s.revealed ? 'is-revealed' : ''}" aria-label="학습 카드">
-        <button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-controls="card-revealed" aria-label="${escape(word[0])}, ${s.revealed ? '뜻 가리기' : '탭해서 뜻 보기'}"><span class="eyebrow">${s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</span>${s.revealed ? '' : '<span class="card-hint"><span class="study-mobile">카드를 탭하면 뜻이 나타나요</span><span class="study-wide" hidden>뜻 보기</span></span>'}</button>
+        <button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-controls="card-revealed" aria-label="${escape(word[0])}, ${s.revealed ? '뜻 가리기' : '탭해서 뜻 보기'}"><span class="eyebrow">${repeatingReview(s) ? '재출제' : s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</span>${s.revealed ? '' : '<span class="card-hint"><span class="study-mobile">카드를 탭하면 뜻이 나타나요</span><span class="study-wide" hidden>뜻 보기</span></span>'}</button>
         <div class="card-run-revealed" id="card-revealed"${s.revealed ? '' : ' hidden'}>${s.revealed ? wordMeaningHTML(word, pkgId, false, true, {withExamples:true, senseExamples:true}) : ''}</div>
         ${s.revealed && (word[3] || word[4]) ? `<div class="study-wide card-example" hidden>${exampleHTML(word, false, true, pkgId)}</div>` : ''}
         <div class="card-bottom card-run-controls"><span class="study-wide card-kind" hidden>${posBadge(word)}${level ? ` · ${escape(level)}` : ''}</span><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</div>
-        <div class="study-actions card-rating-dock" role="group" aria-label="기억 여부 선택"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${unknownLabel}${retry}</button><button data-action="card-answer" data-answer="confused">헷갈려요${retry}</button><button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${knownLabel}${reviewHint(pkgId, word, true)}</button></div>
+        <div class="study-actions card-rating-dock" role="group" aria-label="기억 여부 선택"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${unknownLabel}${retry}</button><button data-action="card-answer" data-answer="confused">헷갈려요${retry}</button><button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${knownLabel}${repeatingReview(s) ? '' : reviewHint(pkgId, word, true)}</button></div>
         ${grammar || relations ? `<div class="card-lookup-more">${grammar ? `<details><summary>문법 보기</summary>${grammar}</details>` : ''}${relations}</div>` : ''}
       </section>${cardSummary(s, knownLabel, unknownLabel)}
       <button class="study-wide card-toggle" hidden data-action="reveal" aria-controls="card-revealed" aria-expanded="${s.revealed}">${s.revealed ? '뜻 가린 상태 보기' : '뜻 보인 상태 보기'}</button>
@@ -459,8 +583,8 @@
   function questionHeader(s, title, exit) {
     return `<header class="question-head">
       <a class="back-link" href="${escape(s.returnHash)}" aria-label="${exit}">${icon('arrow-left')}<span>${exit}</span></a>
-      <span class="pill">${escape(title)}</span>
-      <span class="question-number">${s.index + 1} / ${s.questions.length}</span>
+      <span class="pill">${repeatingReview(s) ? '다시 풀기' : escape(title)}</span>
+      <span class="question-number">${s.index + 1} / ${s.questions.length}${reviewCount(s)}</span>
       ${meter(s.index + 1, s.questions.length, title + ' 진행')}
     </header>`;
   }
@@ -474,6 +598,7 @@
       return `${back(s.returnHash, '돌아가기')}<div class="empty-state quiz-empty"><h1>퀴즈는 단어가 4개 이상 필요해요</h1><p>서로 다른 보기 4개를 만들 수 없어요. 먼저 카드로 학습해 보세요.</p>${cards}</div>`;
     }
     if (s.index >= s.questions.length) {
+      if (s.review) return reviewResult(s);
       const score = Math.round(s.correct / s.questions.length * 100);
       return `${back(s.returnHash, '돌아가기')}${intro('', s.type === 'cloze' ? '예문 빈칸 결과' : '퀴즈 결과')}<section class="result-hero"><span class="eyebrow">퀴즈 점수</span><div class="result-score">${score}<small> 점</small></div><p>${s.questions.length}문제 중 ${s.correct}개 정답 · ${escape(s.label)}</p>${s.type === 'cloze' ? `<p>힌트 사용 ${s.hinted}문제</p>` : ''}</section><div class="stack"><button class="secondary" data-action="retry-quiz" ${!s.missed.length ? 'disabled' : ''}>틀린 것만 다시${s.missed.length ? ` · ${s.missed.length}개` : ''}</button>${dayResultActions(s)}<button data-action="return">돌아가기</button></div><div class="section-heading"><h2>틀린 단어</h2><small>${s.missed.length}개</small></div>${s.missed.length ? `<ul class="word-list">${s.missed.map(item => `<li class="word-row"><div class="word-content">${wordHTML(item.word, false, false, item.pkgId)}</div>${speaker(item.word[0], item.pkgId)}</li>`).join('')}</ul>` : '<p class="session-note">틀린 단어가 없어요. 다음 Day에도 도전해 보세요.</p>'}`;
     }
@@ -599,7 +724,7 @@
     const shape=`총 ${length}글자 · ${groups.length}단어`;
     const feedback = !s.answered ? escape(s.notice || '예문 뜻을 보고 빈칸에 들어갈 단어를 입력해 주세요')
       : s.lastCorrect ? `${icon('check')} 정답이에요 · 학습 완료`
-      : s.skippedUnknown ? `${escape(s.notice || '모르겠어요로 저장했어요')} · 정답 <strong lang="${lang}">${escape(q.cloze.answer)}</strong>`
+      : s.skippedUnknown ? `${escape(s.notice || (repeatingReview(s) ? '다시 확인해 보세요' : '모르겠어요로 저장했어요'))} · 정답 <strong lang="${lang}">${escape(q.cloze.answer)}</strong>`
       : `${icon('x')} 오답이에요 · 정답 <strong lang="${lang}">${escape(q.cloze.answer)}</strong> · 내 답 <span lang="${lang}">${escape(s.input.trim())}</span>`;
     const prompt = `빈칸에 들어갈 ${escape(languageName(q.pkgId))} 단어`;
     return `${questionHeader(s, '예문 빈칸', '학습 나가기')}<div class="question-body cloze-body">
@@ -619,12 +744,18 @@
     s.notice = '';
     s.skippedUnknown=unknown;
     s.lastCorrect = !unknown && Core.clozeCorrect(s.input, q.cloze.answer, packageLang(q.pkgId).startsWith('de'));
-    Core.recordClozeAnswer(state,q.pkgId,q.word,s.lastCorrect,undefined,{unknown,example:q.exWord,sense:q.sense});
-    if (s.lastCorrect) s.correct++;
-    else s.missed.push({pkgId:q.pkgId,word:q.word,savedCloze:{cloze:q.cloze,exWord:q.exWord,sense:q.sense}});
-    if (s.hint) s.hinted++;
+    const repeat = repeatingReview(s);
+    if (!repeat) {
+      Core.recordClozeAnswer(state,q.pkgId,q.word,s.lastCorrect,undefined,{unknown,example:q.exWord,sense:q.sense});
+      if (s.lastCorrect) s.correct++;
+      else {
+        s.missed.push({pkgId:q.pkgId,word:q.word,savedCloze:{cloze:q.cloze,exWord:q.exWord,sense:q.sense}});
+        if (s.review) s.questions.push(q);
+      }
+      if (s.hint) s.hinted++;
+    }
     if (s.index === s.questions.length - 1) completeSession();
-    const saved=persist();
+    const saved=repeat || persist();
     if(!saved && unknown)s.notice='이 단어를 저장하지 못했어요.';
     render();
     if(!unknown && !s.lastCorrect)checkOtherClozeBooks(s,q);
@@ -781,12 +912,28 @@
     s.answered = true;
     s.selected = choice;
     const correct = choice === question.answer;
-    Core.recordAnswer(state, question.pkgId, question.word, correct);
-    if (correct) s.correct++;
-    else s.missed.push({pkgId:question.pkgId, word:question.word});
+    const repeat = repeatingReview(s);
+    if (!repeat) {
+      if (s.review) Core.markKnown(state, question.pkgId, question.word, correct, Core.localDay(), {review:true});
+      else Core.recordAnswer(state, question.pkgId, question.word, correct);
+      if (correct) s.correct++;
+      else {
+        s.missed.push({pkgId:question.pkgId, word:question.word});
+        if (s.review) {
+          s.questions.push({...question, choices:Core.shuffle(question.choices)});
+          const counter = main.querySelector('.question-number');
+          if (counter) counter.innerHTML = `${s.index + 1} / ${s.questions.length}${reviewCount(s)}`;
+          const progress = main.querySelector('.question-head .progress-track');
+          if (progress) {
+            progress.setAttribute('aria-valuemax', s.questions.length);
+            progress.querySelector('span').style.width = Math.round((s.index + 1) / s.questions.length * 100) + '%';
+          }
+        }
+      }
+    }
     // Save the final score in the same write as the last answer, before the delay.
     if (s.index === s.questions.length - 1) completeSession();
-    persist();
+    if (!repeat) persist();
     // Keep the existing buttons mounted and focusable while feedback is visible.
     main.querySelectorAll('.choice').forEach((button, choiceIndex) => {
       const value = question.choices[choiceIndex];

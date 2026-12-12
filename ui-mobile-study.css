@@ -928,6 +928,23 @@ main .review-empty .empty-symbol { display: grid; place-items: center; margin: 0
 main .review-empty h1 { font-size: 22px; margin: 0; font-weight: 500; }
 main .review-empty p { margin: 0; font-size: 15px; color: var(--secondary); }
 .review-empty .review-dates { display: grid; width: 100%; grid-template-columns: repeat(3, 1fr); margin: 6px 0 0; border: 1px solid var(--line); border-radius: 12px; }
+.review-count { display: block; font-size: 12px; color: var(--primary); white-space: nowrap; }
+.question-number:has(.review-count) { text-align: right; line-height: 1.4; }
+@media (max-width: 599px) {
+  .card-run-head .session-top p:has(.review-count) { display: grid; grid-template-columns: auto auto; gap: 0 6px; line-height: 1.35; text-align: right; }
+  .card-run-head .review-count { grid-area: 2 / 1; }
+  .card-run-head .session-top p:has(.review-count) .card-undo { grid-area: 1 / 2 / 3; }
+}
+.review-picker { width: min(100%, 520px); margin: 0 auto; }
+.review-picker h1 { display: flex; align-items: baseline; gap: 10px; margin-bottom: 24px; }
+.review-picker h1 span { font-size: 18px; color: var(--primary); }
+.review-picker fieldset { display: grid; gap: 10px; padding: 0; margin: 0; border: 0; min-width: 0; }
+.review-picker legend { font-size: 14px; color: var(--secondary); padding: 0 0 10px; }
+.review-picker label { display: flex; gap: 14px; align-items: center; padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
+.review-picker input { accent-color: var(--primary); margin: 0; width: 18px; height: 18px; flex: none; }
+.review-picker label:has(:checked) { border-color: var(--primary); background: var(--learning-soft); }
+.review-picker small { display: block; color: var(--secondary); font-size: 13px; margin-top: 2px; }
+.review-picker p { color: var(--secondary); font-size: 14px; word-break: keep-all; margin: 16px 0 24px; }
 .review-dates div { display: flex; flex-direction: column-reverse; padding: 12px 4px; }
 .review-dates div + div { border-left: 1px solid var(--line); }
 .review-dates dt { font-size: 12px; color: var(--secondary); }
