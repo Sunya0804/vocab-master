@@ -169,17 +169,39 @@
     for (const n of new Set(mockState.attempts.map(a => a.test))) {
       if (['idle', 'available'].includes(mockBanks[n].status)) void loadMockTest(n);
     }
-    // Tests in progress or already taken stay visible, topped up to five; the rest fold away.
-    const touched = n => mockState.progress[n] || attemptsFor(n).length;
-    const shown = MOCK_TESTS.filter(touched);
-    for (const n of MOCK_TESTS) if (shown.length < 5 && !shown.includes(n)) shown.push(n);
-    shown.sort((a, b) => a - b);
-    const rest = MOCK_TESTS.filter(n => !shown.includes(n));
     return `<section class="mock-home" aria-labelledby="mock-title"><h2 id="mock-title">실전 모의고사</h2><p class="exam-note">200문항 · LC 약 45분 음성이 이어서 나오고 RC는 75분이에요. 모두 새로 쓴 문제예요.</p>
-      <form id="mock-jump-form" class="mock-jump-form"><label for="mock-jump-round">회차 번호</label><div class="mock-jump-fields">
+      <form id="mock-jump-form" class="mock-jump-form"><label class="sr-only" for="mock-jump-round">회차 번호</label><div class="mock-jump-fields">
         <input id="mock-jump-round" inputmode="numeric" autocomplete="off" aria-describedby="mock-jump-note" placeholder="1~${MOCK_TESTS.length}"><button type="submit" class="secondary">이동</button>
       </div><p id="mock-jump-note" role="status"></p></form>
-      ${mockCards(shown)}${rest.length ? `<details class="mock-more" data-mock-more${mockListOpen ? ' open' : ''}><summary>나머지 ${rest.length}회 펼쳐 보기</summary>${mockCards(rest)}</details>` : ''}${renderMockWeakness()}</section>`;
+      <div class="mock-rounds">${mockRoundList()}</div></section>${renderMockWeakness()}`;
+  }
+
+  const phoneRounds = globalThis.matchMedia?.('(max-width:599px)');
+  const compactRounds = globalThis.matchMedia?.('(max-width:899px)');
+  // Reflow only the round links when a foldable opens. Leave form input and filters intact.
+  function resizeMockRounds() {
+    const rounds = document.querySelector('.mock-rounds');
+    if (!rounds) return;
+    const focus = rounds.contains(document.activeElement) ? document.activeElement : null;
+    rounds.innerHTML = mockRoundList();
+    if (focus) {
+      const link = focus.href && [...rounds.querySelectorAll('a')].find(a => a.href === focus.href);
+      const target = link?.getClientRects().length ? link : rounds.querySelector('summary');
+      target?.focus({preventScroll:true});
+    }
+  }
+  phoneRounds?.addEventListener?.('change', resizeMockRounds);
+  compactRounds?.addEventListener?.('change', resizeMockRounds);
+
+  function mockRoundList() {
+    // Tests in progress or already taken stay visible, topped up to one row (two on phones); the rest fold away.
+    const touched = n => mockState.progress[n] || attemptsFor(n).length;
+    const limit = phoneRounds?.matches ? 4 : compactRounds?.matches ? 3 : 5;
+    const shown = MOCK_TESTS.filter(touched);
+    for (const n of MOCK_TESTS) if (shown.length < limit && !shown.includes(n)) shown.push(n);
+    shown.sort((a, b) => a - b);
+    const rest = MOCK_TESTS.filter(n => !shown.includes(n));
+    return `${mockCards(shown)}${rest.length ? `<details class="mock-more" data-mock-more${mockListOpen ? ' open' : ''}><summary>나머지 ${rest.length}회 펼쳐 보기</summary>${mockCards(rest)}</details>` : ''}`;
   }
 
   function mockCards(tests) {
@@ -188,8 +210,8 @@
         const empty = bank.status === 'empty';
         const status = empty ? '준비 중' : progress ? `이어 풀기 · ${Object.keys(progress.answers).length}/200` : '응시하기';
         const score = latest && scoreOf(latest);
-        return `<div class="mock-card${empty ? ' is-empty' : ''}" data-mock-test="${n}">${empty ? `<span class="mock-card-title">${n}회</span>` : `<a class="mock-card-title" href="#/exam/mock/${n}">${n}회</a>`}
-          <span class="mock-card-status">${status}</span>${score ? `<a class="mock-card-score" href="#/exam/mock/${n}/result">최근 ${score.lc + score.rc}점 · ${day(latest.at)}</a>` : ''}</div>`;
+        return `<div class="mock-card${progress ? ' is-active' : ''}${empty ? ' is-empty' : ''}" data-mock-test="${n}">${empty ? `<span class="mock-card-title">${n}회</span>` : `<a class="mock-card-title" href="#/exam/mock/${n}">${n}회</a>`}
+          ${!score || progress ? `<span class="mock-card-status">${status}</span>` : ''}${score ? `<a class="mock-card-score" href="#/exam/mock/${n}/result" title="${day(latest.at)} 최근 결과">${score.lc + score.rc}점 · 결과 보기</a>` : ''}</div>`;
       }).join('')}</div>`;
   }
 
@@ -640,7 +662,7 @@
         <p>LC ${attempt.lc}/100 → ${score.lc}점 · RC ${attempt.rc}/100 → ${score.rc}점</p>
         <p class="exam-note">근사치예요(섹션별 ±50점). 공식 환산표는 공개되지 않아, 알려진 근사표의 구간 중간값을 이어서 계산했어요.</p></section>
       ${mockRevisionNotice(attempt, bank)}
-      <section class="exam-card"><h2>파트별 정답률</h2><dl class="exam-type-results">${parts.map(r => `<div><dt>Part ${r.part} ${escape(EXAM_PARTS[r.part].name)}</dt><dd>${r.right} / ${r.total} · ${Math.round(r.right / r.total * 100)}%</dd></div>`).join('')}</dl></section>
+      <section class="exam-card"><h2>파트별 정답률</h2><dl class="exam-type-results mock-part-rates">${parts.map(r => `<div style="--accuracy:${r.accuracy}%"><dt>Part ${r.part} ${escape(EXAM_PARTS[r.part].name)}</dt><dd>${r.right} / ${r.total} · ${r.accuracy}%</dd></div>`).join('')}</dl></section>
       <section class="exam-card"><h2>유형별 정답률</h2><p class="exam-note">정답률이 낮은 유형부터 보여 드려요. 안 푼 문항도 포함돼요.</p>${renderWeakTypes(types)}</section>
       <section class="mock-review"><h2>문항별 복습</h2><p class="exam-note">틀린 문항 ${200 - attempt.lc - attempt.rc}개 · 안 푼 문항도 포함돼요. LC는 맞힌 문항도 대본에서 다시 들을 수 있어요.</p>
         ${[1, 2, 3, 4, 5, 6, 7].map(part => {
