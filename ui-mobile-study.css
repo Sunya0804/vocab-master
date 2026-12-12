@@ -834,6 +834,9 @@ html[data-page] main:has(> .question-head) {
 .question-body .incorrect .choice-number { background: var(--danger); color: var(--surface); }
 .question-body .answer-feedback, .question-body .session-note { margin: 0; min-height: 0; text-align: center; color: var(--secondary); }
 .question-body .session-note { font-size: 13px; }
+.question-body [data-action="quiz-next"] { min-height: 48px; scroll-margin-bottom: 16px; }
+.card-run-controls .card-undo { min-height: 44px; padding: 0 12px; font-size: 14px; white-space: nowrap; }
+.card-run-controls:has(.card-undo) { flex-wrap: wrap; }
 .question-body:has(.correct):not(:has(.incorrect)) .answer-feedback { color: var(--success); font-weight: 500; }
 .question-body:has(.correct):not(:has(.incorrect)) .answer-feedback::before { content: "✓"; margin-right: 8px; }
 .question-body:has(.incorrect) .answer-feedback { color: var(--danger); }

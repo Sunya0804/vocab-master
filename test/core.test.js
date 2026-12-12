@@ -860,12 +860,66 @@ test('mock state keeps attempts and per-test progress, rejects malformed records
   ]) assert.equal(Core.validMockState(bad), false, JSON.stringify(bad));
 });
 
+test('first confusion, known rating or quiz success earns the goal only once after misses', () => {
+  const d = '2026-12-10', tomorrow = '2026-12-11', word = ['agenda','안건'];
+  for (const qualify of [
+    s => Core.recordConfused(s,'toeic',word,tomorrow),
+    s => Core.markKnown(s,'toeic',word,true,tomorrow),
+    s => Core.recordAnswer(s,'toeic',word,true,tomorrow)
+  ]) {
+    const s = Core.defaultState();
+    Core.markKnown(s,'toeic',word,false,d);
+    Core.recordAnswer(s,'toeic',word,false,d);
+    assert.equal(s.activity[d].learned,0);
+    assert.equal(s.activity[d].studied,2);
+    const store = storage({});
+    Core.saveState(store,s);
+    const restored = Core.loadState(store);
+    qualify(restored);
+    Core.recordAnswer(restored,'toeic',word,false,tomorrow);
+    qualify(restored);
+    assert.equal(restored.review['toeic:agenda'].introduced,tomorrow);
+    assert.equal(restored.activity[tomorrow].learned,1);
+    assert.equal(restored.activity[tomorrow].reviewed,1);
+    assert.equal(restored.activity[tomorrow].studied,3);
+  }
+});
+
+test('legacy reviews without introduction dates preserve learned counts and completed Days', () => {
+  const old = {review:{'toeic:agenda':{pkg:'toeic',en:'agenda',step:0,due:'2026-12-11'}},
+    activity:{'2026-12-10':{learned:3,reviewed:1,exam:0}},progress:{'toeic:0':{studied:true,best:95}}};
+  const s = Core.loadState(storage({'vocab-master-v1':JSON.stringify(old)}));
+  Core.recordConfused(s,'toeic',['agenda','안건'],'2026-12-11');
+  assert.deepEqual(s.activity['2026-12-10'],old.activity['2026-12-10']);
+  assert.equal(s.activity['2026-12-11'].learned,0);
+  assert.deepEqual(s.progress,old.progress);
+});
+
+test('ordinary word introductions merge once across tabs and dates, even from a pending review', () => {
+  const d = '2026-12-10', next = '2026-12-11', word = ['available','가능한'];
+  for (const pending of [false,true]) for (const otherDate of [d,next]) for (const miss of [false,true]) {
+    const base = Core.defaultState();
+    if (pending) Core.recordAnswer(base,'toeic',word,false,d);
+    const a = structuredClone(base), b = structuredClone(base);
+    Core.recordConfused(a,'toeic',word,d);
+    Core.recordAnswer(b,'toeic',word,!miss,otherDate);
+    for (const merged of [Core.mergeState(base,a,b),Core.mergeState(base,b,a)]) {
+      assert.equal(merged.review['toeic:available'].introduced,d);
+      assert.equal(merged.activity[d].learned,1);
+      assert.equal(merged.activity[next]?.learned || 0,0);
+      assert.equal(Object.values(merged.activity).reduce((n,row)=>n+row.studied,0),2+Number(pending));
+      Core.recordAnswer(merged,'toeic',word,true,next);
+      assert.equal(merged.activity[next].learned,0);
+    }
+  }
+});
+
 test('scheduleReview walks 1/3/7/14/30 days, waits until due and resets on a miss', () => {
   const state = Core.defaultState();
   const word = ['agenda', '안건'];
   const id = 'toeic:agenda';
   Core.scheduleReview(state, 'toeic', word, true, '2026-01-30');
-  assert.deepEqual(state.review[id], { pkg: 'toeic', en: 'agenda', step: 0, due: '2026-01-31' });
+  assert.deepEqual(state.review[id], { pkg: 'toeic', en: 'agenda', step: 0, due: '2026-01-31', introduced: '2026-01-30' });
   assert.equal(state.activity['2026-01-30'].learned, 1);
   Core.scheduleReview(state, 'toeic', word, true, '2026-01-30');
   assert.equal(state.review[id].due, '2026-01-31', 'not due yet: unchanged');

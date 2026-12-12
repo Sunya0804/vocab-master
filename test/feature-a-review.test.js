@@ -13,7 +13,7 @@ function memory() {
 function ui(store=memory(), initial=Core.defaultState(), hash='#/home') {
   const handlers = {};
   const element = {addEventListener(k,f){handlers[k]=f;},setAttribute(){},querySelector(){return element;},querySelectorAll(){return [];},focus(){},classList:{toggle(){}},textContent:'',hidden:false};
-  const context = {window:{addEventListener(){}},document:{hidden:false,querySelector:()=>element,querySelectorAll:()=>[],addEventListener(){},getElementById:()=>element,documentElement:{dataset:{}}},
+  const context = {window:{addEventListener(){}},document:{hidden:false,querySelector:()=>element,querySelectorAll:()=>[],addEventListener(k,f){handlers['doc-'+k]=f;},getElementById:()=>element,documentElement:{dataset:{}}},
     location:{hash,protocol:'http:'},history:{},navigator:{onLine:true},setTimeout(){return 0;},clearTimeout(){},console,confirm:()=>true,CSS:{escape:v=>v}};
   const files=['js/shared.js','js/study.js','js/listen.js','js/exam.js','js/mock.js','js/settings.js','js/search.js','js/stats.js','js/dictation.js','app.js'];
   const code=files.map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n');
@@ -21,6 +21,136 @@ function ui(store=memory(), initial=Core.defaultState(), hash='#/home') {
   context.ui.setup(Core,initial,store,[pkg]);
   return {api:context.ui,context,handlers};
 }
+function practiceUI(type, initial=Core.defaultState()) {
+  const store=memory(), book={...pkg,words:pkg.words.slice(0,3)};
+  Core.saveState(store,initial);
+  const {api,context,handlers}=ui(store,initial,'#/'+type+'/demo/0');
+  api.setup(Core,initial,store,[book]);
+  const run=code=>vm.runInContext(code,context);
+  const click=(action,data={})=>handlers.click({target:{closest:()=>({dataset:{action,...data}})}});
+  const key=(key,input=false)=>handlers['doc-keydown']({key,target:{closest:()=>input},preventDefault(){}});
+  const element=run('main');
+  element.querySelector=selector=>selector.includes('reveal') ? {click:()=>click('reveal'),focus(){}} : element;
+  element.querySelectorAll=selector=>selector.includes('card-answer')
+    ? [{known:'false'},{answer:'confused'},{known:'true'}].map(data=>({click:()=>click('card-answer',data)})) : [];
+  const timers=[];
+  context.setTimeout=(fn,ms)=>timers.push({fn,ms});
+  api.render();
+  return {api,store,run,click,key,element,timers};
+}
+
+test('quiz number keys, wrong-answer pause, Enter, correct timeout and final manual next',()=>{
+  const {api,element,key,timers,click}=practiceUI('quiz');
+  const s=api.session;
+  const pick=right=>String(1+s.questions[s.index].choices.findIndex(v=>(v===s.questions[s.index].answer)===right));
+  key(pick(true),true);
+  assert.equal(s.answered,false);
+  key(pick(false));
+  assert.ok(element.textContent.includes(s.questions[0].answer));
+  assert.equal(timers.length,0);
+  key('Enter',true);
+  assert.equal(s.index,0);
+  key('Enter');
+  assert.equal(s.index,1);
+  key(pick(true));
+  assert.equal(timers[0].ms,800);
+  timers[0].fn();
+  assert.equal(s.index,2);
+  key(pick(false));
+  assert.equal(s.index,2);
+  assert.equal(api.state.progress['demo:0'].best,33);
+  click('quiz-next');
+  assert.equal(s.index,3);
+  assert.match(element.innerHTML,/퀴즈 결과/);
+});
+
+test('Space and 1/2/3 rate cards, undo restores draft and rating without losing a star',()=>{
+  const {api,key,store,click}=practiceUI('cards');
+  const s=api.session;
+  key(' ',true);key('1',true);
+  assert.equal(s.index,0);
+  assert.equal(s.revealed,false);
+  key(' ');assert.equal(s.revealed,true);
+  key('1');
+  assert.equal(s.unknown.length,1);
+  assert.equal(api.state.activity[Core.localDay()].learned,0);
+  key('2');assert.equal(s.confused.length,1);
+  api.star('word2');
+  key('z',true);assert.equal(s.index,2);
+  key('z');key('z');
+  const saved=Core.loadState(store);
+  assert.equal(s.index,1);
+  assert.equal(s.confused.length,0);
+  assert.deepEqual(saved.cardDrafts['demo:0'].answers,['unknown']);
+  assert.equal(saved.activity[Core.localDay()].studied,1);
+  assert.equal(saved.activity[Core.localDay()].learned,0);
+  assert.ok(saved.stars['demo:word2']);
+  assert.equal(saved.review['demo:word1'],undefined);
+  key('2');key('3');
+  assert.equal(s.known.length,1);
+  assert.equal(api.state.progress['demo:0'].studied,false);
+  assert.match(api.renderHome(),/학습 중/);
+  click('unknown-cards');
+  assert.equal(api.session.items.length,1);
+  key('3');
+  assert.equal(api.state.progress['demo:0'].studied,true);
+  click('undo-card');
+  assert.equal(api.state.progress['demo:0'].studied,false);
+  assert.equal(api.session.index,0);
+});
+
+test('last-card undo restores the checkpoint and respects storage failure and stale ratings',()=>{
+  const {api,store,key}=practiceUI('cards');
+  key('2');key('3');key('3');
+  assert.equal(api.state.progress['demo:0'].studied,true);
+  const set=store.setItem;
+  store.setItem=()=>{throw Error('quota');};
+  key('Z');
+  assert.equal(api.session.finished,true);
+  assert.equal(api.state.progress['demo:0'].studied,true);
+  store.setItem=set;
+  key('z');
+  assert.equal(api.session.index,2);
+  assert.equal(api.state.progress['demo:0'],undefined);
+  assert.deepEqual(Core.loadState(store).cardDrafts['demo:0'].answers,['confused','known']);
+  key('1');
+  const newer=Core.loadState(store);
+  Core.markKnown(newer,'demo',pkg.words[2],true);
+  Core.saveState(store,newer);
+  key('z');
+  assert.equal(api.session.finished,true);
+  assert.ok(Core.loadState(store).known['demo:word2']);
+});
+
+test('a new run with misses does not revoke an already completed Day',()=>{
+  const state=Core.defaultState();
+  state.progress['demo:0']={studied:true,best:90};
+  const {api,key}=practiceUI('cards',state);
+  key('1');key('1');key('1');
+  assert.equal(api.state.progress['demo:0'].studied,true);
+  assert.equal(api.state.progress['demo:0'].best,90);
+});
+
+test('grammar and conversation log one activity only after a successful grade',()=>{
+  for(const bank of ['grammar','conversation']){
+    const {api,context}=ui();
+    context.window.location={hash:'#/exam/'+bank};
+    const source=fs.readFileSync(path.join(root,'js/learning-ui.js'),'utf8');
+    vm.runInContext(source.replace('  window.LearningUI =', '  window.testViews=views; window.testClick=click; window.LearningUI ='),context);
+    const view=context.window.testViews[bank];
+    view.run={ids:['sample'],index:0,selected:0,checked:false,correct:0};
+    view.entries=new Map([['sample',{id:'sample'}]]);
+    const grade=()=>context.window.testClick({target:{closest:()=>({dataset:{learningAction:'grade'}})}});
+    context.window.LearningBank={record(){throw Error('quota');}};
+    grade();
+    assert.deepEqual(api.state.activity,{});
+    context.window.LearningBank.record=()=>({correct:bank==='grammar'});
+    grade();grade();
+    assert.equal(api.state.activity[Core.localDay()].exam,1);
+    assert.equal(Core.streak(api.state.activity,Core.localDay()).count,1);
+  }
+});
+
 test('today continuation stays in selected level, including completed-level restart',()=>{
   const state=Core.defaultState(),{api}=ui(undefined,state);
   const leveled={...pkg,levels:[{name:'기초',days:1},{name:'심화',days:2}]};

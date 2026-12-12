@@ -377,6 +377,7 @@
     },
     review: function (id, e) { return validSavedWord(id, e) && Number.isInteger(e.step) && e.step >= 0
       && e.step < REVIEW_INTERVALS.length && validDay(e.due)
+      && (e.pendingLearn === undefined || e.pendingLearn === true && e.introduced === undefined)
       && (e.introduced === undefined || validDay(e.introduced)) && (e.lastReviewed === undefined || validDay(e.lastReviewed)); },
     stars: function (id, e) { return validSavedWord(id, e) && id === wordId(e.pkg, e.en); },
     activity: function (day, e) { return validDay(day) && isRecord(e) && ['learned', 'reviewed', 'exam'].every(function (k) { return Number.isSafeInteger(e[k]) && e[k] >= 0; }) && (e.studied === undefined || Number.isSafeInteger(e.studied) && e.studied >= 0); }
@@ -408,16 +409,22 @@
 
   // Correct on a new or due word advances 1 → 3 → 7 → 14 → 30 days; a word not yet due keeps its date
   // (a Day's cards and quizzes answer it several times in one sitting). Wrong always returns to 1 day.
-  function scheduleReview(state, pkgId, word, correct, today) {
+  function scheduleReview(state, pkgId, word, correct, today, qualifies = correct) {
     logActivity(state, today, 'studied');
     var id = learningWordId(pkgId, word);
     var entry = state.review[id], shared = id !== wordId(pkgId, word);
     if (!entry) {
       state.review[id] = { pkg: pkgId, en: canonicalWord(pkgId, Array.isArray(word) ? word[0] : word), step: 0, due: addDays(today, REVIEW_INTERVALS[0]) };
-      if (shared) state.review[id].introduced = today;
-      logActivity(state, today, 'learned');
-      return state;
+      // Older records without either marker were already counted when scheduled.
+      state.review[id].pendingLearn = true;
     }
+    var review = state.review[id];
+    if (qualifies && review.pendingLearn) {
+      delete review.pendingLearn;
+      review.introduced = today;
+      logActivity(state, today, 'learned');
+    }
+    if (!entry) return state;
     var wasDue = entry.due <= today;
     if (!correct) {
       entry.step = 0;
@@ -556,7 +563,8 @@
   }
 
   function recordConfused(state, pkgId, word, today) {
-    scheduleReview(state, pkgId, word, false, today || localDay());
+    // Confusion qualifies for the goal but keeps tomorrow's short review interval.
+    scheduleReview(state, pkgId, word, false, today || localDay(), true);
     var id = learningWordId(pkgId, word);
     var confused = state.confused || (state.confused = {});
     confused[id] = { pkg: pkgId, en: canonicalWord(pkgId, word[0]), ko: word[1], count: (confused[id]?.count || 0) + 1, streak: 0 };
@@ -678,13 +686,19 @@
     // Use the canonical review ID's first-seen marker to avoid counting it twice.
     Object.entries(local.review || {}).forEach(function ([id, entry]) {
       var latest = remote.review?.[id], prior = base.review?.[id], target = merged.review[id];
-      if (!germanCatalog()?.get(id) || !latest || !target) return;
+      if (!latest || !target) return;
       var subtract = function (day, field) {
         if (merged.activity[day]?.[field] > 0) merged.activity[day][field] -= 1;
       };
-      if (!prior && entry.introduced && latest.introduced) {
-        target.introduced = entry.introduced < latest.introduced ? entry.introduced : latest.introduced;
-        subtract(entry.introduced > latest.introduced ? entry.introduced : latest.introduced, 'learned');
+      if (!prior || prior.pendingLearn) {
+        // A concurrent miss must not put an already learned word back into the pending pool.
+        if (entry.introduced && latest.introduced) {
+          target.introduced = entry.introduced < latest.introduced ? entry.introduced : latest.introduced;
+          subtract(entry.introduced > latest.introduced ? entry.introduced : latest.introduced, 'learned');
+        } else if (entry.pendingLearn && !latest.pendingLearn) {
+          delete target.pendingLearn;
+          if (latest.introduced) target.introduced = latest.introduced;
+        }
       }
       if (entry.lastReviewed && entry.lastReviewed !== prior?.lastReviewed && entry.lastReviewed === latest.lastReviewed) {
         subtract(entry.lastReviewed,'reviewed');
