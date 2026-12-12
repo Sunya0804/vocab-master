@@ -332,7 +332,7 @@
     return `${back('#/exam', '문제 홈')}${intro('', `실전 모의고사 ${n}회`, '200문항 · 약 2시간')}<section class="mock-intro">
       <ul><li><strong>LC 100문항 · 약 45분</strong> 시험처럼 음성이 끊김 없이 이어져요. 문항마다 다시 듣기는 없고 전체 일시정지만 있어요.</li>
       <li><strong>RC 100문항 · 75분</strong> 문항 사이를 자유롭게 오가요. 시간이 0이 되면 자동으로 제출돼요.</li>
-      <li><strong>답안지</strong>에서 언제든 답을 확인하고, 안 푼 문항을 찾을 수 있어요.</li><li>중간에 나가도 이어서 풀 수 있어요.</li></ul>
+      <li><strong>답안지</strong> 언제든 답을 확인하고, 안 푼 문항을 찾을 수 있어요.</li><li><strong>이어 풀기</strong> 중간에 나가도 이어서 풀 수 있어요.</li></ul>
       ${!supportsSpeech ? '<p class="exam-note">이 기기는 음성을 재생할 수 없어 LC 대본을 화면에 보여 줘요.</p>' : ''}
       <button class="primary full" data-action="mock-start" data-test="${n}">시작하기</button>${latest ? `<a class="button-link full" href="#/exam/mock/${n}/result">최근 결과 보기</a>` : ''}</section>`;
   }
