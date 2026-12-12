@@ -119,13 +119,12 @@
         <a class="day-card" href="#/starred"><span class="day-number star-mark" aria-hidden="true">${icon('star')}</span><div><div class="day-title"><strong>내 단어장</strong></div><div class="day-meta"><span>${stars ? `별표한 단어 ${stars}개` : '단어 옆 별표를 누르면 여기에 모여요'}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
         <a class="day-card" href="#/confused"><span class="day-number" aria-hidden="true">${icon('book-open')}</span><div><div class="day-title"><strong>헷갈리는 단어</strong></div><div class="day-meta"><span>${confused}개</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
       </div>`;
-    const fresh = days[resume]?.filter(word => !state.review[Core.learningWordId(pkg.id, word)]).length || 0;
     const detail = inProgress ? `${inProgress.draft.answers.length} / ${inProgress.draft.total}장 평가함`
-      : next < 0 ? `Day ${String(resume + 1).padStart(2, '0')}` : `새 단어 ${fresh}`;
+      : next < 0 ? `Day ${String(resume + 1).padStart(2, '0')}` : '';
     const date = new Date(`${today}T00:00`).toLocaleDateString('ko-KR', {month:'long', day:'numeric', weekday:'long'});
     const hero = `<section class="study-today study-wide" hidden aria-label="오늘 할 것">
       <div class="study-between"><h2>오늘 할 것</h2><time datetime="${today}"><span class="study-date-full">${date}</span><span class="study-compact" hidden>${date.replace(/요일$/, '')}</span></time></div>
-      <div class="study-between study-start"><div><h3>${escape(label)}</h3><p>${detail} · 복습 ${due}</p></div>
+      <div class="study-between study-start"><div><h3>${escape(label)}</h3>${detail ? `<p>${detail}</p>` : ''}<p>${goalText}</p></div>
         <a class="button-link primary" href="${href}">${inProgress ? '이어 풀기' : next < 0 ? '다시 학습' : '학습 시작'} ${icon('arrow-right')}</a>
       </div>${bookSummary(pkg)}
     </section>`;
@@ -221,6 +220,9 @@
   });
   document.addEventListener?.('click', event => {
     if (event.target.closest?.('.star-button')) updateDaySummary(event);
+    if (event.target.closest?.('[data-action="quiz-cards"]') && session?.type === 'quiz' && !session.questions.length) {
+      startSession('cards', session.items, {returnHash:session.returnHash, label:session.label});
+    }
   });
 
   function dayCounts(pkgId, words) {
@@ -286,9 +288,11 @@
       // Each word uses the FULL pool of its own package, including mixed-package reviews.
       next.questions = Core.shuffle(items.flatMap(item => {
         const pool = findPackage(item.pkgId)?.words || items.filter(candidate => candidate.pkgId === item.pkgId).map(candidate => candidate.word);
-        return Core.buildQuiz([item.word], next.mode, pool).map(question => ({...question, pkgId:item.pkgId}));
+        return Core.buildQuiz([item.word], next.mode, pool)
+          .filter(question => question.choices.length === 4)
+          .map(question => ({...question, pkgId:item.pkgId}));
       }));
-      if (!next.questions.length) { toast('퀴즈를 만들 수 있는 단어가 없어요.'); return; }
+      if (!next.questions.length) next.finished = true;
     }
     if (type === 'cloze') {
       next.questions = Core.shuffle(items.map(item => ({...item, ...(item.savedCloze||clozeFor(item))})).filter(question => question.cloze));
@@ -300,7 +304,10 @@
   }
 
   function autoSpeak() {
-    if (session?.type === 'cards' && !session.finished && state.settings?.autoSpeak) speak(session.items[session.index].word[0], packageLang(session.items[session.index].pkgId));
+    if (session?.type !== 'cards' || session.finished || session.spokenIndex === session.index || !state.settings?.autoSpeak) return;
+    const item = session.items[session.index];
+    session.spokenIndex = session.index;
+    speak(item.word[0], packageLang(item.pkgId));
   }
 
   function completeSession() {
@@ -358,12 +365,12 @@
     const book = findPackage(pkgId);
     const retry = reviewHint(pkgId, word, false);
     const level = book?.words && s.checkpoint && /^\d+$/.test(s.checkpoint.unit) ? Core.dayLevels(book)[s.checkpoint.unit] : null;
-    return `<div class="card-run-head"><a class="back-link" href="${escape(s.returnHash)}" aria-label="${s.dayKey ? escape(s.label) + '로 돌아가기' : '학습 나가기'}">${icon('arrow-left')} <span class="study-mobile">학습 나가기</span><span class="study-wide" hidden>${s.dayKey ? escape(s.label) + '로 돌아가기' : '학습 나가기'}</span></a><div class="session-top"><span class="pill"><span class="study-wide" hidden>${book ? escape(book.name) + ' · ' : ''}</span>${escape(s.label)}</span><p><span class="study-mobile">카드 </span><strong>${s.index + 1}</strong> / ${s.items.length}</p></div>${meter(s.index, s.items.length, '카드 학습 진행')}</div>
+    return `<div class="card-run-head"><a class="back-link" href="${escape(s.returnHash)}" aria-label="${s.dayKey ? escape(s.label) + '로 돌아가기' : '학습 나가기'}">${icon('arrow-left')} <span class="study-mobile">학습 나가기</span><span class="study-wide" hidden>${s.dayKey ? escape(s.label) + '로 돌아가기' : '학습 나가기'}</span></a><div class="session-top"><span class="pill"><span class="study-wide" hidden>${book ? escape(book.name) + ' · ' : ''}</span>${escape(s.label)}</span><p><span><span class="study-mobile">카드 </span><strong>${s.index + 1}</strong> / ${s.items.length}</span>${undo}</p></div>${meter(s.index, s.items.length, '카드 학습 진행')}</div>
       <section class="study-card card-run ${s.revealed ? 'is-revealed' : ''}" aria-label="학습 카드">
         <button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-controls="card-revealed" aria-label="${escape(word[0])}, ${s.revealed ? '뜻 가리기' : '탭해서 뜻 보기'}"><span class="eyebrow">${s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</span>${s.revealed ? '' : '<span class="card-hint"><span class="study-mobile">카드를 탭하면 뜻이 나타나요</span><span class="study-wide" hidden>뜻 보기</span></span>'}</button>
         <div class="card-run-revealed" id="card-revealed"${s.revealed ? '' : ' hidden'}>${s.revealed ? wordMeaningHTML(word, pkgId, false, true, {withExamples:true, senseExamples:true}) : ''}</div>
         ${s.revealed && (word[3] || word[4]) ? `<div class="study-wide card-example" hidden>${exampleHTML(word, false, true, pkgId)}</div>` : ''}
-        <div class="card-bottom card-run-controls">${undo}<span class="study-wide card-kind" hidden>${posBadge(word)}${level ? ` · ${escape(level)}` : ''}</span><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</div>
+        <div class="card-bottom card-run-controls"><span class="study-wide card-kind" hidden>${posBadge(word)}${level ? ` · ${escape(level)}` : ''}</span><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</div>
         <div class="study-actions card-rating-dock" role="group" aria-label="기억 여부 선택"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${unknownLabel}${retry}</button><button data-action="card-answer" data-answer="confused">헷갈려요${retry}</button><button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${knownLabel}${reviewHint(pkgId, word, true)}</button></div>
         ${grammar || relations ? `<div class="card-lookup-more">${grammar ? `<details><summary>문법 보기</summary>${grammar}</details>` : ''}${relations}</div>` : ''}
       </section>${cardSummary(s, knownLabel, unknownLabel)}
@@ -383,6 +390,12 @@
 
   function renderQuiz() {
     const s = session;
+    if (!s.questions.length) {
+      const cards = s.dayKey
+        ? `<a class="button-link primary" href="${cardStudyHash(s.items[0].pkgId, s.dayKey.split(':').at(-1))}">카드 학습</a>`
+        : '<button class="primary" data-action="quiz-cards">카드 학습</button>';
+      return `${back(s.returnHash, '돌아가기')}<div class="empty-state quiz-empty"><h1>퀴즈는 단어가 4개 이상 필요해요</h1><p>서로 다른 보기 4개를 만들 수 없어요. 먼저 카드로 학습해 보세요.</p>${cards}</div>`;
+    }
     if (s.index >= s.questions.length) {
       const score = Math.round(s.correct / s.questions.length * 100);
       return `${back(s.returnHash, '돌아가기')}${intro('', s.type === 'cloze' ? '예문 빈칸 결과' : '퀴즈 결과')}<section class="result-hero"><span class="eyebrow">퀴즈 점수</span><div class="result-score">${score}<small> 점</small></div><p>${s.questions.length}문제 중 ${s.correct}개 정답 · ${escape(s.label)}</p>${s.type === 'cloze' ? `<p>힌트 사용 ${s.hinted}문제</p>` : ''}</section><div class="stack"><button class="secondary" data-action="retry-quiz" ${!s.missed.length ? 'disabled' : ''}>틀린 것만 다시${s.missed.length ? ` · ${s.missed.length}개` : ''}</button><button data-action="return">돌아가기</button></div><div class="section-heading"><h2>틀린 단어</h2><small>${s.missed.length}개</small></div>${s.missed.length ? `<ul class="word-list">${s.missed.map(item => `<li class="word-row"><div class="word-content">${wordHTML(item.word, false, false, item.pkgId)}</div>${speaker(item.word[0], item.pkgId)}</li>`).join('')}</ul>` : '<p class="session-note">틀린 단어가 없어요. 다음 Day에도 도전해 보세요.</p>'}`;

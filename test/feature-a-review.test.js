@@ -8,7 +8,7 @@ const root = path.resolve(__dirname, '..');
 const pkg = {id:'demo', name:'검토용 단어장', words:Array.from({length:60}, (_,i)=>['word'+i,'뜻'+i])};
 function memory() {
   const data = new Map();
-  return {getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,String(v)),removeItem:k=>data.delete(k)};
+  return {get length(){return data.size;},key:i=>[...data.keys()][i],getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,String(v)),removeItem:k=>data.delete(k)};
 }
 function ui(store=memory(), initial=Core.defaultState(), hash='#/home') {
   const handlers = {}, history = new Map();
@@ -118,7 +118,7 @@ test('persistent storage requested once across reloads, reminder respects backup
   assert.doesNotMatch(status(),/백업 파일/);
 });
 function practiceUI(type, initial=Core.defaultState()) {
-  const store=memory(), book={...pkg,words:pkg.words.slice(0,3)};
+  const store=memory(), book={...pkg,words:pkg.words.slice(0,type==='quiz'?4:3)};
   Core.saveState(store,initial);
   const {api,context,handlers}=ui(store,initial,'#/'+type+'/demo/0');
   api.setup(Core,initial,store,[book]);
@@ -152,16 +152,18 @@ test('quiz number keys, wrong-answer pause, Enter, correct timeout and final man
   assert.equal(timers[0].ms,800);
   timers[0].fn();
   assert.equal(s.index,2);
+  key(pick(true));
+  timers.at(-1).fn();
   key(pick(false));
-  assert.equal(s.index,2);
-  assert.equal(api.state.progress['demo:0'].best,33);
-  click('quiz-next');
   assert.equal(s.index,3);
+  assert.equal(api.state.progress['demo:0'].best,50);
+  click('quiz-next');
+  assert.equal(s.index,4);
   assert.match(element.innerHTML,/퀴즈 결과/);
 });
 
 test('Space and 1/2/3 rate cards, undo restores draft and rating without losing a star',()=>{
-  const {api,key,store,click}=practiceUI('cards');
+  const {api,key,store,click,element}=practiceUI('cards');
   const s=api.session;
   key(' ',true);key('1',true);
   assert.equal(s.index,0);
@@ -169,6 +171,8 @@ test('Space and 1/2/3 rate cards, undo restores draft and rating without losing 
   key(' ');assert.equal(s.revealed,true);
   key('1');
   assert.equal(s.unknown.length,1);
+  assert.match(element.innerHTML,/card-run-head[\s\S]*?class="card-undo"[^>]*aria-keyshortcuts="Z"[\s\S]*?class="study-card/);
+  assert.doesNotMatch(element.innerHTML,/card-run-controls[\s\S]*card-undo/);
   assert.equal(api.state.activity[Core.localDay()].learned,0);
   key('2');assert.equal(s.confused.length,1);
   api.star('word2');
@@ -345,4 +349,132 @@ test('failed learning promotion keeps legacy bytes and can be retried',()=>{
   assert.equal(store.getItem('vocab-master-v1'),raw);
   assert.equal(store.getItem('vocab-master-learning-v2'),null);
   assert.equal(Core.loadState(api.openLearningStore(store)).daily.goal,35);
+});
+
+test('quiz skips incomplete questions in both directions and offers cards when none qualify',()=>{
+  for(const mode of ['en2ko','ko2en']){
+    for(const size of [1,2,3,4]){
+      const {api,context}=ui(memory(),Core.defaultState(),'#/quiz/custom-1/0/'+mode);
+      const words=pkg.words.slice(0,size);
+      if(size===4) words[3]=['word0','뜻1'];
+      api.state.custom.push({id:'custom-1',name:'작은 단어장',words});
+      api.render();
+      assert.equal(api.session.questions.length,0);
+      assert.match(vm.runInContext('main.innerHTML',context),/퀴즈는 단어가 4개 이상 필요해요.*href="#\/cards\/custom-1\/0">카드 학습/);
+      context.answerQuiz(0);
+      assert.equal(api.state.progress['custom-1:0'],undefined);
+    }
+    const {api,context}=ui();
+    const words=[['a','1'],['a','2'],['b','3'],['c','4']].map(w=>mode==='en2ko'?w:w.reverse());
+    api.state.custom.push({id:'custom-1',name:'중복',words});
+    context.startSession('quiz',words.map(word=>({word,pkgId:'custom-1'})),{mode});
+    assert.equal(api.session.questions.length,2);
+    assert.ok(api.session.questions.every(q=>new Set(q.choices).size===4 && q.choices.includes(q.answer)));
+  }
+});
+
+test('direct cards route speaks once after the asynchronous package is ready',async()=>{
+  const state=Core.defaultState(), store=memory(), spoken=[];
+  state.settings={autoSpeak:true};
+  const {api,context}=ui(store,state,'#/cards/demo/0');
+  api.setup(Core,state,store,[{id:'demo',file:'demo.json'}]);
+  context.fetch=async()=>({ok:true,json:async()=>pkg});
+  context.speak=word=>spoken.push(word);
+  api.render();
+  assert.deepEqual(spoken,[]);
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.deepEqual(spoken,['word0']);
+  api.render();
+  api.session.revealed=true;
+  api.render();
+  assert.deepEqual(spoken,['word0']);
+  api.session.index++;
+  api.render();
+  assert.deepEqual(spoken,['word0','word1']);
+});
+
+test('phone controls use 16px below 600px',()=>{
+  const css=fs.readFileSync(path.join(root,'ui-mobile-pages.css'),'utf8');
+  assert.match(css,/@media\s*\(width < 600px\)\s*\{\s*input, select, textarea\s*\{\s*font-size: 16px !important/);
+});
+
+function captureDownload(context) {
+  let file;
+  context.Blob=Blob;
+  context.downloadFile=(blob,name)=>{file={blob,name};};
+  return async()=>({name:file.name,data:JSON.parse(await file.blob.text())});
+}
+
+test('backup preferences round trip, preserve absent values and undo with the previous records',async()=>{
+  const store=memory(), {api,context}=ui(store);
+  const run=code=>vm.runInContext(code,context);
+  const theme='vocab-master-learning-theme', sound='vocab-master-sound-effects', listen='vocab-master-listen';
+  const events=[], download=captureDownload(context);
+  context.window.localStorage=store;
+  context.StorageEvent=class {constructor(type,options){Object.assign(this,options);}};
+  context.window.dispatchEvent=e=>events.push(e.key);
+  store.setItem(theme,'sage');
+  store.setItem(sound,'on');
+  run("listenSettings={rate:1.2,examples:true,repeats:3}; selectedLevels.demo='Lv1'; selectedByLanguage.en='demo'");
+  await context.exportBackup();
+  const {data}=await download();
+  assert.deepEqual(data.preferences,{theme:'sage',soundEffects:true,listening:{rate:1.2,examples:true,repeats:3},
+    selection:{package:'demo',levels:{demo:'Lv1'},languages:{en:'demo'}}});
+  store.setItem(theme,'amber');
+  store.setItem(sound,'off');
+  run("listenSettings=loadListenSettings(); selectedLevels.demo=null;persist({saveSelection:true})");
+  const restore=value=>api.restoreBackup({text:async()=>JSON.stringify(value)});
+  await restore(data);
+  assert.equal(store.getItem(theme),'sage');
+  assert.equal(store.getItem(sound),'on');
+  assert.deepEqual(JSON.parse(store.getItem(listen)),data.preferences.listening);
+  assert.deepEqual(events,[theme,sound]);
+  assert.equal(run('listenSettings.repeats'),3);
+  assert.equal(run('selectedLevels.demo'),'Lv1');
+  assert.equal(run('selectedByLanguage.en'),'demo');
+  assert.equal(run("Core.loadState(preferenceStorage).progress['preferences:selection'].package"),'demo');
+  await context.undoRecords();
+  assert.equal(store.getItem(theme),'amber');
+  assert.equal(store.getItem(sound),'off');
+  assert.equal(store.getItem(listen),null);
+  assert.equal(run('listenSettings.repeats'),1);
+  assert.equal(run('selectedLevels.demo'),null);
+  const before=context.backupPreferences();
+  await restore({state:data.state});
+  assert.deepEqual(context.backupPreferences(),before);
+});
+
+test('invalid preferences fail before confirmation and storage failure rolls back all writes',async()=>{
+  const store=memory(), {api,context,history}=ui(store);
+  let confirmations=0;
+  context.confirm=()=>{confirmations++;return true;};
+  const restore=preferences=>api.restoreBackup({text:async()=>JSON.stringify({state:Core.defaultState(),preferences})});
+  await restore({listening:{rate:400,examples:false,repeats:2}});
+  assert.equal(confirmations,0);
+  const set=store.setItem;
+  store.setItem=(key,value)=>{if(key==='vocab-master-sound-effects')throw Error('quota');set(key,value);};
+  await restore({theme:'amber',soundEffects:true});
+  assert.equal(confirmations,1);
+  assert.equal(store.getItem('vocab-master-learning-theme'),null);
+  assert.equal(history.size,0);
+  assert.match(api.toast,/저장하지 못했어요/);
+});
+
+test('corrupt export keeps raw app records separate from ordinary backups and private keys',async()=>{
+  const store=memory(), {context}=ui(store), download=captureDownload(context);
+  store.setItem('other-corrupt','other');
+  store.setItem('vocab-master-cloud-owner','private');
+  assert.doesNotMatch(context.backupSettingsHTML(),/손상된 기록/);
+  const records={'vocab-master-v1-corrupt':'<bad>&\n','vocab-master-exam-corrupt':'{','vocab-master-mock-wave3-corrupt':''};
+  for(const [key,value] of Object.entries(records)) store.setItem(key,value);
+  const html=context.backupSettingsHTML();
+  assert.match(html,/손상된 기록이 있어요/);
+  assert.match(html,/손상 기록 내보내기/);
+  assert.doesNotMatch(html,/<bad>/);
+  context.exportCorruptRecords();
+  const {name,data}=await download();
+  assert.match(name,/corrupt.*\.json$/);
+  assert.deepEqual(data,records);
+  for(const [key,value] of Object.entries(records)) assert.equal(store.getItem(key),value);
+  assert.equal(store.getItem('vocab-master-last-backup'),null);
 });

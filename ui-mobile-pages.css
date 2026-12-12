@@ -169,3 +169,8 @@ html:is([data-page=search],[data-page=settings]) #main{
   .settings-section input[type=checkbox]::before{content:none}
   .theme-options button[aria-pressed=true]{outline:2px solid Highlight}
 }
+
+/* Keep iOS from zooming when a phone form field receives focus. */
+@media (width < 600px) {
+  input, select, textarea { font-size: 16px !important; }
+}

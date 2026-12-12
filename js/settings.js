@@ -158,9 +158,30 @@
     } catch (_) { /* A full storage quota must not trigger a second download. */ }
   }
 
+  function corruptKeys() {
+    const keys = [];
+    for (let i = 0; i < storage.length; i++) {
+      const key = storage.key(i);
+      if (key?.startsWith('vocab-master-') && key.endsWith('-corrupt')) keys.push(key);
+    }
+    return keys;
+  }
+
+  function exportCorruptRecords() {
+    const keys = corruptKeys();
+    if (!keys.length) return toast('내보낼 손상 기록이 없어요.');
+    const records = Object.fromEntries(keys.map(key => [key, storage.getItem(key)]));
+    downloadFile(new Blob([JSON.stringify(records, null, 2)], {type:'application/json'}),
+      `vocab-master-corrupt-${new Date().toISOString().slice(0, 10)}.json`);
+    toast('손상 기록을 원본 그대로 내보냈어요.');
+  }
+
   function backupSettingsHTML() {
     const resets = [['reset','학습 기록'],['reset-exam','문제 기록'],['reset-extra-practice','문법·회화 기록']];
     return `<section class="settings-section" id="backup-settings" tabindex="-1"><h2>백업과 복원</h2>
+      ${corruptKeys().length ? `<div role="status"><strong>손상된 기록이 있어요</strong>
+        <p>읽지 못한 기록을 별도 파일로 저장할 수 있어요.</p>
+        <button class="secondary" data-action="export-corrupt">손상 기록 내보내기</button></div>` : ''}
       <p id="backup-status" role="status">${backupStatusHTML()}</p>
       <div class="settings-actions">
         <button data-action="export">백업 내보내기</button>
@@ -349,8 +370,21 @@
     return downloadBackup({state, exam:examState, mock:loadMockState(), extraPractice}, true);
   }
 
+  const themeKey = 'vocab-master-learning-theme', soundKey = 'vocab-master-sound-effects';
+  const backupThemes = ['indigo', 'stone', 'sage', 'amber', 'classic'];
+
+  function backupPreferences() {
+    const theme = storage.getItem(themeKey);
+    return {
+      theme:backupThemes.includes(theme) ? theme : 'indigo',
+      soundEffects:storage.getItem(soundKey) === 'on',
+      listening:{...listenSettings},
+      selection:{package:selectedPackage, levels:{...selectedLevels}, languages:{...selectedByLanguage}}
+    };
+  }
+
   async function downloadBackup(records, allowShare = false) {
-    const blob = new Blob([JSON.stringify({version:1, exportedAt:new Date().toISOString(), ...records, mockStorageSchema:MOCK_STORAGE_SCHEMA}, null, 2)], {type:'application/json'});
+    const blob = new Blob([JSON.stringify({version:1, exportedAt:new Date().toISOString(), ...records, preferences:backupPreferences(), mockStorageSchema:MOCK_STORAGE_SCHEMA}, null, 2)], {type:'application/json'});
     const fileName = `vocab-master-${new Date().toISOString().slice(0, 10)}.json`;
     try {
       const mobile = navigator.userAgentData?.mobile === true || window.matchMedia?.('(pointer: coarse)').matches;
@@ -367,14 +401,18 @@
       if (error.name === 'AbortError') return;
       // If the platform declines file sharing, keep the download available.
     }
+    downloadFile(blob, fileName);
+    noteBackup();
+    toast('백업 파일을 내보냈어요.');
+  }
+
+  function downloadFile(blob, fileName) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
     link.download = fileName;
     document.body.append(link); link.click(); link.remove();
-    noteBackup();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    toast('백업 파일을 내보냈어요.');
   }
 
   const isObject = value => !!value && typeof value === 'object' && !Array.isArray(value);
@@ -406,8 +444,8 @@
 
   // Save the physical partitions, including legacy fields and the cloze queue.
   // Do not capture sign-in markers, ownership or cloud baselines.
-  function recordBytes() {
-    const keys = [...studyKeys(),EXAM_KEY,...mockStorageKeys];
+  function recordBytes(extraKeys = []) {
+    const keys = [...studyKeys(),EXAM_KEY,...mockStorageKeys,...extraKeys];
     if (globalThis.LearningBank) keys.push(LearningBank.KEY);
     return Object.fromEntries(keys.map(key => [key,storage.getItem(key)]));
   }
@@ -418,11 +456,11 @@
   }
 
   let changingRecords = false;
-  async function protectedChange(message, change) {
+  async function protectedChange(message, change, extraKeys = []) {
     if (changingRecords || !confirmRecordChange(message)) return;
     changingRecords = true;
     try {
-      const owner = storage.getItem(cloudOwnerKey), bytes = recordBytes();
+      const owner = storage.getItem(cloudOwnerKey), bytes = recordBytes(extraKeys);
       const route = location.hash;
       const id = await snapshotRequest((store,keys) => {
         for (const key of keys.slice(0,-2)) store.delete(key);
@@ -462,12 +500,15 @@
         toast('이 계정에서 되돌릴 기록이 없어요.');
         return;
       }
-      const current = recordBytes(), keys = Object.keys(current);
+      // Older snapshots and non-backup actions leave device settings alone.
+      const extraKeys = [themeKey, soundKey, LISTEN_KEY].filter(key => Object.hasOwn(copy.bytes, key));
+      const current = recordBytes(extraKeys), keys = Object.keys(current);
       if (!keys.every(key => typeof copy.bytes[key] === 'string' || copy.bytes[key] === null)) throw new Error('Incomplete snapshot');
       if (!confirmRecordChange('직전 상태로 되돌릴까요? 그 이후 새로 저장한 기록은 지워져요.')) return;
       try { writeRecordBytes(copy.bytes,keys); }
       catch (error) { writeRecordBytes(current,keys); throw error; }
       state = loadSavedState({restoreSelection:true});
+      refreshPreferences(extraKeys);
       examState = loadExamState();
       mockState = loadMockState();
       stopExamAudio(); examSession = null;
@@ -480,6 +521,39 @@
       toast('직전 상태로 되돌렸어요.');
     } catch (_) { toast('직전 상태로 되돌리지 못했어요. 저장 공간을 확인해 주세요.'); }
     finally { changingRecords = false; }
+  }
+
+  function preferenceWrites(preferences = {}) {
+    const invalid = () => { throw new BackupError('백업의 환경 설정 형식이 올바르지 않아요.'); };
+    if (!isObject(preferences)) invalid();
+    const {theme, soundEffects, listening, selection} = preferences;
+    const writes = {};
+    if (theme !== undefined) {
+      if (!backupThemes.includes(theme)) invalid();
+      writes[themeKey] = theme;
+    }
+    if (soundEffects !== undefined) {
+      if (typeof soundEffects !== 'boolean') invalid();
+      writes[soundKey] = soundEffects ? 'on' : 'off';
+    }
+    if (listening !== undefined) {
+      if (!isObject(listening)) invalid();
+      const {rate, examples, repeats} = listening;
+      if (!LISTEN_RATES.includes(rate) || typeof examples !== 'boolean' || ![1,2,3].includes(repeats)) invalid();
+      writes[LISTEN_KEY] = JSON.stringify({rate, examples, repeats});
+    }
+    if (selection !== undefined && (!isObject(selection) || typeof selection.package !== 'string'
+      || !isObject(selection.levels) || !Object.values(selection.levels).every(v => v === null || typeof v === 'string')
+      || !isObject(selection.languages) || !Object.values(selection.languages).every(v => typeof v === 'string'))) invalid();
+    return writes;
+  }
+
+  function refreshPreferences(keys) {
+    if (keys.includes(LISTEN_KEY)) listenSettings = loadListenSettings();
+    // Same-tab writes do not trigger the theme and sound modules' storage listeners.
+    for (const key of [themeKey, soundKey]) {
+      if (keys.includes(key)) window.dispatchEvent(new StorageEvent('storage', {key, storageArea:storage}));
+    }
   }
 
   async function restoreBackup(file) {
@@ -507,13 +581,14 @@
       if (!Core.validMockState(restoredMock)) throw new BackupError('모의고사 기록의 형식이 올바르지 않아요.');
       const hasExtra = Object.prototype.hasOwnProperty.call(json,'extraPractice');
       if (hasExtra && !LearningBank.validBackup(json.extraPractice)) throw new BackupError('문법·회화 기록의 형식이 올바르지 않아요.');
+      const writes = preferenceWrites(json.preferences);
       // Feed the validated payload through Core's storage boundary as well.
       const restored = Core.loadState({getItem:key => key === LEGACY_LEARNING_KEY ? JSON.stringify(value) : null, setItem:() => {}});
       // Backups from before review scheduling carry only "known" words.
       Core.seedReviews(restored, Core.localDay());
       if(value.clozeUnknown===undefined)restored.clozeUnknown={...state.clozeUnknown};
       await protectedChange('백업으로 복원할까요? 백업에 포함된 학습 기록과 가져온 단어장이 교체됩니다.', () =>
-        applyBackup(restored,value.settings,restoredExam,restoredMock,json));
+        applyBackup(restored,value.settings,restoredExam,restoredMock,json,writes), Object.keys(writes));
     } catch (error) {
       const reason = error instanceof SyntaxError ? 'JSON 형식이 아니에요. 백업 JSON 파일을 선택해 주세요.'
         : error instanceof BackupError ? error.message : '파일을 읽거나 복원하지 못했어요. 백업 파일을 다시 확인해 주세요.';
@@ -521,16 +596,23 @@
     }
   }
 
-  function applyBackup(restored,settings,restoredExam,restoredMock,json) {
+  function applyBackup(restored,settings,restoredExam,restoredMock,json,writes) {
       const previous = state, previousExam = examState, previousMock = mockState;
       const hasExtra = Object.hasOwn(json,'extraPractice');
-      const before = [...studyKeys(), EXAM_KEY, ...mockStorageKeys, ...(hasExtra?[LearningBank.KEY]:[])].map(key => [key, storage.getItem(key)]);
+      const before = [...studyKeys(), ...Object.keys(writes), EXAM_KEY, ...mockStorageKeys, ...(hasExtra?[LearningBank.KEY]:[])].map(key => [key, storage.getItem(key)]);
       state = restored;
-      state.settings = settings || {autoSpeak:false};
+      state.settings = settings || previous.settings || {autoSpeak:false};
       try {
         if (json.exam !== undefined) storage.setItem(EXAM_KEY, JSON.stringify(restoredExam));
         if (json.mock !== undefined) replaceMockState(restoredMock);
         if (hasExtra) LearningBank.replaceBackup(json.extraPractice);
+        for (const [key, raw] of Object.entries(writes)) storage.setItem(key, raw);
+        if (json.preferences?.selection) {
+          const prefs = Core.loadState(preferenceStorage);
+          const {package:pkg, levels, languages} = json.preferences.selection;
+          prefs.progress['preferences:selection'] = {package:pkg, levels, languages};
+          if (!Core.saveState(preferenceStorage, prefs)) throw new Error('Selection unavailable');
+        }
         if (!persist({replaceState:true})) throw new Error('Restore unavailable');
       } catch (_) {
         state = previous;
@@ -540,6 +622,8 @@
         toast('백업을 저장하지 못했어요. 저장 공간과 브라우저 설정을 확인해 주세요.');
         return false;
       }
+      if (json.preferences?.selection) state = loadSavedState({restoreSelection:true});
+      refreshPreferences(Object.keys(writes));
       examState = restoredExam;
       mockState = restoredMock;
       stopExamAudio(); examSession = null;
@@ -551,4 +635,5 @@
 
   document.addEventListener('click',event => {
     if (event.target.closest?.('[data-action="undo-records"]')) void undoRecords();
+    if (event.target.closest?.('[data-action="export-corrupt"]')) exportCorruptRecords();
   });

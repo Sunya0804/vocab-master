@@ -132,6 +132,7 @@
       } else if (page === 'practice' && session?.route === location.hash) html = renderSession();
       else html = empty('학습을 새로 시작해 주세요', '이전 복습 화면은 새로고침하면 종료돼요. 저장된 기록은 오답노트에서 확인하세요.', '#/wrong', '오답노트 보기');
       main.innerHTML = html;
+      if (session?.type === 'cards' && session.route === location.hash) autoSpeak();
       if (page === 'exam' && !learningBank) bindPracticePhoto();
       if (page === 'listen') {
         // Share the persistent announcement node outside main with the quiz screen.
@@ -298,7 +299,6 @@
       }
       render();
       window.scrollTo?.(0, 0);
-      autoSpeak();
       main.querySelector('[data-action="reveal"], [data-action="return"]')?.focus({preventScroll:true});
     };
     if (run.checkpoint) withCardSaveLock(save); else save();
@@ -565,7 +565,6 @@
     if (targetedDay) searchDayFocused = '';
     if (targetedDay) window.scrollTo(0, 0);
     render();
-    autoSpeak();
     if (!targetedDay || searchDayFocused !== destination) main.focus({preventScroll:true});
     if (destination === '#/search') restoreSearch();
     else if (destination === '#/home') {
@@ -732,7 +731,6 @@
     if (!location.hash || location.hash === '#main') history.replaceState(null, '', '#/home');
     if (location.hash.startsWith('#/exam') && !learningRouteBank(location.hash)) ensureExamBanks();
     render();
-    autoSpeak();
     if ('serviceWorker' in navigator && ['http:', 'https:'].includes(location.protocol)) {
       let controlled = !!navigator.serviceWorker.controller;
       navigator.serviceWorker.addEventListener('controllerchange', async () => {
