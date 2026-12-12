@@ -1,6 +1,7 @@
 /* Global search over loaded wordbooks. Offline discovery reads Cache Storage only. */
 'use strict';
 let searchQuery = '', searchLimit = 100, discoveryJob = null, discoveryFinished = false;
+let discoveryScope, searchCache;
 const SEARCH_SCOPES={en:'영어',de:'독일어',books:'단어장 전체'};
 let searchScope=null, dictionaryState=null, dictionaryToken=0, suggestionToken=0;
 const translationSnippets=[];
@@ -18,24 +19,30 @@ async function discoverCachedPackage(entry) {
   } catch (_) { return false; }
 }
 
+const inScope = (pkg,scope) => scope === 'books' || (pkg.lang || 'en-US').split('-')[0].toLowerCase() === scope;
 async function discoverWordbooks(retry = false) {
-  if (discoveryJob || (discoveryFinished && !retry)) return discoveryJob;
+  if (typeof packageIndexPending !== 'undefined' && packageIndexPending) return;
+  const scope = location.hash === '#/search' ? scopeForSearch() : 'stats';
+  if (scope === discoveryScope && (discoveryJob || (discoveryFinished && !retry))) return discoveryJob;
+  discoveryScope = scope;
   discoveryFinished = false;
-  discoveryJob = (async () => {
-    const unloaded = builtins.filter(pkg => !packageReady(pkg));
-    if (navigator.onLine) await loadPackages(unloaded.map(pkg => pkg.id));
-    else await Promise.all(unloaded.map(discoverCachedPackage));
-  })().finally(() => {
+  const selected = builtins.filter(pkg => scope === 'stats' || inScope(pkg,scope));
+  const unloaded = selected.filter(pkg => !packageReady(pkg));
+  const resources = scope === 'stats' ? [] : vocabularyFor('search',selected.map(pkg => pkg.id));
+  const books = navigator.onLine ? loadPackages(unloaded.map(pkg => pkg.id)) : Promise.all(unloaded.map(discoverCachedPackage));
+  const job = Promise.allSettled([books,...resources.map(name => loadVocabulary(name))]).then(() => {
+    if (discoveryJob !== job) return;
     discoveryJob = null;
     discoveryFinished = true;
-    if (location.hash === '#/search') updateSearchResults();
-    if (location.hash === '#/stats') render();
+    if (scope !== 'stats' && location.hash === '#/search') updateSearchResults();
+    if (scope === 'stats' && location.hash === '#/stats') render();
   });
-  return discoveryJob;
+  discoveryJob = job;
+  return job;
 }
 
-function discoveryNotice(readyText = '기본 단어장과 가져온 단어장 전체를 검색해요.') {
-  const missing = packages().filter(pkg => !packageReady(pkg)).length;
+function discoveryNotice(readyText = '기본 단어장과 가져온 단어장 전체를 검색해요.', items = packages()) {
+  const missing = items.filter(pkg => !packageReady(pkg)).length;
   return !discoveryFinished ? '단어장을 불러오고 있어요. 준비된 단어장부터 보여 드려요.'
     : !navigator.onLine ? `오프라인에서는 저장된 단어장만 이용할 수 있어요.${missing ? ` ${missing}개 단어장은 연결 후 이용할 수 있어요.` : ''}`
     : missing ? `${missing}개 단어장을 불러오지 못했어요. 연결을 확인하고 다시 시도해 주세요.` : readyText;
@@ -135,7 +142,7 @@ function searchCardHTML(result, isExample, index) {
   </a></li>`;
 }
 
-const scopeForSearch=()=>searchScope || (/^de(?:-|$)/i.test(packageLang(selectedPackage))?'de':'en');
+const scopeForSearch=()=>searchScope || (/^german-/.test(selectedPackage) || /^de(?:-|$)/i.test(packageLang(selectedPackage))?'de':'en');
 const posNames={noun:'명사',verb:'동사',adjective:'형용사',adj:'형용사',adverb:'부사',adv:'부사',pronoun:'대명사',proper_noun:'고유명사',name:'고유명사',preposition:'전치사',prep:'전치사',conjunction:'접속사',interjection:'감탄사',intj:'감탄사',phrase:'구',article:'관사',determiner:'한정사',numeral:'수사'};
 const tagNames={slang:'속어','internet-slang':'인터넷 속어',colloquial:'구어',informal:'비격식',vulgar:'비속어',offensive:'모욕적 표현',derogatory:'비하 표현',historical:'역사 용어',archaic:'고어',obsolete:'현재 거의 안 씀',masculine:'남성 (der)',feminine:'여성 (die)',neuter:'중성 (das)'};
 function translationButton(raw,kind){
@@ -263,12 +270,14 @@ async function submitDictionary(online=false){
   if(location.hash==='#/search')refreshDictionary();
 }
 
-function searchResultsHTML() {
-  const scope=scopeForSearch();
-  const items=scope==='books'?packages():packages().filter(pkg=>String(pkg.lang||'en-US').split('-')[0].toLowerCase()===scope);
-  const results = Core.searchMatches(items, searchQuery, lexicalSearchDetails);
-  const shown = results.slice(0, searchLimit);
-  const notice = discoveryNotice('');
+function rankedSearch(items, scope) {
+  // The annotation callback is also Core's index cache key. Do not cache a
+  // partially populated lexical index while the optional scripts are arriving.
+  const decorate = globalThis.vocabularyFor?.('search',items.map(pkg => pkg.id)).length ? undefined : lexicalSearchDetails;
+  if (searchCache && searchCache.query === searchQuery && searchCache.scope === scope &&
+      searchCache.decorate === decorate && searchCache.items.length === items.length &&
+      items.every((pkg,i) => pkg === searchCache.items[i] && pkg.words === searchCache.rows[i])) return searchCache;
+  const results = Core.searchMatches(items,searchQuery,decorate);
   // Core can rank an example above a partial headword match for the same entry.
   const term = searchQuery.trim().toLowerCase();
   const words = [], examples = [];
@@ -277,6 +286,15 @@ function searchResultsHTML() {
     if (!example || item.word[0].toLowerCase().includes(term)) words.push(index);
     if (example) examples.push(index);
   });
+  return searchCache = {query:searchQuery,scope,items,rows:items.map(pkg => pkg.words),decorate,results,words,examples};
+}
+
+function searchResultsHTML() {
+  const scope=scopeForSearch();
+  const items=packages().filter(pkg=>inScope(pkg,scope));
+  const {results,words,examples} = rankedSearch(items,scope);
+  const shown = results.slice(0, searchLimit);
+  const notice = discoveryNotice('',items);
   const group = (label, indices, isExample) => {
     const rows = indices.filter(index => index < searchLimit);
     return `<section class="search-group">
@@ -286,7 +304,7 @@ function searchResultsHTML() {
     </section>`;
   };
   return `${notice ? `<p class="session-note">${escape(notice)}</p>` : ''}
-    ${navigator.onLine && discoveryFinished && packages().some(pkg => !packageReady(pkg)) ? '<button data-action="discover-retry">다시 불러오기</button>' : ''}
+    ${navigator.onLine && discoveryFinished && items.some(pkg => !packageReady(pkg)) ? '<button data-action="discover-retry">다시 불러오기</button>' : ''}
     <p class="${shown.length ? 'pages-sr' : 'session-note'}" role="status">${searchQuery.trim()
       ? `검색 결과 ${results.length}개${results.length > shown.length ? ` · ${shown.length}개 표시` : ''}` : '단어, 뜻 또는 예문을 입력해 주세요.'}</p>
     ${shown.length ? `<div class="search-groups">${group('단어',words,false)}${group('예문',examples,true)}</div>
@@ -349,14 +367,16 @@ main.addEventListener('focusout', event => {
   }
 });
 
-main.addEventListener('input', event => {
-  if (event.target.id !== 'word-search') return;
+function searchInput(event) {
+  if (event.target.id !== 'word-search' || event.isComposing || event.target.value === searchQuery) return;
   searchQuery = event.target.value;
   searchLimit = 100;
   clearDictionary();
   refreshSuggestions();
   updateSearchResults();
-});
+}
+main.addEventListener('input', searchInput);
+main.addEventListener('compositionend', searchInput);
 main.addEventListener('submit',event=>{
   if(event.target.id!=='public-dictionary-form')return;
   event.preventDefault();

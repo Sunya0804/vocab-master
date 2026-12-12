@@ -11,7 +11,16 @@
   const CLOZE_UNKNOWN_KEY = 'vocab-master-cloze-unknown-v1';
   const PREFERENCE_KEY = 'vocab-master-preferences-v1';
   let learningStorage;
-  const studyStore = () => learningStorage || storage;
+  // A different tab may have written shared German IDs since startup. Never
+  // pass them through the synchronous storage validator without its catalog.
+  function requiresGermanProgress(io) {
+    return vocabularyFiles && !globalThis.VocabGermanProgress &&
+      /german-[abc][12]:|de-card:|germanLegacy/.test(io.getItem(LEARNING_KEY) ?? io.getItem(LEGACY_LEARNING_KEY) ?? '');
+  }
+  function studyStore() {
+    if (requiresGermanProgress(storage)) throw new Error('German progress catalog not ready');
+    return learningStorage || storage;
+  }
   const studyKeys = () => [learningStorage ? LEARNING_KEY : LEGACY_LEARNING_KEY, CLOZE_UNKNOWN_KEY, PREFERENCE_KEY];
   let savedState = null;
   let selectedLevels = Object.create(null);
@@ -141,7 +150,19 @@
     };
   }
 
+  let germanRefresh;
   function loadSavedState({restoreSelection = false} = {}) {
+    // A tab that started with English only can receive its first German
+    // records later. Keep the current view until we can read the latest bytes.
+    if (!restoreSelection && requiresGermanProgress(storage)) {
+      germanRefresh ||= loadVocabulary('VocabGermanProgress').then(() => {
+        state = loadSavedState();
+        render();
+        toast('다른 탭의 변경 내용을 반영했어요.');
+      }).catch(() => toast('독일어 기록을 읽지 못했어요. 연결 후 새로고침해 주세요.'))
+        .finally(() => { germanRefresh = null; });
+      return state;
+    }
     const loaded = Core.loadState(studyStore());
     // Backups or prior versions may only have the learner's known flags.
     if (Core.seedReviews(loaded, Core.localDay())) Core.saveState(studyStore(), loaded);
@@ -170,6 +191,36 @@
   // Built-ins start as index entries {file, id, name, lang?, languageName?}; words arrive when a screen needs them.
   const packageReady = pkg => Array.isArray(pkg?.words);
   const packageLoads = Object.create(null);
+  let vocabularyFiles;
+  const vocabularyLoads = new Map();
+  function loadVocabulary(name) {
+    if (!vocabularyFiles || globalThis[name]) return Promise.resolve();
+    if (!vocabularyLoads.has(name)) {
+      const script = document.createElement('script');
+      script.src = vocabularyFiles[name];
+      const job = new Promise((resolve,reject) => {
+        script.onload = () => globalThis[name] ? resolve() : reject(new Error(name));
+        script.onerror = () => reject(new Error(name));
+      }).finally(() => { vocabularyLoads.delete(name); script.remove(); });
+      vocabularyLoads.set(name,job);
+      document.head.append(script);
+    }
+    return vocabularyLoads.get(name);
+  }
+
+  function vocabularyFor(page, ids) {
+    if (!vocabularyFiles) return [];
+    const files = [];
+    const german = ids.some(id => /^german-/.test(id));
+    // Settings can import backups or sign in with shared German cards.
+    if (german || page === 'settings') files.push('VocabGermanProgress');
+    if (['day','cards','quiz','cloze','listen','context','review','wrong','confused','starred','practice','search'].includes(page)) {
+      if (german) files.push('VocabGermanLexicon');
+      if (ids.some(id => ['toeic','suneung','teps'].includes(id))) files.push('VocabEnglishDetails');
+      if (ids.length && !['search','context','listen','quiz'].includes(page)) files.push('VocabRelations');
+    }
+    return files.filter(name => !globalThis[name]);
+  }
   function loadPackages(ids) {
     return Promise.all(ids.map(id => {
       const entry = builtins.find(pkg => pkg.id === id);
@@ -192,18 +243,36 @@
   const isStarred = (pkg, word) => !!state.stars[Core.wordId(pkg, word[0])];
   const confusedBadge = (word, pkgId) => state.confused?.[Core.learningWordId(pkgId, word)] ? '<span class="pill confused-badge">헷갈림</span>' : '';
   // Review, starred and other cross-wordbook lists keep {pkg, en}; the word itself comes from its loaded package.
-  const savedWord = entry => findPackage(entry.pkg)?.words?.find(word => Core.learningBooks(entry.id).length
-    ? word[0] === entry.en && Core.learningWordId(entry.pkg, word) === entry.id
-    : Core.wordId(entry.pkg, word[0]) === Core.wordId(entry.pkg, entry.en));
+  const savedWordIndexes = new WeakMap();
+  function savedWord(entry, pkg = findPackage(entry.pkg)) {
+    if (!packageReady(pkg)) return;
+    let index = savedWordIndexes.get(pkg.words);
+    if (!index || index.pkg !== pkg.id || index.length !== pkg.words.length) {
+      index = {pkg:pkg.id,length:pkg.words.length,byId:new Map()};
+      for (const word of pkg.words) {
+        const id = Core.wordId(pkg.id,word[0]);
+        if (!index.byId.has(id)) index.byId.set(id,word);
+        if (pkg.id.startsWith('german-')) index.byId.set(Core.learningWordId(pkg.id,word),word);
+      }
+      savedWordIndexes.set(pkg.words,index);
+    }
+    if (!Core.learningBooks(entry.id).length) return index.byId.get(Core.wordId(pkg.id,entry.en));
+    const word = index.byId.get(entry.id);
+    return word?.[0] === entry.en ? word : undefined;
+  }
   // Due words whose wordbook still exists; packages of built-ins may not be loaded yet.
   const dueEntries = () => Core.dueReviews(state, Core.localDay()).flatMap(entry => {
     const pkg = findPackage(entry.pkg);
-    if (packageReady(pkg) && savedWord(entry)) return [entry];
+    const word = savedWord(entry,pkg);
+    if (word) return [{...entry,word}];
     // If this exact shared card is available in an already-loaded level (including
     // offline), use it rather than blocking the review on the original package.
-    const cached = Core.learningBooks(entry.id).find(id => findPackage(id)?.words?.some(word =>
-      word[0] === entry.en && Core.learningWordId(id, word) === entry.id));
-    if (cached) return [{...entry, pkg:cached}];
+    for (const id of Core.learningBooks(entry.id)) {
+      const fallback = findPackage(id);
+      if (!fallback || fallback === pkg) continue;
+      const match = savedWord(entry,fallback);
+      if (match) return [{...entry,pkg:id,word:match}];
+    }
     return pkg && !packageReady(pkg) ? [entry] : [];
   });
   function noteActivity(kind) { Core.logActivity(state, Core.localDay(), kind); persist(); }

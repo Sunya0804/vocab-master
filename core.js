@@ -211,6 +211,37 @@
     return shuffle(choices, rand);
   }
 
+  // Sessions build one question at a time, sometimes alternating between
+  // books. Cache by the immutable word array, never by a user-facing book ID.
+  var quizPools = new WeakMap();
+  function quizChoices(pool, prompt, answer, answerIndex, rand) {
+    var cache = quizPools.get(pool);
+    if (!cache || cache.length !== pool.length) {
+      cache = {length:pool.length};
+      quizPools.set(pool,cache);
+    }
+    if (!cache[answerIndex]) {
+      var prompts = new Map();
+      for (var row of pool) {
+        var label = row[1-answerIndex];
+        if (!prompts.has(label)) prompts.set(label,new Set());
+        prompts.get(label).add(row[answerIndex]);
+      }
+      cache[answerIndex] = {prompts, values:Array.from(new Set(pool.map(row => row[answerIndex])))};
+    }
+    var index = cache[answerIndex], excluded = index.prompts.get(prompt);
+    // Sparse partial Fisher-Yates: draw without replacement, even with a
+    // constant RNG or a small pool where most answers must be excluded.
+    var swaps = new Map(), choices = [answer];
+    for (var end = index.values.length; end && choices.length < 4; end--) {
+      var pick = Math.floor(rand() * end);
+      var value = index.values[swaps.get(pick) ?? pick];
+      swaps.set(pick,swaps.get(end-1) ?? end-1);
+      if (value !== answer && !excluded?.has(value)) choices.push(value);
+    }
+    return shuffle(choices,rand);
+  }
+
   function buildQuiz(words, mode, pool, rand = Math.random) {
     if (mode !== 'en2ko' && mode !== 'ko2en') {
       throw new RangeError('Unknown quiz mode: ' + mode);
@@ -218,14 +249,11 @@
     var answerIndex = mode === 'en2ko' ? 1 : 0;
     var promptIndex = 1 - answerIndex;
     return words.map(function (word) {
-      var answers = pool.filter(function (candidate) {
-        return candidate[promptIndex] !== word[promptIndex];
-      }).map(function (candidate) { return candidate[answerIndex]; });
       return {
         word: word,
         prompt: word[promptIndex],
         answer: word[answerIndex],
-        choices: makeChoices(word[answerIndex], answers, 4, rand)
+        choices: quizChoices(pool, word[promptIndex], word[answerIndex], answerIndex, rand)
       };
     });
   }
@@ -1069,9 +1097,10 @@
   function searchMatches(packages, query, decorate) {
     var raw = normalizeSearchExact(query);
     if (!raw) return [];
-    var hits = [];
+    var ranked = [[],[],[],[],[],[]], cumulative = new Set();
     packages.forEach(function (pkg) {
       if (!Array.isArray(pkg.words)) return;
+      if (pkg.cefr) cumulative.add(pkg.id);
       var lang = /^de/i.test(pkg.lang || '');
       var german = lang || (!pkg.lang && !/^(?:toeic|suneung|teps)$/.test(pkg.id) && /^(?:der|die|das)\s/i.test(raw));
       var norm = normalizeSearch(raw, german), terms = norm.split(' ').filter(Boolean);
@@ -1111,11 +1140,12 @@
         return {head:head, exactHead:exactHead, rows:rows, plurals:plurals,
           flat:[head, normalizeSearch(word[2], german), ...rows.flatMap(function (r) { return [r.normGloss, r.normEx, r.normKo]; })].join(' ')};
       });
-      var includes = function (s) { return terms.every(function (t) { return s.includes(t); }); };
+      var includes = terms.length === 1 ? s => s.includes(norm)
+        : s => terms.every(t => s.includes(t));
       pkg.words.forEach(function (word, index) {
         var e = entries[index];
-        var plural = e.plurals.find(function (p) { return p.exact === exact; }) ||
-          e.plurals.find(function (p) { return p.norm === norm; });
+        var plural = e.plurals.length && (e.plurals.find(function (p) { return p.exact === exact; }) ||
+          e.plurals.find(function (p) { return p.norm === norm; }));
         if (!plural && !includes(e.flat)) return;
         var row = e.rows[0], kind = 'word', field = '', rank = 5;
         if (e.exactHead === exact) rank = 0;
@@ -1132,19 +1162,22 @@
             field = includes(row.normKo) ? 'ko' : 'source'; rank = 4;
           } else if (includes(e.head)) rank = 3;
         }
-        hits.push({pkgId:pkg.id,pkgName:pkg.name,day:Math.floor(index / 20),index:index % 20,word:word,
-          match:{kind:kind,field:field,gloss:row.gloss,pos:row.pos,example:row.example,translation:row.translation},
-          rank:rank,cefr:pkg.cefr});
+        ranked[rank].push({pkgId:pkg.id,pkgName:pkg.name,day:Math.floor(index / 20),index:index % 20,word:word,
+          match:{kind:kind,field:field,gloss:row.gloss,pos:row.pos,example:row.example,translation:row.translation}});
       });
     });
-    var germanSeen = new Set();
-    return hits.sort(function (a, b) { return a.rank - b.rank; }).filter(function (result) {
-      if (!result.cefr) return true;
-      var key = JSON.stringify(result.word.slice(0, 2));
-      if (germanSeen.has(key)) return false;
-      germanSeen.add(key);
-      return true;
-    }).map(function ({rank, cefr, ...result}) { return result; });
+    var germanSeen = new Map(), hits = [];
+    for (var bucket of ranked) for (var result of bucket) {
+      if (cumulative.has(result.pkgId)) {
+        const [head,gloss] = result.word;
+        if (!germanSeen.has(head)) germanSeen.set(head,new Set());
+        const meanings = germanSeen.get(head);
+        if (meanings.has(gloss)) continue;
+        meanings.add(gloss);
+      }
+      hits.push(result);
+    }
+    return hits;
   }
 
   // Statistics derive from existing persisted records; no new backup schema is needed.

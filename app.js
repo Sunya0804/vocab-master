@@ -44,22 +44,34 @@
     }
   }
 
+  let packageIndexPending = false;
+  const independentPage = page => ['settings','exam','search'].includes(page);
+
   function render() {
     if (!ready) return;
     try {
-      const parts = (location.hash || '#/home').slice(2).split('/').map(decodeURIComponent);
+      const route = location.hash;
+      const refreshRoute = () => { if (location.hash === route) render(); };
+      const parts = (route || '#/home').slice(2).split('/').map(decodeURIComponent);
       const page = parts[0], targetedDay = page === 'day' && parts[3] === 'w';
       const learningBank = learningRouteBank(location.hash);
       let searchIndex = -1;
       // Wide-screen CSS (style.css, min-width:1024px) sizes the main column per screen.
       document.documentElement.dataset.page = !page ? 'home' : page === 'exam' && parts[1] ? 'exam-sub' : page;
+      if (packageIndexPending && !independentPage(page)) {
+        main.innerHTML = '<div class="empty-state">단어장 목록을 불러오고 있어요.</div>';
+        main.setAttribute('aria-busy','true');
+        return;
+      }
       // Fetch only the built-in packages this screen reads; show the loading state meanwhile.
+      const due = page === 'review' && session?.route !== route ? dueEntries() : [];
       const needed = page === 'home' || !page ? [(findPackage(selectedPackage) || packages()[0])?.id]
         : ['day','cards','quiz','cloze','listen','dictation','context'].includes(page) ? [parts[1]]
         : page === 'wrong' ? [...new Set(Object.values(state.wrong).map(entry => entry.pkg))]
         : page === 'confused' ? [...new Set(Object.values(state.confused).map(entry => entry.pkg))]
-        : page === 'review' ? [...new Set(dueEntries().map(entry => entry.pkg))]
+        : page === 'review' ? [...new Set(due.map(entry => entry.pkg))]
         : page === 'starred' ? [...new Set(Object.values(state.stars).map(entry => entry.pkg))] : [];
+      const resources = vocabularyFor(page,needed);
       const pending = builtins.filter(pkg => needed.includes(pkg.id) && !packageReady(pkg));
       if (pending.some(pkg => pkg.failed)) {
         pending.forEach(pkg => { delete pkg.failed; });
@@ -67,14 +79,18 @@
         main.setAttribute('aria-busy', 'false');
         return;
       }
-      if (pending.length) {
+      if (pending.length || resources.length) {
         main.innerHTML = `<div class="empty-state"><h1>단어장을 준비하고 있어요</h1><p>단어장 불러오는 중</p>${targetedDay ? searchReturnLink() : ''}</div>`;
         main.setAttribute('aria-busy', 'true');
-        if (targetedDay && !navigator.onLine) {
-          void Promise.all(pending.map(async entry => {
+        const books = targetedDay && !navigator.onLine
+          ? Promise.all(pending.map(async entry => {
             if (!(await discoverCachedPackage(entry)) && !packageReady(findPackage(entry.id))) entry.failed = true;
-          })).then(render);
-        } else void loadPackages(pending.map(pkg => pkg.id)).then(render);
+          })) : loadPackages(pending.map(pkg => pkg.id));
+        void Promise.all([books,...resources.map(loadVocabulary)]).then(refreshRoute, () => {
+          if (location.hash !== route) return;
+          main.innerHTML = '<div class="empty-state">어휘 정보를 불러오지 못했어요.<button data-action="reload-packages">다시 시도</button></div>';
+          main.setAttribute('aria-busy','false');
+        });
         return;
       }
       let html;
@@ -88,7 +104,7 @@
       else if (page === 'starred') html = renderStarred();
       else if (page === 'review') {
         if (!session || session.route !== location.hash) {
-          const items = dueEntries().map(entry => ({pkgId:entry.pkg, word:savedWord(entry)})).filter(item => item.word).slice(0, 50);
+          const items = due.filter(entry => entry.word).slice(0,50).map(entry => ({pkgId:entry.pkg,word:entry.word}));
           if (items.length) { startSession('cards', items, {route:location.hash, returnHash:'#/home', label:'오늘의 복습', review:true}); return; }
           html = empty('오늘 복습할 단어가 없어요', '학습한 단어는 1·3·7·14·30일 뒤에 다시 보여 드려요.');
         } else html = renderSession();
@@ -692,6 +708,11 @@
     }
     try {
       storage = window.localStorage;
+      const files = document.getElementById('vocabulary-files')?.textContent;
+      if (files) vocabularyFiles = JSON.parse(files);
+      if (requiresGermanProgress(storage) || storage.getItem(cloudMarker) === '1') {
+        await loadVocabulary('VocabGermanProgress');
+      }
       learningStorage = typeof navigator.locks?.request === 'function'
         ? await navigator.locks.request('vocab-master-card-ratings', () => openLearningStore(storage))
         : openLearningStore(storage);
@@ -708,6 +729,12 @@
       main.setAttribute('aria-busy', 'false');
       return;
     }
+    if (!location.hash || location.hash === '#main') history.replaceState(null, '', '#/home');
+    packageIndexPending = true;
+    ready = true;
+    if (location.hash.startsWith('#/exam') && !learningRouteBank(location.hash)) ensureExamBanks();
+    render();
+    globalThis.resumeCloudSync?.();
     try {
       const response = await fetch('./packages/index.json');
       if (!response.ok) throw new Error('Package index unavailable');
@@ -726,11 +753,13 @@
         .map(entry => ({file:entry.file, id:entry.id, name:entry.name, ...(entry.lang ? {lang:entry.lang} : {}), ...(entry.languageName ? {languageName:entry.languageName} : {})}));
       if (builtins.length < entries.length) toast('일부 단어장을 불러오지 못했어요. 연결 후 새로고침해 주세요.');
     } catch (_) { toast('기본 단어장을 불러오지 못했어요. 연결 후 새로고침해 주세요.'); }
-    ready = true;
-    globalThis.resumeCloudSync?.();
-    if (!location.hash || location.hash === '#main') history.replaceState(null, '', '#/home');
-    if (location.hash.startsWith('#/exam') && !learningRouteBank(location.hash)) ensureExamBanks();
-    render();
+    packageIndexPending = false;
+    const page = location.hash.split('/')[1];
+    // Do not replace a running exam, a settings form or the focused search box.
+    if (page === 'search') void discoverWordbooks(true);
+    else if (!independentPage(page)) {
+      render();
+    }
     if ('serviceWorker' in navigator && ['http:', 'https:'].includes(location.protocol)) {
       let controlled = !!navigator.serviceWorker.controller;
       navigator.serviceWorker.addEventListener('controllerchange', async () => {

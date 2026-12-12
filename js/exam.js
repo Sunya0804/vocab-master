@@ -138,11 +138,19 @@
       bank.questions = part === 1 ? items.map(q => ({...q, type:q.photoType})) : items;
       bank.status = items.length ? 'ready' : 'empty';
     } catch (_) { bank.status = 'error'; }
-    finally { if (location.hash.startsWith('#/exam')) render(); }
+    finally { if (examPartsForRoute().includes(part)) render(); }
+  }
+
+  function examPartsForRoute() {
+    const [,page,route] = location.hash.split('/');
+    if (page !== 'exam') return [];
+    if (!route) return Object.keys(EXAM_PARTS).map(Number);
+    const part = Number(route);
+    return EXAM_PARTS[part] ? [part] : [];
   }
 
   function ensureExamBanks() {
-    for (const part of Object.keys(EXAM_PARTS).map(Number)) if (examBanks[part].status === 'idle') void loadExamBank(part);
+    for (const part of examPartsForRoute()) if (examBanks[part].status === 'idle') void loadExamBank(part);
   }
 
   let examTypeFilter = {};

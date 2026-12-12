@@ -143,7 +143,12 @@
     const visibleDays = days.map((words, index) => ({words, index}))
       .filter(({index}) => selectedLevel === null || dayLevels[index] === selectedLevel);
     const languages = [...new Set(all.map(item => languageName(item.id)))], language = languageName(pkg.id);
-    const topics = (pkg.topics || []).map((topic, index) => ({key:`t${index}`, name:topic?.name, unit:Core.studyUnit(pkg, `t${index}`)})).filter(topic => topic.unit);
+    const topics = [];
+    for (const [index,topic] of (pkg.topics || []).entries()) {
+      const key = `t${index}`, unit = Core.studyUnit(pkg,key);
+      if (unit) topics.push({key,name:topic.name,unit});
+      if (unit && !topicView) break; // Only the view switch needs a topic in Day mode.
+    }
     const byTopic = topicView && topics.length > 0;
     const viewSwitch = topics.length ? `<div class="language-switch view-switch" role="group" aria-label="학습 방식 선택"><button class="segment" data-action="home-view" data-view="day" aria-pressed="${!byTopic}">Day별</button><button class="segment" data-action="home-view" data-view="topic" aria-pressed="${byTopic}">주제별</button></div>` : '';
     const plan = todayCard(pkg);
@@ -156,6 +161,27 @@
     const levelRange = !byTopic && levels.length > 1 ? [levels[0], levels.at(-1)].map(name => name.split(' ')[0]).join('–') : '';
     const heading = byTopic ? '주제별 학습' : selectedLevel ?? 'Day별 학습';
     const finished = units.filter(({key}) => state.progress[`${pkg.id}:${key}`]?.studied).length;
+    // Keep the current Day in the first grid. Remember expansion for the
+    // lifetime of this book, including a trip to a Day and back.
+    if (!byTopic && units.length > 36 && !renderHome.expanded) {
+      renderHome.expanded = new WeakSet();
+      main?.addEventListener?.('click', event => {
+        const button = event.target.closest?.('[data-expand-days]');
+        if (!button) return;
+        const book = findPackage(selectedPackage);
+        renderHome.expanded.add(book.words);
+        const index = Number(button.dataset.expandDays);
+        render();
+        const link = main.querySelectorAll('.day-list .day-card')[index];
+        link?.focus({preventScroll:true});
+        link?.scrollIntoView({block:'center'});
+      });
+    }
+    const size = byTopic || renderHome.expanded?.has(pkg.words) ? units.length : 36;
+    const current = units.findIndex(unit => String(unit.key) === plan.active);
+    const start = Math.max(0,Math.min(current - 6,units.length - size));
+    const end = start + size;
+    const more = (index,label) => `<button type="button" class="secondary" style="grid-column:1/-1" data-expand-days="${index}">${label} Day 더 보기</button>`;
     return `<div class="study-library">
       ${featureLinks()}<div class="page-intro"><h1>${escape(pkg.name)}</h1><p>${escape(description)}${levelRange ? `<span class="study-compact" hidden> · ${escape(levelRange)}</span>` : ''}${!byTopic && levels.length > 1 ? `<span class="study-wide" hidden> · ${escape(levels[0])}부터 ${escape(levels.at(-1))}까지</span>` : ''}</p></div>
       ${!byTopic && !navigator.onLine ? '<p class="offline-banner">오프라인 학습 중 · 기록은 이 기기에 저장돼요.</p>' : ''}
@@ -164,10 +190,10 @@
       ${!byTopic && levels.length ? `<div class="level-filter" role="group" aria-label="난이도 레벨 선택"><button class="level-chip" data-action="filter-level" data-level="-1" aria-pressed="${selectedLevel === null}">전체</button>${levels.map((name, index) => `<button class="level-chip" data-action="filter-level" data-level="${index}" aria-pressed="${selectedLevel === name}">${escape(name)}</button>`).join('')}</div>` : ''}</div>
       ${plan.mobile}${plan.hero}
       ${viewSwitch}<div class="section-heading"><h2>${escape(heading)}</h2><small>학습 완료 ${finished} / ${units.length}${byTopic ? '' : ' Days'}</small></div>
-      <div class="day-list">${units.map(({key, group, label, words, number}, position) => {
+      <div class="day-list">${start ? more(start-1,'이전') : ''}${units.slice(start,end).map(({key, group, label, words, number}, position) => {
         const count = words.filter(word => isKnown(pkg.id, word)).length;
         const progress = state.progress[`${pkg.id}:${key}`];
-        const title = group != null && (!position || units[position - 1].group !== group)
+        const title = group != null && (!position || units[start + position - 1].group !== group)
           ? `<h3 class="level-heading">${escape(group)}</h3>` : '';
         const active = String(key) === plan.active;
         const inProgress = !progress?.studied && (progress?.studied === false || state.cardDrafts?.[`${pkg.id}:${key}`]);
@@ -180,7 +206,7 @@
             ${meter(count, words.length, '', true, true)}
             <div class="day-meta"><span>아는 단어 ${count} / ${words.length}</span><span class="study-wide" hidden>${note}</span><span class="score-pill">${progress?.best != null ? `최고 ${progress.best}점` : progress?.studied ? '학습 완료' : ''}</span></div>
           </div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>`;
-      }).join('')}</div>
+      }).join('')}${end < units.length ? more(end,'다음') : ''}</div>
     </div>${plan.aside}`;
   }
 

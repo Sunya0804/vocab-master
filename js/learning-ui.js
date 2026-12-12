@@ -66,9 +66,23 @@
     try { return window.LearningBank.loadSession(bank); }
     catch (_) { return null; }
   }
-  function stats(bank, topic, ids) {
-    try { return window.LearningBank.summary(bank, topic, ids); }
-    catch (_) { return null; }
+  function catalogHistory(bank, v) {
+    try {
+      // exportBackup validates both banks once. IDs have already been checked
+      // against the gr-/cv- prefix and the three-digit question suffix.
+      const {answers,session} = window.LearningBank.exportBackup().banks[bank];
+      const totals = new Map();
+      const ids = v.level === 'all' ? null : v.topicInfo.get(v.expanded)?.ids?.[v.level];
+      for (const [id,answer] of Object.entries(answers)) {
+        const topic = id.slice(3,-4);
+        if (topic === v.expanded && ids && !ids.has(id)) continue;
+        if (!totals.has(topic)) totals.set(topic,{solved:0,wrong:0});
+        const count = totals.get(topic);
+        count.solved++;
+        if (!answer.lastCorrect) count.wrong++;
+      }
+      return {session,totals};
+    } catch (_) { return null; }
   }
 
   function loadCounts(bank, v, id, retry=false) {
@@ -84,13 +98,13 @@
     });
   }
 
-  function summary(card, bank, v) {
+  function summary(card, history, v) {
     const total = amount(card, v.level);
     const active = v.expanded === card.id;
     const name = topicTag(card.id);
     const info = active && v.level!=='all' ? v.topicInfo.get(card.id) : null;
-    const i = !active || v.level==='all' ? stats(bank,card.id)
-      : info?.status==='ready' ? stats(bank,card.id,info.ids[v.level]) : null;
+    const i = history && (!active || v.level==='all' || info?.status==='ready')
+      ? history.totals.get(card.id) || {solved:0,wrong:0} : null;
     const counts = i ? '푼 문제 ' + count(i.solved) + ' · 오답 ' + count(i.wrong) : '';
     const noCounts = info?.status==='loading' || !info && v.level!=='all' ? '선택한 난도의 기록을 확인 중이에요.'
       : info?.status==='error' ? '선택한 난도의 기록을 확인하지 못했어요. 연결을 확인해 주세요.' : '학습 기록을 읽지 못했어요.';
@@ -120,7 +134,8 @@
     if (manifest.status === 'loading') return body + '<p class="learning-message" role="status">주제 목록을 불러오는 중이에요.</p>';
     if (manifest.status === 'error') return body + '<div class="learning-message"><p role="alert">주제 목록을 불러오지 못했어요. 연결을 확인하고 다시 시도해 주세요.</p>'
       + button('manifest-retry', '목록 다시 불러오기', {className:'primary',id:'learning-manifest-retry'}) + '</div>';
-    const pending = saved(bank);
+    const history = catalogHistory(bank,v);
+    const pending = v.volatile || history?.session;
     if (pending) {
       const topic = topicFor(bank, pending.topic), finished = pending.index >= pending.ids.length;
       body += '<section class="learning-resume" aria-label="최근 학습"><div><strong>' + escape(topic?.title || '저장한 학습') + '</strong>'
@@ -132,7 +147,7 @@
     body += '<p class="learning-set-note"><strong>주제 ' + topicsFor(bank).length + '개</strong> · 한 번에 최대 ' + SET_SIZE + '문항을 풀어요. 안 푼 문제가 남아 있으면 먼저 보여 줍니다.</p>'
       + '<div class="learning-levels" role="group" aria-label="연습 난도">'
       + Object.entries(LEVELS).map(([code, name]) => button('level', name, {id:'learning-level-'+code,attrs:' data-learning-level="'+code+'" aria-pressed="'+(v.level===code)+'"'})).join('')
-      + '</div><div class="learning-topics">' + topicsFor(bank).map(card => summary(card, bank, v)).join('') + '</div>';
+      + '</div><div class="learning-topics">' + topicsFor(bank).map(card => summary(card, history, v)).join('') + '</div>';
     return body + '<a class="learning-theme-link" href="#/settings">설정에서 화면 테마 바꾸기</a>';
   }
 
