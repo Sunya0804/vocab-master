@@ -92,6 +92,117 @@ test('failed wrong deletions keep the original UI and storage, without success f
   }
 });
 
+function savedScreens(kind, books) {
+  const state=Core.defaultState(), store=memory();
+  for(const book of books) {
+    const word=book.words[0];
+    Core.recordConfused(state,book.id,word);
+    Core.recordAnswer(state,book.id,word,false);
+    Core.toggleStar(state,book.id,word);
+  }
+  const route='#/'+kind;
+  const {api,handlers,context}=ui(store,state,route);
+  api.setup(Core,state,store,books);
+  const main=vm.runInContext('main',context);
+  const open=page=>{context.location.hash='#/'+page;api.render();};
+  function filter(savedFilter,value) {
+    const chip={value,dataset:{kind,savedFilter}};
+    handlers['doc-click']({target:{closest:s=>s==='[data-saved-filter]'?chip:null}});
+    assert.equal(context.location.hash,route);
+  }
+  function launch(action,mode) {
+    const button={dataset:{action,mode}};
+    const event={target:{closest:s=>s==='button[data-action]'?button:null}};
+    handlers.click(event);
+    handlers['doc-click'](event);
+    return api.session;
+  }
+  open(kind);
+  return {main,api,context,store,open,filter,launch};
+}
+
+const savedBooks=[
+  {id:'food',name:'Food & Drink',words:[['apple','사과','명','Eat an apple.'],['tea','차'],['milk','우유'],['bread','빵']]},
+  {id:'work',name:'Work',words:[['office','사무실'],['work','일']]},
+  {id:'de',name:'Deutsch',lang:'de-DE',words:[['lesen','읽다','동','Wir lesen.'],['gehen','가다'],['sehen','보다'],['essen','먹다']]}
+];
+
+for(const kind of ['wrong','confused','starred']) {
+  test(kind+' filters stay local, reset on reload and recover when the selected book disappears',()=>{
+    const {main,api,store,open,filter}=savedScreens(kind,savedBooks);
+    assert.match(main.innerHTML,/aria-label="언어 필터"/);
+    assert.match(main.innerHTML,/Food &amp; Drink/);
+    filter('language','독일어');
+    assert.match(main.innerHTML,/>lesen</);
+    assert.doesNotMatch(main.innerHTML,/data-saved-filter="book"|>apple</);
+    filter('language','영어');
+    filter('book','work');
+    assert.match(main.innerHTML,/>office</);
+    assert.doesNotMatch(main.innerHTML,/>apple<|>lesen<|전체 비우기/);
+    assert.equal(store.length,0);
+    open(kind==='wrong'?'starred':'wrong');
+    assert.match(main.innerHTML,/>lesen</);
+    open(kind);
+    assert.doesNotMatch(main.innerHTML,/>lesen</);
+    assert.match(savedScreens(kind,savedBooks).main.innerHTML,/>lesen</);
+    delete api.state[kind==='starred'?'stars':kind]['work:office'];
+    api.render();
+    assert.match(main.innerHTML,/>apple</);
+    assert.doesNotMatch(main.innerHTML,/data-saved-filter="book"/);
+    assert.doesNotMatch(savedScreens(kind,savedBooks.slice(0,1)).main.innerHTML,/data-saved-filter/);
+    const singleLanguage=savedScreens(kind,savedBooks.slice(0,2)).main.innerHTML;
+    assert.match(singleLanguage,/data-saved-filter="book"/);
+    assert.doesNotMatch(singleLanguage,/data-saved-filter="language"/);
+  });
+
+  test(kind+' starts all four study modes from the filtered rows only',()=>{
+    for(const [type,mode] of [['cards'],['quiz','en2ko'],['quiz','ko2en'],['cloze']]){
+      const {main,filter,launch}=savedScreens(kind,savedBooks);
+      filter('language','영어');
+      filter('book','food');
+      const controls=main.innerHTML.match(/class="saved-actions">([\s\S]*?)<\/div>/)[1];
+      const buttons=Array.from(controls.matchAll(/<button[^>]*data-action="([^"]+)"[^>]*>/g));
+      assert.equal(buttons.length,4);
+      const button=buttons.find(([html,action])=>mode?html.includes('data-mode="'+mode+'"'):action.endsWith('-'+type));
+      assert.doesNotMatch(button[0],/disabled/);
+      const session=launch(button[1],mode);
+      assert.equal(session.type,type);
+      assert.equal(session.returnHash,'#/'+kind);
+      assert.deepEqual(Array.from(session.items,item=>item.pkgId),['food']);
+      if(mode) {
+        assert.equal(session.mode,mode);
+        assert.equal(session.questions[0].choices.length,4);
+        assert.equal(session.questions[0].prompt,mode==='en2ko'?'apple':'사과');
+      }
+      if(type==='cloze') assert.equal(session.questions[0].cloze.answer,'apple');
+    }
+  });
+
+  test(kind+' disables only unavailable directions and cloze with visible reasons',()=>{
+    const repeated={id:'same',name:'동의어',words:[['run','달리다'],['race','달리다'],['jump','뛰다'],['walk','걷다'],['go','걷다']]};
+    const {main,filter}=savedScreens(kind,[...savedBooks,repeated]);
+    filter('book','same');
+    assert.match(main.innerHTML,/data-mode="en2ko" disabled>퀴즈 외→한<small>서로 다른 뜻 4개 필요/);
+    assert.match(main.innerHTML,/data-mode="ko2en">퀴즈 한→외/);
+    assert.match(main.innerHTML,/-cloze" disabled>예문 빈칸<small>빈칸을 만들 예문 없음/);
+    filter('book','work');
+    assert.match(main.innerHTML,/data-mode="ko2en" disabled>퀴즈 한→외<small>서로 다른 단어 4개 필요/);
+    assert.match(main.innerHTML,/-cards">카드 학습/);
+  });
+}
+
+test('wrong list filters the separate unknown-cloze retry queue too',()=>{
+  const {api,main,filter,launch}=savedScreens('wrong',savedBooks);
+  for(const book of [savedBooks[0],savedBooks[2]]) Core.recordClozeAnswer(api.state,book.id,book.words[0],false,undefined,{unknown:true});
+  api.render();
+  filter('language','영어');
+  assert.match(main.innerHTML,/data-action="saved-cloze-retry"/);
+  assert.doesNotMatch(main.innerHTML,/>lesen</);
+  const session=launch('saved-cloze-retry');
+  assert.equal(session.questions.length,1);
+  assert.equal(session.questions[0].pkgId,'food');
+});
+
 test('persistent storage requested once across reloads, reminder respects backup age and account',async()=>{
   const store=memory();
   let calls=0;
