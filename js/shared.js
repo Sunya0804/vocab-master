@@ -56,6 +56,7 @@
       }
       if (Core.saveState(preferenceStorage, preferences) === false) throw new Error('Preferences unavailable');
       savedState = JSON.parse(JSON.stringify(state));
+      globalThis.CloudSync?.changed();
       return true;
     } catch (_) {
       // Compensate a partial two-key write, preserving the exact pre-write bytes.

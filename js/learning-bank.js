@@ -4,7 +4,8 @@
   if(typeof module==='object' && module.exports) module.exports=factory;
   else root.LearningBank=factory({
     storage:()=>root.localStorage, fetch:(...args)=>root.fetch(...args),
-    base:new URL('./questions/learning/',document.baseURI), crypto:root.crypto
+    base:new URL('./questions/learning/',document.baseURI), crypto:root.crypto,
+    changed:()=>root.CloudSync?.changed()
   });
 })(globalThis,function createLearningBank(config){
   'use strict';
@@ -54,6 +55,7 @@
   function write(data){
     if(!validBackup(data))fail('Invalid learning history');
     storage().setItem(KEY,JSON.stringify(data));
+    config.changed?.();
   }
   function access(bank){if(!bankOK(bank))fail('Unknown bank');return read();}
   function record(bank,entry,choice,session){
@@ -163,6 +165,6 @@
     loadSession:bank=>access(bank).banks[bank].session,
     clearSession:bank=>saveSession(bank,null),
     validBackup, exportBackup:read, replaceBackup:write,
-    reset:()=>storage().removeItem(KEY)
+    reset:()=>{ storage().removeItem(KEY); config.changed?.(); }
   });
 });

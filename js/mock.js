@@ -74,6 +74,7 @@
       if (mockState.progress[test]) latest.progress[test] = mockState.progress[test];
       else delete latest.progress[test];
       storage.setItem(key, JSON.stringify(latest));
+      globalThis.CloudSync?.changed();
     } catch (_) { toast('모의고사 기록을 저장하지 못했어요. 저장 공간을 확인해 주세요.'); }
   }
 
