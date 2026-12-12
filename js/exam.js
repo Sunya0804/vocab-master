@@ -205,12 +205,14 @@
     startExam(part, 'set', type);
   }
 
+  const formatExamCount = count => count.toLocaleString('ko-KR');
+
   function examSelectionNote(part, pool) {
     if (!pool.length) return '선택한 조건에 맞는 문제가 없어요';
     const times = Core.examAnswerTimes(pool, examState.answers);
     const unseen = pool.length - times.size;
     const unit = EXAM_PARTS[part].sets ? '세트' : '문제';
-    if (unseen) return `안 푼 ${unit} ${unseen}개 · 안 푼 ${unit}부터 나와요`;
+    if (unseen) return `안 푼 ${unit} ${formatExamCount(unseen)}개 · 안 푼 ${unit}부터 나와요`;
     const done = unit === '세트' ? '모든 세트에 답한 기록이 있어요' : '모두 풀었어요';
     return [...times.values()].some(at => at !== null)
       ? `${done} · 오래전에 푼 ${unit}부터 다시 나와요`
@@ -231,11 +233,11 @@
             : bank.status !== 'ready' ? '<p class="exam-note">문제를 불러오는 중</p>'
             : `<details class="exam-settings" ${examTypeFilter[part] ? 'open' : ''}>
               <summary>${heading}<span class="exam-note">${examSelectionNote(part, pool)}${examTypeFilter[part] && pool.length ? ' · 선택한 유형만 연습하고 채점해요' : ''}</span><span class="sr-only">유형 및 기록</span></summary>
-              <div class="exam-mini-stats"><span>푼 문제 <strong>${stats.solved} / ${total}</strong></span><span>첫 시도 정답률 <strong>${stats.solved ? `${stats.firstAccuracy}%` : '–'}</strong></span></div>
+              <div class="exam-mini-stats"><span>푼 문제 <strong>${formatExamCount(stats.solved)} / ${formatExamCount(total)}</strong></span><span>첫 시도 정답률 <strong>${stats.solved ? `${stats.firstAccuracy}%` : '–'}</strong></span></div>
               <label class="exam-type-filter">문항 유형<select data-exam-type="${part}" aria-label="Part ${part} 문항 유형"><option value="">전체 유형</option>${[...new Set(bank.questions.flatMap(e => (e.questions || [e]).map(q => q.type || q.photoType)))].map(type => `<option value="${escape(type)}" ${examTypeFilter[part] === type ? 'selected' : ''}>${escape(EXAM_TYPES[type] || type)}</option>`).join('')}</select></label>
               <p class="exam-note">실전 세트 <span class="exam-button-count">${info.sets ? `${size}세트${info.per && !examTypeFilter[part] ? ` · ${size * info.per}문항` : ''}` : `${size}문항`}</span></p></details>
               <progress class="topic-rate" value="${stats.solved}" max="${total}" aria-label="Part ${part} 푼 문제"></progress>
-              <div class="button-row"><button class="primary" data-action="exam-start" data-part="${part}" data-mode="set" aria-label="Part ${part} ${EXAM_LEVELS[examDifficulty]} 실전 세트 ${size}${info.sets ? '세트' : '문항'} 시작" ${!pool.length ? 'disabled' : ''}>실전 세트</button><button data-action="exam-start" data-part="${part}" data-mode="wrong" ${!wrong.length ? 'disabled' : ''}>틀린 ${info.sets ? '세트' : '문제'} ${wrong.length}</button></div>`}</section>`;
+              <div class="button-row"><button class="primary" data-action="exam-start" data-part="${part}" data-mode="set" aria-label="Part ${part} ${EXAM_LEVELS[examDifficulty]} 실전 세트 ${size}${info.sets ? '세트' : '문항'} 시작" ${!pool.length ? 'disabled' : ''}>실전 세트</button><button data-action="exam-start" data-part="${part}" data-mode="wrong" ${!wrong.length ? 'disabled' : ''}>틀린 ${info.sets ? '세트' : '문제'} ${formatExamCount(wrong.length)}</button></div>`}</section>`;
       }).join('')}</div>`;
   }
 
