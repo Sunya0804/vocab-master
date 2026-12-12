@@ -82,17 +82,25 @@
     </aside>`;
   }
 
-  // "오늘 할 것": due reviews, the first unfinished Day of this wordbook, the daily goal and the streak.
-  function todayCard(pkg) {
-    const today = Core.localDay(), done = state.activity[today] || {learned:0, reviewed:0};
-    const due = dueEntries().length, goal = state.daily.goal;
-    const {count, week} = Core.streak(state.activity, today);
+  function todayTarget(pkg) {
     const days = Core.chunkDays(pkg.words);
     const levels = Core.dayLevels(pkg), chosen = selectedLevels[pkg.id];
     const allowed = days.map((_, index) => index).filter(index => !levels.includes(chosen) || levels[index] === chosen);
     const next = allowed.find(index => !state.progress[`${pkg.id}:${index}`]?.studied) ?? -1;
     const resume = next < 0 ? allowed[0] ?? 0 : next;
     const inProgress = currentCardDraft(pkg);
+    const active = inProgress ? inProgress.draft.unit : next;
+    const label = inProgress ? inProgress.label : next < 0 ? '모든 Day를 마쳤어요' : `Day ${String(next + 1).padStart(2, '0')}`;
+    const href = inProgress ? cardStudyHash(pkg.id, active) : dayHash(pkg.id, resume);
+    return {days, next, resume, inProgress, active, label, href};
+  }
+
+  // "오늘 할 것": due reviews, the first unfinished Day of this wordbook, the daily goal and the streak.
+  function todayCard(pkg) {
+    const today = Core.localDay(), done = state.activity[today] || {learned:0, reviewed:0};
+    const due = dueEntries().length, goal = state.daily.goal;
+    const {count, week} = Core.streak(state.activity, today);
+    const {days, next, resume, inProgress, active, label, href} = todayTarget(pkg);
     const stars = Object.keys(state.stars).length;
     const confused = Object.keys(state.confused).length;
     const target = goal + done.reviewed + due, reached = Math.min(done.learned, goal) + done.reviewed;
@@ -111,9 +119,6 @@
         <a class="day-card" href="#/starred"><span class="day-number star-mark" aria-hidden="true">${icon('star')}</span><div><div class="day-title"><strong>내 단어장</strong></div><div class="day-meta"><span>${stars ? `별표한 단어 ${stars}개` : '단어 옆 별표를 누르면 여기에 모여요'}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
         <a class="day-card" href="#/confused"><span class="day-number" aria-hidden="true">${icon('book-open')}</span><div><div class="day-title"><strong>헷갈리는 단어</strong></div><div class="day-meta"><span>${confused}개</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
       </div>`;
-    const active = inProgress ? inProgress.draft.unit : next;
-    const label = inProgress ? inProgress.label : next < 0 ? '모든 Day를 마쳤어요' : `Day ${String(next + 1).padStart(2, '0')}`;
-    const href = inProgress ? cardStudyHash(pkg.id, active) : dayHash(pkg.id, resume);
     const fresh = days[resume]?.filter(word => !state.review[Core.learningWordId(pkg.id, word)]).length || 0;
     const detail = inProgress ? `${inProgress.draft.answers.length} / ${inProgress.draft.total}장 평가함`
       : next < 0 ? `Day ${String(resume + 1).padStart(2, '0')}` : `새 단어 ${fresh}`;
@@ -256,13 +261,12 @@
         <div class="day-alt-modes" role="group" aria-label="다른 학습 방식">
           <div class="day-quiz-modes"><button data-action="start-quiz" ${origin} data-mode="en2ko">퀴즈 ${short} ${icon('arrow-right')} 한</button><button data-action="start-quiz" ${origin} data-mode="ko2en">퀴즈 한 ${icon('arrow-right')} ${short}</button></div>
           <div class="day-extra-modes"><button class="secondary" data-action="start-cloze" ${origin} ${!clozeCount ? 'disabled aria-describedby="day-no-cloze"' : ''}>예문 빈칸${clozeCount && clozeCount < words.length ? ` <small>· ${clozeCount}문제</small>` : ''}</button><button class="secondary" data-action="start-dictation" ${origin} ${!supportsSpeech ? 'disabled aria-describedby="day-no-speech"' : ''}>받아쓰기</button><button class="secondary" data-action="start-listen" ${origin} aria-label="${escape(label)} 듣기" ${!supportsSpeech ? 'disabled aria-describedby="day-no-speech"' : ''}>${icon('headphones')} 듣기</button></div>
+          ${typeof contextPracticeLink === 'function' ? contextPracticeLink(pkg, day, unit) : ''}
         </div>
-        ${typeof contextPracticeLink === 'function' ? contextPracticeLink(pkg, day, unit) : ''}
         ${!clozeCount ? '<p class="session-note" id="day-no-cloze">예문에서 단어를 찾지 못해 예문 빈칸 문제를 만들 수 없어요.</p>' : ''}
         ${!supportsSpeech ? '<p class="session-note" id="day-no-speech">이 브라우저는 음성 합성을 지원하지 않아요.</p>' : ''}
       </div>
       ${/^german-(?:a[12]|b[12]|c[12])$/.test(pkg.id) ? '<details class="german-guide"><summary>독일어 문법 표시 읽기</summary><p><b>관사와 성:</b> 사전형에서 der는 남성, die는 여성, das는 중성이에요. 문법상 성은 사람이나 동물의 성별과 항상 같지 않아요. 예: das Mädchen(소녀).</p><p><b>복수:</b> 주격 복수 관사는 die예요. 같은 단어라도 뜻에 따라 복수형이 다를 수 있어요. die Bank는 은행이면 Banken, 벤치면 Bänke예요.</p><p><b>분리 동사·격:</b> anrufen(전화하다)은 평서문에서 Ich rufe dich an.처럼 갈라져요. mit는 여격, für는 대격과 쓰여요.</p></details>' : ''}
-      <div class="day-columns study-wide" hidden aria-hidden="true"><span>단어</span><span>뜻</span><span>예문</span><span>상태</span></div>
       <div class="section-heading day-word-heading"><h2>오늘의 단어 <span class="pill">${words.length}</span></h2><div class="day-counts study-wide" hidden>${dayCounts(pkg.id, words)}</div><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
       <ul class="word-list day-words">${words.map((word, index) => dayWordRow(pkg.id, day, word, index)).join('')}</ul>`;
   }
@@ -364,6 +368,15 @@
 
   }
 
+  function questionHeader(s, title, exit) {
+    return `<header class="question-head">
+      <a class="back-link" href="${escape(s.returnHash)}" aria-label="${exit}">${icon('arrow-left')}<span>${exit}</span></a>
+      <span class="pill">${escape(title)}</span>
+      <span class="question-number">${s.index + 1} / ${s.questions.length}</span>
+      ${meter(s.index + 1, s.questions.length, title + ' 진행')}
+    </header>`;
+  }
+
   function renderQuiz() {
     const s = session;
     if (s.index >= s.questions.length) {
@@ -373,11 +386,13 @@
     const question = s.questions[s.index];
     const meaningHint = s.mode === 'en2ko' && additionalSenses(question.word, question.pkgId).length
       ? `<div class="quiz-sense-context">${posBadge(question.word)} <span>이 카드의 기본 뜻</span>${question.word[3] ? `<p lang="${escape(packageLang(question.pkgId))}">${highlightedExample(question.word, question.pkgId)}</p>` : ''}</div>` : '';
-    return `${back(s.returnHash, '퀴즈 나가기')}<div class="session-top"><span class="pill">${s.mode === 'en2ko' ? `${escape(languageName(question.pkgId))}에서 한국어` : `한국어에서 ${escape(languageName(question.pkgId))}`}</span><p>문제 <strong>${s.index + 1}</strong> / ${s.questions.length}</p></div>${meter(s.index, s.questions.length, '퀴즈 진행')}<div class="quiz-prompt"><span class="eyebrow">${s.mode === 'en2ko' ? '알맞은 뜻을 골라 주세요' : `알맞은 ${escape(languageName(question.pkgId))} 단어를 골라 주세요`}</span><h1 lang="${s.mode === 'en2ko' ? escape(packageLang(question.pkgId)) : 'ko'}">${escape(question.prompt)}</h1>${meaningHint}</div><div class="choices">${question.choices.map((choice, index) => {
+    const language = languageName(question.pkgId);
+    const title = s.mode === 'en2ko' ? `${language}에서 한국어` : `한국어에서 ${language}`;
+    return `${questionHeader(s, title, '퀴즈 나가기')}<div class="question-body"><div class="quiz-prompt"><span class="eyebrow">${s.mode === 'en2ko' ? '알맞은 뜻을 골라 주세요' : `알맞은 ${escape(languageName(question.pkgId))} 단어를 골라 주세요`}</span><h1 lang="${s.mode === 'en2ko' ? escape(packageLang(question.pkgId)) : 'ko'}">${escape(question.prompt)}</h1>${meaningHint}${s.mode === 'en2ko' ? speaker(question.prompt, question.pkgId) : ''}</div><div class="choices">${question.choices.map((choice, index) => {
       const correct = s.answered && choice === question.answer;
       const incorrect = s.answered && choice === s.selected && choice !== question.answer;
       return `<button class="choice ${correct ? 'correct' : ''} ${incorrect ? 'incorrect' : ''}" data-action="answer" data-index="${index}" aria-disabled="${s.answered}"><span class="choice-number">${index + 1}</span><span class="choice-text">${escape(choice)}</span><span class="choice-result">${correct ? '정답' : incorrect ? '오답' : ''}</span></button>`;
-    }).join('')}</div><p class="answer-feedback">${s.answered ? s.selected === question.answer ? '정답이에요' : `정답: ${escape(question.answer)}` : '알맞은 답을 선택해 주세요'}</p><p class="session-note">오답은 2번 연속 맞히면 오답노트에서 졸업해요.</p>`;
+    }).join('')}</div><p class="answer-feedback">${s.answered ? s.selected === question.answer ? '정답이에요' : `정답: ${escape(question.answer)}` : '알맞은 답을 선택해 주세요'}</p><p class="session-note">오답은 2번 연속 맞히면 오답노트에서 졸업해요.</p></div>`;
   }
 
   let clozeRoutingIndex;
@@ -485,19 +500,20 @@
         if(hintLeft>0){hintLeft--;shown+=char;return char;}
         return '_';
       }).join('');
-      return `<span class="cloze-blank"><span aria-hidden="true">${escape(mask)}</span><span class="sr-only">빈칸 ${chars.filter(letter).length}글자${shown ? `, ${escape(shown)}로 시작` : ''}</span></span>`;
+      return `<span class="cloze-blank"><span aria-hidden="true">${shown ? escape(mask) : `빈칸 ${chars.filter(letter).length}글자`}</span><span class="sr-only">빈칸 ${chars.filter(letter).length}글자${shown ? `, ${escape(shown)}로 시작` : ''}</span></span>`;
     }).join('');
-    const shape=`총 ${length}글자${groups.length>1 ? ` · ${groups.length}단어` : ''}`;
+    const shape=`총 ${length}글자 · ${groups.length}단어`;
     const feedback = !s.answered ? escape(s.notice || '예문 뜻을 보고 빈칸에 들어갈 단어를 입력해 주세요')
       : s.lastCorrect ? `${icon('check')} 정답이에요 · 학습 완료`
       : s.skippedUnknown ? `${escape(s.notice || '모르겠어요로 저장했어요')} · 정답 <strong lang="${lang}">${escape(q.cloze.answer)}</strong>`
       : `${icon('x')} 오답이에요 · 정답 <strong lang="${lang}">${escape(q.cloze.answer)}</strong> · 내 답 <span lang="${lang}">${escape(s.input.trim())}</span>`;
-    return `${back(s.returnHash, '퀴즈 나가기')}<div class="session-top"><span class="pill">예문 빈칸</span><p>문제 <strong>${s.index + 1}</strong> / ${s.questions.length}</p></div>${meter(s.index, s.questions.length, '예문 빈칸 진행')}
+    const prompt = `빈칸에 들어갈 ${escape(languageName(q.pkgId))} 단어`;
+    return `${questionHeader(s, '예문 빈칸', '학습 나가기')}<div class="question-body cloze-body">
       <section class="cloze-card${s.answered ? ` is-${s.lastCorrect ? 'correct' : 'incorrect'}` : ''}" aria-label="예문 빈칸 문제"><div class="example-line"><p class="cloze-sentence" lang="${lang}">${sentence}</p>${s.answered ? speaker(q.exWord[3], q.pkgId) : ''}</div>${s.answered ? '' : `<p class="cloze-shape" id="cloze-shape">${shape}</p>`}${q.exWord[4] ? `<p class="cloze-translation" lang="ko">${escape(q.exWord[4])}</p>` : ''}${s.answered ? `<div class="cloze-word"><span class="english" lang="${lang}">${escape(q.word[0])}</span>${posBadge(q.word)}${speaker(q.word[0], q.pkgId)}</div><p class="card-meaning">${escape(q.word[1])}</p>${q.sense ? `<p class="cloze-sense">이 예문의 뜻 · ${escape(q.sense)}</p>` : ''}` : ''}</section>
-      <form id="cloze-form" class="cloze-form" novalidate><label for="cloze-input">빈칸에 들어갈 ${escape(languageName(q.pkgId))} 단어</label><div class="cloze-row"><input id="cloze-input" type="text" lang="${lang}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="${escape(s.input)}" aria-describedby="cloze-feedback${s.answered ? '' : ' cloze-shape'}" ${s.answered ? 'readonly' : ''}><button type="submit" class="primary" ${s.answered ? 'disabled' : ''}>확인</button></div></form>
-      <p id="cloze-feedback" class="answer-feedback">${feedback}</p>
+      <div class="cloze-entry"><form id="cloze-form" class="cloze-form" novalidate><label class="sr-only" for="cloze-input">${prompt}</label><div class="cloze-row"><input id="cloze-input" type="text" placeholder="${prompt}" lang="${lang}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="${escape(s.input)}" aria-describedby="cloze-feedback${s.answered ? '' : ' cloze-shape'}" ${s.answered ? 'readonly' : ''}><button type="submit" class="primary" ${s.answered ? 'disabled' : ''}>확인</button></div></form>
+      <p id="cloze-feedback" class="answer-feedback${!s.answered && !s.notice ? ' sr-only' : ''}">${feedback}</p>
       ${s.answered && !s.lastCorrect && !s.skippedUnknown ? `<div id="cloze-contrast-slot" aria-live="polite">${clozeContrast(q,s.input,s)}</div>` : ''}
-      ${s.answered ? `<button class="primary" id="cloze-next" data-action="cloze-next">${s.index + 1 >= s.questions.length ? '결과 보기' : '다음 문제'} ${icon('arrow-right')}</button>` : `<div class="cloze-tools"><button class="secondary" type="button" data-action="cloze-unknown">모르겠어요</button><button class="secondary" id="cloze-hint" data-action="cloze-hint" ${s.hint >= maxHint ? 'disabled' : ''}>힌트 보기 · ${s.hint}/${maxHint}</button></div><p class="session-note">힌트를 보면 첫 글자부터 최대 두 글자까지 보여요.</p>`}`;
+      ${s.answered ? `<button class="primary" id="cloze-next" data-action="cloze-next">${s.index + 1 >= s.questions.length ? '결과 보기' : '다음 문제'} ${icon('arrow-right')}</button>` : `<div class="cloze-tools"><button class="secondary" type="button" data-action="cloze-unknown">모르겠어요</button><button class="secondary" id="cloze-hint" data-action="cloze-hint" ${s.hint >= maxHint ? 'disabled' : ''}>힌트 보기 · ${s.hint}/${maxHint}</button></div><p class="sr-only">힌트를 보면 첫 글자부터 최대 두 글자까지 보여요.</p>`}</div></div>`;
   }
 
   function gradeCloze(unknown=false) {
@@ -539,19 +555,105 @@
     });
   }
 
+  // The router renders the shared empty template directly. Enrich only that
+  // state, never a loading/error panel or an active review session.
+  function showReviewSchedule() {
+    if (location.hash !== '#/review') return;
+    const panel = main.querySelector(':scope > .empty-state');
+    if (panel?.querySelector('h1')?.textContent !== '오늘 복습할 단어가 없어요') return;
+    const today = Core.localDay();
+    const tomorrow = Core.addDays(today, 1), third = Core.addDays(today, 3);
+    const sunday = Core.addDays(today, (7 - new Date(`${today}T00:00`).getDay()) % 7);
+    const dates = Object.values(state.review).filter(item => item.due > today && findPackage(item.pkg));
+    const counts = [
+      ['내일', dates.filter(item => item.due === tomorrow).length],
+      ['2~3일 뒤', dates.filter(item => item.due > tomorrow && item.due <= third).length],
+      ['이번 주', dates.filter(item => item.due <= sunday).length]
+    ];
+    panel.classList.add('review-empty');
+    panel.querySelector('.empty-symbol').innerHTML = icon('rotate-ccw');
+    const link = panel.querySelector('a');
+    link.insertAdjacentHTML('beforebegin', `<dl class="review-dates">${counts.map(([name, count]) =>
+      `<div><dt>${name}</dt><dd>${count}</dd></div>`).join('')}</dl>`);
+    const pkg = findPackage(selectedPackage);
+    if (pkg?.words?.length) {
+      const target = todayTarget(pkg);
+      if (target.inProgress || target.next >= 0) {
+        link.href = target.href;
+        link.textContent = '오늘 학습 이어 하기 · ' + target.label;
+      }
+    }
+    link.classList.add('primary');
+    link.insertAdjacentHTML('afterend', '<a class="review-confused" href="#/confused">헷갈리는 단어 보기</a>');
+  }
+  if (typeof MutationObserver === 'function') {
+    new MutationObserver(showReviewSchedule).observe(main, {childList:true});
+  }
+
+  // The soft keyboard can resize the visual viewport without resizing the layout.
+  function positionClozeInput() {
+    const viewport = window.visualViewport;
+    if (document.documentElement.dataset.page !== 'cloze' && session?.type !== 'cloze') return;
+    const entry = main.querySelector('.cloze-body .cloze-entry');
+    if (!entry) return;
+    const bottom = Math.max(0, window.innerHeight - viewport.height - viewport.offsetTop);
+    entry.style.setProperty('--keyboard-inset', `${viewport.scale === 1 ? bottom : 0}px`);
+  }
+  if (globalThis.visualViewport) {
+    visualViewport.addEventListener('resize', positionClozeInput);
+    visualViewport.addEventListener('scroll', positionClozeInput);
+  }
+
   function renderUnknownCloze() {
     const items=clozeUnknownItems();
     if (!items.length) return '';
-    return `<section class="settings-section" aria-labelledby="cloze-unknown-heading"><h2 id="cloze-unknown-heading">예문 빈칸에서 모르겠어요 <span class="pill">${items.length}개</span></h2>
-      <p>‘모르겠어요’를 누른 단어만 모았어요. 예문 빈칸을 맞히면 이 목록에서 빠져요.</p>
-      <button class="primary full" data-action="cloze-unknown-retry">모르는 예문 빈칸 다시 풀기</button>
-      <details class="cloze-unknown-list"><summary>모아 둔 단어 보기</summary><ul>${items.map(({word,pkgId})=>`<li><strong lang="${escape(packageLang(pkgId))}">${escape(word[0])}</strong><span> · ${escape(word[1])}</span></li>`).join('')}</ul></details>
+    return `<section class="saved-unknown" aria-labelledby="cloze-unknown-heading">
+      <details class="cloze-unknown-list"><summary><h2 id="cloze-unknown-heading">예문 빈칸에서 모르겠어요 <span class="pill">${items.length}</span></h2><span class="sr-only">모아 둔 단어 보기</span></summary>
+        <ul>${items.map(({word,pkgId})=>`<li><strong lang="${escape(packageLang(pkgId))}">${escape(word[0])}</strong><span> · ${escape(word[1])}</span></li>`).join('')}</ul>
+      </details>
+      <p>‘모르겠어요’를 누른 단어예요. 예문 빈칸을 맞히면 빠져요.</p>
+      <button class="secondary full" data-action="cloze-unknown-retry">다시 풀기</button>
     </section>`;
+  }
+
+  // A collapsed row shows the main meaning. Keep the other senses, grammar
+  // and example audio reachable without making every card as tall as the longest entry.
+  function savedRow(pkgId, word, meta, action, {starred = false, confused = false, record = ''} = {}) {
+    const hidden = starred && meaningsHidden;
+    const description = starred ? escape(findPackage(pkgId)?.name || '') : record;
+    const detail = (description ? `<small>${description}</small>` : '')
+      + posBadge(word) + exampleHTML(word, hidden, starred, pkgId)
+      + sensesHTML(word, hidden, starred, pkgId) + wordGrammarHTML(word, pkgId, hidden)
+      + wordRelHTML(word, pkgId, hidden, confused);
+    const line = `<span class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</span>
+      <span class="saved-meaning" data-meaning${hidden ? ' hidden' : ''}>${escape(word[1])}</span>
+      <small>${meta}</small>`;
+    return `<li class="word-row"><div class="word-content">
+      ${detail ? `<details><summary>${line}</summary>${detail}</details>` : line}
+      </div>${speaker(word[0], pkgId)}${action}</li>`;
+  }
+
+  function savedActions(kind, label, quiz) {
+    return `<div class="saved-actions">
+      <button class="primary" data-action="${kind}-cards">${label}</button>
+      <button class="secondary" data-action="${kind}-quiz">${quiz}</button>
+      <button class="secondary" data-action="${kind}-cloze">예문 빈칸</button>
+    </div>`;
   }
 
   function renderWrong() {
     const entries = wrongEntries();
-    return `${intro('', '오답노트', '2번 연속 맞힌 단어는 일반 오답 목록에서 빠져요')}${renderUnknownCloze()}<div class="section-heading"><h2>오답노트 <span class="pill">${entries.length}개</span></h2>${entries.length ? '<button class="danger" data-action="clear-wrong">전체 비우기</button>' : ''}</div>${entries.length ? `<div class="button-row"><button class="secondary" data-action="wrong-cards">오답 카드 학습</button><button class="secondary" data-action="wrong-quiz">오답 퀴즈</button><button class="secondary" data-action="wrong-cloze">예문 빈칸</button></div><p class="session-note">많이 틀린 단어부터 표시해요 · 모든 단어장 통합</p><ul class="word-list">${entries.map(([id, word]) => `<li class="word-row"><div class="word-content">${wordHTML(wrongWord(word), false, false, word.pkg)}<small>${escape(findPackage(word.pkg)?.name || '이전 단어장')} · 오답 ${word.miss}회 · 연속 정답 ${word.streak}/2</small></div>${speaker(word.en, word.pkg)}<button class="icon-button danger" data-action="delete-wrong" data-id="${escape(id)}" aria-label="${escape(word.en)} 오답노트에서 삭제">${icon('x')}</button></li>`).join('')}</ul>` : empty('오답노트가 비어 있어요', '학습 중 모르는 단어와 퀴즈에서 틀린 단어가 여기에 모여요.')}`;
+    const unknown = renderUnknownCloze();
+    if (!entries.length && !unknown) return empty('오답노트가 비어 있어요', '학습 중 모르는 단어와 퀴즈에서 틀린 단어가 여기에 모여요.');
+    return `<div class="saved-list wrong-list">
+      <header><h1>오답노트 <span>${entries.length}</span></h1><p>2번 연속 맞힌 단어는 목록에서 빠져요</p></header>
+      <div class="wrong-tools">${entries.length ? savedActions('wrong', '오답 카드 학습', '오답 퀴즈') : ''}${unknown}</div>
+      ${entries.length ? `<div class="saved-bar"><span>많이 틀린 단어부터 · 모든 단어장 통합</span><button class="danger" data-action="clear-wrong">전체 비우기</button></div>
+      <ul class="word-list">${entries.map(([id, word]) => savedRow(word.pkg, wrongWord(word),
+        `${escape(findPackage(word.pkg)?.name || '이전 단어장')}<span class="saved-record">오답 ${word.miss}회 · 연속 정답 ${word.streak}/2</span>`,
+        `<button class="icon-button danger" data-action="delete-wrong" data-id="${escape(id)}" aria-label="${escape(word.en)} 오답노트에서 삭제">${icon('x')}</button>`)).join('')}</ul>`
+        : '<p>일반 오답 목록이 비어 있어요.</p>'}
+    </div>`;
   }
 
   function confusedItems() {
@@ -562,12 +664,16 @@
 
   function renderConfused() {
     const items = confusedItems();
-    const home = back('#/home');
+    const home = back('#/home', '단어장');
     if (!items.length) return `${home}${empty('헷갈리는 단어가 없어요', '카드에서 헷갈려요를 누르면 여기에 모여요.')}`;
-    return `${home}${intro('', '헷갈리는 단어', '2번 연속 맞히거나 알아요를 누르면 목록에서 빠져요.')}
-      <div class="section-heading"><h2>모아 둔 단어 <span class="pill">${items.length}개</span></h2><button class="danger" data-action="clear-confused">전체 비우기</button></div>
-      <div class="button-row"><button class="secondary" data-action="confused-cards">카드 학습</button><button class="secondary" data-action="confused-quiz">퀴즈</button><button class="secondary" data-action="confused-cloze">예문 빈칸</button></div>
-      <ul class="word-list">${items.map(({id, entry, pkgId, word}) => `<li class="word-row"><div class="word-content">${wordHTML(word, false, false, pkgId, {expandRelations:true})}<small>${escape(findPackage(pkgId)?.name || '이전 단어장')} · 헷갈림 ${entry.count}회 · 연속 정답 ${entry.streak}/2</small></div>${speaker(word[0], pkgId)}<button class="icon-button danger" data-action="delete-confused" data-id="${escape(id)}" aria-label="${escape(word[0])} 헷갈리는 단어에서 삭제">${icon('x')}</button></li>`).join('')}</ul>`;
+    return `<div class="saved-list confused-list">${home}
+      <header><h1>헷갈리는 단어 <span>${items.length}</span></h1><p>2번 연속 맞히거나 알아요를 누르면 목록에서 빠져요</p></header>
+      ${savedActions('confused', '카드 학습', '퀴즈')}
+      <div class="saved-bar"><button class="danger" data-action="clear-confused">전체 비우기</button></div>
+      <ul class="word-list">${items.map(({id, entry, pkgId, word}) => savedRow(pkgId, word,
+        `${escape(findPackage(pkgId)?.name || '이전 단어장')} · 헷갈림 ${entry.count}회`,
+        `<button class="icon-button danger" data-action="delete-confused" data-id="${escape(id)}" aria-label="${escape(word[0])} 헷갈리는 단어에서 삭제">${icon('x')}</button>`, {confused:true, record:`연속 정답 ${entry.streak}/2`})).join('')}</ul>
+    </div>`;
   }
 
   const renderSession = () => session.type === 'cards' ? renderCards() : session.type === 'cloze' ? renderCloze() : renderQuiz();
@@ -615,10 +721,31 @@
   function starredItems() { return Object.values(state.stars).map(entry => ({pkgId:entry.pkg, word:savedWord(entry)})).filter(item => item.word); }
   function renderStarred() {
     const items = starredItems();
-    return `${back('#/home')}${intro('', '내 단어장', '별표한 단어 · 모든 단어장 통합')}${items.length ? `<div class="stack"><button class="primary" data-action="starred-cards">카드 학습 시작 ${icon('arrow-right')}</button><div class="button-row"><button data-action="starred-quiz" data-mode="en2ko">퀴즈 외국어 ${icon('arrow-right')} 한</button><button data-action="starred-quiz" data-mode="ko2en">퀴즈 한 ${icon('arrow-right')} 외국어</button></div></div>
-      <div class="section-heading"><h2>별표한 단어 <span class="pill">${items.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
-      <ul class="word-list">${items.map(({pkgId, word}) => `<li class="word-row"><div class="word-content">${wordHTML(word, meaningsHidden, true, pkgId)}<small class="starred-from">${escape(findPackage(pkgId)?.name || '')}</small></div>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</li>`).join('')}</ul>`
-      : empty('아직 별표한 단어가 없어요', '단어 목록이나 카드에서 별표를 누르면 여기에 모여요.')}`;
+    if (!items.length) return empty('아직 별표한 단어가 없어요', '단어 목록이나 카드에서 별표를 누르면 여기에 모여요.');
+    const sources = new Map();
+    function source(pkgId, word) {
+      const pkg = findPackage(pkgId);
+      if (!sources.has(pkgId)) {
+        const numbers = new Map();
+        Core.chunkDays(pkg.words).forEach((day, index) => {
+          for (const item of day) numbers.set(item, index + 1);
+        });
+        sources.set(pkgId, numbers);
+      }
+      const day = sources.get(pkgId).get(word);
+      return day ? `<span title="${escape(pkg.name)}">Day ${String(day).padStart(2, '0')}</span>` : escape(pkg.name);
+    }
+    return `<div class="saved-list starred-list">
+      <header><h1>내 단어장</h1><p>별표한 단어 · 모든 단어장 통합</p></header>
+      <div class="saved-actions">
+        <button class="primary" data-action="starred-cards">카드 학습 시작</button>
+        <button data-action="starred-quiz" data-mode="en2ko">퀴즈 외국어 ${icon('arrow-right')} 한</button>
+        <button data-action="starred-quiz" data-mode="ko2en">퀴즈 한 ${icon('arrow-right')} 외국어</button>
+      </div>
+      <div class="saved-bar"><h2>별표한 단어 <span>${items.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
+      <ul class="word-list">${items.map(({pkgId, word}) => savedRow(pkgId, word,
+        source(pkgId, word), starButton(word, pkgId), {starred:true})).join('')}</ul>
+    </div>`;
   }
 
   function reviewItems() { return wrongEntries().map(([, word]) => ({pkgId:word.pkg, word:wrongWord(word)})); }
