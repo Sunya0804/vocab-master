@@ -17,3 +17,10 @@ test('spacing, exact known expressions, and unverified words are distinct',()=>{
  const unknown=explain({input:'qzabunknown',answer:'polite',lang:'en-US',books});
  assert.equal(unknown.unknown,true);assert.equal(unknown.meaning,undefined);
 });
+test('German article lookup preserves distinct attested senses and never fabricates a gloss',()=>{
+ const books=[{name:'독일어',words:[['die Bank','은행','명','Die Bank öffnet heute.', '은행은 오늘 문을 연다.',
+   [null,['벤치','Sie sitzt auf der Bank.','그녀는 벤치에 앉아 있다.']]]]}];
+ const found=explain({input:'Bank',answer:'Haus',lang:'de-DE',books});
+ assert.equal(found.meaning,'은행');assert.equal(found.other[0].meaning,'벤치');
+ assert.equal(explain({input:'Banke',answer:'Haus',lang:'de-DE',books}).unknown,true);
+});

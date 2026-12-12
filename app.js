@@ -291,7 +291,7 @@
       render();
       (main.querySelector('#cloze-hint:not(:disabled)') || main.querySelector('#cloze-input'))?.focus({preventScroll:true});
     } else if(action==='cloze-unknown') gradeCloze(true);
-    else if(action==='cloze-hold') holdCloze();
+    else if(action==='cloze-lookup') void lookupClozeContrast();
     else if(action==='cloze-next') nextCloze();
     else if (action === 'start-quiz') location.hash = `#/quiz/${path(pkgId)}/${day}/${button.dataset.mode}`;
     else if (action === 'reveal') { session.revealed = !session.revealed; render(); main.querySelector('[data-action="reveal"]')?.focus({preventScroll:true}); }

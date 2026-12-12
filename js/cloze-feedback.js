@@ -36,10 +36,26 @@
     const wanted=normalize(head||target);
     const targetNote=en && Object.hasOwn(english,wanted)?english[wanted][1]:null;
     if(note)return {meaning:note[0],usage:note[1],example:note[2],targetNote};
+    const matches=[];
+    const found=new Set();
     for(const book of books||[]){
-      const row=book.words?.find(word=>normalize(word[0])===actual && typeof word[1]==='string' && word[1].trim());
-      if(row)return {meaning:row[1],example:row[3]||'',translation:row[4]||'',targetNote};
+      for(const word of book.words||[]){
+        const head=normalize(word?.[0]);
+        const normalizedArticle=!en&&String(word?.[2]).split(/[·/]/).some(p=>p.trim()==='명')
+          ? head.replace(/^(?:der|die|das) /,''):head;
+        if(actual!==head&&actual!==normalizedArticle)continue;
+        const rows=[[word[1],word[3],word[4]],...(Array.isArray(word[5])?word[5].filter(Array.isArray):[])];
+        for(const [meaning,example,translation] of rows){
+          if(typeof meaning!=='string'||!meaning.trim()||found.has(meaning))continue;
+          found.add(meaning);
+          matches.push({meaning,pos:typeof word[2]==='string'?word[2]:'',example:typeof example==='string'?example:'',translation:typeof translation==='string'?translation:'',book:book.name||''});
+          if(matches.length>=3)break;
+        }
+        if(matches.length>=3)break;
+      }
+      if(matches.length>=3)break;
     }
+    if(matches.length)return {...matches[0],targetNote,other:matches.slice(1)};
     return {unknown:true,targetNote};
   }
   return Object.freeze({explain});
