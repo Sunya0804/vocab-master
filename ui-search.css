@@ -30,3 +30,17 @@
 .dictionary-source{margin-top:12px}
 .dictionary-source a{text-decoration:underline;text-underline-offset:3px}
 .dictionary-part summary{cursor:pointer;min-height:44px;padding:8px 0}
+
+#dictionary-suggestions:not(:empty){background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:8px 0 14px;padding:8px}
+.dict-suggest-label,.dictionary-translate-notice,.dict-translation{font-size:.8rem;color:var(--secondary)}
+.dict-suggest-label{padding:2px 8px}
+#dictionary-suggestions li+li{border-top:1px solid var(--line)}
+#dictionary-suggestions button{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;width:100%;min-height:44px;border:0;padding:4px 8px;text-align:start;background:var(--surface);overflow-wrap:anywhere}
+#dictionary-suggestions button:hover{background:var(--raised)}
+.dictionary-gloss-hint,.dictionary-translate-notice{margin-top:8px}
+.dict-translate-row button{min-height:44px;margin-block:5px;padding:4px 10px;font-size:.82rem}
+.dict-translation:not(:empty){margin-block:4px 7px;padding:6px 8px;background:var(--raised);border-radius:7px}
+.dictionary-korean{margin-top:12px;padding:10px;background:var(--raised);border-radius:10px}
+.dictionary-korean ol{padding-inline-start:22px;margin:5px 0}
+.dictionary-korean li+li{margin-top:6px}
+.dictionary-korean strong{margin-left:4px}

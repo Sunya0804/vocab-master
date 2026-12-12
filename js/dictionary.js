@@ -14,7 +14,7 @@
   const CACHE='vocab-master-dictionary-lookups-v1', LIMIT=120, MAX_AGE=7*86400000;
   const supports=lang=>lang==='en'||lang==='de';
   const clean=value=>String(value??'').normalize('NFC').trim().replace(/\s+/g,' ').replace(/[’‘]/g,"'");
-  const validQuery=value=>/^[\p{Script=Latin}][\p{Script=Latin}\p{Mark} '‐-]{0,69}$/u.test(value)&&/[\p{Script=Latin}\p{Mark}]$/u.test(value);
+  const validQuery=value=>/^[\p{Script=Latin}][\p{Script=Latin}\p{Mark}\p{N} '‐.\-]{0,69}$/u.test(value);
   const str=(value,size=500)=>typeof value==='string'?value.trim().slice(0,size):'';
   const bounded=(value,fn,size)=>Array.isArray(value)?value.slice(0,size).map(fn).filter(Boolean):[];
   const tags=value=>[...new Set(bounded(value,x=>str(x,40),35))];

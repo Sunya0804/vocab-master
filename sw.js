@@ -1,6 +1,7 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v74-cloze-lexicon';
+const CACHE_VERSION = 'vocab-master-shell-v75-english-index';
 const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
+const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';
 const PACKAGE_CACHE = 'vocab-master-packages';
 const QUESTION_CACHE = 'vocab-master-questions';
 // The expanded banks keep their own cache so a first online visit to the
@@ -9,7 +10,7 @@ const PRACTICE_CACHE = 'vocab-master-practice-v66';
 const LEARNING_CACHE = 'vocab-master-extra-practice-content-v1';
 const QUESTION_FILES = [1, 2, 3, 4, 5, 6, 7].map(part => `questions/toeic-part${part}.json`);
 const SCOPE = self.registration.scope;
-const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './ui-learning.css', './ui-theme.css', './js/theme.js', './js/sounds.js', './app.js', './js/search.js', './js/dictionary.js', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/cloze-feedback.js', './js/cloze-routing.js', './data/cloze-lookup.json', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/learning-bank.js', './js/learning-ui.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './ui-learning.css', './ui-theme.css', './js/theme.js', './js/sounds.js', './app.js', './js/search.js', './js/dictionary.js', './js/dictionary-prefix.js', './js/dictionary-translation.js', './data/english-dictionary/index.json', './data/english-dictionary/ko-index.json', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/cloze-feedback.js', './js/cloze-routing.js', './data/cloze-lookup.json', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/learning-bank.js', './js/learning-ui.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 const reloadRequest = url => new Request(new URL(url, SCOPE).href, {cache:'reload'});
 
@@ -71,7 +72,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const names = await caches.keys();
-    await Promise.all(names.filter(name => name.startsWith('vocab-master-') && ![CACHE_VERSION, PACKAGE_CACHE, QUESTION_CACHE, PRACTICE_CACHE, LEARNING_CACHE, DICTIONARY_CACHE].includes(name)).map(name => caches.delete(name)));
+    await Promise.all(names.filter(name => name.startsWith('vocab-master-') && ![CACHE_VERSION, PACKAGE_CACHE, QUESTION_CACHE, PRACTICE_CACHE, LEARNING_CACHE, DICTIONARY_CACHE, DICTIONARY_PREFIX_CACHE].includes(name)).map(name => caches.delete(name)));
     await self.clients.claim();
   })());
 });
@@ -110,6 +111,20 @@ self.addEventListener('fetch', event => {
         if(hit) return hit;
         throw error;
       }
+    })());
+    return;
+  }
+  if(/^data\/english-dictionary\/(?:(?:[a-z]|other|ko-en)-[a-f0-9]{12})\.json\.gz$/.test(relative)){
+    event.respondWith((async()=>{
+      const cache=await caches.open(DICTIONARY_PREFIX_CACHE),hit=await cache.match(request);
+      if(hit)return hit;
+      const network=await fetch(request);
+      if(network.ok)try{
+        await cache.put(request,network.clone());
+        const keys=await cache.keys();
+        await Promise.all(keys.slice(0,Math.max(0,keys.length-24)).map(key=>cache.delete(key)));
+      }catch(_){}
+      return network;
     })());
     return;
   }
