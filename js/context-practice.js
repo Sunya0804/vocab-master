@@ -135,13 +135,23 @@ function renderContextPractice(pkgId, unitKey, validRoute = true) {
   const groups = contextUnitGroups(pkg, unitKey, unit);
   if (!groups.length) return empty('연습할 문맥 문제가 없어요', '같은 단어의 서로 다른 뜻에 원문과 해석이 모두 있는 경우에만 연습할 수 있어요. 이 범위는 아직 준비된 예문 쌍이 없어요.', returnHash, '학습 목록으로 돌아가기');
   if (contextRun?.route !== route || contextRun.pkg !== pkg) {
-    contextRun = {route, pkg, groups, questions:contextQuestions(groups), index:0, answered:null, correct:0};
+    contextRun = {route, pkg, groups, questions:contextQuestions(groups), index:0, answered:null, correct:0, misses:[]};
   }
   const s = contextRun;
   const adj = back(returnHash, '학습 목록으로 돌아가기');
   const note = '<p class="session-note context-note">이 연습은 퀴즈 점수나 학습 기록에 반영되지 않아요.</p>';
   if (s.index >= s.questions.length) {
-    return `${adj}<section class="context-practice" aria-labelledby="context-result"><h1 id="context-result" tabindex="-1">문맥 뜻 연습 완료</h1><p role="status">${s.questions.length}문제 중 ${s.correct}개 맞혔어요.</p>${note}<button type="button" class="secondary" data-context-action="restart">다시 연습하기</button></section>`;
+    const review = s.misses.length ? `<button type="button" class="primary" data-context-action="retry">틀린 문제만 다시</button>
+      <h2>틀린 문제 ${s.misses.length}개</h2>
+      <ol class="context-misses">${s.misses.map(({question, picked}) => `<li class="context-prompt">
+        ${contextPromptHTML(question.sense, packageLang(pkg.id))}
+        <p><strong>고른 뜻</strong> ${escape(picked.gloss)}</p>
+        <p><strong>맞는 뜻</strong> ${escape(question.sense.gloss)}</p>
+      </li>`).join('')}</ol>` : '';
+    return `${adj}<section class="context-practice" aria-labelledby="context-result">
+      <h1 id="context-result" tabindex="-1">문맥 뜻 연습 완료</h1>
+      <p role="status">${s.questions.length}문제 중 ${s.correct}개 맞혔어요.</p>${note}${review}
+      <button type="button" class="secondary" data-context-action="restart">전체 다시 연습하기</button></section>`;
   }
   const q = s.questions[s.index], answered = s.answered !== null;
   const prompt = contextPromptHTML(q.sense, packageLang(pkg.id));
@@ -167,8 +177,11 @@ main.addEventListener('click', event => {
   const button = event.target.closest('button[data-context-action]'), s = contextRun;
   if (!button || button.disabled || !s || s.route !== location.hash) return;
   const q = s.questions[s.index];
-  if (button.dataset.contextAction === 'restart' && s.index === s.questions.length) {
-    contextRun = null;
+  if (s.index === s.questions.length) {
+    if (button.dataset.contextAction === 'restart') contextRun = null;
+    else if (button.dataset.contextAction === 'retry' && s.misses.length) {
+      contextRun = {...s, questions:s.misses.map(miss => miss.question), index:0, answered:null, correct:0, misses:[]};
+    } else return;
     render();
     contextFocus('#context-question');
   } else if (q && button.dataset.contextQuestion === String(s.index)) {
@@ -178,6 +191,7 @@ main.addEventListener('click', event => {
       s.answered = choice;
       const correct=q.choices[choice]===q.sense;
       if (correct) s.correct++;
+      else s.misses.push({question:q, picked:q.choices[choice]});
       globalThis.AppSounds?.answer(correct);
       render();
       contextFocus('#context-feedback');

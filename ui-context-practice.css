@@ -12,3 +12,7 @@
 .context-feedback h2,.context-practice h2[tabindex],#context-result{scroll-margin:16px}
 .context-source{text-decoration:underline;text-underline-offset:.15em}
 .context-note{color:var(--secondary)}
+.context-misses{display:grid;gap:12px;padding:0;margin:0;list-style:none;overflow-wrap:anywhere}
+.context-misses p{margin:0}
+.context-misses p:not(.context-example) strong{display:inline-block;margin-inline-end:8px;color:var(--danger)}
+.context-misses p:last-child strong{color:var(--success)}

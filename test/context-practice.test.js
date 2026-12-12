@@ -129,3 +129,31 @@ test('example HTML is escaped; topic route returns to its unit and names the can
   assert.match(h.html(), /href="#\/day\/toeic\/0">원문 단어장 · Day 1/);
   assert.doesNotMatch(h.html(),/<tag>|<b>병<\/b>에 담아/);
 });
+
+test('results list missed sentences and both meanings, and retry only the last round of misses', () => {
+  const h = harness();
+  h.api.render('toeic','1');
+  const answer = correct => {
+    const {index,questions} = h.api.state(), q = questions[index];
+    h.click('answer', q.choices.findIndex(c => (c.gloss === q.sense.gloss) === correct), index);
+    h.click('next', 0, index);
+  };
+  answer(true);
+  const missed = h.api.state().questions[1];
+  answer(false);
+  assert.ok(h.html().replace(/<\/?strong>/g,'').includes(missed.sense.example));
+  assert.ok(h.html().includes('고른 뜻</strong> ' + missed.choices.find(c=>c.gloss!==missed.sense.gloss).gloss));
+  assert.ok(h.html().includes('맞는 뜻</strong> ' + missed.sense.gloss));
+  assert.match(h.html(), /틀린 문제만 다시/);
+  h.click('retry');
+  assert.deepEqual([...h.api.state().questions], [missed]);
+  assert.equal(h.focused(), '#context-question');
+  answer(false);
+  assert.equal(h.api.state().misses.length, 1);
+  h.click('retry');
+  answer(true);
+  assert.match(h.html(), /1문제 중 1개 맞혔어요/);
+  assert.doesNotMatch(h.html(), /틀린 문제만 다시|고른 뜻/);
+  h.click('restart');
+  assert.equal(h.api.state().questions.length, 2);
+});

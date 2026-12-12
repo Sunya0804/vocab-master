@@ -151,6 +151,27 @@ html:is([data-page=search],[data-page=settings]) #main{
 :where(.settings-layout) .settings-section .custom-row{padding:4px 0;font-size:15px}
 .custom-row .book-total{font-family:monospace;color:var(--secondary)}
 .custom-row button{flex:none}
+#custom-settings .custom-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center}
+#custom-settings .custom-row>span{overflow-wrap:anywhere}
+.custom-editor{
+  box-sizing:border-box;margin:auto;padding:clamp(16px,4vw,24px);width:min(480px,94vw);max-height:92dvh;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;overscroll-behavior:contain
+}
+.custom-editor::backdrop{background:rgb(0 0 0 / .48)}
+.custom-editor form,.custom-editor label,.custom-pair{display:grid;gap:12px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.custom-editor label{gap:6px;font-size:14px}
+.custom-editor small{color:var(--secondary);line-height:1.6;word-break:keep-all}
+.custom-editor [role=alert]{margin:0;color:var(--danger);font-size:14px}
+.custom-editor [role=alert]:empty{display:none}
+.custom-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+#custom-settings .custom-editor :is(input,select,textarea){
+  width:100%;box-sizing:border-box;min-width:0;min-height:44px;background:var(--bg);
+  color:var(--ink);font:inherit;font-size:16px;border:1px solid var(--control-line);border-radius:8px;padding:9px 10px
+}
+.custom-editor textarea{resize:vertical}
+.custom-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.custom-actions .danger{margin-right:auto}
+#custom-settings .custom-actions .primary{background:var(--primary);color:var(--primary-ink);border-color:var(--primary)}
 #reset-settings p{font-size:13px}
 #reset-settings .custom-row{padding:6px 0;border-top:1px solid var(--line)}
 @media(min-width:600px){
