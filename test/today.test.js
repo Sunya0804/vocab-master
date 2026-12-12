@@ -42,7 +42,8 @@ test('home shows today card: due reviews, next Day, goal and 7-day streak', () =
   assert.match(html, /href="#\/review"/);
   assert.match(html, /Day 02 학습 시작/);
   assert.match(html, /연속 2일 학습/);
-  assert.match(html, /새 단어 3\/20 · 복습 1\/3/);
+  const hero = html.match(/<section class="study-today[^]*?<\/section>/)[0];
+  assert.match(hero, /하루 목표 · 새 단어 3\/20 · 복습 1\/3/);
   assert.equal((html.match(/<li class="is-active"/g) || []).length, 2);
   assert.match(html, /내 단어장/);
 });
