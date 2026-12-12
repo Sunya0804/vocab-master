@@ -1,15 +1,38 @@
 /* Routing, event delegation and init. UI only: learning, quiz construction, import parsing and persistence belong to Core. */
   'use strict';
   const learningRouteBank = hash => window.LearningUI?.bankFromHash(hash) || null;
-  function updateNavigation(tab) {
+  const desktopMenu = window.matchMedia?.('(min-width:1024px)');
+  function updateMenuLayout() {
+    document.querySelectorAll('[data-desktop-nav]').forEach(item => {
+      item.toggleAttribute('hidden', !desktopMenu?.matches);
+    });
+    if (ready) updateNavigation();
+  }
+  desktopMenu?.addEventListener?.('change', updateMenuLayout);
+  updateMenuLayout();
+
+  function updateBadge(tab, count) {
+    const badge = document.querySelector(`#${tab}-badge`);
+    badge.textContent = count;
+    badge.hidden = !count;
+  }
+
+  function updateNavigation() {
+    const page = location.hash.slice(2).split('/')[0];
+    const section = page === 'practice' ? session?.returnHash?.slice(2).split('/')[0] : page;
+    const mainTab = ['exam','wrong','settings'].includes(section);
+    const desktopTab = desktopMenu?.matches && ['search','review','stats','starred','confused'].includes(section);
+    const tab = mainTab || desktopTab ? section : 'home';
     document.querySelectorAll('[data-tab]').forEach(link => {
       if (link.dataset.tab === tab) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     });
-    const count = Object.keys(state.wrong).length;
-    const badge = document.querySelector('#wrong-badge');
-    badge.textContent = count;
-    badge.hidden = !count;
+    updateBadge('wrong', Object.keys(state.wrong).length);
+    if (desktopMenu?.matches) {
+      updateBadge('review', dueEntries().length);
+      updateBadge('starred', Object.keys(state.stars).length);
+      updateBadge('confused', Object.keys(state.confused).length);
+    }
   }
 
   function render() {
@@ -112,7 +135,7 @@
       }
       main.setAttribute('aria-busy', 'false');
       if (searchIndex >= 0) focusSearchDay(searchIndex, location.hash);
-      updateNavigation(page === 'exam' ? 'exam' : page === 'settings' ? 'settings' : page === 'wrong' || (page === 'practice' && session?.returnHash === '#/wrong') ? 'wrong' : 'home');
+      updateNavigation();
       document.title = `${page === 'context' ? '문맥 뜻 연습' : page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? (learningBank === 'grammar' ? '영어 문법' : learningBank === 'conversation' ? '실전 영어 회화' : '문제') : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'confused' ? '헷갈리는 단어' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '내 단어장' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
     } catch (_) {
       main.innerHTML = empty('화면을 불러오지 못했어요', '단어장으로 돌아가 다시 시도해 주세요.');
@@ -312,6 +335,7 @@
       const starred = Core.toggleStar(state, pkgId, button.dataset.word);
       if (!persist()) return;
       if (location.hash === '#/starred') render(); else {
+        if (desktopMenu?.matches) updateBadge('starred', Object.keys(state.stars).length);
         button.setAttribute('aria-pressed', starred);
         button.setAttribute('aria-label', `${button.dataset.word} ${starred ? '내 단어장에서 빼기' : '내 단어장에 담기'}`);
       }
@@ -372,7 +396,7 @@
       const word = Core.studyUnit(pkg, target.dataset.day).words[Number(target.dataset.index)];
       Core.setLearningKnown(state, pkg.id, word, target.checked);
       if (persist() && target.checked) target.closest('.word-row')?.querySelector('.confused-badge')?.remove();
-      updateNavigation('home');
+      updateNavigation();
     } else if (target.id === 'daily-goal' && Number.isInteger(Number(target.value)) && Number(target.value) >= 1 && Number(target.value) <= 200) {
       state.daily = {goal:Number(target.value)};
       if (persist()) toast(`하루 목표를 새 단어 ${state.daily.goal}개로 바꿨어요.`);
