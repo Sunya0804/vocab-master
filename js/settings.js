@@ -133,6 +133,7 @@
     <section class="settings-section" id="custom-settings" tabindex="-1"><h2>가져온 단어장</h2>
       ${state.custom.length ? `<ul>${state.custom.map(pkg => `<li class="custom-row">
         <span>${escape(pkg.name)} <span class="book-total" aria-label="${pkg.words.length}개 단어">${pkg.words.length}</span></span>
+        <button type="button" data-edit-custom="${escape(pkg.id)}" aria-haspopup="dialog" aria-label="${escape(pkg.name)} 편집">편집</button>
         <button class="danger" data-action="delete-package" data-pkg="${escape(pkg.id)}" aria-label="${escape(pkg.name)} 삭제">삭제</button>
       </li>`).join('')}</ul>` : '<small>아직 가져온 단어장이 없어요.</small>'}
     </section>`;
@@ -349,16 +350,159 @@
     submit.textContent = draft.words.length ? `${draft.words.length}개 단어 가져오기` : '단어 가져오기';
   }
 
+  // Copy only changed maps. A failed persist may have replaced state during its three-way merge.
+  function saveCustomEdit(pkg, name, index, word) {
+    name = name.trim();
+    if (!name || !state.custom.includes(pkg)) return '단어장 이름과 편집할 단어장을 확인해 주세요.';
+    const old = pkg.words[index], book = {...pkg, name};
+    const next = {...state, custom:state.custom.map(item => item === pkg ? book : item)};
+    if (old && JSON.stringify(old) !== JSON.stringify(word)) {
+      const from = Core.wordId(pkg.id, old);
+      const to = word && Core.wordId(pkg.id, word);
+      const fields = ['known','wrong','confused','clozeUnknown','review','stars'];
+      if (word) {
+        if (!word[0].trim() || !word[1].trim()) return '단어와 뜻을 모두 입력해 주세요.';
+        if (pkg.words.some((other,i) => i !== index && other[0].toLowerCase() === word[0].toLowerCase()))
+          return '같은 단어가 이미 있어요. 다른 단어를 입력해 주세요.';
+        if (to !== from && fields.some(field => Object.hasOwn(state[field], to)))
+          return '변경할 단어에 학습 기록이 이미 있어요. 다른 단어를 입력해 주세요.';
+      }
+      book.words = pkg.words.slice();
+      if (word) book.words[index] = word;
+      else book.words.splice(index, 1);
+      for (const field of fields) {
+        if (!Object.hasOwn(state[field], from)) continue;
+        const entry = state[field][from];
+        next[field] = {...state[field]};
+        delete next[field][from];
+        if (!word) continue;
+        if (field === 'known') { next.known[to] = entry; continue; }
+        const updated = {...entry, en:word[0]};
+        if (field === 'confused') updated.ko = word[1];
+        if (field === 'wrong' || field === 'clozeUnknown') {
+          if (field === 'clozeUnknown' && !Core.clozeExample(word, false)) continue;
+          Object.assign(updated, {ko:word[1], pos:word[2] || '', ex:word[3] || '', exKo:word[4] || ''});
+          if (field === 'clozeUnknown' && entry.sense) updated.sense = word[1];
+        }
+        next[field][to] = updated;
+      }
+      // Ratings use positions within a Day. A rename keeps those positions, deletion can shift later Days.
+      next.cardDrafts = {...state.cardDrafts};
+      for (const [key, draft] of Object.entries(next.cardDrafts)) {
+        if (draft.pkg !== pkg.id) continue;
+        const unit = Core.studyUnit(book, draft.unit);
+        if (unit && Core.cardDraftFor(state, pkg.id, draft.unit, unit.words)) continue;
+        const original = Core.studyUnit(pkg, draft.unit);
+        const deck = word && unit && Core.cardDeckSignature(unit.words);
+        if (deck && original && Core.cardDraftFor(state, pkg.id, draft.unit, original.words))
+          next.cardDrafts[key] = {...draft, deck};
+        else delete next.cardDrafts[key];
+      }
+    }
+    const previous = state;
+    state = next;
+    if (!persist()) {
+      state = previous;
+      return '저장하지 못했어요. 저장 공간을 확인하고 다시 시도해 주세요.';
+    }
+    return '';
+  }
+
+  function openCustomEditor(pkg, section) {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'custom-editor';
+    dialog.setAttribute('aria-labelledby', 'custom-title');
+    dialog.innerHTML = `<form>
+      <h2 id="custom-title">가져온 단어장 편집</h2>
+      <label>단어장 이름<input name="book" maxlength="80" required value="${escape(pkg.name)}"></label>
+      ${pkg.words.length ? `<label>편집할 단어<select name="pick">${pkg.words.map((w,i) =>
+        `<option value="${i}">${i + 1}. ${escape(w[0])} · ${escape(w[1])}</option>`).join('')}</select></label>
+        <div class="custom-pair"><label>단어<input name="head" required></label><label>뜻<input name="meaning" required></label></div>
+        <label>예문<textarea name="example" rows="2"></textarea></label>
+        <label>예문 해석<textarea name="translation" rows="2"></textarea></label>
+        <small>단어를 수정해도 학습 기록은 유지돼요. 빈칸을 만들 수 없는 예문은 빈칸 복습에서 빠져요.</small>` : ''}
+      <p role="alert"></p>
+      <div class="custom-actions">${pkg.words.length ? '<button type="button" class="danger" data-remove-word>단어 삭제</button>' : ''}
+        <button type="button" data-cancel-edit>취소</button><button class="primary" type="submit">저장</button></div>
+    </form>`;
+    section.append(dialog);
+    const form = dialog.querySelector('form'), fields = form.elements, error = form.querySelector('[role=alert]');
+    let index = 0;
+    const inputs = [fields.head, fields.meaning, null, fields.example, fields.translation];
+    function selectWord() {
+      const word = pkg.words[index];
+      inputs.forEach((input,i) => { if (input) input.defaultValue = input.value = word[i] || ''; });
+      error.textContent = '';
+    }
+    if (pkg.words.length) {
+      selectWord();
+      fields.pick.onchange = () => {
+        if (inputs.some(input => input && input.value !== input.defaultValue) && !confirm('저장하지 않은 단어 수정을 취소할까요?')) {
+          fields.pick.value = String(index);
+          return;
+        }
+        index = Number(fields.pick.value);
+        selectWord();
+      };
+      form.querySelector('[data-remove-word]').onclick = () => {
+        if (confirm(`“${pkg.words[index][0]}” 단어와 해당 학습 기록을 삭제할까요? 구성이 바뀌는 Day의 카드 이어풀기도 초기화돼요.`))
+          save(pkg.name, null);
+      };
+    }
+    function save(name, word) {
+      const issue = saveCustomEdit(pkg, name, index, word);
+      if (issue) { error.textContent = issue; return; }
+      dialog.close();
+      render();
+      const target = document.getElementById('custom-settings');
+      const opener = [...target.querySelectorAll('[data-edit-custom]')].find(b => b.dataset.editCustom === pkg.id);
+      (opener || target).focus();
+      toast(word === null ? '단어를 삭제했어요.' : '단어장을 저장했어요.');
+    }
+    form.onsubmit = event => {
+      event.preventDefault();
+      const word = pkg.words[index]?.slice();
+      if (word) {
+        inputs.forEach((input,i) => {
+          if (!input || input.value === input.defaultValue) return;
+          while (word.length < i) word.push('');
+          word[i] = input.value.trim();
+        });
+        while (word.length > 2 && word.at(-1) === '') word.pop();
+      }
+      save(fields.book.value, word);
+    };
+    form.querySelector('[data-cancel-edit]').onclick = () => dialog.close();
+    dialog.onclose = () => dialog.remove();
+    dialog.showModal();
+  }
+
+  document.addEventListener('click', event => {
+    const button = event.target.closest?.('[data-edit-custom]');
+    if (!button) return;
+    const pkg = state.custom.find(item => item.id === button.dataset.editCustom);
+    if (pkg) openCustomEditor(pkg, button.closest('#custom-settings'));
+  });
+
   function deletePackage(id) {
     const pkg = findPackage(id);
     if (!pkg || !state.custom.some(item => item.id === id) || !confirm(`“${pkg.name}” 단어장과 관련 학습 기록을 삭제할까요?`)) return;
-    state.custom = state.custom.filter(item => item.id !== id);
+    const previous = state, selection = selectedPackage, languages = selectedByLanguage;
+    state = {...state, custom:state.custom.filter(item => item.id !== id)};
+    for (const field of ['known','progress','cardDrafts','wrong','confused','clozeUnknown','review','stars'])
+      state[field] = {...state[field]};
     pkg.words.forEach(word => { delete state.known[Core.wordId(id, word[0])]; });
     for (const field of ['progress', 'cardDrafts']) Object.keys(state[field] || {}).forEach(key => { if (key.startsWith(`${id}:`)) delete state[field][key]; });
     for (const field of ['wrong', 'confused', 'clozeUnknown', 'review', 'stars']) Object.keys(state[field]).forEach(key => { if (state[field][key].pkg === id) delete state[field][key]; });
-    delete selectedLevels[id];
     if (selectedPackage === id) selectedPackage = packages()[0]?.id || '';
-    persist({saveSelection:true}); render(); toast('단어장을 삭제했어요.');
+    if (!persist({saveSelection:true})) {
+      state = previous;
+      selectedPackage = selection;
+      selectedByLanguage = languages;
+      return;
+    }
+    delete selectedLevels[id];
+    render(); toast('단어장을 삭제했어요.');
   }
 
   async function exportBackup() {
