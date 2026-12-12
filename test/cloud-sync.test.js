@@ -136,3 +136,98 @@ test('cloud: large multilingual profile round-trips in bounded Firestore documen
   for (const size of Object.values(sizes)) assert.ok(size <= limit && size + 1024 < 1024*1024);
   assert.deepEqual(join(counts,parts),data);
 });
+
+// Exercise the real exchange and logout boundaries with an in-memory manifest.
+// No Firebase SDK, browser credentials or network requests are used.
+async function device(local, remote, owner, choice) {
+  const vm = require('node:vm'), fs = require('node:fs');
+  const source = fs.readFileSync(require.resolve('../js/cloud-sync.js'),'utf8')
+    .replace("import './cloud-merge.js';",'')
+    .replace("await import(sdk+'firebase-firestore-lite.js')",'server');
+  const keys = new Map([['signed','1'],['owner',owner]]), events = [], uid='new';
+  const docs = new Map(), bases = new Map();
+  const server = {
+    getFirestore(){}, collection(){}, doc:(_,id)=>id,
+    runTransaction:(_,fn)=>fn({
+      get:async id=>({exists:()=>docs.has(id),data:()=>docs.get(id)}),
+      set(id,value){events.push('write');docs.set(id,value);},
+      delete(id){docs.delete(id);}
+    })
+  };
+  const env = {
+    window:{addEventListener(){}},document:{addEventListener(){}},clearTimeout,
+    CloudMerge:require('../js/cloud-merge.js'),TextEncoder,crypto:require('node:crypto').webcrypto,
+    server,local,uid,cloudMarker:'signed',cloudOwnerKey:'owner',
+    storage:{getItem:k=>keys.get(k)??null,setItem:(k,v)=>keys.set(k,v),removeItem:k=>keys.delete(k)},
+    async chooseAccountRecords(email,copy){
+      events.push('ask');assert.equal(copy,local);return choice;
+    },
+    baselineIO:async (id,data)=>{
+      if(data===undefined)return bases.get(id);
+      if(data===null)bases.delete(id);else bases.set(id,data);
+    }
+  };
+  vm.runInNewContext(source+`
+    user = {uid}; auth = {currentUser:user}; authApi = {signOut:async()=>{}};
+    baseline = baselineIO;
+    readLocal = () => local;
+    applyLocal = (_,next) => { local=next; };
+  `,env);
+  if(remote) {
+    const {counts,parts}=split(remote);
+    for(const [id,text] of Object.entries(parts))docs.set(id,{text});
+    docs.set('vocabMaster',{counts,version:1,epoch:'old',hash:await env.checksum(parts)});
+    bases.set(uid,{data:remote,epoch:'old'});
+  }
+  return {env,keys,bases,events,login:(action='login')=>env.exchange(uid,action)};
+}
+
+test('relogin ignores stale baseline for empty and reduced data, logout forgets baseline only',async()=>{
+  const remote=blank();
+  remote.state.known={one:true,two:true};
+  remote.state.custom=[book(1)];
+  for(const known of [{},{one:true}]){
+    const local=blank();local.state.known=known;
+    const {env,keys,bases,events,login}=await device(local,remote,'new');
+    await login();
+    assert.deepEqual(env.local.state.known,remote.state.known);
+    assert.deepEqual(env.local.state.custom,remote.state.custom);
+    assert.ok(!events.includes('ask'));
+    assert.ok(bases.has('new'));
+    await env.logout();
+    assert.equal(bases.size,0);
+    assert.equal(keys.get('owner'),'new');
+    assert.equal(keys.has('signed'),false);
+  }
+});
+
+test('account switch gates upload, cancellation and backup-only replacement even on automatic retries',async()=>{
+  const local=blank(),remote=blank();
+  local.state.custom=[book(1)];remote.state.known={remote:true};
+  for(const choice of ['cancel','replace','merge']){
+    const {env,keys,events,login}=await device(local,remote,'old',choice);
+    await login('resume');
+    assert.equal(events[0],'ask');
+    assert.equal(events.includes('write'),choice==='merge');
+    assert.equal(keys.get('owner'),choice==='cancel'?'old':'new');
+    assert.equal(env.local.state.custom.length,choice==='replace'?0:1);
+    assert.equal(!!env.local.state.known.remote,choice!=='cancel');
+  }
+  const fresh=await device(local,null,'old','replace');
+  await fresh.login();
+  assert.deepEqual(fresh.events,['ask']);
+  assert.ok(!require('../js/cloud-merge.js').hasRecords(fresh.env.local));
+});
+
+test('account switch detects non-vocabulary records but skips an empty device',async()=>{
+  const {hasRecords,emptyRecords}=require('../js/cloud-merge.js');
+  const data=emptyRecords();
+  assert.ok(valid(data));assert.equal(hasRecords(data),false);
+  const fresh=await device(data,blank(),'old');
+  await fresh.login();assert.ok(!fresh.events.includes('ask'));
+  data.mock.attempts=[attempt(1,1)];assert.ok(hasRecords(data));
+  data.mock.attempts=[];data.exam=Core.recordExamAnswer(data.exam,'p5-1',true,1);
+  assert.ok(hasRecords(data));
+  const extra=blank();extra.extraPractice.banks.grammar.answers['gr-topic-001']={attempts:1,lastCorrect:true};
+  assert.ok(hasRecords(extra));
+});

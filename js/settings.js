@@ -9,7 +9,39 @@
   }
 
   const cloudMarker = 'vocab-master-cloud-signed-in';
+  const cloudOwnerKey = 'vocab-master-cloud-last-uid';
   let accountStatus = {busy:false, message:''};
+
+  function chooseAccountRecords(email, local) {
+    const dialog = document.createElement('dialog');
+    dialog.style.cssText = 'margin:auto;width:min(420px,92vw);padding:20px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;overflow-wrap:anywhere';
+    dialog.setAttribute('aria-labelledby','account-choice');
+    dialog.innerHTML = `<form method="dialog" style="display:grid;gap:12px">
+      <h2 id="account-choice">다른 계정으로 로그인했어요</h2>
+      <p>${escape(email || 'Google 계정')}에 이 기기의 기록을 합칠까요?</p>
+      <button value="merge">이 기기 기록을 이 계정에 합치기</button>
+      <button type="button">합치지 않기(기기 기록은 백업 파일로 내려받은 뒤 계정 기록으로 바꿈)</button>
+      <button value="cancel" autofocus>로그인 취소</button>
+    </form>`;
+    // Browsers don't tell us when the download actually reached the disk.
+    dialog.querySelector('button[type=button]').onclick = async () => {
+      try {
+        await downloadBackup(local);
+        dialog.querySelector('form').innerHTML = `<h2 id="account-choice">백업 파일을 확인해 주세요</h2>
+          <p>파일을 저장했다면 이 기기의 기록을 로그인한 계정의 기록으로 바꿔 주세요. 계정에 기록이 없으면 이 기기의 기록이 비워져요.</p>
+          <button value="replace">파일을 저장했어요. 계정 기록으로 바꾸기</button>
+          <button value="cancel">로그인 취소</button>`;
+      } catch (_) { dialog.querySelector('p').textContent = '백업 파일을 만들지 못했어요. 다시 시도해 주세요.'; }
+    };
+    document.body.append(dialog);
+    return new Promise(resolve => {
+      dialog.addEventListener('close', () => {
+        dialog.remove();
+        resolve(dialog.returnValue);
+      }, {once:true});
+      dialog.showModal();
+    });
+  }
 
   function accountHTML() {
     const {email, last, busy, message} = accountStatus;
@@ -28,12 +60,13 @@
     accountStatus = status;
     const section = document.getElementById('account-sync');
     if (section) section.innerHTML = accountHTML();
+    updateBackupStatus();
   }
 
   async function cloudAction(action) {
     if (accountStatus.busy) return;
     if (action === 'delete' && !confirm('서버에 저장된 내 학습 기록을 모두 지우고 로그아웃할까요? 이 기기의 기록은 유지돼요. 다시 로그인하면 기록을 다시 올려요.')) return;
-    if (!globalThis.CloudSync) {
+    if (!globalThis.CloudSync?.run) {
       showAccount({busy:true, message:'로그인을 준비하고 있어요.'});
       try { await window.loadCloudSync(); }
       catch (_) { showAccount({message:'로그인을 준비하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.'}); return; }
@@ -104,16 +137,39 @@
     </section>`;
   }
 
+  const backupTimeKey = 'vocab-master-last-backup';
+  function backupStatusHTML() {
+    const at = Number(storage.getItem(backupTimeKey));
+    const days = at > 0 ? Math.max(0,Math.floor((Date.now()-at)/86400000)) : null;
+    const remind = !accountStatus.email && storage.getItem(cloudMarker) !== '1' && (days === null || days >= 14);
+    return `마지막 백업: ${days === null ? '아직 없어요' : days+'일 전'}${remind ? '<br>학습 기록을 백업 파일로 저장해 주세요.' : ''}`;
+  }
+
+  function updateBackupStatus() {
+    const status = document.getElementById('backup-status');
+    if (status) status.innerHTML = backupStatusHTML();
+  }
+
+  function noteBackup() {
+    try {
+      storage.setItem(backupTimeKey,String(Date.now()));
+      updateBackupStatus();
+    } catch (_) { /* A full storage quota must not trigger a second download. */ }
+  }
+
   function backupSettingsHTML() {
     const resets = [['reset','학습 기록'],['reset-exam','문제 기록'],['reset-extra-practice','문법·회화 기록']];
     return `<section class="settings-section" id="backup-settings" tabindex="-1"><h2>백업과 복원</h2>
+      <p id="backup-status" role="status">${backupStatusHTML()}</p>
       <div class="settings-actions">
         <button data-action="export">백업 내보내기</button>
         <label class="file-choice">백업 파일 복원<input id="restore-file" type="file" accept=".json,application/json"></label>
       </div>
+      <button class="secondary full" data-action="undo-records" style="margin-top:12px">직전 상태로 되돌리기</button>
+      <small>초기화·복원·목록 비우기 직전의 전체 기록을 이 기기에 최근 3개까지 보관해요.</small>
     </section>
     <section class="settings-section" id="reset-settings" tabindex="-1"><h2>기록 초기화</h2>
-      <p>되돌릴 수 없어요. 먼저 백업해 두세요.</p>
+      <p>중요한 기록은 먼저 파일로 백업해 두세요.</p>
       <ul>${resets.map(([action,label])=>`<li class="custom-row"><span>${label}</span>
         <button class="danger" data-action="${action}" aria-label="${label} 초기화">초기화</button></li>`).join('')}</ul>
     </section>`;
@@ -186,14 +242,19 @@
       toast('문법·회화 기록을 읽지 못해 백업을 만들지 않았어요.');
       return;
     }
-    const blob = new Blob([JSON.stringify({version:1, exportedAt:new Date().toISOString(), state, exam:examState, mock:loadMockState(), mockStorageSchema:MOCK_STORAGE_SCHEMA, extraPractice}, null, 2)], {type:'application/json'});
+    return downloadBackup({state, exam:examState, mock:loadMockState(), extraPractice}, true);
+  }
+
+  async function downloadBackup(records, allowShare = false) {
+    const blob = new Blob([JSON.stringify({version:1, exportedAt:new Date().toISOString(), ...records, mockStorageSchema:MOCK_STORAGE_SCHEMA}, null, 2)], {type:'application/json'});
     const fileName = `vocab-master-${new Date().toISOString().slice(0, 10)}.json`;
     try {
       const mobile = navigator.userAgentData?.mobile === true || window.matchMedia?.('(pointer: coarse)').matches;
-      if (mobile && typeof navigator.canShare === 'function' && typeof navigator.share === 'function' && typeof File === 'function') {
+      if (allowShare && mobile && typeof navigator.canShare === 'function' && typeof navigator.share === 'function' && typeof File === 'function') {
         const files = [new File([blob], fileName, {type:'application/json'})];
         if (navigator.canShare({files})) {
           await navigator.share({files, title:'Vocab Master 백업'});
+          noteBackup();
           toast('백업 파일을 공유했어요.');
           return;
         }
@@ -207,6 +268,7 @@
     link.href = url;
     link.download = fileName;
     document.body.append(link); link.click(); link.remove();
+    noteBackup();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     toast('백업 파일을 내보냈어요.');
   }
@@ -215,6 +277,106 @@
   const validPackage = pkg => isObject(pkg) && typeof pkg.id === 'string' && pkg.id.length > 0 && typeof pkg.name === 'string' && pkg.name.trim().length > 0 && Array.isArray(pkg.words) && pkg.words.every(word => Array.isArray(word) && word.length >= 2 && typeof word[0] === 'string' && !!word[0].trim() && typeof word[1] === 'string' && !!word[1].trim());
 
   class BackupError extends Error {}
+
+  // Only resolve after commit. A successful IDB request alone may still abort
+  // at commit (e.g. insufficient quota). Read keys first to avoid loading all
+  // three potentially large copies on every change.
+  function snapshotRequest(operation) {
+    return new Promise((resolve,reject) => {
+      const open = indexedDB.open('vocab-master-recovery',1);
+      open.onupgradeneeded = () => open.result.createObjectStore('history',{autoIncrement:true});
+      open.onerror = () => reject(open.error);
+      open.onsuccess = () => {
+        const db = open.result;
+        const tx = db.transaction('history','readwrite');
+        const store = tx.objectStore('history');
+        const keys = store.getAllKeys();
+        let request;
+        keys.onsuccess = () => { request = operation(store,keys.result); };
+        tx.oncomplete = () => resolve(request?.result);
+        tx.onabort = () => reject(tx.error);
+        db.close();
+      };
+    });
+  }
+
+  // Save the physical partitions, including legacy fields and the cloze queue.
+  // Do not capture sign-in markers, ownership or cloud baselines.
+  function recordBytes() {
+    const keys = [...studyKeys(),EXAM_KEY,...mockStorageKeys];
+    if (globalThis.LearningBank) keys.push(LearningBank.KEY);
+    return Object.fromEntries(keys.map(key => [key,storage.getItem(key)]));
+  }
+
+  function confirmRecordChange(message) {
+    const signedIn = accountStatus.email || storage.getItem(cloudMarker) === '1';
+    return confirm(message + (signedIn ? '\n로그인된 모든 기기에서도 지워져요.' : ''));
+  }
+
+  let changingRecords = false;
+  async function protectedChange(message, change) {
+    if (changingRecords || !confirmRecordChange(message)) return;
+    changingRecords = true;
+    try {
+      const owner = storage.getItem(cloudOwnerKey), bytes = recordBytes();
+      const route = location.hash;
+      const id = await snapshotRequest((store,keys) => {
+        for (const key of keys.slice(0,-2)) store.delete(key);
+        return store.add({owner,bytes});
+      });
+      // No asynchronous work between the final check and the local write.
+      const stale = route !== location.hash || storage.getItem(cloudOwnerKey) !== owner
+        || Object.entries(bytes).some(([key,value]) => storage.getItem(key) !== value);
+      if (stale || change() === false) {
+        if (stale) toast('화면이나 기록이 바뀌어 작업을 중단했어요. 다시 시도해 주세요.');
+        await snapshotRequest(store => store.delete(id));
+      }
+    } catch (_) { toast('직전 상태를 보관하지 못해 작업을 중단했어요. 저장 공간을 확인해 주세요.'); }
+    finally { changingRecords = false; }
+  }
+
+  function writeRecordBytes(bytes, keys) {
+    // Free space before expanding any partition. Never write arbitrary IDB keys.
+    const delta = key => (bytes[key]?.length || 0) - (storage.getItem(key)?.length || 0);
+    const changed = keys.filter(key => storage.getItem(key) !== bytes[key]);
+    for (const key of changed.sort((a,b) => delta(a)-delta(b))) {
+      if (bytes[key] === null) storage.removeItem(key);
+      else storage.setItem(key,bytes[key]);
+    }
+  }
+
+  async function undoRecords() {
+    if (changingRecords) return;
+    changingRecords = true;
+    try {
+      let id;
+      const copy = await snapshotRequest((store,keys) => {
+        id = keys.at(-1);
+        if (id !== undefined) return store.get(id);
+      });
+      if (!copy || copy.owner !== storage.getItem(cloudOwnerKey)) {
+        toast('이 계정에서 되돌릴 기록이 없어요.');
+        return;
+      }
+      const current = recordBytes(), keys = Object.keys(current);
+      if (!keys.every(key => typeof copy.bytes[key] === 'string' || copy.bytes[key] === null)) throw new Error('Incomplete snapshot');
+      if (!confirmRecordChange('직전 상태로 되돌릴까요? 그 이후 새로 저장한 기록은 지워져요.')) return;
+      try { writeRecordBytes(copy.bytes,keys); }
+      catch (error) { writeRecordBytes(current,keys); throw error; }
+      state = loadSavedState({restoreSelection:true});
+      examState = loadExamState();
+      mockState = loadMockState();
+      stopExamAudio(); examSession = null;
+      stopMock(); mockRun = null;
+      session = null;
+      globalThis.CloudSync?.changed();
+      render();
+      try { await snapshotRequest(store => store.delete(id)); }
+      catch (_) { toast('기록은 복구했지만 사용한 복구본을 지우지 못했어요.'); return; }
+      toast('직전 상태로 되돌렸어요.');
+    } catch (_) { toast('직전 상태로 되돌리지 못했어요. 저장 공간을 확인해 주세요.'); }
+    finally { changingRecords = false; }
+  }
 
   async function restoreBackup(file) {
     try {
@@ -241,18 +403,28 @@
       if (!Core.validMockState(restoredMock)) throw new BackupError('모의고사 기록의 형식이 올바르지 않아요.');
       const hasExtra = Object.prototype.hasOwnProperty.call(json,'extraPractice');
       if (hasExtra && !LearningBank.validBackup(json.extraPractice)) throw new BackupError('문법·회화 기록의 형식이 올바르지 않아요.');
-      if (!confirm('백업으로 복원할까요? 백업에 포함된 학습 기록과 가져온 단어장이 교체됩니다.')) return;
       // Feed the validated payload through Core's storage boundary as well.
       const restored = Core.loadState({getItem:key => key === LEGACY_LEARNING_KEY ? JSON.stringify(value) : null, setItem:() => {}});
       // Backups from before review scheduling carry only "known" words.
       Core.seedReviews(restored, Core.localDay());
       if(value.clozeUnknown===undefined)restored.clozeUnknown={...state.clozeUnknown};
+      await protectedChange('백업으로 복원할까요? 백업에 포함된 학습 기록과 가져온 단어장이 교체됩니다.', () =>
+        applyBackup(restored,value.settings,restoredExam,restoredMock,json));
+    } catch (error) {
+      const reason = error instanceof SyntaxError ? 'JSON 형식이 아니에요. 백업 JSON 파일을 선택해 주세요.'
+        : error instanceof BackupError ? error.message : '파일을 읽거나 복원하지 못했어요. 백업 파일을 다시 확인해 주세요.';
+      toast(`백업을 복원하지 못했어요. ${reason}`);
+    }
+  }
+
+  function applyBackup(restored,settings,restoredExam,restoredMock,json) {
       const previous = state, previousExam = examState, previousMock = mockState;
+      const hasExtra = Object.hasOwn(json,'extraPractice');
       const before = [...studyKeys(), EXAM_KEY, ...mockStorageKeys, ...(hasExtra?[LearningBank.KEY]:[])].map(key => [key, storage.getItem(key)]);
       state = restored;
-      state.settings = value.settings || {autoSpeak:false};
+      state.settings = settings || {autoSpeak:false};
       try {
-        storage.setItem(EXAM_KEY, JSON.stringify(restoredExam));
+        if (json.exam !== undefined) storage.setItem(EXAM_KEY, JSON.stringify(restoredExam));
         if (json.mock !== undefined) replaceMockState(restoredMock);
         if (hasExtra) LearningBank.replaceBackup(json.extraPractice);
         if (!persist({replaceState:true})) throw new Error('Restore unavailable');
@@ -262,25 +434,17 @@
         mockState = previousMock;
         for (const [key, raw] of before) try { if (raw === null) storage.removeItem(key); else storage.setItem(key, raw); } catch (_) { /* Keep the save error visible. */ }
         toast('백업을 저장하지 못했어요. 저장 공간과 브라우저 설정을 확인해 주세요.');
-        return;
+        return false;
       }
       examState = restoredExam;
       mockState = restoredMock;
       stopExamAudio(); examSession = null;
       stopMock(); mockRun = null;
       session = null; render(); toast('백업을 복원했어요.');
-    } catch (error) {
-      const reason = error instanceof SyntaxError ? 'JSON 형식이 아니에요. 백업 JSON 파일을 선택해 주세요.'
-        : error instanceof BackupError ? error.message : '파일을 읽거나 복원하지 못했어요. 백업 파일을 다시 확인해 주세요.';
-      toast(`백업을 복원하지 못했어요. ${reason}`);
-    }
   }
 
 
 
   document.addEventListener('click',event => {
-    if(!event.target.closest?.('[data-action="reset-extra-practice"]'))return;
-    if(!confirm('문법·회화 기록과 진행 중인 세트만 지울까요? 토익과 단어장 기록은 유지돼요.'))return;
-    try { LearningBank.reset(); } catch (_) { toast('문법·회화 기록을 지우지 못했어요.'); return; }
-    toast('문법·회화 기록을 초기화했어요.');
+    if (event.target.closest?.('[data-action="undo-records"]')) void undoRecords();
   });

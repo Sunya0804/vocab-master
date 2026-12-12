@@ -138,15 +138,33 @@ async function exchange(uid, action) {
       tx.delete(root);
     });
     await logout();
-    await baseline(uid,null);
     return '서버에 저장된 기록을 지우고 로그아웃했어요. 이 기기의 기록은 유지돼요.';
   }
 
-  const saved = await baseline(uid);
+  // A new login cannot interpret offline gaps as deliberate deletions.
+  const owner = storage.getItem(cloudOwnerKey);
+  const switching = !!owner && owner !== uid;
+  const saved = action === 'login' || switching ? null : await baseline(uid);
   last = saved?.at;
   const local = readLocal();
-  const result = await fs.runTransaction(db,async tx => {
+  // This guard also covers retries, page reloads and automatic sync. Keep the
+  // prompt and download outside the retryable Firestore transaction.
+  let replace = false;
+  if (switching && records.hasRecords(local)) {
+    const choice = await chooseAccountRecords(user.email,local);
     checkUser(uid);
+    if (choice !== 'merge' && choice !== 'replace') {
+      await logout();
+      return '로그인을 취소했어요. 이 기기의 기록은 유지돼요.';
+    }
+    replace = choice === 'replace';
+  }
+  function checkOwner() {
+    checkUser(uid);
+    if (storage.getItem(cloudOwnerKey) !== owner) throw new Error('Account changed');
+  }
+  const result = await fs.runTransaction(db,async tx => {
+    checkOwner();
     const head = await tx.get(root), info = head.data();
     if (head.exists() && (info.version !== 1 || typeof info.epoch !== 'string')) throw new Error('Unknown format');
     // A server deletion from another device must not silently republish this copy.
@@ -161,11 +179,12 @@ async function exchange(uid, action) {
       if (info.hash !== await checksum(old)) throw new Error('Incomplete cloud snapshot');
       remote = records.join(info.counts,old);
     }
-    const data = records.merge(reset ? null : saved?.data,local,remote);
+    if (replace) return {epoch:info?.epoch,data:remote ?? records.emptyRecords()};
+    const data = records.merge(saved?.data,local,remote);
     if (!records.valid(data)) throw new Error('Invalid merge');
     const {counts,parts:next} = records.split(data);
     const hash = await checksum(next), epoch = info?.epoch ?? crypto.randomUUID();
-    checkUser(uid);
+    checkOwner();
     if (hash !== info?.hash) {
       for (const [id,text] of Object.entries(next)) if (old[id] !== text) tx.set(ref(id),{text});
       for (const id of Object.keys(old)) if (!(id in next)) tx.delete(ref(id));
@@ -173,7 +192,7 @@ async function exchange(uid, action) {
     }
     return {epoch,data};
   });
-  checkUser(uid);
+  checkOwner();
   if (!result) {
     await logout();
     return '다른 기기에서 서버 기록을 지워 동기화를 멈췄어요. 이 기기의 기록은 유지돼요.';
@@ -182,7 +201,18 @@ async function exchange(uid, action) {
   // becomes the baseline, so these additional changes are sent next time.
   const latest = readLocal();
   const edited = !same(local,latest);
-  applyLocal(latest,edited ? records.merge(local,latest,result.data) : result.data);
+  if (switching && edited) {
+    await logout();
+    return '기기 기록이 바뀌어 계정 전환을 멈췄어요. 다시 로그인해 주세요.';
+  }
+  if (owner !== uid) storage.setItem(cloudOwnerKey,uid);
+  try {
+    applyLocal(latest,edited ? records.merge(local,latest,result.data) : result.data);
+  } catch (error) {
+    if (owner) storage.setItem(cloudOwnerKey,owner);
+    else storage.removeItem(cloudOwnerKey);
+    throw error;
+  }
   if (edited) pending = true;
   const at = Date.now();
   await baseline(uid,{...result,at});
@@ -197,9 +227,11 @@ function clearSession() {
   pending = false;
 }
 async function logout() {
+  const uid = user?.uid;
   clearSession();
   storage.removeItem(cloudMarker);
-  await authApi.signOut(auth);
+  try { if (uid) await baseline(uid,null); }
+  finally { await authApi.signOut(auth); }
 }
 function display(busy,message) {
   showAccount({busy,message,last,email:user && (user.email || 'Google 계정')});
@@ -228,6 +260,8 @@ async function run(action) {
     }
     if (action === 'login') {
       const result = await authApi.signInWithPopup(auth,new authApi.GoogleAuthProvider());
+      // A failed first exchange must also retry without a stale baseline.
+      await baseline(result.user.uid,null);
       storage.setItem(cloudMarker,'1');
       user = result.user;
     } else if (action === 'resume') {
@@ -248,6 +282,7 @@ async function run(action) {
   }
 }
 function changed() {
+  requestPersistentStorage();
   if (!user) return;
   clearTimeout(timer);
   timer = setTimeout(() => run('sync'),3000);

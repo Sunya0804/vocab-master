@@ -12,6 +12,23 @@
   const str = x => typeof x === 'string' && !!x.trim();
   const count = x => Number.isSafeInteger(x) && x >= 0;
 
+  function emptyRecords() {
+    const practice = () => ({answers:{},session:null});
+    return {
+      state:{...core.defaultState(),settings:{autoSpeak:false}},
+      exam:{answers:{}}, mock:{attempts:[],progress:{}},
+      extraPractice:{version:1,banks:{grammar:practice(),conversation:practice()}}
+    };
+  }
+
+  function hasRecords({state,exam,mock,extraPractice}) {
+    const any = value => Object.keys(value || {}).length > 0;
+    return fields.some(key => any(state[key])) || any(state.germanLegacy) || state.custom.length > 0
+      || state.settings.autoSpeak || state.daily.goal !== core.defaultState().daily.goal
+      || any(exam.answers) || mock.attempts.length > 0 || any(mock.progress)
+      || Object.values(extraPractice.banks).some(bank => any(bank.answers) || bank.session);
+  }
+
   // A malformed or incomplete snapshot must never look like a mass deletion.
   function valid(data) {
     const s = data?.state;
@@ -158,5 +175,5 @@
     if (!valid(data)) throw new Error('Invalid cloud records');
     return data;
   }
-  return {merge,valid,split,partIds,join,limit};
+  return {merge,valid,split,partIds,join,limit,emptyRecords,hasRecords};
 });

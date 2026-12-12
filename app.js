@@ -352,27 +352,31 @@
     }
     else if (action === 'starred-cards') startSession('cards', starredItems(), {returnHash:'#/starred', label:'내 단어장'});
     else if (action === 'starred-quiz') startSession('quiz', starredItems(), {returnHash:'#/starred', mode:button.dataset.mode, label:'내 단어장'});
-    else if (action === 'delete-wrong') { delete state.wrong[button.dataset.id]; persist(); render(); toast('오답노트에서 지웠어요.'); }
-    else if (action === 'clear-wrong' && confirm('오답노트를 모두 비울까요?')) { state.wrong = {}; persist(); render(); toast('오답노트를 비웠어요.'); }
-    else if (action === 'delete-confused') {
-      delete state.confused[button.dataset.id];
-      if (persist()) { render(); toast('헷갈리는 단어에서 지웠어요.'); }
-    }
-    else if (action === 'clear-confused' && confirm('헷갈리는 단어를 모두 비울까요?')) {
-      state.confused = {};
-      if (persist()) { render(); toast('헷갈리는 단어를 비웠어요.'); }
-    }
+    else if (action === 'delete-wrong') removeStudyEntries('wrong','오답노트에서 지웠어요.',button.dataset.id);
+    else if (action === 'delete-confused') removeStudyEntries('confused','헷갈리는 단어에서 지웠어요.',button.dataset.id);
+    else if (action === 'clear-wrong') return protectedChange('오답노트를 모두 비울까요?', () =>
+      removeStudyEntries('wrong','오답노트를 비웠어요.'));
+    else if (action === 'clear-confused') return protectedChange('헷갈리는 단어를 모두 비울까요?', () =>
+      removeStudyEntries('confused','헷갈리는 단어를 비웠어요.'));
     else if (action === 'delete-package') deletePackage(pkgId);
-    else if (action === 'reset' && confirm('아는 단어, 오답노트, 헷갈리는 단어, Day별 기록, 복습 일정과 연속 학습 기록을 모두 초기화할까요? 가져온 단어장, 내 단어장과 하루 목표는 유지됩니다.')) {
+    else if (action === 'reset') return protectedChange('아는 단어, 오답노트, 헷갈리는 단어, Day별 기록, 복습 일정과 연속 학습 기록을 모두 초기화할까요? 가져온 단어장, 내 단어장과 하루 목표는 유지됩니다.', () => {
+      const previous = state;
       state = {...Core.defaultState(), custom:state.custom, stars:state.stars, daily:state.daily, settings:state.settings || {autoSpeak:false}};
+      if (!persist({replaceState:true})) { state = previous; return false; }
       session = null;
-      persist({replaceState:true}); render(); toast('학습 기록을 초기화했어요.');
-    } else if (action === 'reset-exam' && confirm('문제 풀이 횟수, 첫 시도 정답률과 틀린 문제 기록을 모두 초기화할까요? 단어 학습 기록은 유지됩니다.')) {
+      render(); toast('학습 기록을 초기화했어요.');
+    });
+    else if (action === 'reset-exam') return protectedChange('문제 풀이 횟수, 첫 시도 정답률과 틀린 문제 기록을 모두 초기화할까요? 단어 학습 기록은 유지됩니다.', () => {
       try { storage.removeItem(EXAM_KEY); globalThis.CloudSync?.changed(); }
-      catch (_) { toast('문제 기록을 지우지 못했어요. 저장 공간과 브라우저 설정을 확인해 주세요.'); return; }
+      catch (_) { toast('문제 기록을 지우지 못했어요. 저장 공간과 브라우저 설정을 확인해 주세요.'); return false; }
       stopExamAudio(); examSession = null; examState = {answers:{}};
       render(); toast('문제 기록을 초기화했어요.');
-    } else if (action === 'export') exportBackup();
+    });
+    else if (action === 'reset-extra-practice') return protectedChange('문법·회화 기록과 진행 중인 세트만 지울까요? 토익과 단어장 기록은 유지돼요.', () => {
+      try { LearningBank.reset(); } catch (_) { toast('문법·회화 기록을 지우지 못했어요.'); return false; }
+      toast('문법·회화 기록을 초기화했어요.');
+    });
+    else if (action === 'export') exportBackup();
   });
 
   main.addEventListener('change', async event => {
