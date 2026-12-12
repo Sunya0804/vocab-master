@@ -290,14 +290,41 @@
       startMockClock(n);
     }
     const revised = differentMockRevision(p, bank);
+    const units = p.section === 'rc-intro' ? [] : unitsOf(bank, p.section);
+    const unit = units[p.unit];
+    const desktop = unit && !mockRun.sheet ? mockDesktopProgress(bank, unit, p) : null;
     const top = `${back('#/exam', '문제 홈')}${mockRevisionNotice(p, bank, true)}${revised ? `<p><button class="secondary" data-action="mock-start" data-test="${n}">이 문제판으로 다시 시작</button></p>` : ''}<div class="session-top mock-top"><span class="pill">${n}회 · ${p.section === 'lc' ? 'LC' : 'RC'}</span>
-      ${p.section === 'rc' ? `<p id="mock-timer" class="mock-timer" role="timer" aria-label="남은 시간">남은 시간 ${clock(p.rcEndsAt - Date.now())}</p>` : ''}
-      <div class="mock-tools">${p.section === 'rc' && !mockRun.sheet ? renderMockNav(unitsOf(bank, 'rc'), p) : ''}<button data-action="mock-sheet" aria-pressed="${mockRun.sheet}">${mockRun.sheet ? '문제 보기' : '답안지'}</button>${p.section === 'rc' ? '<button class="primary" data-action="mock-submit">제출</button>' : ''}</div></div>`;
+      ${desktop?.parts || ''}
+      ${p.section === 'rc' ? `<p class="mock-timer" role="timer" aria-label="남은 시간"><span>남은 시간 </span><svg class="mock-watch" width="0" height="0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg><span id="mock-timer">${clock(p.rcEndsAt - Date.now())}</span></p>` : ''}
+      <div class="mock-tools">${p.section === 'rc' && !mockRun.sheet ? renderMockNav(units, p) : ''}<button data-action="mock-sheet" aria-pressed="${mockRun.sheet}">${mockRun.sheet ? '문제 보기' : '답안지'}</button>${p.section === 'rc' ? '<button class="primary" data-action="mock-submit">제출<span hidden>하기</span></button>' : ''}</div></div>`;
     if (mockRun.sheet) return top + renderMockSheet(n, p);
     if (p.section === 'rc-intro') return `${top}<section class="mock-intro"><h1>LC가 끝났어요</h1><p>LC ${Object.keys(p.answers).filter(no => no <= 100).length}/100문항에 답했어요. 이제부터 LC 답은 바꿀 수 없어요.</p><p>RC는 75분이에요. 시간이 0이 되면 자동으로 제출돼요.</p><button class="primary full" data-action="mock-rc">RC 시작 (75분)</button></section>`;
-    const units = unitsOf(bank, p.section), unit = units[p.unit];
     return `${top}${meter(p.unit, units.length, `${p.section.toUpperCase()} 진행`)}${p.section === 'lc' ? renderMockLcControls() : ''}
-      <section class="exam-question mock-unit" data-unit="${unit.first}">${renderMockUnit(n, unit, p)}</section>${p.section === 'lc' ? renderMockNav(units, p) : ''}`;
+      <section class="exam-question mock-unit" data-unit="${unit.first}">${renderMockUnit(n, unit, p)}${desktop?.sheet || ''}</section>${p.section === 'lc' ? renderMockNav(units, p) : ''}`;
+  }
+
+  // Keep the compact sheet in sync with the full sheet, including after a resize.
+  function mockDesktopProgress(bank, unit, p) {
+    const section = bank.items.filter(item => item?.unit.section === p.section);
+    const answered = item => p.answers[item.no] !== undefined;
+    const parts = [...new Set(section.map(item => item.part))].map(part => {
+      const items = section.filter(item => item.part === part);
+      return `<div style="flex-grow:${items.length}"${part === unit.part ? ' aria-current="step"' : ''}>
+        ${meter(items.filter(answered).length, items.length, `Part ${part} 답한 문항`)}P${part}</div>`;
+    }).join('');
+    const items = section.filter(item => item.part === unit.part);
+    const current = items.find(item => item.unit === unit && !answered(item))?.no ?? unit.first;
+    const sheet = p.section === 'rc' ? `<aside hidden class="mock-quick-sheet" aria-label="현재 파트 답안지">
+      <h2>답안지 <small>${section.filter(answered).length} / ${section.length}</small></h2>
+      <p>Part ${unit.part} · ${items[0].no}–${items.at(-1).no}</p>
+      <div class="mock-numbers">${items.map(item => {
+        return `<button data-action="mock-goto" data-no="${item.no}" class="${answered(item) ? 'is-answered' : ''}"${item.no === current ? ' aria-current="true"' : ''}
+          aria-label="${item.no}번 · ${answered(item) ? '답 고름' : '안 푼 문제'}${item.no === current ? ' · 현재 문항' : ''}">${item.no}</button>`;
+      }).join('')}</div>
+      <p class="mock-key"><span class="is-answered">답 고름</span><span>안 푼 문제</span><span>현재 문항</span></p>
+    </aside>` : '';
+    const title = `<div hidden class="mock-heading">모의고사 ${mockRun.test}회 <span>· ${p.section === 'rc' ? 'Reading' : 'Listening'}</span></div>`;
+    return {parts:`${title}<div hidden class="mock-parts">${parts}</div>`, sheet};
   }
 
   function renderMockIntro(n) {
@@ -345,7 +372,8 @@
     if (unit.part <= 4) return `<p class="exam-set-direction" lang="en">Questions ${unit.first}–${unit.last} refer to the following ${EXAM_TALKS[entry.talkType]}${entry.graphic ? ' and graphic' : ''}.</p>
       ${fallback ? renderSetScript(entry, false) : ''}${entry.graphic ? renderExamGraphic(entry.graphic, false) : ''}${questions}`;
     const {passage, direction} = readingPassage(entry, unit.part, false, -1, unit.first);
-    return `<p class="exam-set-direction" lang="en">${escape(direction)}</p><div class="exam-reading"><section class="reading-passage" aria-label="지문" tabindex="0">${passage}</section><section class="reading-questions" aria-label="문항">${questions}</section></div>`;
+    const nav = `<div hidden class="mock-reading-nav">${back('#/exam', '문제 홈')}${renderMockNav(mockBanks[n].rc, p)}<button data-action="mock-sheet">답안지</button></div>`;
+    return `<p class="exam-set-direction" lang="en">${escape(direction)}</p><div class="exam-reading"><section class="reading-passage" aria-label="지문" tabindex="0">${passage}</section><section class="reading-questions" aria-label="문항">${questions}${nav}</section></div>`;
   }
 
   function renderMockSheet(n, p) {
@@ -364,7 +392,10 @@
   function refreshMock() {
     if (!mockRun || mockRun.route !== location.hash) return;
     const focused = document.activeElement?.id, position = window.scrollY;
+    const passageTop = globalThis.matchMedia?.('(min-width: 1024px)').matches
+      && document.querySelector('.mock-unit .reading-passage')?.scrollTop;
     render();
+    if (passageTop) document.querySelector('.mock-unit .reading-passage')?.scrollTo(0, passageTop);
     window.scrollTo(0, position);
     if (focused) document.getElementById(focused)?.focus({preventScroll:true});
   }
@@ -448,7 +479,7 @@
       if (!p || p.section !== 'rc' || location.hash !== `#/exam/mock/${n}`) { clearInterval(mockClock); return; }
       const left = p.rcEndsAt - Date.now();
       const timer = document.getElementById('mock-timer');
-      if (timer) timer.textContent = `남은 시간 ${clock(left)}`;
+      if (timer) timer.textContent = clock(left);
       if (left <= 0) { clearInterval(mockClock); submitMock(n, true); }
     }, 1000);
   }
@@ -600,6 +631,7 @@
     else if (unit.part === 5) body = `<p class="exam-stem" lang="en">${escape(entry.q.replace('-------', `(${entry.choices[entry.answer]})`))}</p><p class="exam-translation" lang="ko">${escape(entry.ko)}</p>`;
     else if (unit.part <= 4) body = `${entry.graphic ? renderExamGraphic(entry.graphic, true) : ''}${renderSetScript(entry, true, review)}`;
     else { const {passage, translation} = readingPassage(entry, unit.part, true, -1, unit.first); body = `<div class="reading-passage">${passage}<details class="reading-ko"><summary>번역 보기</summary>${translation}</details></div>`; }
+    const feedback = wrong.map(item => choices(item) + verdict(item)).join('');
     return `<details class="mock-review-unit"><summary>Part ${unit.part} · ${unit.first === unit.last ? `${unit.first}번` : `${unit.first}–${unit.last}번 중 ${wrong.length}개`}</summary>
-      ${body}${wrong.map(item => choices(item) + verdict(item)).join('')}</details>`;
+      ${unit.part >= 6 ? `<div class="mock-review-reading">${body}<div>${feedback}</div></div>` : body + feedback}</details>`;
   }
