@@ -113,7 +113,7 @@ button.omr-no{color:var(--primary);text-decoration:underline}
 /* Wide screens (ui-20): sidebar menu, grid lists and a readable column per screen; under 1024px the phone layout stays. */
 @media(min-width:1024px){
 .app-shell,.app-shell:has(.exam-reading),html .app-shell:has(.learning-workspace){
-  --sidebar-width:232px;--sidebar-header:118px;--sidebar-bg:var(--raised);
+  --sidebar-width:232px;--sidebar-header:121px;--sidebar-bg:var(--raised);
   max-width:none;margin:0;padding-left:var(--sidebar-width);border:0
 }
 html[data-app-theme=classic] .app-shell{--sidebar-bg:var(--surface)}
@@ -124,30 +124,36 @@ html[data-app-theme=stone] .progress-track{background:var(--progress-track)}
 html[data-app-theme=stone] .progress-track span{background:var(--primary)}
 .brand-bar,.bottom-nav{position:fixed;left:0;width:var(--sidebar-width);border-right:1px solid var(--line);background:var(--sidebar-bg)}
 .brand-bar{top:0;z-index:11;height:var(--sidebar-header);flex-direction:column;align-items:stretch;padding:24px 12px 14px}
-.brand{padding-inline:10px;font-size:17px;line-height:24px}
+.brand{padding-inline:10px;font-size:17px;line-height:22px;font-weight:500}
 .brand-light{color:var(--muted)}
-.brand>.icon,.bottom-nav [data-tab=wrong]>.icon:first-child{display:none}
+.brand>.icon,.bottom-nav .icon:has(+ .icon[data-desktop-nav]){display:none}
 .brand-bar .header-search,.bottom-nav a{
   display:flex;flex-direction:row;justify-content:flex-start;align-items:center;gap:10px;min-height:36px;
-  padding:0 10px;border-radius:8px;font-size:14px;font-weight:400;color:var(--secondary)
+  padding:0 10px;border-radius:8px;font-size:14px;font-weight:400;letter-spacing:-.08em;color:var(--secondary)
 }
-.brand-bar .header-search{background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+.brand-bar .header-search{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);color:var(--muted)}
 .bottom-nav{top:var(--sidebar-header);transform:none;display:flex;flex-direction:column;gap:2px;padding:0 12px 20px;border-top:0;overflow-y:auto}
-.bottom-nav .icon,.header-search .icon{width:16px;height:16px;stroke-width:1.6}
-.bottom-nav a{flex:none;color:color-mix(in srgb,var(--ink) 35%,var(--secondary))}
+.bottom-nav .icon,.header-search .icon{width:16px;height:16px;stroke-width:1.6;stroke-linecap:butt;stroke-linejoin:miter}
+.bottom-nav a{flex:none;color:var(--nav-ink,color-mix(in srgb,var(--ink) 35%,var(--secondary)))}
 .bottom-nav [data-tab=settings]{margin-top:auto}
-.bottom-nav .nav-heading{padding:24px 10px 8px;font-size:12px;color:var(--muted)}
+.bottom-nav .nav-heading{padding:24px 10px 8px;font-size:12px;line-height:18px;letter-spacing:-.08em;color:var(--muted)}
 .bottom-nav [data-tab=wrong] span{display:contents}
-.bottom-nav .nav-badge{margin-left:auto;padding:0;background:none;color:var(--muted);font-weight:400;font-variant-numeric:tabular-nums}
+.bottom-nav .nav-badge{margin-left:auto;padding:3px 0 0;background:none;color:var(--muted);font-family:monospace;font-weight:400;letter-spacing:normal;font-variant-numeric:tabular-nums}
 .bottom-nav a:hover,.brand-bar .header-search:hover{background:color-mix(in srgb,var(--ink) 6%,var(--sidebar-bg));color:var(--ink)}
 .bottom-nav a[aria-current=page],.brand-bar .header-search[aria-current=page]{background:var(--learning-soft);color:var(--learning-on);font-weight:500}
 .bottom-nav a:is(:hover,[aria-current=page]) .nav-badge{color:inherit}
 .bottom-nav a[aria-current=page]::before{content:none}
 .bottom-nav a:focus-visible{outline-offset:-2px}
+/* The active Day card and mock test have their own exit links and use the full viewport. */
+html[data-page=cards] .app-shell:has(.card-run),.app-shell:has(.mock-top){padding-left:0}
+html[data-page=cards] .app-shell:has(.card-run) > :is(.brand-bar,.bottom-nav),
+.app-shell:has(.mock-top) > :is(.brand-bar,.bottom-nav){display:none}
+html[data-page=cards] .card-rating-dock{left:50%}
 /* The reference's 1160px content area sits inside 40px gutters. */
 main{max-width:1240px;margin:0 auto;padding:32px 40px}
 html:is([data-page=quiz],[data-page=cloze],[data-page=listen],[data-page=practice],[data-page=exam-sub],[data-page=settings]) main{max-width:720px}
-html[data-page] main:has(.exam-reading,.mock-tools,.mock-intro,.mock-review-part){max-width:1240px}
+html[data-page] main:has(.exam-reading,.mock-intro,.mock-review-part){max-width:1240px}
+html[data-page] main:has(.mock-top){max-width:none}
 .reading-passage,.reading-questions{max-height:max(320px,calc(100dvh - 300px))}
 .home-controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px;margin-top:8px}
 .home-controls>*{margin:0}

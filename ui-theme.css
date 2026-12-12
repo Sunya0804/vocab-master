@@ -8,9 +8,9 @@ html[data-app-theme="indigo"]{
 html[data-app-theme="stone"]{
   --bg:#f5f5f4;--surface:#fff;--raised:#fafaf9;--ink:#18181b;--secondary:#52525b;--muted:#71717a;
   --line:rgb(24 24 27 / 8%);--primary:#3b43b0;--primary-ink:#fff;--learning-soft:#eef0fb;--learning-on:#2a3190;
-  --progress-middle:#8a90d6;--progress-light:#c7cae9;--progress-track:#ececea;
+  --nav-ink:#3f3f46;--progress-middle:#8a90d6;--progress-light:#c7cae9;--progress-track:#ececea;
   --muted-on-bg:color-mix(in srgb,var(--muted) 96%,var(--ink));
-  --success:#176140;--success-bg:#e7f5ec;--danger:#9a373d;--danger-bg:#fff0f0;--highlight:#dce2ff;
+  --success:#176140;--success-bg:#e7f5ec;--danger:#9a373d;--danger-bg:#fff0f0;--highlight:var(--learning-soft);
   --shadow:0 1px 2px rgb(24 24 27 / 5%);--shadow-segment:0 1px 2px rgb(24 24 27 / 8%);
   --shadow-float:0 8px 24px rgb(24 24 27 / 12%);color-scheme:light
 }
