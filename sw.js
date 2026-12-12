@@ -1,13 +1,14 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v67-mock-expansion';
+const CACHE_VERSION = 'vocab-master-shell-v69-extra-practice-catalog-r3';
 const PACKAGE_CACHE = 'vocab-master-packages';
 const QUESTION_CACHE = 'vocab-master-questions';
 // The expanded banks keep their own cache so a first online visit to the
 // updated shell cannot pick up an older practice bank from the mock cache.
 const PRACTICE_CACHE = 'vocab-master-practice-v66';
+const LEARNING_CACHE = 'vocab-master-extra-practice-content-v1';
 const QUESTION_FILES = [1, 2, 3, 4, 5, 6, 7].map(part => `questions/toeic-part${part}.json`);
 const SCOPE = self.registration.scope;
-const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './app.js', './js/search.js', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './app.js', './js/search.js', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/learning-bank.js', './js/learning-ui.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 const reloadRequest = url => new Request(new URL(url, SCOPE).href, {cache:'reload'});
 
@@ -31,22 +32,37 @@ async function precachePackages() {
   } catch (_) { /* Online requests can fill the package cache after installation. */ }
 }
 
-async function precacheQuestions() {
+async function precacheToeicPractice() {
+  // Preserve the legacy cold-offline practice banks. Upgrades with the same
+  // practice revision already cached need not fetch those multi-megabyte files.
   try {
     const cache = await caches.open(PRACTICE_CACHE);
     await Promise.allSettled(QUESTION_FILES.map(async file => {
-      const request = reloadRequest(`./${file}`);
+      const request = reloadRequest('./'+file);
+      if (await cache.match(request)) return;
       const response = await fetch(request);
       if (response.ok) await cache.put(request, response);
     }));
-  } catch (_) { /* Online requests can fill the question cache later. */ }
+  } catch (_) { /* An online practice visit can fill a missing file later. */ }
+}
+
+async function precacheLearningIndex() {
+  // A cold page can request the catalog before its first SW controller is
+  // active. Cache this small index only, so already opened topics recover
+  // offline without prefetching the new grammar and conversation topics.
+  try {
+    const url = new URL('./questions/learning/index.json', SCOPE);
+    const response = await fetch(reloadRequest(url.href));
+    if (response.ok) await (await caches.open(LEARNING_CACHE)).put(url.href,response);
+  } catch (_) { /* The next online route can fill this cache. */ }
 }
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_VERSION);
     await cache.addAll(APP_SHELL.map(reloadRequest));
-    await Promise.all([precachePackages(), precacheQuestions()]);
+    // Keep legacy TOEIC prewarming; only the new topic banks are loaded on demand.
+    await Promise.all([precachePackages(),precacheToeicPractice(),precacheLearningIndex()]);
     await self.skipWaiting();
   })());
 });
@@ -54,7 +70,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const names = await caches.keys();
-    await Promise.all(names.filter(name => name.startsWith('vocab-master-') && ![CACHE_VERSION, PACKAGE_CACHE, QUESTION_CACHE, PRACTICE_CACHE].includes(name)).map(name => caches.delete(name)));
+    await Promise.all(names.filter(name => name.startsWith('vocab-master-') && ![CACHE_VERSION, PACKAGE_CACHE, QUESTION_CACHE, PRACTICE_CACHE, LEARNING_CACHE].includes(name)).map(name => caches.delete(name)));
     await self.clients.claim();
   })());
 });
@@ -69,6 +85,33 @@ self.addEventListener('fetch', event => {
   const isMock = /^questions\/mock\/mock-[1-9]\d*\.json$/.test(relative);
   const isPractice = QUESTION_FILES.includes(relative);
   const isQuestion = isMock || isPractice || /^images\/(?:part1|part1-drawn|mock)\/[\w.-]+\.webp$/.test(relative);
+  const isLearningIndex = relative === 'questions/learning/index.json';
+  const isLearningTopic = /^questions\/learning\/(?:grammar|conversation)\/[a-z-]+\.[a-f0-9]{20}\.json$/.test(relative);
+  if (isLearningIndex || isLearningTopic) {
+    event.respondWith((async () => {
+      const cache = await caches.open(LEARNING_CACHE);
+      const key = new Request(url.origin + url.pathname);
+      const hit = await cache.match(key);
+      if (isLearningTopic && request.cache !== 'reload' && hit) return hit;
+      try {
+        const response = await fetch(new Request(request, {cache:'no-cache'}));
+        if (response.ok) {
+          await cache.put(key, response.clone()).catch(() => {});
+          // Keep at most 60 topic revisions plus the index. Old revisions remain
+          // independently cacheable for clients still holding the old catalog.
+          const keys = await cache.keys();
+          const topics = keys.filter(req => !req.url.endsWith('/index.json'));
+          await Promise.all(topics.slice(0,Math.max(0,topics.length-60)).map(req=>cache.delete(req)));
+          return response;
+        }
+        return hit || response;
+      } catch (error) {
+        if(hit) return hit;
+        throw error;
+      }
+    })());
+    return;
+  }
   const isShell = APP_SHELL.some(asset => asset.slice(2) === relative);
   if (!isPackage && !isQuestion && !isShell && request.mode !== 'navigate') return;
   event.respondWith((async () => {

@@ -1,5 +1,6 @@
 /* Routing, event delegation and init. UI only: learning, quiz construction, import parsing and persistence belong to Core. */
   'use strict';
+  const learningRouteBank = hash => window.LearningUI?.bankFromHash(hash) || null;
   function updateNavigation(tab) {
     document.querySelectorAll('[data-tab]').forEach(link => {
       if (link.dataset.tab === tab) link.setAttribute('aria-current', 'page');
@@ -16,6 +17,7 @@
     try {
       const parts = (location.hash || '#/home').slice(2).split('/').map(decodeURIComponent);
       const page = parts[0], targetedDay = page === 'day' && parts[3] === 'w';
+      const learningBank = learningRouteBank(location.hash);
       let searchIndex = -1;
       // Wide-screen CSS (style.css, min-width:1024px) sizes the main column per screen.
       document.documentElement.dataset.page = !page ? 'home' : page === 'exam' && parts[1] ? 'exam-sub' : page;
@@ -59,7 +61,9 @@
           html = empty('오늘 복습할 단어가 없어요', '학습한 단어는 1·3·7·14·30일 뒤에 다시 보여 드려요.');
         } else html = renderSession();
       }
-      else if (page === 'exam') html = parts[1] === 'mock' ? renderMock(Number(parts[2]), parts[3]) : parts[1] ? renderExamPage(Number(parts[1]), parts[2] || 'set') : renderExamHome();
+      else if (page === 'exam') html = learningBank ? window.LearningUI.render(learningBank)
+        : parts[1] === 'mock' ? renderMock(Number(parts[2]), parts[3]) : parts[1] ? renderExamPage(Number(parts[1]), parts[2] || 'set')
+        : (window.LearningUI?.nav('toeic') || '') + renderExamHome();
       else if (['day','cards','quiz','cloze','listen','dictation'].includes(page)) {
         const pkg = findPackage(parts[1]);
         // Unit key: a Day number or "t<n>" for a topic (Core.studyUnit).
@@ -96,7 +100,7 @@
       } else if (page === 'practice' && session?.route === location.hash) html = renderSession();
       else html = empty('학습을 새로 시작해 주세요', '이전 복습 화면은 새로고침하면 종료돼요. 저장된 기록은 오답노트에서 확인하세요.', '#/wrong', '오답노트 보기');
       main.innerHTML = html;
-      if (page === 'exam') bindPracticePhoto();
+      if (page === 'exam' && !learningBank) bindPracticePhoto();
       if (page === 'listen') {
         // Share the persistent announcement node outside main with the quiz screen.
         const announcement = listening ? `${listening.index + 1}/${listening.words.length} ${listening.words[listening.index][0]}` : '';
@@ -109,7 +113,7 @@
       main.setAttribute('aria-busy', 'false');
       if (searchIndex >= 0) focusSearchDay(searchIndex, location.hash);
       updateNavigation(page === 'exam' ? 'exam' : page === 'settings' ? 'settings' : page === 'wrong' || (page === 'practice' && session?.returnHash === '#/wrong') ? 'wrong' : 'home');
-      document.title = `${page === 'context' ? '문맥 뜻 연습' : page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? '문제' : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'confused' ? '헷갈리는 단어' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '내 단어장' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
+      document.title = `${page === 'context' ? '문맥 뜻 연습' : page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? (learningBank === 'grammar' ? '영어 문법' : learningBank === 'conversation' ? '실전 영어 회화' : '문제') : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'confused' ? '헷갈리는 단어' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '내 단어장' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
     } catch (_) {
       main.innerHTML = empty('화면을 불러오지 못했어요', '단어장으로 돌아가 다시 시도해 주세요.');
       main.setAttribute('aria-busy', 'false');
@@ -440,10 +444,13 @@
     // Honor each departure, then render only the most recent destination.
     if (session && session.route !== destination) session = null;
     if (event.oldURL && new URL(event.oldURL).hash === '#/search' && document.documentElement.dataset.page === 'search') rememberSearch();
+    const previousBank = event.oldURL && learningRouteBank(new URL(event.oldURL).hash);
+    const nextBank = learningRouteBank(destination);
+    if (previousBank && previousBank !== nextBank) window.LearningUI?.leave(previousBank);
     if (destination !== location.hash) return;
     if (session?.answered) session = null;
     quizAnnouncement.textContent = '';
-    if (destination.startsWith('#/exam')) ensureExamBanks();
+    if (destination.startsWith('#/exam') && !nextBank) ensureExamBanks();
     const targetedDay = /^#\/day\/[^/]+\/[^/]+\/w(?:\/|$)/.test(destination);
     if (targetedDay) searchDayFocused = '';
     if (targetedDay) window.scrollTo(0, 0);
@@ -576,11 +583,12 @@
     } catch (_) { toast('기본 단어장을 불러오지 못했어요. 연결 후 새로고침해 주세요.'); }
     ready = true;
     if (!location.hash || location.hash === '#main') history.replaceState(null, '', '#/home');
-    if (location.hash.startsWith('#/exam')) ensureExamBanks();
+    if (location.hash.startsWith('#/exam') && !learningRouteBank(location.hash)) ensureExamBanks();
     render();
     autoSpeak();
     if ('serviceWorker' in navigator && ['http:', 'https:'].includes(location.protocol)) {
       navigator.serviceWorker.register('./sw.js').catch(() => toast('오프라인 준비에 실패했어요. 온라인 학습은 계속할 수 있어요.'));
     }
   }
+  window.LearningUI?.mount(main, render);
   init();

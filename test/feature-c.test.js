@@ -115,9 +115,10 @@ function screenHarness() {
   const context = {window:{Core, addEventListener(type, fn){(windowHandlers[type] ||= []).push(fn);},
       speechSynthesis:{cancel(){cancellations++;}, getVoices:() => [{lang:'de-DE'}], speak(u){spoken.push(u);}}, SpeechSynthesisUtterance:Utterance},
     SpeechSynthesisUtterance:Utterance,
-    document:{querySelector:() => element, querySelectorAll:() => [], documentElement:{dataset:{}},
+    document:{baseURI:'https://example.test/vocab-master/',querySelector:() => element, querySelectorAll:() => [], documentElement:{dataset:{}},
       addEventListener(type, fn){(documentHandlers[type] ||= []).push(fn);}}, location:{hash:'#/home'},
     navigator:{onLine:true}, history:{}, setTimeout(){}, clearTimeout(){}, confirm:() => true, URL};
+  context.window.location = context.location;
   vm.createContext(context);
   const scripts = fs.readFileSync(require.resolve('../index.html'), 'utf8').matchAll(/<script src="\.\/([^\"]+)"/g);
   for (const [, file] of scripts) {

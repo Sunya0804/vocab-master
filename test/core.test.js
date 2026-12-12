@@ -846,14 +846,14 @@ test('mock state keeps attempts and per-test progress, rejects malformed records
   const ok = {attempts:[{test:1, at:1, answers:{'1':0, '200':3}, lc:50, rc:61}], progress:{'2':{answers:{'7':2}, section:'rc', unit:3, rcEndsAt:99}}};
   assert.ok(Core.validMockState(ok));
   assert.ok(Core.validMockState({attempts:[{...ok.attempts[0], test:145}], progress:{'145':ok.progress['2']}}), 'previous 145th test remains valid');
-  assert.ok(Core.validMockState({attempts:[{...ok.attempts[0], test:200}], progress:{'200':ok.progress['2']}}));
+  assert.ok(Core.validMockState({attempts:[{...ok.attempts[0], test:300}], progress:{'300':ok.progress['2']}}));
   assert.ok(Core.validMockState({attempts:[], progress:{}}));
   for (const bad of [
-    {attempts:[{...ok.attempts[0], test:201}], progress:{}},
+    {attempts:[{...ok.attempts[0], test:301}], progress:{}},
     {attempts:[{...ok.attempts[0], answers:{'201':0}}], progress:{}},
     {attempts:[{...ok.attempts[0], answers:{'1':4}}], progress:{}},
     {attempts:[{...ok.attempts[0], lc:101}], progress:{}},
-    {attempts:[], progress:{'201':ok.progress['2']}},
+    {attempts:[], progress:{'301':ok.progress['2']}},
     {attempts:[], progress:{'1':{...ok.progress['2'], section:'done'}}},
     {attempts:[], progress:{'1':{...ok.progress['2'], rcEndsAt:undefined}}},
     {attempts:{}, progress:{}}, null

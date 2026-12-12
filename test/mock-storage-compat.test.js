@@ -31,9 +31,22 @@ test('legacy backup cannot erase new mocks, and a current explicit replacement s
  const oldBackup={attempts:[legacy2],progress:{145:draft}};
  Object.assign(ctx,{current,oldBackup});
  vm.runInContext(src,ctx);
- const merged=JSON.parse(vm.runInContext('normal(mergeMockBackup(oldBackup,false,current))',ctx));
+ const merged=JSON.parse(vm.runInContext('normal(mergeMockBackup(oldBackup,undefined,current))',ctx));
  assert.equal(merged.attempts[0].test,145);
  assert.equal(merged.attempts[1].test,Core.mockTestCount);
  assert.deepEqual(merged.progress,{145:draft,146:draft});
- assert.deepEqual(JSON.parse(vm.runInContext('normal(mergeMockBackup(oldBackup,true,current))',ctx)),oldBackup);
+ assert.deepEqual(JSON.parse(vm.runInContext('normal(mergeMockBackup(oldBackup,3,current))',ctx)),oldBackup);
+});
+test('round 201+ saves are invisible to the round-200 partition and survive an older backup',()=>{
+ const storage=mk(),ctx=coreContext(storage),latest='vocab-master-mock-wave3';
+ const earlier={...legacy1,test:146}, later={...legacy2,test:201};
+ const value={attempts:[earlier,later],progress:{200:draft,300:draft}};
+ const backup={attempts:[{...earlier,test:147}],progress:{200:draft}};
+ Object.assign(ctx,{value,backup});
+ vm.runInContext(src+';replaceMockState(value);mockState=loadMockState();saveMockState(201)',ctx);
+ assert.deepEqual(JSON.parse(storage.getItem(fresh)),{attempts:[earlier],progress:{200:draft}});
+ assert.deepEqual(JSON.parse(storage.getItem(latest)),{attempts:[later],progress:{300:draft}});
+ const merged=JSON.parse(vm.runInContext('normal(mergeMockBackup(backup,2,loadMockState()))',ctx));
+ assert.deepEqual(merged,{attempts:[...backup.attempts,later],progress:{200:draft,300:draft}});
+ assert.deepEqual(JSON.parse(vm.runInContext('normal(mergeMockBackup(backup,3,loadMockState()))',ctx)),backup);
 });

@@ -14,12 +14,16 @@
   let mockState = {attempts:[], progress:{}}, mockRun = null;
   let mockAudioGeneration = 0, mockAudioTimer, mockVoiceCleanup = null, mockClock;
 
-  // Keep rounds understood by v66 in its original key. An old offline tab can
-  // still save its legacy snapshot, but it cannot overwrite a new-round draft.
+  // Older tabs validate whole partitions against the rounds they know. Keep
+  // each published range in a separate key so those tabs can still save.
   const MOCK_LEGACY_LIMIT = 145;
+  const MOCK_WAVE2_LIMIT = 200;
+  const MOCK_STORAGE_SCHEMA = 3;
   const MOCK_NEW_KEY = 'vocab-master-mock-wave2';
-  const mockStorageKeys = [MOCK_KEY, MOCK_NEW_KEY];
-  const mockKeyFor = test => Number(test) <= MOCK_LEGACY_LIMIT ? MOCK_KEY : MOCK_NEW_KEY;
+  const MOCK_WAVE3_KEY = 'vocab-master-mock-wave3';
+  const mockStorageKeys = [MOCK_KEY, MOCK_NEW_KEY, MOCK_WAVE3_KEY];
+  const mockKeyFor = test => Number(test) <= MOCK_LEGACY_LIMIT ? MOCK_KEY
+    : Number(test) <= MOCK_WAVE2_LIMIT ? MOCK_NEW_KEY : MOCK_WAVE3_KEY;
 
   function readMockPartition(key) {
     let raw;
@@ -36,22 +40,24 @@
   }
 
   function loadMockState() {
-    const legacy = readMockPartition(MOCK_KEY), extension = readMockPartition(MOCK_NEW_KEY);
-    return {attempts:[...legacy.attempts, ...extension.attempts].sort((a,b) => a.at-b.at),
-      progress:{...legacy.progress, ...extension.progress}};
+    const partitions = mockStorageKeys.map(readMockPartition);
+    return {attempts:partitions.flatMap(value => value.attempts).sort((a,b) => a.at-b.at),
+      progress:Object.assign({}, ...partitions.map(value => value.progress))};
   }
 
-  function mergeMockBackup(value, includesNewRounds, current) {
+  function mergeMockBackup(value, schema, current) {
     if (value === undefined) return current;
-    if (includesNewRounds || !Core.validMockState(value) ||
-        value.attempts.some(a => a.test > MOCK_LEGACY_LIMIT) ||
-        Object.keys(value.progress).some(test => Number(test) > MOCK_LEGACY_LIMIT)) return value;
-    // A v66 backup predates the new partition; restoring it must not erase
-    // later-round attempts or drafts that could not be present in that file.
-    const currentNew = current.attempts.filter(a => a.test > MOCK_LEGACY_LIMIT);
-    const currentDrafts = Object.entries(current.progress).filter(([test]) => Number(test) > MOCK_LEGACY_LIMIT);
-    return {attempts:[...value.attempts, ...currentNew].sort((a,b) => a.at-b.at),
-      progress:{...value.progress, ...Object.fromEntries(currentDrafts)}};
+    if (!Core.validMockState(value) || schema === MOCK_STORAGE_SCHEMA) return value;
+    // A backup can replace only the published rounds it knew about. Honor
+    // explicit later rounds in an unversioned or preview backup as well.
+    const recorded = new Set([...value.attempts.map(a => a.test), ...Object.keys(value.progress).map(Number)]);
+    const limit = schema === 2 || [...recorded].some(test => test > MOCK_LEGACY_LIMIT)
+      ? MOCK_WAVE2_LIMIT : MOCK_LEGACY_LIMIT;
+    const keep = test => test > limit && !recorded.has(test);
+    const attempts = current.attempts.filter(a => keep(a.test));
+    const drafts = Object.entries(current.progress).filter(([test]) => keep(Number(test)));
+    return {attempts:[...value.attempts, ...attempts].sort((a,b) => a.at-b.at),
+      progress:{...value.progress, ...Object.fromEntries(drafts)}};
   }
 
   function replaceMockState(value) {
