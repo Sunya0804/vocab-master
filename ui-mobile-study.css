@@ -973,10 +973,12 @@ main .review-empty p { margin: 0; font-size: 15px; color: var(--secondary); }
 .review-picker h1 span { font-size: 18px; color: var(--primary); }
 .review-picker fieldset { display: grid; gap: 10px; padding: 0; margin: 0; border: 0; min-width: 0; }
 .review-picker legend { font-size: 14px; color: var(--secondary); padding: 0 0 10px; }
-.review-picker label { display: flex; gap: 14px; align-items: center; padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
-.review-picker input { accent-color: var(--primary); margin: 0; width: 18px; height: 18px; flex: none; }
-.review-picker label:has(:checked) { border-color: var(--primary); background: var(--learning-soft); }
-.review-picker small { display: block; color: var(--secondary); font-size: 13px; margin-top: 2px; }
+.review-picker fieldset button { display: flex; gap: 14px; align-items: center; justify-content: space-between; width: 100%; padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-align: start; font: inherit; cursor: pointer; }
+.review-picker fieldset button:hover, .review-picker fieldset button:focus-visible { border-color: var(--primary); }
+.review-picker fieldset button[data-last] { border-color: var(--primary); background: var(--learning-soft); }
+.review-picker em { font-style: normal; font-size: 12px; color: var(--primary); margin-inline-start: 8px; }
+.review-picker fieldset button > .icon { flex: none; color: var(--secondary); }
+.review-picker small { display: block; color: var(--secondary); font-size: 13px; margin-top: 2px; word-break: keep-all; }
 .review-picker p { color: var(--secondary); font-size: 14px; word-break: keep-all; margin: 16px 0 24px; }
 .review-dates div { display: flex; flex-direction: column-reverse; padding: 12px 4px; }
 .review-dates div + div { border-left: 1px solid var(--line); }

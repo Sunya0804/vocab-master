@@ -434,7 +434,7 @@
   const mockLocked = (no, p) => no <= 100 ? p.section !== 'lc' : p.section !== 'rc';
 
   function mockChoices(item, p, withText) {
-    const picked = pickedMockChoice(item, p.answers), locked = mockLocked(item.no, p);
+    const picked = pickedMockChoice(item, p.answers), locked = mockLocked(item.no, p) || (p === mockRun?.retry && picked !== undefined);
     return `<div class="choices ${withText ? 'exam-set-choices' : `exam-letter-choices${item.part === 1 ? ' is-four' : ''}`}">${item.q.choices.map((text, index) =>
       `<button id="mock-choice-${item.no}-${index}" class="choice exam-choice ${picked === index ? 'is-picked' : ''}" data-action="mock-answer" data-no="${item.no}" data-index="${index}" aria-pressed="${picked === index}" aria-label="${item.no}번 (${letter(index)})${withText ? ` ${escape(text)}` : ''}" ${locked ? 'disabled' : ''}><span class="choice-number">${withText ? `(${letter(index)})` : letter(index)}</span>${withText ? `<span class="choice-text" lang="en">${escape(text)}</span>` : ''}</button>`).join('')}</div>`;
   }
@@ -748,7 +748,8 @@
       <strong>오답 다시 풀기 · ${retry.index + 1}/${total}</strong><span>Part ${item.part}</span></div>
       <div class="mock-retry-bar"><span>${n}회 · 시간 제한 없음</span>${audio}
         <button class="primary" data-mock-next="${item.no}" ${retry.answers[item.no] === undefined ? 'disabled' : ''}>${retry.index + 1 === total ? '결과 보기' : '다음 문항'}</button></div>
-      <section class="exam-question mock-unit">${renderMockUnit(n, item.unit, retry)}</section>`;
+      <section class="exam-question mock-unit">${renderMockUnit(n, item.unit, retry)}</section>
+      ${retry.answers[item.no] === undefined ? '' : `<section class="mock-retry-feedback" aria-live="polite">${mockVerdict(item, retry.answers)}${mockReviewBody(n, item.unit, true)}</section>`}`;
   }
 
   function advanceMockRetry(no) {
@@ -767,8 +768,8 @@
     if (!attempt) return empty('아직 응시 기록이 없어요', '모의고사를 풀고 제출하면 결과가 여기에 나와요.', `#/exam/mock/${n}`, `${n}회 시작`);
     const score = scoreOf(attempt), answers = attempt.answers;
     const {parts, types} = Core.examBreakdown(bank.items, answers);
-    const misses = mockMisses(bank, answers), missedUnits = new Set(misses.map(item => item.unit));
-    const wrongUnits = bank.units.filter(unit => unit.part <= 4 || missedUnits.has(unit));
+    const misses = mockMisses(bank, answers);
+    
     return `${back('#/exam', '문제 홈')}${intro('', `실전 모의고사 ${n}회 결과`, `${day(attempt.at)} 응시`)}
       <section class="result-hero mock-score"><p class="mock-score-label">예상 점수</p><div class="result-score">${score.lc + score.rc}<small>점</small></div>
         <p>LC ${attempt.lc}/100 → ${score.lc}점 · RC ${attempt.rc}/100 → ${score.rc}점</p>
@@ -776,12 +777,12 @@
       ${mockRevisionNotice(attempt, bank)}
       <section class="exam-card"><h2>파트별 정답률</h2><dl class="exam-type-results mock-part-rates">${parts.map(r => `<div style="--accuracy:${r.accuracy}%"><dt>Part ${r.part} ${escape(EXAM_PARTS[r.part].name)}</dt><dd>${r.right} / ${r.total} · ${r.accuracy}%</dd></div>`).join('')}</dl></section>
       <section class="exam-card"><h2>유형별 정답률</h2><p class="exam-note">정답률이 낮은 유형부터 보여 드려요. 안 푼 문항도 포함돼요.</p>${renderWeakTypes(types)}</section>
-      <section class="mock-review"><h2>문항별 복습</h2><p class="exam-note">틀린 문항 ${misses.length}개 · 안 푼 문항도 포함돼요. LC는 맞힌 문항도 대본에서 다시 들을 수 있어요.</p>
+      <section class="mock-review"><h2>문항별 복습</h2><p class="exam-note">틀린 문항 ${misses.length}개 · 안 푼 문항도 포함돼요. 맞힌 문항도 정답 해설과 함께 볼 수 있어요.</p>
         ${misses.length ? `<div class="mock-review-actions"><label><input type="checkbox"> 틀린 문항만 보기</label>
           <a class="button-link primary" href="#/exam/mock/${n}/retry">오답 다시 풀기</a></div>` : '<p>다시 풀 오답이 없어요.</p>'}
         ${[1, 2, 3, 4, 5, 6, 7].map(part => {
           // One fold per part: with many misses, 200 unit rows made the page several screens long.
-          const units = wrongUnits.filter(unit => unit.part === part);
+          const units = bank.units.filter(unit => unit.part === part);
           const count = misses.filter(item => item.part === part).length;
           return units.length ? `<details class="mock-review-part"${count ? '' : ' data-all-right'}><summary>Part ${part} ${escape(EXAM_PARTS[part].name)} · 오답 ${count}개</summary>${units.map(unit => renderMockReview(n, unit, answers)).join('')}</details>` : '';
         }).join('')}</section>
@@ -789,26 +790,31 @@
       <div class="stack exam-result-actions"><button class="secondary full" data-action="mock-start" data-test="${n}">다시 응시</button><a class="button-link full" href="#/exam">문제 홈으로</a></div>`;
   }
 
-  // One screen unit with wrong answers: the unit's script, translation or passage once, then each wrong question.
-  function renderMockReview(n, unit, answers) {
-    const items = mockBanks[n].items.slice(unit.first, unit.last + 1), entry = unit.entry;
-    const wrong = items.filter(item => pickedMockChoice(item, answers) !== item.q.answer);
-    const verdict = item => {
-      const picked = pickedMockChoice(item, answers);
-      const mine = picked >= 0 ? picked : undefined;
-      return `<div class="exam-set-feedback is-incorrect"><p class="exam-set-verdict">${item.no}번 · 내 답 ${mine === undefined ? '없음' : `(${letter(mine)})`} · 정답 (${letter(item.q.answer)}) · ${escape(EXAM_TYPES[item.q.type || entry.photoType] || '')}</p><p>${escape(item.q.explain)}</p></div>`;
-    };
-    // Set questions (Part 3, 4, 6, 7) list their choices with translations; Part 1/2/5 show them in the script above.
-    const choices = item => [3, 4, 6, 7].includes(item.part) ? `${item.q.q ? `<p lang="en">${item.no}. ${escape(item.q.q)}</p>${item.q.ko?.q ? `<p class="exam-set-ko" lang="ko">${escape(item.q.ko.q)}</p>` : ''}` : `<p>${item.no}. 빈칸</p>`}
+  // One verdict line with the explanation, for right and wrong answers alike.
+  function mockVerdict(item, answers) {
+    const picked = pickedMockChoice(item, answers), right = picked === item.q.answer;
+    const mine = picked >= 0 ? picked : undefined;
+    // Set questions (Part 3, 4, 6, 7) list their choices with translations; Part 1/2/5 show them in the script.
+    const choices = [3, 4, 6, 7].includes(item.part) ? `${item.q.q ? `<p lang="en">${item.no}. ${escape(item.q.q)}</p>${item.q.ko?.q ? `<p class="exam-set-ko" lang="ko">${escape(item.q.ko.q)}</p>` : ''}` : `<p>${item.no}. 빈칸</p>`}
       <ol class="mock-review-choices">${item.q.choices.map((text, i) => `<li class="${i === item.q.answer ? 'script-correct' : ''}">(${letter(i)}) <span lang="en">${escape(text)}</span> <small lang="ko">${escape(item.q.ko.choices[i])}</small></li>`).join('')}</ol>` : '';
-    let body;
-    const review = {part:unit.part, entry:entry.id, test:n};
-    if (unit.part === 1) body = `<img class="exam-photo" src="${escape(entry.image)}" alt="${escape(entry.alt)}" width="1024" height="768" loading="lazy">${renderExamScript(entry, true, review)}`;
-    else if (unit.part === 2) body = renderExamScript(entry, true, review);
-    else if (unit.part === 5) body = `<p class="exam-stem" lang="en">${escape(entry.q.replace('-------', `(${entry.choices[entry.answer]})`))}</p><p class="exam-translation" lang="ko">${escape(entry.ko)}</p>`;
-    else if (unit.part <= 4) body = `${entry.graphic ? renderExamGraphic(entry.graphic, true) : ''}${renderSetScript(entry, true, review)}`;
-    else { const {passage, translation} = readingPassage(entry, unit.part, true, -1, unit.first); body = `<div class="reading-passage">${passage}<details class="reading-ko"><summary>번역 보기</summary>${translation}</details></div>`; }
-    const feedback = wrong.map(item => choices(item) + verdict(item)).join('');
+    return `<div class="mock-review-item"${right ? ' data-all-right' : ''}>${choices}<div class="exam-set-feedback is-${right ? 'correct' : 'incorrect'}"><p class="exam-set-verdict">${item.no}번 · ${right ? '정답' : '오답'} · 내 답 ${mine === undefined ? '없음' : `(${letter(mine)})`} · 정답 (${letter(item.q.answer)}) · ${escape(EXAM_TYPES[item.q.type || item.unit.entry.photoType] || '')}</p><p>${escape(item.q.explain)}</p></div></div>`;
+  }
+
+  // The unit's photo, script, translation or passage, shown once above its verdicts.
+  function mockReviewBody(n, unit, retrying = false) {
+    const entry = unit.entry, review = {part:unit.part, entry:entry.id, test:n};
+    if (unit.part === 1) return `${retrying ? '' : `<img class="exam-photo" src="${escape(entry.image)}" alt="${escape(entry.alt)}" width="1024" height="768" loading="lazy">`}${renderExamScript(entry, true, review)}`;
+    if (unit.part === 2) return renderExamScript(entry, true, review);
+    if (unit.part === 5) return `<p class="exam-stem" lang="en">${escape(entry.q.replace('-------', `(${entry.choices[entry.answer]})`))}</p><p class="exam-translation" lang="ko">${escape(entry.ko)}</p>`;
+    if (unit.part <= 4) return `${entry.graphic ? renderExamGraphic(entry.graphic, true) : ''}${renderSetScript(entry, true, review)}`;
+    const {passage, translation} = readingPassage(entry, unit.part, true, -1, unit.first);
+    return `<div class="reading-passage">${passage}<details class="reading-ko"><summary>번역 보기</summary>${translation}</details></div>`;
+  }
+
+  function renderMockReview(n, unit, answers) {
+    const items = mockBanks[n].items.slice(unit.first, unit.last + 1);
+    const wrong = items.filter(item => pickedMockChoice(item, answers) !== item.q.answer);
+    const body = mockReviewBody(n, unit), feedback = items.map(item => mockVerdict(item, answers)).join('');
     const summary = items.map(item => wrong.includes(item) ? `<span>${item.no}번 오답</span>` : `<span data-all-right>${item.no}번 정답</span>`).join('');
     return `<details class="mock-review-unit"${wrong.length ? '' : ' data-all-right'}><summary><span class="mock-verdicts">${summary}</span></summary>
       ${unit.part >= 6 ? `<div class="mock-review-reading">${body}<div>${feedback}</div></div>` : body + feedback}</details>`;

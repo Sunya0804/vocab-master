@@ -431,27 +431,24 @@
 
   const reviewModeKey = 'vocab-master-review-mode';
   const reviewModes = [
-    ['cards', '카드', '뜻을 떠올린 뒤 기억한 정도를 표시해요.'],
-    ['quiz', '퀴즈', '보기 네 개 중 알맞은 뜻을 골라요.'],
-    ['cloze', '예문 빈칸', '문장에 빠진 단어를 직접 입력해요.']
+    ['cards', '카드', '뜻을 떠올린 뒤 기억한 정도를 표시해요. 가장 빨라요.'],
+    ['quiz', '퀴즈', '보기 네 개 중 알맞은 뜻을 골라요. 기억이 맞는지 확인해요.'],
+    ['cloze', '예문 빈칸', '문장에 빠진 단어를 직접 입력해요. 철자까지 확인해서 가장 어려워요.']
   ];
 
   function reviewPicker(count) {
     let saved;
     try { saved = storage.getItem(reviewModeKey); } catch (_) { /* Use the default in private mode. */ }
-    const mode = reviewModes.some(([id]) => id === saved) ? saved : 'cards';
     return `<section class="review-picker">
       ${back('#/home', '단어장으로')}
       <h1>오늘의 복습 <span>${count}개</span></h1>
       <form id="review-start">
-        <fieldset><legend>복습 방식</legend>
-          ${reviewModes.map(([id, label, detail]) => `<label>
-            <input type="radio" name="method" value="${id}" ${id === mode ? 'checked' : ''}>
-            <span><strong>${label}</strong><small>${detail}</small></span>
-          </label>`).join('')}
+        <fieldset><legend>어떻게 복습할까요? 누르면 바로 시작해요</legend>
+          ${reviewModes.map(([id, label, detail]) => `<button type="submit" name="method" value="${id}"${id === saved ? ' data-last' : ''}>
+            <span><strong>${label}</strong>${id === saved ? '<em>지난번 방식</em>' : ''}<small>${detail}</small></span>${icon('arrow-right')}
+          </button>`).join('')}
         </fieldset>
-        <p>틀린 단어는 마지막에 한 번 더 나와요. 첫 답변만 복습 일정에 반영돼요.</p>
-        <button class="primary full" type="submit">복습 시작${count > 50 ? ' · 50개씩' : ''} ${icon('arrow-right')}</button>
+        <p>틀린 단어는 마지막에 한 번 더 나와요. 첫 답변만 복습 일정에 반영돼요.${count > 50 ? ' 한 번에 50개씩 복습해요.' : ''}</p>
       </form>
     </section>`;
   }
@@ -469,7 +466,7 @@
   document.addEventListener?.('submit', event => {
     if (event.target.id !== 'review-start') return;
     event.preventDefault();
-    startReview(event.target.elements.method.value);
+    startReview(event.submitter?.value ?? event.target.elements.method.value);
   });
 
   document.addEventListener?.('click', event => {

@@ -620,7 +620,7 @@ function dailyReview(words, size=words.length) {
 
 test('daily review cards support keyboard, undo and one ungraded repeat after the original deck',()=>{
   const {api,main,key,start,spoken,store,today,click}=dailyReview(pkg.words,3);
-  assert.match(main.innerHTML,/value="cards" checked/);
+  assert.match(main.innerHTML,/value="cards"/);assert.doesNotMatch(main.innerHTML,/data-last/);
   start('cards');
   key(' ');assert.equal(api.session.revealed,true);
   key('1');assert.equal(api.session.items.length,4);
@@ -659,7 +659,7 @@ test('daily review offers the remainder of a 50-word batch and starts it without
 test('review quiz remembers mode, uses card scheduling, and Enter advances to an ungraded retry',()=>{
   const {api,main,context,key,start,today,store}=dailyReview(pkg.words,2);
   start('quiz');
-  assert.match(context.reviewPicker(2),/value="quiz" checked/);
+  assert.match(context.reviewPicker(2),/value="quiz" data-last/);
   const s=api.session;
   const pick=right=>{const q=s.questions[s.index];key(String(1+q.choices.findIndex(v=>(v===q.answer)===right)));};
   const [miss,hit]=s.questions;
@@ -700,7 +700,7 @@ test('cloze keeps identical retry, skips missing examples and continues with car
   click('review-more');
   assert.equal(api.session.type,'cards');
   assert.equal(api.session.items[0].word[0],'paper');
-  assert.match(context.reviewPicker(1),/value="cloze" checked/);
+  assert.match(context.reviewPicker(1),/value="cloze" data-last/);
 });
 
 test('a wrong cloze answer hides the answer until the learner gives up, and records one miss',()=>{

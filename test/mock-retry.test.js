@@ -83,3 +83,19 @@ test('LC replays the dialogue with only the missed question and never advances o
   assert.match(run('screen()'), /대본/);
   assert.equal(run('JSON.stringify(mockState) === before'), true);
 });
+
+test('review explains correct answers too, and retry shows the verdict right after answering', () => {
+  const run = tab([7, 150]);
+  const html = run('renderMockResult(1)');
+  // Part 5 (101–130) had no misses and used to be skipped; now it is listed with explanations.
+  assert.match(html, /101번 · 정답 · 내 답/);
+  assert.match(html, /class="mock-review-item" data-all-right/);
+  assert.match(html, /7번 · 오답/);
+  run('screen()');
+  assert.doesNotMatch(run('screen()'), /mock-retry-feedback/);
+  run('answerMock(7, 0)');
+  const after = run('screen()');
+  assert.match(after, /mock-retry-feedback/);
+  assert.match(after, /7번 · (정답|오답) · 내 답/);
+  assert.match(after, /data-action="mock-answer" data-no="7"[^>]*disabled/);
+});
