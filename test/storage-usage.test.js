@@ -94,6 +94,9 @@ test('blocked storage and missing or rejected estimates leave backup controls us
   assert.match(target.innerHTML, /백업/);
   assert.doesNotMatch(target.innerHTML, /전체 사용량/);
   leave();
+  assert.match(open(), /4.2 MB/, 'a finished snapshot is reused on the next visit');
+  assert.equal(jobs.length,0);
+  vm.runInContext('Date.now = () => 1e15', context);
   context.storage = new Proxy({}, {get(){ throw Error('blocked'); }});
   delete context.caches;
   delete context.navigator.storage;

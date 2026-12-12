@@ -8,7 +8,7 @@
   }
   .stats-overview {
     display:grid; grid-template-columns:minmax(0, 1fr); gap:18px;
-    align-content:start; min-height:calc(100svh - 28px);
+    align-content:start;
   }
   .stats-mobile :is(dl, dd) { margin:0; }
   .stats-mobile h2 { font-size:14px; font-weight:500; line-height:21px; }
@@ -98,7 +98,7 @@
 @media (max-width:599px) {
   html[data-page=stats] .app-shell > .brand-bar { display:none; }
   html[data-page=stats] main { padding:0 16px calc(16px + env(safe-area-inset-bottom)); }
-  .stats-overview { gap:12px; min-height:100svh; }
+  .stats-overview { gap:12px; }
   .stats-top { display:block; }
   .stats-top > div:first-child {
     display:flex; align-items:center; gap:4px; height:56px; margin:0 0 4px -10px;

@@ -108,7 +108,7 @@
         if (storage.getItem(goalDateKey) === today) return;
         storage.setItem(goalDateKey, today);
       } catch (_) { /* The in-memory date still prevents repeats in this tab. */ }
-      toast('오늘의 학습 목표를 달성했어요! 축하해요.');
+      toast('오늘의 학습 목표를 달성했어요');
       globalThis.AppSounds?.complete?.();
     };
     // Two tabs can finish the same day together. Check the marker inside the lock.

@@ -246,17 +246,21 @@
       ${warn ? '<p>저장 공간 부족에 대비해 백업해 주세요.</p>' : ''}`;
   }
 
-  // Settings can re-render on the same route. Keep a single snapshot until navigation.
+  // Reading every cached file is slow on phones: reuse a finished snapshot for a few minutes,
+  // but drop an unfinished one on navigation so leaving settings stops the reads.
+  const storageUsageTTL = 5 * 60e3;
   let storageUsage = null;
-  window.addEventListener('hashchange', () => { storageUsage = null; });
+  window.addEventListener('hashchange', () => { if (!storageUsage?.doneAt) storageUsage = null; });
 
   function settingsStorageUsage() {
-    if (storageUsage) return storageUsage;
+    if (storageUsage && (!storageUsage.doneAt || Date.now() - storageUsage.doneAt < storageUsageTTL)) return storageUsage;
     const visit = storageUsage = {};
+    let pending = 3;
     async function measure(field, read) {
       try { visit[field] = await read(visit); }
       catch (_) { visit[field] = null; }
       if (visit !== storageUsage) return;
+      if (!--pending) visit.doneAt = Date.now();
       const target = document.getElementById('storage-usage');
       if (target) target.innerHTML = storageUsageHTML(visit);
     }
