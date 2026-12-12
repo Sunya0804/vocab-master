@@ -143,6 +143,15 @@ function screenHarness() {
   context.snapshotRequest = async operation => operation({add(copy){context.snapshot=copy;return {result:1};}},[])?.result;
   context.screens.setup();
   return {ui:context.screens, element, saved, get snapshot(){return context.snapshot;}, submit(){for(const fn of handlers.submit) fn({target:{id:'dictation-form'}, preventDefault(){}});},
+    changeScope(value) {
+      for (const fn of handlers.change) fn({target:{id:'search-scope', value, dataset:{}, matches:()=>false}});
+    },
+    toggleStar(pkg, word) {
+      const attrs = {};
+      const button = {dataset:{action:'star',pkg,word}, setAttribute(key,value){attrs[key]=String(value);}};
+      for (const fn of handlers.click) fn({target:{closest:selector=>selector==='button[data-action]' ? button : null}});
+      return attrs;
+    },
     click(action,rate){const button = {dataset:{action,rate}, disabled:false}; for(const fn of handlers.click) fn({target:{closest(selector){
       const specific = /data-action="([\w-]+)"/.exec(selector); return !specific || specific[1] === action ? button : null;
     }}});},
@@ -150,6 +159,56 @@ function screenHarness() {
     pagehide(){for(const fn of windowHandlers.pagehide || []) fn();},
     focus:() => focused, cancellations:() => cancellations, spoken};
 }
+
+test('word results use the shared star action outside the Day link and keep the search intact', () => {
+  const h = screenHarness();
+  h.ui.books([{id:'de',name:'Deutsch',lang:'de-DE',words:[
+    ['Haus','집','명'], ['neu','새로운','형','Das Haus ist neu.','집이 새롭다.']
+  ]}]);
+  h.ui.search('Haus');
+  const html = h.ui.route('#/search');
+  assert.match(html, /id="word-search"[^>]*value="Haus"/);
+  assert.match(html, /<\/a><button [^>]*data-action="star" data-pkg="de" data-word="Haus" aria-pressed="false"/);
+  assert.match(html, /data-result-key="ex/);
+  assert.equal(html.match(/data-action="star"/g).length, 1);
+  for (const pressed of [true,false]) {
+    const attrs = h.toggleStar('de','Haus');
+    assert.equal(attrs['aria-pressed'], String(pressed));
+    assert.equal(!!JSON.parse(h.saved.get('vocab-master-v1')).stars['de:Haus'], pressed);
+    assert.equal(h.element.innerHTML, html);
+    assert.match(h.ui.search('Haus'), new RegExp('data-word="Haus" aria-pressed="'+pressed+'"'));
+  }
+});
+
+test('a single search selector remembers language across routes and keeps the all-books option', () => {
+  const h = screenHarness();
+  h.ui.books([{id:'de',name:'Deutsch',lang:'de-DE',words:[['Haus','집']]},
+    {id:'en',name:'English',words:[['house','집']]}]);
+  h.ui.search('집','en');
+  const html = h.ui.route('#/search');
+  assert.equal(html.match(/<select /g).length, 1);
+  assert.doesNotMatch(html, /data-search-scope|id="search-scope"[^>]*hidden/);
+  h.changeScope('de');
+  assert.equal(h.focus(), '#search-scope');
+  h.ui.route('#/home');
+  const restored = h.ui.route('#/search');
+  assert.match(restored, /value="de" selected/);
+  assert.match(restored, /#\/day\/de\//);
+  assert.doesNotMatch(restored, /#\/day\/en\//);
+  h.changeScope('books');
+  assert.match(h.element.innerHTML, /#\/day\/en\//);
+  assert.match(h.element.innerHTML, /#\/day\/de\//);
+  assert.match(h.element.innerHTML, /disabled>사전 조회/);
+});
+
+test('a sole available language is applied even when the last search used another language', () => {
+  const h = screenHarness();
+  h.ui.search('Größe', 'en');
+  const html = h.ui.route('#/search');
+  assert.match(html, /id="search-scope"[^>]*hidden/);
+  assert.match(html, /value="de" selected/);
+  assert.match(html, /#\/day\/de\//);
+});
 
 test('real routes render search, empty statistics and a populated SVG trend', () => {
   const {ui} = screenHarness();

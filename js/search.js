@@ -23,6 +23,15 @@ const inScope = (pkg,scope) => scope === 'books' || (pkg.lang || 'en-US').split(
 async function discoverWordbooks(retry = false) {
   if (typeof packageIndexPending !== 'undefined' && packageIndexPending) return;
   const scope = location.hash === '#/search' ? scopeForSearch() : 'stats';
+  // The index can arrive while the user is typing. Keep the existing input in place.
+  if (retry && scope !== 'stats') {
+    const select = main.querySelector('#search-scope');
+    if (select) {
+      select.hidden = searchLanguages().length < 2;
+      select.value = scope;
+      main.querySelector('#word-search').placeholder = searchPlaceholder(scope);
+    }
+  }
   if (scope === discoveryScope && (discoveryJob || (discoveryFinished && !retry))) return discoveryJob;
   discoveryScope = scope;
   discoveryFinished = false;
@@ -139,10 +148,18 @@ function searchCardHTML(result, isExample, index) {
   return `<li><a class="search-result" href="${href}" data-result-key="${isExample ? 'ex' : 'word'}${href}" data-hit="${index}">
     ${example || `${title} ${plural}${meaning}`}
     <small class="search-location">${example ? `${title} · ` : ''}${escape(pkgName)} · Day ${day + 1}</small>
-  </a></li>`;
+  </a>${isExample ? '' : starButton(word, pkgId)}</li>`;
 }
 
-const scopeForSearch=()=>searchScope || (/^german-/.test(selectedPackage) || /^de(?:-|$)/i.test(packageLang(selectedPackage))?'de':'en');
+function searchLanguages() {
+  const books = packages();
+  return ['en','de'].filter(lang => books.some(pkg => inScope(pkg, lang)));
+}
+function scopeForSearch(languages = searchLanguages()) {
+  if (languages.length === 1) return languages[0];
+  return searchScope || (/^german-/.test(selectedPackage) || /^de(?:-|$)/i.test(packageLang(selectedPackage)) ? 'de' : 'en');
+}
+const searchPlaceholder = scope => scope==='de'?'예: Haus, 계약, Banken':scope==='en'?'예: archduke, 계약, imperialism':'예: acquire, 계약, Banken';
 const posNames={noun:'명사',verb:'동사',adjective:'형용사',adj:'형용사',adverb:'부사',adv:'부사',pronoun:'대명사',proper_noun:'고유명사',name:'고유명사',preposition:'전치사',prep:'전치사',conjunction:'접속사',interjection:'감탄사',intj:'감탄사',phrase:'구',article:'관사',determiner:'한정사',numeral:'수사'};
 const tagNames={slang:'속어','internet-slang':'인터넷 속어',colloquial:'구어',informal:'비격식',vulgar:'비속어',offensive:'모욕적 표현',derogatory:'비하 표현',historical:'역사 용어',archaic:'고어',obsolete:'현재 거의 안 씀',masculine:'남성 (der)',feminine:'여성 (die)',neuter:'중성 (das)'};
 function translationButton(raw,kind){
@@ -322,37 +339,34 @@ function updateSearchResults() {
 
 function renderSearch() {
   void discoverWordbooks();
-  const scope=scopeForSearch();
+  const languages = searchLanguages(), scope = scopeForSearch(languages);
   if(scope==='en'&&globalThis.DictionaryPrefix){void DictionaryPrefix.manifest().catch(()=>{}); Promise.resolve().then(refreshSuggestions);}
   return `<h1 class="pages-heading">전체 단어 검색</h1>
     <form id="public-dictionary-form" role="search">
       <label class="search-query"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
         <span class="pages-sr">단어 · 뜻 · 예문</span>
-        <input id="word-search" type="search" value="${escape(searchQuery)}" placeholder="${scope==='de'?'예: Haus, 계약, Banken':scope==='en'?'예: archduke, 계약, imperialism':'예: acquire, 계약, Banken'}" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <input id="word-search" type="search" value="${escape(searchQuery)}" placeholder="${searchPlaceholder(scope)}" autocomplete="off" autocapitalize="off" spellcheck="false">
       </label>
-      <select id="search-scope" aria-label="단어장 검색 범위">${Object.entries(SEARCH_SCOPES).map(([code,name])=>
+      <select id="search-scope" aria-label="검색 언어 및 범위" ${languages.length < 2 ? 'hidden' : ''}>${Object.entries(SEARCH_SCOPES).map(([code,name])=>
         `<option value="${code}" ${scope===code?'selected':''}>${name}${code==='books'?'':' 단어장'}</option>`).join('')}</select>
       <button type="submit" aria-describedby="dictionary-info" ${scope==='books'?'disabled':''}>사전 조회</button>
     </form>
-    <div class="search-language" role="group" aria-label="검색 언어">
-      ${['en','de'].map(code=>`<button type="button" data-search-scope="${code}" aria-pressed="${scope===code}">${SEARCH_SCOPES[code]}</button>`).join('')}
-    </div>
     <div class="suggestion-anchor"><div id="dictionary-suggestions" aria-label="영어 사전 추천" hidden></div></div>
     <div id="public-dictionary-result" aria-live="polite">${renderDictionary()}</div>
     <div id="search-results">${searchResultsHTML()}</div>
     <p id="dictionary-info" class="session-note">${scope==='books'?'사전 조회는 영어 또는 독일어를 선택하면 사용할 수 있어요.':'단어장 결과는 바로 나와요. 영어는 앱 번역을 먼저 찾아요. 온라인 사전 조회 시 표제어만 공개 사전에 보내요.'}</p>`;
 }
 
-function changeSearchScope(scope, focusSelector) {
+function changeSearchScope(scope) {
   if (!Object.hasOwn(SEARCH_SCOPES, scope)) return;
   searchScope = scope;
   searchLimit = 100;
   clearDictionary();
   render();
-  main.querySelector(focusSelector)?.focus({preventScroll:true});
+  main.querySelector('#search-scope')?.focus({preventScroll:true});
 }
 main.addEventListener('change', event => {
-  if (event.target.id === 'search-scope') changeSearchScope(event.target.value, '#search-scope');
+  if (event.target.id === 'search-scope') changeSearchScope(event.target.value);
 });
 
 // Keep the menu open when keyboard focus moves from the input to a suggestion.
@@ -410,12 +424,6 @@ main.addEventListener('click', event => {
     input.value=searchQuery;input.focus({preventScroll:true});
     ++suggestionToken;main.querySelector('#dictionary-suggestions')?.replaceChildren();
     updateSearchResults();void submitDictionary();return;
-  }
-  const scopeBtn=event.target.closest('[data-search-scope]');
-  if (scopeBtn?.dataset.searchScope) {
-    const scope = scopeBtn.dataset.searchScope;
-    changeSearchScope(scope, `[data-search-scope="${scope}"]`);
-    return;
   }
   if (event.target.closest('[data-action="search-more"]')) {
     const firstNew = searchLimit;

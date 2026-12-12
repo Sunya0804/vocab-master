@@ -10,9 +10,6 @@
 .search-day-target{outline:2px solid var(--primary);outline-offset:2px;border-radius:8px;scroll-margin-block:24px}
 
 /* Keep general dictionary entries visually distinct from Day/wordbook hits. */
-.search-language{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-bottom:12px}
-.search-language button{min-height:44px;padding:4px;font-size:.87rem}
-.search-language button[aria-pressed=true]{background:var(--primary);color:var(--primary-ink);border-color:var(--primary)}
 .dictionary-query{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px}
 .dictionary-query button{padding:7px 10px;font-size:.82rem}
 .dictionary-notice{margin:4px 0 14px}

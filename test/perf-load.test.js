@@ -52,6 +52,18 @@ test('settings, search and mock render before index; late index does not replace
   }
 });
 
+test('the late package index reveals the language selector without replacing a live search', async()=>{
+  const h=await open('#/search');
+  assert.match(h.element.innerHTML,/id="search-scope"[^>]*hidden/);
+  const input={value:'in progress'}, select={hidden:true};
+  h.element.querySelector=selector=>({'#word-search':input,'#search-scope':select})[selector] || null;
+  const before=h.element.innerHTML;
+  await h.finish(require('../packages/index.json'));
+  assert.equal(select.hidden,false);
+  assert.equal(input.value,'in progress');
+  assert.equal(h.element.innerHTML,before);
+});
+
 test('only the requested TOEIC bank loads, and late completion does not redraw a mock',async()=>{
   const h=await open('#/exam/5/set');
   assert.deepEqual(h.requests.filter(url=>url.includes('toeic-part')),['./questions/toeic-part5.json']);

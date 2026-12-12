@@ -15,7 +15,7 @@ function harness(builtins = []) {
   const ctx = vm.createContext({Core, escape, main:{addEventListener(){}}, navigator:{onLine:true}, window:{addEventListener(){}},
     URL, selectedPackage:"", packages:() => builtins, packageReady:p => Array.isArray(p.words), wordDetails:Lexical.lookup,
     additionalSenses:(word,id) => Lexical.senseRows(Lexical.lookup(word,id)),
-    packageLang:id => id.startsWith('german-') ? 'de-DE' : 'en-US', confusedBadge:() => '',
+    packageLang:id => id.startsWith('german-') ? 'de-DE' : 'en-US', confusedBadge:() => '', starButton:() => '',
     dayHash:(id,day) => `#/day/${encodeURIComponent(id)}/${day}`});
   const api = vm.runInContext(fs.readFileSync(require.resolve('../js/search'), 'utf8') + `
     ({results(query) { return Core.searchMatches(packages(), query, lexicalSearchDetails); },
