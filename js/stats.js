@@ -235,7 +235,7 @@ function statsBook(book, pkg) {
     ${meter(book.studiedDays, book.totalDays, `${book.name} 학습 진행률`)}
     <p>학습한 Day ${book.studiedDays} / ${book.totalDays} · 아는 단어 ${book.known}개</p>
     ${!book.studiedDays && !book.known ? '<small>아직 학습 기록이 없어요.</small>' : ''}
-    ${statsLevels(pkg)}
+    <details class="stats-level-fold"${book.studiedDays || book.known ? ' open' : ''}><summary>레벨별 진행</summary>${statsLevels(pkg)}</details>
   </section>`;
 }
 

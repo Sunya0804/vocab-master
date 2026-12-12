@@ -137,3 +137,5 @@
 .stats-levels th:first-child { text-align: left; max-width: 9em; overflow-wrap: anywhere; }
 .stats-levels thead th { color: var(--secondary); font-size: 12px; }
 .stats-levels td { white-space: nowrap; }
+.stats-level-fold summary { cursor: pointer; color: var(--secondary); font-size: 14px; padding-block: 8px; }
+.stats-level-fold .stats-levels { margin-top: 4px; } .stats-level-fold caption { display: none; }
