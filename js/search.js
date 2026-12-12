@@ -83,16 +83,25 @@ function focusSearchDay(index, route) {
   row.scrollIntoView({block:'center'});
 }
 
+// A Day row may appear in both columns. Restore the exact link that had focus.
+function focusedSearchKey() {
+  const active = document.activeElement;
+  return active?.matches('.search-result') ? active.dataset.resultKey : null;
+}
+function focusSearchKey(key) {
+  if (key) Array.from(main.querySelectorAll('.search-result')).find(a => a.dataset.resultKey === key)?.focus({preventScroll:true});
+}
+
 function rememberSearch() {
   const active = document.activeElement;
-  searchReturn = {top:window.scrollY || 0, link:active?.matches('.search-result') ? active.getAttribute('href') : null,
+  searchReturn = {top:window.scrollY || 0, link:focusedSearchKey(),
     input:active?.id === 'word-search'};
 }
 function restoreSearch() {
   const {top = 0, link, input} = searchReturn || {};
   const restore = () => {
     if (location.hash !== '#/search') return;
-    if (link) Array.from(main.querySelectorAll('.search-result')).find(target => target.getAttribute('href') === link)?.focus({preventScroll:true});
+    if (link) focusSearchKey(link);
     else if (input) main.querySelector('#word-search')?.focus({preventScroll:true});
     window.scrollTo(0, top);
   };
@@ -111,16 +120,18 @@ function searchMark(value) {
   return `${escape(text.slice(0, offset))}<mark>${escape(text.slice(offset, offset + query.length))}</mark>${escape(text.slice(offset + query.length))}`;
 }
 
-function searchCardHTML(result) {
+function searchCardHTML(result, isExample, index) {
   const {pkgId, pkgName, day, word, match} = result;
   const lang = escape(packageLang(pkgId));
   const pos = searchPosName(match.pos);
   const plural = match.kind === 'plural' ? `<span class="search-match-form"><small>복수형</small> <strong lang="${lang}">${searchMark(match.field)}</strong></span>` : '';
-  const example = match.kind === 'example' ? `<span class="search-match-example" lang="${match.field === 'ko' ? 'ko' : lang}">${searchMark(match.field === 'ko' ? match.translation : match.example)}</span>` : '';
-  return `<li><a class="search-result" href="${escape(searchDayHash(result))}">
-    <span class="search-result-title"><strong lang="${lang}">${searchMark(word[0])}</strong>${confusedBadge(word, pkgId)}</span>
-    ${plural}<span class="search-match-meaning" lang="ko">${pos ? `<span class="search-pos">${escape(pos)}</span> ` : ''}<span>${searchMark(match.gloss)}</span></span>${example}
-    <small class="search-location">${escape(pkgName)} · Day ${day + 1}</small>
+  const example = isExample ? `<span class="search-match-example" lang="${match.field === 'ko' ? 'ko' : lang}">${searchMark(match.field === 'ko' ? match.translation : match.example)}</span>` : '';
+  const title = `<span class="search-result-title"><strong lang="${lang}">${searchMark(word[0])}</strong>${confusedBadge(word, pkgId)}</span>`;
+  const meaning = `<span class="search-match-meaning" lang="ko">${pos ? `<span class="search-pos">${escape(pos)}</span> ` : ''}<span>${searchMark(match.gloss)}</span></span>`;
+  const href = escape(searchDayHash(result));
+  return `<li><a class="search-result" href="${href}" data-result-key="${isExample ? 'ex' : 'word'}${href}" data-hit="${index}">
+    ${example || `${title} ${plural}${meaning}`}
+    <small class="search-location">${example ? `${title} · ` : ''}${escape(pkgName)} · Day ${day + 1}</small>
   </a></li>`;
 }
 
@@ -257,32 +268,86 @@ function searchResultsHTML() {
   const items=scope==='books'?packages():packages().filter(pkg=>String(pkg.lang||'en-US').split('-')[0].toLowerCase()===scope);
   const results = Core.searchMatches(items, searchQuery, lexicalSearchDetails);
   const shown = results.slice(0, searchLimit);
-  return `<p class="session-note">${escape(discoveryNotice())}</p>${navigator.onLine && discoveryFinished && packages().some(pkg => !packageReady(pkg)) ? '<button data-action="discover-retry">다시 불러오기</button>' : ''}
-    <p class="search-count" role="status">${searchQuery.trim() ? `검색 결과 ${results.length}개${results.length > shown.length ? ` · ${shown.length}개 표시` : ''}` : '단어, 뜻 또는 예문을 입력해 주세요.'}</p>
-    ${shown.length ? `<ul class="search-results">${shown.map(searchCardHTML).join('')}</ul>${shown.length < results.length ? '<button class="secondary full" data-action="search-more">검색 결과 더 보기</button>' : ''}` : searchQuery.trim() ? '<p class="session-note">일치하는 단어가 없어요. 다른 단어나 뜻으로 검색해 보세요.</p>' : ''}`;
+  const notice = discoveryNotice('');
+  // Core can rank an example above a partial headword match for the same entry.
+  const term = searchQuery.trim().toLowerCase();
+  const words = [], examples = [];
+  results.forEach((item, index) => {
+    const example = item.match.kind === 'example';
+    if (!example || item.word[0].toLowerCase().includes(term)) words.push(index);
+    if (example) examples.push(index);
+  });
+  const group = (label, indices, isExample) => {
+    const rows = indices.filter(index => index < searchLimit);
+    return `<section class="search-group">
+      <h2>${label} <span>${indices.length}</span></h2>
+      ${rows.length ? `<ul class="search-results">${rows.map(index => searchCardHTML(results[index],isExample,index)).join('')}</ul>`
+        : `<p class="session-note">${indices.length ? '검색 결과 더 보기를 눌러 확인해 주세요.' : '일치하는 결과가 없어요.'}</p>`}
+    </section>`;
+  };
+  return `${notice ? `<p class="session-note">${escape(notice)}</p>` : ''}
+    ${navigator.onLine && discoveryFinished && packages().some(pkg => !packageReady(pkg)) ? '<button data-action="discover-retry">다시 불러오기</button>' : ''}
+    <p class="${shown.length ? 'pages-sr' : 'session-note'}" role="status">${searchQuery.trim()
+      ? `검색 결과 ${results.length}개${results.length > shown.length ? ` · ${shown.length}개 표시` : ''}` : '단어, 뜻 또는 예문을 입력해 주세요.'}</p>
+    ${shown.length ? `<div class="search-groups">${group('단어',words,false)}${group('예문',examples,true)}</div>
+      ${shown.length < results.length ? '<button class="secondary full" data-action="search-more">검색 결과 더 보기</button>' : ''}`
+      : searchQuery.trim() ? '<p class="session-note">일치하는 단어가 없어요. 다른 단어나 뜻으로 검색해 보세요.</p>' : ''}`;
 }
 
 function updateSearchResults() {
   const region = main.querySelector('#search-results');
   if (!region) return;
-  const active = document.activeElement, link = active?.matches('.search-result') ? active.getAttribute('href') : null;
+  const key = focusedSearchKey();
   region.innerHTML = searchResultsHTML();
-  if (link) Array.from(main.querySelectorAll('.search-result')).find(target => target.getAttribute('href') === link)?.focus({preventScroll:true});
+  focusSearchKey(key);
 }
 
 function renderSearch() {
   void discoverWordbooks();
   const scope=scopeForSearch();
   if(scope==='en'&&globalThis.DictionaryPrefix){void DictionaryPrefix.manifest().catch(()=>{}); Promise.resolve().then(refreshSuggestions);}
-  return `${back('#/home')}${intro('', '전체 단어 검색')}
+  return `<h1 class="pages-heading">전체 단어 검색</h1>
+    <form id="public-dictionary-form" role="search">
+      <label class="search-query"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="pages-sr">단어 · 뜻 · 예문</span>
+        <input id="word-search" type="search" value="${escape(searchQuery)}" placeholder="${scope==='de'?'예: Haus, 계약, Banken':scope==='en'?'예: archduke, 계약, imperialism':'예: acquire, 계약, Banken'}" autocomplete="off" autocapitalize="off" spellcheck="false">
+      </label>
+      <select id="search-scope" aria-label="단어장 검색 범위">${Object.entries(SEARCH_SCOPES).map(([code,name])=>
+        `<option value="${code}" ${scope===code?'selected':''}>${name}${code==='books'?'':' 단어장'}</option>`).join('')}</select>
+      <button type="submit" aria-describedby="dictionary-info" ${scope==='books'?'disabled':''}>사전 조회</button>
+    </form>
     <div class="search-language" role="group" aria-label="검색 언어">
-    ${Object.entries(SEARCH_SCOPES).map(([code,name])=>`<button type="button" data-search-scope="${code}" aria-pressed="${scope===code}">${name}</button>`).join('')}</div>
-    <form id="public-dictionary-form" role="search"><div class="field"><label class="field-label" for="word-search">단어 · 뜻 · 예문</label>
-      <div class="dictionary-query"><input id="word-search" type="search" value="${escape(searchQuery)}" placeholder="${scope==='de'?'예: Haus, 계약, Banken':scope==='en'?'예: archduke, 계약, imperialism':'예: acquire, 계약, Banken'}" autocomplete="off" autocapitalize="off" spellcheck="false">
-      ${scope==='books'?'':'<button class="primary" type="submit">사전 조회</button>'}</div></div></form>
-    ${scope==='books'?'':'<p class="session-note dictionary-notice">단어장 결과는 바로 나와요. 영어는 앱 번역을 먼저 찾아요. 온라인 사전 조회 시 표제어만 공개 사전에 보내요.</p>'}
-    <div id="dictionary-suggestions" aria-label="영어 사전 추천"></div><div id="public-dictionary-result" aria-live="polite">${renderDictionary()}</div><div id="search-results">${searchResultsHTML()}</div>`;
+      ${['en','de'].map(code=>`<button type="button" data-search-scope="${code}" aria-pressed="${scope===code}">${SEARCH_SCOPES[code]}</button>`).join('')}
+    </div>
+    <div class="suggestion-anchor"><div id="dictionary-suggestions" aria-label="영어 사전 추천" hidden></div></div>
+    <div id="public-dictionary-result" aria-live="polite">${renderDictionary()}</div>
+    <div id="search-results">${searchResultsHTML()}</div>
+    <p id="dictionary-info" class="session-note">${scope==='books'?'사전 조회는 영어 또는 독일어를 선택하면 사용할 수 있어요.':'단어장 결과는 바로 나와요. 영어는 앱 번역을 먼저 찾아요. 온라인 사전 조회 시 표제어만 공개 사전에 보내요.'}</p>`;
 }
+
+function changeSearchScope(scope, focusSelector) {
+  if (!Object.hasOwn(SEARCH_SCOPES, scope)) return;
+  searchScope = scope;
+  searchLimit = 100;
+  clearDictionary();
+  render();
+  main.querySelector(focusSelector)?.focus({preventScroll:true});
+}
+main.addEventListener('change', event => {
+  if (event.target.id === 'search-scope') changeSearchScope(event.target.value, '#search-scope');
+});
+
+// Keep the menu open when keyboard focus moves from the input to a suggestion.
+main.addEventListener('focusin', event => {
+  if (event.target.id === 'word-search') main.querySelector('#dictionary-suggestions').hidden = false;
+});
+main.addEventListener('focusout', event => {
+  if (!event.target.closest('#word-search,#dictionary-suggestions')) return;
+  if (!event.relatedTarget?.closest?.('#word-search,#dictionary-suggestions')) {
+    const menu = main.querySelector('#dictionary-suggestions');
+    if (menu) menu.hidden = true;
+  }
+});
 
 main.addEventListener('input', event => {
   if (event.target.id !== 'word-search') return;
@@ -294,7 +359,10 @@ main.addEventListener('input', event => {
 });
 main.addEventListener('submit',event=>{
   if(event.target.id!=='public-dictionary-form')return;
-  event.preventDefault();void submitDictionary();
+  event.preventDefault();
+  ++suggestionToken;
+  main.querySelector('#dictionary-suggestions')?.replaceChildren();
+  void submitDictionary();
 });
 main.addEventListener('keydown',event=>{
   const input=main.querySelector('#word-search');
@@ -324,16 +392,17 @@ main.addEventListener('click', event => {
     updateSearchResults();void submitDictionary();return;
   }
   const scopeBtn=event.target.closest('[data-search-scope]');
-  if(scopeBtn && Object.hasOwn(SEARCH_SCOPES,scopeBtn.dataset.searchScope)){
-    searchScope=scopeBtn.dataset.searchScope;searchLimit=100;clearDictionary();render();
-    main.querySelector('[data-search-scope="'+searchScope+'"]')?.focus({preventScroll:true});
+  if (scopeBtn?.dataset.searchScope) {
+    const scope = scopeBtn.dataset.searchScope;
+    changeSearchScope(scope, `[data-search-scope="${scope}"]`);
     return;
   }
   if (event.target.closest('[data-action="search-more"]')) {
     const firstNew = searchLimit;
     searchLimit += 100;
     updateSearchResults();
-    main.querySelectorAll('.search-result')[firstNew]?.focus();
+    const links = main.querySelectorAll('.search-result');
+    (Array.from(links).find(link => Number(link.dataset?.hit) === firstNew) || links[firstNew])?.focus();
   }
   if (event.target.closest('[data-action="discover-retry"]')) {
     void discoverWordbooks(true);
