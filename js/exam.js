@@ -171,13 +171,19 @@
   // Test order: Part 1 people photos before object photos; Part 7 2→3→4-question single sets, then double, then triple.
   const EXAM_ORDER = {1:q => q.photoType === 'object' ? 1 : 0, 7:set => ({single:0, double:10, triple:20})[set.setType] + set.questions.length};
 
+  function examBatches(part, pool) {
+    if (part !== 7) return [[pool, EXAM_PARTS[part].size]];
+    return [[pool.filter(set => set.setType === 'single'), 10],
+      [pool.filter(set => set.setType !== 'single'), 5]];
+  }
+
   function makeExamSession(part, mode) {
     stopExamAudio();
     const pool = examPool(part, mode === 'wrong');
-    let questions = part === 7 && mode === 'set'
-      ? [...Core.selectExamQuestions(pool.filter(set => set.setType === 'single'), 10, examDifficulty), ...Core.selectExamQuestions(pool.filter(set => set.setType !== 'single'), 5, examDifficulty)]
-      : Core.selectExamQuestions(pool, mode === 'wrong' ? pool.length : EXAM_PARTS[part].size, examDifficulty);
-    if (EXAM_ORDER[part]) questions = questions.sort((a, b) => EXAM_ORDER[part](a) - EXAM_ORDER[part](b));
+    const questions = mode === 'set'
+      ? examBatches(part, pool).flatMap(([items, size]) => Core.selectExamQuestions(items, size, examDifficulty, Math.random, examState.answers))
+      : Core.selectExamQuestions(pool, pool.length, examDifficulty);
+    if (EXAM_ORDER[part]) questions.sort((a, b) => EXAM_ORDER[part](a) - EXAM_ORDER[part](b));
     examSession = {type:examTypeFilter[part] || '', route:`#/exam/${part}/${mode}`, part, mode, questions, index:0, selected:null, answered:false, finished:false, results:[], skipped:0, picks:examPicks(questions[0]), active:0, audioPlaying:false, audioStatus:examAudioIdle(part), heard:false, audioFallback:false};
     if (questions[0]?.questions) examSession.active = examTargets(questions[0])[0] ?? 0;
   }
@@ -199,18 +205,31 @@
     startExam(part, 'set', type);
   }
 
+  function examSelectionNote(part, pool) {
+    if (!pool.length) return '선택한 조건에 맞는 문제가 없어요';
+    const times = Core.examAnswerTimes(pool, examState.answers);
+    const unseen = pool.length - times.size;
+    const unit = EXAM_PARTS[part].sets ? '세트' : '문제';
+    if (unseen) return `안 푼 ${unit} ${unseen}개 · 안 푼 ${unit}부터 나와요`;
+    const done = unit === '세트' ? '모든 세트에 답한 기록이 있어요' : '모두 풀었어요';
+    return [...times.values()].some(at => at !== null)
+      ? `${done} · 오래전에 푼 ${unit}부터 다시 나와요`
+      : `${done} · 무작위로 다시 나와요`;
+  }
+
   function renderExamHome() {
     return `${intro('', '토익 문제', 'Part 1~4 듣기 · Part 5~7 읽기')}${renderMockHome()}<h2 class="exam-section-title">파트별 연습</h2><div class="level-filter exam-filter" role="group" aria-label="문제 난이도">${EXAM_LEVELS.map((label, level) => `<button class="level-chip" data-action="exam-level" data-level="${level}" aria-pressed="${examDifficulty === level}">${label}</button>`).join('')}</div>
       <p class="exam-note">${examDifficulty ? '선택한 난이도의 문제로 세트를 구성해요' : '실전 세트 난이도 · 쉬움 25% · 보통 45% · 어려움 30%'}</p>
       <div class="exam-parts">${Object.keys(EXAM_PARTS).map(Number).map(part => {
-        const bank = examBanks[part], info = EXAM_PARTS[part], unit = info.sets ? '세트' : '문항';
-        const stats = examStatsFor(part, bank.questions), pool = examPool(part), wrong = examPool(part, true), size = Math.min(info.size, pool.length);
+        const bank = examBanks[part], info = EXAM_PARTS[part];
+        const stats = examStatsFor(part, bank.questions), pool = examPool(part), wrong = examPool(part, true);
+        const size = examBatches(part, pool).reduce((total, [items, limit]) => total + Math.min(items.length, limit), 0);
         return `<section class="exam-card" data-exam-part="${part}"><div class="exam-card-heading"><h2>Part ${part} · ${info.name}</h2>${icon(part >= 5 ? 'book-open' : 'headphones')}</div>
           ${bank.status === 'empty' ? '<p class="exam-note">준비 중 · 문제를 만들고 있어요</p>' : bank.status === 'error' ? `<p class="exam-note">문제를 불러오지 못했어요. 연결을 확인한 뒤 다시 시도해 주세요.</p><button class="full" data-action="exam-reload" data-part="${part}">다시 불러오기</button>`
             : bank.status !== 'ready' ? '<p class="exam-note">문제를 불러오는 중</p>'
             : `<div class="exam-mini-stats"><span>푼 문제 <strong>${stats.solved} / ${examTypeFilter[part] ? stats.total : Math.max(info.total, stats.total)}</strong></span><span>첫 시도 정답률 <strong>${stats.solved ? `${stats.firstAccuracy}%` : '–'}</strong></span></div>
               <label class="exam-type-filter">문항 유형<select data-exam-type="${part}" aria-label="Part ${part} 문항 유형"><option value="">전체 유형</option>${[...new Set(bank.questions.flatMap(e => (e.questions || [e]).map(q => q.type || q.photoType)))].map(type => `<option value="${escape(type)}" ${examTypeFilter[part] === type ? 'selected' : ''}>${escape(EXAM_TYPES[type] || type)}</option>`).join('')}</select></label><div class="button-row"><button class="primary" data-action="exam-start" data-part="${part}" data-mode="set" aria-label="Part ${part} ${EXAM_LEVELS[examDifficulty]} 실전 세트 시작" ${!pool.length ? 'disabled' : ''}>실전 세트 <span class="exam-button-count">${info.sets ? `${size}세트${info.per && !examTypeFilter[part] ? ` · ${size * info.per}문항` : ''}` : `${size}문항`}</span></button><button data-action="exam-start" data-part="${part}" data-mode="wrong" ${!wrong.length ? 'disabled' : ''}>틀린 ${info.sets ? '세트' : '문제'} ${wrong.length}</button></div>
-              <p class="exam-note">${examTypeFilter[part] ? `선택한 유형 ${stats.total}문항 제공 · 선택한 유형만 연습하고 채점해요` : stats.total < info.total ? `현재 ${info.sets ? `${bank.questions.length}세트 ` : ''}${stats.total}문항 제공 · 세트는 제공된 문항으로 구성해요` : `${pool.length}${unit} 중 무작위 추출 · 실전 ${info.size}${unit}`}</p>`}</section>`;
+              <p class="exam-note">${examSelectionNote(part, pool)}${examTypeFilter[part] && pool.length ? ' · 선택한 유형만 연습하고 채점해요' : ''}</p>`}</section>`;
       }).join('')}</div>`;
   }
 

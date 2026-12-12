@@ -709,7 +709,37 @@
     return merged;
   }
 
-  function selectExamQuestions(questions, count, difficulty = 0, rand = Math.random) {
+  // A partly answered set counts once, at its last answered subquestion.
+  // A null timestamp records an attempt with no known date.
+  function examAnswerTimes(questions, answers) {
+    var times = new Map();
+    questions.forEach(function (question) {
+      function record(id) {
+        if (!Object.hasOwn(answers, id)) return;
+        var at = answers[id].at;
+        if (Number.isFinite(at)) times.set(question.id, Math.max(times.get(question.id) ?? 0, at));
+        else if (!times.has(question.id)) times.set(question.id, null);
+      }
+      if (question.questions) {
+        question.questions.forEach(function (_, i) { record(question.id + '-' + (i + 1)); });
+      } else record(question.id);
+    });
+    return times;
+  }
+
+  function examDifficultyQuotas(size) {
+    // Largest remainders preserve the 25/45/30 mix at both 30 and 25 questions.
+    var raw = [.25, .45, .30].map(function (weight) { return size * weight; });
+    var quotas = raw.map(Math.floor);
+    var order = [0, 1, 2].sort(function (a, b) {
+      return (raw[b] - quotas[b]) - (raw[a] - quotas[a]) || a - b;
+    });
+    var extra = size - quotas.reduce(function (sum, value) { return sum + value; }, 0);
+    order.slice(0, extra).forEach(function (index) { quotas[index] += 1; });
+    return quotas;
+  }
+
+  function selectExamQuestions(questions, count, difficulty = 0, rand = Math.random, answers) {
     if (!Array.isArray(questions)) throw new TypeError('Questions must be an array');
     if (!Number.isInteger(count) || count < 0 || ![0, 1, 2, 3].includes(difficulty)) {
       throw new RangeError('Invalid exam selection');
@@ -722,15 +752,34 @@
       return true;
     });
     var size = Math.min(count, pool.length);
+    if (answers && size) {
+      var times = examAnswerTimes(pool, answers);
+      var unseen = pool.filter(function (q) { return !times.has(q.id); });
+      if (unseen.length < size) {
+        // Shuffle ties and undated records, then fill the remaining level quotas oldest first.
+        var retries = shuffle(pool.filter(function (q) { return times.has(q.id); }), rand);
+        retries.sort(function (a, b) { return (times.get(a.id) ?? Infinity) - (times.get(b.id) ?? Infinity); });
+        var needed = examDifficultyQuotas(size);
+        unseen.forEach(function (q) { needed[q.difficulty - 1] -= 1; });
+        var repeatCount = size - unseen.length;
+        var preferred = new Set();
+        for (var q of retries) {
+          if (needed[q.difficulty - 1] <= 0) continue;
+          preferred.add(q);
+          needed[q.difficulty - 1] -= 1;
+          if (preferred.size === repeatCount) break;
+        }
+        // If a level runs out, take the oldest remaining items regardless of level.
+        for (var retry of retries) {
+          if (preferred.size === repeatCount) break;
+          preferred.add(retry);
+        }
+        return shuffle(unseen, rand).concat(retries.filter(function (item) { return preferred.has(item); }));
+      }
+      pool = unseen;
+    }
     if (difficulty || !size) return shuffle(pool, rand).slice(0, size);
-    // Largest remainders preserve the 25/45/30 mix at both 30 and 25 questions.
-    var raw = [.25, .45, .30].map(function (weight) { return size * weight; });
-    var quotas = raw.map(Math.floor);
-    var order = [0, 1, 2].sort(function (a, b) {
-      return (raw[b] - quotas[b]) - (raw[a] - quotas[a]) || a - b;
-    });
-    var extra = size - quotas.reduce(function (sum, value) { return sum + value; }, 0);
-    order.slice(0, extra).forEach(function (index) { quotas[index] += 1; });
+    var quotas = examDifficultyQuotas(size);
     var selected = [];
     [1, 2, 3].forEach(function (level, index) {
       selected.push.apply(selected, shuffle(pool.filter(function (question) {
@@ -1245,6 +1294,7 @@
     wordSenses: wordSenses,
     clozeCorrect: clozeCorrect,
     examSetStats: examSetStats,
+    examAnswerTimes: examAnswerTimes,
     selectExamQuestions: selectExamQuestions,
     validExamState: validExamState,
     recordExamAnswer: recordExamAnswer,
