@@ -288,7 +288,7 @@
   .day-intro h1 { font-size: 26px; line-height: 1.5; font-weight: 500; }
   .day-intro .page-intro p, .day-intro .study-mobile, .day-actions .day-cards-cta .icon,
   .day-actions .day-extra-modes .icon, .day-word-heading h2, .day-words .confused-badge { display: none; }
-  .day-intro .study-wide[hidden], .day-counts[hidden], .day-words .day-status[hidden] { display: block !important; }
+  .day-intro .study-wide[hidden], .day-words .day-status[hidden] { display: block !important; }
   .day-description { color: var(--secondary); font-size: 13px; margin-top: 2px; }
   .day-actions, .day-actions :is(.day-alt-modes, .day-quiz-modes, .day-extra-modes) { display: contents; }
   .day-actions :is(button, .context-practice-link), .day-word-heading .toggle-label {
@@ -315,11 +315,21 @@
   .day-actions .context-practice-link { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; }
   .day-actions .context-practice-link small { font-size: 11px; }
   .day-word-heading { display: flex; flex-wrap: wrap; margin: 0; border-bottom: 1px solid var(--line); gap: 0 10px; }
-  .day-counts { font-size: 13px; }
-  .day-counts span { display: inline-block; color: var(--secondary); margin: 0 16px 0 0; padding: 8px 0; }
-  .day-counts span:last-child { margin: 0; }
-  .day-counts span:first-child { color: var(--ink); font-weight: 500; border-bottom: 2px solid var(--ink); }
-  .day-counts b { color: var(--secondary); font-size: 12px; font-weight: 400; }
+  .day-counts { display: flex; flex-wrap: wrap; gap: 0 12px; font-size: 13px; }
+  .day-counts button {
+    min-height: 44px; min-width: 44px; padding: 6px 2px 4px;
+    border: 0; border-bottom: 2px solid transparent; border-radius: 0;
+    color: var(--secondary); background: transparent; font-size: inherit; font-weight: 400;
+  }
+  .day-counts button[aria-pressed=true] { color: var(--primary); border-bottom-color: currentColor; font-weight: 600; }
+  .day-counts b { font-size: 12px; font-weight: inherit; font-variant-numeric: tabular-nums; }
+  .day-filter-empty { grid-column: 1 / -1; padding: 32px 12px; color: var(--secondary); font-size: 14px; text-align: center; }
+  .day-steps {
+    grid-column: 1 / -1; order: 3; width: 100%; display: flex; flex-wrap: wrap;
+    gap: 8px; margin-top: 12px;
+  }
+  .day-steps .button-link, .stack .day-next { gap: 6px; font-size: 14px; }
+  .day-steps .day-next { margin-left: auto; color: var(--primary); }
   .day-word-heading input { margin: 0; width: 16px; height: 16px; accent-color: var(--primary); }
   html[data-page=day] .day-words.word-list {
     display: grid;
@@ -405,11 +415,9 @@
   .day-words .word-content .word-meaning { margin-top: -6px; }
   .day-words .word-content .meaning-examples[open] { margin-top: 6px; }
   .day-words .word-content .meaning-examples:not([open]) summary { margin-top: -6px; }
-  main:has(.context-practice-link) .day-counts { font-size: 12px; }
-  main:has(.context-practice-link) .day-counts span { margin-right: 6px; }
+  .day-counts { width: 100%; justify-content: space-between; gap: 0 2px; }
   main:has(.context-practice-link) .day-word-heading { column-gap: 4px; }
   main:has(.context-practice-link) .toggle-label { font-size: 12px; gap: 4px; padding: 0; }
-  main:has(.context-practice-link) .day-counts b { font-size: 11px; }
   html[data-page=day] .app-shell:has(.day-intro) > .brand-bar { position: static; padding-left: 20px; }
   html[data-page=day] .app-shell:has(.day-intro) .brand { display: flex; }
   .day-intro > .back-link { color: var(--primary); margin: -2px 0 10px -12px; gap: 4px; min-height: 44px; font-size: 14px; }
@@ -446,7 +454,6 @@
   .day-actions .day-card-resume { justify-content: end; order: 0; }
   .day-actions + .german-guide { margin: 0; }
   .day-counts { font-size: 14px; }
-  .day-counts span { margin-right: 20px; }
   html[data-page] main :is(.day-words, .saved-list .word-list) {
     display: grid;
     grid-template-columns: repeat(var(--study-columns, 2), minmax(0, 1fr));

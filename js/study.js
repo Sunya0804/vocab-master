@@ -239,38 +239,79 @@
     input.dataset.rating = studyStatus(pkg.id, word);
     row.querySelector('.day-status').textContent = dayStatus(pkg.id, word);
     main.querySelector('.day-known').textContent = words.filter(word => isKnown(pkg.id, word)).length;
-    main.querySelector('.day-counts').innerHTML = dayCounts(pkg.id, words);
+    const active = main.querySelector('[data-day-filter][aria-pressed="true"]');
+    applyDayFilter(active.dataset.dayFilter, pkg.id, words);
+    if (row.hidden) active.focus({preventScroll:true});
   }
   document.addEventListener?.('change', event => {
     if (event.target.dataset?.action === 'known') updateDaySummary(event);
   });
   document.addEventListener?.('click', event => {
+    const filter = event.target.closest?.('[data-day-filter]');
+    if (filter) {
+      const {pkg, day} = filter.parentElement.dataset;
+      applyDayFilter(filter.dataset.dayFilter, pkg, Core.studyUnit(findPackage(pkg), day).words);
+      return;
+    }
     if (event.target.closest?.('.star-button')) updateDaySummary(event);
     if (event.target.closest?.('[data-action="quiz-cards"]') && session?.type === 'quiz' && !session.questions.length) {
       startSession('cards', session.items, {returnHash:session.returnHash, label:session.label});
     }
   });
 
-  function dayCounts(pkgId, words) {
-    const totals = {'전체':words.length, '별표':0, '몰라요':0, '헷갈려요':0, '알아요':0};
-    for (const word of words) {
-      const status = dayStatus(pkgId, word);
-      if (Object.hasOwn(totals, status)) totals[status]++;
-      if (isStarred(pkgId, word)) totals['별표']++;
-    }
-    return Object.entries(totals).map(([label, n]) => `<span>${label} <b>${n}</b></span>`).join('');
+  const dayFilters = {all:'전체', starred:'별표', wrong:'몰라요', confused:'헷갈려요', known:'알아요'};
+
+  function daySelection(pkgId, words, filter) {
+    const counts = {all:words.length, starred:0, wrong:0, confused:0, known:0};
+    const visible = words.map(word => {
+      const status = studyStatus(pkgId, word), starred = isStarred(pkgId, word);
+      if (status) counts[status]++;
+      if (starred) counts.starred++;
+      return filter === 'all' || (filter === 'starred' ? starred : status === filter);
+    });
+    return {counts, visible};
   }
 
-  function dayWordRow(pkgId, day, word, index) {
+  // Keep rows in their original order: search and the known checkbox use Day indices.
+  function applyDayFilter(filter, pkgId, words) {
+    const {counts, visible} = daySelection(pkgId, words, filter);
+    main.querySelectorAll('[data-day-filter]').forEach(button => {
+      const key = button.dataset.dayFilter;
+      button.setAttribute('aria-pressed', String(key === filter));
+      button.querySelector('b').textContent = counts[key];
+    });
+    main.querySelectorAll('.day-words > .word-row').forEach((row, index) => { row.hidden = !visible[index]; });
+    main.querySelector('.day-filter-empty').hidden = counts[filter] > 0;
+  }
+
+  function dayWordRow(pkgId, day, word, index, visible) {
     // Keep the original disclosure and its speech controls; use the example as its wide label.
     const content = wordHTML(word, meaningsHidden, true, pkgId, {showConfused:true});
     const preview = `<summary><span>예문 보기</span><span class="day-preview study-wide" hidden lang="${escape(packageLang(pkgId))}" title="${escape(word[3])}">${escape(word[3])}</span></summary>`;
-    return `<li class="word-row">
+    return `<li class="word-row"${visible ? '' : ' hidden'}>
       <div class="word-content">${word[3] ? content.replace('<summary>예문 보기</summary>', () => preview) : content}</div>
       ${speaker(word[0], pkgId)}${starButton(word, pkgId)}
       <label class="check-label"><input type="checkbox" data-action="known" data-pkg="${escape(pkgId)}" data-day="${escape(day)}" data-index="${index}" data-rating="${studyStatus(pkgId, word)}" aria-label="${escape(word[0])} 알아요" ${isKnown(pkgId, word) ? 'checked' : ''}>
         <span class="day-status study-wide" hidden>${dayStatus(pkgId, word)}</span></label>
     </li>`;
+  }
+
+  function dayStep(pkg, day, step) {
+    const next = Number(day) + step;
+    if (!/^\d+$/.test(day) || next < 0 || !Core.studyUnit(pkg, next)) return '';
+    return step < 0
+      ? `<a class="button-link" href="${dayHash(pkg.id, next)}">${icon('arrow-left')} 이전 Day</a>`
+      : `<a class="button-link day-next" href="${dayHash(pkg.id, next)}">다음 Day ${icon('arrow-right')}</a>`;
+  }
+
+  function dayResultActions(run) {
+    if (!run.dayKey || run.review || run.route?.startsWith('#/practice/')) return '';
+    const day = run.dayKey.split(':').at(-1);
+    const pkg = findPackage(run.items[0].pkgId);
+    if (!pkg?.words || !/^\d+$/.test(day)) return '';
+    const quiz = run.type === 'cards'
+      ? `<button class="primary" data-action="start-quiz" data-pkg="${escape(pkg.id)}" data-day="${day}" data-mode="en2ko">퀴즈로 확인</button>` : '';
+    return quiz + dayStep(pkg, day, 1);
   }
 
   // day: unit key from the route (Day number or "t<n>" topic); unit: Core.studyUnit(pkg, day).
@@ -283,6 +324,13 @@
     const cardDraft = Core.cardDraftFor(state, pkg.id, day, words);
     const progress = cardDraft ? `<div class="day-card-resume"><small id="day-card-progress">${cardDraft.answers.length} / ${cardDraft.total}장 평가함</small><button class="day-card-restart" data-action="restart-cards" ${origin}>처음부터</button></div>` : '';
     const level = /^\d+$/.test(day) ? Core.dayLevels(pkg)[day] : null;
+    const previous = main?.querySelector?.('.day-counts');
+    const filter = previous?.dataset?.pkg === pkg.id && previous.dataset.day === String(day)
+      ? previous.querySelector('[aria-pressed="true"]')?.dataset.dayFilter || 'all' : 'all';
+    const {counts, visible} = daySelection(pkg.id, words, filter);
+    const steps = dayStep(pkg, day, -1) + dayStep(pkg, day, 1);
+    const filters = Object.entries(dayFilters).map(([key, label]) =>
+      `<button type="button" data-day-filter="${key}" aria-controls="day-words" aria-pressed="${key === filter}">${label} <b>${counts[key]}</b></button>`).join('');
     return `<header class="day-intro"><a class="back-link" href="#/home">${icon('arrow-left')} <span class="study-mobile">단어장으로</span><span class="study-wide" hidden>${escape(pkg.name)}</span></a>${intro(pkg.name, label, `${words.length}개 단어`)}
       <div class="study-wide day-description" hidden>${words.length}단어${level ? ' · ' + escape(level) : ''} · 외움 <span class="day-known">${words.filter(word => isKnown(pkg.id, word)).length}</span> / ${words.length}</div></header>
       <div class="day-actions"><button class="primary day-cards-cta" data-action="start-cards" ${origin}${cardDraft ? ' aria-describedby="day-card-progress"' : ''}>${cardDraft ? '카드 이어 풀기' : '카드 학습 시작'} ${icon('arrow-right')}</button>
@@ -296,8 +344,10 @@
         ${!supportsSpeech ? '<p class="session-note" id="day-no-speech">이 브라우저는 음성 합성을 지원하지 않아요.</p>' : ''}
       </div>
       ${/^german-(?:a[12]|b[12]|c[12])$/.test(pkg.id) ? '<details class="german-guide"><summary>독일어 문법 표시 읽기</summary><p><b>관사와 성:</b> 사전형에서 der는 남성, die는 여성, das는 중성이에요. 문법상 성은 사람이나 동물의 성별과 항상 같지 않아요. 예: das Mädchen(소녀).</p><p><b>복수:</b> 주격 복수 관사는 die예요. 같은 단어라도 뜻에 따라 복수형이 다를 수 있어요. die Bank는 은행이면 Banken, 벤치면 Bänke예요.</p><p><b>분리 동사·격:</b> anrufen(전화하다)은 평서문에서 Ich rufe dich an.처럼 갈라져요. mit는 여격, für는 대격과 쓰여요.</p></details>' : ''}
-      <div class="section-heading day-word-heading"><h2>오늘의 단어 <span class="pill">${words.length}</span></h2><div class="day-counts study-wide" hidden>${dayCounts(pkg.id, words)}</div><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
-      <ul class="word-list day-words">${words.map((word, index) => dayWordRow(pkg.id, day, word, index)).join('')}</ul>`;
+      <div class="section-heading day-word-heading"><h2>오늘의 단어 <span class="pill">${words.length}</span></h2><div class="day-counts" role="group" aria-label="단어 필터" ${origin}>${filters}</div><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
+      <ul class="word-list day-words" id="day-words">${words.map((word, index) => dayWordRow(pkg.id, day, word, index, visible[index])).join('')}
+        <li class="day-filter-empty"${counts[filter] ? ' hidden' : ''}><span role="status">이 필터에 해당하는 단어가 없어요.</span></li></ul>
+      ${steps ? `<nav class="day-steps" aria-label="Day 이동">${steps}</nav>` : ''}`;
   }
 
   function startSession(type, items, options = {}) {
@@ -382,6 +432,7 @@
           ${undo}
           <button class="secondary" data-action="unknown-quiz" ${!s.unknown.length ? 'disabled' : ''}>모르는 단어 퀴즈${s.unknown.length ? ` · ${s.unknown.length}개` : ''}</button>
           <button class="secondary" data-action="session-confused-quiz" ${!s.confused.length ? 'disabled' : ''}>헷갈리는 단어 퀴즈${s.confused.length ? ` · ${s.confused.length}개` : ''}</button>
+          ${dayResultActions(s)}
           <button data-action="return">돌아가기</button></div>`;
     }
     const item = s.items[s.index];
@@ -424,7 +475,7 @@
     }
     if (s.index >= s.questions.length) {
       const score = Math.round(s.correct / s.questions.length * 100);
-      return `${back(s.returnHash, '돌아가기')}${intro('', s.type === 'cloze' ? '예문 빈칸 결과' : '퀴즈 결과')}<section class="result-hero"><span class="eyebrow">퀴즈 점수</span><div class="result-score">${score}<small> 점</small></div><p>${s.questions.length}문제 중 ${s.correct}개 정답 · ${escape(s.label)}</p>${s.type === 'cloze' ? `<p>힌트 사용 ${s.hinted}문제</p>` : ''}</section><div class="stack"><button class="secondary" data-action="retry-quiz" ${!s.missed.length ? 'disabled' : ''}>틀린 것만 다시${s.missed.length ? ` · ${s.missed.length}개` : ''}</button><button data-action="return">돌아가기</button></div><div class="section-heading"><h2>틀린 단어</h2><small>${s.missed.length}개</small></div>${s.missed.length ? `<ul class="word-list">${s.missed.map(item => `<li class="word-row"><div class="word-content">${wordHTML(item.word, false, false, item.pkgId)}</div>${speaker(item.word[0], item.pkgId)}</li>`).join('')}</ul>` : '<p class="session-note">틀린 단어가 없어요. 다음 Day에도 도전해 보세요.</p>'}`;
+      return `${back(s.returnHash, '돌아가기')}${intro('', s.type === 'cloze' ? '예문 빈칸 결과' : '퀴즈 결과')}<section class="result-hero"><span class="eyebrow">퀴즈 점수</span><div class="result-score">${score}<small> 점</small></div><p>${s.questions.length}문제 중 ${s.correct}개 정답 · ${escape(s.label)}</p>${s.type === 'cloze' ? `<p>힌트 사용 ${s.hinted}문제</p>` : ''}</section><div class="stack"><button class="secondary" data-action="retry-quiz" ${!s.missed.length ? 'disabled' : ''}>틀린 것만 다시${s.missed.length ? ` · ${s.missed.length}개` : ''}</button>${dayResultActions(s)}<button data-action="return">돌아가기</button></div><div class="section-heading"><h2>틀린 단어</h2><small>${s.missed.length}개</small></div>${s.missed.length ? `<ul class="word-list">${s.missed.map(item => `<li class="word-row"><div class="word-content">${wordHTML(item.word, false, false, item.pkgId)}</div>${speaker(item.word[0], item.pkgId)}</li>`).join('')}</ul>` : '<p class="session-note">틀린 단어가 없어요. 다음 Day에도 도전해 보세요.</p>'}`;
     }
     const question = s.questions[s.index];
     const meaningHint = s.mode === 'en2ko' && additionalSenses(question.word, question.pkgId).length
