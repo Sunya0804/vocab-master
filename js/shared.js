@@ -8,10 +8,11 @@
   let Core, state, storage, preferenceStorage, builtins = [], selectedPackage = '', session = null;
   const LEGACY_LEARNING_KEY = 'vocab-master-v1';
   const LEARNING_KEY = 'vocab-master-learning-v2';
+  const CLOZE_UNKNOWN_KEY = 'vocab-master-cloze-unknown-v1';
   const PREFERENCE_KEY = 'vocab-master-preferences-v1';
   let learningStorage;
   const studyStore = () => learningStorage || storage;
-  const studyKeys = () => [learningStorage ? LEARNING_KEY : LEGACY_LEARNING_KEY, PREFERENCE_KEY];
+  const studyKeys = () => [learningStorage ? LEARNING_KEY : LEGACY_LEARNING_KEY, CLOZE_UNKNOWN_KEY, PREFERENCE_KEY];
   let savedState = null;
   let selectedLevels = Object.create(null);
   // Last wordbook per language name, so the language switch returns to it.
@@ -87,7 +88,29 @@
       // Leave the source unchanged, including malformed bytes for recovery.
       if (io.getItem(LEARNING_KEY) === null && !Core.saveState(adapter, loaded)) throw new Error('Learning migration unavailable');
     }
-    return adapter;
+    // Older running app versions can still save v2 learning state. Keep this
+    // new queue in a separate physical key, but merge it with existing backups.
+    return {
+      getItem(key) {
+        const raw=adapter.getItem(key);
+        if(key!==LEGACY_LEARNING_KEY||raw===null)return raw;
+        const queue=io.getItem(CLOZE_UNKNOWN_KEY);
+        if(queue===null)return raw;
+        try {
+          const parsed=JSON.parse(raw);
+          if(!isObject(parsed))return raw;
+          parsed.clozeUnknown=JSON.parse(queue);
+          return JSON.stringify(parsed);
+        } catch (_) { return raw; }
+      },
+      setItem(key,value) {
+        if(key!==LEGACY_LEARNING_KEY)return adapter.setItem(key,value);
+        const {clozeUnknown,...legacy}=JSON.parse(value);
+        const queue=JSON.stringify(clozeUnknown||{}), previous=io.getItem(CLOZE_UNKNOWN_KEY);
+        if(queue!==previous&&(previous!==null||queue!=='{}'))io.setItem(CLOZE_UNKNOWN_KEY,queue);
+        adapter.setItem(key,JSON.stringify(legacy));
+      }
+    };
   }
 
   function loadSavedState({restoreSelection = false} = {}) {

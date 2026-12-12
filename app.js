@@ -290,11 +290,9 @@
       session.hint++;
       render();
       (main.querySelector('#cloze-hint:not(:disabled)') || main.querySelector('#cloze-input'))?.focus({preventScroll:true});
-    } else if (action === 'cloze-next' && session?.type === 'cloze' && session.answered) {
-      Object.assign(session, {index:session.index + 1, answered:false, hint:0, input:'', notice:'', lastCorrect:null});
-      render();
-      main.querySelector('#cloze-input, [data-action="retry-quiz"]:not(:disabled), [data-action="return"]')?.focus({preventScroll:true});
-    }
+    } else if(action==='cloze-unknown') gradeCloze(true);
+    else if(action==='cloze-hold') holdCloze();
+    else if(action==='cloze-next') nextCloze();
     else if (action === 'start-quiz') location.hash = `#/quiz/${path(pkgId)}/${day}/${button.dataset.mode}`;
     else if (action === 'reveal') { session.revealed = !session.revealed; render(); main.querySelector('[data-action="reveal"]')?.focus({preventScroll:true}); }
     else if (action === 'card-answer' && session?.type === 'cards' && !session.finished) rateCard(button);
@@ -303,6 +301,7 @@
     else if (action === 'unknown-quiz') startSession('quiz', session.unknown, {returnHash:session.returnHash, label:'모르는 단어 복습'});
     else if (action === 'session-confused-quiz') startSession('quiz', session.confused, {returnHash:session.returnHash, label:'헷갈리는 단어'});
     else if (action === 'retry-quiz') startSession(session.type, session.missed, {returnHash:session.returnHash, mode:session.mode, label:'틀린 단어 재도전'});
+    else if (action === 'cloze-unknown-retry') startSession('cloze',clozeUnknownItems(),{returnHash:'#/wrong',label:'모르는 예문 빈칸'});
     else if (action === 'wrong-cards') startSession('cards', reviewItems());
     else if (action === 'wrong-quiz') startSession('quiz', reviewItems());
     else if (action === 'wrong-cloze') startSession('cloze', reviewItems(), {label:'오답 예문 빈칸'});
@@ -516,7 +515,7 @@
       toast('이전 버전 탭의 학습은 새 기록에 합쳐지지 않아요. 열려 있는 단어장 탭을 새로고침해 주세요.');
       return;
     }
-    if (![null, LEARNING_KEY, PREFERENCE_KEY].includes(event.key)) return;
+    if (![null, LEARNING_KEY, CLOZE_UNKNOWN_KEY, PREFERENCE_KEY].includes(event.key)) return;
     clearTimeout(storageRefreshTimer);
     storageRefreshTimer = setTimeout(() => {
       const activeId = document.activeElement?.id;
@@ -539,7 +538,7 @@
 
   async function init() {
     Core = window.Core;
-    const required = ['chunkDays','dayLevels','wordId','cardUnitKey','cardDeckSignature','cardDraftFor','shuffle','buildQuiz','parseImport','defaultState','recordAnswer','recordConfused','markKnown','loadState','saveState','selectExamQuestions','validExamState','recordExamAnswer','examStats','examSetStats','mockScore','validMockState','wordSenses','localDay','addDays','logActivity','scheduleReview','seedReviews','dueReviews','toggleStar','streak','validLearningFields','mergeState'];
+    const required = ['chunkDays','dayLevels','wordId','cardUnitKey','cardDeckSignature','cardDraftFor','shuffle','buildQuiz','parseImport','defaultState','recordClozeAnswer','recordAnswer','recordConfused','markKnown','loadState','saveState','selectExamQuestions','validExamState','recordExamAnswer','examStats','examSetStats','mockScore','validMockState','wordSenses','localDay','addDays','logActivity','scheduleReview','seedReviews','dueReviews','toggleStar','streak','validLearningFields','mergeState'];
     if (!Core || required.some(name => typeof Core[name] !== 'function')) {
       main.innerHTML = empty('학습 기능을 준비하고 있어요', 'Core 모듈이 준비되면 새로고침해 주세요.');
       main.setAttribute('aria-busy', 'false');

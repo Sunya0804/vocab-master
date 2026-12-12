@@ -387,7 +387,7 @@ for (const mode of ['en2ko', 'ko2en']) {
 test('defaultState returns independent empty containers', () => {
   const first = Core.defaultState();
   const second = Core.defaultState();
-  const empty = { known: {}, wrong: {}, confused: {}, custom: [], progress: {}, cardDrafts: {}, review: {}, stars: {}, activity: {}, daily: { goal: 20 } };
+  const empty = { known: {}, wrong: {}, confused: {}, clozeUnknown: {}, custom: [], progress: {}, cardDrafts: {}, review: {}, stars: {}, activity: {}, daily: { goal: 20 } };
   assert.deepEqual(first, empty);
   first.known.word = true;
   first.wrong.word = {};
@@ -1098,3 +1098,24 @@ test('concurrent tab merge preserves new confused words and does not resurrect r
 
 console.log('\n' + passed + ' passed, ' + failed + ' failed');
 if (failed) process.exitCode = 1;
+
+test('cloze knows a correct word, preserves spacing for answers, and keeps explicit unknowns separate until cloze recall',()=>{
+  const state=Core.defaultState(), pkg='toeic', day='2026-12-12';
+  const word=['following week','다음 주','명','The team starts the following week.','팀은 그다음 주에 시작한다.'];
+  const id=Core.learningWordId(pkg,word);
+  const item=Core.clozeExample(word,false);
+  assert.deepEqual(item.segments.filter(part=>typeof part!=='string').map(part=>part.blank),['following','week']);
+  assert.equal(item.answer,'following week');
+  assert.ok(!Core.clozeCorrect('followingweek',item.answer,false));
+  assert.ok(Core.clozeCorrect(' following  week ',item.answer,false));
+  Core.recordClozeAnswer(state,pkg,word,false,day,{unknown:true});
+  assert.equal(state.clozeUnknown[id].ex,word[3]);
+  assert.equal(state.known[id],undefined);
+  Core.recordAnswer(state,pkg,word,true,day);Core.recordAnswer(state,pkg,word,true,day);
+  assert.equal(state.wrong[id],undefined);
+  assert.ok(state.clozeUnknown[id]);
+  Core.recordClozeAnswer(state,pkg,word,true,day);
+  assert.equal(state.known[id],true);
+  assert.equal(state.clozeUnknown[id],undefined);
+  assert.equal(state.activity[day].learned,1);
+});

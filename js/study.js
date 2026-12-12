@@ -149,7 +149,7 @@
       if (!next.questions.length) { toast('퀴즈를 만들 수 있는 단어가 없어요.'); return; }
     }
     if (type === 'cloze') {
-      next.questions = Core.shuffle(items.map(item => ({...item, ...clozeFor(item)})).filter(question => question.cloze));
+      next.questions = Core.shuffle(items.map(item => ({...item, ...(item.savedCloze||clozeFor(item))})).filter(question => question.cloze));
       Object.assign(next, {hint:0, hinted:0, input:'', notice:'', lastCorrect:null});
       if (!next.questions.length) { toast('예문 빈칸 문제를 만들 수 있는 단어가 없어요.'); return; }
     }
@@ -216,54 +216,131 @@
     }).join('')}</div><p class="answer-feedback">${s.answered ? s.selected === question.answer ? '정답이에요' : `정답: ${escape(question.answer)}` : '알맞은 답을 선택해 주세요'}</p><p class="session-note">오답은 2번 연속 맞히면 오답노트에서 졸업해요.</p>`;
   }
 
+  function clozeContrast(q,input) {
+    const lang=packageLang(q.pkgId);
+    const matching=packages().filter(pkg=>packageReady(pkg) && packageLang(pkg.id).split('-')[0]===lang.split('-')[0]);
+    const books=[...matching.filter(pkg=>pkg.id===q.pkgId),...matching.filter(pkg=>pkg.id!==q.pkgId)];
+    const info=globalThis.ClozeFeedback?.explain({input,answer:q.cloze.answer,head:q.word[0],lang,books});
+    if(!info)return '';
+    const answer=escape(q.cloze.answer), typed=escape(input.trim()), code=escape(lang);
+    const picked=`<strong lang="${code}">${typed}</strong>`;
+    const right=`<strong lang="${code}">${answer}</strong>`;
+    let body;
+    if(info.spacing)body=`<p>단어 사이의 띄어쓰기를 확인해 보세요. 이 빈칸의 정답은 ${right}예요.</p>`;
+    else if(info.unknown)body=`<p>${picked}: 불러온 단어장에서 뜻을 확인하지 못했어요. 철자와 문맥을 확인해 보세요.</p>`;
+    else body=`<p>${picked} · ${escape(info.meaning)}</p>${info.usage?`<p>${escape(info.usage)}</p>`:''}${info.example?`<p class="cloze-contrast-example">${escape(info.example)}${info.translation?` · ${escape(info.translation)}`:''}</p>`:''}`;
+    return `<aside class="cloze-contrast" aria-label="오답 표현 설명">${body}
+      <p>이 예문의 표현: ${right}${q.word[1]?` · ${escape(q.sense||q.word[1])}`:''}</p>
+      ${info.targetNote?`<p>${escape(info.targetNote)}</p>`:''}</aside>`;
+  }
+
   function renderCloze() {
     const s = session;
     if (s.index >= s.questions.length) return renderQuiz();
     const q = s.questions[s.index];
     const lang = escape(packageLang(q.pkgId));
-    // Hint letters run across blanks, so "a couple of" reveals "a" then "c".
-    const maxHint = Math.min(2, q.cloze.answer.replace(/ /g, '').length - 1);
-    let hintLeft = s.hint;
-    const sentence = q.cloze.segments.map(segment => {
-      if (typeof segment === 'string') return escape(segment);
-      if (s.answered) return `<strong>${escape(segment.blank)}</strong>`;
-      const shown = segment.blank.slice(0, hintLeft);
-      hintLeft -= shown.length;
-      return `<span class="cloze-blank"><span aria-hidden="true">${escape(shown)}${'_'.repeat(segment.blank.length - shown.length)}</span><span class="sr-only">빈칸 ${segment.blank.length}글자${shown ? `, ${escape(shown)}로 시작` : ''}</span></span>`;
+    // The example has one blank per word; preserve separators and do not count them.
+    const units=text=>Array.from(text.normalize('NFC'));
+    const letter=char=>/[\p{L}\p{N}]/u.test(char);
+    const groups=q.cloze.segments.filter(segment=>typeof segment!=='string');
+    const length=groups.reduce((sum,{blank})=>sum+units(blank).filter(letter).length,0);
+    const maxHint=Math.min(2,Math.max(0,length-1));
+    let hintLeft=s.hint;
+    const sentence=q.cloze.segments.map(segment=>{
+      if(typeof segment==='string')return escape(segment);
+      if(s.answered)return `<strong>${escape(segment.blank)}</strong>`;
+      const chars=units(segment.blank);
+      let shown='';
+      const mask=chars.map(char=>{
+        if(!letter(char))return char;
+        if(hintLeft>0){hintLeft--;shown+=char;return char;}
+        return '_';
+      }).join('');
+      return `<span class="cloze-blank"><span aria-hidden="true">${escape(mask)}</span><span class="sr-only">빈칸 ${chars.filter(letter).length}글자${shown ? `, ${escape(shown)}로 시작` : ''}</span></span>`;
     }).join('');
+    const shape=`총 ${length}글자${groups.length>1 ? ` · ${groups.length}단어` : ''}`;
     const feedback = !s.answered ? escape(s.notice || '예문 뜻을 보고 빈칸에 들어갈 단어를 입력해 주세요')
-      : s.lastCorrect ? `${icon('check')} 정답이에요`
+      : s.lastCorrect ? `${icon('check')} 정답이에요 · 학습 완료`
+      : s.skippedUnknown ? `${escape(s.notice || '모르겠어요로 저장했어요')} · 정답 <strong lang="${lang}">${escape(q.cloze.answer)}</strong>`
       : `${icon('x')} 오답이에요 · 정답 <strong lang="${lang}">${escape(q.cloze.answer)}</strong> · 내 답 <span lang="${lang}">${escape(s.input.trim())}</span>`;
     return `${back(s.returnHash, '퀴즈 나가기')}<div class="session-top"><span class="pill">예문 빈칸</span><p>문제 <strong>${s.index + 1}</strong> / ${s.questions.length}</p></div>${meter(s.index, s.questions.length, '예문 빈칸 진행')}
-      <section class="cloze-card${s.answered ? ` is-${s.lastCorrect ? 'correct' : 'incorrect'}` : ''}" aria-label="예문 빈칸 문제"><div class="example-line"><p class="cloze-sentence" lang="${lang}">${sentence}</p>${s.answered ? speaker(q.exWord[3], q.pkgId) : ''}</div>${q.exWord[4] ? `<p class="cloze-translation" lang="ko">${escape(q.exWord[4])}</p>` : ''}${s.answered ? `<div class="cloze-word"><span class="english" lang="${lang}">${escape(q.word[0])}</span>${posBadge(q.word)}${speaker(q.word[0], q.pkgId)}</div><p class="card-meaning">${escape(q.word[1])}</p>${q.sense ? `<p class="cloze-sense">이 예문의 뜻 · ${escape(q.sense)}</p>` : ''}` : ''}</section>
-      <form id="cloze-form" class="cloze-form" novalidate><label for="cloze-input">빈칸에 들어갈 ${escape(languageName(q.pkgId))} 단어</label><div class="cloze-row"><input id="cloze-input" type="text" lang="${lang}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="${escape(s.input)}" aria-describedby="cloze-feedback" ${s.answered ? 'readonly' : ''}><button type="submit" class="primary" ${s.answered ? 'disabled' : ''}>확인</button></div></form>
+      <section class="cloze-card${s.answered ? ` is-${s.lastCorrect ? 'correct' : 'incorrect'}` : ''}" aria-label="예문 빈칸 문제"><div class="example-line"><p class="cloze-sentence" lang="${lang}">${sentence}</p>${s.answered ? speaker(q.exWord[3], q.pkgId) : ''}</div>${s.answered ? '' : `<p class="cloze-shape" id="cloze-shape">${shape}</p>`}${q.exWord[4] ? `<p class="cloze-translation" lang="ko">${escape(q.exWord[4])}</p>` : ''}${s.answered ? `<div class="cloze-word"><span class="english" lang="${lang}">${escape(q.word[0])}</span>${posBadge(q.word)}${speaker(q.word[0], q.pkgId)}</div><p class="card-meaning">${escape(q.word[1])}</p>${q.sense ? `<p class="cloze-sense">이 예문의 뜻 · ${escape(q.sense)}</p>` : ''}` : ''}</section>
+      <form id="cloze-form" class="cloze-form" novalidate><label for="cloze-input">빈칸에 들어갈 ${escape(languageName(q.pkgId))} 단어</label><div class="cloze-row"><input id="cloze-input" type="text" lang="${lang}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="${escape(s.input)}" aria-describedby="cloze-feedback${s.answered ? '' : ' cloze-shape'}" ${s.answered ? 'readonly' : ''}><button type="submit" class="primary" ${s.answered ? 'disabled' : ''}>확인</button></div></form>
       <p id="cloze-feedback" class="answer-feedback">${feedback}</p>
-      ${s.answered ? `<button class="primary" id="cloze-next" data-action="cloze-next">${s.index + 1 >= s.questions.length ? '결과 보기' : '다음'} ${icon('arrow-right')}</button>` : `<button class="secondary" id="cloze-hint" data-action="cloze-hint" ${s.hint >= maxHint ? 'disabled' : ''}>힌트 보기 · ${s.hint}/${maxHint}</button><p class="session-note">힌트를 보면 첫 글자부터 최대 두 글자까지 보여요.</p>`}`;
+      ${s.answered && !s.lastCorrect && !s.skippedUnknown ? clozeContrast(q,s.input) : ''}
+      ${s.answered && s.skippedUnknown && s.clozeTimer ? '<div class="cloze-autonext"><p>잠시 뒤 다음 문제로 넘어가요.</p><button type="button" class="secondary" data-action="cloze-hold">자동 이동 멈추기</button></div>' : ''}
+      ${s.answered ? `<button class="primary" id="cloze-next" data-action="cloze-next">${s.index + 1 >= s.questions.length ? '결과 보기' : '다음'} ${icon('arrow-right')}</button>` : `<div class="cloze-tools"><button class="secondary" type="button" data-action="cloze-unknown">모르겠어요</button><button class="secondary" id="cloze-hint" data-action="cloze-hint" ${s.hint >= maxHint ? 'disabled' : ''}>힌트 보기 · ${s.hint}/${maxHint}</button></div><p class="session-note">힌트를 보면 첫 글자부터 최대 두 글자까지 보여요.</p>`}`;
   }
 
-  function gradeCloze() {
+  function gradeCloze(unknown=false) {
     const s = session;
     if (!s || s.type !== 'cloze' || s.answered || s.finished) return;
     const q = s.questions[s.index];
-    if (!s.input.trim()) { s.notice = '답을 입력해 주세요.'; render(); main.querySelector('#cloze-input')?.focus({preventScroll:true}); return; }
+    if (!unknown && !s.input.trim()) { s.notice = '답을 입력해 주세요.'; render(); main.querySelector('#cloze-input')?.focus({preventScroll:true}); return; }
     s.answered = true;
     s.notice = '';
-    s.lastCorrect = Core.clozeCorrect(s.input, q.cloze.answer, packageLang(q.pkgId).startsWith('de'));
-    Core.recordAnswer(state, q.pkgId, q.word, s.lastCorrect);
+    s.skippedUnknown=unknown;
+    s.lastCorrect = !unknown && Core.clozeCorrect(s.input, q.cloze.answer, packageLang(q.pkgId).startsWith('de'));
+    Core.recordClozeAnswer(state,q.pkgId,q.word,s.lastCorrect,undefined,{unknown,example:q.exWord,sense:q.sense});
     if (s.lastCorrect) s.correct++;
-    else s.missed.push({pkgId:q.pkgId, word:q.word});
+    else s.missed.push({pkgId:q.pkgId,word:q.word,savedCloze:{cloze:q.cloze,exWord:q.exWord,sense:q.sense}});
     if (s.hint) s.hinted++;
     if (s.index === s.questions.length - 1) completeSession();
-    persist();
+    const saved=persist();
+    if(!saved && unknown)s.notice='이 단어를 저장하지 못했어요.';
+    if(saved && unknown) {
+      const position=s.index;
+      s.clozeTimer=setTimeout(()=>{
+        s.clozeTimer=null;
+        if(session!==s||location.hash!==s.route||s.index!==position||!s.answered)return;
+        if(document.hidden){render();return;}
+        nextCloze();
+      },4500);
+    }
     render();
-    globalThis.AppSounds?.answer(s.lastCorrect);
+    if(!unknown)globalThis.AppSounds?.answer(s.lastCorrect);
     quizAnnouncement.textContent = `문제 ${s.index + 1}. ${s.lastCorrect ? '정답이에요' : `오답이에요. 정답: ${q.cloze.answer}`}`;
     main.querySelector('#cloze-next')?.focus({preventScroll:true});
   }
 
+  function holdCloze() {
+    const s=session;
+    if(s?.type!=='cloze'||!s.answered||!s.clozeTimer)return;
+    clearTimeout(s.clozeTimer);s.clozeTimer=null;
+    render();
+    main.querySelector('#cloze-next')?.focus({preventScroll:true});
+  }
+
+  function nextCloze() {
+    const s=session;
+    if(s?.type!=='cloze'||!s.answered)return;
+    clearTimeout(s.clozeTimer);
+    Object.assign(s,{index:s.index+1,answered:false,hint:0,input:'',notice:'',lastCorrect:null,skippedUnknown:false,clozeTimer:null});
+    render();
+    main.querySelector('#cloze-input, [data-action="retry-quiz"]:not(:disabled), [data-action="return"]')?.focus({preventScroll:true});
+  }
+
+  function clozeUnknownItems() {
+    return Object.values(state.clozeUnknown||{}).flatMap(entry=>{
+      const word=[entry.en,entry.ko,entry.pos,entry.ex,entry.exKo];
+      const cloze=Core.clozeExample(word,packageLang(entry.pkg).startsWith('de'));
+      return cloze?[{pkgId:entry.pkg,word,savedCloze:{cloze,exWord:word,sense:entry.sense}}]:[];
+    });
+  }
+
+  function renderUnknownCloze() {
+    const items=clozeUnknownItems();
+    if (!items.length) return '';
+    return `<section class="settings-section" aria-labelledby="cloze-unknown-heading"><h2 id="cloze-unknown-heading">예문 빈칸에서 모르겠어요 <span class="pill">${items.length}개</span></h2>
+      <p>‘모르겠어요’를 누른 단어만 모았어요. 예문 빈칸을 맞히면 이 목록에서 빠져요.</p>
+      <button class="primary full" data-action="cloze-unknown-retry">모르는 예문 빈칸 다시 풀기</button>
+      <details class="cloze-unknown-list"><summary>모아 둔 단어 보기</summary><ul>${items.map(({word,pkgId})=>`<li><strong lang="${escape(packageLang(pkgId))}">${escape(word[0])}</strong><span> · ${escape(word[1])}</span></li>`).join('')}</ul></details>
+    </section>`;
+  }
+
   function renderWrong() {
     const entries = wrongEntries();
-    return `${intro('', '오답노트', '2번 연속 맞힌 단어는 오답노트에서 빠져요')}<div class="section-heading"><h2>오답노트 <span class="pill">${entries.length}개</span></h2>${entries.length ? '<button class="danger" data-action="clear-wrong">전체 비우기</button>' : ''}</div>${entries.length ? `<div class="button-row"><button class="secondary" data-action="wrong-cards">오답 카드 학습</button><button class="secondary" data-action="wrong-quiz">오답 퀴즈</button><button class="secondary" data-action="wrong-cloze">예문 빈칸</button></div><p class="session-note">많이 틀린 단어부터 표시해요 · 모든 단어장 통합</p><ul class="word-list">${entries.map(([id, word]) => `<li class="word-row"><div class="word-content">${wordHTML(wrongWord(word), false, false, word.pkg)}<small>${escape(findPackage(word.pkg)?.name || '이전 단어장')} · 오답 ${word.miss}회 · 연속 정답 ${word.streak}/2</small></div>${speaker(word.en, word.pkg)}<button class="icon-button danger" data-action="delete-wrong" data-id="${escape(id)}" aria-label="${escape(word.en)} 오답노트에서 삭제">${icon('x')}</button></li>`).join('')}</ul>` : empty('오답노트가 비어 있어요', '학습 중 모르는 단어와 퀴즈에서 틀린 단어가 여기에 모여요.')}`;
+    return `${intro('', '오답노트', '2번 연속 맞힌 단어는 일반 오답 목록에서 빠져요')}${renderUnknownCloze()}<div class="section-heading"><h2>오답노트 <span class="pill">${entries.length}개</span></h2>${entries.length ? '<button class="danger" data-action="clear-wrong">전체 비우기</button>' : ''}</div>${entries.length ? `<div class="button-row"><button class="secondary" data-action="wrong-cards">오답 카드 학습</button><button class="secondary" data-action="wrong-quiz">오답 퀴즈</button><button class="secondary" data-action="wrong-cloze">예문 빈칸</button></div><p class="session-note">많이 틀린 단어부터 표시해요 · 모든 단어장 통합</p><ul class="word-list">${entries.map(([id, word]) => `<li class="word-row"><div class="word-content">${wordHTML(wrongWord(word), false, false, word.pkg)}<small>${escape(findPackage(word.pkg)?.name || '이전 단어장')} · 오답 ${word.miss}회 · 연속 정답 ${word.streak}/2</small></div>${speaker(word.en, word.pkg)}<button class="icon-button danger" data-action="delete-wrong" data-id="${escape(id)}" aria-label="${escape(word.en)} 오답노트에서 삭제">${icon('x')}</button></li>`).join('')}</ul>` : empty('오답노트가 비어 있어요', '학습 중 모르는 단어와 퀴즈에서 틀린 단어가 여기에 모여요.')}`;
   }
 
   function confusedItems() {

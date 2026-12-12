@@ -311,7 +311,7 @@
 
   // review: {id: {pkg, en, step, due}} · stars: {id: {pkg, en}} · activity: {"YYYY-MM-DD": {learned, reviewed, exam}} · daily: {goal}
   function defaultState() {
-    return { known: {}, wrong: {}, confused: {}, custom: [], progress: {}, cardDrafts: {}, review: {}, stars: {}, activity: {}, daily: { goal: DEFAULT_GOAL } };
+    return { known: {}, wrong: {}, confused: {}, clozeUnknown: {}, custom: [], progress: {}, cardDrafts: {}, review: {}, stars: {}, activity: {}, daily: { goal: DEFAULT_GOAL } };
   }
 
   // Store a small, exact sequence signature separately from scored Day completion.
@@ -370,6 +370,10 @@
     confused: function (id, e) {
       return validSavedWord(id, e) && typeof e.ko === 'string' && !!e.ko.trim()
         && Number.isSafeInteger(e.count) && e.count > 0 && Number.isSafeInteger(e.streak) && e.streak >= 0;
+    },
+    clozeUnknown: function (id, e) {
+      return validSavedWord(id, e) && typeof e.ko === 'string' && !!e.ko.trim()
+        && typeof e.ex === 'string' && !!e.ex.trim() && ['pos','exKo','sense'].every(key => typeof e[key] === 'string');
     },
     review: function (id, e) { return validSavedWord(id, e) && Number.isInteger(e.step) && e.step >= 0
       && e.step < REVIEW_INTERVALS.length && validDay(e.due)
@@ -523,6 +527,20 @@
     return state;
   }
 
+  function recordClozeAnswer(state, pkgId, word, correct, today, {unknown=false, example=word, sense=''} = {}) {
+    const pending=state.clozeUnknown ||= {};
+    const id=learningWordId(pkgId,word);
+    if(correct) {
+      markKnown(state,pkgId,word,true,today,{review:true});
+      delete pending[id];
+    } else {
+      recordAnswer(state,pkgId,word,false,today);
+      if(unknown)pending[id]={pkg:pkgId,en:canonicalWord(pkgId,word[0]),ko:word[1],pos:word[2]||'',
+        ex:example[3]||'',exKo:example[4]||'',sense};
+    }
+    return state;
+  }
+
   // Day-page checkbox keeps its existing semantics (no artificial quiz miss).
   function setLearningKnown(state, pkgId, word, checked, today = localDay()) {
     var id = learningWordId(pkgId, word);
@@ -640,7 +658,7 @@
   function mergeState(base, local, remote) {
     var merged = JSON.parse(JSON.stringify(remote));
     var equal = function (a, b) { return JSON.stringify(a) === JSON.stringify(b); };
-    ['known', 'wrong', 'confused', 'progress', 'cardDrafts', 'review', 'stars', 'activity'].forEach(function (field) {
+    ['known', 'wrong', 'confused', 'clozeUnknown', 'progress', 'cardDrafts', 'review', 'stars', 'activity'].forEach(function (field) {
       var baseEntries = base[field] || {}, localEntries = local[field] || {};
       if (!merged[field]) merged[field] = {};
       Object.keys(Object.assign({}, baseEntries, localEntries)).forEach(function (id) {
@@ -1257,7 +1275,7 @@
     seedReviews: seedReviews,
     toggleStar: toggleStar,
     streak: streak,
-    recordAnswer: recordAnswer,
+    recordAnswer: recordAnswer, recordClozeAnswer: recordClozeAnswer,
     recordConfused: recordConfused,
     markKnown: markKnown,
     loadState: loadState,
