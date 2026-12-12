@@ -100,5 +100,5 @@
     inFlight.set(url,task);
     return task;
   }
-  return Object.freeze({lookup,clean,validQuery,lexeme,CACHE,SERVICE});
+  return Object.freeze({lookup,localNote,clean,validQuery,lexeme,CACHE,SERVICE});
 });
