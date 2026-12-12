@@ -1,0 +1,99 @@
+@media (min-width:1024px) {
+  html[data-page=stats] main { max-width:1240px; padding:32px 40px 64px; }
+  .stats-desktop {
+    display:grid;
+    grid-template-columns:minmax(0, 1fr);
+    gap:20px;
+    font-size:14px;
+    line-height:21px;
+    font-variant-numeric:tabular-nums;
+    --stats-track:var(--progress-track, color-mix(in srgb, var(--ink) 8%, var(--surface)));
+  }
+  .stats-desktop header, .stats-links, .activity-legend {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+  .stats-desktop > header { align-items:flex-end; gap:16px; }
+  .stats-desktop .page-intro, .stats-desktop dl, .stats-desktop dd { margin:0; }
+  .stats-desktop h1 { font-size:28px; font-weight:500; line-height:42px; }
+  .stats-desktop .page-intro p { margin-top:6px; font-size:14px; }
+  .stats-desktop h2, .stats-desktop summary { font-size:14px; font-weight:500; line-height:21px; }
+  .stats-desktop summary { cursor:pointer; }
+  .stats-desktop summary:focus-visible { outline:2px solid var(--primary); outline-offset:4px; }
+  .stats-links { gap:0; background:var(--stats-track); padding:3px; border-radius:9px; }
+  .stats-links a:first-child { padding:0 8px; }
+  .stats-links a {
+    display:flex; align-items:center; gap:6px; margin:0; min-height:30px;
+    border-radius:7px; padding:0 14px; font-size:13px; color:var(--secondary);
+  }
+  .stats-links strong, .stats-parts a { color:var(--primary); font-weight:500; }
+  .stats-links a:hover { background:var(--surface); color:var(--ink); }
+  .stats-panel, .stats-metrics > div {
+    min-width:0; padding:24px; border:1px solid var(--line); border-radius:14px; background:var(--surface);
+  }
+  .stats-metrics { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:12px; }
+  .stats-metrics > div { padding:18px 20px; }
+  .stats-metrics dt, .stats-metrics span, .stats-metrics small, .stats-panel p { color:var(--secondary); }
+  .stats-metrics dd { padding-top:6px; font-size:28px; line-height:37px; font-weight:500; }
+  .stats-metrics span { font-size:15px; line-height:1; white-space:nowrap; }
+  .stats-metrics small { display:block; margin-top:4px; font-weight:400; line-height:18px; }
+  .stats-panel p { margin-top:14px; font-size:12px; line-height:18px; }
+  .stats-activity header { align-items:baseline; }
+  .stats-activity p { margin-top:2px; font-size:13px; line-height:19px; }
+  .activity-legend { gap:4px; font-size:12px; color:var(--secondary); }
+  .activity-legend i { width:12px; height:12px; border-radius:3px; background:currentColor; }
+  .activity-calendar { display:block; width:min(100%, 824px); margin-top:20px; margin-bottom:-1px; fill:currentColor; }
+  .activity-calendar text { fill:var(--secondary); font-size:10px; }
+  .activity-calendar .activity-month { font-size:11px; }
+  .activity-0 { color:var(--stats-track); }
+  .activity-1 { color:color-mix(in srgb, var(--primary) 20%, var(--surface)); }
+  .activity-2 { color:color-mix(in srgb, var(--primary) 44%, var(--surface)); }
+  .activity-3 { color:color-mix(in srgb, var(--primary) 73%, var(--surface)); }
+  .activity-4 { color:var(--primary); }
+  .activity-calendar rect:hover { stroke:var(--ink); }
+  .stats-breakdown { display:flex; flex-wrap:wrap; gap:20px; margin-bottom:clamp(20px, 8.5vh, 80px); }
+  .stats-parts { flex:3 1 470px; }
+  .stats-scores { flex:2 1 370px; }
+  .stats-parts dl { display:grid; gap:12px; margin-top:16px; }
+  .stats-parts dl > div, .stats-parts dd, .stats-scores li {
+    display:flex; align-items:center; gap:12px;
+  }
+  .stats-parts dt { width:96px; color:var(--secondary); }
+  .stats-parts dd { flex:1; }
+  .stats-parts strong { width:48px; text-align:right; font-weight:400; }
+  .stats-parts .progress-track { flex:1; border-radius:4px; height:8px; background:var(--stats-track); }
+  .stats-desktop .stats-parts .progress-track span { background:color-mix(in srgb, var(--secondary) 54%, var(--surface)); }
+  .stats-desktop .stats-weak .progress-track span { background:var(--primary); }
+  .stats-parts a:hover { text-decoration:underline; }
+  .score-scale { position:relative; display:flex; gap:3px; height:10px; margin:28px 0 48px; }
+  .score-scale i { background:color-mix(in srgb, var(--ink) 12%, var(--surface)); }
+  .score-scale i:first-child { border-radius:4px 0 0 4px; }
+  .score-scale i:nth-child(2) { background:color-mix(in srgb, var(--ink) 19%, var(--surface)); }
+  .score-scale i:nth-child(3) { background:var(--progress-light, color-mix(in srgb, var(--primary) 30%, var(--surface))); }
+  .score-scale i:nth-child(4) { background:var(--progress-middle, color-mix(in srgb, var(--primary) 60%, var(--surface))); }
+  .score-scale i:last-of-type { background:var(--primary); border-radius:0 4px 4px 0; }
+  .score-scale b, .score-scale span { position:absolute; transform:translateX(-50%); }
+  .score-scale b { top:-22px; font-size:12px; font-weight:500; line-height:16px; }
+  .score-scale b::after { content:""; display:block; margin:2px auto 0; width:2px; height:28px; background:var(--ink); }
+  .score-scale span { top:18px; font-size:11px; line-height:16px; color:var(--secondary); }
+  .score-scale span:first-of-type { transform:none; }
+  .score-scale span:last-of-type { transform:translateX(-100%); }
+  .stats-scores li { justify-content:space-between; padding:8px 0; color:var(--secondary); }
+  .stats-scores li:not(:last-child) { border-bottom:1px solid var(--line); }
+  .stats-scores li:first-child { color:var(--ink); }
+  .stats-scores li span span { margin-left:6px; color:var(--secondary); }
+  .stats-desktop .stats-chart { max-width:720px; margin:16px auto; }
+  .stats-progress .section-heading { margin:0; }
+  .stats-progress .session-note { text-align:left; margin:4px 0 12px; }
+  .stats-progress .stats-books { grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); }
+  .stats-progress .stats-book { overflow-wrap:anywhere; }
+  .stats-progress .progress-track span { background:var(--primary); }
+
+  @media (max-width:1171px) {
+    .stats-metrics > div { padding-inline:14px; }
+    .activity-calendar text { font-size:13px; }
+  }
+}
