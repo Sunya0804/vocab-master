@@ -829,15 +829,14 @@
     visualViewport.addEventListener('scroll', positionClozeInput);
   }
 
-  function renderUnknownCloze() {
-    const items=clozeUnknownItems();
+  function renderUnknownCloze(items, filtered) {
     if (!items.length) return '';
     return `<section class="saved-unknown" aria-labelledby="cloze-unknown-heading">
       <details class="cloze-unknown-list"><summary><h2 id="cloze-unknown-heading">예문 빈칸에서 모르겠어요 <span class="pill">${items.length}</span></h2><span class="sr-only">모아 둔 단어 보기</span></summary>
         <ul>${items.map(({word,pkgId})=>`<li><strong lang="${escape(packageLang(pkgId))}">${escape(word[0])}</strong><span> · ${escape(word[1])}</span></li>`).join('')}</ul>
       </details>
       <p>‘모르겠어요’를 누른 단어예요. 예문 빈칸을 맞히면 빠져요.</p>
-      <button class="secondary full" data-action="cloze-unknown-retry">다시 풀기</button>
+      <button class="secondary full" data-action="${filtered ? 'saved-cloze-retry' : 'cloze-unknown-retry'}">다시 풀기</button>
     </section>`;
   }
 
@@ -858,43 +857,121 @@
       </div>${speaker(word[0], pkgId)}${action}</li>`;
   }
 
-  function savedActions(kind, label, quiz) {
+  // Per-list UI state only. A new document starts with all books selected.
+  const savedFilters = new Map();
+
+  function savedView(kind, rows, extra = []) {
+    const filter = savedFilters.get(kind) || {language:'', book:''};
+    const ids = [...new Set([...rows, ...extra].map(item => item.pkgId))];
+    const language = id => packageLang(id).startsWith('de') ? '독일어' : '영어';
+    const languages = ['영어', '독일어'].filter(name => ids.some(id => language(id) === name));
+    if (languages.length < 2 || !languages.includes(filter.language)) filter.language = '';
+    const books = ids.filter(id => !filter.language || language(id) === filter.language);
+    if (books.length < 2 || !books.includes(filter.book)) filter.book = '';
+    savedFilters.set(kind, filter);
+    const selected = new Set(filter.book ? [filter.book] : books);
+    const matches = item => selected.has(item.pkgId);
+    return {kind, filter, languages, books, items:rows.filter(matches), extra:extra.filter(matches),
+      filtered:!!(filter.language || filter.book)};
+  }
+
+  function savedChips({kind, filter, languages, books}) {
+    function group(key, label, values, name) {
+      if (values.length < 2) return '';
+      return `<div class="saved-filters" role="group" aria-label="${label} 필터">
+        ${['', ...values].map(value => `<button type="button" data-saved-filter="${key}" data-kind="${kind}"
+          value="${escape(value)}" aria-pressed="${value === filter[key]}">${value ? escape(name(value)) : '전체 ' + label}</button>`).join('')}
+      </div>`;
+    }
+    return group('language', '언어', languages, value => value)
+      + group('book', '단어장', books, id => findPackage(id)?.name || '이전 단어장');
+  }
+
+  document.addEventListener?.('click', event => {
+    const chip = event.target.closest?.('[data-saved-filter]');
+    if (!chip) return;
+    const {kind, savedFilter:key} = chip.dataset;
+    const filter = savedFilters.get(kind);
+    if (!filter || filter[key] === chip.value) return;
+    filter[key] = chip.value;
+    if (key === 'language') filter.book = '';
+    render();
+    main.querySelector(`[data-saved-filter="${key}"][aria-pressed="true"]`)?.focus({preventScroll:true});
+  });
+
+  function savedActions(kind, items) {
+    // Test the same prompt exclusions and per-book choice pool as startSession.
+    const pools = new Map();
+    const canQuiz = mode => items.some(({pkgId, word}) => {
+      if (!pools.has(pkgId)) pools.set(pkgId, findPackage(pkgId)?.words
+        || items.filter(item => item.pkgId === pkgId).map(item => item.word));
+      return Core.buildQuiz([word], mode, pools.get(pkgId), () => 0)[0].choices.length === 4;
+    });
+    function option(action, label, reason, mode = '') {
+      return `<button class="secondary" data-action="${action}"${mode ? ` data-mode="${mode}"` : ''}${reason ? ' disabled' : ''}>${label}${reason ? `<small>${reason}</small>` : ''}</button>`;
+    }
     return `<div class="saved-actions">
-      <button class="primary" data-action="${kind}-cards">${label}</button>
-      <button class="secondary" data-action="${kind}-quiz">${quiz}</button>
-      <button class="secondary" data-action="${kind}-cloze">예문 빈칸</button>
+      <button class="primary" data-action="${kind}-cards">카드 학습</button>
+      ${option(kind + '-quiz', '퀴즈 외→한', !canQuiz('en2ko') && '서로 다른 뜻 4개 필요', 'en2ko')}
+      ${option(kind === 'starred' ? 'starred-quiz' : kind + '-reverse', '퀴즈 한→외', !canQuiz('ko2en') && '서로 다른 단어 4개 필요', 'ko2en')}
+      ${option(kind + '-cloze', '예문 빈칸', !items.some(item => clozeFor(item)) && '빈칸을 만들 예문 없음')}
     </div>`;
   }
 
+  // The main router already handles cards, forward quizzes and the original cloze buttons.
+  document.addEventListener?.('click', event => {
+    const button = event.target.closest?.('button[data-action]');
+    if (!button || button.disabled) return;
+    switch (button.dataset.action) {
+      case 'wrong-reverse':
+        startSession('quiz', reviewItems(), {mode:'ko2en'});
+        break;
+      case 'confused-reverse':
+        startSession('quiz', confusedItems(), {mode:'ko2en', returnHash:'#/confused', label:'헷갈리는 단어'});
+        break;
+      case 'starred-cloze':
+        startSession('cloze', starredItems(), {returnHash:'#/starred', label:'내 단어장'});
+        break;
+      case 'saved-cloze-retry':
+        startSession('cloze', wrongList().extra, {returnHash:'#/wrong', label:'모르는 예문 빈칸'});
+        break;
+    }
+  });
+
   function renderWrong() {
-    const entries = wrongEntries();
-    const unknown = renderUnknownCloze();
-    if (!entries.length && !unknown) return empty('오답노트가 비어 있어요', '학습 중 모르는 단어와 퀴즈에서 틀린 단어가 여기에 모여요.');
+    const view = wrongList();
+    const {items, filtered} = view;
+    const unknown = renderUnknownCloze(view.extra, filtered);
+    if (!items.length && !unknown) return empty('오답노트가 비어 있어요', '학습 중 모르는 단어와 퀴즈에서 틀린 단어가 여기에 모여요.');
     return `<div class="saved-list wrong-list">
-      <header><h1>오답노트 <span>${entries.length}</span></h1><p>2번 연속 맞힌 단어는 목록에서 빠져요</p></header>
-      <div class="wrong-tools">${entries.length ? savedActions('wrong', '오답 카드 학습', '오답 퀴즈') : ''}${unknown}</div>
-      ${entries.length ? `<div class="saved-bar"><span>많이 틀린 단어부터 · 모든 단어장 통합</span><button class="danger" data-action="clear-wrong">전체 비우기</button></div>
-      <ul class="word-list">${entries.map(([id, word]) => savedRow(word.pkg, wrongWord(word),
-        `${escape(findPackage(word.pkg)?.name || '이전 단어장')}<span class="saved-record">오답 ${word.miss}회 · 연속 정답 ${word.streak}/2</span>`,
-        `<button class="icon-button danger" data-action="delete-wrong" data-id="${escape(id)}" aria-label="${escape(word.en)} 오답노트에서 삭제">${icon('x')}</button>`)).join('')}</ul>`
+      <header><h1>오답노트 <span>${items.length}</span></h1><p>2번 연속 맞힌 단어는 목록에서 빠져요</p>${savedChips(view)}</header>
+      <div class="wrong-tools">${items.length ? savedActions('wrong', items) : ''}${unknown}</div>
+      ${items.length ? `<div class="saved-bar"><span>많이 틀린 단어부터</span>${filtered ? '' : '<button class="danger" data-action="clear-wrong">전체 비우기</button>'}</div>
+      <ul class="word-list">${items.map(({id, entry, pkgId, word}) => savedRow(pkgId, word,
+        `${escape(findPackage(pkgId)?.name || '이전 단어장')}<span class="saved-record">오답 ${entry.miss}회 · 연속 정답 ${entry.streak}/2</span>`,
+        `<button class="icon-button danger" data-action="delete-wrong" data-id="${escape(id)}" aria-label="${escape(entry.en)} 오답노트에서 삭제">${icon('x')}</button>`)).join('')}</ul>`
         : '<p>일반 오답 목록이 비어 있어요.</p>'}
     </div>`;
   }
 
-  function confusedItems() {
-    return Object.entries(state.confused)
+  function confusedList() {
+    const rows = Object.entries(state.confused)
       .sort(([, a], [, b]) => b.count - a.count || a.en.localeCompare(b.en))
       .map(([id, entry]) => ({id, entry, pkgId:entry.pkg, word:savedWord(entry) || [entry.en, entry.ko]}));
+    return savedView('confused', rows);
   }
 
+  function confusedItems() { return confusedList().items; }
+
   function renderConfused() {
-    const items = confusedItems();
+    const view = confusedList();
+    const {items} = view;
     const home = back('#/home', '단어장');
     if (!items.length) return `${home}${empty('헷갈리는 단어가 없어요', '카드에서 헷갈려요를 누르면 여기에 모여요.')}`;
     return `<div class="saved-list confused-list">${home}
-      <header><h1>헷갈리는 단어 <span>${items.length}</span></h1><p>2번 연속 맞히거나 알아요를 누르면 목록에서 빠져요</p></header>
-      ${savedActions('confused', '카드 학습', '퀴즈')}
-      <div class="saved-bar"><button class="danger" data-action="clear-confused">전체 비우기</button></div>
+      <header><h1>헷갈리는 단어 <span>${items.length}</span></h1><p>2번 연속 맞히거나 알아요를 누르면 목록에서 빠져요</p>${savedChips(view)}</header>
+      ${savedActions('confused', items)}
+      ${view.filtered ? '' : '<div class="saved-bar"><button class="danger" data-action="clear-confused">전체 비우기</button></div>'}
       <ul class="word-list">${items.map(({id, entry, pkgId, word}) => savedRow(pkgId, word,
         `${escape(findPackage(pkgId)?.name || '이전 단어장')} · 헷갈림 ${entry.count}회`,
         `<button class="icon-button danger" data-action="delete-confused" data-id="${escape(id)}" aria-label="${escape(word[0])} 헷갈리는 단어에서 삭제">${icon('x')}</button>`, {confused:true, record:`연속 정답 ${entry.streak}/2`})).join('')}</ul>
@@ -970,9 +1047,14 @@
   }
 
   // 내 단어장: starred words of every wordbook, studied like a Day.
-  function starredItems() { return Object.values(state.stars).map(entry => ({pkgId:entry.pkg, word:savedWord(entry)})).filter(item => item.word); }
+  function starredList() {
+    const rows = Object.values(state.stars).map(entry => ({pkgId:entry.pkg, word:savedWord(entry)})).filter(item => item.word);
+    return savedView('starred', rows);
+  }
+  function starredItems() { return starredList().items; }
   function renderStarred() {
-    const items = starredItems();
+    const view = starredList();
+    const {items} = view;
     if (!items.length) return empty('아직 별표한 단어가 없어요', '단어 목록이나 카드에서 별표를 누르면 여기에 모여요.');
     const sources = new Map();
     function source(pkgId, word) {
@@ -988,17 +1070,17 @@
       return day ? `<span title="${escape(pkg.name)}">Day ${String(day).padStart(2, '0')}</span>` : escape(pkg.name);
     }
     return `<div class="saved-list starred-list">
-      <header><h1>내 단어장</h1><p>별표한 단어 · 모든 단어장 통합</p></header>
-      <div class="saved-actions">
-        <button class="primary" data-action="starred-cards">카드 학습 시작</button>
-        <button data-action="starred-quiz" data-mode="en2ko">퀴즈 외국어 ${icon('arrow-right')} 한</button>
-        <button data-action="starred-quiz" data-mode="ko2en">퀴즈 한 ${icon('arrow-right')} 외국어</button>
-      </div>
+      <header><h1>내 단어장</h1><p>별표한 단어를 모아 학습해요</p>${savedChips(view)}</header>
+      ${savedActions('starred', items)}
       <div class="saved-bar"><h2>별표한 단어 <span>${items.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
       <ul class="word-list">${items.map(({pkgId, word}) => savedRow(pkgId, word,
         source(pkgId, word), starButton(word, pkgId), {starred:true})).join('')}</ul>
     </div>`;
   }
 
-  function reviewItems() { return wrongEntries().map(([, word]) => ({pkgId:word.pkg, word:wrongWord(word)})); }
+  function wrongList() {
+    const rows = wrongEntries().map(([id, entry]) => ({id, entry, pkgId:entry.pkg, word:wrongWord(entry)}));
+    return savedView('wrong', rows, clozeUnknownItems());
+  }
+  function reviewItems() { return wrongList().items; }
 

@@ -655,7 +655,11 @@ html[data-page] main:has(> .saved-list, > .day-intro, > .review-empty) {
 .saved-list .back-link { min-height: 44px; margin: -6px 0; width: fit-content; color: var(--primary); gap: 4px; font-size: 14px; }
 .saved-list h1 { font-size: 24px; font-weight: 500; }
 .saved-list :is(h1, h2) span { font-size: 18px; color: var(--secondary); }
-.saved-list header p { margin-top: 6px; color: var(--secondary); }
+.saved-list header p { margin-top: 6px; color: var(--secondary); word-break: keep-all; }
+.saved-filters { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.saved-filters + .saved-filters { margin-top: 8px; }
+.saved-filters button { max-width: 100%; min-height: 36px; padding: 6px 13px; border-radius: 20px; font-size: 13px; overflow-wrap: anywhere; }
+.saved-filters button[aria-pressed="true"] { color: var(--primary-ink); background: var(--primary); border-color: var(--primary); }
 .saved-list .wrong-tools { display: contents; }
 .saved-list .saved-actions { display: grid; gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .saved-actions button, .saved-unknown button {
@@ -671,7 +675,8 @@ html[data-page] main:has(> .saved-list, > .day-intro, > .review-empty) {
   color: var(--ink);
   border: 1px solid var(--line);
 }
-.saved-actions button.primary { min-height: 48px; grid-column: 1 / -1; font-size: 15px; border-radius: 10px; }
+.saved-list .saved-actions button:disabled { color: var(--secondary); background: var(--raised); }
+.saved-actions button small { display: block; font-size: 12px; margin-top: 2px; word-break: keep-all; text-wrap: balance; }
 .saved-list .saved-unknown {
   grid-column: 1 / -1;
   display: grid;
@@ -721,16 +726,15 @@ html[data-page] main:has(> .saved-list, > .day-intro, > .review-empty) {
 
 @media (max-width: 599px) {
   main:has(> .saved-list, > .review-empty) { padding: 4px 16px calc(88px + env(safe-area-inset-bottom)); }
-  .saved-list .saved-actions { row-gap: 16px; }
+  .saved-filters button { min-height: 40px; }
   .saved-list .saved-actions button:not(.primary) { padding-inline: 4px; }
 }
 @media (min-width: 600px) {
-  .saved-list { gap: 20px 12px; grid-template-columns: minmax(0, 1fr) auto; }
+  .saved-list { gap: 20px 12px; }
   .saved-list > :not(header, .saved-actions, .wrong-tools) { grid-column: 1 / -1; }
   .saved-list h1 { font-size: 28px; }
-  .saved-list .saved-actions { display: flex; flex-wrap: wrap; justify-content: end; }
+  .saved-list .saved-actions { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .saved-list .saved-actions button { min-height: 44px; font-size: 14px; }
-  .saved-list .saved-actions .primary { order: 1; }
   .saved-list .word-row { align-items: start; }
   .saved-list .english { display: block; font-size: 17px; }
   .saved-list .word-content small { margin-top: 8px; }
@@ -738,10 +742,6 @@ html[data-page] main:has(> .saved-list, > .day-intro, > .review-empty) {
   .saved-list .word-content > details[open] > summary { margin-right: 88px; }
 
   .saved-list:not(:has(.saved-actions)) header { grid-column: 1 / -1; }
-}
-@media (min-width: 600px) and (max-width: 819px) {
-  .saved-list { grid-template-columns: minmax(0, 1fr); }
-  .saved-list .saved-actions { justify-content: start; }
 }
 @media (min-width: 600px) and (max-width: 1023px) {
   .saved-list .saved-unknown { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; }
@@ -760,8 +760,8 @@ html[data-page] main:has(> .saved-list, > .day-intro, > .review-empty) {
   .saved-record::before { content: none; }
   .wrong-list .wrong-tools { display: grid; gap: 12px; grid-area: 2 / 2 / 4 / 3; }
   .wrong-list > .saved-bar, .wrong-list > .word-list { grid-column: 1; }
-  .wrong-tools .saved-actions { display: grid; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
-  .wrong-tools .saved-actions .primary { order: 0; min-height: 48px; font-size: 15px; }
+  .wrong-tools .saved-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+  .wrong-tools .saved-actions button { padding-inline: 4px; }
 }
 @media (min-width: 1280px), (min-width: 1024px) and (min-height: 1100px) {
   html[data-page] main:has(> .day-intro, > .saved-list, > .review-empty) { padding: 32px 40px; }
