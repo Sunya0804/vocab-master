@@ -28,6 +28,7 @@
     listenVoiceCleanup?.();
     listenVoiceCleanup = null;
     if (listening) {
+      listening.paused = listening.playing && !!status;
       listening.playing = false;
       if (status) listening.status = status;
       if (listening.utterance) {
@@ -45,7 +46,14 @@
   function refreshListening() {
     if (!listening || listening.route !== location.hash) return;
     const focused = document.activeElement?.id;
+    const scrollTop = main.querySelector?.('.listen-scroll')?.scrollTop || 0;
     render();
+    // Follow the active word inside the tablet/desktop queue without moving the page.
+    const queue = main.querySelector?.('.listen-scroll');
+    if (queue && queue.scrollHeight > queue.clientHeight) {
+      const row = queue.querySelector('[aria-current="true"]');
+      queue.scrollTop = Math.min(row.offsetTop, Math.max(scrollTop, row.offsetTop + row.offsetHeight - queue.clientHeight));
+    }
     if (focused?.startsWith('listen-')) document.getElementById(focused)?.focus({preventScroll:true});
   }
 
@@ -169,21 +177,64 @@
   function moveListening(index, play = listening?.playing) {
     if (!listening || !Number.isInteger(index) || index < 0 || index >= listening.words.length) return;
     haltListening('재생을 누르면 이 단어부터 들어요.');
+    listening.paused = false;
     listening.index = index;
     listening.finished = false;
     if (play) startListening(); else refreshListening();
   }
 
+  // The listening and dictation routes share the same full-width header.
+  function audioStudyHeader(href, exitLabel, title, position, total, progressLabel) {
+    return `<header class="audio-study-header">
+      <a href="${escape(href)}" aria-label="${escape(exitLabel)}">${icon('chevron-right')}<span>${escape(exitLabel)}</span></a>
+      <h1>${escape(title)}</h1><span class="audio-position">${position} / ${total}</span>
+    </header>${meter(position, total, progressLabel)}`;
+  }
+
+  function listenStepIcon() {
+    return '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l8 6-8 6zM18 6v12"/></svg>';
+  }
+
   function renderListen(pkg, day, unit = Core.studyUnit(pkg, day)) {
-    const s = listening, word = s.words[s.index];
-    return `${back(dayHash(pkg.id, day), '돌아가기')}${intro(pkg.name, `${unit.label} 듣기`,'한 단어씩 듣고, 뜻을 떠올려 보세요.')}
-      <div class="session-top"><span class="pill">단어 듣기</span><p id="listen-position">${s.index + 1} / ${s.words.length}</p></div>${meter(s.index + 1, s.words.length, '현재 듣는 단어 위치')}
-      <section class="listen-card" aria-label="현재 듣는 단어"><h2 class="english" lang="${escape(packageLang(pkg.id))}">${escape(word[0])}</h2>${posBadge(word)}<p class="listen-meaning" lang="ko">${escape(word[1])}</p>${wordGrammarHTML(word, pkg.id)}${exampleHTML(word, false, false, pkg.id)}${listenSettings.examples ? sensesHTML([...word.slice(0, 5), Core.wordSenses(word).slice(0, 1)], false, false, pkg.id) : ''}</section>
-      <p id="listen-status" class="session-note">${supportsSpeech ? escape(s.status) : '이 브라우저는 음성 합성을 지원하지 않아요. 음성을 지원하는 브라우저에서 열어 주세요.'}</p>
-      ${s.notice ? `<p class="offline-banner listen-notice">${escape(s.notice)}</p>` : ''}
-      <div class="button-row listen-controls"><button id="listen-prev" data-action="listen-prev" aria-label="이전 단어" ${!supportsSpeech || s.index === 0 ? 'disabled' : ''}>${icon('arrow-left')} 이전</button><button id="listen-toggle" class="secondary" data-action="listen-toggle" aria-label="듣기 ${s.playing ? '일시정지' : '재생'}" aria-pressed="${s.playing}" ${!supportsSpeech ? 'disabled' : ''}>${s.playing ? `${icon('pause')} 일시정지` : `${icon('play')} 재생`}</button><button id="listen-next" data-action="listen-next" aria-label="다음 단어" ${!supportsSpeech || s.index === s.words.length - 1 ? 'disabled' : ''}>다음 ${icon('arrow-right')}</button></div>
-      <div class="listen-options"><label class="field">재생 속도<select id="listen-rate" ${!supportsSpeech ? 'disabled' : ''}>${LISTEN_RATES.map(rate => `<option value="${rate}" ${rate === listenSettings.rate ? 'selected' : ''}>${rate.toFixed(rate === .85 ? 2 : 1)}×</option>`).join('')}</select></label><label class="field">단어 반복<select id="listen-repeats" ${!supportsSpeech ? 'disabled' : ''}>${[1, 2, 3].map(count => `<option value="${count}" ${count === listenSettings.repeats ? 'selected' : ''}>${count}회</option>`).join('')}</select></label><label class="toggle-label"><input id="listen-examples" type="checkbox" ${listenSettings.examples ? 'checked' : ''} ${!supportsSpeech ? 'disabled' : ''}> 예문과 해석 읽기</label></div>
-      <p class="session-note">화면을 벗어나거나 기기가 잠기면 재생이 멈출 수 있어요. 스페이스 키로 재생·일시정지할 수 있어요.</p>
-      <div class="section-heading"><h2>듣기 순서</h2><small>단어를 누르면 그 위치부터 재생</small></div><ol class="listen-list">${s.words.map((item, index) => `<li><button id="listen-word-${index}" class="listen-word" data-action="listen-jump" data-index="${index}" ${index === s.index ? 'aria-current="true"' : ''} aria-label="${index + 1}번째 단어 ${escape(item[0])}부터 재생" ${!supportsSpeech ? 'disabled' : ''}><span class="listen-number">${String(index + 1).padStart(2, '0')}</span><span class="listen-word-text"><strong lang="${escape(packageLang(pkg.id))}">${escape(item[0])}</strong><span lang="ko">${escape(item[1])}</span></span>${icon('play')}</button></li>`).join('')}</ol>`;
+    const s = listening, word = s.words[s.index], lang = escape(packageLang(pkg.id));
+    const disabled = supportsSpeech ? '' : 'disabled';
+    const status = supportsSpeech ? s.status : '이 브라우저는 음성 합성을 지원하지 않아요. 음성을 지원하는 브라우저에서 열어 주세요.';
+    return `<div class="audio-study">
+      ${audioStudyHeader(dayHash(pkg.id, day), '돌아가기', unit.label + ' 듣기', s.index + 1, s.words.length, '현재 듣는 단어 위치')}
+      <div class="listen-layout">
+        <div class="listen-player">
+          <section class="listen-card" aria-label="현재 듣는 단어">
+            <h2 class="english" lang="${lang}">${escape(word[0])}</h2>
+            <p class="listen-meaning" lang="ko">${posBadge(word)}${escape(word[1])}</p>
+            ${wordGrammarHTML(word, pkg.id)}${exampleHTML(word, false, false, pkg.id)}
+            ${listenSettings.examples ? sensesHTML([...word.slice(0, 5), Core.wordSenses(word).slice(0, 1)], false, false, pkg.id) : ''}
+          </section>
+          <div class="listen-controls">
+            <button id="listen-prev" data-action="listen-prev" aria-label="이전 단어" ${s.index === 0 ? 'disabled' : disabled}>${listenStepIcon()}</button>
+            <button id="listen-toggle" data-action="listen-toggle" aria-label="듣기 ${s.playing ? '일시정지' : '재생'}" aria-pressed="${s.playing}" aria-describedby="listen-status" ${disabled}>${icon(s.playing ? 'pause' : 'play')}</button>
+            <button id="listen-next" data-action="listen-next" aria-label="다음 단어" ${s.index === s.words.length - 1 ? 'disabled' : disabled}>${listenStepIcon()}</button>
+          </div>
+          <p id="listen-status" class="${supportsSpeech && !s.playing && !s.finished && !s.paused ? 'sr-only' : 'audio-note'}">${escape(status)}</p>
+          ${s.notice ? `<p class="offline-banner listen-notice">${escape(s.notice)}</p>` : ''}
+          <div class="listen-options">
+            <label class="field">재생 속도<select id="listen-rate" ${disabled}>${LISTEN_RATES.map(rate => `<option value="${rate}" ${rate === listenSettings.rate ? 'selected' : ''}>${rate.toFixed(rate === .85 ? 2 : 1)}×</option>`).join('')}</select>${icon('chevron-right')}</label>
+            <label class="field">단어 반복<select id="listen-repeats" ${disabled}>${[1, 2, 3].map(count => `<option value="${count}" ${count === listenSettings.repeats ? 'selected' : ''}>${count}회</option>`).join('')}</select>${icon('chevron-right')}</label>
+            <label class="toggle-label"><input id="listen-examples" type="checkbox" ${listenSettings.examples ? 'checked' : ''} ${disabled}> 예문과 해석 읽기</label>
+          </div>
+        </div>
+        <section class="listen-queue">
+          <h2>듣기 순서</h2>
+          <div class="listen-scroll">
+          <ol class="listen-list">${s.words.map((item, index) => `<li>
+            <button id="listen-word-${index}" class="listen-word" data-action="listen-jump" data-index="${index}" ${index === s.index ? 'aria-current="true"' : ''} aria-label="${index + 1}번째 단어 ${escape(item[0])}부터 재생" ${disabled}>
+              <span class="listen-number">${String(index + 1).padStart(2, '0')}</span>
+              <strong lang="${lang}">${escape(item[0])}</strong><span lang="ko">${escape(item[1])}</span>${icon('play')}
+            </button>
+          </li>`).join('')}</ol>
+          <p class="audio-note listen-help">단어를 누르면 그 위치부터 재생해요. 스페이스 키로 재생·일시정지할 수 있어요. 화면을 벗어나거나 기기가 잠기면 재생이 멈출 수 있어요.</p>
+          </div>
+        </section>
+      </div>
+    </div>`;
   }
 
