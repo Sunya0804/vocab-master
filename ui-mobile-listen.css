@@ -89,6 +89,8 @@ html[data-page] .app-shell main:has(.audio-study) { max-width:none; margin:0; pa
   appearance:none; padding:0 36px 0 14px; border:1px solid var(--audio-line); border-radius:10px; background-color:var(--surface);
 }
 .listen-options .toggle-label { gap:10px; font-size:15px; }
+.listen-options .listen-order { grid-column:auto; }
+.listen-options .listen-order + .toggle-label:last-child { margin-top:-12px; }
 .listen-options input[type=checkbox] { width:20px; height:20px; margin:0; accent-color:var(--primary); }
 @media (forced-colors:none) {
   .listen-options input[type=checkbox] {

@@ -173,15 +173,86 @@
       + '<details open class="learning-feedback-more"><summary>보기별 해설 · 한글 뜻</summary><ol>' + choices + '</ol>' + extra + '</details></section>';
   }
 
-  function renderContext(e, bank) {
-    const plain = '<p lang="en" class="learning-context">' + escape(e.context) + '</p>';
-    if (bank!=='conversation') return plain;
-    const lines=e.context.split(/\r?\n/).filter(line=>line.trim());
-    const parts=lines.map(line=>/^\s*([A-Z]):\s+(.+)$/.exec(line));
-    if (!parts.length || parts.some(part=>!part || /(?:^|\s)[A-Z]:\s/.test(part[2]))) return plain;
-    return '<ol class="learning-dialogue" aria-label="대화" lang="en">' + parts.map(([,speaker,text])=>
-      '<li><span class="learning-speaker" aria-label="Speaker '+speaker+'">'+speaker+'</span><p>'+escape(text)+'</p></li>'
-    ).join('') + '</ol>';
+  // Some grammar dialogues put successive speakers on the same line.
+  function dialogueLines(context) {
+    const lines = [];
+    for (const line of context.trim().split(/\r?\n|\s+(?=[A-Z]:\s)/)) {
+      if (!line.trim()) continue;
+      const match = /^\s*([A-Z]):\s+(.+)$/.exec(line);
+      if (!match) return [];
+      const [,speaker,text] = match;
+      // Answer slots and instructions are not spoken dialogue.
+      const playable = !/^(?:_+\s*$|\[(?:reply|next)\])/i.test(text);
+      lines.push({speaker,text,playable,index:lines.length});
+    }
+    return lines;
+  }
+
+  let dialogueAudio = null;
+  function updateDialogueButtons() {
+    for (const node of host.querySelectorAll('[data-dialogue]')) {
+      const selected = node.dataset.dialogue === dialogueAudio?.target;
+      node.setAttribute('aria-pressed',String(selected));
+      if (node.dataset.dialogue === 'all') node.textContent = selected ? '대화 듣기 멈추기' : '대화 전체 듣기';
+      else node.toggleAttribute('data-speaking',Number(node.dataset.dialogue) === dialogueAudio?.line);
+    }
+  }
+
+  function stopDialogue() {
+    const audio = dialogueAudio;
+    if (!audio) return;
+    dialogueAudio = null;
+    audio.cleanup?.();
+    clearTimeout(audio.timer);
+    cancelSpeech();
+    updateDialogueButtons();
+  }
+
+  function playDialogue(bank, entry, target) {
+    const toggled = dialogueAudio?.target === target;
+    stopDialogue();
+    if (toggled || !supportsSpeech || document.hidden || !entry) return;
+    const lines = dialogueLines(entry.context);
+    const selected = lines.filter(line => line.playable && (target === 'all' || String(line.index) === target));
+    if (!selected.length) return;
+    const audio = dialogueAudio = {bank,target};
+    const active = () => dialogueAudio === audio && currentBank() === bank && !document.hidden;
+    updateDialogueButtons();
+    audio.cleanup = whenVoices(voices => {
+      if (!active()) return;
+      // Cast the full conversation even for one line so each speaker keeps the same voice.
+      const cast = Core.examVoiceCast(voices,lines.map(line => line.speaker));
+      const queue = selected.map(({speaker,text,index}) => ({text,index,...cast[speaker]}));
+      speakQueue(queue, {
+        active,
+        timer(fn,ms) { return audio.timer = setTimeout(fn,ms); },
+        onItem(item,utterance) {
+          audio.utterance = utterance;
+          audio.line = item.index;
+          updateDialogueButtons();
+        },
+        done:stopDialogue,
+        fail() { stopDialogue(); toast('지금은 대화를 재생할 수 없어요.'); }
+      });
+    });
+  }
+
+  function renderContext(e) {
+    const lines = dialogueLines(e.context);
+    if (!lines.length) return '<p lang="en" class="learning-context">' + escape(e.context) + '</p>';
+    const available = typeof supportsSpeech !== 'undefined' && supportsSpeech;
+    const all = dialogueAudio?.target === 'all';
+    return button('dialogue',all ? '대화 듣기 멈추기' : '대화 전체 듣기',{
+      id:'learning-play-all', disabled:!available || !lines.some(line => line.playable),
+      attrs:' data-dialogue="all" aria-pressed="'+all+'"'
+    }) + '<ol class="learning-dialogue" aria-label="대화" lang="en">' + lines.map(({speaker,text,index,playable}) => {
+      const label = speaker+' '+(index+1)+'번째 줄 '+(playable ? '듣기' : '답변 빈칸');
+      return '<li><span class="learning-speaker" aria-label="Speaker '+speaker+'">'+speaker+'</span><p>'+escape(text)+'</p>'
+        + '<button type="button" class="icon-button" lang="ko" id="learning-play-'+index+'" data-learning-action="dialogue" data-dialogue="'+index+'"'
+        + ' aria-label="'+label+'" aria-pressed="'+(dialogueAudio?.target===String(index))+'"'
+        + (dialogueAudio?.line===index ? ' data-speaking' : '') + (available && playable ? '' : ' disabled') + '>'
+        + icon('volume-2') + '</button></li>';
+    }).join('') + '</ol>';
   }
 
   function renderRun(bank, v) {
@@ -226,7 +297,7 @@
       + '<header class="learning-heading"><h1 id="learning-question" tabindex="-1" aria-describedby="learning-step">' + name + '</h1><p id="learning-step"><span class="sr-only">' + mode + ' · ' + escape(LEVELS[s.level]) + ' · </span>' + (s.index+1) + ' / ' + total + '</p></header>'
       + '<progress class="learning-progress" value="' + (s.index + 1) + '" max="' + total + '" aria-label="현재 문제 번호"></progress>'
       + '<div class="practice-body"><div class="learning-question-body"><div class="learning-prompt"><p class="learning-kind">' + escape(KINDS[e.kind] || '') + '</p>'
-      + '<div class="learning-exercise">' + renderContext(e,bank) + '<p id="learning-prompt" lang="en">' + escape(e.prompt) + '</p></div></div>'
+      + '<div class="learning-exercise">' + renderContext(e) + '<p id="learning-prompt" lang="en">' + escape(e.prompt) + '</p></div></div>'
       + (s.checked
         ? '<ol class="learning-options" aria-label="채점한 보기">' + choices + '</ol></div>' + feedback(e,s)
           + button('next', s.index+1===total ? '결과 보기' : '다음 문제', {id:'learning-next',className:'primary full'})
@@ -345,6 +416,7 @@
 
   function leave(bank) {
     if (!BANKS[bank]) return;
+    if (dialogueAudio?.bank === bank) stopDialogue();
     const v = views[bank];
     Object.assign(v,{run:null,entries:null,pending:null,error:null,notice:'',reveal:false});
   }
@@ -367,6 +439,7 @@
     const bank = currentBank(), node = event.target.closest('button[data-learning-action]');
     if (!bank || !node || node.disabled) return;
     const v = views[bank], s = v.run, id = node.dataset.learningTopic, mode = node.dataset.learningAction;
+    if (mode==='dialogue' && s) return playDialogue(bank,v.entries.get(s.ids[s.index]),node.dataset.dialogue);
     if (mode==='manifest-retry') { manifest.status = 'idle'; redraw(bank,'learning-heading'); }
     if (mode==='level' && Object.hasOwn(LEVELS,node.dataset.learningLevel)) { v.level=node.dataset.learningLevel; v.notice=''; loadCounts(bank,v,v.expanded); redraw(bank,node.id); }
     if (mode==='expand') { v.expanded=v.expanded===id ? null : id; v.notice=''; loadCounts(bank,v,v.expanded); redraw(bank,node.id); }
@@ -402,6 +475,7 @@
       }
     }
     if (mode==='next' && s?.checked) {
+      stopDialogue();
       v.reveal=false;
       v.notice='';
       v.run = {...s,index:s.index+1,selected:null,checked:false};
@@ -430,6 +504,8 @@
     refresh = rerender;
     host.addEventListener('click',click);
     host.addEventListener('change',selection);
+    document.addEventListener('visibilitychange',() => { if (document.hidden) stopDialogue(); });
+    window.addEventListener('pagehide',stopDialogue);
     window.addEventListener('storage',event => {
       if (!window.LearningBank || (event.key !== null && event.key !== window.LearningBank.KEY)) return;
       try { if (event.storageArea !== window.localStorage) return; } catch (_) { return; }

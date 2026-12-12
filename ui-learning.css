@@ -24,7 +24,12 @@ html[data-app-theme="amber"] .learning-workspace{--learning-gap:6px;--learning-i
 .learning-workspace .learning-kind{color:var(--learning-on);font-size:.77rem;font-weight:750}
 .learning-workspace #learning-prompt{border-block-start:1px solid var(--line);margin-block-start:8px;padding-block-start:8px;font-weight:700}
 .learning-dialogue{padding:0;margin:8px 0 0;list-style:none;display:grid;gap:8px}
-.learning-dialogue li{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:start;gap:8px}
+.learning-dialogue li{display:grid;grid-template-columns:24px minmax(0,1fr) 44px;align-items:start;gap:8px}
+#learning-play-all{min-height:44px;margin-top:8px;padding:8px 12px;font-size:14px;color:var(--learning-on);background:var(--learning-soft);border-color:transparent}
+.learning-dialogue .icon-button{width:44px;height:44px;padding:0;color:var(--learning-on)}
+.learning-dialogue .icon-button:disabled{opacity:.35}
+.learning-dialogue .icon-button[data-speaking],#learning-play-all[aria-pressed=true]{color:var(--primary-ink);background:var(--primary)}
+.learning-dialogue li:has([data-speaking]) p{box-shadow:inset 3px 0 var(--primary)}
 .learning-speaker{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--primary);color:var(--primary-ink);font-size:.75rem;font-weight:700}
 .learning-dialogue li p{min-width:0;padding:9px 11px;border-radius:4px 13px 13px 13px;background:var(--learning-soft);line-height:1.55}
 .learning-workspace[data-learning-bank="conversation"] .learning-prompt{padding:14px}
