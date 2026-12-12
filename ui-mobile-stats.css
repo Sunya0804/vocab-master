@@ -124,3 +124,16 @@
   .stats-mobile .stats-parts .progress-track { height:6px; border-radius:3px; }
   .stats-mobile .stats-parts p { display:none; }
 }
+
+/* Wordbook and level tables are shared by both statistics layouts. */
+.stats-language { margin-top: 24px; }
+.stats-language > h3 { font-size: 17px; font-weight: 600; }
+.stats-language .stats-books { margin-top: 10px; align-items: start; }
+.stats-language .stats-book h4 { margin: 0 0 12px; font-size: 15px; font-weight: 500; }
+.stats-language .stats-book small { display: block; margin-top: 4px; }
+.stats-levels { width: 100%; margin-top: 14px; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+.stats-levels caption { text-align: left; border-top: 1px solid var(--line); padding: 12px 0 6px; font-weight: 500; }
+.stats-levels :is(th, td) { text-align: right; padding: 4px 0; font-weight: 400; }
+.stats-levels th:first-child { text-align: left; max-width: 9em; overflow-wrap: anywhere; }
+.stats-levels thead th { color: var(--secondary); font-size: 12px; }
+.stats-levels td { white-space: nowrap; }

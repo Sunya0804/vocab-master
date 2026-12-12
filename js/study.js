@@ -95,6 +95,47 @@
     return {days, next, resume, inProgress, active, label, href};
   }
 
+  const goalDateKey = 'vocab-master-goal-celebrated';
+  let celebratedDay = '';
+
+  function celebrateDailyGoal(today, due) {
+    const learned = state.activity[today]?.learned || 0;
+    if (celebratedDay === today || learned < state.daily.goal || (due ?? dueEntries().length)) return;
+    const announce = () => {
+      if (celebratedDay === today) return;
+      celebratedDay = today;
+      try {
+        if (storage.getItem(goalDateKey) === today) return;
+        storage.setItem(goalDateKey, today);
+      } catch (_) { /* The in-memory date still prevents repeats in this tab. */ }
+      toast('오늘의 학습 목표를 달성했어요! 축하해요.');
+      globalThis.AppSounds?.complete?.();
+    };
+    // Two tabs can finish the same day together. Check the marker inside the lock.
+    if (navigator.locks?.request) void navigator.locks.request(goalDateKey, announce).catch(announce);
+    else announce();
+  }
+
+  // Cards and cloze replace main, quizzes update their live region in place,
+  // and a Day checkbox can finish the goal without replacing the screen.
+  function checkStudyGoal() {
+    if (!ready || !savedState || main.getAttribute?.('aria-busy') === 'true') return;
+    if (!/^#\/(cards|review|practice|quiz|cloze|dictation|day)(\/|$)/.test(location.hash)) return;
+    const today = Core.localDay();
+    const saved = savedState.activity[today];
+    if (saved && saved.learned === state.activity[today]?.learned && saved.reviewed === state.activity[today].reviewed) {
+      celebrateDailyGoal(today);
+    }
+  }
+  if (typeof MutationObserver === 'function') {
+    const goalObserver = new MutationObserver(checkStudyGoal);
+    goalObserver.observe(main, {childList:true});
+    goalObserver.observe(quizAnnouncement, {childList:true});
+  }
+  document.addEventListener?.('change', event => {
+    if (event.target.dataset?.action === 'known') checkStudyGoal();
+  });
+
   // "오늘 할 것": due reviews, the first unfinished Day of this wordbook, the daily goal and the streak.
   function todayCard(pkg) {
     const today = Core.localDay(), done = state.activity[today] || {learned:0, reviewed:0};
@@ -104,6 +145,7 @@
     const stars = Object.keys(state.stars).length;
     const confused = Object.keys(state.confused).length;
     const target = goal + done.reviewed + due, reached = Math.min(done.learned, goal) + done.reviewed;
+    if (reached === target) celebrateDailyGoal(today, due);
     const goalText = `하루 목표 · 새 단어 ${Math.min(done.learned, goal)}/${goal} · 복습 ${done.reviewed}/${done.reviewed + due}`;
     const weekday = ['일', '월', '화', '수', '목', '금', '토'];
     const mobile = `<section class="hero today-card" aria-label="오늘 할 것"><div class="hero-heading"><h2>오늘 할 것</h2><span>${count ? `연속 ${count}일 학습` : '오늘 첫 학습을 시작해요'}</span></div>
