@@ -19,7 +19,7 @@
         <div class="button-row"><button class="secondary" data-cloud="sync" ${disabled}>지금 동기화</button>
         <button data-cloud="logout" ${disabled}>로그아웃</button></div>
         <button class="danger full" style="margin-top:12px" data-cloud="delete" ${disabled}>서버에 저장된 내 기록 삭제</button>`
-      : `<p style="word-break:keep-all">로그인하면 학습 기록이 Google Firebase 서버에 저장되어 휴대폰과 PC에서 이어서 볼 수 있어요. 로그인하지 않으면 지금처럼 이 기기에만 저장돼요.</p>
+      : `<p>로그인하면 학습 기록을 Google Firebase에 저장해 여러 기기에서 이어서 볼 수 있어요.</p>
         <button class="secondary full" data-cloud="login" ${disabled}>Google로 로그인</button>`}
       ${message ? `<div class="inline-status" role="status">${escape(message)}</div>` : ''}`;
   }
@@ -52,13 +52,113 @@
     if (button && !button.disabled) void cloudAction(button.dataset.cloud);
   });
 
-  function renderSettings() {
-    return `${intro('', '설정', '단어장 가져오기 · 학습 환경 · 백업')}<section class="settings-section" id="account-sync">${accountHTML()}</section>${window.AppTheme?.renderSettings() || ''}${globalThis.AppSounds?.settings() || ''}<section class="settings-section"><h2>단어장 가져오기</h2><p>한 줄에 한 단어씩, 단어와 뜻을 쉼표나 띄어쓰기로 나눠 주세요. PDF에서 복사한 텍스트도 붙여넣을 수 있어요.</p><p class="import-guide">품사·예문·해석까지 넣으려면 엑셀이나 구글 시트에 <strong>단어 · 뜻 · 품사 · 예문 · 해석</strong> 순서로 칸을 채운 뒤, 그 줄들을 복사해 붙여넣으세요. 뒤 세 칸은 비워도 돼요.</p><form id="import-form"><label class="field">단어장 이름<input id="import-name" maxlength="80" required placeholder="예: 출근길에 외우는 단어" value="${escape(draft.name)}"></label><label class="field">단어 붙여넣기<textarea id="import-text" placeholder="accommodate, 수용하다&#10;confirm, 확인하다&#10;available 이용 가능한" spellcheck="false">${escape(draft.text)}</textarea></label><label class="field">또는 텍스트 파일 선택<input type="file" id="import-file" accept=".txt,.csv,text/plain,text/csv"></label><div id="import-preview" class="preview" role="status" aria-live="polite">${previewHTML()}</div><button id="import-submit" class="secondary full" type="submit" ${!draft.words.length ? 'disabled' : ''}>${draft.words.length ? `${draft.words.length}개 단어 가져오기` : '단어 가져오기'}</button></form></section>
-      <section class="settings-section"><h2>가져온 단어장</h2><p>삭제하면 이 단어장의 학습·오답 기록도 함께 지워져요.</p>${state.custom.length ? `<ul>${state.custom.map(pkg => `<li class="custom-row"><div><strong>${escape(pkg.name)}</strong><small>${pkg.words.length}개 단어 · ${Core.chunkDays(pkg.words).length} Days</small></div><button class="danger" data-action="delete-package" data-pkg="${escape(pkg.id)}" aria-label="${escape(pkg.name)} 삭제">삭제</button></li>`).join('')}</ul>` : '<small>아직 가져온 단어장이 없어요.</small>'}</section>
-      <section class="settings-section"><h2>학습 환경</h2><label class="toggle-row"><span><strong>하루 목표</strong><span class="toggle-description">하루에 새로 학습할 단어 수예요. 복습은 그날 나온 단어를 모두 해요.</span></span><select id="daily-goal" aria-label="하루 목표 단어 수">${[...new Set([10, 20, 30, 50, 100, state.daily.goal])].sort((a, b) => a - b).map(n => `<option value="${n}" ${n === state.daily.goal ? 'selected' : ''}>${n}단어</option>`).join('')}</select></label><label class="toggle-row"><span><strong>카드 자동 발음</strong><span class="toggle-description">${supportsSpeech ? '다음 카드를 열면 단어장 언어로 발음을 들려줘요.' : '이 브라우저에서는 발음을 지원하지 않아요.'}</span></span><input type="checkbox" id="auto-speak" aria-label="카드 자동 발음" ${state.settings?.autoSpeak ? 'checked' : ''} ${!supportsSpeech ? 'disabled' : ''}></label></section>
-      <section class="settings-section"><h2>백업과 복원</h2><p>단어장, 토익·모의고사, 문법·회화 풀이 기록을 JSON 파일로 보관하세요. 복원하면 백업에 포함된 기록이 교체돼요.</p><button class="secondary full" data-action="export">백업 내보내기 ${icon('download')}</button><label class="field" style="margin-top:16px">백업 JSON 복원<input id="restore-file" type="file" accept=".json,application/json"></label></section>
-      <section class="settings-section"><h2>학습 기록 초기화</h2><p>아는 단어, 오답노트, 모르는 예문 빈칸, 헷갈리는 단어, Day별 기록, 복습 일정과 연속 학습 기록을 지워요. 가져온 단어장, 내 단어장, 하루 목표, 자동 발음 설정과 문제 기록은 유지해요.</p><button class="danger full" data-action="reset">학습 기록 초기화</button></section><section class="settings-section"><h2>문제 기록 초기화</h2><p>문제 풀이 횟수, 첫 시도 정답률과 틀린 문제 기록을 지워요. 단어 학습 기록은 유지해요.</p><button class="danger full" data-action="reset-exam">문제 기록 초기화</button></section><section class="settings-section"><h2>문법·회화 기록 초기화</h2><p>문법·회화의 정답·오답 기록과 진행 중인 세트만 지워요. 단어장과 토익 기록은 유지해요.</p><button class="danger full" data-action="reset-extra-practice">문법·회화 기록 초기화</button></section><p class="app-footer">Vocab Master<br>학습 기록은 이 브라우저에 저장돼요.</p>`;
+  const settingsSections = [
+    ['account-sync','계정 동기화'], ['theme-settings','앱 화면 테마'], ['sound-settings','효과음'],
+    ['study-settings','학습 환경'], ['import-settings','단어장 가져오기'], ['custom-settings','가져온 단어장'],
+    ['backup-settings','백업과 복원'], ['reset-settings','기록 초기화']
+  ];
+
+  function themeSettingsHTML() {
+    if (!window.AppTheme) return '';
+    // Use the existing picker for storage, cross-tab updates and save feedback.
+    const themes = {indigo:'인디고',stone:'스톤',sage:'세이지',amber:'앰버',classic:'클래식'};
+    return `<div id="theme-settings" class="settings-section" tabindex="-1">
+      ${window.AppTheme.renderSettings()}
+      <div class="theme-options" role="group" aria-label="앱 화면 테마">
+        ${Object.entries(themes).map(([id,label]) => `<button type="button" data-palette="${id}"
+          aria-pressed="${document.documentElement.dataset.appTheme === id}">${label}</button>`).join('')}
+      </div>
+    </div>`;
   }
+
+  function studySettingsHTML() {
+    const goals = [...new Set([10,20,30,50,100,state.daily.goal])].sort((a,b) => a-b);
+    return `<section class="settings-section" id="study-settings" tabindex="-1"><h2>학습 환경</h2>
+      <label class="toggle-row"><span>하루 목표<span class="toggle-description">하루에 새로 배울 단어 수예요.</span></span>
+        <select id="daily-goal" aria-label="하루 목표 단어 수">${goals.map(n => `<option value="${n}" ${n === state.daily.goal ? 'selected' : ''}>${n}단어</option>`).join('')}</select>
+      </label>
+      <label class="toggle-row"><span>카드 자동 발음<span class="toggle-description">${supportsSpeech ? '다음 카드를 열면 발음을 들려줘요.' : '이 브라우저에서는 발음을 지원하지 않아요.'}</span></span>
+        <input type="checkbox" id="auto-speak" aria-label="카드 자동 발음" ${state.settings?.autoSpeak ? 'checked' : ''} ${!supportsSpeech ? 'disabled' : ''}>
+      </label>
+    </section>`;
+  }
+
+  function importSettingsHTML() {
+    return `<section class="settings-section" id="import-settings" tabindex="-1"><h2>단어장 가져오기</h2>
+      <form id="import-form">
+        <label class="field">단어장 이름<input id="import-name" maxlength="80" required placeholder="예: 내 업무 단어" value="${escape(draft.name)}"></label>
+        <label class="field">단어 붙여넣기<textarea id="import-text" placeholder="한 줄에 하나씩, 단어와 뜻을 쉼표로" spellcheck="false">${escape(draft.text)}</textarea></label>
+        <p class="import-guide">단어와 뜻은 띄어쓰기로도 나눌 수 있어요. 시트에서는 단어 · 뜻 · 품사 · 예문 · 해석 순서로 복사하세요. 뒤 세 칸은 비워도 돼요.</p>
+        <div id="import-preview" class="preview" role="status" aria-live="polite">${previewHTML()}</div>
+        <div class="settings-actions">
+          <label class="file-choice">텍스트 파일 선택<input type="file" id="import-file" accept=".txt,.csv,text/plain,text/csv"></label>
+          <button id="import-submit" type="submit" ${!draft.words.length ? 'disabled' : ''}>${draft.words.length ? `${draft.words.length}개 단어 가져오기` : '가져오기'}</button>
+        </div>
+      </form>
+    </section>
+    <section class="settings-section" id="custom-settings" tabindex="-1"><h2>가져온 단어장</h2>
+      ${state.custom.length ? `<ul>${state.custom.map(pkg => `<li class="custom-row">
+        <span>${escape(pkg.name)} <span class="book-total" aria-label="${pkg.words.length}개 단어">${pkg.words.length}</span></span>
+        <button class="danger" data-action="delete-package" data-pkg="${escape(pkg.id)}" aria-label="${escape(pkg.name)} 삭제">삭제</button>
+      </li>`).join('')}</ul>` : '<small>아직 가져온 단어장이 없어요.</small>'}
+    </section>`;
+  }
+
+  function backupSettingsHTML() {
+    const resets = [['reset','학습 기록'],['reset-exam','문제 기록'],['reset-extra-practice','문법·회화 기록']];
+    return `<section class="settings-section" id="backup-settings" tabindex="-1"><h2>백업과 복원</h2>
+      <div class="settings-actions">
+        <button data-action="export">백업 내보내기</button>
+        <label class="file-choice">백업 파일 복원<input id="restore-file" type="file" accept=".json,application/json"></label>
+      </div>
+    </section>
+    <section class="settings-section" id="reset-settings" tabindex="-1"><h2>기록 초기화</h2>
+      <p>되돌릴 수 없어요. 먼저 백업해 두세요.</p>
+      <ul>${resets.map(([action,label])=>`<li class="custom-row"><span>${label}</span>
+        <button class="danger" data-action="${action}" aria-label="${label} 초기화">초기화</button></li>`).join('')}</ul>
+    </section>`;
+  }
+
+  function renderSettings() {
+    return `<h1 class="pages-heading">설정</h1><div class="settings-layout">
+      <nav aria-label="설정 목차" class="settings-index">
+        ${settingsSections.map(([id,title],i) => `<a href="#${id}" ${i ? '' : 'aria-current="location"'}>${title}</a>`).join('')}
+      </nav>
+      <div class="settings-column">
+        <section class="settings-section" id="account-sync" tabindex="-1">${accountHTML()}</section>
+        ${themeSettingsHTML()}
+        <div id="sound-settings" tabindex="-1">${globalThis.AppSounds?.settings() || ''}</div>
+        ${studySettingsHTML()}
+      </div>
+      <div class="settings-column">${importSettingsHTML()}${backupSettingsHTML()}</div>
+    </div>`;
+  }
+
+  function updateThemeChoices() {
+    document.querySelectorAll('[data-palette]').forEach(button =>
+      button.setAttribute('aria-pressed', String(document.documentElement.dataset.appTheme === button.dataset.palette)));
+  }
+  window.addEventListener('storage', updateThemeChoices);
+  document.addEventListener('click', event => {
+    const choice = event.target.closest?.('[data-palette]');
+    if (choice) {
+      const picker = document.getElementById('app-theme-select');
+      picker.value = choice.dataset.palette;
+      picker.dispatchEvent(new Event('change', {bubbles:true}));
+      updateThemeChoices();
+    }
+    const link = event.target.closest?.('.settings-index a');
+    if (link) {
+      // The app owns the hash. Keep the settings route while moving within this page.
+      event.preventDefault();
+      const section = document.getElementById(link.hash.slice(1));
+      if (!section) return;
+      link.parentElement.querySelector('[aria-current]')?.removeAttribute('aria-current');
+      link.setAttribute('aria-current','location');
+      section.focus({preventScroll:true});
+      section.scrollIntoView({block:'start'});
+    }
+  });
 
   function updatePreview() {
     draft.words = Core.parseImport(draft.text);
