@@ -76,7 +76,7 @@
         ${due ? `<a class="button-link" href="#/review">오늘 복습 ${due}개</a>${due > 50 ? '<p>한 번에 50개씩 복습해요</p>' : ''}` : '<p>오늘 복습할 단어를 모두 마쳤어요</p>'}
       </section>
       <section><div class="study-between"><h2>헷갈리는 단어</h2><a href="#/confused">전체 ${confused.length}</a></div>
-        ${confused.length ? confused.slice(0, 3).map(item => `<div class="study-sample"><b>${escape(item.en)}</b><small>${escape(item.ko)}</small></div>`).join('') : '<p>카드에서 헷갈려요를 누르면 여기에 모여요.</p>'}
+        ${confused.length ? confused.slice(0, 3).map(item => `<div class="study-sample"><b>${escape(item.en)}</b><small>${escape(item.ko)}</small></div>`).join('') : '<p>‘헷갈려요’를 누른 단어가 모여요. 2번 연속 맞히거나 일반 카드에서 ‘알아요’를 누르면 목록에서 빠져요.</p>'}
         <a class="study-stars" href="#/starred">${icon('star')} 별표 단어 ${stars}개</a>
       </section>
     </aside>`;
@@ -116,7 +116,7 @@
         : `<div class="today-row"><p><strong>${next < 0 ? '모든 Day를 마쳤어요' : `Day ${String(next + 1).padStart(2, '0')} 학습 시작`}</strong><small>${escape(pkg.name)} · ${days[resume]?.length || 0}단어</small></p><a class="button-link${!due && next >= 0 ? ' primary' : ''}" href="${dayHash(pkg.id, resume)}">${next < 0 ? '다시 학습' : '학습'}</a></div>`}
       <div class="today-goal"><div class="hero-meta"><span>${goalText}</span><span>${target ? Math.round(reached / target * 100) : 100}%</span></div>${meter(reached, target, '하루 목표 진행')}</div></section>
       <div class="saved-wordbook-links">
-        <a class="day-card" href="#/starred"><span class="day-number star-mark" aria-hidden="true">${icon('star')}</span><div><div class="day-title"><strong>내 단어장</strong></div><div class="day-meta"><span>${stars ? `별표한 단어 ${stars}개` : '단어 옆 별표를 누르면 여기에 모여요'}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
+        <a class="day-card" href="#/starred"><span class="day-number star-mark" aria-hidden="true">${icon('star')}</span><div><div class="day-title"><strong>별표 단어</strong></div><div class="day-meta"><span>${stars ? `${stars}개` : '단어 옆 별표를 누르면 여기에 모여요'}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
         <a class="day-card" href="#/confused"><span class="day-number" aria-hidden="true">${icon('book-open')}</span><div><div class="day-title"><strong>헷갈리는 단어</strong></div><div class="day-meta"><span>${confused}개</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
       </div>`;
     const detail = inProgress ? `${inProgress.draft.answers.length} / ${inProgress.draft.total}장 평가함`
@@ -130,6 +130,85 @@
     </section>`;
     return {mobile, hero, active:String(active), aside:studySidebar(today, count, due, stars)};
   }
+
+  // A deliberate book selection is already persisted across reloads. Both
+  // ways out of the welcome card save one, so no new storage format is needed.
+  function shouldOfferStart() {
+    const hasEntries = records => !!records && Object.keys(records).length > 0;
+    if (['known','wrong','confused','clozeUnknown','progress','cardDrafts','review','stars','activity','custom','germanLegacy']
+      .some(field => hasEntries(state[field]))) return false;
+    if (typeof examState !== 'undefined' && hasEntries(examState.answers)) return false;
+    if (typeof mockState !== 'undefined' && (mockState.attempts.length || hasEntries(mockState.progress))) return false;
+    try {
+      // A returning account can have an empty local store while its records are downloading.
+      if (storage.getItem(cloudMarker) === '1' || accountStatus.email || accountStatus.busy) return false;
+      if (Core.loadState(preferenceStorage).progress['preferences:selection']) return false;
+      const banks = globalThis.LearningBank?.exportBackup().banks;
+      return !Object.values(banks || {}).some(bank => bank.session || hasEntries(bank.answers));
+    } catch (_) {
+      // Unreadable history is not evidence of a new learner.
+      return false;
+    }
+  }
+
+  function startBookOptions(language, selected) {
+    return packages().filter(book => languageName(book.id) === language).map(book =>
+      `<option value="${escape(book.id)}"${book.id === selected ? ' selected' : ''}>${escape(book.name)}</option>`
+    ).join('');
+  }
+
+  function startCard(languages, language) {
+    if (!shouldOfferStart()) return '';
+    const goals = [...new Set([10, 20, 30, 50, 100, state.daily.goal])].sort((a,b) => a-b);
+    return `<form class="study-welcome" id="study-welcome" aria-labelledby="welcome-title">
+      <h2 id="welcome-title">어떤 단어로 시작할까요?</h2>
+      <label>언어<select name="language">${languages.map(name =>
+        `<option${name === language ? ' selected' : ''}>${escape(name)}</option>`).join('')}</select></label>
+      <label>단어장<select name="book">${startBookOptions(language, selectedPackage)}</select></label>
+      <label>하루 목표<select name="goal">${goals.map(n =>
+        `<option value="${n}"${n === state.daily.goal ? ' selected' : ''}>${n}단어</option>`).join('')}</select></label>
+      <button class="primary" type="submit" value="start">시작하기 ${icon('arrow-right')}</button>
+      <button type="submit" value="later">나중에</button>
+    </form>`;
+  }
+
+  // A preference-only update intentionally skips the normal home redraw in app.js.
+  globalThis.addEventListener?.('storage', event => {
+    if (event.storageArea !== storage || event.key !== PREFERENCE_KEY) return;
+    const card = document.getElementById('study-welcome');
+    if (card && !shouldOfferStart()) card.remove();
+  });
+
+  document.addEventListener?.('change', event => {
+    const field = event.target;
+    if (field.form?.id !== 'study-welcome' || field.name !== 'language') return;
+    field.form.elements.book.innerHTML = startBookOptions(field.value, selectedByLanguage[field.value]);
+  });
+
+  document.addEventListener?.('submit', event => {
+    const form = event.target;
+    if (form.id !== 'study-welcome') return;
+    event.preventDefault();
+    if (!shouldOfferStart()) { render(); return; }
+    const later = event.submitter?.value === 'later';
+    const previous = {state, selectedPackage, selectedByLanguage};
+    if (!later) {
+      const {book, language, goal} = form.elements;
+      const count = Number(goal.value);
+      if (!findPackage(book.value) || languageName(book.value) !== language.value ||
+          !Number.isInteger(count) || count < 1 || count > 200) return;
+      selectedPackage = book.value;
+      state = {...state, daily:{...state.daily, goal:count}};
+    }
+    if (!persist({saveSelection:true})) {
+      ({state, selectedPackage, selectedByLanguage} = previous);
+      return;
+    }
+    if (later) {
+      render();
+      main.focus({preventScroll:true});
+    } else location.hash = dayHash(selectedPackage, 0);
+  });
 
   function renderHome() {
     const all = packages();
@@ -157,7 +236,7 @@
     })) : visibleDays.map(({index, words}) => ({
       key:index, group:dayLevels[index], label:`Day ${index + 1}`, words, number:index + 1
     }));
-    const description = byTopic ? `${new Set(topics.map(topic => topic.name)).size}개 주제 · 상황별 단어` : `${days.length} Days · 하루 20단어`;
+    const description = byTopic ? `${new Set(topics.map(topic => topic.name)).size}개 주제 · 상황별 단어` : `${days.length} Days · Day당 최대 20단어`;
     const levelRange = !byTopic && levels.length > 1 ? [levels[0], levels.at(-1)].map(name => name.split(' ')[0]).join('–') : '';
     const heading = byTopic ? '주제별 학습' : selectedLevel ?? 'Day별 학습';
     const finished = units.filter(({key}) => state.progress[`${pkg.id}:${key}`]?.studied).length;
@@ -182,7 +261,7 @@
     const start = Math.max(0,Math.min(current - 6,units.length - size));
     const end = start + size;
     const more = (index,label) => `<button type="button" class="secondary" style="grid-column:1/-1" data-expand-days="${index}">${label} Day 더 보기</button>`;
-    return `<div class="study-library">
+    return `${startCard(languages, language)}<div class="study-library">
       ${featureLinks()}<div class="page-intro"><h1>${escape(pkg.name)}</h1><p>${escape(description)}${levelRange ? `<span class="study-compact" hidden> · ${escape(levelRange)}</span>` : ''}${!byTopic && levels.length > 1 ? `<span class="study-wide" hidden> · ${escape(levels[0])}부터 ${escape(levels.at(-1))}까지</span>` : ''}</p></div>
       ${!byTopic && !navigator.onLine ? '<p class="offline-banner">오프라인 학습 중 · 기록은 이 기기에 저장돼요.</p>' : ''}
       <div class="home-controls">${languages.length > 1 ? `<div class="language-switch" role="group" aria-label="언어 선택">${languages.map(name => `<button class="segment" data-action="pick-language" data-language="${escape(name)}" aria-pressed="${name === language}">${escape(name)}</button>`).join('')}</div>` : ''}
@@ -869,9 +948,9 @@
   function renderWrong() {
     const entries = wrongEntries();
     const unknown = renderUnknownCloze();
-    if (!entries.length && !unknown) return empty('오답노트가 비어 있어요', '학습 중 모르는 단어와 퀴즈에서 틀린 단어가 여기에 모여요.');
+    if (!entries.length && !unknown) return empty('오답노트가 비어 있어요', '모르는 단어와 틀린 단어가 모여요. 2번 연속 맞히면 목록에서 빠져요.');
     return `<div class="saved-list wrong-list">
-      <header><h1>오답노트 <span>${entries.length}</span></h1><p>2번 연속 맞힌 단어는 목록에서 빠져요</p></header>
+      <header><h1>오답노트 <span>${entries.length}</span></h1><p>같은 단어를 2번 연속 맞히면 오답노트에서 빠져요.</p></header>
       <div class="wrong-tools">${entries.length ? savedActions('wrong', '오답 카드 학습', '오답 퀴즈') : ''}${unknown}</div>
       ${entries.length ? `<div class="saved-bar"><span>많이 틀린 단어부터 · 모든 단어장 통합</span><button class="danger" data-action="clear-wrong">전체 비우기</button></div>
       <ul class="word-list">${entries.map(([id, word]) => savedRow(word.pkg, wrongWord(word),
@@ -890,9 +969,9 @@
   function renderConfused() {
     const items = confusedItems();
     const home = back('#/home', '단어장');
-    if (!items.length) return `${home}${empty('헷갈리는 단어가 없어요', '카드에서 헷갈려요를 누르면 여기에 모여요.')}`;
+    if (!items.length) return `${home}${empty('헷갈리는 단어가 없어요', '‘헷갈려요’를 누른 단어가 모여요. 2번 연속 맞히거나 일반 카드에서 ‘알아요’를 누르면 목록에서 빠져요.')}`;
     return `<div class="saved-list confused-list">${home}
-      <header><h1>헷갈리는 단어 <span>${items.length}</span></h1><p>2번 연속 맞히거나 알아요를 누르면 목록에서 빠져요</p></header>
+      <header><h1>헷갈리는 단어 <span>${items.length}</span></h1><p>2번 연속 맞히거나 일반 카드에서 ‘알아요’를 누르면 목록에서 빠져요.</p></header>
       ${savedActions('confused', '카드 학습', '퀴즈')}
       <div class="saved-bar"><button class="danger" data-action="clear-confused">전체 비우기</button></div>
       <ul class="word-list">${items.map(({id, entry, pkgId, word}) => savedRow(pkgId, word,
@@ -969,7 +1048,7 @@
     main.querySelector('.choice, [data-action="retry-quiz"]:not(:disabled), [data-action="return"]')?.focus({preventScroll:true});
   }
 
-  // 내 단어장: starred words of every wordbook, studied like a Day.
+  // 별표 단어: starred words of every wordbook, studied like a Day.
   function starredItems() { return Object.values(state.stars).map(entry => ({pkgId:entry.pkg, word:savedWord(entry)})).filter(item => item.word); }
   function renderStarred() {
     const items = starredItems();
@@ -988,13 +1067,13 @@
       return day ? `<span title="${escape(pkg.name)}">Day ${String(day).padStart(2, '0')}</span>` : escape(pkg.name);
     }
     return `<div class="saved-list starred-list">
-      <header><h1>내 단어장</h1><p>별표한 단어 · 모든 단어장 통합</p></header>
+      <header><h1>별표 단어</h1><p>모든 단어장에서 별표로 표시한 단어를 모았어요.</p></header>
       <div class="saved-actions">
         <button class="primary" data-action="starred-cards">카드 학습 시작</button>
         <button data-action="starred-quiz" data-mode="en2ko">퀴즈 외국어 ${icon('arrow-right')} 한</button>
         <button data-action="starred-quiz" data-mode="ko2en">퀴즈 한 ${icon('arrow-right')} 외국어</button>
       </div>
-      <div class="saved-bar"><h2>별표한 단어 <span>${items.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
+      <div class="saved-bar"><h2>별표 단어 <span>${items.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
       <ul class="word-list">${items.map(({pkgId, word}) => savedRow(pkgId, word,
         source(pkgId, word), starButton(word, pkgId), {starred:true})).join('')}</ul>
     </div>`;

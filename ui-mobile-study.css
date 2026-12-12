@@ -1,4 +1,37 @@
 /* Phone, tablet and compact landscape study views. The full desktop rules stay separate. */
+/* The first visit spans both columns, leaving the normal home grid intact. */
+.study-welcome {
+  grid-column: 1 / -1; flex: 0 0 100%; min-width: 0;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end;
+  gap: 12px; padding: 12px 18px 18px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+}
+.study-welcome h2 { align-self: center; font-size: 18px; line-height: 1.4; word-break: keep-all; }
+.study-welcome button { min-height: 44px; }
+.study-welcome [value=later] {
+  grid-area: 1 / -2; justify-self: end; padding: 0 8px; background: transparent;
+  border-color: transparent; color: var(--secondary); font-size: 14px;
+}
+.study-welcome label {
+  grid-column: 1 / -1; display: grid; grid-template-columns: 64px minmax(0, 1fr);
+  align-items: center; gap: 8px; font-size: 14px; color: var(--secondary);
+}
+.study-welcome select {
+  min-width: 0; width: 100%; min-height: 44px; padding: 8px 10px;
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--raised); color: var(--ink); font-size: 15px; text-overflow: ellipsis;
+}
+.study-welcome .primary { grid-column: 1 / -1; min-height: 48px; }
+.study-welcome + .study-library .home-controls :is(.package-picker, .language-switch) { display: none; }
+@media (min-width: 760px) {
+  .study-welcome {
+    grid-template-columns: minmax(104px, 1fr) minmax(0, 2.4fr) minmax(112px, 1fr) minmax(130px, 1fr);
+    padding: 14px 22px 22px; gap: 12px 16px;
+  }
+  .study-welcome h2 { grid-column: 1 / -2; font-size: 21px; }
+  .study-welcome label { grid-column: auto; grid-template-columns: minmax(0, 1fr); }
+  .study-welcome .primary { grid-column: auto; min-height: 44px; }
+}
 @media (max-width: 1023px), (min-width: 1024px) and (max-width: 1279px) and (max-height: 1099px) {
   main:has(> .study-library, > .day-intro, > .card-run) {
     --study-track: var(--progress-track, color-mix(in srgb, var(--ink) 8%, var(--surface)));
