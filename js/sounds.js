@@ -5,9 +5,9 @@
   const LABELS={correct:'정답',incorrect:'오답',complete:'모의고사 완료'};
   // [offset in seconds, pitch in Hz, duration, peak gain]
   const CUES={
-    correct:[[0,523.25,.11,.09],[.09,783.99,.15,.075]],
-    incorrect:[[0,415.30,.13,.075],[.12,329.63,.17,.06]],
-    complete:[[0,523.25,.12,.08],[.10,659.25,.13,.08],[.20,783.99,.15,.08],[.31,1046.50,.22,.065]]
+    correct:[[0,523.25,.11,.3],[.09,783.99,.15,.26]],
+    incorrect:[[0,415.30,.13,.28],[.12,329.63,.17,.22]],
+    complete:[[0,523.25,.12,.26],[.10,659.25,.13,.26],[.20,783.99,.15,.26],[.31,1046.50,.22,.22]]
   };
   let context,override=null,generation=0;
   const active=new Set();
@@ -47,7 +47,7 @@
     try {
       for(const [offset,hz,duration,peak] of CUES[kind]){
         const at=start+offset,node=audio.createOscillator(),volume=audio.createGain();
-        node.type='sine';
+        node.type='triangle';
         node.frequency.setValueAtTime(hz,at);
         volume.gain.setValueAtTime(0,at);
         volume.gain.linearRampToValueAtTime(peak,at+.018);
