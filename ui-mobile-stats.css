@@ -1,0 +1,126 @@
+@media (max-width:1023px), (min-width:1024px) and (max-width:1279px) and (max-height:1099px) {
+  html[data-page=stats] main { max-width:none; padding:28px 32px; }
+  .stats-mobile {
+    --stats-track:var(--progress-track, color-mix(in srgb, var(--ink) 8%, var(--surface)));
+    font-size:14px;
+    line-height:21px;
+    font-variant-numeric:tabular-nums;
+  }
+  .stats-overview {
+    display:grid; grid-template-columns:minmax(0, 1fr); gap:18px;
+    align-content:start; min-height:calc(100svh - 28px);
+  }
+  .stats-mobile :is(dl, dd) { margin:0; }
+  .stats-mobile h2 { font-size:14px; font-weight:500; line-height:21px; }
+  .stats-top, .stats-mobile .stats-activity header, .activity-months {
+    display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap;
+  }
+  .stats-top h1 { font-size:28px; line-height:42px; font-weight:500; }
+  .stats-top p { margin-top:4px; color:var(--secondary); }
+  .stats-period {
+    display:flex; padding:3px; border-radius:9px;
+    background:color-mix(in srgb, var(--ink) 8%, var(--surface));
+  }
+  /* Keep a 44px radio target around the 32px visual segment. */
+  .stats-period label {
+    position:relative; display:grid; align-items:center; height:44px; min-width:44px;
+    margin-block:-6px; cursor:pointer; font-size:13px; font-weight:400; color:var(--secondary);
+  }
+  .stats-period input {
+    position:absolute; inset:0; width:100%; height:100%; margin:0; padding:0;
+    min-height:0; opacity:0; cursor:pointer;
+  }
+  .stats-period span { line-height:32px; border-radius:7px; text-align:center; padding-inline:12px; }
+  .stats-period input:checked + span { color:var(--ink); background:var(--surface); box-shadow:var(--shadow-segment); }
+  .stats-period input:focus-visible + span { outline:2px solid var(--primary); outline-offset:1px; }
+  .stats-mobile .stats-metrics, .stats-shortcuts {
+    display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:12px;
+  }
+  .stats-mobile .stats-panel, .stats-mobile .stats-metrics > div, .stats-shortcuts a {
+    min-width:0; border:1px solid var(--line); border-radius:14px; background:var(--surface);
+  }
+  .stats-mobile .stats-panel { padding:20px; }
+  .stats-mobile .stats-metrics > div { padding:18px; }
+  .stats-mobile .stats-metrics dt { color:var(--secondary); }
+  .stats-mobile .stats-metrics dd {
+    padding-top:6px; font-size:30px; line-height:39px; font-weight:500; overflow-wrap:anywhere;
+  }
+  .stats-mobile .stats-metrics span { font-size:15px; line-height:1; color:var(--secondary); white-space:nowrap; }
+  .stats-mobile .stats-metrics small {
+    display:block; margin-top:2px; font-size:13px; line-height:19px; font-weight:400; color:var(--secondary);
+  }
+  .stats-mobile .stats-activity header { align-items:baseline; }
+  .stats-mobile .stats-activity p { margin-top:2px; font-size:13px; line-height:19px; color:var(--secondary); }
+  .stats-mobile .activity-legend { display:flex; align-items:center; gap:4px; font-size:12px; color:var(--secondary); }
+  .stats-mobile .activity-legend i { width:10px; height:10px; border-radius:2px; background:currentColor; }
+  .stats-mobile .activity-calendar { display:block; width:min(622px, 100%); margin-top:16px; fill:currentColor; }
+  .stats-mobile .activity-0 { color:var(--stats-track); }
+  .stats-mobile .activity-1 { color:color-mix(in srgb, var(--primary) 20%, var(--surface)); }
+  .stats-mobile .activity-2 { color:color-mix(in srgb, var(--primary) 44%, var(--surface)); }
+  .stats-mobile .activity-3 { color:color-mix(in srgb, var(--primary) 73%, var(--surface)); }
+  .stats-mobile .activity-4 { color:var(--primary); }
+  .activity-months { max-width:632px; margin-top:8px; font-size:11px; line-height:17px; color:var(--secondary); }
+  .stats-mobile .stats-parts dl { display:grid; margin-top:14px; gap:10px; }
+  .stats-mobile .stats-parts dl > div, .stats-mobile .stats-parts dd {
+    display:flex; align-items:center; gap:12px; font-size:13px; line-height:19px;
+  }
+  .stats-mobile .stats-parts dt { width:100px; color:var(--nav-ink, var(--secondary)); }
+  .stats-mobile .stats-parts dd { flex:1; }
+  .stats-mobile .stats-parts strong { width:40px; text-align:right; font-weight:400; }
+  .stats-mobile .stats-parts .progress-track { flex:1; border-radius:4px; height:8px; background:var(--stats-track); }
+  .stats-mobile .stats-parts .progress-track span { background:color-mix(in srgb, var(--secondary) 54%, var(--surface)); }
+  .stats-mobile .stats-weak .progress-track span { background:var(--primary); }
+  .stats-mobile .stats-parts p {
+    margin-top:14px; padding-top:12px; border-top:1px solid var(--line);
+    font-size:13px; line-height:18px; color:var(--secondary);
+  }
+  .stats-mobile .stats-parts a {
+    display:inline-flex; align-items:center; min-height:44px; margin-block:-13px; color:var(--primary);
+  }
+  .stats-more { display:grid; grid-template-columns:minmax(0, 1fr); gap:18px; margin-top:18px; }
+  .stats-shortcuts a {
+    display:flex; justify-content:space-between; align-items:center; min-height:48px;
+    padding:10px 12px; font-size:13px;
+  }
+  .stats-more .section-heading { margin:0; }
+  .stats-more .session-note { margin-top:6px; text-align:left; }
+  .stats-more .stats-book { min-width:0; overflow-wrap:anywhere; }
+  .stats-more .stats-chart { max-width:640px; margin-inline:auto; }
+  .stats-more .stats-panel { container-type:inline-size; }
+  @container (max-width:545px) {
+    .stats-more .stats-chart text { font-size:19px; }
+  }
+  @container (max-width:375px) {
+    .stats-more .stats-chart text { font-size:23px; }
+  }
+}
+
+@media (max-width:599px) {
+  html[data-page=stats] .app-shell > .brand-bar { display:none; }
+  html[data-page=stats] main { padding:0 16px calc(16px + env(safe-area-inset-bottom)); }
+  .stats-overview { gap:12px; min-height:100svh; }
+  .stats-top { display:block; }
+  .stats-top > div:first-child {
+    display:flex; align-items:center; gap:4px; height:56px; margin:0 0 4px -10px;
+  }
+  .stats-top a { display:grid; place-items:center; width:44px; height:44px; }
+  .stats-top .icon { width:20px; height:20px; transform:rotate(180deg); }
+  .stats-top h1 { flex:1; font-size:15px; line-height:21px; }
+  .stats-top p { margin:0; font-size:12px; }
+  .stats-period label { flex:1; }
+  .stats-mobile .stats-metrics, .stats-shortcuts { gap:10px; }
+  .stats-mobile .stats-metrics > div, .stats-mobile .stats-panel { padding:14px; }
+  .stats-mobile .stats-metrics dt { font-size:12px; line-height:18px; }
+  .stats-mobile .stats-metrics dd { padding-top:4px; font-size:24px; line-height:32px; }
+  .stats-mobile .stats-metrics span { font-size:13px; }
+  .stats-mobile .stats-metrics small { margin-top:0; font-size:12px; line-height:18px; }
+  .stats-mobile h2 { font-size:13px; line-height:19px; color:var(--secondary); font-weight:400; }
+  .stats-mobile .activity-legend { font-size:11px; line-height:16px; }
+  .stats-mobile .activity-calendar { width:min(284px, 100%); margin-top:10px; }
+  .stats-mobile .stats-parts dl { margin-top:10px; gap:8px; }
+  .stats-mobile .stats-parts dl > div, .stats-mobile .stats-parts dd { font-size:12px; gap:10px; line-height:18px; }
+  .stats-mobile .stats-parts dt { width:84px; }
+  .stats-mobile .stats-parts strong { width:32px; }
+  .stats-mobile .stats-parts .progress-track { height:6px; border-radius:3px; }
+  .stats-mobile .stats-parts p { display:none; }
+}
