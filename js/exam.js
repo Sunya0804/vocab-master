@@ -205,12 +205,14 @@
     startExam(part, 'set', type);
   }
 
+  const formatExamCount = count => count.toLocaleString('ko-KR');
+
   function examSelectionNote(part, pool) {
     if (!pool.length) return '선택한 조건에 맞는 문제가 없어요';
     const times = Core.examAnswerTimes(pool, examState.answers);
     const unseen = pool.length - times.size;
     const unit = EXAM_PARTS[part].sets ? '세트' : '문제';
-    if (unseen) return `안 푼 ${unit} ${unseen}개 · 안 푼 ${unit}부터 나와요`;
+    if (unseen) return `안 푼 ${unit} ${formatExamCount(unseen)}개 · 안 푼 ${unit}부터 나와요`;
     const done = unit === '세트' ? '모든 세트에 답한 기록이 있어요' : '모두 풀었어요';
     return [...times.values()].some(at => at !== null)
       ? `${done} · 오래전에 푼 ${unit}부터 다시 나와요`
@@ -218,18 +220,24 @@
   }
 
   function renderExamHome() {
-    return `${intro('', '토익 문제', 'Part 1~4 듣기 · Part 5~7 읽기')}${renderMockHome()}<h2 class="exam-section-title">파트별 연습</h2><div class="level-filter exam-filter" role="group" aria-label="문제 난이도">${EXAM_LEVELS.map((label, level) => `<button class="level-chip" data-action="exam-level" data-level="${level}" aria-pressed="${examDifficulty === level}">${label}</button>`).join('')}</div>
+    return `${intro('', '토익 문제', 'Part 1~4 듣기 · Part 5~7 읽기')}${renderMockHome()}<h2 class="exam-section-title">파트별 연습</h2><p class="exam-note">안 푼 문제부터 나와요. 다 풀면 오래전에 푼 순서로 나와요.</p><div class="level-filter exam-filter" role="group" aria-label="문제 난이도">${EXAM_LEVELS.map((label, level) => `<button class="level-chip" data-action="exam-level" data-level="${level}" aria-pressed="${examDifficulty === level}">${label}</button>`).join('')}</div>
       <p class="exam-note">${examDifficulty ? '선택한 난이도의 문제로 세트를 구성해요' : '실전 세트 난이도 · 쉬움 25% · 보통 45% · 어려움 30%'}</p>
       <div class="exam-parts">${Object.keys(EXAM_PARTS).map(Number).map(part => {
         const bank = examBanks[part], info = EXAM_PARTS[part];
         const stats = examStatsFor(part, bank.questions), pool = examPool(part), wrong = examPool(part, true);
         const size = examBatches(part, pool).reduce((total, [items, limit]) => total + Math.min(items.length, limit), 0);
-        return `<section class="exam-card" data-exam-part="${part}"><div class="exam-card-heading"><h2>Part ${part} · ${info.name}</h2>${icon(part >= 5 ? 'book-open' : 'headphones')}</div>
+        const total = examTypeFilter[part] ? stats.total : Math.max(info.total, stats.total);
+        const heading = `<h2 class="exam-card-heading">Part ${part} · ${info.name}</h2>`;
+        return `<section class="exam-card" data-exam-part="${part}">${bank.status === 'ready' ? '' : heading}
           ${bank.status === 'empty' ? '<p class="exam-note">준비 중 · 문제를 만들고 있어요</p>' : bank.status === 'error' ? `<p class="exam-note">문제를 불러오지 못했어요. 연결을 확인한 뒤 다시 시도해 주세요.</p><button class="full" data-action="exam-reload" data-part="${part}">다시 불러오기</button>`
             : bank.status !== 'ready' ? '<p class="exam-note">문제를 불러오는 중</p>'
-            : `<div class="exam-mini-stats"><span>푼 문제 <strong>${stats.solved} / ${examTypeFilter[part] ? stats.total : Math.max(info.total, stats.total)}</strong></span><span>첫 시도 정답률 <strong>${stats.solved ? `${stats.firstAccuracy}%` : '–'}</strong></span></div>
-              <label class="exam-type-filter">문항 유형<select data-exam-type="${part}" aria-label="Part ${part} 문항 유형"><option value="">전체 유형</option>${[...new Set(bank.questions.flatMap(e => (e.questions || [e]).map(q => q.type || q.photoType)))].map(type => `<option value="${escape(type)}" ${examTypeFilter[part] === type ? 'selected' : ''}>${escape(EXAM_TYPES[type] || type)}</option>`).join('')}</select></label><div class="button-row"><button class="primary" data-action="exam-start" data-part="${part}" data-mode="set" aria-label="Part ${part} ${EXAM_LEVELS[examDifficulty]} 실전 세트 시작" ${!pool.length ? 'disabled' : ''}>실전 세트 <span class="exam-button-count">${info.sets ? `${size}세트${info.per && !examTypeFilter[part] ? ` · ${size * info.per}문항` : ''}` : `${size}문항`}</span></button><button data-action="exam-start" data-part="${part}" data-mode="wrong" ${!wrong.length ? 'disabled' : ''}>틀린 ${info.sets ? '세트' : '문제'} ${wrong.length}</button></div>
-              <p class="exam-note">${examSelectionNote(part, pool)}${examTypeFilter[part] && pool.length ? ' · 선택한 유형만 연습하고 채점해요' : ''}</p>`}</section>`;
+            : `<details class="exam-settings" ${examTypeFilter[part] ? 'open' : ''}>
+              <summary>${heading}<span class="exam-note">${examSelectionNote(part, pool)}${examTypeFilter[part] && pool.length ? ' · 선택한 유형만 연습하고 채점해요' : ''}</span><span class="sr-only">유형 및 기록</span></summary>
+              <div class="exam-mini-stats"><span>푼 문제 <strong>${formatExamCount(stats.solved)} / ${formatExamCount(total)}</strong></span><span>첫 시도 정답률 <strong>${stats.solved ? `${stats.firstAccuracy}%` : '–'}</strong></span></div>
+              <label class="exam-type-filter">문항 유형<select data-exam-type="${part}" aria-label="Part ${part} 문항 유형"><option value="">전체 유형</option>${[...new Set(bank.questions.flatMap(e => (e.questions || [e]).map(q => q.type || q.photoType)))].map(type => `<option value="${escape(type)}" ${examTypeFilter[part] === type ? 'selected' : ''}>${escape(EXAM_TYPES[type] || type)}</option>`).join('')}</select></label>
+              <p class="exam-note">실전 세트 <span class="exam-button-count">${info.sets ? `${size}세트${info.per && !examTypeFilter[part] ? ` · ${size * info.per}문항` : ''}` : `${size}문항`}</span></p></details>
+              <progress class="topic-rate" value="${stats.solved}" max="${total}" aria-label="Part ${part} 푼 문제"></progress>
+              <div class="button-row"><button class="primary" data-action="exam-start" data-part="${part}" data-mode="set" aria-label="Part ${part} ${EXAM_LEVELS[examDifficulty]} 실전 세트 ${size}${info.sets ? '세트' : '문항'} 시작" ${!pool.length ? 'disabled' : ''}>실전 세트</button><button data-action="exam-start" data-part="${part}" data-mode="wrong" ${!wrong.length ? 'disabled' : ''}>틀린 ${info.sets ? '세트' : '문제'} ${formatExamCount(wrong.length)}</button></div>`}</section>`;
       }).join('')}</div>`;
   }
 
@@ -325,7 +333,7 @@
     const listening = part === 1
       ? `<div class="exam-listening-heading">${icon('headphones')}<h1>그림 묘사</h1></div><p class="exam-instruction">네 문장을 듣고 그림을 가장 잘 묘사한 것을 고르세요</p><img class="exam-photo" data-practice-photo="${escape(q.id)}" src="${escape(q.image)}" alt="${escape(q.alt)}" width="1024" height="768"><div class="practice-photo-notice exam-note" data-practice-photo-panel ${s.answered ? 'hidden' : ''}><p role="status" data-practice-photo-status>그림을 불러오는 중이에요.</p><div class="button-row" data-practice-photo-actions hidden><button class="secondary" data-action="exam-photo-retry">그림 다시 불러오기</button><button class="secondary" data-action="exam-photo-skip">채점 없이 건너뛰기</button></div></div>`
       : `<div class="exam-listening-heading">${icon('headphones')}<h1>질문과 응답 듣기</h1></div><p class="exam-instruction">질문과 세 응답을 듣고 알맞은 답을 고르세요</p>`;
-    return `${back('#/exam', '문제 홈')}<div class="session-top"><span class="pill">Part ${part} · ${s.type ? escape(EXAM_TYPES[s.type]) + ' 연습' : mode === 'wrong' ? '틀린 문제' : '실전 세트'}</span><p>${s.index + 1} / ${s.questions.length}</p></div>${meter(s.index, s.questions.length, '문제 풀이 진행')}${s.type ? `<p class="exam-note">${escape(EXAM_TYPES[s.type])} 유형만 답하고 채점해요.</p>` : ''}
+    return `${part === 5 ? '<div class="practice-run practice-five">' : ''}${back('#/exam', '문제 홈')}<div class="session-top"><span class="pill">Part ${part} · ${s.type ? escape(EXAM_TYPES[s.type]) + ' 연습' : mode === 'wrong' ? '틀린 문제' : '실전 세트'}</span><p>${s.index + 1} / ${s.questions.length}</p></div>${meter(s.index + (part === 5 ? 1 : 0), s.questions.length, '문제 풀이 진행')}${part === 5 ? '<div class="practice-body">' : ''}${s.type ? `<p class="exam-note">${escape(EXAM_TYPES[s.type])} 유형만 답하고 채점해요.</p>` : ''}
       <section class="exam-question" data-question-id="${escape(q.id)}">${part === 5 ? `<p class="exam-instruction">빈칸에 들어갈 말을 고르세요</p><h1 class="exam-stem" lang="en">${q.q.split('-------').map(escape).join('<span class="exam-blank"><span aria-hidden="true">-------</span><span class="sr-only">빈칸</span></span>')}</h1>`
         : `${listening}<div class="button-row exam-audio-controls"><button id="exam-replay" class="secondary" data-action="exam-audio" aria-label="Part ${part} ${part === 1 ? '보기' : '질문과 응답'} ${s.heard ? '다시 듣기' : '듣기'}" ${!supportsSpeech ? 'disabled' : ''}>${icon('volume-2')} ${s.heard ? '다시 듣기' : part === 1 ? '보기 듣기' : '문제 듣기'}</button>${s.audioPlaying ? '<button data-action="exam-audio-stop" aria-label="문제 음성 정지">정지</button>' : ''}</div><p class="exam-note exam-audio-status">${fallback ? `음성을 재생할 수 없어 ${part === 1 ? '보기 문장을' : '스크립트를'} 표시해요` : escape(s.audioStatus)}</p>${fallback && !s.answered ? renderExamScript(q, false) : ''}`}
       <div class="choices ${part <= 2 ? `exam-letter-choices${part === 1 ? ' is-four' : ''}` : ''}">${q.choices.map((text, index) => {
@@ -333,7 +341,8 @@
         return `<button id="exam-choice-${index}" class="choice exam-choice ${isRight ? 'correct' : ''} ${isWrong ? 'incorrect' : ''}" data-action="exam-answer" data-index="${index}" aria-label="${letter} ${part === 5 ? escape(text) : part === 1 ? '보기' : '응답'} 선택${isRight ? ', 정답' : isWrong ? ', 오답' : ''}" aria-disabled="${s.answered || part === 1}" ${part === 1 && !s.answered ? 'disabled' : ''}><span class="choice-number">${letter}</span>${part === 5 ? `<span class="choice-text" lang="en">${escape(text)}</span>` : ''}<span class="choice-result">${isRight ? `${icon('check')} 정답` : isWrong ? `${icon('x')} 오답` : ''}</span></button>`;
       }).join('')}</div></section>
       ${s.answered ? `<section id="exam-feedback" class="exam-feedback ${correct ? 'is-correct' : 'is-incorrect'}" tabindex="-1"><h2>${icon(correct ? 'check' : 'x')} ${correct ? '정답입니다' : '오답입니다'} <span>정답 (${String.fromCharCode(65 + q.answer)})</span></h2>${part === 5 ? `<p class="exam-translation" lang="ko">${escape(q.ko)}</p>` : renderExamScript(q, true, {part, entry:q.id})}<h3>해설 · ${escape(EXAM_TYPES[examQuestionType(q)])}</h3><p>${escape(q.explain)}</p>${part <= 2 ? `<h3>오답 함정</h3><ul class="exam-traps">${[...new Set(q.trap)].map(tag => `<li>${escape(traps[tag])}</li>`).join('')}</ul>` : ''}</section><button id="exam-next" class="secondary full" data-action="exam-next">${s.index === s.questions.length - 1 ? '결과 보기' : '다음 문제'} ${icon('arrow-right')}</button>`
-        : `<p class="exam-note">숫자 ${part === 2 ? '1~3 또는 A~C' : '1~4 또는 A~D'}로 답 선택 · 답한 뒤 Enter로 다음</p>`}`;
+        : `<p class="exam-note">숫자 ${part === 2 ? '1~3 또는 A~C' : '1~4 또는 A~D'}로 답 선택 · 답한 뒤 Enter로 다음</p>`}
+      ${part === 5 ? `${s.answered ? '<p class="practice-keys"><kbd>1</kbd>~<kbd>4</kbd> 또는 <kbd>A</kbd>~<kbd>D</kbd> 답 선택 · <kbd>Enter</kbd> 다음</p>' : ''}</div></div>` : ''}`;
   }
 
   function renderSetScript(set, translated, review) {
@@ -423,20 +432,24 @@
     const s = examSession, set = s.questions[s.index], part = s.part, n = examTargets(set).length, last = s.index === s.questions.length - 1;
     const right = examTargets(set).filter(i => s.picks[i] === set.questions[i].answer).length;
     const {passage, translation, direction} = readingPassage(set, part, s.answered, s.active, 1, s.type);
-    return `${back('#/exam', '문제 홈')}<div class="session-top"><span class="pill">Part ${part} · ${s.type ? escape(EXAM_TYPES[s.type]) + ' 연습' : s.mode === 'wrong' ? '틀린 세트' : '실전 세트'}</span><p>${s.index + 1} / ${s.questions.length} 세트</p></div>${meter(s.index, s.questions.length, '세트 풀이 진행')}${s.type ? `<p class="exam-note">${escape(EXAM_TYPES[s.type])} 유형만 답하고 채점해요.</p>` : ''}
+    return `${part === 7 ? '<div class="practice-run practice-seven">' : ''}${back('#/exam', '문제 홈')}<div class="session-top"><span class="pill">Part ${part} · ${s.type ? escape(EXAM_TYPES[s.type]) + ' 연습' : s.mode === 'wrong' ? '틀린 세트' : '실전 세트'}</span><p>${s.index + 1} / ${s.questions.length} 세트</p></div>${meter(s.index + (part === 7 ? 1 : 0), s.questions.length, '세트 풀이 진행')}${s.type ? `<p class="exam-note">${escape(EXAM_TYPES[s.type])} 유형만 답하고 채점해요.</p>` : ''}
       <section class="exam-question exam-set" data-question-id="${escape(set.id)}"><div class="exam-listening-heading">${icon('book-open')}<h1>세트 ${s.index + 1}</h1></div><p class="exam-set-direction" lang="en">${escape(direction)}</p>
+      ${part === 7 ? `<div class="reading-switch" role="group" aria-label="독해 화면">
+        <label data-reading-view="passage"><input class="sr-only" type="radio" name="reading-view" value="passage" ${s.answered ? '' : 'checked'}>지문</label>
+        <label data-reading-view="questions"><input class="sr-only" type="radio" name="reading-view" value="questions" ${s.answered ? 'checked' : ''}>문제 ${n}</label>
+      </div>` : ''}
       <div class="exam-reading"><section class="reading-passage" aria-label="지문" tabindex="0">${passage}${s.answered ? `<details class="reading-ko" ${part === 6 ? 'open' : ''}><summary>번역 보기</summary>${translation}</details>` : ''}</section>
       <section class="reading-questions" aria-label="문항"><ol class="exam-set-questions">${set.questions.map((q, qi) => {
         if (!examMatchesType(part, q, s.type)) return '';
         const ok = s.picks[qi] === q.answer;
         return `<li class="exam-set-question"><h2><span class="exam-set-number">${qi + 1}.</span> ${part === 6 ? `빈칸 (${q.blank})` : `<span lang="en">${escape(q.q)}</span>`}</h2>${s.answered && part === 7 ? `<p class="exam-set-ko" lang="ko">${escape(q.ko.q)}</p>` : ''}<div class="choices exam-set-choices">${q.choices.map((text, index) => {
-          const letter = `(${String.fromCharCode(65 + index)})`, picked = s.picks[qi] === index;
+          const letter = part === 7 ? String.fromCharCode(65 + index) : `(${String.fromCharCode(65 + index)})`, picked = s.picks[qi] === index;
           const isRight = s.answered && index === q.answer, isWrong = s.answered && picked && !isRight;
           return `<button id="exam-choice-${qi}-${index}" class="choice exam-choice ${!s.answered && picked ? 'is-picked' : ''} ${isRight ? 'correct' : ''} ${isWrong ? 'incorrect' : ''}" data-action="exam-pick" data-q="${qi}" data-index="${index}" aria-label="${qi + 1}번 문항 ${letter} ${escape(text)}${isRight ? ', 정답' : isWrong ? ', 내 답, 오답' : ''}" ${s.answered ? 'aria-disabled="true"' : `aria-pressed="${picked}"`}><span class="choice-number">${letter}</span><span class="choice-text"><span lang="en">${escape(text)}</span>${s.answered ? `<small lang="ko">${escape(q.ko.choices[index])}</small>` : ''}</span><span class="choice-result">${isRight ? `${icon('check')} 정답` : isWrong ? `${icon('x')} 내 답` : ''}</span></button>`;
         }).join('')}</div>${s.answered ? `<div class="exam-set-feedback ${ok ? 'is-correct' : 'is-incorrect'}"><p class="exam-set-verdict">${icon(ok ? 'check' : 'x')} ${ok ? '정답' : '오답'} · 정답 (${String.fromCharCode(65 + q.answer)}) · ${escape(EXAM_TYPES[q.type])}${q.crossRef ? ' · 연계 문항' : ''}</p><p>${escape(q.explain)}</p></div>` : ''}</li>`;
       }).join('')}</ol>
       ${s.answered ? `<p id="exam-feedback" class="exam-set-score" tabindex="-1">${n}문항 중 ${right}문항 정답</p><button id="exam-next" class="secondary full" data-action="exam-next">${last ? '결과 보기' : '다음 세트'} ${icon('arrow-right')}</button>`
-        : `<button id="exam-grade" class="primary full" data-action="exam-grade" ${examPending(s) ? 'disabled' : ''}>채점</button><p class="exam-note">${n}문항의 답을 모두 고르면 채점할 수 있어요</p>`}</section></div></section>`;
+        : `<button id="exam-grade" class="primary full" data-action="exam-grade" ${examPending(s) ? 'disabled' : ''}>${part === 7 ? '채점하기' : '채점'}</button><p class="exam-note">${n}문항의 답을 모두 고르면 채점할 수 있어요</p>`}</section></div></section>${part === 7 ? '</div>' : ''}`;
   }
 
   function saveExamState() {
@@ -588,7 +601,20 @@
   function refreshExam() {
     if (!examSession || examSession.route !== location.hash) return;
     const focused = document.activeElement?.id;
+    // A pick redraws the question list. Keep both reading panes at the same lines.
+    const reading = examSession.part === 7;
+    const pane = selector => document.querySelector('.practice-seven ' + selector);
+    const questions = reading && pane('[value="questions"]')?.checked;
+    const scroll = reading && ['.reading-passage', '.reading-questions'].map(sel => [sel, pane(sel)?.scrollTop]);
     render();
+    if (reading) {
+      const tab = pane('[value="questions"]');
+      if (tab && questions) tab.checked = true;
+      for (const [sel, top] of scroll) {
+        const el = pane(sel);
+        if (el && top) el.scrollTop = top;
+      }
+    }
     if (focused?.startsWith('exam-')) document.getElementById(focused)?.focus({preventScroll:true});
   }
 

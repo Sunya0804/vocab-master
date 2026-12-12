@@ -14,7 +14,7 @@
   const manifest = {status:'idle', data:null};
   const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[char]);
   const count = value => Number.isSafeInteger(value) && value >= 0 ? value : 0;
-  const letter = i => 'ABCD'[i];
+  const optionNumber = i => String(i + 1);
   const bankFromHash = hash => /^#\/exam\/(grammar|conversation)$/.exec(hash || '')?.[1] || null;
   const currentBank = () => bankFromHash(window.location.hash);
   let host, refresh;
@@ -94,9 +94,14 @@
     const counts = i ? '푼 문제 ' + count(i.solved) + ' · 오답 ' + count(i.wrong) : '';
     const noCounts = info?.status==='loading' || !info && v.level!=='all' ? '선택한 난도의 기록을 확인 중이에요.'
       : info?.status==='error' ? '선택한 난도의 기록을 확인하지 못했어요. 연결을 확인해 주세요.' : '학습 기록을 읽지 못했어요.';
+    // Collapsed cards report all levels until the selected level's IDs are loaded.
+    const denominator = active ? total : card.total;
+    const bar = i && denominator ? '<progress class="topic-rate" aria-label="' + escape(card.title)
+      + (active ? ' 선택 난도' : ' 전체 난도') + ' 푼 비율" value="' + count(i.solved) + '" max="' + denominator + '"></progress>' : '';
     return '<section class="learning-topic">'
       + '<h2>' + button('expand', card.title, {id:name,topic:card.id,className:'learning-topic-title',attrs:' aria-expanded="' + active + '" aria-controls="' + escape(name + '-details') + '"'}) + '</h2>'
-      + (active ? '' : '<p class="learning-topic-count"><strong>' + total + '문항</strong>' + (counts ? ' · 전체 난도 ' + counts : '') + '</p>')
+      + (active ? '' : '<p class="learning-topic-count"><strong>' + total + '문항</strong>' + (counts ? (v.level === 'all' ? ' · ' : ' · 전체 난도 ') + counts : '') + '</p>')
+      + bar
       + '<div class="learning-topic-details" id="' + escape(name + '-details') + '"' + (active ? '' : ' hidden') + '>'
       + (!active ? '' : '<p class="learning-topic-count" aria-live="polite"><strong>' + total + '문항</strong> · ' + LEVELS[v.level]
       + (counts ? ' · ' + counts : '') + '</p>'
@@ -137,20 +142,20 @@
 
   function translation(e) {
     return '<div class="learning-translation" id="learning-translation" lang="ko"><p>' + escape(e.ko.context) + '</p><p>' + escape(e.ko.prompt) + '</p>'
-      + '<ol type="A">' + e.ko.choices.map(s => '<li>' + escape(s) + '</li>').join('') + '</ol></div>';
+      + '<ol>' + e.ko.choices.map(s => '<li>' + escape(s) + '</li>').join('') + '</ol></div>';
   }
 
   function feedback(e, s) {
     const correct = s.selected === e.key;
-    const compact = value => value.trim().replace(/\s+/g, ' ');
-    const repeat = compact(e.explanation) === compact(e.contrast[s.selected]);
+    const choices = e.contrast.map((text, index) =>
+      '<li' + (index === e.key ? ' class="is-key"' : '') + '><strong lang="en">' + escape(e.choices[index])
+      + '</strong> <span>' + escape(e.ko.choices[index]) + '</span><p>' + escape(text) + '</p></li>').join('');
+    const extra = e.contrast.some(text => text.trim() === e.explanation.trim()) ? ''
+      : '<p class="learning-feedback-summary">' + escape(e.explanation) + '</p>';
     return '<section class="learning-feedback' + (correct ? '' : ' learning-incorrect') + '" aria-labelledby="learning-feedback">'
-      + '<h2 id="learning-feedback" tabindex="-1">' + (correct ? '✓ 맞았어요 · 정답 ' + letter(e.key) : '× 내 답 ' + letter(s.selected) + ' · ✓ 정답 ' + letter(e.key)) + '</h2>'
-      + '<p class="learning-feedback-contrast">' + escape(e.contrast[s.selected]) + '</p>'
-      + (repeat ? '' : '<p class="learning-feedback-summary">' + escape(e.explanation) + '</p>')
-      + '<details class="learning-feedback-more"><summary>보기별 해설 · 한글 뜻</summary>'
-      + '<h3>보기별 해설</h3><ol type="A">' + e.contrast.map(t => '<li>' + escape(t) + '</li>').join('') + '</ol>'
-      + '<h3>한글 뜻</h3>' + translation(e) + '</details></section>';
+      + '<h2 id="learning-feedback" tabindex="-1">' + (correct ? '✓ 맞았어요' : '× 내 답 ' + optionNumber(s.selected)) + ' · 정답 ' + escape(e.choices[e.key]) + '</h2>'
+      + '<p>' + escape(e.ko.context) + '</p><p>' + escape(e.ko.prompt) + '</p>'
+      + '<details open class="learning-feedback-more"><summary>보기별 해설 · 한글 뜻</summary><ol>' + choices + '</ol>' + extra + '</details></section>';
   }
 
   function renderContext(e, bank) {
@@ -195,28 +200,28 @@
     if (!e) return '<p role="alert">저장한 문항을 찾지 못했어요.</p>' + back;
     const choices = e.choices.map((en, index) => {
       const keyed = s.checked && index === e.key, chosen = index === s.selected;
-      const label = '<span class="sr-only">' + letter(index) + '. </span><span class="learning-letter" aria-hidden="true">' + letter(index) + '</span><span class="learning-choice-text" lang="en">' + escape(en) + '</span>';
+      const label = '<span class="sr-only">' + optionNumber(index) + '. </span><span class="learning-letter" aria-hidden="true">' + optionNumber(index) + '</span><span class="learning-choice-text" lang="en">' + escape(en) + '</span>';
       return s.checked
         ? '<li class="learning-option' + (keyed ? ' learning-answer-right' : chosen ? ' learning-answer-wrong' : '') + '">'
-            + label + (keyed || chosen ? '<span class="learning-answer-note"><span aria-hidden="true">' + (keyed ? '✓' : '×') + '</span><span class="sr-only">' + (keyed ? (chosen ? '선택 · 정답' : '정답') : '내가 고른 오답') + '</span></span>' : '') + '</li>'
+            + label + (keyed || chosen ? '<span class="learning-answer-note"><span aria-hidden="true">' + (keyed ? '정답' : '내 답') + '</span><span class="sr-only">' + (keyed ? (chosen ? '선택 · 정답' : '정답') : '내가 고른 오답') + '</span></span>' : '') + '</li>'
         : '<label class="learning-option"><input type="radio" name="learning-answer" id="learning-answer-' + index + '" data-learning-answer value="' + index + '"' + (chosen ? ' checked' : '') + '>'
             + label + '</label>';
     }).join('');
-    return back
-      + '<header class="learning-heading"><h1 id="learning-question" tabindex="-1" aria-describedby="learning-step">' + name + '</h1><p id="learning-step">' + mode + ' · ' + escape(LEVELS[s.level]) + ' · ' + (s.index+1) + ' / ' + total + '번째 문제</p></header>'
-      + '<progress class="learning-progress" value="' + (s.index + (s.checked ? 1 : 0)) + '" max="' + total + '" aria-label="채점한 문제 수"></progress>'
-      + '<div class="learning-prompt"><p class="learning-kind">' + escape(KINDS[e.kind] || '') + '</p>'
-      + renderContext(e,bank) + '<p id="learning-prompt" lang="en">' + escape(e.prompt) + '</p></div>'
+    return '<div class="practice-run">' + back
+      + '<header class="learning-heading"><h1 id="learning-question" tabindex="-1" aria-describedby="learning-step">' + name + '</h1><p id="learning-step"><span class="sr-only">' + mode + ' · ' + escape(LEVELS[s.level]) + ' · </span>' + (s.index+1) + ' / ' + total + '</p></header>'
+      + '<progress class="learning-progress" value="' + (s.index + 1) + '" max="' + total + '" aria-label="현재 문제 번호"></progress>'
+      + '<div class="practice-body"><div class="learning-question-body"><div class="learning-prompt"><p class="learning-kind">' + escape(KINDS[e.kind] || '') + '</p>'
+      + '<div class="learning-exercise">' + renderContext(e,bank) + '<p id="learning-prompt" lang="en">' + escape(e.prompt) + '</p></div></div>'
       + (s.checked
-        ? '<ol class="learning-options" aria-label="채점한 보기">' + choices + '</ol>' + feedback(e,s)
+        ? '<ol class="learning-options" aria-label="채점한 보기">' + choices + '</ol></div>' + feedback(e,s)
           + button('next', s.index+1===total ? '결과 보기' : '다음 문제', {id:'learning-next',className:'primary full'})
         : '<fieldset class="learning-options" aria-describedby="learning-prompt"><legend class="sr-only">영어 보기 한 개 선택</legend>' + choices + '</fieldset>'
           + button('show-ko', v.reveal ? '한글 힌트 숨기기' : '한글 힌트 보기', {id:'learning-show-ko',className:'learning-back',attrs:' aria-expanded="'+v.reveal+'" aria-controls="learning-hint"'})
-          + '<div id="learning-hint"' + (v.reveal ? '' : ' hidden') + '>' + (v.reveal ? translation(e) : '') + '</div>'
+          + '<div id="learning-hint"' + (v.reveal ? '' : ' hidden') + '>' + (v.reveal ? translation(e) : '') + '</div></div>'
           + button('grade', '정답 확인', {id:'learning-grade',className:'primary full',disabled:s.selected===null})
       )
       + (v.notice ? '<p class="learning-message" role="status">' + escape(v.notice) + '</p>' : '')
-      + storageStatus(v);
+      + storageStatus(v) + '</div></div>';
   }
 
   function render(bank) {
