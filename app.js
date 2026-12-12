@@ -734,6 +734,35 @@
     render();
     autoSpeak();
     if ('serviceWorker' in navigator && ['http:', 'https:'].includes(location.protocol)) {
+      let controlled = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener('controllerchange', async () => {
+        if (!navigator.serviceWorker.controller) return;
+        if (!controlled) {
+          controlled = true;
+          // First navigation can read a book or part before the worker claims
+          // this tab. Replay only those reads, reusing the browser HTTP cache.
+          // Resource Timing lists in-flight reads only after they finish.
+          await Promise.allSettled([
+            ...Object.values(typeof packageLoads === 'undefined' ? {} : packageLoads),
+            ...Object.values(typeof examBankRequests === 'undefined' ? {} : examBankRequests)
+          ]);
+          const scope = new URL('./', location.href).href;
+          const opened = new Set(performance.getEntriesByType('resource').map(entry => entry.name)
+            .filter(url => url.startsWith(scope) && /^(?:packages\/(?!index\.)[\w.-]+|questions\/toeic-part[1-7])\.json$/.test(url.slice(scope.length))));
+          for (const url of opened) fetch(url, {cache:'force-cache'}).catch(() => {});
+          return;
+        }
+        // Keep the current session alive until the user explicitly reloads.
+        toast('새 버전이 준비됐어요 · ');
+        const notice = document.querySelector('#toast');
+        const reload = document.createElement('button');
+        reload.type = 'button';
+        reload.textContent = '새로고침';
+        reload.addEventListener('click', () => location.reload(), {once:true});
+        notice.append(reload);
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { notice.hidden = true; }, 15000);
+      });
       navigator.serviceWorker.register('./sw.js').catch(() => toast('오프라인 준비에 실패했어요. 온라인 학습은 계속할 수 있어요.'));
     }
   }

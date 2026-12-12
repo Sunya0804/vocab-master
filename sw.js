@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v82-fixes';
+const CACHE_VERSION = 'vocab-master-shell-v83-on-demand';
 const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
 const DICTIONARY_ROUTE_CACHE = 'vocab-master-dictionary-routes-v1';
 const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';
@@ -15,57 +15,55 @@ const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './u
 
 const reloadRequest = url => new Request(new URL(url, SCOPE).href, {cache:'reload'});
 
-async function precachePackages() {
-  // Packages are optional at installation. One unavailable file must not reject
-  // the new app shell or prevent the next package from being cached.
-  try {
-    const cache = await caches.open(PACKAGE_CACHE);
-    const indexRequest = reloadRequest('./packages/index.json');
-    const response = await fetch(indexRequest);
-    if (!response.ok) return;
-    await cache.put(indexRequest, response.clone()).catch(() => {});
-    const entries = await response.json();
-    if (!Array.isArray(entries)) return;
-    const files = entries.map(entry => entry && entry.file);
-    await Promise.allSettled(files.filter(file => typeof file === 'string' && /^[\w.-]+\.json$/.test(file)).map(async file => {
-      const request = reloadRequest(`./packages/${file}`);
-      const response = await fetch(request);
-      if (response.ok) await cache.put(request, response);
-    }));
-  } catch (_) { /* Online requests can fill the package cache after installation. */ }
+// Keep the existing data cache names across shell upgrades. Revalidate by
+// file, even if the browser's separate HTTP cache has already been evicted.
+async function refreshData(cache, key, hit, mode = 'no-cache') {
+  const headers = new Headers();
+  const etag = hit?.headers.get('ETag'), modified = hit?.headers.get('Last-Modified');
+  if (etag) headers.set('If-None-Match', etag);
+  else if (modified) headers.set('If-Modified-Since', modified);
+  const response = await fetch(new Request(key, {headers, cache:mode}));
+  if (response.status === 304 && hit) return hit;
+  if (response.ok) await cache.put(key, response.clone()).catch(() => {});
+  return response;
 }
 
-async function precacheToeicPractice() {
-  // Preserve the legacy cold-offline practice banks. Upgrades with the same
-  // practice revision already cached need not fetch those multi-megabyte files.
+async function precacheIndex(name, path) {
   try {
-    const cache = await caches.open(PRACTICE_CACHE);
-    await Promise.allSettled(QUESTION_FILES.map(async file => {
-      const request = reloadRequest('./'+file);
-      if (await cache.match(request)) return;
-      const response = await fetch(request);
-      if (response.ok) await cache.put(request, response);
-    }));
-  } catch (_) { /* An online practice visit can fill a missing file later. */ }
+    const cache = await caches.open(name), key = new Request(new URL(path, SCOPE));
+    await refreshData(cache, key, await cache.match(key));
+  } catch (_) { /* A failed catalog update leaves the previous copy usable. */ }
 }
 
-async function precacheLearningIndex() {
-  // A cold page can request the catalog before its first SW controller is
-  // active. Cache this small index only, so already opened topics recover
-  // offline without prefetching the new grammar and conversation topics.
+async function serveData(event, name, key, isPractice) {
+  const cache = await caches.open(name);
+  const hit = await cache.match(key);
+  if (hit) {
+    // Explicit offline downloads reuse an already stored body without a second transfer.
+    if (event.request.cache !== 'force-cache') event.waitUntil(refreshData(cache, key, hit).catch(() => {}));
+    return hit;
+  }
+  // Pre-v66 practice banks share the question cache with mocks. Keep them
+  // available offline but do not mark them as the expanded practice revision.
+  const old = isPractice && await (await caches.open(QUESTION_CACHE)).match(key);
   try {
-    const url = new URL('./questions/learning/index.json', SCOPE);
-    const response = await fetch(reloadRequest(url.href));
-    if (response.ok) await (await caches.open(LEARNING_CACHE)).put(url.href,response);
-  } catch (_) { /* The next online route can fill this cache. */ }
+    const mode = event.request.cache === 'force-cache' ? 'force-cache' : 'no-cache';
+    const response = await refreshData(cache, key, null, mode);
+    return !response.ok && old ? old : response;
+  } catch (error) {
+    if (old) return old;
+    throw error;
+  }
 }
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_VERSION);
     await cache.addAll(APP_SHELL.map(reloadRequest));
-    // Keep legacy TOEIC prewarming; only the new topic banks are loaded on demand.
-    await Promise.all([precachePackages(),precacheToeicPractice(),precacheLearningIndex()]);
+    await Promise.all([
+      precacheIndex(PACKAGE_CACHE, './packages/index.json'),
+      precacheIndex(LEARNING_CACHE, './questions/learning/index.json')
+    ]);
     await self.skipWaiting();
   })());
 });
@@ -73,7 +71,9 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const names = await caches.keys();
-    await Promise.all(names.filter(name => name.startsWith('vocab-master-') && ![CACHE_VERSION, PACKAGE_CACHE, QUESTION_CACHE, PRACTICE_CACHE, LEARNING_CACHE, DICTIONARY_CACHE, DICTIONARY_PREFIX_CACHE, DICTIONARY_ROUTE_CACHE].includes(name)).map(name => caches.delete(name)));
+    // Data lives outside the shell. Never evict old question banks, wordbooks or dictionaries here.
+    await Promise.all(names.filter(name => name.startsWith('vocab-master-shell-') && name !== CACHE_VERSION)
+      .map(name => caches.delete(name)));
     await self.clients.claim();
   })());
 });
@@ -147,31 +147,24 @@ self.addEventListener('fetch', event => {
   const isShell = APP_SHELL.some(asset => asset.slice(2) === relative);
   if (!isPackage && !isQuestion && !isShell && request.mode !== 'navigate') return;
   event.respondWith((async () => {
-    if (isPackage || isQuestion) {
-      const cache = await caches.open(isPractice ? PRACTICE_CACHE : isQuestion ? QUESTION_CACHE : PACKAGE_CACHE);
-      const key = new Request(url.origin + url.pathname);
-      const network = (async () => {
-        const response = await fetch(new Request(request, {cache:'no-cache'}));
-        if (response.ok) await cache.put(key, response.clone()).catch(() => {});
-        return response;
-      })();
-      if (isPractice) {
-        event.waitUntil(network.catch(() => {}));
-        const cached = await cache.match(key);
-        if (cached) return cached;
-        // If upgrade precaching was interrupted, try the online bank before
-        // falling back to an older offline copy; never copy that into v66.
-        try { const response = await network; if (response.ok) return response; } catch (_) {}
-        return await (await caches.open(QUESTION_CACHE)).match(key) || await network;
+    if (isPackage || isPractice) {
+      return serveData(event, isPractice ? PRACTICE_CACHE : PACKAGE_CACHE, new Request(url.origin + url.pathname), isPractice);
+    }
+    if (isQuestion) {
+      const cache = await caches.open(QUESTION_CACHE), key = new Request(url.origin + url.pathname);
+      const hit = await cache.match(key);
+      // Mocks prefer the current revision so online image paths stay consistent.
+      if (hit && !isMock) {
+        event.waitUntil(refreshData(cache, key, hit).catch(() => {}));
+        return hit;
       }
-      // Prefer current catalogs and mock questions so revised image paths take effect online.
-      if (isMock || relative === 'packages/index.json') {
-        try { const response = await network; if (response.ok) return response; } catch (_) {}
-        return await cache.match(key) || await network;
+      try {
+        const response = await refreshData(cache, key, hit);
+        return response.ok ? response : hit || response;
+      } catch (error) {
+        if (hit) return hit;
+        throw error;
       }
-      // Serve cached learning data immediately; refresh for next time.
-      event.waitUntil(network.catch(() => {}));
-      return await cache.match(key) || await network;
     }
     const cache = await caches.open(CACHE_VERSION);
     const cached = await cache.match(request, {ignoreSearch:true});

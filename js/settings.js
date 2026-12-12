@@ -87,7 +87,8 @@
 
   const settingsSections = [
     ['account-sync','계정 동기화'], ['theme-settings','앱 화면 테마'], ['sound-settings','효과음'],
-    ['study-settings','학습 환경'], ['import-settings','단어장 가져오기'], ['custom-settings','가져온 단어장'],
+    ['study-settings','학습 환경'], ['offline-settings','오프라인용 전체 내려받기'],
+    ['import-settings','단어장 가져오기'], ['custom-settings','가져온 단어장'],
     ['backup-settings','백업과 복원'], ['reset-settings','기록 초기화']
   ];
 
@@ -175,6 +176,108 @@
     </section>`;
   }
 
+  // The optional offline set is exactly the books and practice JSON formerly
+  // downloaded at installation. Cache Storage is the source of truth on return.
+  const offlineSet = {busy:false, total:0, saved:0, failed:[], error:''};
+  function offlineSettingsHTML() {
+    if (!offlineSet.busy && !offlineSet.failed.length && !offlineSet.error && globalThis.caches) {
+      void downloadOfflineSet(true);
+    }
+    return `<section id="offline-settings" class="settings-section" tabindex="-1">
+      <h2>오프라인용 전체 내려받기</h2>
+      <p>기본 단어장과 토익 Part 1~7 문제를 모두 저장해요. 전체 약 26.5MB 중 이미 받은 파일은 건너뛰어요.</p>
+      <p>사진과 모의고사, 문법·회화는 따로 열어 본 자료만 저장돼요.</p>
+      <progress aria-label="오프라인 저장 진행률" max="${offlineSet.total || 1}" value="${offlineSet.saved}" style="width:100%"></progress>
+      <p id="offline-status" role="status">${offlineStatus()}</p>
+      <button type="button" id="offline-download" ${offlineSet.busy ? 'disabled' : ''}>${offlineLabel()}</button>
+    </section>`;
+  }
+
+  function offlineStatus() {
+    const {saved, total, failed, error, busy} = offlineSet;
+    if (error) return error;
+    if (!total) return busy ? '저장된 파일 확인 중…' : '';
+    const count = `${saved}/${total}개 저장 · ${Math.floor(100 * saved / total)}%`;
+    if (busy) return count;
+    if (failed.length) return count + ` · ${failed.length}개 실패. 연결과 저장 공간을 확인해 주세요.`;
+    return saved === total ? '내려받기 완료 · ' + count : count;
+  }
+
+  function offlineLabel() {
+    if (offlineSet.busy) return offlineSet.checkOnly ? '확인 중…' : '내려받는 중…';
+    if (offlineSet.failed.length) return '실패분 다시 받기';
+    return offlineSet.total && offlineSet.saved === offlineSet.total ? '저장 상태 확인' : '전체 내려받기';
+  }
+
+  function updateOfflineStatus() {
+    const section = document.getElementById('offline-settings');
+    if (!section) return;
+    const progress = section.querySelector('progress'), button = section.querySelector('button');
+    progress.max = offlineSet.total || 1;
+    progress.value = offlineSet.saved;
+    section.querySelector('#offline-status').textContent = offlineStatus();
+    button.textContent = offlineLabel();
+    button.disabled = offlineSet.busy;
+  }
+
+  async function downloadOfflineSet(checkOnly = false) {
+    const job = offlineSet;
+    if (job.busy) return;
+    job.busy = true;
+    job.checkOnly = checkOnly;
+    job.error = '';
+    const retry = job.failed.length > 0;
+    const pending = job.failed.splice(0);
+    const get = path => fetch(path, {cache:'force-cache', signal:globalThis.AbortSignal?.timeout?.(30000)});
+    try {
+      if (!globalThis.caches || !navigator.serviceWorker?.controller) {
+        if (!checkOnly) job.error = '오프라인 저장이 준비되지 않았어요. 연결 상태를 확인하고 다시 시도해 주세요.';
+        job.failed = pending;
+        return;
+      }
+      if (!retry) {
+        const index = './packages/index.json';
+        if (!checkOnly && !await caches.match(index)) await get(index);
+        const catalog = await caches.match(index);
+        if (!catalog && checkOnly) return;
+        const books = await catalog?.json();
+        // The original catalog used bare file names instead of metadata objects.
+        const files = Array.isArray(books) && books.map(book => typeof book === 'string' ? book : book?.file);
+        if (!files?.length || !files.every(file => /^[\w.-]+\.json$/.test(file))) throw Error('Invalid catalog');
+        pending.push(...files.map(file => './packages/' + file));
+        for (let part = 1; part <= 7; part++) pending.push('./questions/toeic-part' + part + '.json');
+        job.total = pending.length;
+        job.saved = 0;
+      }
+      updateOfflineStatus();
+      async function worker() {
+        while (pending.length) {
+          const path = pending.shift();
+          try {
+            if (!await caches.match(path)) {
+              if (checkOnly) continue;
+              const response = await get(path);
+              // A successful online response alone does not prove cache.put succeeded.
+              if (!response.ok || !await caches.match(path)) throw Error('Not cached');
+            }
+            job.saved++;
+          } catch (_) { if (!checkOnly) job.failed.push(path); }
+          if (!checkOnly) updateOfflineStatus();
+        }
+      }
+      await Promise.all([worker(), worker(), worker()]);
+    } catch (_) {
+      job.error = '단어장 목록을 읽지 못했어요. 연결과 저장 공간을 확인해 주세요.';
+    } finally {
+      job.busy = false;
+      updateOfflineStatus();
+    }
+  }
+
+  document.addEventListener('click', event => {
+    if (event.target.id === 'offline-download') void downloadOfflineSet();
+  });
+
   function renderSettings() {
     return `<h1 class="pages-heading">설정</h1><div class="settings-layout">
       <nav aria-label="설정 목차" class="settings-index">
@@ -185,6 +288,7 @@
         ${themeSettingsHTML()}
         <div id="sound-settings" tabindex="-1">${globalThis.AppSounds?.settings() || ''}</div>
         ${studySettingsHTML()}
+        ${offlineSettingsHTML()}
       </div>
       <div class="settings-column">${importSettingsHTML()}${backupSettingsHTML()}</div>
     </div>`;
