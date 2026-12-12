@@ -150,3 +150,47 @@ test('each grammar or conversation list reads once and filters just the expanded
     assert.equal(reads,1);
   }
 });
+
+test('cumulative German books assign each Day by its first headword, including partial final Days',()=>{
+  const levels=['A1','A2','B1','B2','C1','C2'];
+  for(const [i,level] of levels.entries()){
+    const book=require('../packages/german-'+level.toLowerCase()+'.json');
+    const actual=Core.dayLevels(book);
+    assert.deepEqual([...new Set(actual)],levels.slice(0,i+1));
+    assert.equal(actual.length,Math.ceil(book.words.length/20));
+    actual.forEach((name,day)=>assert.equal(name,book.wordInfo[book.words[day*20][0]].cefr));
+  }
+});
+
+test('CEFR fallback ignores missing or invalid labels and preserves explicit level definitions',()=>{
+  const words=Array.from({length:41},(_,i)=>['w'+i,'뜻']);
+  const book={words,wordInfo:{w0:{cefr:'A1'},w1:{cefr:'A2'},w40:{cefr:'C3'}}};
+  assert.deepEqual(Core.dayLevels(book),['A1',null,null]);
+  assert.deepEqual(Core.dayLevels({...book,levels:[{name:'Lv1',days:1},{name:'Lv2',days:1}]}),['Lv1','Lv2','Lv2']);
+  assert.deepEqual(Core.dayLevels({...book,levels:[]}),[null,null,null]);
+});
+
+test('German home hides single-level chips and filters before choosing the first 36 Days',async()=>{
+  const h=await open('#/home');
+  await h.finish();
+  const show=h.run('book=>{builtins=[book];selectedPackage=book.id;render();}');
+  show(require('../packages/german-a1.json'));
+  await tick();
+  assert.match(h.element.innerHTML,/german-a1\/0"/);
+  assert.doesNotMatch(h.element.innerHTML,/class="level-chip"/);
+  show(require('../packages/german-c2.json'));
+  const days=()=>Array.from(h.element.innerHTML.matchAll(/class="day-card" href="#\/day\/german-c2\/(\d+)"/g),m=>Number(m[1])+1);
+  assert.equal(days().length,36);
+  const click=level=>{
+    const button={dataset:{action:'filter-level',level}};
+    const target={closest:selector=>selector==='button[data-action]'?button:null};
+    for(const handler of h.listeners.click)handler({target});
+  };
+  click('3');
+  assert.match(h.element.innerHTML,/aria-pressed="true">B2<\/button>/);
+  assert.deepEqual(days(),Array.from({length:13},(_,i)=>182+i));
+  assert.doesNotMatch(h.element.innerHTML,/data-expand-days=/);
+  click('-1');
+  assert.equal(days().length,36);
+  assert.equal(days()[0],1);
+});

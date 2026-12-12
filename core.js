@@ -64,8 +64,16 @@
   }
 
   function dayLevels(pkg) {
-    var names = new Array(chunkDays(pkg.words).length).fill(null);
+    var days = chunkDays(pkg.words);
     var levels = pkg.levels;
+    if (levels == null && pkg.wordInfo) {
+      // A Day spanning two CEFR levels belongs to the level of its first word.
+      return days.map(function (day) {
+        var cefr = pkg.wordInfo[day[0][0]]?.cefr;
+        return ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(cefr) ? cefr : null;
+      });
+    }
+    var names = new Array(days.length).fill(null);
     if (!Array.isArray(levels)) return names;
     // Validate all entries before assigning, including levels beyond the final Day.
     for (var i = 0; i < levels.length; i += 1) {
