@@ -8,3 +8,25 @@
 .search-location{margin-top:3px}
 .search-result mark{padding:0 .08em;background:var(--highlight);color:var(--ink);border-radius:2px}
 .search-day-target{outline:2px solid var(--primary);outline-offset:2px;border-radius:8px;scroll-margin-block:24px}
+
+/* Keep general dictionary entries visually distinct from Day/wordbook hits. */
+.search-language{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-bottom:12px}
+.search-language button{min-height:44px;padding:4px;font-size:.87rem}
+.search-language button[aria-pressed=true]{background:var(--primary);color:var(--primary-ink);border-color:var(--primary)}
+.dictionary-query{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px}
+.dictionary-query button{padding:7px 10px;font-size:.82rem}
+.dictionary-notice{margin:4px 0 14px}
+.dictionary-card{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:14px;margin-block:12px}
+.dictionary-title{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.dictionary-title h2{font-size:1.4rem}
+.dictionary-own,.dictionary-part{margin-top:10px;padding-top:9px;border-top:1px solid var(--line)}
+.dictionary-own{font-size:.88rem}
+.dictionary-own p+p,.dictionary-part li p+p{margin-top:4px}
+.dictionary-part ol{padding-inline-start:22px;margin:6px 0 0}
+.dictionary-part li+li{margin-top:8px}
+.dictionary-tags{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:3px}
+.dictionary-tag{color:var(--ink)}
+.dictionary-example,.dictionary-source{color:var(--secondary);font-size:.84rem}
+.dictionary-source{margin-top:12px}
+.dictionary-source a{text-decoration:underline;text-underline-offset:3px}
+.dictionary-part summary{cursor:pointer;min-height:44px;padding:8px 0}

@@ -13,13 +13,13 @@ const toeic = require('../packages/toeic.json');
 function harness(builtins = []) {
   const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const ctx = vm.createContext({Core, escape, main:{addEventListener(){}}, navigator:{onLine:true}, window:{addEventListener(){}},
-    URL, packages:() => builtins, packageReady:p => Array.isArray(p.words), wordDetails:Lexical.lookup,
+    URL, selectedPackage:"", packages:() => builtins, packageReady:p => Array.isArray(p.words), wordDetails:Lexical.lookup,
     additionalSenses:(word,id) => Lexical.senseRows(Lexical.lookup(word,id)),
     packageLang:id => id.startsWith('german-') ? 'de-DE' : 'en-US', confusedBadge:() => '',
     dayHash:(id,day) => `#/day/${encodeURIComponent(id)}/${day}`});
   const api = vm.runInContext(fs.readFileSync(require.resolve('../js/search'), 'utf8') + `
     ({results(query) { return Core.searchMatches(packages(), query, lexicalSearchDetails); },
-      html(query) {searchQuery=query; discoveryFinished=true; return searchResultsHTML(); },
+      html(query, scope="en") {searchQuery=query; searchScope=scope; discoveryFinished=true; return searchResultsHTML(); },
       searchTargetIndex, searchDayHash})
   `, ctx);
   return api;
@@ -52,7 +52,7 @@ test('known plurals resolve to correct sense and only first cumulative German bo
     assert.equal(result.match.field, form);
   }
   assert.equal(api.results('Ratschläge').some(r => r.word[0] === 'der Rat'), false);
-  assert.match(api.html('Bänke'), /복수형.+<mark>Bänke<\/mark>[\s\S]+명사[\s\S]+벤치/);
+  assert.match(api.html('Bänke','de'), /복수형.+<mark>Bänke<\/mark>[\s\S]+명사[\s\S]+벤치/);
 });
 
 test('only real German plural fields are indexed; no guessed endings, notes, or placeholder entities', () => {
@@ -97,4 +97,16 @@ test('native additional examples remain searchable without inferring a POS and a
 test('a German-looking query does not discard English words from the untagged built-in English books', () => {
   const words = [['casting','주조'], ['die casting','압력 주조']];
   assert.deepEqual(harness([{id:'toeic',name:'Test',words}]).results('die casting').map(r => r.word[0]), ['die casting']);
+});
+
+test('language scope never mixes German into English wordbook results',()=>{
+ const en={id:'toeic',lang:'en-US',name:'English',words:[['bank','은행']]};
+ const de={id:'german-a1',lang:'de-DE',name:'Deutsch',words:[['die Bank','은행']]};
+ const api=harness([en,de]);
+ assert.match(api.html('bank','en'),/\/day\/toeic/);
+ assert.doesNotMatch(api.html('bank','en'),/\/day\/german/);
+ assert.match(api.html('bank','de'),/\/day\/german/);
+ assert.doesNotMatch(api.html('bank','de'),/\/day\/toeic/);
+ assert.match(api.html('bank','books'),/\/day\/german/);
+ assert.match(api.html('bank','books'),/\/day\/toeic/);
 });

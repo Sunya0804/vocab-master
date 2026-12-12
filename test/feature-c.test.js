@@ -132,7 +132,7 @@ function screenHarness() {
       books(value) {builtins=value;},
       mock() {mockState={attempts:[{test:1,at:1,answers:{},lc:80,rc:70}],progress:{}};},
       restore(value) {return restoreBackup({text:async () => JSON.stringify(value)});},
-      search(text) {searchQuery=text; return searchResultsHTML();}
+      search(text, scope='de') {searchQuery=text; searchScope=scope; return searchResultsHTML();}
     };`);
     vm.runInContext(source, context, {filename:file});
   }

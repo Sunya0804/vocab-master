@@ -1,6 +1,8 @@
 /* Global search over loaded wordbooks. Offline discovery reads Cache Storage only. */
 'use strict';
 let searchQuery = '', searchLimit = 100, discoveryJob = null, discoveryFinished = false;
+const SEARCH_SCOPES={en:'영어',de:'독일어',books:'단어장 전체'};
+let searchScope=null, dictionaryState=null, dictionaryToken=0;
 let searchReturn = null, searchDayFocused = '';
 
 async function discoverCachedPackage(entry) {
@@ -121,8 +123,56 @@ function searchCardHTML(result) {
   </a></li>`;
 }
 
+const scopeForSearch=()=>searchScope || (/^de(?:-|$)/i.test(packageLang(selectedPackage))?'de':'en');
+const posNames={noun:'명사',verb:'동사',adjective:'형용사',adverb:'부사',pronoun:'대명사',proper_noun:'고유명사',preposition:'전치사',conjunction:'접속사',interjection:'감탄사',phrase:'구',article:'관사',determiner:'한정사',numeral:'수사'};
+const tagNames={slang:'속어','internet-slang':'인터넷 속어',colloquial:'구어',informal:'비격식',vulgar:'비속어',offensive:'모욕적 표현',derogatory:'비하 표현',historical:'역사 용어',archaic:'고어',obsolete:'현재 거의 안 씀',masculine:'남성 (der)',feminine:'여성 (die)',neuter:'중성 (das)'};
+function renderDictionary() {
+  if(scopeForSearch()==='books')return '';
+  if(!dictionaryState)return '';
+  const {status,data,cached,local}=dictionaryState;
+  const messages={loading:'공개 사전에서 찾는 중이에요.',empty:'공개 사전에서 이 표제어를 찾지 못했어요. 철자나 기본형을 확인해 주세요.',
+    invalid:'사전은 영어·독일어 표제어를 조회해요. 한국어 뜻 검색은 단어장 결과를 확인해 주세요.',
+    offline:'오프라인이에요. 이 브라우저에서 이전에 찾아 저장된 사전 항목만 볼 수 있어요.',
+    error:'공개 사전에 연결하지 못했어요. 단어장 검색은 계속 이용할 수 있어요.',rate:'공개 사전의 요청 한도에 도달했어요. 잠시 뒤 다시 조회해 주세요.'};
+  if(status!=='ready')return `<p class="session-note" role="status">${escape(messages[status]||'')}</p>`;
+  const lang=escape(data.lang),word=escape(data.word);
+  function part(entry){
+    const laid=entry.senses.map(sense=>{
+      const labels=sense.tags.map(t=>tagNames[t.toLowerCase().replace(/ /g,'-')]).filter(Boolean);
+      const col=[...new Set(labels)].map(t=>`<span class="pill dictionary-tag">${escape(t)}</span>`).join('');
+      const nativeExamples=sense.examples.map(example=>`<p class="dictionary-example"><small>사전 예문</small> <span lang="${lang}">${escape(example)}</span></p>`).join('');
+      return `<li>${col?`<div class="dictionary-tags">${col}</div>`:''}${sense.ko.length?`<p lang="ko"><strong>${escape(sense.ko.join(' · '))}</strong></p>`:''}
+        <p lang="en">${escape(sense.definition)}</p>${nativeExamples}</li>`;
+    });
+    return `<section class="dictionary-part"><h3>${escape(posNames[entry.pos]||entry.pos||'뜻')}</h3>
+      ${entry.forms.length?`<p class="small"><small>복수형</small> <span lang="${lang}">${escape(entry.forms.join(' · '))}</span></p>`:''}
+      <ol>${laid.slice(0,5).join('')}</ol>${laid.length>5?`<details><summary>뜻 더 보기 (${laid.length-5}개)</summary><ol start="6">${laid.slice(5).join('')}</ol></details>`:''}</section>`;
+  }
+  return `<article class="dictionary-card" aria-label="공개 사전 결과"><div class="dictionary-title"><h2 lang="${lang}">${word}</h2><span class="pill">${cached?'저장된 조회':local?'앱 보충 자료':'위키낱말사전'}</span></div>
+    ${data.own?`<div class="dictionary-own"><p><strong lang="ko">${escape(data.own.ko)}</strong></p><p><small>앱 예문</small> <span lang="${lang}">${escape(data.own.example)}</span></p><p lang="ko">${escape(data.own.translation)}</p></div>`:''}
+    ${data.entries.map(part).join('')}
+    <p class="dictionary-source">${local?'원문 참고':'출처'}: <a href="${escape(data.source)}" target="_blank" rel="noopener noreferrer">영어 위키낱말사전</a> · <a href="https://freedictionaryapi.com/" target="_blank" rel="noopener noreferrer">FreeDictionaryAPI.com</a> · <a href="${escape(data.license)}" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></article>`;
+}
+function refreshDictionary(){
+  const place=main.querySelector('#public-dictionary-result');
+  if(place)place.innerHTML=renderDictionary();
+}
+function clearDictionary(){dictionaryToken++;dictionaryState=null;refreshDictionary();}
+async function submitDictionary(){
+  const lang=scopeForSearch();
+  if(lang==='books'||!globalThis.PublicDictionary)return;
+  const token=++dictionaryToken;
+  dictionaryState={status:'loading'};refreshDictionary();
+  const ready=await PublicDictionary.lookup(lang,searchQuery);
+  if(token!==dictionaryToken||lang!==scopeForSearch())return;
+  dictionaryState=ready;
+  if(location.hash==='#/search')refreshDictionary();
+}
+
 function searchResultsHTML() {
-  const results = Core.searchMatches(packages(), searchQuery, lexicalSearchDetails);
+  const scope=scopeForSearch();
+  const items=scope==='books'?packages():packages().filter(pkg=>String(pkg.lang||'en-US').split('-')[0].toLowerCase()===scope);
+  const results = Core.searchMatches(items, searchQuery, lexicalSearchDetails);
   const shown = results.slice(0, searchLimit);
   return `<p class="session-note">${escape(discoveryNotice())}</p>${navigator.onLine && discoveryFinished && packages().some(pkg => !packageReady(pkg)) ? '<button data-action="discover-retry">다시 불러오기</button>' : ''}
     <p class="search-count" role="status">${searchQuery.trim() ? `검색 결과 ${results.length}개${results.length > shown.length ? ` · ${shown.length}개 표시` : ''}` : '단어, 뜻 또는 예문을 입력해 주세요.'}</p>
@@ -139,16 +189,35 @@ function updateSearchResults() {
 
 function renderSearch() {
   void discoverWordbooks();
-  return `${back('#/home')}${intro('', '전체 단어 검색')}<label class="field" for="word-search">단어 · 뜻 · 예문<input id="word-search" type="search" value="${escape(searchQuery)}" placeholder="예: acquire, 계약, Banken" autocomplete="off" autocapitalize="off" spellcheck="false"></label><div id="search-results">${searchResultsHTML()}</div>`;
+  const scope=scopeForSearch();
+  return `${back('#/home')}${intro('', '전체 단어 검색')}
+    <div class="search-language" role="group" aria-label="검색 언어">
+    ${Object.entries(SEARCH_SCOPES).map(([code,name])=>`<button type="button" data-search-scope="${code}" aria-pressed="${scope===code}">${name}</button>`).join('')}</div>
+    <form id="public-dictionary-form" role="search"><div class="field"><label class="field-label" for="word-search">단어 · 뜻 · 예문</label>
+      <div class="dictionary-query"><input id="word-search" type="search" value="${escape(searchQuery)}" placeholder="${scope==='de'?'예: Haus, 계약, Banken':scope==='en'?'예: archduke, 계약, imperialism':'예: acquire, 계약, Banken'}" autocomplete="off" autocapitalize="off" spellcheck="false">
+      ${scope==='books'?'':'<button class="primary" type="submit">사전 조회</button>'}</div></div></form>
+    ${scope==='books'?'':'<p class="session-note dictionary-notice">단어장 결과는 바로 나와요. ‘사전 조회’를 누르면 입력한 표제어만 공개 사전에 보내요.</p>'}
+    <div id="public-dictionary-result" aria-live="polite">${renderDictionary()}</div><div id="search-results">${searchResultsHTML()}</div>`;
 }
 
 main.addEventListener('input', event => {
   if (event.target.id !== 'word-search') return;
   searchQuery = event.target.value;
   searchLimit = 100;
+  clearDictionary();
   updateSearchResults();
 });
+main.addEventListener('submit',event=>{
+  if(event.target.id!=='public-dictionary-form')return;
+  event.preventDefault();void submitDictionary();
+});
 main.addEventListener('click', event => {
+  const scopeBtn=event.target.closest('[data-search-scope]');
+  if(scopeBtn && Object.hasOwn(SEARCH_SCOPES,scopeBtn.dataset.searchScope)){
+    searchScope=scopeBtn.dataset.searchScope;searchLimit=100;clearDictionary();render();
+    main.querySelector('[data-search-scope="'+searchScope+'"]')?.focus({preventScroll:true});
+    return;
+  }
   if (event.target.closest('[data-action="search-more"]')) {
     const firstNew = searchLimit;
     searchLimit += 100;
