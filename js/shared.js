@@ -302,7 +302,7 @@
   const speaker = (text, pkgId) => supportsSpeech ? `<button class="icon-button" data-action="speak" data-text="${escape(text)}" data-lang="${escape(packageLang(pkgId))}" aria-label="${escape(text)} 발음 듣기">${icon('volume-2')}</button>` : '';
   const empty = (title, description, href = '#/home', label = '단어장 보기') => `<div class="empty-state"><div class="empty-symbol" aria-hidden="true">${icon('book-open')}</div><h1>${escape(title)}</h1><p>${escape(description)}</p><a class="button-link" href="${escape(href)}">${escape(label)}</a></div>`;
 
-  const starButton = (word, pkgId) => `<button class="icon-button star-button" data-action="star" data-pkg="${escape(pkgId)}" data-word="${escape(word[0])}" aria-pressed="${isStarred(pkgId, word)}" aria-label="${escape(word[0])} ${isStarred(pkgId, word) ? '내 단어장에서 빼기' : '내 단어장에 담기'}">${icon('star')}</button>`;
+  const starButton = (word, pkgId) => `<button class="icon-button star-button" data-action="star" data-pkg="${escape(pkgId)}" data-word="${escape(word[0])}" aria-pressed="${isStarred(pkgId, word)}" aria-label="${escape(word[0])} ${isStarred(pkgId, word) ? '별표 단어에서 빼기' : '별표 단어에 담기'}">${icon('star')}</button>`;
   const posLabels = Object.freeze({명:'명사', 동:'동사', 형:'형용사', 부:'부사', 접:'접속사', 전:'전치사',
     감:'감탄사', 대:'대명사', 관:'관사', 수:'수사', 조:'조사', 한:'한정사'});
   function posBadge(word) {

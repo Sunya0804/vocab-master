@@ -45,7 +45,7 @@ test('home shows today card: due reviews, next Day, goal and 7-day streak', () =
   const hero = html.match(/<section class="study-today[^]*?<\/section>/)[0];
   assert.match(hero, /하루 목표 · 새 단어 3\/20 · 복습 1\/3/);
   assert.equal((html.match(/<li class="is-active"/g) || []).length, 2);
-  assert.match(html, /내 단어장/);
+  assert.match(html, /별표 단어/);
 });
 
 test('review route builds a card session of at most 50 due words with review labels', () => {

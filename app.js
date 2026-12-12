@@ -164,7 +164,7 @@
       main.setAttribute('aria-busy', 'false');
       if (searchIndex >= 0) focusSearchDay(searchIndex, location.hash);
       updateNavigation();
-      document.title = `${page === 'context' ? '문맥 뜻 연습' : page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? (learningBank === 'grammar' ? '영어 문법' : learningBank === 'conversation' ? '실전 영어 회화' : '문제') : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'confused' ? '헷갈리는 단어' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '내 단어장' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
+      document.title = `${page === 'context' ? '문맥 뜻 연습' : page === 'search' ? '전체 검색' : page === 'stats' ? '학습 통계' : page === 'dictation' ? '받아쓰기' : page === 'exam' ? (learningBank === 'grammar' ? '영어 문법' : learningBank === 'conversation' ? '실전 영어 회화' : '문제') : page === 'settings' ? '설정' : page === 'wrong' ? '오답노트' : page === 'confused' ? '헷갈리는 단어' : page === 'listen' ? '듣기' : page === 'review' ? '오늘의 복습' : page === 'starred' ? '별표 단어' : page === 'cards' || (page === 'practice' && session?.type === 'cards') ? '카드 학습' : page === 'cloze' || (page === 'practice' && session?.type === 'cloze') ? '예문 빈칸' : page === 'quiz' || page === 'practice' ? '퀴즈' : page === 'day' ? 'Day 학습' : '단어장'} · Vocab Master`;
     } catch (_) {
       main.innerHTML = empty('화면을 불러오지 못했어요', '단어장으로 돌아가 다시 시도해 주세요.');
       main.setAttribute('aria-busy', 'false');
@@ -438,12 +438,12 @@
       if (location.hash === '#/starred') render(); else {
         if (sideMenu?.matches) updateBadge('starred', Object.keys(state.stars).length);
         button.setAttribute('aria-pressed', starred);
-        button.setAttribute('aria-label', `${button.dataset.word} ${starred ? '내 단어장에서 빼기' : '내 단어장에 담기'}`);
+        button.setAttribute('aria-label', `${button.dataset.word} ${starred ? '별표 단어에서 빼기' : '별표 단어에 담기'}`);
       }
-      toast(starred ? '내 단어장에 담았어요.' : '내 단어장에서 뺐어요.');
+      toast(starred ? '별표 단어에 담았어요.' : '별표 단어에서 뺐어요.');
     }
-    else if (action === 'starred-cards') startSession('cards', starredItems(), {returnHash:'#/starred', label:'내 단어장'});
-    else if (action === 'starred-quiz') startSession('quiz', starredItems(), {returnHash:'#/starred', mode:button.dataset.mode, label:'내 단어장'});
+    else if (action === 'starred-cards') startSession('cards', starredItems(), {returnHash:'#/starred', label:'별표 단어'});
+    else if (action === 'starred-quiz') startSession('quiz', starredItems(), {returnHash:'#/starred', mode:button.dataset.mode, label:'별표 단어'});
     else if (action === 'delete-wrong') removeStudyEntries('wrong','오답노트에서 지웠어요.',button.dataset.id);
     else if (action === 'delete-confused') removeStudyEntries('confused','헷갈리는 단어에서 지웠어요.',button.dataset.id);
     else if (action === 'clear-wrong') return protectedChange('오답노트를 모두 비울까요?', () =>
@@ -451,7 +451,7 @@
     else if (action === 'clear-confused') return protectedChange('헷갈리는 단어를 모두 비울까요?', () =>
       removeStudyEntries('confused','헷갈리는 단어를 비웠어요.'));
     else if (action === 'delete-package') deletePackage(pkgId);
-    else if (action === 'reset') return protectedChange('아는 단어, 오답노트, 헷갈리는 단어, Day별 기록, 복습 일정과 연속 학습 기록을 모두 초기화할까요? 가져온 단어장, 내 단어장과 하루 목표는 유지됩니다.', () => {
+    else if (action === 'reset') return protectedChange('아는 단어, 오답노트, 헷갈리는 단어, Day별 기록, 복습 일정과 연속 학습 기록을 모두 초기화할까요? 가져온 단어장, 별표 단어와 하루 목표는 유지됩니다.', () => {
       const previous = state;
       state = {...Core.defaultState(), custom:state.custom, stars:state.stars, daily:state.daily, settings:state.settings || {autoSpeak:false}};
       if (!persist({replaceState:true})) { state = previous; return false; }
