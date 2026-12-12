@@ -2,22 +2,29 @@
   'use strict';
   const LISTEN_KEY = 'vocab-master-listen';
   const LISTEN_RATES = [.7, .85, 1, 1.2];
-  let listenSettings = {rate:.85, examples:false, repeats:1};
+  let listenSettings = makeListenSettings();
   let listening = null, listenGeneration = 0, listenTimer, listenVoiceCleanup;
   let koreanVoiceWarningShown = false;
+  function makeListenSettings(saved) {
+    // backupPreferences spreads this object. Keep device-only controls out of v1 backups.
+    return Object.defineProperties({
+      rate:LISTEN_RATES.includes(saved?.rate) ? saved.rate : .85,
+      examples:saved?.examples === true,
+      repeats:[1, 2, 3].includes(saved?.repeats) ? saved.repeats : 1
+    }, {
+      loop:{value:saved?.loop === true,writable:true},
+      shuffle:{value:saved?.shuffle === true,writable:true}
+    });
+  }
+
   function loadListenSettings() {
-    try {
-      const saved = JSON.parse(window.localStorage.getItem(LISTEN_KEY));
-      return {
-        rate:LISTEN_RATES.includes(saved?.rate) ? saved.rate : .85,
-        examples:typeof saved?.examples === 'boolean' ? saved.examples : false,
-        repeats:[1, 2, 3].includes(saved?.repeats) ? saved.repeats : 1
-      };
-    } catch (_) { return {rate:.85, examples:false, repeats:1}; }
+    try { return makeListenSettings(JSON.parse(window.localStorage.getItem(LISTEN_KEY))); }
+    catch (_) { return makeListenSettings(); }
   }
 
   function saveListenSettings() {
-    try { window.localStorage.setItem(LISTEN_KEY, JSON.stringify(listenSettings)); }
+    const {loop,shuffle} = listenSettings;
+    try { window.localStorage.setItem(LISTEN_KEY, JSON.stringify({...listenSettings,loop,shuffle})); }
     catch (_) { toast('듣기 설정을 저장하지 못했어요. 이번 재생에는 적용돼요.'); }
   }
 
@@ -89,12 +96,13 @@
       if (index >= queue.length) {
         listenTimer = setTimeout(() => {
           if (!activeListening(token)) return;
-          if (listening.index === listening.words.length - 1) {
+          const last = listening.index === listening.words.length - 1;
+          if (last && !listenSettings.loop) {
             haltListening('이 Day의 듣기를 마쳤어요. 다시 재생하면 처음부터 시작해요.');
             listening.finished = true;
             refreshListening();
           } else {
-            listening.index++;
+            listening.index = last ? 0 : listening.index + 1;
             readListenWord(token, voices);
           }
         }, 650);
@@ -183,6 +191,25 @@
     if (play) startListening(); else refreshListening();
   }
 
+  // Prepare the visible queue once per visit, including before a user jumps to a row.
+  function setListenOrder(s) {
+    s.originalWords ??= s.words;
+    s.words = listenSettings.shuffle ? Core.shuffle(s.originalWords) : s.originalWords;
+  }
+
+  main.addEventListener('change', ({target}) => {
+    if (!listening || listening.route !== location.hash || !supportsSpeech) return;
+    if (target.id === 'listen-loop') {
+      listenSettings.loop = target.checked;
+      saveListenSettings();
+    } else if (target.id === 'listen-shuffle' && target.checked !== listenSettings.shuffle) {
+      listenSettings.shuffle = target.checked;
+      saveListenSettings();
+      setListenOrder(listening);
+      moveListening(0);
+    }
+  });
+
   // The listening and dictation routes share the same full-width header.
   function audioStudyHeader(href, exitLabel, title, position, total, progressLabel) {
     return `<header class="audio-study-header">
@@ -196,6 +223,7 @@
   }
 
   function renderListen(pkg, day, unit = Core.studyUnit(pkg, day)) {
+    if (!listening.originalWords) setListenOrder(listening);
     const s = listening, word = s.words[s.index], lang = escape(packageLang(pkg.id));
     const disabled = supportsSpeech ? '' : 'disabled';
     const status = supportsSpeech ? s.status : '이 브라우저는 음성 합성을 지원하지 않아요. 음성을 지원하는 브라우저에서 열어 주세요.';
@@ -219,6 +247,8 @@
           <div class="listen-options">
             <label class="field">재생 속도<select id="listen-rate" ${disabled}>${LISTEN_RATES.map(rate => `<option value="${rate}" ${rate === listenSettings.rate ? 'selected' : ''}>${rate.toFixed(rate === .85 ? 2 : 1)}×</option>`).join('')}</select>${icon('chevron-right')}</label>
             <label class="field">단어 반복<select id="listen-repeats" ${disabled}>${[1, 2, 3].map(count => `<option value="${count}" ${count === listenSettings.repeats ? 'selected' : ''}>${count}회</option>`).join('')}</select>${icon('chevron-right')}</label>
+            <label class="toggle-label listen-order"><input id="listen-loop" type="checkbox" ${listenSettings.loop ? 'checked' : ''} ${disabled}> 전체 반복</label>
+            <label class="toggle-label listen-order"><input id="listen-shuffle" type="checkbox" ${listenSettings.shuffle ? 'checked' : ''} ${disabled}> 순서 섞기</label>
             <label class="toggle-label"><input id="listen-examples" type="checkbox" ${listenSettings.examples ? 'checked' : ''} ${disabled}> 예문과 해석 읽기</label>
           </div>
         </div>
