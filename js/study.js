@@ -22,6 +22,65 @@
     return null;
   }
 
+  // A rating can coexist with an older wrong answer. Count each card only once.
+  function studyStatus(pkgId, word) {
+    const id = Core.learningWordId(pkgId, word);
+    if (state.known[id]) return 'known';
+    if (state.confused[id]) return 'confused';
+    if (state.wrong[id]) return 'wrong';
+    return '';
+  }
+
+  function bookSummary(pkg) {
+    const totals = {known:0, confused:0, wrong:0};
+    for (const word of pkg.words) {
+      const status = studyStatus(pkg.id, word);
+      if (status) totals[status]++;
+    }
+    const labels = {known:'알아요', confused:'헷갈려요', wrong:'몰라요 (오답)'};
+    const sum = totals.known + totals.confused + totals.wrong;
+    const format = n => n.toLocaleString('ko-KR');
+    return `<div class="book-meter" aria-hidden="true">${Object.entries(totals).map(([key, n]) =>
+      `<i class="rating-${key}" style="width:${n / (pkg.words.length || 1) * 100}%"></i>`).join('')}</div>
+      <div class="book-legend">${Object.entries(totals).map(([key, n]) =>
+        `<span><i class="rating-${key}"></i>${labels[key]} <b>${format(n)}</b></span>`).join('')}
+        <span>${format(sum)} / ${format(pkg.words.length)}</span></div>`;
+  }
+
+  function studySidebar(today, count, due, stars) {
+    const todayIndex = (new Date(`${today}T00:00`).getDay() + 6) % 7;
+    const week = Array.from({length:7}, (_, i) => {
+      const day = Core.addDays(today, i - todayIndex), record = state.activity[day];
+      const total = record ? (record.studied ?? record.learned + record.reviewed) + record.exam : 0;
+      const label = i === todayIndex ? '오늘' : new Date(`${day}T00:00`).toLocaleDateString('ko-KR', {weekday:'short'});
+      return {label, total, future:i > todayIndex};
+    });
+    const peak = Math.max(1, ...week.map(day => day.total));
+    const tomorrow = Core.addDays(today, 1), end = Core.addDays(today, 3);
+    let next = 0, later = 0;
+    for (const entry of Object.values(state.review)) {
+      if (entry.due <= today || entry.due > end || !findPackage(entry.pkg)) continue;
+      if (entry.due === tomorrow) next++;
+      else later++;
+    }
+    const confused = Object.values(state.confused).sort((a, b) => b.count - a.count || a.en.localeCompare(b.en));
+    return `<aside class="study-aside study-wide" hidden aria-label="학습 현황">
+      <section><div class="study-between"><h2>연속 학습</h2><a href="#/stats">학습 통계</a></div>
+        <div class="study-streak"><b>${count}</b>일</div>
+        <div class="study-week">${week.map(({label, total, future}) => `<span class="${future ? 'future' : label === '오늘' ? 'today' : ''}" title="${label} ${total}건" aria-label="${label} ${total}건"><i style="height:${Math.max(3, Math.round(52 * total / peak))}px"></i>${label}</span>`).join('')}</div>
+        <p>이번 주 학습 ${week.reduce((sum, day) => sum + day.total, 0)}건 · 오늘 목표 ${Math.min(state.activity[today]?.learned || 0, state.daily.goal)}/${state.daily.goal}</p>
+      </section>
+      <section><h2>복습 예정</h2>
+        <dl><div><dt>오늘</dt><dd>${due}</dd></div><div><dt>내일</dt><dd>${next}</dd></div><div><dt>2~3일 뒤</dt><dd>${later}</dd></div></dl>
+        ${due ? `<a class="button-link" href="#/review">오늘 복습 ${due}개</a>${due > 50 ? '<p>한 번에 50개씩 복습해요</p>' : ''}` : '<p>오늘 복습할 단어를 모두 마쳤어요</p>'}
+      </section>
+      <section><div class="study-between"><h2>헷갈리는 단어</h2><a href="#/confused">전체 ${confused.length}</a></div>
+        ${confused.length ? confused.slice(0, 3).map(item => `<div class="study-sample"><b>${escape(item.en)}</b><small>${escape(item.ko)}</small></div>`).join('') : '<p>카드에서 헷갈려요를 누르면 여기에 모여요.</p>'}
+        <a class="study-stars" href="#/starred">${icon('star')} 별표 단어 ${stars}개</a>
+      </section>
+    </aside>`;
+  }
+
   // "오늘 할 것": due reviews, the first unfinished Day of this wordbook, the daily goal and the streak.
   function todayCard(pkg) {
     const today = Core.localDay(), done = state.activity[today] || {learned:0, reviewed:0};
@@ -36,8 +95,9 @@
     const stars = Object.keys(state.stars).length;
     const confused = Object.keys(state.confused).length;
     const target = goal + done.reviewed + due, reached = Math.min(done.learned, goal) + done.reviewed;
+    const goalText = `하루 목표 · 새 단어 ${Math.min(done.learned, goal)}/${goal} · 복습 ${done.reviewed}/${done.reviewed + due}`;
     const weekday = ['일', '월', '화', '수', '목', '금', '토'];
-    return `<section class="hero today-card" aria-label="오늘 할 것"><div class="hero-heading"><h2>오늘 할 것</h2><span>${count ? `연속 ${count}일 학습` : '오늘 첫 학습을 시작해요'}</span></div>
+    const mobile = `<section class="hero today-card" aria-label="오늘 할 것"><div class="hero-heading"><h2>오늘 할 것</h2><span>${count ? `연속 ${count}일 학습` : '오늘 첫 학습을 시작해요'}</span></div>
       <ol class="streak-week" aria-label="최근 7일 학습 기록">${week.map((active, i) => {
         const day = Core.addDays(today, i - 6), label = i === 6 ? '오늘' : weekday[new Date(`${day}T00:00`).getDay()];
         return `<li class="${active ? 'is-active' : ''}" aria-label="${escape(label)} ${active ? '학습함' : '학습 안 함'}">${escape(label)}</li>`;
@@ -45,11 +105,25 @@
       <div class="today-row"><p><strong>복습 ${due}개</strong><small>${due ? `오늘 다시 볼 단어예요${due > 50 ? ' · 한 번에 50개씩' : ''}` : '오늘 복습할 단어를 모두 마쳤어요'}</small></p>${due ? `<a class="button-link primary" href="#/review">복습 시작</a>` : ''}</div>
       ${inProgress ? `<div class="today-row"><p><strong>${escape(inProgress.label)} 카드 학습 중</strong><small>${inProgress.draft.answers.length} / ${inProgress.draft.total}장 평가함</small></p><a class="button-link${due ? '' : ' primary'}" href="${cardStudyHash(pkg.id, inProgress.draft.unit)}">이어 풀기</a></div>`
         : `<div class="today-row"><p><strong>${next < 0 ? '모든 Day를 마쳤어요' : `Day ${String(next + 1).padStart(2, '0')} 학습 시작`}</strong><small>${escape(pkg.name)} · ${days[resume]?.length || 0}단어</small></p><a class="button-link${!due && next >= 0 ? ' primary' : ''}" href="${dayHash(pkg.id, resume)}">${next < 0 ? '다시 학습' : '학습'}</a></div>`}
-      <div class="today-goal"><div class="hero-meta"><span>하루 목표 · 새 단어 ${Math.min(done.learned, goal)}/${goal} · 복습 ${done.reviewed}/${done.reviewed + due}</span><span>${target ? Math.round(reached / target * 100) : 100}%</span></div>${meter(reached, target, '하루 목표 진행')}</div></section>
+      <div class="today-goal"><div class="hero-meta"><span>${goalText}</span><span>${target ? Math.round(reached / target * 100) : 100}%</span></div>${meter(reached, target, '하루 목표 진행')}</div></section>
       <div class="saved-wordbook-links">
         <a class="day-card" href="#/starred"><span class="day-number star-mark" aria-hidden="true">${icon('star')}</span><div><div class="day-title"><strong>내 단어장</strong></div><div class="day-meta"><span>${stars ? `별표한 단어 ${stars}개` : '단어 옆 별표를 누르면 여기에 모여요'}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
         <a class="day-card" href="#/confused"><span class="day-number" aria-hidden="true">${icon('book-open')}</span><div><div class="day-title"><strong>헷갈리는 단어</strong></div><div class="day-meta"><span>${confused}개</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>
       </div>`;
+    const active = inProgress ? inProgress.draft.unit : next;
+    const label = inProgress ? inProgress.label : next < 0 ? '모든 Day를 마쳤어요' : `Day ${String(next + 1).padStart(2, '0')}`;
+    const href = inProgress ? cardStudyHash(pkg.id, active) : dayHash(pkg.id, resume);
+    const fresh = days[resume]?.filter(word => !state.review[Core.learningWordId(pkg.id, word)]).length || 0;
+    const detail = inProgress ? `${inProgress.draft.answers.length} / ${inProgress.draft.total}장 평가함`
+      : next < 0 ? `Day ${String(resume + 1).padStart(2, '0')}` : `새 단어 ${fresh}`;
+    const date = new Date(`${today}T00:00`).toLocaleDateString('ko-KR', {month:'long', day:'numeric', weekday:'long'});
+    const hero = `<section class="study-today study-wide" hidden aria-label="오늘 할 것">
+      <div class="study-between"><h2>오늘 할 것</h2><time datetime="${today}">${date}</time></div>
+      <div class="study-between study-start"><div><h3>${escape(label)}</h3><p>${detail} · 복습 ${due}</p></div>
+        <a class="button-link primary" href="${href}">${inProgress ? '이어 풀기' : next < 0 ? '다시 학습' : '학습 시작'} ${icon('arrow-right')}</a>
+      </div>${bookSummary(pkg)}
+    </section>`;
+    return {mobile, hero, active:String(active), aside:studySidebar(today, count, due, stars)};
   }
 
   function renderHome() {
@@ -63,35 +137,44 @@
     const selectedLevel = levels.includes(selectedLevels[pkg.id]) ? selectedLevels[pkg.id] : null;
     const visibleDays = days.map((words, index) => ({words, index}))
       .filter(({index}) => selectedLevel === null || dayLevels[index] === selectedLevel);
-    const completed = visibleDays.filter(({index}) => state.progress[`${pkg.id}:${index}`]?.studied).length;
     const languages = [...new Set(all.map(item => languageName(item.id)))], language = languageName(pkg.id);
     const topics = (pkg.topics || []).map((topic, index) => ({key:`t${index}`, name:topic?.name, unit:Core.studyUnit(pkg, `t${index}`)})).filter(topic => topic.unit);
     const byTopic = topicView && topics.length > 0;
     const viewSwitch = topics.length ? `<div class="language-switch view-switch" role="group" aria-label="학습 방식 선택"><button class="segment" data-action="home-view" data-view="day" aria-pressed="${!byTopic}">Day별</button><button class="segment" data-action="home-view" data-view="topic" aria-pressed="${byTopic}">주제별</button></div>` : '';
-    if (byTopic) return `${featureLinks()}${intro('', pkg.name, `${new Set(topics.map(topic => topic.name)).size}개 주제 · 상황별 단어`)}
+    const plan = todayCard(pkg);
+    const units = byTopic ? topics.map(({key, name, unit}) => ({
+      key, group:name, label:unit.label, words:unit.words, number:unit.label === name ? 1 : unit.label.slice(name.length + 1)
+    })) : visibleDays.map(({index, words}) => ({
+      key:index, group:dayLevels[index], label:`Day ${index + 1}`, words, number:index + 1
+    }));
+    const description = byTopic ? `${new Set(topics.map(topic => topic.name)).size}개 주제 · 상황별 단어` : `${days.length} Days · 하루 20단어`;
+    const heading = byTopic ? '주제별 학습' : selectedLevel ?? 'Day별 학습';
+    const finished = units.filter(({key}) => state.progress[`${pkg.id}:${key}`]?.studied).length;
+    return `<div class="study-library">
+      ${featureLinks()}<div class="page-intro"><h1>${escape(pkg.name)}</h1><p>${escape(description)}${!byTopic && levels.length > 1 ? `<span class="study-wide" hidden> · ${escape(levels[0])}부터 ${escape(levels.at(-1))}까지</span>` : ''}</p></div>
+      ${!byTopic && !navigator.onLine ? '<p class="offline-banner">오프라인 학습 중 · 기록은 이 기기에 저장돼요.</p>' : ''}
       <div class="home-controls">${languages.length > 1 ? `<div class="language-switch" role="group" aria-label="언어 선택">${languages.map(name => `<button class="segment" data-action="pick-language" data-language="${escape(name)}" aria-pressed="${name === language}">${escape(name)}</button>`).join('')}</div>` : ''}
-      <label class="package-picker"><span class="field-label">지금 학습할 ${escape(language)} 단어장</span><select id="package-select" aria-label="${escape(language)} 단어장 선택">${all.filter(item => languageName(item.id) === language).map(item => `<option value="${escape(item.id)}" ${item.id === pkg.id ? 'selected' : ''}>${escape(item.name)}</option>`).join('')}</select></label></div>
-      ${todayCard(pkg)}${viewSwitch}<div class="section-heading"><h2>주제별 학습</h2><small>학습 완료 ${topics.filter(topic => state.progress[`${pkg.id}:${topic.key}`]?.studied).length} / ${topics.length}</small></div>
-      <div class="day-list">${topics.map((topic, position) => {
-        const {words, label} = topic.unit, count = words.filter(word => isKnown(pkg.id, word)).length, progress = state.progress[`${pkg.id}:${topic.key}`];
-        const heading = position === 0 || topics[position - 1].name !== topic.name ? `<h3 class="level-heading">${escape(topic.name)}</h3>` : '';
-        const part = label === topic.name ? '' : label.slice(topic.name.length + 1);
-        return `${heading}<a class="day-card" href="${dayHash(pkg.id, topic.key)}" aria-label="${escape(label)}, ${words.length}단어, 아는 단어 ${count}개, ${progress?.studied ? '학습 완료' : '학습 미완료'}, ${progress?.best != null ? `퀴즈 최고 ${progress.best}점` : '퀴즈 기록 없음'}"><span class="day-number"><small>Part</small>${escape(String(part || 1).padStart(2, '0'))}</span><div><div class="day-title"><strong>${escape(words.slice(0, 3).map(word => word[0]).join(' · '))}</strong></div>${meter(count, words.length, '', true, true)}<div class="day-meta"><span>아는 단어 ${count} / ${words.length}</span><span class="score-pill">${progress?.best != null ? `최고 ${progress.best}점` : progress?.studied ? '학습 완료' : ''}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>`;
-      }).join('')}</div>`;
-    return `${featureLinks()}${intro('', pkg.name, `${days.length} Days · 하루 20단어`)}
-      ${!navigator.onLine ? '<p class="offline-banner">오프라인 학습 중 · 기록은 이 기기에 저장돼요.</p>' : ''}
-      <div class="home-controls">${languages.length > 1 ? `<div class="language-switch" role="group" aria-label="언어 선택">${languages.map(name => `<button class="segment" data-action="pick-language" data-language="${escape(name)}" aria-pressed="${name === language}">${escape(name)}</button>`).join('')}</div>` : ''}
-      <label class="package-picker"><span class="field-label">지금 학습할 ${escape(language)} 단어장</span><select id="package-select" aria-label="${escape(language)} 단어장 선택">${all.filter(item => languageName(item.id) === language).map(item => `<option value="${escape(item.id)}" ${item.id === pkg.id ? 'selected' : ''}>${escape(item.name)}</option>`).join('')}</select></label>
-      ${levels.length ? `<div class="level-filter" role="group" aria-label="난이도 레벨 선택"><button class="level-chip" data-action="filter-level" data-level="-1" aria-pressed="${selectedLevel === null}">전체</button>${levels.map((name, index) => `<button class="level-chip" data-action="filter-level" data-level="${index}" aria-pressed="${selectedLevel === name}">${escape(name)}</button>`).join('')}</div>` : ''}</div>
-      ${todayCard(pkg)}
-      ${viewSwitch}<div class="section-heading"><h2>${selectedLevel === null ? 'Day별 학습' : escape(selectedLevel)}</h2><small>학습 완료 ${completed} / ${visibleDays.length} Days</small></div>
-      <div class="day-list">${visibleDays.map(({words, index}, position) => {
+      <label class="package-picker"><span class="field-label">지금 학습할 ${escape(language)} 단어장</span><span class="study-wide" hidden>단어장 바꾸기</span><select id="package-select" aria-label="${escape(language)} 단어장 선택">${all.filter(item => languageName(item.id) === language).map(item => `<option value="${escape(item.id)}" ${item.id === pkg.id ? 'selected' : ''}>${escape(item.name)}</option>`).join('')}</select></label>
+      ${!byTopic && levels.length ? `<div class="level-filter" role="group" aria-label="난이도 레벨 선택"><button class="level-chip" data-action="filter-level" data-level="-1" aria-pressed="${selectedLevel === null}">전체</button>${levels.map((name, index) => `<button class="level-chip" data-action="filter-level" data-level="${index}" aria-pressed="${selectedLevel === name}">${escape(name)}</button>`).join('')}</div>` : ''}</div>
+      ${plan.mobile}${plan.hero}
+      ${viewSwitch}<div class="section-heading"><h2>${escape(heading)}</h2><small>학습 완료 ${finished} / ${units.length}${byTopic ? '' : ' Days'}</small></div>
+      <div class="day-list">${units.map(({key, group, label, words, number}, position) => {
         const count = words.filter(word => isKnown(pkg.id, word)).length;
-        const progress = state.progress[`${pkg.id}:${index}`];
-        const heading = dayLevels[index] !== null && (position === 0 || dayLevels[visibleDays[position - 1].index] !== dayLevels[index])
-          ? `<h3 class="level-heading">${escape(dayLevels[index])}</h3>` : '';
-        return `${heading}<a class="day-card" href="${dayHash(pkg.id, index)}" aria-label="Day ${index + 1}, ${words.length}단어, 아는 단어 ${count}개, ${progress?.studied ? '학습 완료' : '학습 미완료'}, ${progress?.best != null ? `퀴즈 최고 ${progress.best}점` : '퀴즈 기록 없음'}"><span class="day-number"><small>Day</small>${String(index + 1).padStart(2, '0')}</span><div><div class="day-title"><strong>${escape(words.slice(0, 3).map(word => word[0]).join(' · '))}</strong></div>${meter(count, words.length, '', true, true)}<div class="day-meta"><span>아는 단어 ${count} / ${words.length}</span><span class="score-pill">${progress?.best != null ? `최고 ${progress.best}점` : progress?.studied ? '학습 완료' : ''}</span></div></div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>`;
-      }).join('')}</div>`;
+        const progress = state.progress[`${pkg.id}:${key}`];
+        const title = group != null && (!position || units[position - 1].group !== group)
+          ? `<h3 class="level-heading">${escape(group)}</h3>` : '';
+        const active = String(key) === plan.active;
+        const note = active ? '오늘 학습' : count === words.length ? '완료' : progress?.studied ? '복습 남음' : count ? '학습 중' : '시작 전';
+        const sample = escape(words.slice(0, 3).map(word => word[0]).join(' · '));
+        return `${title}<a class="day-card" href="${dayHash(pkg.id, key)}" title="${sample}"${active ? ' aria-current="step"' : ''} aria-label="${escape(label)}, ${words.length}단어, 아는 단어 ${count}개, ${progress?.studied ? '학습 완료' : '학습 미완료'}, ${progress?.best != null ? `퀴즈 최고 ${progress.best}점` : '퀴즈 기록 없음'}">
+          <span class="day-number"><small>${byTopic ? 'Part' : 'Day'}</small>${escape(String(number || 1).padStart(2, '0'))}</span>
+          <div><div class="day-title"><strong>${sample}</strong></div>
+            <span class="study-wide day-percent" hidden>${count ? Math.round(count / words.length * 100) + '%' : ''}</span>
+            ${meter(count, words.length, '', true, true)}
+            <div class="day-meta"><span>아는 단어 ${count} / ${words.length}</span><span class="study-wide" hidden>${note}</span><span class="score-pill">${progress?.best != null ? `최고 ${progress.best}점` : progress?.studied ? '학습 완료' : ''}</span></div>
+          </div><span class="chevron" aria-hidden="true">${icon('chevron-right')}</span></a>`;
+      }).join('')}</div>
+    </div>${plan.aside}`;
   }
 
   const cardStudyHash = (pkgId, day) => `#/cards/${path(pkgId)}/${escape(day)}`;
@@ -105,6 +188,53 @@
       answers:stored ? [...stored.answers] : []};
   }
 
+  function dayStatus(pkgId, word) {
+    const status = studyStatus(pkgId, word);
+    if (status) return {known:'알아요', confused:'헷갈려요', wrong:'몰라요'}[status];
+    return state.review[Core.learningWordId(pkgId, word)] ? '복습 중' : '학습 전';
+  }
+
+  // The delegated handlers update the checkboxes and stars in place, without a render.
+  function updateDaySummary(event) {
+    const row = event.target.closest?.('.word-row');
+    if (!row || !main.querySelector('.day-counts')) return;
+    const input = row.querySelector('[data-action="known"]');
+    if (!input) return;
+    const pkg = findPackage(input.dataset.pkg);
+    const {words} = Core.studyUnit(pkg, input.dataset.day);
+    row.querySelector('.day-status').textContent = dayStatus(pkg.id, words[input.dataset.index]);
+    main.querySelector('.day-known').textContent = words.filter(word => isKnown(pkg.id, word)).length;
+    main.querySelector('.day-counts').innerHTML = dayCounts(pkg.id, words);
+  }
+  document.addEventListener?.('change', event => {
+    if (event.target.dataset?.action === 'known') updateDaySummary(event);
+  });
+  document.addEventListener?.('click', event => {
+    if (event.target.closest?.('.star-button')) updateDaySummary(event);
+  });
+
+  function dayCounts(pkgId, words) {
+    const totals = {'전체':words.length, '별표':0, '몰라요':0, '헷갈려요':0, '알아요':0};
+    for (const word of words) {
+      const status = dayStatus(pkgId, word);
+      if (Object.hasOwn(totals, status)) totals[status]++;
+      if (isStarred(pkgId, word)) totals['별표']++;
+    }
+    return Object.entries(totals).map(([label, n]) => `<span>${label} <b>${n}</b></span>`).join('');
+  }
+
+  function dayWordRow(pkgId, day, word, index) {
+    // Keep the original disclosure and its speech controls; use the example as its wide label.
+    const content = wordHTML(word, meaningsHidden, true, pkgId, {showConfused:true});
+    const preview = `<summary><span>예문 보기</span><span class="day-preview study-wide" hidden lang="${escape(packageLang(pkgId))}" title="${escape(word[3])}">${escape(word[3])}</span></summary>`;
+    return `<li class="word-row">
+      <div class="word-content">${word[3] ? content.replace('<summary>예문 보기</summary>', () => preview) : content}</div>
+      ${speaker(word[0], pkgId)}${starButton(word, pkgId)}
+      <label class="check-label"><input type="checkbox" data-action="known" data-pkg="${escape(pkgId)}" data-day="${escape(day)}" data-index="${index}" aria-label="${escape(word[0])} 알아요" ${isKnown(pkgId, word) ? 'checked' : ''}>
+        <span class="day-status study-wide" hidden>${dayStatus(pkgId, word)}</span></label>
+    </li>`;
+  }
+
   // day: unit key from the route (Day number or "t<n>" topic); unit: Core.studyUnit(pkg, day).
   function renderDay(pkg, day, unit = Core.studyUnit(pkg, day)) {
     if (!unit) return empty('해당 Day를 찾을 수 없어요', '단어장에서 학습할 Day를 선택해 주세요.');
@@ -114,7 +244,9 @@
     const short = languageShort(pkg.id);
     const cardDraft = Core.cardDraftFor(state, pkg.id, day, words);
     const progress = cardDraft ? `<div class="day-card-resume"><small id="day-card-progress">${cardDraft.answers.length} / ${cardDraft.total}장 평가함</small><button class="day-card-restart" data-action="restart-cards" ${origin}>처음부터</button></div>` : '';
-    return `<header class="day-intro">${back('#/home')}${intro(pkg.name, label, `${words.length}개 단어`)}</header>
+    const level = /^\d+$/.test(day) ? Core.dayLevels(pkg)[day] : null;
+    return `<header class="day-intro"><a class="back-link" href="#/home">${icon('arrow-left')} <span class="study-mobile">단어장으로</span><span class="study-wide" hidden>${escape(pkg.name)}</span></a>${intro(pkg.name, label, `${words.length}개 단어`)}
+      <div class="study-wide day-description" hidden>${words.length}단어${level ? ' · ' + escape(level) : ''} · 외움 <span class="day-known">${words.filter(word => isKnown(pkg.id, word)).length}</span> / ${words.length}</div></header>
       <div class="day-actions"><button class="primary day-cards-cta" data-action="start-cards" ${origin}${cardDraft ? ' aria-describedby="day-card-progress"' : ''}>${cardDraft ? '카드 이어 풀기' : '카드 학습 시작'} ${icon('arrow-right')}</button>
         ${progress}
         <div class="day-alt-modes" role="group" aria-label="다른 학습 방식">
@@ -126,8 +258,9 @@
         ${!supportsSpeech ? '<p class="session-note" id="day-no-speech">이 브라우저는 음성 합성을 지원하지 않아요.</p>' : ''}
       </div>
       ${/^german-(?:a[12]|b[12]|c[12])$/.test(pkg.id) ? '<details class="german-guide"><summary>독일어 문법 표시 읽기</summary><p><b>관사와 성:</b> 사전형에서 der는 남성, die는 여성, das는 중성이에요. 문법상 성은 사람이나 동물의 성별과 항상 같지 않아요. 예: das Mädchen(소녀).</p><p><b>복수:</b> 주격 복수 관사는 die예요. 같은 단어라도 뜻에 따라 복수형이 다를 수 있어요. die Bank는 은행이면 Banken, 벤치면 Bänke예요.</p><p><b>분리 동사·격:</b> anrufen(전화하다)은 평서문에서 Ich rufe dich an.처럼 갈라져요. mit는 여격, für는 대격과 쓰여요.</p></details>' : ''}
-      <div class="section-heading day-word-heading"><h2>오늘의 단어 <span class="pill">${words.length}</span></h2><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
-      <ul class="word-list">${words.map((word, index) => `<li class="word-row"><div class="word-content">${wordHTML(word, meaningsHidden, true, pkg.id, {showConfused:true})}</div>${speaker(word[0], pkg.id)}${starButton(word, pkg.id)}<label class="check-label"><input type="checkbox" data-action="known" data-pkg="${escape(pkg.id)}" data-day="${day}" data-index="${index}" aria-label="${escape(word[0])} 알아요" ${isKnown(pkg.id, word) ? 'checked' : ''}></label></li>`).join('')}</ul>`;
+      <div class="day-columns study-wide" hidden aria-hidden="true"><span>단어</span><span>뜻</span><span>예문</span><span>상태</span></div>
+      <div class="section-heading day-word-heading"><h2>오늘의 단어 <span class="pill">${words.length}</span></h2><div class="day-counts study-wide" hidden>${dayCounts(pkg.id, words)}</div><label class="toggle-label"><input id="hide-meanings" type="checkbox" ${meaningsHidden ? 'checked' : ''}> 뜻 가리기</label></div>
+      <ul class="word-list day-words">${words.map((word, index) => dayWordRow(pkg.id, day, word, index)).join('')}</ul>`;
   }
 
   function startSession(type, items, options = {}) {
@@ -172,6 +305,27 @@
     }
   }
 
+  // Preview the real review schedule against a private copy of only this word.
+  function reviewHint(pkgId, word, correct) {
+    const today = Core.localDay(), id = Core.learningWordId(pkgId, word);
+    const preview = Core.defaultState();
+    if (state.review[id]) preview.review[id] = {...state.review[id]};
+    Core.scheduleReview(preview, pkgId, word, correct, today);
+    const days = (Date.parse(preview.review[id].due) - Date.parse(today)) / 86400000;
+    return `<small class="study-wide" hidden>${days === 1 ? '내일 다시' : days + '일 뒤 복습'}</small>`;
+  }
+
+  function cardSummary(s, knownLabel, unknownLabel) {
+    return `<aside class="study-aside study-wide" hidden aria-label="이번 학습">
+      <section><h2>이번 학습</h2><dl>
+        <div><dt>${knownLabel}</dt><dd>${s.known?.length || 0}</dd></div>
+        <div><dt>헷갈려요</dt><dd>${s.confused?.length || 0}</dd></div>
+        <div><dt>${unknownLabel}</dt><dd>${s.unknown?.length || 0}</dd></div>
+        <div><dt>남은 카드</dt><dd>${s.items.length - s.index}</dd></div>
+      </dl></section>
+    </aside>`;
+  }
+
   function renderCards() {
     const s = session;
     const unknownLabel = s.review ? '잊었어요' : '몰라요';
@@ -189,14 +343,20 @@
     const {word, pkgId} = item;
     const grammar = s.revealed ? wordGrammarHTML(word, pkgId) : '';
     const relations = s.revealed ? wordRelHTML(word, pkgId) : '';
-    return `<div class="card-run-head">${back(s.returnHash, '학습 나가기')}<div class="session-top"><span class="pill">${escape(s.label)}</span><p>카드 <strong>${s.index + 1}</strong> / ${s.items.length}</p></div>${meter(s.index, s.items.length, '카드 학습 진행')}</div>
+    const book = findPackage(pkgId);
+    const retry = reviewHint(pkgId, word, false);
+    const level = book?.words && s.checkpoint && /^\d+$/.test(s.checkpoint.unit) ? Core.dayLevels(book)[s.checkpoint.unit] : null;
+    return `<div class="card-run-head"><a class="back-link" href="${escape(s.returnHash)}">${icon('arrow-left')} <span class="study-mobile">학습 나가기</span><span class="study-wide" hidden>${s.dayKey ? escape(s.label) + '로 돌아가기' : '학습 나가기'}</span></a><div class="session-top"><span class="pill"><span class="study-wide" hidden>${book ? escape(book.name) + ' · ' : ''}</span>${escape(s.label)}</span><p><span class="study-mobile">카드 </span><strong>${s.index + 1}</strong> / ${s.items.length}</p></div>${meter(s.index, s.items.length, '카드 학습 진행')}</div>
       <section class="study-card card-run ${s.revealed ? 'is-revealed' : ''}" aria-label="학습 카드">
-        <button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-controls="card-revealed" aria-label="${escape(word[0])}, ${s.revealed ? '뜻 가리기' : '탭해서 뜻 보기'}"><span class="eyebrow">${s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</span>${s.revealed ? '' : '<span class="card-hint">카드를 탭하면 뜻이 나타나요</span>'}</button>
+        <button class="card-face" data-action="reveal" aria-expanded="${s.revealed}" aria-controls="card-revealed" aria-label="${escape(word[0])}, ${s.revealed ? '뜻 가리기' : '탭해서 뜻 보기'}"><span class="eyebrow">${s.revealed ? '뜻 확인' : '뜻 떠올리기'}</span><span class="english" lang="${escape(packageLang(pkgId))}">${escape(word[0])}</span>${s.revealed ? '' : '<span class="card-hint"><span class="study-mobile">카드를 탭하면 뜻이 나타나요</span><span class="study-wide" hidden>뜻 보기</span></span>'}</button>
         <div class="card-run-revealed" id="card-revealed"${s.revealed ? '' : ' hidden'}>${s.revealed ? wordMeaningHTML(word, pkgId, false, true, {withExamples:true, senseExamples:true}) : ''}</div>
-        <div class="card-bottom card-run-controls"><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</div>
-        <div class="study-actions card-rating-dock" role="group" aria-label="기억 여부 선택"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${unknownLabel}</button><button data-action="card-answer" data-answer="confused">헷갈려요</button><button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${knownLabel}</button></div>
+        ${s.revealed && (word[3] || word[4]) ? `<div class="study-wide card-example" hidden>${exampleHTML(word, false, true, pkgId)}</div>` : ''}
+        <div class="card-bottom card-run-controls"><span class="study-wide card-kind" hidden>${posBadge(word)}${level ? ` · ${escape(level)}` : ''}</span><p>${s.revealed ? s.review ? '기억났는지 선택해 주세요' : '알고 있는 단어인지 선택해 주세요' : '뜻을 떠올려 본 뒤 카드를 뒤집어 보세요'}</p>${speaker(word[0], pkgId)}${starButton(word, pkgId)}</div>
+        <div class="study-actions card-rating-dock" role="group" aria-label="기억 여부 선택"><button class="danger-fill" data-action="card-answer" data-known="false">${icon('rotate-ccw')} ${unknownLabel}${retry}</button><button data-action="card-answer" data-answer="confused">헷갈려요${retry}</button><button class="secondary" data-action="card-answer" data-known="true">${icon('check')} ${knownLabel}${reviewHint(pkgId, word, true)}</button></div>
         ${grammar || relations ? `<div class="card-lookup-more">${grammar ? `<details><summary>문법 보기</summary>${grammar}</details>` : ''}${relations}</div>` : ''}
-      </section><p class="session-note">${s.review ? '잊었거나 헷갈리는 단어는 내일 다시 나와요.' : '헷갈리는 단어는 모아 두고 다시 학습할 수 있어요.'}</p>`;
+      </section>${cardSummary(s, knownLabel, unknownLabel)}
+      <button class="study-wide card-toggle" hidden data-action="reveal" aria-controls="card-revealed" aria-expanded="${s.revealed}">${s.revealed ? '뜻 가린 상태 보기' : '뜻 보인 상태 보기'}</button>
+      <p class="session-note">${s.review ? '잊었거나 헷갈리는 단어는 내일 다시 나와요.' : '헷갈리는 단어는 모아 두고 다시 학습할 수 있어요.'}</p>`;
 
   }
 
