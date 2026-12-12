@@ -112,16 +112,48 @@ button.omr-no{color:var(--primary);text-decoration:underline}
 .mock-review-unit .exam-set-ko{margin:0 0 8px}.mock-review-unit p[lang=en]{margin-top:12px}
 /* Wide screens (ui-20): sidebar menu, grid lists and a readable column per screen; under 1024px the phone layout stays. */
 @media(min-width:1024px){
-.app-shell,.app-shell:has(.exam-reading){max-width:none;margin:0;padding-left:232px;border:0}
-.brand-bar{position:fixed;top:0;left:0;z-index:11;width:232px;padding:32px 24px 16px}
-.bottom-nav{top:0;bottom:0;left:0;transform:none;width:232px;grid-template-columns:1fr;grid-auto-rows:min-content;align-content:start;gap:4px;padding:96px 16px 24px;border-top:0;border-right:1px solid var(--line)}
-.bottom-nav a{flex-direction:row;justify-content:flex-start;gap:12px;min-height:48px;padding:0 16px;border-radius:10px;font-size:14px}
-.bottom-nav a:hover{background:var(--raised);color:var(--ink)}
-.bottom-nav a[aria-current=page]{background:var(--raised)}
-.bottom-nav a[aria-current=page]::before{top:12px;left:0;width:3px;height:24px;border-radius:2px}
-main{max-width:1120px;margin:0 auto;padding:40px 48px 64px}
-html:is([data-page=cards],[data-page=quiz],[data-page=cloze],[data-page=listen],[data-page=practice],[data-page=exam-sub],[data-page=settings]) main{max-width:720px}
-html[data-page] main:has(.exam-reading){max-width:1180px}
+.app-shell,.app-shell:has(.exam-reading),html .app-shell:has(.learning-workspace){
+  --sidebar-width:232px;--sidebar-header:121px;--sidebar-bg:var(--raised);
+  max-width:none;margin:0;padding-left:var(--sidebar-width);border:0
+}
+html[data-app-theme=classic] .app-shell{--sidebar-bg:var(--surface)}
+html[data-app-theme=classic] :is(.brand-bar,.bottom-nav){--learning-on:color-mix(in srgb,var(--primary) 90%,var(--ink))}
+/* Keep small text above 4.5:1 on the slightly darker page background. */
+html[data-app-theme=stone] main{--muted:var(--muted-on-bg)}
+html[data-app-theme=stone] .progress-track{background:var(--progress-track)}
+html[data-app-theme=stone] .progress-track span{background:var(--primary)}
+.brand-bar,.bottom-nav{position:fixed;left:0;width:var(--sidebar-width);border-right:1px solid var(--line);background:var(--sidebar-bg)}
+.brand-bar{top:0;z-index:11;height:var(--sidebar-header);flex-direction:column;align-items:stretch;padding:24px 12px 14px}
+.brand{padding-inline:10px;font-size:17px;line-height:22px;font-weight:500}
+.brand-light{color:var(--muted)}
+.brand>.icon,.bottom-nav .icon:has(+ .icon[data-desktop-nav]){display:none}
+.brand-bar .header-search,.bottom-nav a{
+  display:flex;flex-direction:row;justify-content:flex-start;align-items:center;gap:10px;min-height:36px;
+  padding:0 10px;border-radius:8px;font-size:14px;font-weight:400;letter-spacing:-.08em;color:var(--secondary)
+}
+.brand-bar .header-search{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);color:var(--muted)}
+.bottom-nav{top:var(--sidebar-header);transform:none;display:flex;flex-direction:column;gap:2px;padding:0 12px 20px;border-top:0;overflow-y:auto}
+.bottom-nav .icon,.header-search .icon{width:16px;height:16px;stroke-width:1.6;stroke-linecap:butt;stroke-linejoin:miter}
+.bottom-nav a{flex:none;color:var(--nav-ink,color-mix(in srgb,var(--ink) 35%,var(--secondary)))}
+.bottom-nav [data-tab=settings]{margin-top:auto}
+.bottom-nav .nav-heading{padding:24px 10px 8px;font-size:12px;line-height:18px;letter-spacing:-.08em;color:var(--muted)}
+.bottom-nav [data-tab=wrong] span{display:contents}
+.bottom-nav .nav-badge{margin-left:auto;padding:3px 0 0;background:none;color:var(--muted);font-family:monospace;font-weight:400;letter-spacing:normal;font-variant-numeric:tabular-nums}
+.bottom-nav a:hover,.brand-bar .header-search:hover{background:color-mix(in srgb,var(--ink) 6%,var(--sidebar-bg));color:var(--ink)}
+.bottom-nav a[aria-current=page],.brand-bar .header-search[aria-current=page]{background:var(--learning-soft);color:var(--learning-on);font-weight:500}
+.bottom-nav a:is(:hover,[aria-current=page]) .nav-badge{color:inherit}
+.bottom-nav a[aria-current=page]::before{content:none}
+.bottom-nav a:focus-visible{outline-offset:-2px}
+/* The active Day card and mock test have their own exit links and use the full viewport. */
+html[data-page=cards] .app-shell:has(.card-run),.app-shell:has(.mock-top){padding-left:0}
+html[data-page=cards] .app-shell:has(.card-run) > :is(.brand-bar,.bottom-nav),
+.app-shell:has(.mock-top) > :is(.brand-bar,.bottom-nav){display:none}
+html[data-page=cards] .card-rating-dock{left:50%}
+/* The reference's 1160px content area sits inside 40px gutters. */
+main{max-width:1240px;margin:0 auto;padding:32px 40px}
+html:is([data-page=quiz],[data-page=cloze],[data-page=listen],[data-page=practice],[data-page=exam-sub],[data-page=settings]) main{max-width:720px}
+html[data-page] main:has(.exam-reading,.mock-intro,.mock-review-part){max-width:1240px}
+html[data-page] main:has(.mock-top){max-width:none}
 .reading-passage,.reading-questions{max-height:max(320px,calc(100dvh - 300px))}
 .home-controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px;margin-top:8px}
 .home-controls>*{margin:0}
@@ -203,7 +235,7 @@ html[data-page] main:has(.exam-reading){max-width:none;margin:0;padding-inline:3
 .stats-chart{display:block;width:100%;height:auto;margin:16px 0;color:var(--secondary)}.stats-chart text{font-size:13px;fill:currentColor}.chart-grid{stroke:var(--line);stroke-width:1}.chart-lc{color:var(--primary)}.chart-rc{color:var(--danger)}.chart-total{color:var(--ink)}.stats-chart polyline{stroke:currentColor}.stats-chart circle{fill:currentColor}.chart-legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:13px}.chart-legend li::before{content:' ';display:inline-block;width:16px;border-top:3px solid currentColor;margin-right:4px;vertical-align:middle}.chart-legend .chart-rc::before{border-top-style:dashed}.stats-table-wrap{overflow-x:auto}.stats-table{width:100%;border-collapse:collapse;font-size:13px}.stats-table th,.stats-table td{padding:12px 8px;text-align:right;border-bottom:1px solid var(--line)}.stats-table th:first-child{text-align:left}
 .dictation-card{display:grid;gap:16px;margin:24px 0;padding:24px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;text-align:center}.dictation-card h1{font-size:20px}#dictation-feedback>button{margin-top:16px}
 @media(min-width:760px){html:is([data-page=search],[data-page=stats]) main{max-width:1000px}.stats-books{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:1024px){.brand-bar .header-search{position:fixed;left:24px;bottom:24px;z-index:12}}
+@media(min-width:1024px){html[data-page=stats] main{max-width:1240px}}
 
 .saved-wordbook-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:-16px 0 32px}
 .saved-wordbook-links .day-card{grid-template-columns:32px minmax(0,1fr) 18px;gap:6px;padding:12px 10px}

@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const KEY='vocab-master-learning-theme', DEFAULT='indigo';
-  const THEMES=Object.freeze({indigo:'인디고 (기본)',sage:'세이지',amber:'앰버 (어두운 화면)',classic:'기존 테마 (아이보리·그린)'});
+  const THEMES=Object.freeze({indigo:'인디고 (기본)',stone:'스톤 (인디고 포인트)',sage:'세이지',amber:'앰버 (어두운 화면)',classic:'기존 테마 (아이보리·그린)'});
   const root=document.documentElement;
   const names=Object.keys(THEMES);
   const read=()=>{
