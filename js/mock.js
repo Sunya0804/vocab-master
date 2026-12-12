@@ -292,30 +292,31 @@
     const revised = differentMockRevision(p, bank);
     const units = p.section === 'rc-intro' ? [] : unitsOf(bank, p.section);
     const unit = units[p.unit];
-    const desktop = unit && !mockRun.sheet ? mockDesktopProgress(bank, unit, p) : null;
+    const progress = unit && !mockRun.sheet ? mockProgress(bank, unit, p) : null;
     const top = `${back('#/exam', '문제 홈')}${mockRevisionNotice(p, bank, true)}${revised ? `<p><button class="secondary" data-action="mock-start" data-test="${n}">이 문제판으로 다시 시작</button></p>` : ''}<div class="session-top mock-top"><span class="pill">${n}회 · ${p.section === 'lc' ? 'LC' : 'RC'}</span>
-      ${desktop?.parts || ''}
+      ${progress?.parts || ''}
       ${p.section === 'rc' ? `<p class="mock-timer" role="timer" aria-label="남은 시간"><span>남은 시간 </span><svg class="mock-watch" width="0" height="0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg><span id="mock-timer">${clock(p.rcEndsAt - Date.now())}</span></p>` : ''}
       <div class="mock-tools">${p.section === 'rc' && !mockRun.sheet ? renderMockNav(units, p) : ''}<button data-action="mock-sheet" aria-pressed="${mockRun.sheet}">${mockRun.sheet ? '문제 보기' : '답안지'}</button>${p.section === 'rc' ? '<button class="primary" data-action="mock-submit">제출<span hidden>하기</span></button>' : ''}</div></div>`;
     if (mockRun.sheet) return top + renderMockSheet(n, p);
     if (p.section === 'rc-intro') return `${top}<section class="mock-intro"><h1>LC가 끝났어요</h1><p>LC ${Object.keys(p.answers).filter(no => no <= 100).length}/100문항에 답했어요. 이제부터 LC 답은 바꿀 수 없어요.</p><p>RC는 75분이에요. 시간이 0이 되면 자동으로 제출돼요.</p><button class="primary full" data-action="mock-rc">RC 시작 (75분)</button></section>`;
     return `${top}${meter(p.unit, units.length, `${p.section.toUpperCase()} 진행`)}${p.section === 'lc' ? renderMockLcControls() : ''}
-      <section class="exam-question mock-unit" data-unit="${unit.first}">${renderMockUnit(n, unit, p)}${desktop?.sheet || ''}</section>${p.section === 'lc' ? renderMockNav(units, p) : ''}`;
+      <section class="exam-question mock-unit" data-unit="${unit.first}">${renderMockUnit(n, unit, p)}${progress?.sheet || ''}</section>${p.section === 'lc' ? renderMockNav(units, p) : progress.nav}`;
   }
 
   // Keep the compact sheet in sync with the full sheet, including after a resize.
-  function mockDesktopProgress(bank, unit, p) {
+  function mockProgress(bank, unit, p) {
     const section = bank.items.filter(item => item?.unit.section === p.section);
     const answered = item => p.answers[item.no] !== undefined;
     const parts = [...new Set(section.map(item => item.part))].map(part => {
       const items = section.filter(item => item.part === part);
       return `<div style="flex-grow:${items.length}"${part === unit.part ? ' aria-current="step"' : ''}>
-        ${meter(items.filter(answered).length, items.length, `Part ${part} 답한 문항`)}P${part}</div>`;
+        ${meter(items.filter(answered).length, items.length, `Part ${part} 답한 문항`)}<span>P${part}</span></div>`;
     }).join('');
     const items = section.filter(item => item.part === unit.part);
     const current = items.find(item => item.unit === unit && !answered(item))?.no ?? unit.first;
+    const count = `${section.filter(answered).length} / ${section.length}`;
     const sheet = p.section === 'rc' ? `<aside hidden class="mock-quick-sheet" aria-label="현재 파트 답안지">
-      <h2>답안지 <small>${section.filter(answered).length} / ${section.length}</small></h2>
+      <h2>답안지 <small>${count}</small></h2>
       <p>Part ${unit.part} · ${items[0].no}–${items.at(-1).no}</p>
       <div class="mock-numbers">${items.map(item => {
         return `<button data-action="mock-goto" data-no="${item.no}" class="${answered(item) ? 'is-answered' : ''}"${item.no === current ? ' aria-current="true"' : ''}
@@ -323,8 +324,19 @@
       }).join('')}</div>
       <p class="mock-key"><span class="is-answered">답 고름</span><span>안 푼 문제</span><span>현재 문항</span></p>
     </aside>` : '';
-    const title = `<div hidden class="mock-heading">모의고사 ${mockRun.test}회 <span>· ${p.section === 'rc' ? 'Reading' : 'Listening'}</span></div>`;
-    return {parts:`${title}<div hidden class="mock-parts">${parts}</div>`, sheet};
+    const title = `모의고사 ${mockRun.test}회 <span>· ${p.section === 'rc' ? 'Reading' : 'Listening'}</span>`;
+    const heading = `<div hidden class="mock-heading">${title}</div><a hidden class="mock-mobile-heading" href="#/exam" aria-label="모의고사 ${mockRun.test}회 · 문제 홈으로">${title}</a>`;
+    const nav = p.section === 'rc' ? mockMobileNav(bank.rc, unit, p, count) : '';
+    return {parts:`${heading}<div hidden class="mock-parts">${parts}</div>`, sheet, nav};
+  }
+
+  function mockMobileNav(units, unit, p, count) {
+    const move = step => {
+      const label = `${step < 0 ? '이전' : '다음'} ${unit.part === 5 ? '문항' : '지문'}`;
+      return `<button data-action="mock-move" data-step="${step}" aria-label="${label}" ${units[p.unit + step] ? '' : 'disabled'}>
+        <span>${label}</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="${step < 0 ? 'M15 18l-6-6 6-6' : 'M9 18l6-6-6-6'}"/></svg></button>`;
+    };
+    return `<div hidden class="mock-mobile-nav">${move(-1)}<button data-action="mock-sheet">답안지 <span>${count}</span></button>${move(1)}</div>`;
   }
 
   function renderMockIntro(n) {
@@ -362,6 +374,35 @@
       `<button id="mock-choice-${item.no}-${index}" class="choice exam-choice ${picked === index ? 'is-picked' : ''}" data-action="mock-answer" data-no="${item.no}" data-index="${index}" aria-pressed="${picked === index}" aria-label="${item.no}번 (${letter(index)})${withText ? ` ${escape(text)}` : ''}" ${locked ? 'disabled' : ''}><span class="choice-number">${withText ? `(${letter(index)})` : letter(index)}</span>${withText ? `<span class="choice-text" lang="en">${escape(text)}</span>` : ''}</button>`).join('')}</div>`;
   }
 
+  // Change only the visible pane. Keep the passage, choices and their scroll positions mounted.
+  globalThis.document?.addEventListener?.('click', event => {
+    const control = event.target.closest('[data-mock-pane]');
+    if (!control) return;
+    const unit = control.closest('.mock-unit');
+    const selected = unit.querySelector('.mock-switch [aria-pressed="true"]');
+    const next = unit.querySelector(`.mock-switch [data-mock-pane="${control.dataset.mockPane}"]`);
+    if (selected === next) return;
+    selected.dataset.scroll = window.scrollY;
+    selected.setAttribute('aria-pressed', 'false');
+    next.setAttribute('aria-pressed', 'true');
+    next.focus({preventScroll:true});
+    window.scrollTo(0, Number(next.dataset.scroll || 0));
+  });
+
+  function mockReadingSwitch(unit) {
+    const range = `${unit.first}–${unit.last}`;
+    const {passages, passageType} = unit.entry;
+    const type = passages?.[0].type ?? passageType;
+    const names = {email:'이메일', memo:'메모', notice:'공지', article:'기사', letter:'편지', advertisement:'광고',
+      webpage:'웹페이지', text:'문자', chat:'대화', form:'양식', invitation:'초대장'};
+    const label = passages?.length > 1 ? `지문 ${passages.length}개` : `${names[type] || EXAM_P7_KINDS[type] || ''} 지문`;
+    return `<div hidden class="mock-switch" role="group" aria-label="보기 전환">
+        <button data-mock-pane="passage" aria-pressed="false" aria-controls="mock-passage">지문</button>
+        <button data-mock-pane="questions" aria-pressed="true" aria-controls="mock-questions">문제 ${range}</button>
+      </div><div hidden class="mock-passage-link"><span>${range}번 · ${escape(label)}</span>
+        <button data-mock-pane="passage" aria-controls="mock-passage">지문 보기</button></div>`;
+  }
+
   function renderMockUnit(n, unit, p) {
     const items = mockBanks[n].items.slice(unit.first, unit.last + 1), entry = unit.entry, fallback = mockRun.fallback;
     const title = item => `<h2 class="mock-question-title"><span class="exam-set-number">${item.no}.</span> ${item.part === 6 ? '빈칸' : `<span lang="en">${escape(item.q.q)}</span>`}</h2>`;
@@ -373,7 +414,7 @@
       ${fallback ? renderSetScript(entry, false) : ''}${entry.graphic ? renderExamGraphic(entry.graphic, false) : ''}${questions}`;
     const {passage, direction} = readingPassage(entry, unit.part, false, -1, unit.first);
     const nav = `<div hidden class="mock-reading-nav">${back('#/exam', '문제 홈')}${renderMockNav(mockBanks[n].rc, p)}<button data-action="mock-sheet">답안지</button></div>`;
-    return `<p class="exam-set-direction" lang="en">${escape(direction)}</p><div class="exam-reading"><section class="reading-passage" aria-label="지문" tabindex="0">${passage}</section><section class="reading-questions" aria-label="문항">${questions}${nav}</section></div>`;
+    return `${mockReadingSwitch(unit)}<p class="exam-set-direction" lang="en">${escape(direction)}</p><div class="exam-reading"><section id="mock-passage" class="reading-passage" aria-label="지문" tabindex="0">${passage}</section><section id="mock-questions" class="reading-questions" aria-label="문항">${questions}${nav}</section></div>`;
   }
 
   function renderMockSheet(n, p) {
@@ -392,7 +433,7 @@
   function refreshMock() {
     if (!mockRun || mockRun.route !== location.hash) return;
     const focused = document.activeElement?.id, position = window.scrollY;
-    const passageTop = globalThis.matchMedia?.('(min-width: 1024px)').matches
+    const passageTop = globalThis.matchMedia?.('(min-width: 600px)').matches
       && document.querySelector('.mock-unit .reading-passage')?.scrollTop;
     render();
     if (passageTop) document.querySelector('.mock-unit .reading-passage')?.scrollTo(0, passageTop);

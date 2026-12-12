@@ -1,0 +1,297 @@
+/* Phone, open foldable and short landscape tablet. Keep the desktop exam intact. */
+@media (max-width: 1023px), (min-width: 1024px) and (max-width: 1279px) and (max-height: 1099px) {
+  .app-shell:has(#main .mock-unit) {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .app-shell:has(#main .mock-unit) > :is(.brand-bar, .bottom-nav) { display: none; }
+  #main:has(.mock-unit) {
+    --mock-head: 60px;
+    --mock-foot: calc(64px + env(safe-area-inset-bottom));
+    --mock-pad: 24px;
+    padding: 0;
+    max-width: none;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  #main:has(.mock-mobile-nav) { padding-bottom: var(--mock-foot); }
+  #main:has(.mock-unit) > .back-link,
+  #main:has(.mock-mobile-nav) .mock-tools button:not([data-action=mock-submit]),
+  #main .mock-top:has(.mock-mobile-heading) .pill,
+  #main .mock-heading[hidden],
+  #main .mock-reading-nav[hidden],
+  #main .mock-quick-sheet[hidden],
+  .mock-top + .progress-track { display: none !important; }
+
+  .mock-top:has(.mock-mobile-heading) {
+    min-height: var(--mock-head);
+    margin: 0;
+    padding: 6px 16px 6px 24px;
+    gap: 16px;
+    background: var(--raised);
+    border-bottom: 1px solid var(--line);
+  }
+  .mock-mobile-heading[hidden] {
+    display: flex !important;
+    align-items: center;
+    min-height: 44px;
+    gap: 4px;
+    letter-spacing: -.04em;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .mock-mobile-heading span, .mock-mobile-nav button span { color: var(--secondary); }
+  .mock-parts[hidden] {
+    display: flex !important;
+    flex: 1;
+    max-width: none;
+    align-items: center;
+    gap: 4px;
+  }
+  .mock-parts > div { flex-basis: 0; }
+  .mock-parts > div > span { display: none; }
+  .mock-parts .progress-track {
+    height: 4px;
+    border-radius: 2px;
+    margin: 0;
+    background: var(--progress-track, var(--line));
+  }
+  .mock-parts .progress-track span { background: color-mix(in srgb, var(--secondary) 54%, var(--raised)); }
+  .mock-parts [aria-current] .progress-track span { background: var(--primary); }
+  .mock-top:has(.mock-mobile-heading) .mock-timer {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 0 auto;
+    color: var(--ink);
+    font: 500 17px monospace;
+  }
+  .mock-top:has(.mock-mobile-heading) .mock-timer > span:first-child { display: none; }
+  .mock-top:has(.mock-mobile-heading) .mock-watch { width: 16px; height: 16px; color: var(--ink); }
+  .mock-top:has(.mock-mobile-heading) .mock-tools { margin: 0; }
+  .mock-top:has(.mock-mobile-heading) .mock-tools button, .mock-mobile-nav button {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0 16px;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 400;
+    box-shadow: none;
+  }
+  .mock-top:has(.mock-mobile-heading) button[data-action=mock-submit] span[hidden] { display: inline !important; }
+  .mock-top:has(.mock-mobile-heading) .mock-tools button[data-action=mock-submit] { letter-spacing: -.04em; }
+
+  .mock-mobile-nav[hidden] {
+    display: flex !important;
+    position: fixed;
+    z-index: 5;
+    inset: auto 0 0;
+    align-items: center;
+    gap: 10px;
+    height: var(--mock-foot);
+    padding: 0 24px env(safe-area-inset-bottom);
+    background: var(--raised);
+    border-top: 1px solid var(--line);
+  }
+  .mock-mobile-nav button { border-radius: 10px; }
+  .mock-mobile-nav button[data-action=mock-sheet] { order: -1; margin-right: auto; }
+  .mock-mobile-nav button[data-action=mock-sheet] span { font-family: monospace; }
+  .mock-mobile-nav button[data-step="1"]:enabled {
+    padding-inline: 18px;
+    font-weight: 500;
+    background: var(--primary);
+    border-color: var(--primary);
+  }
+  .mock-mobile-nav [data-step="1"]:enabled span { color: var(--primary-ink); }
+  .mock-mobile-nav svg { display: none; }
+  .mock-mobile-nav :disabled { opacity: .55; }
+
+  #main .mock-unit {
+    display: block;
+    min-height: 0;
+    margin: 0 auto;
+    padding: var(--mock-pad);
+    max-width: 760px;
+    background: var(--bg);
+  }
+  #main .mock-unit:has(.exam-reading) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto 1fr;
+    max-width: none;
+    min-height: calc(100dvh - var(--mock-head) - var(--mock-foot));
+    padding: 0;
+    align-items: start;
+  }
+  .mock-unit .exam-reading { display: contents; }
+  .mock-unit:has(.exam-reading) .exam-set-direction {
+    margin: 0;
+    padding: var(--mock-pad) var(--mock-pad) 12px;
+    color: var(--secondary);
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .mock-unit .reading-passage {
+    grid-area: 2 / 1;
+    position: sticky;
+    top: calc(var(--mock-head) + 12px);
+    max-height: calc(100dvh - var(--mock-head) - var(--mock-foot) - 24px);
+    margin: 0 var(--mock-pad) var(--mock-pad);
+    padding: 22px;
+    border-radius: 14px;
+    overflow-y: auto;
+    overscroll-behavior: auto;
+  }
+  .mock-unit .reading-doc-title { font-weight: 500; }
+  .mock-unit .reading-heading { border: 0; padding: 0; margin-bottom: 16px; }
+  .mock-unit .reading-heading p { font: 13px/1.8 monospace; }
+  .mock-unit .reading-body p { font: 16px/1.7 Georgia, "Times New Roman", serif; }
+  .mock-unit .reading-body p + p { margin-top: 10px; }
+  #main .mock-unit .reading-questions {
+    grid-area: 1 / 2 / -1;
+    align-self: stretch;
+    position: static;
+    max-height: none;
+    min-width: 0;
+    overflow: visible;
+    padding: calc(var(--mock-pad) + 6px) var(--mock-pad) var(--mock-pad);
+    border-left: 1px solid var(--line);
+  }
+  .mock-unit .reading-questions::before { content: none; }
+  .mock-unit .exam-set-questions { gap: 16px; margin-bottom: 0; }
+  .mock-unit .mock-question-title {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0 0 10px;
+  }
+  .mock-unit .exam-set-number { font-family: monospace; margin: 0; }
+  .mock-unit .exam-set-choices { gap: 10px; }
+  .mock-unit .exam-set-choices .choice {
+    min-height: 48px;
+    padding: 6px 14px;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    scroll-margin-block: calc(var(--mock-head) + 56px) var(--mock-foot);
+  }
+  .mock-unit .exam-set-choices .choice-number {
+    display: inline;
+    min-width: 0;
+    height: auto;
+    color: var(--secondary);
+    background: transparent;
+    font: 14px monospace;
+  }
+  .mock-unit .exam-set-choices .choice::before {
+    content: "";
+    flex: none;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    align-self: center;
+    border: 1px solid var(--secondary);
+    border-radius: 50%;
+  }
+  .mock-unit .exam-set-choices .is-picked::before {
+    background: var(--primary);
+    border-color: var(--primary);
+    box-shadow: inset 0 0 0 3px var(--surface);
+  }
+  #main:has(.mock-unit) > :is(p, .exam-audio-controls, .mock-nav) {
+    margin-inline: var(--mock-pad);
+  }
+
+  @media (max-width: 599px) {
+    #main:has(.mock-unit) { --mock-head: 56px; --mock-pad: 16px; }
+    .mock-top:has(.mock-mobile-heading) { gap: 10px; padding: 5px 12px 5px 16px; background: var(--bg); }
+    .mock-top:has(.mock-mobile-heading) .mock-timer { font-size: 16px; }
+    .mock-top .mock-parts[hidden],
+    .mock-top:has(.mock-mobile-heading) .mock-tools button[data-action=mock-submit] span[hidden] { display: none !important; }
+    .mock-top:has(.mock-mobile-heading) .mock-tools button { font-size: 13px; padding: 0 12px; }
+    .mock-mobile-nav[hidden] { padding-inline: 12px; gap: 8px; }
+    .mock-mobile-nav button[data-action=mock-sheet] { order: 0; flex: 1; padding: 0; margin: 0; }
+    .mock-mobile-nav button[data-step], .mock-mobile-nav button[data-step="1"]:enabled {
+      display: grid;
+      place-items: center;
+      padding: 0;
+      background: transparent;
+      border: 0;
+    }
+    .mock-mobile-nav [data-step] span { display: none; }
+    .mock-mobile-nav svg { display: block; }
+    #main .mock-unit:has(.exam-reading) { display: block; padding: 0 16px 16px; }
+    .mock-switch[hidden] {
+      display: flex !important;
+      position: sticky;
+      top: var(--mock-head);
+      z-index: 2;
+      padding: 12px 0 14px;
+      background: var(--bg);
+    }
+    .mock-switch::before {
+      content: "";
+      position: absolute;
+      inset: 14px 0 16px;
+      border-radius: 9px;
+      background: color-mix(in srgb, var(--ink) 5%, var(--bg));
+    }
+    .mock-switch button {
+      position: relative;
+      flex: 1;
+      min-height: 44px;
+      padding: 0;
+      background: transparent;
+      color: var(--secondary);
+      border: 0;
+      font-size: 13px;
+      font-weight: 400;
+    }
+    .mock-switch button[aria-pressed=true] { color: var(--ink); isolation: isolate; }
+    .mock-switch button[aria-pressed=true]::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 5px 3px;
+      background: var(--surface);
+      border-radius: 7px;
+      box-shadow: var(--shadow-segment, none);
+      border: 1px solid var(--line);
+    }
+    .mock-switch button[aria-pressed=true]:hover { background: transparent; }
+    .mock-switch:has([data-mock-pane=questions][aria-pressed=true]) ~ .exam-set-direction,
+    .mock-switch:has([data-mock-pane=questions][aria-pressed=true]) ~ .exam-reading .reading-passage,
+    .mock-switch:has([data-mock-pane=passage][aria-pressed=true]) ~ .exam-reading .reading-questions { display: none; }
+    .mock-switch:has([data-mock-pane=questions][aria-pressed=true]) + .mock-passage-link {
+      display: flex !important;
+      align-items: center;
+      justify-content: space-between;
+      padding-left: 14px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      color: var(--secondary);
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    .mock-passage-link button {
+      flex: none;
+      padding: 0 14px;
+      min-height: 44px;
+      background: transparent;
+      border: 0;
+      color: var(--primary);
+      font-weight: 400;
+    }
+    .mock-unit:has(.exam-reading) .exam-set-direction { padding: 0 0 12px; }
+    .mock-unit .reading-passage { position: static; max-height: none; padding: 16px; margin: 0; }
+    #main .mock-unit .reading-questions { padding: 0; border: 0; }
+    .mock-unit .exam-set-choices .choice { min-height: 50px; }
+  }
+}
