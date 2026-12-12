@@ -11,7 +11,8 @@ function memory() {
   return {getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,String(v)),removeItem:k=>data.delete(k)};
 }
 function ui(store=memory(), initial=Core.defaultState(), hash='#/home') {
-  const handlers = {};
+  const handlers = {}, history = new Map();
+  let nextId = 0;
   const element = {addEventListener(k,f){handlers[k]=f;},setAttribute(){},querySelector(){return element;},querySelectorAll(){return [];},focus(){},classList:{toggle(){}},textContent:'',hidden:false};
   const context = {window:{addEventListener(){}},document:{hidden:false,querySelector:()=>element,querySelectorAll:()=>[],addEventListener(){},getElementById:()=>element,documentElement:{dataset:{}}},
     location:{hash,protocol:'http:'},history:{},navigator:{onLine:true},setTimeout(){return 0;},clearTimeout(){},console,confirm:()=>true,CSS:{escape:v=>v}};
@@ -19,8 +20,103 @@ function ui(store=memory(), initial=Core.defaultState(), hash='#/home') {
   const code=files.map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n');
   vm.runInNewContext(code.replace('  init();',"globalThis.ui={\nsetup(core,st,io,pkgs) {Core=core;state=st;storage=io;preferenceStorage={getItem:k=>io.getItem(k.replace('vocab-master-v1','vocab-master-preferences-v1')),setItem:(k,v)=>io.setItem(k.replace('vocab-master-v1','vocab-master-preferences-v1'),v)};builtins=pkgs;selectedPackage=pkgs[0].id;ready=true;savedState=JSON.parse(JSON.stringify(st));},\nstar(w) {Core.toggleStar(state,'demo',w);return persist();},\nstudy(w) {Core.scheduleReview(state,'demo',w,true,Core.localDay());return persist();},\nlevel(name) {selectedLevels.demo=name;}, openLearningStore, renderHome,renderStarred,render,restoreBackup,\nget state(){return state;},get session(){return session;},get toast(){return document.querySelector('#toast').textContent;}\n};"),context);
   context.ui.setup(Core,initial,store,[pkg]);
-  return {api:context.ui,context,handlers};
+  context.clearInterval = () => {};
+  context.LearningBank = require('../js/learning-bank.js')({storage:()=>store});
+  context.snapshotRequest = async operation => operation({
+    add(copy){history.set(++nextId,copy);return {result:nextId};},
+    get(id){return {result:history.get(id)};},
+    delete(id){history.delete(id);}
+  },[...history.keys()])?.result;
+  const click = (action,id) => handlers.click({target:{closest:()=>({dataset:{action,id}})}});
+  return {api:context.ui,context,handlers,history,click};
 }
+
+test('backup: legacy restore saves the complete previous device state and undo only keeps three copies',async()=>{
+  const store=memory(), {api,context,history}=ui(store);
+  const practice=context.LearningBank;
+  const extra=practice.exportBackup();
+  extra.banks.grammar.answers['gr-topic-001']={attempts:1,lastCorrect:true};
+  practice.replaceBackup(extra);
+  store.setItem('vocab-master-mock-wave3',JSON.stringify({attempts:[{test:250,at:10,answers:{1:1},lc:1,rc:0}],progress:{}}));
+  const examKey=vm.runInContext('EXAM_KEY',context);
+  const exam=JSON.stringify(Core.recordExamAnswer({answers:{}},'p5-1',true,100));
+  store.setItem(examKey,exam);
+  for (let i=1;i<=4;i++) {
+    await api.restoreBackup({text:async()=>JSON.stringify({known:{['demo:word'+i]:true},wrong:{},custom:[],progress:{}})});
+  }
+  assert.equal(history.size,3);
+  practice.reset();store.removeItem(examKey);store.removeItem('vocab-master-mock-wave3');
+  for (const i of [3,2,1]) {
+    await context.undoRecords();
+    assert.equal(api.state.known['demo:word'+i],true);
+    assert.equal(store.getItem(examKey),exam);
+    assert.deepEqual(practice.exportBackup(),extra);
+    assert.equal(context.loadMockState().attempts[0].test,250);
+  }
+  assert.equal(history.size,0);
+});
+
+test('resets and clear actions require a committed snapshot and warn signed-in users',async()=>{
+  for(const action of ['reset','reset-exam','reset-extra-practice','clear-wrong','clear-confused']){
+    const store=memory(), {api,context,click,history}=ui(store);
+    store.setItem('vocab-master-cloud-signed-in','1');
+    let prompt;
+    context.confirm=message=>{prompt=message;return true;};
+    api.state.known.one=true;
+    await click(action);
+    assert.match(prompt,/로그인된 모든 기기에서도 지워져요/);
+    assert.equal(history.size,1,action);
+  }
+  const {api,context,click}=ui();
+  api.state.known.one=true;
+  context.snapshotRequest=async()=>{throw Error('quota');};
+  await click('reset');
+  assert.equal(api.state.known.one,true);
+  assert.match(api.toast,/중단/);
+});
+
+test('failed wrong deletions keep the original UI and storage, without success feedback',async()=>{
+  for(const action of ['delete-wrong','clear-wrong']){
+    const store=memory(), {api,click}=ui(store);
+    api.state.wrong.one={pkg:'demo',en:'one',ko:'하나',miss:1,streak:0};
+    Core.saveState(store,api.state);
+    const raw=store.getItem('vocab-master-v1');
+    store.setItem=()=>{throw Error('quota');};
+    await click(action,'one');
+    assert.equal(api.state.wrong.one.en,'one');
+    assert.equal(store.getItem('vocab-master-v1'),raw);
+    assert.match(api.toast,/저장하지 못했어요/);
+  }
+});
+
+test('persistent storage requested once across reloads, reminder respects backup age and account',async()=>{
+  const store=memory();
+  let calls=0;
+  for(const word of ['one','two']){
+    const {api,context}=ui(store);
+    context.navigator.storage={persist:async()=>{calls++;return false;}};
+    assert.ok(api.star(word));
+    assert.ok(api.star(word));
+  }
+  assert.equal(calls,1);
+  const {context}=ui(store);
+  const status=context.backupStatusHTML;
+  assert.match(status(),/백업 파일/);
+  context.Blob=Blob;
+  context.URL=URL;
+  let download;
+  context.document.createElement=()=>({click(){download=this.download;},remove(){}});
+  context.document.body={append(){}};
+  await context.exportBackup();
+  assert.match(download,/^vocab-master-.*\.json$/);
+  assert.match(status(),/마지막 백업: 0일 전/);
+  for(const days of [13,14]){
+    store.setItem('vocab-master-last-backup',String(Date.now()-days*86400000));
+    assert.equal(status().includes('백업 파일'),days===14);
+  }
+  store.setItem('vocab-master-cloud-signed-in','1');
+  assert.doesNotMatch(status(),/백업 파일/);
+});
 test('today continuation stays in selected level, including completed-level restart',()=>{
   const state=Core.defaultState(),{api}=ui(undefined,state);
   const leveled={...pkg,levels:[{name:'기초',days:1},{name:'심화',days:2}]};

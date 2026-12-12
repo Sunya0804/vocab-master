@@ -137,8 +137,10 @@ function screenHarness() {
     vm.runInContext(source, context, {filename:file});
   }
   context.memory = memory;
+  // This VM has no IndexedDB. Supply the committed snapshot boundary used by restore.
+  context.snapshotRequest = async operation => operation({add(copy){context.snapshot=copy;return {result:1};}},[])?.result;
   context.screens.setup();
-  return {ui:context.screens, element, saved, submit(){for(const fn of handlers.submit) fn({target:{id:'dictation-form'}, preventDefault(){}});},
+  return {ui:context.screens, element, saved, get snapshot(){return context.snapshot;}, submit(){for(const fn of handlers.submit) fn({target:{id:'dictation-form'}, preventDefault(){}});},
     click(action){const button = {dataset:{action}, disabled:false}; for(const fn of handlers.click) fn({target:{closest(selector){
       const specific = /data-action="([\w-]+)"/.exec(selector); return !specific || specific[1] === action ? button : null;
     }}});},
@@ -216,6 +218,7 @@ test('dictation records reload with the existing schema and legacy backups still
   legacy.known['custom-1:old0'] = true;
   legacy.progress['custom-1:0'] = {studied:true};
   await h.ui.restore(legacy);
+  assert.equal(JSON.parse(h.snapshot.bytes['vocab-master-v1']).wrong['de:Größe'].miss,1);
   assert.equal(h.ui.getState().custom[0].name, '이전 단어장');
   const html = h.ui.route('#/stats');
   assert.match(html, /학습한 Day 1 \/ 2 · 아는 단어 1개/);

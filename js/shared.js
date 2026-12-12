@@ -29,6 +29,22 @@
     toastTimer = setTimeout(() => { element.hidden = true; }, 3600);
   }
 
+  // Exam, mock and grammar saves also notify changed(), even before the
+  // optional cloud module has been loaded. Permission is best-effort only.
+  let requestedPersistence = false;
+  function requestPersistentStorage() {
+    if (requestedPersistence) return;
+    try {
+      if (!navigator.storage?.persist) return;
+      requestedPersistence = true;
+      const key = 'vocab-master-persistence-requested';
+      if (storage.getItem(key)) return;
+      Promise.resolve(navigator.storage.persist()).catch(() => {});
+      storage.setItem(key,'1');
+    } catch (_) { /* Permission or storage may be unavailable in private mode. */ }
+  }
+  globalThis.CloudSync ??= {changed:requestPersistentStorage};
+
   function persist({saveSelection = false, replaceState = false} = {}) {
     let previous;
     try {
@@ -69,6 +85,17 @@
       toast('기록을 저장하지 못했어요. 저장 공간과 브라우저 설정을 확인해 주세요.');
       return false;
     }
+  }
+
+  function removeStudyEntries(field, message, id) {
+    const previous = state;
+    const entries = id === undefined ? {} : {...state[field]};
+    if (id !== undefined) delete entries[id];
+    state = {...state,[field]:entries};
+    if (!persist()) { state = previous; return false; }
+    render();
+    toast(message);
+    return true;
   }
 
   function openLearningStore(io) {
