@@ -55,6 +55,10 @@ test('review route builds a card session of at most 50 due words with review lab
   state.review['demo:missing'] = {pkg:'demo', en:'missing', step:0, due:Core.addDays(today, -9)};
   const ctx = harness('#/review'); ctx.ui.setup([big], Core, state);
   ctx.ui.render();
+  assert.match(ctx.ui.main.innerHTML, /value="cards" checked/);
+  assert.match(ctx.ui.main.innerHTML, /예문 빈칸/);
+  assert.match(ctx.ui.main.innerHTML, /퀴즈/);
+  ctx.startReview('cards');
   const session = ctx.ui.session;
   assert.equal(session.type, 'cards');
   assert.equal(session.review, true);

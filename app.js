@@ -104,10 +104,12 @@
       else if (page === 'starred') html = renderStarred();
       else if (page === 'review') {
         if (!session || session.route !== location.hash) {
-          const items = due.filter(entry => entry.word).slice(0,50).map(entry => ({pkgId:entry.pkg,word:entry.word}));
-          if (items.length) { startSession('cards', items, {route:location.hash, returnHash:'#/home', label:'오늘의 복습', review:true}); return; }
-          html = empty('오늘 복습할 단어가 없어요', '학습한 단어는 1·3·7·14·30일 뒤에 다시 보여 드려요.');
-        } else html = renderSession();
+          const count = due.filter(entry => entry.word).length;
+          html = count ? reviewPicker(count) : empty('오늘 복습할 단어가 없어요', '학습한 단어는 1·3·7·14·30일 뒤에 다시 보여 드려요.');
+        } else {
+          if (session.type === 'cards') syncReviewCards(session);
+          html = renderSession();
+        }
       }
       else if (page === 'exam') html = learningBank ? window.LearningUI.render(learningBank)
         : parts[1] === 'mock' ? renderMock(Number(parts[2]), parts[3]) : parts[1] ? renderExamPage(Number(parts[1]), parts[2] || 'set')

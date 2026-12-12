@@ -14,7 +14,10 @@ function ui(store=memory(), initial=Core.defaultState(), hash='#/home') {
   const handlers = {}, history = new Map();
   let nextId = 0;
   const element = {addEventListener(k,f){handlers[k]=f;},setAttribute(){},querySelector(){return element;},querySelectorAll(){return [];},focus(){},classList:{toggle(){}},textContent:'',hidden:false};
-  const context = {window:{addEventListener(){}},document:{hidden:false,querySelector:()=>element,querySelectorAll:()=>[],addEventListener(k,f){handlers['doc-'+k]=f;},getElementById:()=>element,documentElement:{dataset:{}}},
+  const context = {window:{addEventListener(){}},document:{hidden:false,querySelector:()=>element,querySelectorAll:()=>[],addEventListener(k,f,capture){
+      const id=(capture?'capture-':'doc-')+k, previous=handlers[id];
+      handlers[id]=event=>{previous?.(event);f(event);};
+    },getElementById:()=>element,documentElement:{dataset:{}}},
     location:{hash,protocol:'http:'},history:{},navigator:{onLine:true},setTimeout(){return 0;},clearTimeout(){},console,confirm:()=>true,CSS:{escape:v=>v}};
   const files=['js/shared.js','js/study.js','js/listen.js','js/exam.js','js/mock.js','js/settings.js','js/search.js','js/stats.js','js/dictation.js','app.js'];
   const code=files.map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n');
@@ -307,8 +310,8 @@ test('review answers count once and missing words do not inflate the home due co
   const state=Core.defaultState(),today=Core.localDay();
   state.review['demo:word0']={pkg:'demo',en:'word0',step:2,due:today};
   state.review['demo:missing']={pkg:'demo',en:'missing',step:0,due:today};
-  const {api,handlers}=ui(undefined,state,'#/review');
-  api.render();assert.equal(api.session.items.length,1);
+  const {api,handlers,context}=ui(undefined,state,'#/review');
+  api.render();context.startReview('cards');assert.equal(api.session.items.length,1);
   handlers.click({target:{closest:()=>({dataset:{action:'card-answer',known:'false'}})}});
   assert.equal(api.state.review['demo:word0'].step,0);
   assert.equal(api.state.review['demo:word0'].due,Core.addDays(today,1));
@@ -477,4 +480,114 @@ test('corrupt export keeps raw app records separate from ordinary backups and pr
   assert.deepEqual(data,records);
   for(const [key,value] of Object.entries(records)) assert.equal(store.getItem(key),value);
   assert.equal(store.getItem('vocab-master-last-backup'),null);
+});
+
+function dailyReview(words, size=words.length) {
+  const store=memory(), state=Core.defaultState(), today=Core.localDay();
+  state.settings={autoSpeak:true};
+  for(const [en] of words.slice(0,size)) state.review['demo:'+en]={pkg:'demo',en,step:1,due:today};
+  Core.saveState(store,state);
+  const {api,context,handlers}=ui(store,state,'#/review');
+  api.setup(Core,state,store,[{...pkg,words}]);
+  const main=vm.runInContext('main',context), spoken=[];
+  context.speak=text=>spoken.push(text);
+  function click(action,data={}) {
+    const button={dataset:{action,...data}};
+    const event={target:{closest:selector=>selector.includes(action)||selector==='button[data-action]'?button:null},
+      stopPropagation(){this.stopped=true;}};
+    handlers['capture-click'](event);
+    if(!event.stopped) {handlers.click(event);handlers['doc-click'](event);}
+  }
+  main.querySelector=selector=>selector.includes('progress-track') ? null : selector.includes('reveal') ? {click:()=>click('reveal'),focus(){}} : main;
+  main.querySelectorAll=selector=>selector.includes('card-answer')
+    ? [{known:'false'},{answer:'confused'},{known:'true'}].map(data=>({click:()=>click('card-answer',data)})) : [];
+  const key=key=>handlers['doc-keydown']({key,target:{closest:()=>null},preventDefault(){this.defaultPrevented=true;}});
+  const start=value=>handlers['doc-submit']({target:{id:'review-start',elements:{method:{value}}},preventDefault(){}});
+  api.render();
+  return {store,api,context,main,key,start,click,spoken,today};
+}
+
+test('daily review cards support keyboard, undo and one ungraded repeat after the original deck',()=>{
+  const {api,main,key,start,spoken,store,today,click}=dailyReview(pkg.words,3);
+  assert.match(main.innerHTML,/value="cards" checked/);
+  start('cards');
+  key(' ');assert.equal(api.session.revealed,true);
+  key('1');assert.equal(api.session.items.length,4);
+  assert.match(main.innerHTML,/재출제 1개/);
+  key('z');assert.equal(api.session.items.length,3);
+  assert.equal(api.state.review['demo:word0'].due,today);
+  key('1');key('2');key('3');
+  assert.equal(api.session.index,3);
+  assert.equal(api.session.items[3].word[0],'word0');
+  assert.equal(api.state.activity[today].reviewed,3);
+  assert.equal(spoken.at(-1),'word0');
+  const snapshot=store.getItem('vocab-master-v1');
+  key(' ');key('3');
+  assert.equal(api.session.finished,true);
+  assert.match(main.innerHTML,/재출제 1개 완료/);
+  key('Z');assert.equal(api.session.revealed,true);
+  key('1');click('undo-card');key('2');
+  assert.equal(api.session.finished,true);
+  assert.equal(store.getItem('vocab-master-v1'),snapshot);
+  assert.equal(api.state.wrong['demo:word0'].miss,1);
+});
+
+test('daily review offers the remainder of a 50-word batch and starts it without repeating saved words',()=>{
+  const {api,main,key,start,click}=dailyReview(pkg.words);
+  start('cards');
+  for(let i=0;i<50;i++) key('3');
+  assert.match(main.innerHTML,/남은 복습 10개 이어서/);
+  const first=new Set(api.session.items.map(item=>item.word));
+  click('review-more');
+  assert.equal(api.session.items.length,10);
+  assert.ok(api.session.items.every(item=>!first.has(item.word)));
+  for(let i=0;i<10;i++) key('3');
+  assert.doesNotMatch(main.innerHTML,/남은 복습/);
+});
+
+test('review quiz remembers mode, uses card scheduling, and Enter advances to an ungraded retry',()=>{
+  const {api,main,context,key,start,today,store}=dailyReview(pkg.words,2);
+  start('quiz');
+  assert.match(context.reviewPicker(2),/value="quiz" checked/);
+  const s=api.session;
+  const pick=right=>{const q=s.questions[s.index];key(String(1+q.choices.findIndex(v=>(v===q.answer)===right)));};
+  const [miss,hit]=s.questions;
+  pick(false);
+  assert.equal(s.questions.length,3);
+  key('Enter');pick(true);
+  assert.equal(api.state.known['demo:'+hit.word[0]],true);
+  assert.equal(api.state.review['demo:'+hit.word[0]].due,Core.addDays(today,7));
+  assert.equal(api.state.review['demo:'+miss.word[0]].due,Core.addDays(today,1));
+  context.nextQuiz(s);
+  assert.equal(s.questions[2].word,miss.word);
+  const snapshot=store.getItem('vocab-master-v1');
+  pick(false);key('Enter');
+  assert.match(main.innerHTML,/첫 시도 2문제 중 1개 정답/);
+  assert.equal(s.questions.length,3);
+  assert.equal(store.getItem('vocab-master-v1'),snapshot);
+  assert.equal(api.state.activity[today].studied,2);
+});
+
+test('cloze keeps identical retry, skips missing examples and continues with cards when needed',()=>{
+  const words=[['apple','사과','명사','An apple a day.'],['book','책','명사','Read the book.'],['paper','종이']];
+  const {api,main,context,start,click,store,today}=dailyReview(words);
+  start('cloze');
+  const s=api.session;
+  assert.equal(s.questions.length,2);
+  context.gradeCloze(true);context.nextCloze();
+  const q=s.questions[1];
+  s.input=q.cloze.answer;
+  context.gradeCloze();context.nextCloze();
+  assert.equal(api.state.review['demo:'+q.word[0]].step,2);
+  assert.equal(s.questions[2],s.questions[0]);
+  const snapshot=store.getItem('vocab-master-v1');
+  s.input=s.questions[2].cloze.answer;
+  context.gradeCloze();context.nextCloze();
+  assert.equal(store.getItem('vocab-master-v1'),snapshot);
+  assert.equal(api.state.activity[today].reviewed,2);
+  assert.match(main.innerHTML,/남은 복습 1개 이어서/);
+  click('review-more');
+  assert.equal(api.session.type,'cards');
+  assert.equal(api.session.items[0].word[0],'paper');
+  assert.match(context.reviewPicker(1),/value="cloze" checked/);
 });
