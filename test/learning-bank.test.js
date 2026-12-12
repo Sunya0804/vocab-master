@@ -113,3 +113,25 @@ test('grading commits the attempt and checkpoint together and retries cannot dou
   app.record('grammar',g,2,draft);
   assert.equal(app.exportBackup().banks.grammar.answers[g.id].attempts,1);
 });
+
+test('difficulty-specific counts use the provided IDs without changing all-level history',()=>{
+  const {app}=rig(), a=row('grammar',cef.tenses,1), b=row('grammar',cef.tenses,2);
+  app.record('grammar',a,0);
+  app.record('grammar',b,1);
+  assert.deepEqual(app.summary('grammar',cef.tenses),{solved:2,wrong:1});
+  assert.deepEqual(app.summary('grammar',cef.tenses,new Set([a.id])),{solved:1,wrong:0});
+  assert.deepEqual(app.summary('grammar',cef.tenses,new Set([b.id])),{solved:1,wrong:1});
+  assert.deepEqual(app.summary('grammar',cef.tenses,new Set()),{solved:0,wrong:0});
+});
+
+test('wrong batches rotate after the last completed position, including a corrected anchor',()=>{
+  const {app}=rig(), rows=Array.from({length:13},(_,i)=>row('grammar',cef.tenses,i+1));
+  const wrong=new Set(rows.slice(0,12).map(x=>x.id));
+  const initial=app.wrongBatch(rows,wrong,null,10);
+  assert.deepEqual(initial,rows.slice(0,10));
+  assert.deepEqual(app.wrongBatch(rows,wrong,initial.at(-1).id,10),[...rows.slice(10,12),...rows.slice(0,8)]);
+  wrong.delete(initial.at(-1).id);
+  assert.deepEqual(app.wrongBatch(rows,wrong,initial.at(-1).id,10),[...rows.slice(10,12),...rows.slice(0,8)]);
+  wrong.delete(rows[11].id);
+  assert.deepEqual(app.wrongBatch(rows,wrong,initial.at(-1).id,10),[...rows.slice(0,9),rows[10]]);
+});

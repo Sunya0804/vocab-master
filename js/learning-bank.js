@@ -81,10 +81,18 @@
   function wrongIds(bank,topic){
     return Object.entries(access(bank).banks[bank].answers).filter(([id,a])=>idTopic(bank,id)===topic&&!a.lastCorrect).map(([id])=>id);
   }
-  function summary(bank,topic){
+  function summary(bank,topic,ids){
     return Object.entries(access(bank).banks[bank].answers).reduce((out,[id,a])=>{
-      if(idTopic(bank,id)===topic){out.solved++;if(!a.lastCorrect)out.wrong++;}return out;
+      if(idTopic(bank,id)===topic&&(!ids||ids.has(id))){out.solved++;if(!a.lastCorrect)out.wrong++;}return out;
     },{solved:0,wrong:0});
+  }
+  // Use the last completed batch as a cursor, even if its last answer is now correct.
+  // Keep content order and wrap once so an 11th still-wrong item cannot starve.
+  function wrongBatch(rows,history,anchor,limit){
+    const at=anchor ? rows.findIndex(row=>row.id===anchor)+1 : 0;
+    const eligible=rows.filter(row=>history.has(row.id));
+    if(eligible.length<=limit||at===0||at===rows.length)return eligible.slice(0,limit);
+    return rows.slice(at).concat(rows.slice(0,at)).filter(row=>history.has(row.id)).slice(0,limit);
   }
   function saveSession(bank,session){
     if(!bankOK(bank)||!validSession(bank,session))fail('Invalid practice session');
@@ -151,7 +159,7 @@
     }
     return topics.get(meta.file);
   }
-  return Object.freeze({KEY,loadManifest,loadTopic,summary,answeredIds,wrongIds,record,saveSession,
+  return Object.freeze({KEY,loadManifest,loadTopic,summary,answeredIds,wrongIds,wrongBatch,record,saveSession,
     loadSession:bank=>access(bank).banks[bank].session,
     clearSession:bank=>saveSession(bank,null),
     validBackup, exportBackup:read, replaceBackup:write,

@@ -7,9 +7,39 @@
   };
   const LEVELS = {all:'전체', basic:'기초', intermediate:'중급', advanced:'고급'};
   const SET_SIZE = 10;
+  const THEME_KEY = 'vocab-master-learning-theme';
+  const THEMES = {indigo:'인디고 (기본)', sage:'세이지', amber:'앰버 (어두운 화면)'};
+  let themeOverride = null;
+  function theme() {
+    try {
+      const name = themeOverride ?? window.localStorage.getItem(THEME_KEY);
+      return Object.hasOwn(THEMES,name) ? name : 'indigo';
+    } catch (_) { return themeOverride ?? 'indigo'; }
+  }
+  function themeSetting() {
+    const selected=theme();
+    return '<section class="settings-section"><h2>문법·회화 화면</h2>'
+      + '<p id="learning-theme-help">이 브라우저에서 문법·회화 탭에만 적용돼요. 문제와 학습 기록은 바뀌지 않아요.</p>'
+      + '<div class="field learning-theme-control"><label class="field-label" for="learning-theme-select">화면 테마</label>'
+      + '<select id="learning-theme-select" aria-describedby="learning-theme-help">'
+      + Object.entries(THEMES).map(([id,label])=>'<option value="'+id+'"'+(id===selected?' selected':'')+'>'+label+'</option>').join('')
+      + '</select></div><div class="learning-theme-preview" data-learning-theme="'+selected+'"><span></span><b aria-hidden="true">Aa</b><i aria-hidden="true"></i></div>'
+      + '<p class="learning-theme-status" role="status" id="learning-theme-status"></p></section>';
+  }
+  function setTheme(event) {
+    if (event.target.id!=='learning-theme-select'||!Object.hasOwn(THEMES,event.target.value)) return;
+    const value=event.target.value;
+    let saved=true;
+    themeOverride=value;
+    try { window.localStorage.setItem(THEME_KEY,value); themeOverride=null; } catch (_) { saved=false; }
+    const preview=document.querySelector('.learning-theme-preview');
+    if(preview) preview.dataset.learningTheme=value;
+    const status=document.getElementById('learning-theme-status');
+    if(status) status.textContent=saved ? '테마를 저장했어요.' : '이 탭에 적용했어요. 브라우저가 저장을 허용하지 않아 다시 열면 유지되지 않아요.';
+  }
   const KINDS = {completion:'문장 완성', correction:'오류 고치기', equivalence:'같은 뜻 찾기', meaning:'문맥 속 의미', reply:'알맞은 응답', next:'대화 이어가기', intent:'말하는 의도', register:'알맞은 말투'};
   const NAV = [['toeic', '토익', '#/exam'], ['grammar', '문법', '#/exam/grammar'], ['conversation', '회화', '#/exam/conversation']];
-  const makeView = () => ({level:'all', expanded:null, run:null, entries:null, pending:null, error:null, notice:'', volatile:null, storageWarning:false, reveal:false});
+  const makeView = () => ({level:'all', expanded:null, topicInfo:new Map(), run:null, entries:null, pending:null, error:null, notice:'', volatile:null, storageWarning:false, reveal:false});
   const views = {grammar:makeView(), conversation:makeView()};
   const manifest = {status:'idle', data:null};
   const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[char]);
@@ -66,25 +96,47 @@
     try { return window.LearningBank.loadSession(bank); }
     catch (_) { return null; }
   }
-  function stats(bank, topic) {
-    try { return window.LearningBank.summary(bank, topic); }
+  function stats(bank, topic, ids) {
+    try { return window.LearningBank.summary(bank, topic, ids); }
     catch (_) { return null; }
   }
 
+  function loadCounts(bank, v, id, retry=false) {
+    if (!id || v.level==='all' || (!retry && v.topicInfo.has(id))) return;
+    const info={status:'loading'};
+    v.topicInfo.set(id,info);
+    Promise.resolve().then(()=>window.LearningBank.loadTopic(bank,id)).then(rows=>{
+      info.ids={basic:new Set(),intermediate:new Set(),advanced:new Set()};
+      for(const {id,level} of rows) info.ids[level].add(id);
+      info.status='ready';
+    }).catch(()=>{info.status='error';}).then(()=>{
+      if(v.expanded===id && v.level!=='all' && !v.pending && !v.run && !v.error) redraw(bank);
+    });
+  }
+
   function summary(card, bank, v) {
-    const i = stats(bank, card.id);
     const total = amount(card, v.level);
     const active = v.expanded === card.id;
     const name = topicTag(card.id);
+    const info = active && v.level!=='all' ? v.topicInfo.get(card.id) : null;
+    const i = !active || v.level==='all' ? stats(bank,card.id)
+      : info?.status==='ready' ? stats(bank,card.id,info.ids[v.level]) : null;
+    const counts = i ? '푼 문제 ' + count(i.solved) + ' · 오답 ' + count(i.wrong) : '';
+    const noCounts = info?.status==='loading' || !info && v.level!=='all' ? '선택한 난도의 기록을 확인 중이에요.'
+      : info?.status==='error' ? '선택한 난도의 기록을 확인하지 못했어요. 연결을 확인해 주세요.' : '학습 기록을 읽지 못했어요.';
     return '<section class="learning-topic">'
       + '<h2>' + button('expand', card.title, {id:name,topic:card.id,className:'learning-topic-title',attrs:' aria-expanded="' + active + '" aria-controls="' + escape(name + '-details') + '"'}) + '</h2>'
-      + '<p class="learning-topic-count">선택 난도 <strong>' + total + '문항</strong><span aria-hidden="true">·</span> 푼 문제 ' + (i ? count(i.solved) : '—') + '<span aria-hidden="true">·</span> 오답 ' + (i ? count(i.wrong) : '—') + '</p>'
-      + '<div id="' + escape(name + '-details') + '"' + (active ? '' : ' hidden') + '>'
-      + '<p class="learning-topic-note">푼 문제와 오답 수는 이 주제의 전체 난도 기준이에요.</p>'
+      + (active ? '' : '<p class="learning-topic-count"><strong>' + total + '문항</strong>' + (counts ? ' · 전체 난도 ' + counts : '') + '</p>')
+      + '<div class="learning-topic-details" id="' + escape(name + '-details') + '"' + (active ? '' : ' hidden') + '>'
+      + (!active ? '' : '<p class="learning-topic-count" aria-live="polite"><strong>' + total + '문항</strong> · ' + LEVELS[v.level]
+      + (counts ? ' · ' + counts : '') + '</p>'
       + '<div class="learning-actions">'
       + button('start', '문제 풀기', {id:name+'-start',topic:card.id,className:'primary',disabled:!total})
       + button('wrong', '오답 다시 풀기', {id:name+'-wrong',topic:card.id,disabled:!total || !i || !i.wrong})
-      + '</div></div></section>';
+      + '</div>'
+      + (!i || !i.wrong ? '<p class="learning-topic-note" role="status">' + (i ? '이 난도에 다시 풀 오답이 없어요.' : noCounts) + '</p>' : '')
+      + (info?.status==='error' ? button('counts-retry','기록 다시 확인',{topic:card.id,id:name+'-counts-retry',className:'learning-back'}) : ''))
+      + '</div></section>';
   }
 
   function catalog(bank, v) {
@@ -102,11 +154,11 @@
     }
     if (v.notice) body += '<p class="learning-message" role="status">' + escape(v.notice) + '</p>';
     if (!topicsFor(bank).length) return body + '<p class="learning-message" role="status">이 종류의 연습 문제가 아직 없어요.</p>';
-    body += '<p class="learning-set-note">한 번에 최대 ' + SET_SIZE + '문항을 풀어요. 안 푼 문제가 남아 있으면 먼저 보여 줍니다.</p>'
+    body += '<p class="learning-set-note"><strong>주제 ' + topicsFor(bank).length + '개</strong> · 한 번에 최대 ' + SET_SIZE + '문항을 풀어요. 안 푼 문제가 남아 있으면 먼저 보여 줍니다.</p>'
       + '<div class="learning-levels" role="group" aria-label="연습 난도">'
       + Object.entries(LEVELS).map(([code, name]) => button('level', name, {id:'learning-level-'+code,attrs:' data-learning-level="'+code+'" aria-pressed="'+(v.level===code)+'"'})).join('')
       + '</div><div class="learning-topics">' + topicsFor(bank).map(card => summary(card, bank, v)).join('') + '</div>';
-    return body;
+    return body + '<a class="learning-theme-link" href="#/settings">설정에서 화면 테마 바꾸기</a>';
   }
 
   const storageStatus = v => '<div id="learning-storage-status">' + (v.storageWarning
@@ -120,15 +172,26 @@
 
   function feedback(e, s) {
     const correct = s.selected === e.key;
-    // Some items use the same sentence as the overview and the keyed rationale.
-    // Keep every A–D explanation, but don't read the same sentence twice.
     const compact = value => value.trim().replace(/\s+/g, ' ');
-    const repeat = compact(e.explanation) === compact(e.contrast[e.key]);
+    const repeat = compact(e.explanation) === compact(e.contrast[s.selected]);
     return '<section class="learning-feedback' + (correct ? '' : ' learning-incorrect') + '" aria-labelledby="learning-feedback">'
-      + '<h2 id="learning-feedback" tabindex="-1">' + (correct ? '맞았어요' : '틀렸어요') + ' · 정답 ' + letter(e.key) + '</h2>'
+      + '<h2 id="learning-feedback" tabindex="-1">' + (correct ? '✓ 맞았어요 · 정답 ' + letter(e.key) : '× 내 답 ' + letter(s.selected) + ' · ✓ 정답 ' + letter(e.key)) + '</h2>'
+      + '<p class="learning-feedback-contrast">' + escape(e.contrast[s.selected]) + '</p>'
       + (repeat ? '' : '<p class="learning-feedback-summary">' + escape(e.explanation) + '</p>')
+      + '<details class="learning-feedback-more"><summary>보기별 해설 · 한글 뜻</summary>'
       + '<h3>보기별 해설</h3><ol type="A">' + e.contrast.map(t => '<li>' + escape(t) + '</li>').join('') + '</ol>'
-      + '<h3>한글 뜻</h3>' + translation(e) + '</section>';
+      + '<h3>한글 뜻</h3>' + translation(e) + '</details></section>';
+  }
+
+  function renderContext(e, bank) {
+    const plain = '<p lang="en" class="learning-context">' + escape(e.context) + '</p>';
+    if (bank!=='conversation') return plain;
+    const lines=e.context.split(/\r?\n/).filter(line=>line.trim());
+    const parts=lines.map(line=>/^\s*([A-Z]):\s+(.+)$/.exec(line));
+    if (!parts.length || parts.some(part=>!part || /(?:^|\s)[A-Z]:\s/.test(part[2]))) return plain;
+    return '<ol class="learning-dialogue" aria-label="대화" lang="en">' + parts.map(([,speaker,text])=>
+      '<li><span class="learning-speaker" aria-label="Speaker '+speaker+'">'+speaker+'</span><p>'+escape(text)+'</p></li>'
+    ).join('') + '</ol>';
   }
 
   function renderRun(bank, v) {
@@ -162,10 +225,10 @@
     if (!e) return '<p role="alert">저장한 문항을 찾지 못했어요.</p>' + back;
     const choices = e.choices.map((en, index) => {
       const keyed = s.checked && index === e.key, chosen = index === s.selected;
-      const label = '<span class="sr-only">' + letter(index) + '. </span><span class="learning-letter" aria-hidden="true">' + letter(index) + '</span><span lang="en">' + escape(en) + '</span>';
+      const label = '<span class="sr-only">' + letter(index) + '. </span><span class="learning-letter" aria-hidden="true">' + letter(index) + '</span><span class="learning-choice-text" lang="en">' + escape(en) + '</span>';
       return s.checked
         ? '<li class="learning-option' + (keyed ? ' learning-answer-right' : chosen ? ' learning-answer-wrong' : '') + '">'
-            + label + (keyed || chosen ? '<span class="learning-answer-note">' + (keyed ? (chosen ? '선택 · 정답' : '정답') : '내가 고른 오답') + '</span>' : '') + '</li>'
+            + label + (keyed || chosen ? '<span class="learning-answer-note"><span aria-hidden="true">' + (keyed ? '✓' : '×') + '</span><span class="sr-only">' + (keyed ? (chosen ? '선택 · 정답' : '정답') : '내가 고른 오답') + '</span></span>' : '') + '</li>'
         : '<label class="learning-option"><input type="radio" name="learning-answer" id="learning-answer-' + index + '" data-learning-answer value="' + index + '"' + (chosen ? ' checked' : '') + '>'
             + label + '</label>';
     }).join('');
@@ -173,7 +236,7 @@
       + '<header class="learning-heading"><h1 id="learning-question" tabindex="-1" aria-describedby="learning-step">' + name + '</h1><p id="learning-step">' + mode + ' · ' + escape(LEVELS[s.level]) + ' · ' + (s.index+1) + ' / ' + total + '번째 문제</p></header>'
       + '<progress class="learning-progress" value="' + (s.index + (s.checked ? 1 : 0)) + '" max="' + total + '" aria-label="채점한 문제 수"></progress>'
       + '<div class="learning-prompt"><p class="learning-kind">' + escape(KINDS[e.kind] || '') + '</p>'
-      + '<p lang="en" class="learning-context">' + escape(e.context) + '</p><p id="learning-prompt" lang="en">' + escape(e.prompt) + '</p></div>'
+      + renderContext(e,bank) + '<p id="learning-prompt" lang="en">' + escape(e.prompt) + '</p></div>'
       + (s.checked
         ? '<ol class="learning-options" aria-label="채점한 보기">' + choices + '</ol>' + feedback(e,s)
           + button('next', s.index+1===total ? '결과 보기' : '다음 문제', {id:'learning-next',className:'primary full'})
@@ -199,7 +262,7 @@
         + (v.error.discard ? button('clear', '이어 풀기 위치만 지우기', {id:'learning-clear'}) : '')
         + button('catalog', '주제 목록으로', {id:'learning-error-back'}) + '</div></div>';
     } else view = v.run ? renderRun(bank,v) : catalog(bank,v);
-    return nav(bank) + '<section class="learning-panel" aria-label="' + BANKS[bank].title + '"' + (v.pending || manifest.status==='loading' ? ' aria-busy="true"' : '') + '>' + view + '</section>';
+    return '<div class="learning-workspace" data-learning-theme="' + theme() + '" data-learning-bank="' + bank + '">' + nav(bank) + '<section class="learning-panel" aria-label="' + BANKS[bank].title + '"' + (v.pending || manifest.status==='loading' ? ' aria-busy="true"' : '') + '>' + view + '</section></div>';
   }
 
   function persist(bank, draft) {
@@ -264,7 +327,13 @@
           const after = same ? pool.findIndex(row=>row.id===previous.ids.at(-1)) + 1 : 0;
           const startAt = after > 0 && after < pool.length ? after : 0;
           batch = pool.slice(startAt,startAt+SET_SIZE);
-        } else batch = pool.slice(0,SET_SIZE);
+        } else {
+          const previous = saved(bank);
+          const same = previous?.topic===req.topic && previous?.level===req.level
+            && previous?.mode==='wrong' && previous.index===previous.ids.length;
+          batch = window.LearningBank.wrongBatch(
+            rows.filter(row=>req.level==='all'||row.level===req.level),history,same?previous.ids.at(-1):null,SET_SIZE);
+        }
         draft = {topic:req.topic,level:req.level,mode:req.mode,ids:batch.map(row=>row.id),index:0,selected:null,checked:false,correct:0};
         persist(bank,draft);
       }
@@ -309,8 +378,9 @@
     if (!bank || !node || node.disabled) return;
     const v = views[bank], s = v.run, id = node.dataset.learningTopic, mode = node.dataset.learningAction;
     if (mode==='manifest-retry') { manifest.status = 'idle'; redraw(bank,'learning-heading'); }
-    if (mode==='level' && Object.hasOwn(LEVELS,node.dataset.learningLevel)) { v.level=node.dataset.learningLevel; v.notice=''; redraw(bank,node.id); }
-    if (mode==='expand') { v.expanded=v.expanded===id ? null : id; v.notice=''; redraw(bank,node.id); }
+    if (mode==='level' && Object.hasOwn(LEVELS,node.dataset.learningLevel)) { v.level=node.dataset.learningLevel; v.notice=''; loadCounts(bank,v,v.expanded); redraw(bank,node.id); }
+    if (mode==='expand') { v.expanded=v.expanded===id ? null : id; v.notice=''; loadCounts(bank,v,v.expanded); redraw(bank,node.id); }
+    if (mode==='counts-retry') { loadCounts(bank,v,id,true); redraw(bank,topicTag(id)); }
     if (mode==='catalog') { const focus=v.expanded ? topicTag(v.expanded) : 'learning-heading'; leave(bank); redraw(bank,focus); }
     if (mode==='resume') {
       const checkpoint = saved(bank);
@@ -368,7 +438,17 @@
     refresh = rerender;
     host.addEventListener('click',click);
     host.addEventListener('change',selection);
+    host.addEventListener('change',setTheme);
     window.addEventListener('storage',event => {
+      if (event.key===THEME_KEY || event.key===null) {
+        const scope=host.querySelector('.learning-workspace');
+        const picker=host.querySelector('#learning-theme-select');
+        const preview=host.querySelector('.learning-theme-preview');
+        if (scope) scope.dataset.learningTheme=theme();
+        if (picker) picker.value=theme();
+        if (preview) preview.dataset.learningTheme=theme();
+        if (event.key!==null) return;
+      }
       if (!window.LearningBank || (event.key !== null && event.key !== window.LearningBank.KEY)) return;
       try { if (event.storageArea !== window.localStorage) return; } catch (_) { return; }
       const bank = currentBank();
@@ -390,5 +470,5 @@
       redraw(bank,'learning-heading');
     });
   }
-  window.LearningUI = Object.freeze({nav,render,mount,leave,bankFromHash});
+  window.LearningUI = Object.freeze({nav,render,mount,leave,bankFromHash,themeSetting});
 })();
