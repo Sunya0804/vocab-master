@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v80-unseen';
+const CACHE_VERSION = 'vocab-master-shell-v81-mobile2';
 const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
 const DICTIONARY_ROUTE_CACHE = 'vocab-master-dictionary-routes-v1';
 const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';
@@ -11,7 +11,7 @@ const PRACTICE_CACHE = 'vocab-master-practice-v66';
 const LEARNING_CACHE = 'vocab-master-extra-practice-content-v1';
 const QUESTION_FILES = [1, 2, 3, 4, 5, 6, 7].map(part => `questions/toeic-part${part}.json`);
 const SCOPE = self.registration.scope;
-const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './ui-learning.css', './ui-theme.css', './ui-desktop-study.css', './ui-desktop-mock.css', './ui-desktop-stats.css', './ui-mobile-study.css', './ui-mobile-mock.css', './ui-mobile-stats.css', './js/theme.js', './js/sounds.js', './app.js', './js/search.js', './js/dictionary.js', './js/dictionary-prefix.js', './js/dictionary-overlay.js', './js/dictionary-translation.js', './data/english-dictionary/index.json', './data/english-dictionary/ko-index.json', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/cloze-feedback.js', './js/cloze-routing.js', './data/cloze-lookup.json', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/learning-bank.js', './js/learning-ui.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './ui-learning.css', './ui-theme.css', './ui-desktop-study.css', './ui-desktop-mock.css', './ui-desktop-stats.css', './ui-mobile-study.css', './ui-mobile-mock.css', './ui-mobile-stats.css', './ui-mobile-listen.css', './ui-mobile-pages.css', './ui-mobile-exam.css', './js/theme.js', './js/sounds.js', './app.js', './js/search.js', './js/dictionary.js', './js/dictionary-prefix.js', './js/dictionary-overlay.js', './js/dictionary-translation.js', './data/english-dictionary/index.json', './data/english-dictionary/ko-index.json', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/cloze-feedback.js', './js/cloze-routing.js', './data/cloze-lookup.json', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/learning-bank.js', './js/learning-ui.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 const reloadRequest = url => new Request(new URL(url, SCOPE).href, {cache:'reload'});
 

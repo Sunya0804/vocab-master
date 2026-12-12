@@ -84,7 +84,7 @@ test('part cards and sessions share the filtered pool while wrong mode keeps onl
   const entries = bank.slice(0, 3).concat({...bank[3],type:'tense'}, bank[40]);
   const run = practice(5, entries, {'p5-100':answer(5), 'p5-101':{...answer(1), correct:false}});
   run("examTypeFilter[5] = 'vocab'; examDifficulty = 1");
-  assert.match(run('renderExamHome()'), /안 푼 문제 1개 · 안 푼 문제부터 나와요/);
+  assert.match(run('renderExamHome()'), /안 푼 문제 1개 · 선택한 유형만/);
   run("makeExamSession(5, 'set')");
   assert.equal(run('examSession.questions[0].id'), 'p5-102');
   run("makeExamSession(5, 'wrong')");

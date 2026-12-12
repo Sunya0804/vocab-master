@@ -212,7 +212,7 @@
     const times = Core.examAnswerTimes(pool, examState.answers);
     const unseen = pool.length - times.size;
     const unit = EXAM_PARTS[part].sets ? '세트' : '문제';
-    if (unseen) return `안 푼 ${unit} ${formatExamCount(unseen)}개 · 안 푼 ${unit}부터 나와요`;
+    if (unseen) return `안 푼 ${unit} ${formatExamCount(unseen)}개`;
     const done = unit === '세트' ? '모든 세트에 답한 기록이 있어요' : '모두 풀었어요';
     return [...times.values()].some(at => at !== null)
       ? `${done} · 오래전에 푼 ${unit}부터 다시 나와요`
