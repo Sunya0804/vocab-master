@@ -1,14 +1,23 @@
 /* Routing, event delegation and init. UI only: learning, quiz construction, import parsing and persistence belong to Core. */
   'use strict';
   const learningRouteBank = hash => window.LearningUI?.bankFromHash(hash) || null;
-  const desktopMenu = window.matchMedia?.('(min-width:1024px)');
+  const sideMenu = window.matchMedia?.('(min-width:600px)');
+  const iconRail = window.matchMedia?.('(min-width:600px) and (max-width:1023px), (min-width:1024px) and (max-width:1279px) and (max-height:1099px)');
   function updateMenuLayout() {
     document.querySelectorAll('[data-desktop-nav]').forEach(item => {
-      item.toggleAttribute('hidden', !desktopMenu?.matches);
+      item.toggleAttribute('hidden', !sideMenu?.matches);
     });
+    // Keep one search link in the same keyboard order as the visible menu.
+    const search = document.querySelector('.header-search');
+    if (search?.parentElement) {
+      const rail = iconRail?.matches;
+      const parent = document.querySelector(rail ? '.bottom-nav' : '.brand-bar');
+      if (search.parentElement !== parent) parent.insertBefore(search, rail ? parent.querySelector('[data-tab=settings]') : null);
+    }
     if (ready) updateNavigation();
   }
-  desktopMenu?.addEventListener?.('change', updateMenuLayout);
+  sideMenu?.addEventListener?.('change', updateMenuLayout);
+  iconRail?.addEventListener?.('change', updateMenuLayout);
   updateMenuLayout();
 
   function updateBadge(tab, count) {
@@ -21,14 +30,14 @@
     const page = location.hash.slice(2).split('/')[0];
     const section = page === 'practice' ? session?.returnHash?.slice(2).split('/')[0] : page;
     const mainTab = ['exam','wrong','settings'].includes(section);
-    const desktopTab = desktopMenu?.matches && ['search','review','stats','starred','confused'].includes(section);
-    const tab = mainTab || desktopTab ? section : 'home';
+    const sideTab = sideMenu?.matches && ['search','review','stats','starred','confused'].includes(section);
+    const tab = mainTab || sideTab ? section : 'home';
     document.querySelectorAll('[data-tab]').forEach(link => {
       if (link.dataset.tab === tab) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     });
     updateBadge('wrong', Object.keys(state.wrong).length);
-    if (desktopMenu?.matches) {
+    if (sideMenu?.matches) {
       updateBadge('review', dueEntries().length);
       updateBadge('starred', Object.keys(state.stars).length);
       updateBadge('confused', Object.keys(state.confused).length);
@@ -335,7 +344,7 @@
       const starred = Core.toggleStar(state, pkgId, button.dataset.word);
       if (!persist()) return;
       if (location.hash === '#/starred') render(); else {
-        if (desktopMenu?.matches) updateBadge('starred', Object.keys(state.stars).length);
+        if (sideMenu?.matches) updateBadge('starred', Object.keys(state.stars).length);
         button.setAttribute('aria-pressed', starred);
         button.setAttribute('aria-label', `${button.dataset.word} ${starred ? '내 단어장에서 빼기' : '내 단어장에 담기'}`);
       }
