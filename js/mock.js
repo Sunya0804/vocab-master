@@ -340,6 +340,7 @@
     if (bank.status !== 'ready') { void loadMockTest(n); return '<div class="empty-state" aria-busy="true"><h1>모의고사를 준비하고 있어요</h1><p>문제를 불러오는 중</p></div>'; }
     if (view === 'result') return renderMockResult(n);
     if (!mockRun || mockRun.route !== location.hash) mockRun = {route:location.hash, test:n, playing:false, status:'', fallback:!supportsSpeech, sheet:false};
+    if (view === 'retry') return renderMockRetry(n);
     const p = progressOf(n);
     if (!p) return renderMockIntro(n);
     const status = mockSubmissions.get(p);
@@ -440,6 +441,8 @@
 
   // Change only the visible pane. Keep the passage, choices and their scroll positions mounted.
   globalThis.document?.addEventListener?.('click', event => {
+    const nextRetry = event.target.closest('[data-mock-next]');
+    if (nextRetry) return advanceMockRetry(Number(nextRetry.dataset.mockNext));
     const control = event.target.closest('[data-mock-pane]');
     if (!control) return;
     const unit = control.closest('.mock-unit');
@@ -453,8 +456,8 @@
     window.scrollTo(0, Number(next.dataset.scroll || 0));
   });
 
-  function mockReadingSwitch(unit) {
-    const range = `${unit.first}–${unit.last}`;
+  function mockReadingSwitch(unit, current) {
+    const range = current?.no ?? `${unit.first}–${unit.last}`;
     const {passages, passageType} = unit.entry;
     const type = passages?.[0].type ?? passageType;
     const names = {email:'이메일', memo:'메모', notice:'공지', article:'기사', letter:'편지', advertisement:'광고',
@@ -468,17 +471,18 @@
   }
 
   function renderMockUnit(n, unit, p) {
-    const items = mockBanks[n].items.slice(unit.first, unit.last + 1), entry = unit.entry, fallback = mockRun.fallback;
+    const items = p.current ? [p.current] : mockBanks[n].items.slice(unit.first, unit.last + 1);
+    const entry = unit.entry, fallback = mockRun.fallback;
     const title = item => `<h2 class="mock-question-title"><span class="exam-set-number">${item.no}.</span> ${item.part === 6 ? '빈칸' : `<span lang="en">${escape(item.q.q)}</span>`}</h2>`;
     if (unit.part === 1) return `<h1 class="mock-number">${unit.first}.</h1><img class="exam-photo" src="${escape(entry.image)}" alt="${escape(entry.alt)}" width="1024" height="768">${fallback ? renderExamScript(entry, false) : ''}${mockChoices(items[0], p, false)}`;
     if (unit.part === 2) return `<h1 class="mock-number">${unit.first}.</h1><p class="exam-instruction">질문과 세 응답을 듣고 알맞은 답을 고르세요</p>${fallback ? renderExamScript(entry, false) : ''}${mockChoices(items[0], p, false)}`;
     if (unit.part === 5) return `<h1 class="mock-number">${unit.first}.</h1><p class="exam-stem" lang="en">${entry.q.split('-------').map(escape).join('<span class="exam-blank"><span aria-hidden="true">-------</span><span class="sr-only">빈칸</span></span>')}</p>${mockChoices(items[0], p, true)}`;
     const questions = `<ol class="exam-set-questions">${items.map(item => `<li class="exam-set-question">${title(item)}${mockChoices(item, p, true)}</li>`).join('')}</ol>`;
-    if (unit.part <= 4) return `<p class="exam-set-direction" lang="en">Questions ${unit.first}–${unit.last} refer to the following ${EXAM_TALKS[entry.talkType]}${entry.graphic ? ' and graphic' : ''}.</p>
+    if (unit.part <= 4) return `<p class="exam-set-direction" lang="en">${p.current ? `Question ${p.current.no} refers` : `Questions ${unit.first}–${unit.last} refer`} to the following ${EXAM_TALKS[entry.talkType]}${entry.graphic ? ' and graphic' : ''}.</p>
       ${fallback ? renderSetScript(entry, false) : ''}${entry.graphic ? renderExamGraphic(entry.graphic, false) : ''}${questions}`;
-    const {passage, direction} = readingPassage(entry, unit.part, false, -1, unit.first);
-    const nav = `<div hidden class="mock-reading-nav">${back('#/exam', '문제 홈')}${renderMockNav(mockBanks[n].rc, p)}<button data-action="mock-sheet">답안지</button></div>`;
-    return `${mockReadingSwitch(unit)}<p class="exam-set-direction" lang="en">${escape(direction)}</p><div class="exam-reading"><section id="mock-passage" class="reading-passage" aria-label="지문" tabindex="0">${passage}</section><section id="mock-questions" class="reading-questions" aria-label="문항">${questions}${nav}</section></div>`;
+    const {passage, direction} = readingPassage(entry, unit.part, false, p.current?.qi ?? -1, unit.first);
+    const nav = p.current ? '' : `<div hidden class="mock-reading-nav">${back('#/exam', '문제 홈')}${renderMockNav(mockBanks[n].rc, p)}<button data-action="mock-sheet">답안지</button></div>`;
+    return `${mockReadingSwitch(unit, p.current)}<p class="exam-set-direction" lang="en">${escape(direction)}</p><div class="exam-reading"><section id="mock-passage" class="reading-passage" aria-label="지문" tabindex="0">${passage}</section><section id="mock-questions" class="reading-questions" aria-label="문항">${questions}${nav}</section></div>`;
   }
 
   function renderMockSheet(n, p) {
@@ -506,9 +510,11 @@
   }
 
   function answerMock(no, index) {
-    const p = mockRun && progressOf(mockRun.test), item = p && mockBanks[mockRun.test].items[no];
+    const retry = mockRun?.retry;
+    if (retry && (retry.current?.no !== no || mockRun.route !== location.hash)) return;
+    const p = retry ?? (mockRun && progressOf(mockRun.test)), item = p && mockBanks[mockRun.test].items[no];
     if (p && mockSubmissions.has(p)) return;
-    if (p && mockExpired(p)) return submitMock(mockRun.test, true);
+    if (!retry && p && mockExpired(p)) return submitMock(mockRun.test, true);
     if (!item || !Number.isInteger(index) || index < 0 || index >= choiceCount(item.part) || mockLocked(no, p)) return;
     if (item.part === 1 && !readyMockPhotos.has(item.unit.entry.image)) {
       const path = item.unit.entry.image;
@@ -521,6 +527,7 @@
       }
     }
     p.answers[no] = item.q.choiceOrder?.[index] ?? index;
+    if (retry) return refreshMock();
     saveMockState(mockRun.test);
     noteActivity('exam');
     refreshMock();
@@ -627,9 +634,9 @@
   const activeMockAudio = token => token === mockAudioGeneration && mockRun?.playing && mockRun.route === location.hash && !document.hidden;
 
   async function playMock() {
-    const run = mockRun, p = run && progressOf(run.test);
+    const run = mockRun, p = run && (run.retry ?? progressOf(run.test));
     if (!p || p.section !== 'lc' || run.fallback || !supportsSpeech || document.hidden || run.route !== location.hash) return;
-    if (run.test > MOCK_LEGACY_LIMIT && mockBanks[run.test].lc.some(u => u.part === 1 && !readyMockPhotos.has(u.entry.image))) {
+    if (!run.retry && run.test > MOCK_LEGACY_LIMIT && mockBanks[run.test].lc.some(u => u.part === 1 && !readyMockPhotos.has(u.entry.image))) {
       if (run.checkingPhotos) return;
       run.checkingPhotos = true;
       run.status = 'Part 1 그림을 확인하고 있어요';
@@ -654,11 +661,14 @@
     mockVoiceCleanup = whenVoices(voices => {
       if (!activeMockAudio(token)) return;
       const english = voices.filter(voice => voice.lang.toLowerCase().startsWith('en'));
-      const unit = mockBanks[run.test].lc[p.unit];
-      const queue = examAudioQueue(unit.part, unit.entry, english, unit.first);
+      const unit = p.current?.unit ?? mockBanks[run.test].lc[p.unit];
+      const entry = p.current && unit.entry.questions ? {...unit.entry, questions:[p.current.q]} : unit.entry;
+      const queue = examAudioQueue(unit.part, entry, english, p.current?.no ?? unit.first);
       if (unit.part <= 2) queue.unshift({text:`Number ${unit.first}.`, voice:queue[0].voice, label:`${unit.first}번`});
-      queue.forEach(item => { if (item.question) item.gap = MOCK_GAP.question; });
-      if (unit.part <= 2) queue.at(-1).gap = MOCK_GAP.item;
+      if (!run.retry) {
+        queue.forEach(item => { if (item.question) item.gap = MOCK_GAP.question; });
+        if (unit.part <= 2) queue.at(-1).gap = MOCK_GAP.item;
+      }
       speakQueue(queue, {
         active:() => activeMockAudio(token),
         timer:(fn, ms) => (mockAudioTimer = setTimeout(fn, ms)),
@@ -668,6 +678,11 @@
           if (status) status.textContent = run.status;
         },
         done:() => {
+          if (run.retry) {
+            run.playing = false;
+            run.status = '재생이 끝났어요. 다시 들을 수 있어요.';
+            return refreshMock();
+          }
           if (p.unit < mockBanks[run.test].lc.length - 1) {
             p.unit++;
             saveMockState(run.test);
@@ -689,7 +704,7 @@
   function pauseMock() {
     if (!mockRun?.playing) return;
     stopMockAudio();
-    mockRun.status = '일시정지 · 듣기 계속을 누르면 이 문항을 처음부터 읽어요';
+    mockRun.status = mockRun.retry ? '일시정지 · 다시 재생하면 처음부터 읽어요' : '일시정지 · 듣기 계속을 누르면 이 문항을 처음부터 읽어요';
     refreshMock();
   }
 
@@ -708,12 +723,52 @@
 
   // ---- result ----
 
+  const mockMisses = (bank, answers) => bank.items.slice(1).filter(item => pickedMockChoice(item, answers) !== item.q.answer);
+
+  // Keep practice local to this route, even if a timed retake is in progress.
+  function renderMockRetry(n) {
+    const result = `#/exam/mock/${n}/result`;
+    if (!mockRun.retry) {
+      const attempt = attemptsFor(n).at(-1);
+      if (!attempt) return renderMockResult(n);
+      const items = mockMisses(mockBanks[n], attempt.answers);
+      if (!items.length) return empty('다시 풀 오답이 없어요', '모든 문항을 맞혔어요.', result, '결과로 돌아가기');
+      mockRun.retry = {items, index:0, answers:{}, right:0,
+        get current() { return this.items[this.index]; },
+        get section() { return this.current?.unit.section; }};
+    }
+    const retry = mockRun.retry, item = retry.current, total = retry.items.length;
+    if (!item) return `<section class="mock-intro"><h1>${n}회 오답 다시 풀기</h1>
+      <p class="result-score">${retry.right}/${total} 맞힘</p><p>모의고사 점수와 응시 기록은 그대로예요.</p>
+      <a class="button-link primary full" href="${result}">결과로 돌아가기</a></section>`;
+    const audio = retry.section !== 'lc' ? '' : mockRun.fallback ? '<p class="exam-note">음성을 재생할 수 없어 대본을 표시해요.</p>'
+      : `<div class="exam-audio-controls"><button id="mock-play" data-action="${mockRun.playing ? 'mock-pause' : 'mock-play'}">${mockRun.playing ? '일시정지' : '듣기 재생'}</button>
+        <span id="mock-status" class="exam-note" aria-live="polite">${escape(mockRun.status)}</span></div>`;
+    return `<div class="session-top mock-top mock-retry"><a href="${result}">결과로</a>
+      <strong>오답 다시 풀기 · ${retry.index + 1}/${total}</strong><span>Part ${item.part}</span></div>
+      <div class="mock-retry-bar"><span>${n}회 · 시간 제한 없음</span>${audio}
+        <button class="primary" data-mock-next="${item.no}" ${retry.answers[item.no] === undefined ? 'disabled' : ''}>${retry.index + 1 === total ? '결과 보기' : '다음 문항'}</button></div>
+      <section class="exam-question mock-unit">${renderMockUnit(n, item.unit, retry)}</section>`;
+  }
+
+  function advanceMockRetry(no) {
+    const retry = mockRun?.retry, item = retry?.current;
+    if (!item || item.no !== no || mockRun.route !== location.hash || retry.answers[no] === undefined) return;
+    stopMockAudio();
+    mockRun.status = '';
+    if (pickedMockChoice(item, retry.answers) === item.q.answer) retry.right++;
+    retry.index++;
+    render();
+    window.scrollTo(0, 0);
+  }
+
   function renderMockResult(n) {
     const attempts = attemptsFor(n), attempt = attempts.at(-1), bank = mockBanks[n];
     if (!attempt) return empty('아직 응시 기록이 없어요', '모의고사를 풀고 제출하면 결과가 여기에 나와요.', `#/exam/mock/${n}`, `${n}회 시작`);
     const score = scoreOf(attempt), answers = attempt.answers;
     const {parts, types} = Core.examBreakdown(bank.items, answers);
-    const wrongUnits = bank.units.filter(unit => unit.part <= 4 || bank.items.slice(unit.first, unit.last + 1).some(item => pickedMockChoice(item, answers) !== item.q.answer));
+    const misses = mockMisses(bank, answers), missedUnits = new Set(misses.map(item => item.unit));
+    const wrongUnits = bank.units.filter(unit => unit.part <= 4 || missedUnits.has(unit));
     return `${back('#/exam', '문제 홈')}${intro('', `실전 모의고사 ${n}회 결과`, `${day(attempt.at)} 응시`)}
       <section class="result-hero mock-score"><p class="mock-score-label">예상 점수</p><div class="result-score">${score.lc + score.rc}<small>점</small></div>
         <p>LC ${attempt.lc}/100 → ${score.lc}점 · RC ${attempt.rc}/100 → ${score.rc}점</p>
@@ -721,12 +776,14 @@
       ${mockRevisionNotice(attempt, bank)}
       <section class="exam-card"><h2>파트별 정답률</h2><dl class="exam-type-results mock-part-rates">${parts.map(r => `<div style="--accuracy:${r.accuracy}%"><dt>Part ${r.part} ${escape(EXAM_PARTS[r.part].name)}</dt><dd>${r.right} / ${r.total} · ${r.accuracy}%</dd></div>`).join('')}</dl></section>
       <section class="exam-card"><h2>유형별 정답률</h2><p class="exam-note">정답률이 낮은 유형부터 보여 드려요. 안 푼 문항도 포함돼요.</p>${renderWeakTypes(types)}</section>
-      <section class="mock-review"><h2>문항별 복습</h2><p class="exam-note">틀린 문항 ${200 - attempt.lc - attempt.rc}개 · 안 푼 문항도 포함돼요. LC는 맞힌 문항도 대본에서 다시 들을 수 있어요.</p>
+      <section class="mock-review"><h2>문항별 복습</h2><p class="exam-note">틀린 문항 ${misses.length}개 · 안 푼 문항도 포함돼요. LC는 맞힌 문항도 대본에서 다시 들을 수 있어요.</p>
+        ${misses.length ? `<div class="mock-review-actions"><label><input type="checkbox"> 틀린 문항만 보기</label>
+          <a class="button-link primary" href="#/exam/mock/${n}/retry">오답 다시 풀기</a></div>` : '<p>다시 풀 오답이 없어요.</p>'}
         ${[1, 2, 3, 4, 5, 6, 7].map(part => {
           // One fold per part: with many misses, 200 unit rows made the page several screens long.
           const units = wrongUnits.filter(unit => unit.part === part);
-          const count = units.reduce((sum, unit) => sum + mockBanks[n].items.slice(unit.first, unit.last + 1).filter(item => pickedMockChoice(item, answers) !== item.q.answer).length, 0);
-          return units.length ? `<details class="mock-review-part"><summary>Part ${part} ${escape(EXAM_PARTS[part].name)} · 오답 ${count}개</summary>${units.map(unit => renderMockReview(n, unit, answers)).join('')}</details>` : '';
+          const count = misses.filter(item => item.part === part).length;
+          return units.length ? `<details class="mock-review-part"${count ? '' : ' data-all-right'}><summary>Part ${part} ${escape(EXAM_PARTS[part].name)} · 오답 ${count}개</summary>${units.map(unit => renderMockReview(n, unit, answers)).join('')}</details>` : '';
         }).join('')}</section>
       ${attempts.length > 1 ? `<section class="exam-card"><h2>응시 기록</h2><dl class="exam-type-results">${attempts.slice().reverse().map(a => { const s = scoreOf(a); return `<div><dt>${day(a.at)}</dt><dd>${s.lc + s.rc}점 (LC ${a.lc} · RC ${a.rc})</dd></div>`; }).join('')}</dl></section>` : ''}
       <div class="stack exam-result-actions"><button class="secondary full" data-action="mock-start" data-test="${n}">다시 응시</button><a class="button-link full" href="#/exam">문제 홈으로</a></div>`;
@@ -752,7 +809,7 @@
     else if (unit.part <= 4) body = `${entry.graphic ? renderExamGraphic(entry.graphic, true) : ''}${renderSetScript(entry, true, review)}`;
     else { const {passage, translation} = readingPassage(entry, unit.part, true, -1, unit.first); body = `<div class="reading-passage">${passage}<details class="reading-ko"><summary>번역 보기</summary>${translation}</details></div>`; }
     const feedback = wrong.map(item => choices(item) + verdict(item)).join('');
-    const summary = items.map(item => `<span>${item.no}번 ${wrong.includes(item) ? '오답' : '정답'}</span>`).join(' · ');
-    return `<details class="mock-review-unit"><summary><span>${summary}</span></summary>
+    const summary = items.map(item => wrong.includes(item) ? `<span>${item.no}번 오답</span>` : `<span data-all-right>${item.no}번 정답</span>`).join('');
+    return `<details class="mock-review-unit"${wrong.length ? '' : ' data-all-right'}><summary><span class="mock-verdicts">${summary}</span></summary>
       ${unit.part >= 6 ? `<div class="mock-review-reading">${body}<div>${feedback}</div></div>` : body + feedback}</details>`;
   }
