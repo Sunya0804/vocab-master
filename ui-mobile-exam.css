@@ -591,3 +591,35 @@ html[data-page] .app-shell:has(.practice-run) { max-width: none; padding: 0; bor
   #main .exam-parts .exam-settings:not([open]) { grid-row: 1 / 3; }
   #main .exam-parts .exam-card:has([data-mode=wrong]:enabled) [data-mode=set] { align-self: start; }
 }
+
+/* Use the TOEIC catalog gutters for the German landing screen on phones. */
+@media (max-width: 599px) {
+  #main .de-exam:has(.de-practice-list) {
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  #main .de-exam:has(.de-practice-list) > .learning-nav {
+    /* TOEIC's catalog row gap plus the mobile nav's bottom margin. */
+    margin-bottom: 16px;
+  }
+  #main .de-exam .learning-panel:has(.de-practice-list) {
+    display: grid;
+    gap: 12px;
+  }
+  #main .de-exam .learning-panel:has(.de-practice-list) > .learning-heading { gap: 0; }
+  #main .de-exam :is(.de-levels, .de-practice-list) { margin: 0; }
+  #main .de-exam .de-levels { gap: 12px; }
+  #main .de-exam .de-levels a { padding: 9px 12px; }
+  #main .de-exam .de-practice-list .button-link {
+    inline-size: min(120px, 36vw);
+    padding-inline: 8px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+  #main .de-exam .learning-panel:has(.de-practice-list) > .de-meta { margin: 0; }
+  #main .de-exam .learning-panel:has(.de-practice-list) :is(.exam-note, .de-meta) {
+    word-break: keep-all;
+    text-wrap: pretty;
+  }
+}
