@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v92-de-exam';
+const CACHE_VERSION = 'vocab-master-shell-v93-de-practice-ui';
 const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
 const DICTIONARY_ROUTE_CACHE = 'vocab-master-dictionary-routes-v1';
 const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';
@@ -9,6 +9,7 @@ const QUESTION_CACHE = 'vocab-master-questions';
 // updated shell cannot pick up an older practice bank from the mock cache.
 const PRACTICE_CACHE = 'vocab-master-practice-v66';
 const GERMAN_EXAM_CACHE = 'vocab-master-de-exam-v1';
+const GERMAN_PRACTICE_CACHE = 'vocab-master-de-practice-v1';
 const LEARNING_CACHE = 'vocab-master-extra-practice-content-v1';
 const QUESTION_FILES = [1, 2, 3, 4, 5, 6, 7].map(part => `questions/toeic-part${part}.json`);
 const SCOPE = self.registration.scope;
@@ -86,6 +87,10 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || !request.url.startsWith(SCOPE)) return;
   const url = new URL(request.url);
   const relative = url.pathname.slice(new URL(SCOPE).pathname.length);
+  if (/^questions\/german-practice\/v1\/(?:a1|a2|b1|b2|c1|c2)\.json$/.test(relative)) {
+    event.respondWith(serveData(event, GERMAN_PRACTICE_CACHE, new Request(url.origin + url.pathname), false));
+    return;
+  }
   if (/^questions\/german-exam\/v1\/(?:a1|a2|b1|b2|c1|c2)\.json$/.test(relative)) {
     event.respondWith(serveData(event, GERMAN_EXAM_CACHE, new Request(url.origin + url.pathname), false));
     return;

@@ -3,6 +3,9 @@
   'use strict';
   const BASE = '#/exam/german', LEVELS = ['a1','a2','b1','b2','c1','c2'];
   const LABEL = {listen:'듣기',read:'읽기',write:'쓰기',speak:'말하기'};
+  const PRACTICE_READY = false;
+  const PRACTICE_ROUNDS = {a1:9,a2:9,b1:8,b2:8,c1:8,c2:8};
+  const COUNTS = {a1:[15,15,2,3],a2:[20,20,2,3],b1:[30,30,3,3],b2:[30,30,2,2],c1:[30,30,2,2],c2:[30,30,2,2]};
   const MODULES = Object.keys(LABEL), KEY = 'vocab-master-german-mock-v1:';
   const SOURCE = 'https://www.goethe.de/ins/de/en/prf/exc.html';
   const banks = new Map(), attempts = new Map(), recordings = new Map();
@@ -12,35 +15,45 @@
   const isText = v => typeof v === 'string' && v.trim() !== '';
   const item = q => q && isText(q.q) && isText(q.why) && Array.isArray(q.options) && q.options.length>=2 && q.options.length<=15 && q.options.every(isText) && new Set(q.options.map(x=>x.trim())).size===q.options.length && Number.isInteger(q.answer) && q.answer>=0 && q.answer<q.options.length;
   const task = t => t && isText(t.title) && isText(t.prompt) && isText(t.sample) && Array.isArray(t.criteria) && t.criteria.length && t.criteria.every(isText);
-  function validate(bank, level) {
-    if (bank?.level !== level.toUpperCase() || bank.rounds?.length !== 5 || !Array.isArray(bank.rounds) ||
+  function validate(bank, level, practice = false) {
+    if (bank?.level !== level.toUpperCase() || bank.rounds?.length !== (practice ? PRACTICE_ROUNDS[level] : 5) || !Array.isArray(bank.rounds) ||
         !MODULES.every(m=>Number.isInteger(bank.minutes?.[m]) && bank.minutes[m]>=1 && bank.minutes[m]<=120)) return false;
-    return bank.rounds.every(r=>r && isText(r.title) && MODULES.every(m=>Array.isArray(r[m]) && r[m].length &&
+    const valid=bank.rounds.every(r=>r && isText(r.title) && MODULES.every(m=>Array.isArray(r[m]) && r[m].length &&
       (m==='listen'||m==='read'
         ? r[m].every(g=>g && isText(g.title) && isText(g.text) && (m==='read'||[1,2].includes(g.plays)) && Array.isArray(g.items) && g.items.length && g.items.every(item))
         : r[m].every(task))));
+    return valid && (!practice || bank.rounds.every(r=>MODULES.every((m,i)=>(objective(m)?total(r[m]):r[m].length)===COUNTS[level][i])));
   }
   const isRoute = hash => hash === BASE || (typeof hash === 'string' && hash.startsWith(BASE+'/'));
   function route(hash) {
+    const practice = /^#\/exam\/german\/practice\/(a1|a2|b1|b2|c1|c2)(?:\/(listen|read|write|speak)(?:\/([1-9]))?)?$/.exec(hash);
+    if (practice) {
+      const [,level,module,n] = practice;
+      if (n && Number(n)>PRACTICE_ROUNDS[level]) return null;
+      return {practice:true,level,module,n:n?Number(n):null,hash};
+    }
     const match = /^#\/exam\/german(?:\/(a1|a2|b1|b2|c1|c2)(?:\/([1-5])(?:\/(listen|read|write|speak))?)?)?$/.exec(hash);
     if (!match) return null;
     const [,level,n,module] = match;
-    return {level,n:n?Number(n):null,module,hash};
+    return {practice:false,level,n:n?Number(n):null,module,hash};
   }
   function visible() { return route(window.location.hash); }
-  function load(level) {
-    const current = banks.get(level);
+  const bankKey = r => (r.practice?'practice:':'mock:')+r.level;
+  const practiceHref=(level,m,n)=>BASE+'/practice/'+level+(m?'/'+m:'')+(n?'/'+n:'');
+  function load(r) {
+    const key=bankKey(r), current = banks.get(key);
     if (current) return current;
     const v = {state:'loading'};
-    banks.set(level,v);
-    fetch('./questions/german-exam/v1/'+level+'.json').then(r=>{
-      if (!r.ok) throw Error('German practice file unavailable');
-      return r.json();
+    banks.set(key,v);
+    fetch('./questions/german-'+(r.practice?'practice':'exam')+'/v1/'+r.level+'.json').then(res=>{
+      if (!res.ok) throw Error('German practice file unavailable');
+      return res.json();
     }).then(data=>{
-      if (!validate(data,level)) throw Error('Invalid German practice file');
+      if (!validate(data,r.level,r.practice)) throw Error('Invalid German practice file');
       v.state='ready';v.data=data;
     }).catch(()=>{v.state='error';}).finally(()=>{
-      if (visible()?.level===level) refresh?.();
+      const shown=visible();
+      if (shown && bankKey(shown)===key) refresh?.();
     });
     return v;
   }
@@ -72,31 +85,53 @@
   function header(title,text) {
     return '<header class="learning-heading"><h1 id="de-title" tabindex="-1">'+h(title)+'</h1><p>'+h(text)+'</p></header>';
   }
-  function landing() {
-    return header('독일어 모의고사','괴테 성인 시험의 유형을 참고해 직접 만든 비공식 연습 문제예요.')
-      +'<div class="de-levels" aria-label="독일어 급수">'+LEVELS.map(level=>'<a href="'+BASE+'/'+level+'"><strong>'+level.toUpperCase()+'</strong><span class="de-meta">5회 · 네 영역</span></a>').join('')+'</div>'
-      +'<p>읽기·듣기는 자동 채점하고, 쓰기·말하기는 모범 답안과 기준으로 스스로 점검해요. 실전과 문장 길이·방식이 다를 수 있고 공식 점수는 제공하지 않아요.</p>'
+  function levelLinks(level,hrefFor) {
+    return '<nav class="level-filter exam-filter de-filter" aria-label="연습 급수">'+LEVELS.map(i=>'<a class="level-chip" aria-current="'+(i===level?'page':'false')+'" href="'+hrefFor(i)+'">'+i.toUpperCase()+'</a>').join('')+'</nav>';
+  }
+  function landing(level='a1') {
+    return header('독일어 문제','A1~C2 · 듣기, 읽기, 쓰기, 말하기')
+      +'<section class="mock-home" aria-labelledby="de-mock-title"><h2 id="de-mock-title">실전 모의고사</h2><p class="exam-note">급수별 5회 · 괴테 시험 형식을 참고한 비공식 문제예요.</p>'
+      +'<div class="de-levels" aria-label="독일어 모의고사 급수">'+LEVELS.map(i=>'<a href="'+BASE+'/'+i+'"><strong>'+i.toUpperCase()+'</strong><span class="de-meta">5회 · 네 영역</span></a>').join('')+'</div></section>'
+      +'<section class="de-practice-list" aria-labelledby="de-practice-title"><h2 id="de-practice-title" class="exam-section-title">파트별 연습</h2><p class="exam-note">'+(PRACTICE_READY?'모의고사와 다른 신규 문제 50회분이에요. 원하는 급수와 영역만 골라 풀어요.':'모의고사와 겹치지 않는 연습 문제 50회분을 준비 중이에요.')+'</p>'
+      +levelLinks(level,i=>practiceHref(i))
+      +'<div class="exam-parts">'+MODULES.map((m,i)=>'<section class="exam-card"><div class="exam-card-heading"><h3>Part '+(i+1)+' · '+LABEL[m]+'</h3></div><p class="exam-note">'+level.toUpperCase()+' · '+PRACTICE_ROUNDS[level]+'세트 · 총 '+(PRACTICE_ROUNDS[level]*COUNTS[level][i])+(objective(m)?'문항':'과제')+(PRACTICE_READY?'':' 예정')+'</p><div class="button-row">'+(PRACTICE_READY?'<a class="button-link primary" href="'+practiceHref(level,m)+'">'+LABEL[m]+' 세트 선택</a>':'<button type="button" disabled>준비 중</button>')+'</div></section>').join('')+'</div></section>'
+      +'<p class="de-meta">객관식은 자동 채점하고, 쓰기·말하기는 모범 답안과 기준으로 직접 점검해요. 앱 점수를 공식 성적으로 환산하지 않아요.</p>'
       +'<p class="de-meta"><a href="'+SOURCE+'" target="_blank" rel="noopener noreferrer">괴테 인스티투트 공식 연습 자료</a></p>';
   }
+  function roundCards(r,b) {
+    const practice=r.practice;
+    return '<div class="mock-cards de-round-cards">'+b.rounds.map((set,i)=>{
+      const url=practice?practiceHref(r.level,r.module,i+1):BASE+'/'+r.level+'/'+(i+1);
+      const states=(practice?[r.module]:MODULES).map(m=>get({hash:practice?url:url+'/'+m},set[m]));
+      const done=states.filter(st=>st?.done).length;
+      const status=done===states.length?'완료':states.some(Boolean)?'이어 풀기':'시작';
+      return '<a class="mock-card de-round-card" href="'+url+'"><strong class="mock-card-title">'+String(i+1).padStart(2,'0')+(practice?'세트':'회')+'</strong><span class="de-meta">'+h(set.title)+'</span><span class="pill">'+status+'</span></a>';
+    }).join('')+'</div>';
+  }
   function levelPage(r,b) {
-    return '<a class="learning-back" href="'+BASE+'">‹ 급수 선택</a>'
-      +header(r.level.toUpperCase()+' 모의고사','연습할 회차를 골라요.')
-      +'<ol class="de-rounds">'+b.rounds.map((set,i)=>'<li><a href="'+BASE+'/'+r.level+'/'+(i+1)+'"><strong>'+String(i+1).padStart(2,'0')+'회</strong><span class="de-meta">'+h(set.title)+'</span></a></li>').join('')+'</ol>';
+    return '<a class="learning-back" href="'+BASE+'">‹ 독일어 문제</a><section class="mock-home">'
+      +header(r.level.toUpperCase()+' 실전 모의고사','연습할 회차를 골라요.')
+      +levelLinks(r.level,i=>BASE+'/'+i)+roundCards(r,b)+'</section>';
+  }
+  function practicePage(r,b) {
+    return '<a class="learning-back" href="'+practiceHref(r.level)+'">‹ 파트별 연습</a><section class="mock-home">'
+      +header(r.level.toUpperCase()+' '+LABEL[r.module]+' 연습','세트별로 '+(objective(r.module)?'문제를 풀고 바로 해설을 확인해요.':'답안을 작성하거나 말한 뒤 모범 답안을 확인해요.'))
+      +levelLinks(r.level,i=>practiceHref(i,r.module))+roundCards(r,b)+'</section>';
   }
   function overview(r,b,round) {
     return '<a class="learning-back" href="'+BASE+'/'+r.level+'">‹ 회차 목록</a>'
       +header(r.level.toUpperCase()+' 모의고사 '+r.n+'회',round.title)
-      +'<div class="de-modules" aria-label="시험 영역">'+MODULES.map(m=>{
+      +'<div class="exam-parts" aria-label="시험 영역">'+MODULES.map((m,i)=>{
         const marker = get({...r,hash:href(r,m)},round[m]);
         const right = objective(m)?total(round[m])+'문항':round[m].length+'과제';
-        const done = marker?.done ? ' · 완료' : marker ? ' · 이어 풀기' : '';
-        return '<a href="'+href(r,m)+'"><strong>'+LABEL[m]+'</strong><span class="de-meta">'+right+done+'</span></a>';
-      }).join('')+'</div><p class="de-meta">영역별로 시간 제한 모드 또는 연습 모드를 선택할 수 있어요. 앱 점수는 공식 평가와 별개예요.</p>'
-      +(r.level==='c2'?'<p class="de-meta">C2 쓰기는 일반 주제로 연습해요. 연도별 지정 문학 과제와 말하기의 실제 시험관 대화는 포함하지 않아요.</p>':'');
+        const cta = marker?.done ? '결과 보기' : marker ? '이어 풀기' : LABEL[m]+' 시작';
+        return '<section class="exam-card"><div class="exam-card-heading"><h3>Part '+(i+1)+' · '+LABEL[m]+'</h3></div><p class="exam-note">'+right+' · '+b.minutes[m]+'분</p><a class="button-link primary" href="'+href(r,m)+'">'+cta+'</a></section>';
+      }).join('')+'</div><p class="exam-note">영역별로 시간 제한 모드 또는 연습 모드를 선택할 수 있어요. 앱 점수는 공식 평가와 별개예요.</p>'
+      +(r.level==='c2'?'<p class="exam-note">C2 쓰기는 일반 주제로 연습해요. 연도별 지정 문학 과제와 말하기의 실제 시험관 대화는 포함하지 않아요.</p>':'');
   }
   function source(r,st,g) {
     if(r.module==='read') return '<div class="de-source-box">'+de(g.text)+'</div>';
-    if(st.done) return '<div class="de-source-box"><strong>스크립트</strong>'+de(g.text)+'</div>';
+    if(st.done || st.graded?.[st.i]) return '<div class="de-source-box"><strong>스크립트</strong>'+de(g.text)+'</div>';
     const running = playing?.hash===r.hash;
     const left = Math.max(0,g.plays-(st.plays[st.i]||0));
     return '<div class="de-source-box"><strong>듣기 자료</strong>'
@@ -106,15 +141,15 @@
       +'<p class="de-meta">'+(st.mode==='timed'?'남은 재생 '+left+'회':'기기의 독일어 음성으로 재생해요. 스크립트는 연습 모드에서 열 수 있어요.')+'</p></div>';
   }
   function question(r,st,q,qi,number) {
-    const prefix = st.i+':'+qi, chosen = st.answers[prefix];
+    const prefix = st.i+':'+qi, chosen = st.answers[prefix], revealed=st.done||st.graded?.[st.i];
     const options = q.options.map((opt,i)=>{
       const choice = '<span class="learning-letter" aria-hidden="true">'+String.fromCharCode(65+i)+'</span><span lang="de">'+h(opt)+'</span>';
-      return st.done
-        ? '<li class="learning-option '+(i===q.answer?'learning-answer-right':i===chosen?'learning-answer-wrong':'')+'">'+choice+(i===q.answer?' <strong>정답</strong>':i===chosen?' <strong>내 답</strong>':'')+'</li>'
-        : '<label class="learning-option"><input type="radio" data-de-choice="'+qi+'" name="de-q-'+qi+'" value="'+i+'"'+(i===chosen?' checked':'')+'>'+choice+'</label>';
+      return revealed
+        ? '<li class="learning-option exam-choice '+(i===q.answer?'learning-answer-right':i===chosen?'learning-answer-wrong':'')+'">'+choice+(i===q.answer?' <strong>정답</strong>':i===chosen?' <strong>내 답</strong>':'')+'</li>'
+        : '<label class="learning-option exam-choice"><input type="radio" data-de-choice="'+qi+'" name="de-q-'+qi+'" value="'+i+'"'+(i===chosen?' checked':'')+'>'+choice+'</label>';
     }).join('');
     return '<fieldset class="de-card"><legend lang="de">'+number+'. '+h(q.q)+'</legend>'
-      +(st.done?'<ul class="learning-options">'+options+'</ul><p class="de-feedback"><strong>'+(chosen===q.answer?'정답':chosen===undefined?'미응답':'오답')+'</strong> · '+h(q.why)+'</p>'
+      +(revealed?'<ul class="learning-options">'+options+'</ul><p class="de-feedback"><strong>'+(chosen===q.answer?'정답':chosen===undefined?'미응답':'오답')+'</strong> · '+h(q.why)+'</p>'
       :'<div class="learning-options">'+options+'</div>')+'</fieldset>';
   }
   const clipKey = (r,st) => r.hash+':'+st.i;
@@ -132,49 +167,64 @@
         : st.mode==='practice'?btn('sample','모범 답안과 채점 기준 보기'):'');
   }
   function modulePage(r,b,round) {
-    const rows=round[r.module], st=get(r,rows), minutes=b.minutes[r.module], title=r.level.toUpperCase()+' '+r.n+'회 · '+LABEL[r.module];
-    const back='<a class="learning-back" href="'+href(r)+'">‹ 영역 선택</a>';
+    const rows=round[r.module], st=get(r,rows), minutes=b.minutes[r.module], obj=objective(r.module);
+    const title=r.level.toUpperCase()+' '+r.n+(r.practice?'세트':'회')+' · '+LABEL[r.module];
+    const back='<a class="learning-back" href="'+(r.practice?practiceHref(r.level,r.module):href(r))+'">‹ '+(r.practice?'연습 세트':'영역 선택')+'</a>';
     if(!st) {
       const noVoice = r.module==='listen' && !speechAvailable();
-      return back+header(title,'공식 형식을 참고한 연습이에요.')
-      +'<div class="de-controls">'+btn('timed',minutes+'분 모드','class="primary"'+(noVoice?' disabled':''))+btn('practice','시간 제한 없이 연습')+'</div>'
-      +(r.module==='listen'?'<p class="de-meta">'+(noVoice?'기기에서 독일어 음성을 찾지 못했어요. 독일어 음성을 설치하거나 시간 제한 없이 대본으로 연습할 수 있어요.':'시작 전에 독일어 음성이 들리는지 확인할 수 있어요.')+'</p>'+btn('voice-test','독일어 음성 확인',noVoice?'disabled':''):'')
-      +'<p class="de-meta" role="status">'+h(status)+'</p>';
+      return back+header(title,r.practice?'시간 제한 없이 파트별로 연습해요.':'공식 형식을 참고한 연습이에요.')
+      +'<div class="exam-card"><p class="exam-note">'+(obj?total(rows)+'문항':rows.length+'과제')+(r.practice?'':' · '+minutes+'분')+'</p>'
+      +'<div class="de-controls">'+(r.practice?btn('practice','연습 시작','class="primary full"'):btn('timed',minutes+'분 모드','class="primary"'+(noVoice?' disabled':''))+btn('practice','시간 제한 없이 연습'))+'</div>'
+      +(r.module==='listen'?'<p class="exam-note">'+(noVoice?'기기에서 독일어 음성을 찾지 못했어요. 독일어 음성을 설치하거나 대본으로 연습할 수 있어요.':'시작 전에 독일어 음성이 들리는지 확인할 수 있어요.')+'</p>'+btn('voice-test','독일어 음성 확인',noVoice?'disabled':''):'')
+      +'<p class="exam-note" role="status">'+h(status)+'</p></div>';
     }
     if(st.end && !st.done && st.end<=Date.now()){stopAudio();stopRecord(true);st.done=true;st.expired=true;save(r,st);}
-    const row=rows[st.i], obj=objective(r.module);
-    const number = obj?total(rows.slice(0,st.i)):0;
-    return back+header(title,st.done?(st.expired?'시간 종료 · 결과와 해설':'학습 결과'):(st.i+1)+' / '+rows.length+' 묶음')
-      +(st.done && obj?'<p class="learning-result-score"><strong>'+score(rows,st)+'</strong> / '+total(rows)+' 정답</p>':'')
-      +(st.done && !obj?'<p class="de-meta">자동 채점 없이 모범 답안과 기준으로 직접 점검해요.</p>':'')
+    const row=rows[st.i], number = obj?total(rows.slice(0,st.i)):0, unit=obj?'묶음':'과제', last=st.i===rows.length-1;
+    const graded=st.graded?.[st.i], allChosen=obj&&row.items.every((_,i)=>Number.isInteger(st.answers[st.i+':'+i]));
+    if(r.practice && st.done && !st.review){
+      return back+header('연습 결과',title)
+        +'<section class="exam-card">'+(obj?'<p class="learning-result-score"><strong>'+score(rows,st)+'</strong> / '+total(rows)+' 정답</p>':'<p>모범 답안과 채점 기준으로 직접 점검할 수 있어요.</p>')
+        +'<div class="de-controls">'+btn('review',obj?'답과 해설 보기':'모범 답안 보기','class="primary"')+btn('reset','새로 풀기')+'</div></section>';
+    }
+    const action=r.practice&&!st.done&&obj
+      ? (!graded?btn('grade','채점','class="primary full"'+(!allChosen?' disabled':'')):btn(last?'finish':'next',last?'결과 보기':'다음 '+unit,'class="secondary full"'))
+      : (!st.done&&r.practice&&!obj&&!last?btn('next','다음 '+unit,'class="primary full"'):!st.done?btn('finish',obj?'제출하고 채점':'완료하고 답안 보기','class="primary full"'):'');
+    return back+header(title,st.done?(st.expired?'시간 종료 · 결과와 해설':'학습 결과'):(r.practice?'파트별 연습':'실전 모의고사'))
+      +'<div class="session-top"><span class="pill">'+LABEL[r.module]+'</span><p>'+(st.i+1)+' / '+rows.length+' '+unit+'</p></div><progress class="de-progress" value="'+(st.done?rows.length:st.i+1)+'" max="'+rows.length+'" aria-label="문제 풀이 진행"></progress>'
+      +(st.done && obj && !r.practice?'<p class="learning-result-score"><strong>'+score(rows,st)+'</strong> / '+total(rows)+' 정답</p>':'')
+      +(st.done && !obj?'<p class="exam-note">자동 채점 없이 모범 답안과 기준으로 직접 점검해요.</p>':'')
       +(st.end && !st.done?'<p id="de-clock" class="de-clock" aria-label="남은 시간">'+timerText(st)+'</p>':'')
-      +'<h2 lang="de">'+h(row.title)+'</h2>'
+      +'<section class="exam-question de-work-card"><h2 lang="de">'+h(row.title)+'</h2>'
       +(obj?source(r,st,row)+row.items.map((q,qi)=>question(r,st,q,qi,number+qi+1)).join(''):renderTask(r,st,row))
-      +'<p class="de-meta" role="status">'+h(status)+'</p>'
-      +'<div class="de-jump">'+btn('prev','이전 '+(obj?'묶음':'과제'),st.i===0?'disabled':'')+btn('next','다음 '+(obj?'묶음':'과제'),st.i===rows.length-1?'disabled':'')+'</div>'
-      +'<div class="de-controls">'+(st.done?btn('reset','새로 풀기'):btn('finish',obj?'제출하고 채점':'완료하고 답안 보기','class="primary"'))+'</div>';
+      +(r.practice&&graded&&!st.done?'<p class="exam-note" id="de-grade-feedback" tabindex="-1">이 묶음 '+row.items.filter((q,i)=>st.answers[st.i+':'+i]===q.answer).length+' / '+row.items.length+' 정답</p>':'')
+      +'<p class="exam-note" role="status">'+h(status)+'</p></section>'
+      +'<div class="de-jump">'+btn('prev','이전 '+unit,st.i===0?'disabled':'')+(!r.practice||st.done?btn('next','다음 '+unit,last?'disabled':''):'')+'</div>'
+      +action+(r.practice&&obj&&!st.done&&!graded?'<p class="exam-note">이 묶음의 답을 모두 고르면 채점할 수 있어요.</p>':'')
+      +(st.done?'<div class="de-controls">'+(r.practice?btn('result','결과로 돌아가기'):btn('reset','새로 풀기'))+'</div>':'');
   }
   function render(hash) {
     const r=route(hash);
     let body;
-    if(!r) body=header('문제를 찾을 수 없어요','급수와 회차를 다시 선택해 주세요.')+'<a href="'+BASE+'">독일어 모의고사로</a>';
-    else if(!r.level) body=landing();
+    if(!r) body=header('문제를 찾을 수 없어요','급수와 회차를 다시 선택해 주세요.')+'<a href="'+BASE+'">독일어 문제로</a>';
+    else if(!r.level || (r.practice&&!r.module)) body=landing(r.level);
+    else if(r.practice&&!PRACTICE_READY) body=landing(r.level);
     else {
-      const bank=load(r.level);
+      const bank=load(r);
       if(bank.state==='loading') body='<p role="status">독일어 문제를 불러오고 있어요.</p>';
-      else if(bank.state==='error') body=header('문제를 열지 못했어요','오프라인이거나 새 문제가 아직 준비되지 않았을 수 있어요.')+btn('retry','다시 시도')+' <a href="'+BASE+'">급수 선택</a>';
-      else if(!r.n) body=levelPage(r,bank.data);
+      else if(bank.state==='error') body=header('문제를 열지 못했어요','연결을 확인한 뒤 다시 시도해 주세요.')+btn('retry','다시 시도')+' <a href="'+BASE+'">독일어 문제로</a>';
+      else if(!r.n) body=r.practice?practicePage(r,bank.data):levelPage(r,bank.data);
       else {
         const round=bank.data.rounds[r.n-1];
         body=r.module?modulePage(r,bank.data,round):overview(r,bank.data,round);
       }
     }
-    return '<div class="learning-workspace de-exam" data-learning-bank="german">'+(window.LearningUI?.nav('german')||'')+'<section class="learning-panel" aria-label="독일어 모의고사">'+body+'</section></div>';
+    return '<div class="learning-workspace de-exam" data-learning-bank="german">'+(window.LearningUI?.nav('german')||'')+'<section class="learning-panel" aria-label="독일어 문제">'+body+'</section></div>';
   }
   function redraw(target) {
     if (!visible() || !host) return;
     refresh?.();
-    if (target) { document.getElementById(target)?.focus({preventScroll:true}); window.scrollTo(0,0); }
+    if (target==='de-grade-feedback') { document.getElementById(target)?.focus(); }
+    else if (target) { document.getElementById(target)?.focus({preventScroll:true}); window.scrollTo(0,0); }
   }
   function setStatus(message,draw=true) { status=message; if(draw) redraw(); }
   function stopAudio({interrupted=false}={}) {
@@ -243,8 +293,8 @@
     } catch (_) { if(my===micToken)setStatus('마이크를 열지 못했어요. 기기 권한을 확인해 주세요.'); }
   }
   function context() {
-    const r=visible(), bank=banks.get(r?.level);
-    if(!r?.module||bank?.state!=='ready')return null;
+    const r=visible(), bank=r&&banks.get(bankKey(r));
+    if(!r?.n||!r.module||bank?.state!=='ready')return null;
     const rows=bank.data.rounds[r.n-1][r.module];
     return {r,rows,b:bank.data,st:get(r,rows)};
   }
@@ -252,11 +302,12 @@
     const button=event.target.closest('button[data-de-action]'), r=visible();
     if(!button||!r||button.disabled)return;
     const action=button.dataset.deAction;
-    if(action==='retry'){banks.delete(r.level);redraw();return;}
+    if(action==='retry'){banks.delete(bankKey(r));redraw();return;}
     if(action==='voice-test'){speech('Guten Tag. Sie hören jetzt die deutsche Stimme.',r,null);return;}
     const c=context();if(!c)return;
     const {rows,b,st}=c;
     if(!st&&['timed','practice'].includes(action)){
+      if(action==='timed'&&r.practice)return;
       if(action==='timed'&&r.module==='listen'&&!speechAvailable()){setStatus('독일어 음성을 먼저 준비해 주세요.');return;}
       stopAudio();status='';
       save(r,{mode:action,end:action==='timed'?Date.now()+b.minutes[r.module]*60000:null,done:false,i:0,answers:{},plays:{},drafts:{},shown:{},transcript:{}});
@@ -269,7 +320,17 @@
       status='';save(r,st);redraw('de-title');return;
     }
     if(action==='reset'&&st.done){stopAudio();stopRecord(false);attempts.delete(r.hash);try{sessionStorage.removeItem(KEY+r.hash);}catch(_){};for(const [key,url] of recordings){if(key.startsWith(r.hash+':')){URL.revokeObjectURL(url);recordings.delete(key);}}status='';redraw('de-title');return;}
-    if(st.done)return;
+    if(st.done){
+      if(r.practice && ['review','result'].includes(action)){
+        st.review=action==='review';if(st.review)st.i=0;save(r,st);redraw('de-title');
+      }
+      return;
+    }
+    if(action==='grade'&&r.practice&&objective(r.module)&&!st.graded?.[st.i]&&rows[st.i].items.every((_,i)=>Number.isInteger(st.answers[st.i+':'+i]))){
+      stopAudio();(st.graded||={})[st.i]=true;save(r,st);
+      window.AppSounds?.answer(rows[st.i].items.every((q,i)=>st.answers[st.i+':'+i]===q.answer));
+      redraw('de-grade-feedback');return;
+    }
     if(action==='finish'){finish(c,false);return;}
     if(action==='stop-audio'){stopAudio();setStatus('재생을 멈췄어요.');return;}
     if(action==='play'&&r.module==='listen'&&(st.mode!=='timed'||(st.plays[st.i]||0)<rows[st.i].plays)){speech(rows[st.i].text,r,st);return;}
@@ -279,17 +340,19 @@
     if(action==='transcript'&&st.mode==='practice'){st.transcript[st.i]=!st.transcript[st.i];save(r,st);redraw();}
   }
   function finish(c,expired) {
-    stopAudio();stopRecord(true);status='';c.st.done=true;c.st.expired=expired;save(c.r,c.st);redraw('de-title');
+    stopAudio();stopRecord(true);status='';c.st.done=true;c.st.expired=expired;save(c.r,c.st);if(!expired)window.AppSounds?.complete();redraw('de-title');
   }
   function change(event) {
     const c=context(), e=event.target;
     if(!c?.st||c.st.done)return;
     if(c.st.end&&c.st.end<=Date.now()){finish(c,true);return;}
     if(e.id==='de-draft'&&c.r.module==='write')c.st.drafts[c.st.i]=e.value.slice(0,12000);
-    else if(e.matches('input[data-de-choice]')&&objective(c.r.module)){
+    else if(e.matches('input[data-de-choice]')&&objective(c.r.module)&&!c.st.graded?.[c.st.i]){
       const index=Number(e.dataset.deChoice), q=c.rows[c.st.i].items[index], answer=Number(e.value);
       if(!q||!Number.isInteger(answer)||answer<0||answer>=q.options.length)return;
       c.st.answers[c.st.i+':'+index]=answer;
+      const grade=c.r.practice&&host?.querySelector('[data-de-action="grade"]');
+      if(grade)grade.disabled=!c.rows[c.st.i].items.every((_,i)=>Number.isInteger(c.st.answers[c.st.i+':'+i]));
     } else return;
     save(c.r,c.st);
   }
@@ -315,5 +378,5 @@
       } else redraw();
     });
   }
-  window.GermanExam=Object.freeze({isRoute,render,mount,leave,validate});
+  window.GermanExam=Object.freeze({isRoute,render,mount,leave,validate,route});
 })();
