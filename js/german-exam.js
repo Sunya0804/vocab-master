@@ -222,7 +222,7 @@
       +(st.done?'<div class="de-controls">'+(r.practice?btn('result','결과로 돌아가기'):btn('reset','새로 풀기'))+'</div>':'');
   }
   let grading, gradeLoad, gradeHash;
-  const gradingRoute=hash=>[FEEDBACK,FEEDBACK+'/submit',FEEDBACK+'/inbox'].includes(hash);
+  const gradingRoute=hash=>[FEEDBACK,FEEDBACK+'/submit',FEEDBACK+'/inbox',FEEDBACK+'/inbox/speak',FEEDBACK+'/inbox/legacy'].includes(hash);
   async function loadGrading() {
     if(grading)return grading;
     if(!gradeLoad)gradeLoad=import('./german-grading.js').then(api=>{

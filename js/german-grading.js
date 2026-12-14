@@ -2,6 +2,10 @@
 import {gradingAccess} from './cloud-sync.js';
 
 const BASE='#/exam/german/feedback', COL='deGradingSubmissions', MAX_AUDIO=716800;
+const DAY=86400000, KST=32400000;
+const kstDay=(now=Date.now())=>Math.floor((now+KST)/DAY)*DAY-KST;
+const kmatch=n=>Number.isInteger(n)&&n>=4&&n<=20?n:3;
+const ia=(hash=location.hash)=>[BASE+'/inbox',BASE+'/inbox/speak',BASE+'/inbox/legacy'].includes(hash);
 const h=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const label={write:'쓰기', speak:'말하기'};
 const MIME=new Set(['audio/webm','audio/ogg','audio/mp4','audio/wav']);
@@ -9,15 +13,18 @@ const allowedId=x=>typeof x==='string' && /^[0-9a-f-]{36}$/.test(x);
 const rubrics={task:'과제 충족',coherence:'구성·전달',language:'어휘·문법',pronunciation:'발음·억양'};
 const opts='<option value="">선택</option><option value="0">0 · 보완 필요</option><option value="1">1 · 부분 충족</option><option value="2">2 · 충족</option>';
 const btn=(op,t,attr='')=>'<button type="button" data-de-review="'+op+'" '+attr+'>'+h(t)+'</button>';
-let api, db, current, mounted, refresh, waiting, notice='', enabled=null, role=false, invited=false;
+let api, db, current, mounted, refresh, waiting, notice='', enabled=null, role=false, invited=false, googleOpen=false, used=0, daily=3;
 let draft, rows=[], cursor, next, active, audioURL=null, generation=0, reloadPending=false;
 const canonical=new Map();
-const route=hash=>hash===BASE || hash===BASE+'/submit' || hash===BASE+'/inbox';
+const route=hash=>hash===BASE || hash===BASE+'/submit' || ia(hash);
 const mine=()=>location.hash===BASE;
 const ref=id=>api.fs.doc(db,COL,id);
 const body=id=>api.fs.doc(db,COL,id,'answer','body');
+const dailyDoc=(u,day)=>api.fs.doc(db,'deGradingDailyUsers',u,'days',String(day));
+const googleUser=()=>!!current?.providerData?.some(p=>p.providerId==='google.com');
+const maySubmit=()=>googleOpen?googleUser():invited;
 function wipeAudio(){if(audioURL){URL.revokeObjectURL(audioURL);audioURL=null;}}
-function purge() {rows=[];cursor=next=undefined;active=null;wipeAudio();role=false;invited=false;}
+function purge() {rows=[];cursor=next=undefined;active=null;wipeAudio();role=false;invited=false;used=0;daily=3;}
 const paint=()=>{if(route(location.hash))refresh?.();};
 function say(s){notice=s;paint();}
 function abortOnAccount(uid){if(api.auth.currentUser?.uid!==uid)throw Error('account-changed');}
@@ -28,6 +35,9 @@ function fail(e){
   if(code==='permission-denied')return '접근할 수 없어요. 채점 기능이 아직 열리지 않았거나 권한이 없어요.';
   if(code==='missing-answer')return '제출할 답안이나 녹음을 먼저 준비해 주세요.';
   if(code==='invalid-audio')return '녹음은 최대 700 KiB예요. 녹음이 너무 크면 더 짧게 다시 녹음해 주세요.';
+  if(code==='daily-limit')return '오늘의 제출 한도를 다 썼어요. 한국시간 자정부터 다시 제출할 수 있어요.';
+  if(code==='queue-limit')return '접수하지 못했어요. 전체 접수 한도에 도달했거나 접수가 잠시 닫혔을 수 있어요. 작성한 답안은 이 기기에 남아 있어요.';
+  if(code==='day-changed')return '한국시간으로 날짜가 바뀌었어요. 다시 제출해 주세요.';
   if(code==='disabled')return '비공개 채점함이 아직 열리지 않았어요.';
   if(code==='bad-result')return '항목별 평가와 피드백을 입력해 주세요.';
   return '요청을 완료하지 못했어요. 연결을 확인하고 다시 시도해 주세요.';
@@ -56,32 +66,39 @@ async function inspect(){
   const data=await fs.getDoc(fs.doc(db,'deGradingControl','config'));
   if(g!==generation)return;
   enabled=data.data()?.enabled===true;
+  googleOpen=data.data()?.googleOpen===true;
   role=false;
   if(current?.emailVerified&&u){
-    const [marker,member]=await Promise.all([
+    const submitting=location.hash===BASE+'/submit', day=kstDay();
+    const [marker,member,count,override]=await Promise.all([
       fs.getDoc(fs.doc(db,'deGradingReviewers',u)),
-      fs.getDoc(fs.doc(db,'deGradingMembers',u))
+      submitting&&!googleOpen?fs.getDoc(fs.doc(db,'deGradingMembers',u)):null,
+      submitting?fs.getDoc(dailyDoc(u,day)):null,
+      submitting?fs.getDoc(fs.doc(db,'deGradingLimits',u)):null
     ]);
     if(g!==generation)return;
     role=marker.data()?.active===true;
-    invited=member.data()?.active===true;
-    if(location.hash===BASE+'/inbox'&&!role)return;
+    invited=member?.data()?.active===true;
+    used=count?.data()?.count||0;daily=kmatch(override?.data()?.daily);
+    if(ia()&&!role)return;
     if(location.hash!==BASE+'/submit')await listing(false);
   }
 }
 async function listing(more){
   if(!current?.emailVerified || (!mine()&&!role))return;
   const {fs}=api,u=current.uid,g=generation,target=location.hash;
-  if(target!==BASE&&target!==BASE+'/inbox')return;
+  if(target!==BASE&&!ia(target))return;
   active=null;wipeAudio();
-  const where=mine()?fs.where('uid','==',u):fs.where('status','==','pending');
-  const filters=[where,fs.orderBy(fs.documentId()),fs.limit(25)];
+  const legacy=target===BASE+'/inbox/legacy';
+  const filters=mine()?[fs.where('uid','==',u),fs.orderBy(fs.documentId()),fs.limit(25)]
+    :legacy?[fs.where('status','==','pending'),fs.orderBy(fs.documentId()),fs.limit(25)]
+    :[fs.orderBy(target.endsWith('/speak')?'pendingSpeakAt':'pendingWriteAt'),fs.limit(25)];
   if(more&&next)filters.push(fs.startAfter(next));
   const docs=await fs.getDocs(fs.query(fs.collection(db,COL),...filters));
   if(g!==generation||location.hash!==target)return;
   if(more)cursor=next;else cursor=null;
   next=docs.size===25?docs.docs.at(-1):null;
-  rows=docs.docs.map(d=>({id:d.id,...d.data()}));
+  rows=docs.docs.map(d=>({id:d.id,...d.data()})).filter(d=>!legacy||d.schema===1);
 }
 async function work(fn){
   if(waiting)return;
@@ -101,9 +118,9 @@ export function setDraft(value){
 async function submit(consent){
   if(!draft||!consent||!current?.emailVerified)throw Error('missing-answer');
   if(!enabled)throw Error('disabled');
-  if(!invited)throw Error('permission-denied');
+  if(!maySubmit())throw Error('permission-denied');
   const {fs}=api,u=current.uid,d=draft;
-  const data={uid:u,mode:d.mode,level:d.level,round:d.round,module:d.module,taskIndex:d.taskIndex,status:'pending',schema:1,consent:1,createdAt:fs.serverTimestamp()};
+  const data={uid:u,mode:d.mode,level:d.level,round:d.round,module:d.module,taskIndex:d.taskIndex,status:'pending',schema:2,consent:1,createdAt:fs.serverTimestamp(),[d.module==='write'?'pendingWriteAt':'pendingSpeakAt']:fs.serverTimestamp()};
   let answer;
   if(d.module==='write'){
     if(!d.text?.trim())throw Error('missing-answer');
@@ -116,14 +133,36 @@ async function submit(consent){
   }
   abortOnAccount(u);
   if(location.hash!==BASE+'/submit'||draft!==d)return;
-  const batch=fs.writeBatch(db);
-  batch.set(ref(d.id),data);batch.set(body(d.id),answer);
-  try {await batch.commit();}
-  catch(e){
-    abortOnAccount(u);
-    // Same ticket on retry; an already committed batch cannot be overwritten.
-    const prior=await fs.getDoc(ref(d.id)).catch(()=>null);
-    if(prior?.data()?.uid!==u)throw e;
+  const day=kstDay();
+  const dailyRef=dailyDoc(u,day), overrideRef=fs.doc(db,'deGradingLimits',u);
+  const [own,limitDoc]=await Promise.all([fs.getDoc(dailyRef),fs.getDoc(overrideRef)]);
+  daily=kmatch(limitDoc.data()?.daily);used=own.data()?.count||0;
+  abortOnAccount(u);
+  if(location.hash!==BASE+'/submit'||draft!==d)return;
+  if(day!==kstDay())throw Error('day-changed');
+  const known=used>=daily?await fs.getDoc(ref(d.id)).catch(()=>null):null;
+  if(used>=daily&&known?.data()?.uid!==u)throw Error('daily-limit');
+  if(!known?.exists()){
+    const dayFields={day:fs.Timestamp.fromMillis(day),count:fs.increment(1),lastAt:fs.serverTimestamp(),lastId:d.id};
+    const batch=fs.writeBatch(db);
+    batch.set(ref(d.id),data);batch.set(body(d.id),answer);
+    batch.set(dailyRef,dayFields,{merge:true});
+    batch.set(fs.doc(db,'deGradingDaily',String(day)),{...dayFields,speak:fs.increment(d.module==='speak'?1:0)},{merge:true});
+    try {await batch.commit();}
+    catch(e){
+      abortOnAccount(u);
+      const prior=await fs.getDoc(ref(d.id)).catch(()=>null);
+      if(prior?.data()?.uid!==u){
+        if(e?.code==='permission-denied'){
+          if(day!==kstDay())throw Error('day-changed');
+          const latest=await fs.getDoc(dailyRef).catch(()=>null);
+          used=latest?.data()?.count??used;
+          if(used>=daily)throw Error('daily-limit');
+          throw Error('queue-limit');
+        }
+        throw e;
+      }
+    }
   }
   abortOnAccount(u);
   if(location.hash!==BASE+'/submit'||draft!==d)return;
@@ -143,14 +182,14 @@ async function promptFor(d){
   return task;
 }
 async function openAnswer(id){
-  if(!role||location.hash!==BASE+'/inbox'||!allowedId(id))return;
+  if(!role||!ia()||!allowedId(id))return;
   const {fs}=api,u=current.uid,g=generation;
   const row=rows.find(r=>r.id===id);
   if(!row||row.status!=='pending')return;
   active=null;wipeAudio();
   const [a,task]=await Promise.all([fs.getDoc(body(id)),promptFor(row)]);
   abortOnAccount(u);
-  if(g!==generation||location.hash!==BASE+'/inbox'||!role)return;
+  if(g!==generation||!ia()||!role)return;
   const raw=a.data();
   if(!raw)throw Error('missing-answer');
   if(row.module==='speak'){
@@ -163,11 +202,12 @@ const description=r=>r.level.toUpperCase()+' · '+(r.mode==='mock'?'모의고사
 function showSubmit(){
   if(!draft)return '<p>모의고사나 연습의 쓰기·말하기 화면으로 돌아가 답안을 선택해 주세요.</p>';
   if(!enabled)return '<p>비공개 채점 준비 중이에요. 지금은 답안이나 녹음이 전송되지 않아요.</p>';
-  if(!invited)return '<p>관리자가 초대한 계정만 제출할 수 있어요. 이 계정은 아직 제출 권한이 없어요.</p>';
+  if(!maySubmit())return googleOpen?'<p>이 기능은 이메일이 확인된 Google 로그인 계정으로 제출할 수 있어요.</p>':'<p>관리자가 초대한 계정만 제출할 수 있어요. 이 계정은 아직 제출 권한이 없어요.</p>';
   return '<section class="exam-card"><h2>'+h(description(draft))+'</h2><p>제출한 답안은 본인과 초대된 채점 담당자만 볼 수 있어요. 채점에 비서도치의 AI 피드백이 사용될 수 있어요. 이름·연락처 등 불필요한 개인정보는 답안에서 빼 주세요. 제출함에서 삭제할 수 있어요.</p>'
-    +'<p>공식 시험 점수가 아닌 연습 피드백이에요.'+(draft.module==='speak'?' 녹음은 최대 700 KiB예요.':'')+'</p>'
+    +'<p>오늘 '+used+' / '+daily+'건 사용(쓰기·말하기 합산). 한국시간 자정에 초기화해요.</p>'
+    +'<p>공식 시험 점수가 아닌 연습 피드백이에요.'+(draft.module==='speak'?' 현재 녹음 '+(draft.clip?Math.ceil(draft.clip.size/1024)+' KiB':'없음')+' / 제한 700 KiB. 용량이 크면 돌아가서 더 짧게 녹음해 주세요.':'')+'</p>'
     +'<label><input type="checkbox" id="de-review-consent"> 채점을 위한 답안'+(draft.module==='speak'?' 녹음':'')+' 전송에 동의합니다.</label>'
-    +'<div class="de-controls">'+btn('submit','비공개로 제출','class="primary" disabled')+'</div></section>';
+    +'<div class="de-controls">'+btn('submit','비공개로 제출','class="primary" disabled'+(draft.module==='speak'&&(!draft.clip||draft.clip.size>MAX_AUDIO)?' data-quota-block="1"':''))+'</div></section>';
 }
 function resultView(r){
   if(r.status!=='graded'||!r.result)return '<p>채점 대기 중</p>';
@@ -197,7 +237,7 @@ function review(){
     +btn('grade','결과 확정','class="primary"')+'</form></section>';
 }
 async function grade(values){
-  if(location.hash!==BASE+'/inbox'||!role||!active)return;
+  if(!ia()||!role||!active)return;
   const {fs}=api,u=current.uid,r=active.row;
   const audioReviewed=r.module==='speak'&&values.has('audioReviewed');
   const num=k=>/^[012]$/.test(String(values.get(k)))?Number(values.get(k)):null;
@@ -205,11 +245,11 @@ async function grade(values){
     pronunciation:audioReviewed?num('pronunciation'):null,feedback:String(values.get('feedback')||'').trim(),audioReviewed};
   if(out.task===null||out.coherence===null||out.language===null||(audioReviewed&&out.pronunciation===null)||!out.feedback)throw Error('bad-result');
   abortOnAccount(u);
-  await fs.updateDoc(ref(r.id),{status:'graded',result:out,gradedAt:fs.serverTimestamp(),reviewerUid:u});
+  await fs.updateDoc(ref(r.id),{status:'graded',result:out,gradedAt:fs.serverTimestamp(),reviewerUid:u,pendingWriteAt:fs.deleteField(),pendingSpeakAt:fs.deleteField()});
   abortOnAccount(u);await listing(false);notice='결과를 저장했어요. 제출자가 앱에서 확인할 수 있어요.';
 }
 export function render(hash){
-  const inbox=hash===BASE+'/inbox';
+  const inbox=ia(hash), lane=hash.endsWith('/speak')?'말하기':hash.endsWith('/legacy')?'이전 접수':'쓰기';
   const title=hash===BASE+'/submit'?'비공개 채점 제출':inbox?'채점 대기함':'내 채점 결과';
   let content='';
   if(waiting) content+='<p role="status">확인하고 있어요…</p>';
@@ -221,7 +261,7 @@ export function render(hash){
       if(hash===BASE+'/submit')content+=showSubmit();
       else if(inbox&&!role)content+='<p>채점 담당자로 등록된 계정만 제출을 열 수 있어요.</p>';
       else content+=(!enabled&&!inbox?'<p>새 제출은 아직 받지 않아요.</p>':'')+btn('refresh','새로고침')
-        +(inbox?'<p>새 제출은 이 비공개 대기함으로 들어와요. 대기 중 '+rows.length+(next?'건 이상':'건')+'입니다.</p>':'')
+        +(inbox?'<nav class="de-teil-filter" aria-label="채점 대기 유형">'+[[BASE+'/inbox','쓰기'],[BASE+'/inbox/speak','말하기'],[BASE+'/inbox/legacy','이전 접수']].map(([dest,name])=>'<a class="level-chip"'+(hash===dest?' aria-current="page"':'')+' href="'+dest+'">'+name+'</a>').join('')+'</nav><p>'+lane+' 대기 중 '+rows.length+(next?'건 이상':'건')+'입니다.</p>':'')
         +review()+list(inbox)+(next?btn('more','다음 25건'):'')+(cursor?btn('refresh','처음으로'):'');
       content+='<div class="de-controls">'+(inbox?'<a href="'+BASE+'">내 채점 결과</a>':role?'<a href="'+BASE+'/inbox">채점 대기함</a>':'')
         +btn('logout','로그아웃')+'</div>';
@@ -235,7 +275,7 @@ export function mount(host,redraw){
   host.addEventListener('change',e=>{
     if(e.target.id==='de-review-consent'){
       const send=host.querySelector('[data-de-review="submit"]');
-      if(send)send.disabled=!e.target.checked;
+      if(send)send.disabled=!e.target.checked || send.dataset.quotaBlock==='1';
     }
   });
   host.addEventListener('submit',e=>{if(e.target.id==='de-review-result')e.preventDefault();});

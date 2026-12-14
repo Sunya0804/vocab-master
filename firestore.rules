@@ -61,6 +61,50 @@ service cloud.firestore {
         && exists(/databases/$(database)/documents/deGradingMembers/$(request.auth.uid))
         && get(/databases/$(database)/documents/deGradingMembers/$(request.auth.uid)).data.active == true;
     }
+    function googleOpen() {
+      return get(/databases/$(database)/documents/deGradingControl/config).data.get('googleOpen', false) == true;
+    }
+    function googleUser() {
+      return verified() && request.auth.token.firebase.sign_in_provider == 'google.com';
+    }
+    function submitter() {
+      return (googleOpen() && googleUser()) || (!googleOpen() && invited());
+    }
+    function gradingDay() { return (request.time + duration.value(9, 'h')).date() - duration.value(9, 'h'); }
+    function dayKey() { return string(gradingDay().toMillis()); }
+    function quotaPath(uid) { return /databases/$(database)/documents/deGradingDailyUsers/$(uid)/days/$(dayKey()); }
+    function poolPath() { return /databases/$(database)/documents/deGradingDaily/$(dayKey()); }
+    function limitPath(uid) { return /databases/$(database)/documents/deGradingLimits/$(uid); }
+    function userLimit(uid) {
+      let limit = get(limitPath(uid));
+      return limit != null && limit.data.daily is int && limit.data.daily >= 4 && limit.data.daily <= 20
+        ? limit.data.daily : 3;
+    }
+    function freshTouch(path, id) {
+      return getAfter(path).data.lastId == id
+        && getAfter(path).data.lastAt == request.time
+        && (!exists(path) || get(path).data.lastAt != request.time);
+    }
+    function paidByCounters(id) {
+      return freshTouch(quotaPath(request.auth.uid), id) && freshTouch(poolPath(), id);
+    }
+    function oldCount(old) { return old == null ? 0 : old.count; }
+    function oldSpeech(old) { return old == null ? 0 : old.speak; }
+    function receipt(counter) {
+      let entry = getAfter(submissionPath(counter.lastId)).data;
+      return entry.schema == 2 && entry.uid == request.auth.uid && entry.createdAt == request.time;
+    }
+    function validCounter(counter, old, withSpeech) {
+      let fields = withSpeech ? ['day','count','lastAt','lastId','speak'] : ['day','count','lastAt','lastId'];
+      return counter.keys().hasAll(fields) && counter.keys().hasOnly(fields)
+        && counter.day == gradingDay() && counter.lastAt == request.time
+        && counter.lastId is string && counter.lastId.matches('^[0-9a-f-]{36}$')
+        && counter.count is int && counter.count == oldCount(old) + 1 && receipt(counter);
+    }
+    function queueTag(d) {
+      return (d.module == 'write' && d.get('pendingWriteAt', null) == request.time && !('pendingSpeakAt' in d))
+        || (d.module == 'speak' && d.get('pendingSpeakAt', null) == request.time && !('pendingWriteAt' in d));
+    }
     function reviewer() {
       return verified()
         && exists(/databases/$(database)/documents/deGradingReviewers/$(request.auth.uid))
@@ -77,14 +121,16 @@ service cloud.firestore {
     }
     function validSubmission(id, d) {
       let keys = ['uid','mode','level','round','module','taskIndex','status','schema','consent','createdAt'];
-      return id.matches('^[0-9a-f-]{36}$')
-        && d.keys().hasAll(keys) && d.keys().hasOnly(keys)
+      return id.matches('^[0-9a-f-]{36}$') && d.keys().hasAll(keys)
+        && ((d.schema == 1 && !googleOpen() && d.keys().hasOnly(keys))
+          || (d.schema == 2 && d.keys().hasOnly(keys.concat(['pendingWriteAt','pendingSpeakAt']))
+            && queueTag(d) && paidByCounters(id)))
         && d.uid == request.auth.uid
         && d.mode in ['mock','practice'] && d.level in ['a1','a2','b1','b2','c1','c2']
         && d.round is int && d.round >= 1
         && d.round <= (d.mode == 'mock' ? 5 : (d.level in ['a1','a2'] ? 9 : 8))
         && d.module in ['write','speak'] && d.taskIndex is int && d.taskIndex >= 0 && d.taskIndex <= 2
-        && d.status == 'pending' && d.schema == 1 && d.consent == 1 && d.createdAt == request.time;
+        && d.status == 'pending' && d.consent == 1 && d.createdAt == request.time;
     }
     function legalScore(n) { return n is int && n >= 0 && n <= 2; }
     function validResult(v, module) {
@@ -108,15 +154,35 @@ service cloud.firestore {
       allow get: if verified() && owner(uid);
       // No client can grant or revoke a reviewer role.
     }
+    match /deGradingLimits/{uid} {
+      allow get: if verified() && owner(uid);
+      // The Firebase project administrator is the only grant path.
+    }
+    match /deGradingDailyUsers/{uid}/days/{dateKey} {
+      allow get: if verified() && owner(uid);
+      allow create, update: if verified() && owner(uid) && dateKey == dayKey()
+        && validCounter(request.resource.data, resource == null ? null : resource.data, false)
+        && request.resource.data.count <= userLimit(uid);
+    }
+    match /deGradingDaily/{dateKey} {
+      allow get: if reviewer();
+      allow create, update: if verified() && dateKey == dayKey()
+        && validCounter(request.resource.data, resource == null ? null : resource.data, true)
+        && request.resource.data.count <= 60
+        && request.resource.data.speak is int && request.resource.data.speak <= 12
+        && request.resource.data.speak == oldSpeech(resource == null ? null : resource.data)
+          + (getAfter(submissionPath(request.resource.data.lastId)).data.module == 'speak' ? 1 : 0);
+    }
     match /deGradingSubmissions/{id} {
       allow get: if verified() && (owner(resource.data.uid) || reviewer());
       allow list: if verified() && request.query.limit <= 25
         && (owner(resource.data.uid) || reviewer());
-      allow create: if invited() && gradingEnabled() && validSubmission(id, request.resource.data)
+      allow create: if gradingEnabled() && submitter() && validSubmission(id, request.resource.data)
         && existsAfter(answerPath(id));
       allow update: if reviewer() && resource.data.status == 'pending'
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','result','gradedAt','reviewerUid'])
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','result','gradedAt','reviewerUid','pendingWriteAt','pendingSpeakAt'])
         && request.resource.data.status == 'graded'
+        && !('pendingWriteAt' in request.resource.data) && !('pendingSpeakAt' in request.resource.data)
         && request.resource.data.reviewerUid == request.auth.uid
         && request.resource.data.gradedAt == request.time
         && validResult(request.resource.data.result, resource.data.module);
@@ -132,7 +198,7 @@ service cloud.firestore {
         }
         allow get: if verified()
           && (reviewer() || owner(get(submissionPath(id)).data.uid));
-        allow create: if invited() && gradingEnabled() && !exists(submissionPath(id))
+        allow create: if verified() && !exists(submissionPath(id))
           && getAfter(submissionPath(id)).data.uid == request.auth.uid
           && validAnswer(request.resource.data, getAfter(submissionPath(id)).data.module);
         allow delete: if verified() && owner(get(submissionPath(id)).data.uid) && !existsAfter(submissionPath(id));
