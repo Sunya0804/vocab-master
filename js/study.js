@@ -334,7 +334,7 @@
   const cardStudyHash = (pkgId, day) => `#/cards/${path(pkgId)}/${escape(day)}`;
 
   function cardCheckpoint(pkgId, day, words) {
-    const unit = Core.cardUnitKey(day), deck = Core.cardDeckSignature(words);
+    const unit = Core.cardUnitKey(day), deck = Core.cardDeckSignature(words, pkgId);
     if (unit === null || !deck || !/^[\w.-]{1,128}$/.test(pkgId)) return null;
     const stored = Core.cardDraftFor(state, pkgId, unit, words);
     return {key:`${pkgId}:${unit}`, pkg:pkgId, unit, deck, total:words.length, stored,

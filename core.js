@@ -132,7 +132,7 @@
     if (field === 'wrong' && !isWrongEntry(entry)) return false;
     if (field !== 'wrong' && !learningChecks[field](id, entry)) return false;
     return id === wordId(entry.pkg, entry.en) && entry.en === card.head
-      && (field === 'review' || entry.ko === card.gloss)
+      && (field === 'review' || entry.ko === card.gloss || entry.ko === card.previousGloss)
       && (field !== 'wrong' || !entry.pos || entry.pos === card.pos);
   }
 
@@ -360,10 +360,14 @@
     return Number.isSafeInteger(n) ? match[1] + n : null;
   }
 
-  function cardDeckSignature(words) {
+  function cardDeckSignature(words, pkgId) {
     if (!Array.isArray(words) || words.length < 2 || words.length > CARD_DRAFT_WORD_LIMIT) return null;
     if (words.some(function (word) { return !Array.isArray(word) || typeof word[0] !== 'string' || typeof word[1] !== 'string'; })) return null;
-    var signature = JSON.stringify(words.map(function (word) { return [word[0], word[1], typeof word[2] === 'string' ? word[2] : '']; }));
+    var catalog = germanCatalog();
+    var signature = JSON.stringify(words.map(function (word) {
+      var gloss = catalog?.historicalGloss?.(pkgId, word) || word[1];
+      return [word[0], gloss, typeof word[2] === 'string' ? word[2] : ''];
+    }));
     return signature.length <= CARD_DRAFT_SIGNATURE_LIMIT ? signature : null;
   }
 
@@ -382,7 +386,7 @@
     var unit = cardUnitKey(day), key = pkgId + ':' + unit;
     var draft = unit !== null && state.cardDrafts && state.cardDrafts[key];
     if (!validCardDraft(key, draft) || !Array.isArray(words) || words.length !== draft.total) return null;
-    return cardDeckSignature(words) === draft.deck ? draft : null;
+    return cardDeckSignature(words, pkgId) === draft.deck ? draft : null;
   }
 
   var DEFAULT_GOAL = 20;

@@ -491,7 +491,7 @@
         const unit = Core.studyUnit(book, draft.unit);
         if (unit && Core.cardDraftFor(state, pkg.id, draft.unit, unit.words)) continue;
         const original = Core.studyUnit(pkg, draft.unit);
-        const deck = word && unit && Core.cardDeckSignature(unit.words);
+        const deck = word && unit && Core.cardDeckSignature(unit.words, pkg.id);
         if (deck && original && Core.cardDraftFor(state, pkg.id, draft.unit, original.words))
           next.cardDrafts[key] = {...draft, deck};
         else delete next.cardDrafts[key];

@@ -717,10 +717,15 @@
     {"head":"verantwortlich","gloss":"책임이 있는","pos":"형","grammar":{"family":[["verantworten","책임지다"],["die Verantwortung","책임"]]}},
   ];
   const index = new Map(entries.map(item => [item.head,item]));
+  const reviewedGlosses = new Map([["als",["~보다(비교); ~로서(직업·역할); ~했을 때(과거의 한 번)","접/전","~보다; ~했을 때; ~로서"]],["verlesen",["(공식적으로) 낭독하다; (재귀) 잘못 읽다","동","낭독하다; 읽다가 잘못 읽다"]],["einräumen",["(사실·잘못을) 인정하다; (권리·기회 등을) 부여하다; 안에 넣어 정리하다","동","인정하다; 허용하다; 안에 넣다"]],["sich zuziehen",["상처를 입다; 병에 걸리다; 남의 분노·비난을 사다","동","상처나 병을 얻다; 남의 감정을 사다"]],["beschuldigen",["누군가에게 혐의를 제기하다; 누군가가 잘못했다고 비난하다","동","혐의를 씌우다; 비난하다"]]]);
   function lookup(word, language='de') {
     if(typeof language !== 'string' || !/^de(?:[-_]|$)/i.test(language) || !Array.isArray(word)) return null;
     const entry = index.get(word[0]);
-    return entry && word[1] === entry.gloss && word[2] === entry.pos ? entry : null;
+    if (!entry || word[2] !== entry.pos) return null;
+    const approved = reviewedGlosses.get(word[0]);
+    if (word[1] === entry.gloss) return entry;
+    return approved && approved[0] === word[1] && approved[1] === word[2] && approved[2] === entry.gloss
+      ? {...entry, gloss:word[1]} : null;
   }
   return {lookup};
 });

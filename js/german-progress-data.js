@@ -387,7 +387,7 @@
 ["können","~할 수 있다","동",63],
 ["das Konto","은행 계좌","명",63],
 ["der Kopf","머리","명",63],
-["kosten","비용이 들다; 맛보다의 오스트리아 용법","동",63],
+["kosten","비용이 들다; 값이 ~이다","동",63],
 ["krank","아픈, 병든","형",63],
 ["kriegen","받다, 얻다, 구어 표현","동",63],
 ["die Küche","부엌","명",63],
@@ -671,8 +671,8 @@
 ["wichtig","중요한","형",63],
 ["wie","어떻게, 얼마나; ~처럼","부/접",63],
 ["wiederholen","반복하다, 복습하다","동",63],
-["das Wiederhören","전화로 다시 이야기함","명",63],
-["das Wiedersehen","다시 만남, 재회","명",63],
+["das Wiederhören","전화 끝인사: 안녕히 계세요; 이만 끊을게요","명",63],
+["das Wiedersehen","다시 만남, 재회; 작별 인사: 안녕히 가세요·계세요","명",63],
 ["wie viel","얼마나 많은, 얼마","대/부",63],
 ["willkommen","환영받는, 어서 오세요","형/감",63],
 ["der Wind","바람","명",63],
@@ -828,10 +828,10 @@
 ["euch","너희를; 너희에게","대",63],
 ["ihnen / Ihnen","그들에게; 당신에게(대문자는 존칭 여격)","대",63],
 ["abschließen","잠그다; 끝마치다","동",62],
-["die Ahnung","짐작, 막연한 생각","명",62],
+["die Ahnung","짐작, 알고 있는 바; (부정 표현) 전혀 모르다","명",62],
 ["aktiv","활동적인, 적극적인","형",62],
 ["aktuell","현재의, 최신의","형",62],
-["als","~보다; ~했을 때; ~로서","접/전",62],
+["als","~보다(비교); ~로서(직업·역할); ~했을 때(과거의 한 번)","접/전",62],
 ["die Ampel","신호등","명",62],
 ["ändern","바꾸다, 달라지다","동",62],
 ["anders","다르게, 다른","부",62],
@@ -879,7 +879,7 @@
 ["der Berg","산","명",62],
 ["berichten","보고하다, 보도하다","동",62],
 ["berühmt","유명한","형",62],
-["der Bescheid","통지, 결정 통보","명",62],
+["der Bescheid","통지, 결정 통보; (관용 표현) 알려 주다","명",62],
 ["beschreiben","묘사하다, 설명하다","동",62],
 ["beschweren","불평하다, 항의하다, 재귀 용법","동",62],
 ["besonders","특히, 특별히","부",62],
@@ -1104,7 +1104,7 @@
 ["der Löffel","숟가락","명",62],
 ["die Lüge","거짓말","명",62],
 ["lügen","거짓말하다","동",62],
-["die Lust","의욕, 하고 싶은 마음","명",62],
+["die Lust","의욕, 하고 싶은 마음; ~이 당김","명",62],
 ["der Magen","위, 위장","명",62],
 ["die Mailbox","음성 사서함, 메일함","명",62],
 ["mal","한 번, 가볍게 부탁할 때 쓰는 말","부",62],
@@ -1120,7 +1120,7 @@
 ["die Meinung","의견","명",62],
 ["meistens","대개, 대부분","부",62],
 ["die Menge","양, 수량","명",62],
-["merken","알아차리다, 기억하다","동",62],
+["merken","알아차리다; (재귀) ~을 기억하다, 기억해 두다","동",62],
 ["die Messe","박람회","명",62],
 ["das Messer","칼","명",62],
 ["mindestens","적어도, 최소한","부",62],
@@ -1208,7 +1208,7 @@
 ["reich","부유한, 풍부한","형",62],
 ["der Reifen","타이어","명",62],
 ["die Reihe","줄, 열, 연속","명",62],
-["die Reinigung","청소, 세탁","명",62],
+["die Reinigung","청소, 세탁; 세탁소","명",62],
 ["reiten","말을 타다","동",62],
 ["renovieren","보수하다, 새로 단장하다","동",62],
 ["der Rentner","남자 은퇴자, 연금 수령자","명",62],
@@ -1585,7 +1585,7 @@
 ["die Technikerin","여자 기술자","명",62],
 ["die Mama","엄마","명",62],
 ["der Papa","아빠","명",62],
-["getrennt","분리된; 따로","형/부",62],
+["getrennt","분리된, 따로; 별거 중인","형/부",62],
 ["abbiegen","방향을 꺾다; 회전하다","동",60],
 ["die Abbildung","삽화, 도해","명",60],
 ["das Abenteuer","모험","명",60],
@@ -3555,13 +3555,13 @@
 ["die Drei","숫자 3, 성적의 3등급","명",60],
 ["die Vier","숫자 4, 성적의 4등급","명",60],
 ["die Fünf","숫자 5, 성적의 5등급","명",60],
-["die Sechs","숫자 6, 성적의 6등급","명",60],
+["die Sechs","숫자 6; 독일 학교 성적의 6점(최하)","명",60],
 ["der Einser","성적 1등급, 오스트리아 표현","명",60],
 ["der Zweier","성적 2등급, 오스트리아·스위스 표현","명",60],
 ["der Dreier","성적 3등급, 오스트리아·스위스 표현","명",60],
 ["der Vierer","성적 4등급, 오스트리아·스위스 표현","명",60],
 ["der Fünfer","성적 5등급, 오스트리아·스위스 표현","명",60],
-["der Sechser","성적 6등급, 스위스 표현","명",60],
+["der Sechser","스위스 학교 성적의 6점(최고)","명",60],
 ["der Einer","성적 1등급, 스위스 표현","명",60],
 ["Griechenland","그리스","명",60],
 ["der Grieche","그리스인 남자","명",60],
@@ -3641,7 +3641,7 @@
 ["beitreten","가입하다","동",56],
 ["werben","광고하다; 모집하다","동",56],
 ["erregen","불러일으키다; 흥분시키다","동",56],
-["kleiden","옷을 입히다; 옷을 입다","동",56],
+["kleiden","옷을 입히다; (재귀) 옷을 입다","동",56],
 ["sich verspäten","늦다; 지각하다","동",56],
 ["einfahren","차량이 들어오다","동",56],
 ["verschwenden","낭비하다","동",56],
@@ -3649,7 +3649,7 @@
 ["sich verloben","약혼하다","동",56],
 ["einweihen","개관하다; 비밀을 알려 주다","동",56],
 ["überreichen","전달하다; 수여하다","동",56],
-["verlesen","낭독하다; 읽다가 잘못 읽다","동",56],
+["verlesen","(공식적으로) 낭독하다; (재귀) 잘못 읽다","동",56],
 ["identifizieren","확인하다; 식별하다","동",56],
 ["geraten","~한 상태에 빠지다","동",56],
 ["bewerten","평가하다","동",56],
@@ -3698,9 +3698,9 @@
 ["regulieren","조절하다; 규제하다","동",56],
 ["beurteilen","판단하다; 평가하다","동",56],
 ["umstellen","전환하다; 위치를 바꾸다","동",56],
-["züchten","사육하다; 재배하여 품종을 기르다","동",56],
+["züchten","(동물) 사육하다, 번식시키다; (식물) 육종하다","동",56],
 ["forschen","연구하다","동",56],
-["verbreiten","퍼뜨리다; 보급하다","동",56],
+["verbreiten","퍼뜨리다, 널리 알리다; (재귀) 퍼지다","동",56],
 ["verknüpfen","연결하다; 연계하다","동",56],
 ["motivieren","동기를 부여하다","동",56],
 ["weltbekannt","세계적으로 유명한","형",56],
@@ -3751,7 +3751,7 @@
 ["das Finale","결승전; 마지막 장면","명",56],
 ["das Aufsehen","세간의 주목; 이목","명",56],
 ["die Zusammensetzung","구성; 합성","명",56],
-["der Ehebruch","간통; 혼인 관계에서의 부정","명",56],
+["der Ehebruch","배우자 외도, 간통","명",56],
 ["die Eheschließung","혼인; 결혼의 성립","명",56],
 ["die Trauung","혼인 의식; 결혼식","명",56],
 ["die Sitte","관습; 풍습","명",56],
@@ -3782,7 +3782,7 @@
 ["der Einsatz","투입; 헌신; 출동","명",56],
 ["die Erwartung","기대; 예상","명",56],
 ["die Konzentration","집중; 농도","명",56],
-["die Verfügung","처분; 명령; 이용 가능 상태","명",56],
+["die Verfügung","(행정기관 등의) 명령, 처분; (고정 표현에서) 이용·사용 가능","명",56],
 ["die Effektivität","효과성; 목표 달성 정도","명",56],
 ["die Beförderung","승진; 운송","명",56],
 ["die Bekämpfung","억제; 퇴치; 대응","명",56],
@@ -3833,7 +3833,7 @@
 ["die Qualitätssteigerung","품질 향상","명",56],
 ["die Selbstorganisation","스스로 일을 조직하고 관리함","명",56],
 ["die Selbstdisziplin","자기 절제; 자기 규율","명",56],
-["die Regelstudienzeit","표준 수학 기간","명",56],
+["die Regelstudienzeit","표준 재학 기간, 학위 과정의 기준 이수 기간","명",56],
 ["die Zugangsvoraussetzung","지원 자격; 진입 조건","명",56],
 ["der Nachweis","증명; 증빙 자료","명",56],
 ["der Arbeitsaufwand","작업에 드는 수고와 시간","명",56],
@@ -3874,7 +3874,7 @@
 ["beispielsweise","예를 들면","부",56],
 ["versetzen","옮기다; 어떤 상태에 빠뜨리다","동",56],
 ["vereinfachen","단순화하다; 쉽게 하다","동",56],
-["verschlechtern","나빠지게 하다; 악화되다","동",56],
+["verschlechtern","악화시키다, 나쁘게 만들다; (재귀) 악화되다","동",56],
 ["erlernen","습득하다; 배워 익히다","동",48],
 ["anordnen","명령하다; 배열하다","동",48],
 ["sich einprägen","기억에 새기다; 깊이 기억되다","동",48],
@@ -4107,11 +4107,14 @@
 ["sich wehren","저항하다; 자신을 방어하다","동",48],
 ["anpassen","맞추다; 적응시키다","동",48]
   ];
+  const previous = new Map(([["Schiffbruch erleiden","(비유) 계획·시도 등이 실패하다; (문자 그대로) 배가 난파하다","동","완전히 실패하다; 난파하다",32],["Verdacht hegen","수상한 일이 실제로 있었을 것이라고 의심하다","동","의심을 품다",32],["Zweifel hegen","사실이나 신뢰성에 의문을 품다; 확신하지 못하다","동","의심을 품다",32],["als","~보다(비교); ~로서(직업·역할); ~했을 때(과거의 한 번)","접/전","~보다; ~했을 때; ~로서",62],["beschuldigen","누군가에게 혐의를 제기하다; 누군가가 잘못했다고 비난하다","동","혐의를 씌우다; 비난하다",32],["bestechend","매우 설득력 있는; 탁월해서 눈길을 끄는","형","아주 설득력 있는; 마음을 사로잡는",32],["das Eigentum","소유권; 소유물·재산","명","소유; 소유 재산",32],["das Tauziehen","줄다리기; (비유) 서로 주도권을 다투는 힘겨루기","명","줄다리기; 장기간의 힘겨루기",32],["das Wiederhören","전화 끝인사: 안녕히 계세요; 이만 끊을게요","명","전화로 다시 이야기함",63],["das Wiedersehen","다시 만남, 재회; 작별 인사: 안녕히 가세요·계세요","명","다시 만남, 재회",63],["der Bescheid","통지, 결정 통보; (관용 표현) 알려 주다","명","통지, 결정 통보",62],["der Ehebruch","배우자 외도, 간통","명","간통; 혼인 관계에서의 부정",56],["der Schiffbruch","난파; (관용 표현에서) 실패","명","난파; 큰 실패",32],["der Sechser","스위스 학교 성적의 6점(최고)","명","성적 6등급, 스위스 표현",60],["die Abfuhr","(쓰레기 등의) 수거·반출; 단호한 거절; (스포츠) 큰 패배","명","반출; 단호한 거절",32],["die Ahnung","짐작, 알고 있는 바; (부정 표현) 전혀 모르다","명","짐작, 막연한 생각",62],["die Fassung","(문서·작품의) 판본·버전; 표현·문구; 침착함","명","침착함; 판본; 표현 방식",32],["die Lust","의욕, 하고 싶은 마음; ~이 당김","명","의욕, 하고 싶은 마음",62],["die Regelstudienzeit","표준 재학 기간, 학위 과정의 기준 이수 기간","명","표준 수학 기간",56],["die Reinigung","청소, 세탁; 세탁소","명","청소, 세탁",62],["die Sechs","숫자 6; 독일 학교 성적의 6점(최하)","명","숫자 6, 성적의 6등급",60],["die Verfügung","(행정기관 등의) 명령, 처분; (고정 표현에서) 이용·사용 가능","명","처분; 명령; 이용 가능 상태",56],["einräumen","(사실·잘못을) 인정하다; (권리·기회 등을) 부여하다; 안에 넣어 정리하다","동","인정하다; 허용하다; 안에 넣다",32],["getrennt","분리된, 따로; 별거 중인","형/부","분리된; 따로",62],["kleiden","옷을 입히다; (재귀) 옷을 입다","동","옷을 입히다; 옷을 입다",56],["kosten","비용이 들다; 값이 ~이다","동","비용이 들다; 맛보다의 오스트리아 용법",63],["lauschen","귀를 기울여 자세히 듣다; 때로는 몰래 엿듣다","동","귀 기울여 듣다",32],["merken","알아차리다; (재귀) ~을 기억하다, 기억해 두다","동","알아차리다, 기억하다",62],["schier","거의, 사실상(어떤 상태에 가까울 정도로 강하게 강조)","부","도저히라는 뜻의 강한 강조; 거의",32],["sich vergreifen","남의 재산에 함부로 손대다; 남에게 폭력을 가하다; 말투나 표현을 잘못 고르다","동","남의 물건에 손대다; 부적절하게 행동하다",32],["sich zuziehen","상처를 입다; 병에 걸리다; 남의 분노·비난을 사다","동","상처나 병을 얻다; 남의 감정을 사다",32],["unterlaufen","실수 등이 생기다; (규정·제재 등을) 우회해 무력화하다","동","실수가 발생하다; 방해하다",32],["verbreiten","퍼뜨리다, 널리 알리다; (재귀) 퍼지다","동","퍼뜨리다; 보급하다",56],["verlesen","(공식적으로) 낭독하다; (재귀) 잘못 읽다","동","낭독하다; 읽다가 잘못 읽다",56],["verschlechtern","악화시키다, 나쁘게 만들다; (재귀) 악화되다","동","나빠지게 하다; 악화되다",56],["zumal","특히 ~이기 때문에; 더구나 ~이므로","접","특히 ~이므로",32],["züchten","(동물) 사육하다, 번식시키다; (식물) 육종하다","동","사육하다; 재배하여 품종을 기르다",56]]).map(([head,gloss,pos,previousGloss,mask]) =>
+    [head,Object.freeze({gloss,pos,previousGloss,mask})]));
   const byId = new Map(), byHead = new Map();
   for (const [head, gloss, pos, mask] of cards) {
-    const id = 'de-card:' + JSON.stringify([head, gloss, pos]);
+    const previousGloss = previous.get(head)?.previousGloss;
+    const id = 'de-card:' + JSON.stringify([head, previousGloss || gloss, pos]);
     const books = levels.filter((_, i) => mask & (1 << i));
-    const item = Object.freeze({id, head, gloss, pos, books:Object.freeze(books)});
+    const item = Object.freeze({id, head, gloss, previousGloss, pos, books:Object.freeze(books)});
     byId.set(id,item);
     for (const book of books) byHead.set(book + ':' + head, item);
   }
@@ -4121,7 +4124,13 @@
     lookup(pkg, word) {
       if (!/^german-(?:a[12]|b[12]|c[12])$/.test(pkg) || !Array.isArray(word)) return undefined;
       const item = byHead.get(pkg + ':' + word[0]);
-      return item?.gloss === word[1] && item?.pos === word[2] && item ? item : undefined;
+      return item && item.pos === word[2] && (item.gloss === word[1] || item.previousGloss === word[1]) ? item : undefined;
+    },
+    historicalGloss(pkg, word) {
+      if (typeof pkg !== 'string' || !Array.isArray(word)) return undefined;
+      const entry = previous.get(word[0]), level = levels.indexOf(pkg);
+      if (entry && level >= 0 && (entry.mask & (1 << level)) && entry.pos === word[2] &&
+          (entry.gloss === word[1] || entry.previousGloss === word[1])) return entry.previousGloss;
     }
   });
 });
