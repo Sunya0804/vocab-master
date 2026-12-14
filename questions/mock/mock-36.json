@@ -6575,7 +6575,7 @@
           },
           {
             "type": "inference",
-            "q": "How much will the hearing stage cost?",
+            "q": "How much will Harrington Legal charge for Stage 3, excluding court fees and copying costs?",
             "choices": [
               "$3,400",
               "$3,800",
@@ -6584,7 +6584,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "심리 단계 비용은 얼마인가?",
+              "q": "법원 비용과 복사비를 제외한 해링턴 법률 사무소의 3단계 보수는 얼마인가?",
               "choices": [
                 "3,400달러",
                 "3,800달러",
@@ -6762,7 +6762,7 @@
           },
           {
             "type": "detail",
-            "q": "What is required before any listing can be published?",
+            "q": "Which document is explicitly required for every listing before publication?",
             "choices": [
               "A signed tenancy agreement",
               "Three photographs of the unit",
@@ -6771,7 +6771,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "어떤 등록이든 게시되기 전에 필요한 것은?",
+              "q": "모든 매물에 대해 게시 전에 반드시 제출하도록 명시된 서류는 무엇인가?",
               "choices": [
                 "서명된 임대차 계약서",
                 "공간 사진 세 장",
@@ -6849,5 +6849,6 @@
         ]
       }
     ]
-  }
+  },
+  "revision": 1
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 257,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -224,14 +224,14 @@
     "2": [
       {
         "type": "negative-tag",
-        "q": "The little bookshop didn't sell us the painting rights as well, did it?",
+        "q": "The little bookshop didn’t sell us the right to reproduce the painting as well, did it?",
         "choices": [
           "Did the publisher sell the entire run?",
           "No, we bought only the framed print.",
           "We painted the bookshop last year."
         ],
         "ko": {
-          "q": "그 작은 서점이 그림 사용권까지 우리에게 판 건 아니죠?",
+          "q": "그 작은 서점에서 그림의 복제권까지 판 건 아니죠?",
           "choices": [
             "출판사가 발행분을 전부 팔았나요?",
             "맞아요. 액자에 든 인쇄물만 샀어요.",
@@ -257,7 +257,7 @@
         "type": "wh",
         "q": "Whose sketches can be reproduced in the residents' newsletter?",
         "choices": [
-          "Only artists who signed the release.",
+          "Only sketches by artists who signed the release.",
           "We reproduce the newsletter in black ink.",
           "They sketched the residents' garden."
         ],
@@ -475,15 +475,15 @@
         "q": "Can the new counter tell people walking in from people walking out?",
         "choices": [
           "We walked out before the final song.",
-          "The arrows on its display show both directions.",
+          "It shows a separate count for each direction.",
           "The counter was moved near the exit."
         ],
         "ko": {
           "q": "새 계수기는 들어오는 사람과 나가는 사람을 구분할 수 있어요?",
           "choices": [
             "마지막 곡 전에 걸어 나갔어요.",
-            "표시창 화살표가 두 방향을 각각 보여 줘요.",
-            "안내대는 출구 가까이 옮겼어요."
+            "들어오는 사람과 나가는 사람의 수를 따로 보여 줘요.",
+            "계수기는 출입구 가까이 옮겼어요."
           ]
         },
         "answer": 1,
@@ -3810,7 +3810,7 @@
         "choices": [
           "are approving",
           "approve",
-          "have approval",
+          "approves",
           "be approved"
         ],
         "ko": "시공업체가 자재를 주문하기 전 합의된 평면도 변경은 승인받아야 한다.",
@@ -4763,7 +4763,7 @@
               ]
             },
             "answer": 3,
-            "explain": "준비는 호명 전에 끝내야 하는 이유를 설명한다.",
+            "explain": "a call does not include preparation time은 주어와 동사가 있는 절이다. 그 절이 미리 준비해야 하는 이유를 나타내므로 because가 맞다. because of, as a result of, except for 뒤에는 이와 같은 절이 아니라 명사구가 온다.",
             "blank": 3,
             "choiceOrder": [
               3,

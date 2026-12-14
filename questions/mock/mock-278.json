@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 278,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -722,7 +722,7 @@
         "type": "statement",
         "q": "Nobody in the last row could read the small text in the projected diary.",
         "choices": [
-          "Let's project one entry at a time.",
+          "Let’s enlarge the text and project one entry at a time.",
           "I read the entire diary before rehearsal.",
           "The last row was reserved for members."
         ],
@@ -3911,14 +3911,14 @@
       },
       {
         "type": "vocab",
-        "q": "At less than a tenth of a cent per sheet, the difference in paper cost is -------.",
+        "q": "For this order of one hundred sheets, the total difference in paper cost is -------: less than ten cents.",
         "choices": [
           "negligible",
           "considerable",
           "dramatic",
           "substantial"
         ],
-        "ko": "한 장에 0.1센트도 안 되어 종이 가격 차이는 무시해도 될 정도로 작다.",
+        "ko": "종이 100장을 주문할 때 전체 비용 차이가 10센트도 안 되어 무시할 만하다.",
         "answer": 0,
         "explain": "(A) negligible. 구체적으로 제시된 극히 작은 차이를 negligible이라고 한다.",
         "difficulty": 2,
@@ -3955,11 +3955,11 @@
       },
       {
         "type": "verb",
-        "q": "The operator insists that each wheelchair ------- with a working brake before it is lent out.",
+        "q": "The operator requires that each wheelchair ------- with a working brake before it is lent out.",
         "choices": [
           "be fitted",
           "fitted",
-          "is fitted",
+          "is fitting",
           "fits"
         ],
         "ko": "운영자는 대여 전에 휠체어마다 정상 작동하는 브레이크를 장착할 것을 요구한다.",

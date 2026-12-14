@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 156,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -1259,20 +1259,20 @@
           },
           {
             "type": "detail",
-            "q": "What does the invoice quantity reflect?",
+            "q": "What do the quantities listed for each type of wrap on the invoice reflect?",
             "choices": [
               "The deposit percentage",
-              "Only the trays requested initially",
+              "The original order",
               "The leftovers after lunch",
               "The trays actually delivered"
             ],
             "ko": {
-              "q": "청구서의 수량은 무엇을 반영하는가?",
+              "q": "청구서에 기재된 랩 종류별 수량은 무엇을 반영하는가?",
               "choices": [
                 "선금 비율",
-                "처음 요청한 판 수만",
+                "최초 주문 내역",
                 "점심 후 남은 음식량",
-                "실제로 배송된 판 수"
+                "실제로 배송된 종류별 수량"
               ]
             },
             "answer": 3,
@@ -1658,7 +1658,7 @@
         "script": [
           {
             "s": "W",
-            "t": "We have invited two guest painters for the workshop, and both use the initials E. Lee. The hotel sent one reservation confirmation under that name. Did it merge their rooms by accident?"
+            "t": "We have invited two guest painters for the workshop, and both are listed as E. Lee. The hotel sent one reservation confirmation under that name. Did it merge their rooms by accident?"
           },
           {
             "s": "M",
@@ -1674,7 +1674,7 @@
           }
         ],
         "scriptKo": [
-          "워크숍에 초청한 화가 두 분이 모두 이니셜을 E. Lee로 써요. 호텔에서 그 이름으로 확인서 하나만 왔는데 객실을 실수로 합쳤나요?",
+          "워크숍에 초청한 화가 두 분이 모두 명단에 E. Lee로 적혀 있어요. 호텔에서 그 이름으로 확인서 하나만 왔는데 객실을 실수로 합쳤나요?",
           "확인서의 객실 수를 보세요. 호텔이 예약자 한 명 아래 방 여러 개를 넣기도 해요. 하나, 화가별 전체 이름을 알려 줬나요?",
           "네, 확인서에 한 개가 아니라 두 방이 있어요. 다만 도착자 명단에 첫 번째 화가의 전체 이름이 두 번 적혀 있어요. 프런트에서 그걸 고쳐야 해요.",
           "방을 더 요청하지 않고 정확한 투숙객 명단을 보내겠습니다. 방 수는 맞으니 세 번째 방을 더하면 또 다른 문제가 생겨요."
@@ -2114,7 +2114,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Our language school's translation contest has a maximum of five hundred words. I counted four hundred and ninety in one entry, but the cover page adds twenty more. Should it be disqualified?"
+            "t": "Our language school's translation contest has a maximum of five hundred words. One entry has four hundred and ninety words in the translation itself, plus twenty words on the cover page. Should it be disqualified?"
           },
           {
             "s": "M",
@@ -4069,14 +4069,14 @@
       },
       {
         "type": "prep-conj",
-        "q": "The building inspector approved the ramp ------- the handrail was extended to the final step.",
+        "q": "The building inspector approved the ramp ------- the handrail was extended to the end of the ramp.",
         "choices": [
           "beside",
           "after",
           "due to",
           "regardless of"
         ],
-        "ko": "건물 검사관은 난간을 마지막 계단까지 연장한 뒤 경사로를 승인했다.",
+        "ko": "건물 검사관은 난간을 경사로 끝까지 연장한 뒤 경사로를 승인했다.",
         "answer": 1,
         "explain": "(B) after. 난간 연장이 선행하고 승인이 뒤따르며 뒤에 절이 있으므로 after가 맞다.",
         "difficulty": 3,
@@ -4516,11 +4516,11 @@
         ],
         "paragraphs": [
           "Several people watch our recipe clips on phones propped against a jar. The captions look fine on a computer but cover the cook's hands on a small screen. {1} Cutting them to a single line is more important than making the letters smaller, since the ingredients must still be easy to read.",
-          "In step three, the cook says the sauce will thicken once it cools. Keep that detail, {2} omit the remark about the weather. Please send the edited clip to me {3} sending it to the whole mailing list. I would like to check the view on my phone {4}."
+          "In step three, the cook says the sauce will thicken once it cools. Keep that detail, {2} omit the remark about the weather. Please send the edited clip to me {3} sending it to the whole mailing list. I would like to check the view on my phone {4}. Once I approve it, please go ahead with the full mailing."
         ],
         "paragraphsKo": [
-          "병에 휴대전화를 기대 놓고 조리 영상을 보는 사람들이 있습니다. 컴퓨터에서는 자막이 괜찮지만 작은 화면에서는 조리자의 손을 가립니다. {1}자막이 두 줄을 채울 때 손을 가장 많이 가립니다. 재료 이름을 쉽게 읽을 수 있어야 하므로 글자를 줄이는 것보다 자막을 한 줄로 줄이는 게 중요합니다.",
-          "3단계에서는 소스가 식으면 걸쭉해진다고 합니다. 그 정보는 남기{2}되 날씨 이야기는 빼 주세요. 편집한 영상을 전체 메일 목록에 보내기 {3}전에 저에게 보내 주세요. 제 휴대전화에서 보이는 모습을 {4}직접 확인하고 싶습니다."
+          "병에 휴대전화를 기대 놓고 조리 영상을 보는 사람들이 있습니다. 컴퓨터에서는 자막이 괜찮지만 작은 화면에서는 조리자의 손을 가립니다. {1}  재료 이름을 쉽게 읽을 수 있어야 하므로 글자를 줄이는 것보다 자막을 한 줄로 줄이는 게 중요합니다.",
+          "3단계에서는 소스가 식으면 걸쭉해진다고 합니다. 그 정보는 남기{2}되 날씨 이야기는 빼 주세요. 편집한 영상을 전체 메일 목록에 보내기 {3}전에 저에게 보내 주세요. 제 휴대전화에서 보이는 모습을 {4}직접 확인하고 싶습니다. 제가 승인하면 전체 발송을 진행해 주세요."
         ],
         "questions": [
           {
@@ -4528,14 +4528,14 @@
             "choices": [
               "The worst overlap occurs when a caption fills two lines.",
               "A larger jar makes the printed ingredient labels harder to read.",
-              "The cook's hands are visible only in the computer version.",
+              "No captions appear on smaller screens.",
               "All viewers have asked for a separate set of still photographs."
             ],
             "ko": {
               "choices": [
                 "자막이 두 줄을 채울 때 손을 가장 많이 가립니다.",
                 "병이 크면 인쇄된 재료 이름을 읽기 더 어렵습니다.",
-                "조리자의 손은 컴퓨터 버전에서만 보입니다.",
+                "작은 화면에는 자막이 전혀 나오지 않습니다.",
                 "모든 시청자가 별도의 정지 사진 묶음을 요청했습니다."
               ]
             },
@@ -4580,14 +4580,14 @@
             "choices": [
               "before",
               "besides",
-              "without",
+              "between",
               "toward"
             ],
             "ko": {
               "choices": [
                 "전에",
                 "외에도",
-                "없이",
+                "사이에",
                 "쪽으로"
               ]
             },
@@ -4635,10 +4635,10 @@
         "difficulty": 1,
         "passageType": "notice",
         "heading": [
-          "When a reading group is full"
+          "Joining the waiting list for book club sets"
         ],
         "headingKo": [
-          "독서 모임 정원이 찼을 때"
+          "독서 모임 도서 세트 대출 대기 신청"
         ],
         "paragraphs": [
           "Each branch can lend one set of six copies of this month's novel to a reading group. A group of six may borrow the whole set, and a smaller group may take only as many copies as it needs. We do not split one group between branches. When fewer copies are {1} than your group requires, you can join a waiting list.",
@@ -6528,12 +6528,12 @@
           },
           {
             "type": "inference",
-            "q": "What would have prevented the deduction in this case?",
+            "q": "How could the group have avoided the deduction?",
             "choices": [
-              "Return the microphone to a different room.",
-              "Attach the receipt to the microphone.",
-              "Leave the six chairs where Studio C's card specifies.",
-              "Use a different card to pay the deposit."
+              "By returning the microphone to a different room",
+              "By attaching the receipt to the microphone",
+              "By leaving the six chairs where Studio C’s card specifies",
+              "By using a different card to pay the deposit"
             ],
             "answer": 2,
             "ko": {

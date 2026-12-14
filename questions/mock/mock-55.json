@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 55,
   "parts": {
@@ -154,7 +154,7 @@
           "position",
           "association"
         ],
-        "explain": "(B) ‘posted on the board’는 게시판에 게시되어 있다는 뜻이다. 벽에 고정된 게시판에 인쇄물 두 장이 붙어 있다. (A)는 전광판이 아니라 종이를 붙인 게시판이 보인다, (C)는 두 장 모두 똑바로 붙어 있다, (D)는 인쇄물을 읽고 있는 승객이 없다.",
+        "explain": "(B) ‘posted on the board’는 게시판에 게시되어 있다는 뜻이다. 벽에 고정된 게시판에 인쇄물 두 장이 붙어 있다. (A)의 도착 시각이 인쇄물에 표시되어 있는지는 사진으로 확인할 수 없다, (C)는 두 장 모두 똑바로 붙어 있다, (D)는 인쇄물을 읽고 있는 승객이 없다.",
         "id": "m-p1-55-05",
         "test": 55,
         "image": "images/mock/m1-55-5-v2.webp"
@@ -448,7 +448,7 @@
           "related-word",
           "repeat-word"
         ],
-        "explain": "“Yes, for twelve thirty”에서 고객과의 점심 식사를 위해 12시 30분으로 식탁을 예약했다고 확인한다. 정답은 (A)다. (B) 식탁의 재질을 설명하고, (C) 식당에 대한 고객의 선호만 말한다. 핵심 표현은 reserve a table(식탁을 예약하다)이다.",
+        "explain": "“Yes, for twelve thirty”에서 고객과의 점심 식사를 위해 12시 30분으로 식당 자리를 예약했다고 확인한다. 정답은 (A)다. (B) 식탁의 재질을 설명하고, (C) 식당에 대한 고객의 선호만 말한다. 핵심 표현은 reserve a table(식당 자리를 예약하다)이다.",
         "test": 55,
         "id": "m-p2-55-10"
       },
@@ -1237,22 +1237,22 @@
             "type": "detail",
             "q": "How does the new film's width compare with the old film's?",
             "choices": [
-              "It is newer.",
-              "It is thinner.",
-              "It is wider.",
-              "It is darker."
+              "It is 5 centimeters narrower.",
+              "It is the same width.",
+              "It is 5 centimeters wider.",
+              "It is 10 centimeters wider."
             ],
             "answer": 2,
             "ko": {
               "q": "새 필름은 기존 필름과 폭이 어떻게 다른가?",
               "choices": [
-                "더 새 것이다.",
-                "더 얇다.",
-                "더 넓다.",
-                "더 어둡다."
+                "5cm 더 좁다.",
+                "폭이 같다.",
+                "5cm 더 넓다.",
+                "10cm 더 넓다."
               ]
             },
-            "explain": "“The old film was thirty centimeters. This one is thirty-five centimeters wide”에서 새 필름은 35cm로 종전의 30cm보다 5cm 더 넓다. 정답은 (C)다. (A) 새 제품이라는 말은 폭의 비교가 아니고, (B) 얇기는 폭과 다른 특성이며, (D) 어둡기는 폭과 무관하다. 핵심 표현은 wide(폭이 넓은)이다."
+            "explain": "기존 필름의 폭은 30cm이고 새 필름의 폭은 35cm다. 새 필름이 5cm 더 넓으므로 (C)가 맞다."
           },
           {
             "type": "intention",
@@ -2573,7 +2573,7 @@
                 "사무 가구 디자인"
               ]
             },
-            "explain": "“twelve years managing cross-border shipments”에서 나디아는 지난 12년간 국경을 넘어가는 국제 화물 운송을 관리했다. 정답은 (B)다. (A) 식당 운영 경력이 없고, (C) 여러 언어에 능통하지만 가르쳤다는 말은 없으며, (D) 사무용 가구를 설계하지 않았다. 핵심 표현은 cross-border shipments(국제 화물 운송)이다."
+            "explain": "“twelve years managing cross-border shipments”에서 나디아는 지난 12년간 국경을 넘어가는 국제 화물 운송을 관리했다. 정답은 (B)다. (A) 식당 운영 경력은 언급되지 않고, (C) 여러 언어에 능통하지만 가르쳤다는 말은 없으며, (D) 사무용 가구를 설계하지 않았다. 핵심 표현은 cross-border shipments(국제 화물 운송)이다."
           },
           {
             "type": "suggest",
@@ -3485,7 +3485,7 @@
                 "저녁"
               ]
             },
-            "explain": "“can't arrive before noon … below sixty dollars … at least five stops”에서 표의 오후 운송은 55달러에 8곳까지 들러 출발 시각과 예산, 정차 횟수 조건을 만족한다. 정답은 (A)다. (B) 오전은 가게가 닫혀 있고, (C) 정오는 정차 4곳뿐이며, (D) 저녁은 70달러로 예산 초과다. 핵심 표현은 at least five stops(최소 다섯 곳에 정차)이다."
+            "explain": "“can't arrive before noon … below sixty dollars … at least five stops”에서 표의 오후 운송은 55달러에 8곳까지 들러 도착 시각과 예산, 정차 횟수 조건을 만족한다. 정답은 (A)다. (B) 오전은 가게가 닫혀 있고, (C) 정오는 정차 4곳뿐이며, (D) 저녁은 70달러로 예산 초과다. 핵심 표현은 at least five stops(최소 다섯 곳에 정차)이다."
           },
           {
             "type": "reason",
@@ -3579,7 +3579,7 @@
         ],
         "answer": 0,
         "ko": "접수 담당자는 전화 회의를 방문객실로 연결해 줄 것이다.",
-        "explain": "“the conference call to the visitors' room”에서 안내 직원이 회의 전화를 방문객실에 연결하는 상황이므로 connect가 맞다. 정답은 (A)다. (B) collect는 모으다이고, (C) correct는 정정하다이며, (D) commit은 전념하거나 저지한다는 뜻이다. 핵심 표현은 connect a call(전화를 연결하다)이다."
+        "explain": "“the conference call to the visitors' room”에서 안내 직원이 회의 전화를 방문객실에 연결하는 상황이므로 connect가 맞다. 정답은 (A)다. (B) collect는 모으다이고, (C) correct는 정정하다이며, (D) commit은 전념하거나 범죄 등을 저지른다는 뜻이다. 핵심 표현은 connect a call(전화를 연결하다)이다."
       },
       {
         "id": "m-p5-55-04",
@@ -3995,7 +3995,7 @@
         ],
         "answer": 2,
         "ko": "사내 식당은 식이 제한이 있는 직원들을 위해 특별 메뉴를 제공한다.",
-        "explain": "“for employees with dietary restrictions”에서 식단 제한이 있는 직원에게 맞춰 준비한 별도의 메뉴이므로 special이 들어간다. 정답은 (C)다. (A) ample은 충분한이고, (B) speedy는 신속한이며, (D) solemn은 엄숙한이다. 핵심 표현은 dietary restrictions(식단 제한)이다."
+        "explain": "“for employees with dietary restrictions”에서 식단 제한이 있는 직원에게 맞춰 준비한 별도의 메뉴이므로 special이 들어간다. 정답은 (C)다. (A) ample은 ‘충분한’, (B) speedy는 ‘신속한’, (D) solemn은 ‘엄숙한’이라는 뜻이다. 핵심 표현은 dietary restrictions(식단 제한)이다."
       },
       {
         "id": "m-p5-55-30",
@@ -4102,7 +4102,7 @@
                 "정확함"
               ]
             },
-            "explain": "“as they appear on the staff ID card”에서 신분증에 적힌 이름과 완전히 동일하게 쓰라는 뜻이므로 부사 exactly가 필요하다. 정답은 (B)다. (A) exact는 형용사이고, (C) exacting은 까다로운이며, (D) exactness는 정확성이라는 명사다. 핵심 표현은 exactly as(~한 그대로)이다.",
+            "explain": "“as they appear on the staff ID card”에서 신분증에 적힌 이름과 완전히 동일하게 쓰라는 뜻이므로 부사 exactly가 필요하다. 정답은 (B)다. (A) exact는 형용사이고, (C) exacting은 ‘까다로운’이라는 뜻의 형용사이며, (D) exactness는 정확성이라는 명사다. 핵심 표현은 exactly as(~한 그대로)이다.",
             "answer": 1
           },
           {
@@ -4610,7 +4610,7 @@
             "type": "synonym",
             "q": "In the memo, the word \"traced\" in paragraph 1 is closest in meaning to",
             "choices": [
-              "followed",
+              "tracked",
               "copied",
               "erased",
               "signed"
@@ -4625,7 +4625,7 @@
                 "서명된"
               ]
             },
-            "explain": "“so that final invoices can be traced”에서 마지막 청구서가 어떻게 처리되었는지 찾아볼 수 있게 폴더를 남긴 것이므로 followed가 가깝다. 정답은 (A)다. (B) copied는 복제된이고, (C) erased는 지워진이며, (D) signed는 서명된이다. 핵심 표현은 trace an invoice(청구서를 추적하다)이다.",
+            "explain": "(A) “so that final invoices can be traced”는 최종 청구서의 행방이나 처리 경로를 확인할 수 있게 한다는 뜻이므로 tracked가 가장 가깝다. (B), (C), (D)는 각각 복사된, 삭제된, 서명된이라는 뜻이다.",
             "ref": {
               "passage": 0,
               "paragraph": 0
@@ -4995,7 +4995,7 @@
                 "거점에 전화할 때만 알린다."
               ]
             },
-            "explain": "“give us the new address before the visit is confirmed”에서 출장 일정이 확정되기 전에 새 주소를 제공해야 기사의 이동 경로를 미리 조정할 수 있다. 정답은 (A)다. (B) 도착 후에는 늦고, (C) 연말에 일괄 통보하라는 말이 없으며, (D) 전화만 허용하지 않는다. 핵심 표현은 before the visit is confirmed(방문이 확정되기 전에)이다."
+            "explain": "“give us the new address before the visit is confirmed”에서 출장 일정이 확정되기 전에 새 주소를 제공해야 기사의 이동 경로를 미리 조정할 수 있다. 정답은 (A)다. (B) 도착 후에는 늦고, (C) 연말에 일괄 통보하라는 말이 없으며, (D) 전화로만 알려야 한다는 내용은 없다. 핵심 표현은 before the visit is confirmed(방문이 확정되기 전에)이다."
           }
         ]
       },
@@ -5693,7 +5693,7 @@
               "Guest",
               "Client",
               "Conference",
-              "Neither network"
+              "None of these networks"
             ],
             "answer": 1,
             "ko": {
@@ -6251,7 +6251,7 @@
                 "회상된"
               ]
             },
-            "explain": "“until thirty minutes after the scheduled end”에서 코드 사용이 끝나는 기준은 사전에 지정한 회의 종료 시각이므로 planned가 가깝다. 정답은 (C)다. (A) estimated는 추정한이고, (B) announced는 공지한이며, (D) recalled는 기억해 낸이다. 핵심 표현은 scheduled end(예정 종료 시각)이다.",
+            "explain": "“until thirty minutes after the scheduled end”에서 코드 사용이 끝나는 기준은 사전에 지정한 회의 종료 시각이므로 planned가 가깝다. 정답은 (C)다. (A) estimated는 ‘추정된’, (B) announced는 ‘발표된’, (D) recalled는 ‘회상된’이라는 뜻이다. 핵심 표현은 scheduled end(예정 종료 시각)이다.",
             "ref": {
               "passage": 0,
               "paragraph": 1

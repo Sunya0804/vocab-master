@@ -4926,7 +4926,7 @@
                 "60건"
               ]
             },
-            "explain": "“Each test key may make up to 60 requests per minute”가 분당 한도이므로 (D)다. (A) 30은 키의 만료 기간인 일수이며, (B) 14는 미사용 키의 제거 기준인 일수다. (C) 120회는 두 분에 걸쳐야 가능한 수치다. up to는 여기서 최대라는 뜻이다."
+            "explain": "“Each test key may make up to 60 requests per minute”가 분당 한도이므로 (D)다. (A) 30은 키의 만료 기간인 일수이며, (B) 14는 미사용 키의 제거 기준인 일수다. (C) 120회는 1분 한도의 두 배이며, 1분 안에는 처리할 수 없다. up to는 여기서 최대라는 뜻이다."
           },
           {
             "type": "detail",
@@ -6419,7 +6419,7 @@
           },
           {
             "type": "inference",
-            "q": "How much will the customer pay for sanding and joining?",
+            "q": "For this order, how much did the customer pay for sanding and joining?",
             "choices": [
               "$130",
               "$65",
@@ -6428,7 +6428,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "고객은 샌딩과 접합에 얼마를 내는가?",
+              "q": "이 주문에서 고객은 연마와 접합에 얼마를 지불했는가?",
               "choices": [
                 "130달러",
                 "65달러",
@@ -7051,5 +7051,6 @@
         ]
       }
     ]
-  }
+  },
+  "revision": 1
 }

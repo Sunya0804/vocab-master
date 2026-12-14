@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 250,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -317,14 +317,14 @@
       },
       {
         "type": "negative-tag",
-        "q": "The night clerk doesn't have to count the unopened rolls of coins individually, does she?",
+        "q": "The night clerk doesn't have to open the rolls and count each coin, does she?",
         "choices": [
           "The clerk opened the counter at eight.",
           "No. Each sealed roll has a fixed value.",
           "We counted the customers at night last autumn."
         ],
         "ko": {
-          "q": "야간 직원은 개봉하지 않은 동전 묶음을 낱개로 셀 필요는 없죠?",
+          "q": "야간 직원은 동전 묶음을 풀어 동전을 하나씩 세지 않아도 되죠?",
           "choices": [
             "그 직원은 여덟 시에 창구를 열었어요.",
             "맞아요. 봉인된 묶음마다 액수가 정해져 있어요.",
@@ -2230,7 +2230,7 @@
               ]
             },
             "answer": 2,
-            "explain": "(C)가 맞다. ‘이후’는 정각을 포함하지 않는다.",
+            "explain": "(C)가 맞다. 대화에서 4시가 지난 뒤에 끝낸 사람만 세라고 했으므로 정각에 끝낸 봉사자는 제외한다.",
             "choiceOrder": [
               3,
               2,
@@ -4220,16 +4220,16 @@
       },
       {
         "type": "pronoun",
-        "q": "The borrowed easel and the display light are ------- due back on Friday, not on different days.",
+        "q": "------- the borrowed easel and the display light are due back on Friday.",
         "choices": [
-          "each",
-          "both",
-          "neither",
-          "either"
+          "Each",
+          "Both",
+          "Neither",
+          "Either"
         ],
-        "ko": "대여한 이젤과 전시등은 서로 다른 날이 아니라 둘 다 금요일까지 반납해야 한다.",
+        "ko": "빌린 이젤과 전시등은 둘 다 금요일까지 반납해야 한다.",
         "answer": 1,
-        "explain": "(B) both. 두 물건이 같은 기한을 공유하므로 복수 보조 뒤 강조는 both다.",
+        "explain": "(B) Both. 두 대상을 and로 연결해 둘 다 해당한다고 말할 때는 both A and B를 쓴다. neither와 either는 각각 nor, or와 연결한다.",
         "difficulty": 2,
         "id": "m-p5-250-25",
         "test": 250,
@@ -4617,11 +4617,11 @@
         ],
         "paragraphs": [
           "{1} A visitor bus service replaced its twenty-seat bus with a twelve-seat vehicle on weekdays. The number of departures did not change. A month later the operator reported that buses were full more often. That may be true without the service carrying more passengers. A load of twelve fills the new vehicle but leaves eight seats {2} on the old one.",
-          "To judge passenger demand, the town has asked for actual passenger totals as well as the share of full departures. The fullness figure describes how much available space was used; the total describes how many people {3}. Neither measure is useless, but they should not be treated {4} answers to the same question."
+          "To judge passenger demand, the town has asked for actual passenger totals as well as the share of full departures. The first figure tells us how often every seat was taken; the second tells us how many people {3}. Neither measure is useless, but they should not be treated {4} answers to the same question."
         ],
         "paragraphsKo": [
           "{1}정원이 달라지면 버스가 만석이라는 말의 의미도 달라질 수 있습니다. 평일 관광 버스를 20석에서 12석 차량으로 바꿨고 운행 횟수는 같았습니다. 한 달 뒤 만석이 더 잦아졌다고 했습니다. 승객이 늘지 않아도 가능한 일입니다. 12명이면 새 버스는 가득 차지만 옛 버스는 여덟 자리가 {2}빕니다.",
-          "시는 수요를 보려고 만석 운행 비율과 실제 승객 합계를 함께 요구했습니다. 하나는 공간 활용, 하나는 몇 명이 {3}탔는지를 나타냅니다. 둘 다 유용하지만 같은 질문의 답{4}으로 취급하면 안 됩니다."
+          "시는 수요를 보려고 만석 운행 비율과 실제 승객 합계를 함께 요구했습니다. 첫 번째 수치는 얼마나 자주 만석이었는지를, 두 번째 수치는 몇 명이 {3}탔는지를 보여 줍니다. 둘 다 유용하지만 같은 질문의 답{4}으로 취급하면 안 됩니다."
         ],
         "questions": [
           {
@@ -4996,18 +4996,18 @@
           },
           {
             "type": "detail",
-            "q": "What may a person already trying on a coat do?",
+            "q": "What does the notice explicitly allow a customer already trying on a coat to do?",
             "choices": [
-              "Leave the coat behind without paying.",
+              "Return to the fitting room after the shop closes.",
               "Take the curtain to the main entrance.",
               "Keep the fitting room open for new arrivals.",
               "Finish and pay before the shop closes."
             ],
             "answer": 3,
             "ko": {
-              "q": "이미 코트를 입어 보는 중이라면 어떻게 해야 하는가?",
+              "q": "공지에 따르면 이미 코트를 입어 보고 있는 고객에게 명시적으로 허용되는 행동은 무엇인가?",
               "choices": [
-                "결제 기회 없이 코트를 두고 나온다.",
+                "매장 영업이 끝난 뒤 탈의실에 다시 들어간다.",
                 "커튼을 매장 입구로 옮긴다.",
                 "새 손님도 받도록 탈의실을 연다.",
                 "마저 보고 매장 마감 전 결제한다."
@@ -5813,7 +5813,7 @@
             "heading": [],
             "body": [
               "Dear Tia, Neither questionnaire asked for appointment times. The draft report says that replacing the lobby clock made visitors more punctual. I think we need to distinguish what we changed, what we asked, and what we actually measured. We replaced a small clock with a large one in the same position. We then asked people leaving the lobby whether they could read the time from the entrance without walking closer. A greater share said yes than in last month's survey about the small clock. We did not record the appointment times of those visitors, when they entered the building, or when they reached their meeting rooms.",
-              "Being able to read the clock may help someone manage a visit, but it does not tell us whether that person arrived early or late. In the revised report please say that more respondents reported being able to read the clock from the entrance. Don't say that every visitor could read it, or that it caused people to keep appointments. If we want to study punctuality next term, we will need an observation that compares an arrival with an actual scheduled time. The replacement clock is still useful even if our present evidence supports a narrower conclusion. Regards, Sen."
+              "Being able to read the clock may help someone manage a visit, but it does not tell us whether that person arrived early or late. In the revised report please say that a higher percentage of respondents reported being able to read the clock from the entrance. Don't say that every visitor could read it, or that it caused people to keep appointments. If we want to study punctuality next term, we will need an observation that compares an arrival with an actual scheduled time. The replacement clock is still useful even if our present evidence supports a narrower conclusion. Regards, Sen."
             ]
           }
         ],
@@ -5861,7 +5861,7 @@
             "choices": [
               "Every visitor arrived at the correct time.",
               "The new clock caused every meeting to start earlier.",
-              "A greater share of respondents could read the time from the entrance.",
+              "A greater share of respondents said they could read the time from the entrance.",
               "A smaller share could see the large clock."
             ],
             "answer": 2,
@@ -6277,7 +6277,7 @@
           },
           {
             "type": "inference",
-            "q": "What has not been established by the morning submission?",
+            "q": "Which detail remains uncertain after reading both documents?",
             "choices": [
               "When the material will reach the office",
               "Whether the first form was filed before noon",
@@ -6286,7 +6286,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "오전 신청만으로 무엇이 확정된 것은 아닌가?",
+              "q": "두 자료를 모두 읽어도 알 수 없는 것은 무엇인가?",
               "choices": [
                 "자료가 사무실에 도착할 시점",
                 "첫 신청서가 정오 전에 접수됐는지",

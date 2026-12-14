@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 160,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -600,14 +600,14 @@
         "choices": [
           "They usually do that exercise in pairs.",
           "She cut out the final exercise.",
-          "Only on Mondays, when the school bus comes."
+          "The school bus stops across the street."
         ],
         "ko": {
           "q": "강사가 학생 단체를 위해 수업을 줄이기로 했나요?",
           "choices": [
             "학생들은 보통 그 실습을 둘씩 짝지어 해요.",
             "마지막 연습을 뺐어요.",
-            "학교 버스가 오는 월요일에만요."
+            "학교 버스는 길 건너편에 정차해요."
           ]
         },
         "answer": 1,
@@ -1438,7 +1438,7 @@
           },
           {
             "s": "W2",
-            "t": "Yes, ten named guests and two companions makes twelve seats needed. One of the companions requires a chair with arms, which is why the organizer listed the detail separately."
+            "t": "Yes, with ten guests on the list and two companions, we’ll need twelve seats. One of the companions requires a chair with arms, which is why the organizer listed the detail separately."
           },
           {
             "s": "W",
@@ -2981,7 +2981,7 @@
               ]
             },
             "answer": 3,
-            "explain": "(D)가 정답이다. 계수기를 만지기 전에 기록지에 표시된 수를 적어 책임자가 대조하게 한다.",
+            "explain": "(D)가 정답이다. 계수기를 초기화하기 전에 기록지에 표시된 수를 적어 책임자가 대조하게 한다.",
             "choiceOrder": [
               1,
               0,
@@ -3834,7 +3834,7 @@
         ],
         "ko": "두 방 모두에서 조명이 꺼지고 나서야 우리는 문제가 스위치 하나에만 국한되지 않았음을 알았다.",
         "answer": 1,
-        "explain": "(B) did we realize. 제한 부사절 Only when이 문두에 나오면 주절이 did + 주어 + 동사원형으로 도치된다.",
+        "explain": "(B) did we realize. 제한 부사절 Only when이 문두에 나오면 주절의 주어와 조동사가 도치된다. 여기서는 단순과거라서 did + 주어 + 동사원형인 did we realize가 맞다.",
         "difficulty": 3,
         "id": "m-p5-160-05",
         "test": 160,
@@ -4142,7 +4142,7 @@
         ],
         "ko": "수령인이 예정된 정거장을 놓치면 열차 승무원이 소포를 다음 열차 편으로 보낼 것이다.",
         "answer": 0,
-        "explain": "(A) forward. 이미 받은 물품을 다음 운송편으로 돌려보내는 것은 forward다.",
+        "explain": "(A) forward. 이미 받은 물품을 다음 운송편으로 전달하는 것은 forward다.",
         "difficulty": 3,
         "id": "m-p5-160-19",
         "test": 160,
@@ -4413,7 +4413,7 @@
           "{2} The basket maker's records gave its width as exactly forty centimeters. By comparing that width with the image of the bridge, the engineers {3} the span closely enough to draw a realistic model. The new bridge is wider for wheelchairs, {4} its curved outline follows the old one."
         ],
         "paragraphsKo": [
-          "1931년에 찍은 웨스트 페리 무성 영화에는 두 사람이 바구니를 들고 좁은 다리를 건너는 모습이 나온다. 마을이 다리를 새로 지을 때 기술자들은 옛 모양을 살리고 싶었다. 한 장면으로 윤곽은 알 수 있었지만 믿을 만한 {1}축척은 없었다. 사진 속 물건의 실제 길이를 하나라도 모르면 경간을 계산할 수 없었다.",
+          "1931년에 찍은 웨스트 페리 무성 영화에는 두 사람이 바구니를 들고 좁은 다리를 건너는 모습이 나온다. 마을이 다리를 새로 지을 때 기술자들은 옛 모양을 살리고 싶었다. 한 장면으로 윤곽은 알 수 있었지만 믿을 만한 {1}축척은 없었다. 사진 속 물건 중 적어도 하나의 실제 길이를 알아야 다리의 경간을 계산할 수 있었다.",
           "{2}역사 연구자가 한 바구니가 표준 규격 제품임을 알아보았다. 바구니 제작자 기록에 따르면 너비는 정확히 40센티미터였다. 기술자는 그 너비와 사진 속 다리를 비교해 현실감 있는 모형을 그릴 만큼 경간을 {3}추정했다. 새 다리는 휠체어를 위해 더 넓다. {4}그러나 곡선 윤곽은 옛 다리를 따랐다."
         ],
         "questions": [
@@ -4787,7 +4787,7 @@
           "제목: 수업 시간표의 1분 차이"
         ],
         "paragraphs": [
-          "Thank you for checking the recorded lecture times. The catalog lists the first lecture as thirty minutes, while the file runs for twenty-nine minutes and twelve seconds. The recording is complete; nothing was cut from the end. We round every duration up to the nearest whole minute {1} displaying it in the catalog.",
+          "Thank you for checking the recorded lecture times. The catalog lists the first lecture as thirty minutes, while the file runs for twenty-nine minutes and twelve seconds. The recording is complete; nothing was cut from the end. We round every duration up to the next whole minute {1} displaying it in the catalog.",
           "This rule {2} to lecture files only. The fifteen-minute live discussions have a fixed starting and ending time and are not rounded. Please keep the two kinds of duration in {3} columns on your class schedule. {4}"
         ],
         "paragraphsKo": [
@@ -5631,7 +5631,7 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What information did two volunteers miss on the first recording?",
+            "q": "What information did the two volunteers miss when they listened to the original welcome message?",
             "choices": [
               "The new street address",
               "The festival office name",
@@ -5640,7 +5640,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "봉사자 두 명이 처음 녹음에서 놓친 정보는 무엇인가?",
+              "q": "봉사자 두 명은 수정 전 환영 메시지를 들을 때 어떤 정보를 놓쳤는가?",
               "choices": [
                 "새 도로 주소",
                 "축제 사무실 이름",
@@ -5824,7 +5824,7 @@
           },
           {
             "type": "insertion",
-            "q": "Where would “It is therefore a record to preserve, not a mistake to erase.” best fit?",
+            "q": "Where would “The painted clock is therefore a record to preserve, not a mistake to erase.” best fit?",
             "choices": [
               "[2]",
               "[1]",
@@ -5833,7 +5833,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "‘따라서 그것은 지워야 할 실수가 아니라 보존할 기록입니다.’가 들어갈 위치는?",
+              "q": "‘따라서 그림 속 시계는 지워야 할 실수가 아니라 보존할 기록입니다.’가 들어갈 위치는?",
               "choices": [
                 "[2]",
                 "[1]",
@@ -5841,7 +5841,7 @@
                 "[3]"
               ]
             },
-            "explain": "(A) [2] 앞에서 엽서가 후대의 시계 모습을 기록한다는 근거를 제시하고 뒤에서 그것을 보존하려는 뜻이 이어진다.",
+            "explain": "(A) [2] 앞에서 엽서를 근거로 그림 속 시계가 나중에 추가되었음을 설명한다. 뒤에서는 큐레이터가 그 증거를 보존하려 한다고 말한다.",
             "choiceOrder": [
               3,
               2,
@@ -6646,7 +6646,7 @@
             "title": "From the donor of the plum dress",
             "heading": [],
             "body": [
-              "My family always said that my aunt added the white collar on the morning of her retirement party. I inherited the dress with that story and repeated it when I first telephoned your office. I have since found a picture taken in our front garden. My aunt is wearing the same dress with the white collar already attached. The date printed on the back is June ninth, while the retirement party invitation on my desk is dated June twenty-first of that same year.",
+              "My family always said that my aunt added the white collar on the morning of her retirement party. I inherited the dress with that story and repeated it when I first telephoned your office. I have since found a picture taken in our front garden. My aunt is wearing the same dress with the white collar already attached. The date printed on the back is June ninth, while the invitation says the retirement party took place on June twenty-first of that same year.",
               "I do not know who took the picture, but the dated print was in an envelope with a receipt from the photography shop. I am sending both, rather than just copying the family story again. The dress itself has a label from the tailor who supplied it before my aunt moved to this town."
             ]
           },
@@ -6674,7 +6674,7 @@
             "title": "자두색 드레스 기증자가 보낸 편지",
             "heading": [],
             "body": [
-              "가족들은 이모가 퇴직 파티 날 아침 흰 칼라를 달았다고 늘 말했습니다. 드레스와 함께 그 이야기를 전해 들어 처음 기록관에 전화할 때도 그렇게 말했습니다. 이후 집 앞 정원에서 찍은 사진을 찾았는데 이모가 이미 흰 칼라를 단 바로 그 드레스를 입었습니다. 뒷면 날짜는 6월 9일이고 제 책상 위 같은 해 퇴직 파티 초대장의 날짜는 6월 21일입니다.",
+              "가족들은 이모가 퇴직 파티 날 아침 흰 칼라를 달았다고 늘 말했습니다. 드레스와 함께 그 이야기를 전해 들어 처음 기록관에 전화할 때도 그렇게 말했습니다. 이후 집 앞 정원에서 찍은 사진을 찾았는데 이모가 이미 흰 칼라를 단 바로 그 드레스를 입었습니다. 뒷면 날짜는 6월 9일이고 퇴직 파티 초대장에는 같은 해 6월 21일에 파티가 열렸다고 적혀 있습니다.",
               "누가 찍었는지는 모르지만 날짜가 있는 사진은 사진관 영수증과 함께 봉투에 들어 있었습니다. 가족 이야기를 다시 적기보다 둘 다 보냅니다. 드레스에는 이모가 이 마을로 이사 오기 전 공급한 재단사의 라벨이 달렸습니다."
             ]
           },

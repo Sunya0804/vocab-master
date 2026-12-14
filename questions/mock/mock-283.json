@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 283,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -753,20 +753,20 @@
         "type": "statement",
         "q": "The ferry booking asks for a car length, but we're bringing only a canoe.",
         "choices": [
-          "Switch from the vehicle form to the foot-passenger one.",
+          "Choose the foot-passenger form and add the canoe as sports equipment.",
           "We booked the canoe for three hours.",
           "The car is longer than our old one."
         ],
         "ko": {
           "q": "페리 예약에서 차 길이를 묻는데 우리는 카누만 가져가요.",
           "choices": [
-            "차량 양식에서 도보 승객 양식으로 바꾸세요.",
+            "도보 승객용 양식을 선택하고 카누는 스포츠 장비로 추가하세요.",
             "우리는 카누를 세 시간 예약했어요.",
             "그 차는 이전 차보다 더 길어요."
           ]
         },
         "answer": 0,
-        "explain": "(A)가 정답이다. 승차 유형을 잘못 고른 문제를 해결한다.",
+        "explain": "(A)가 정답이다. 차량 대신 도보 승객으로 예약하고 카누는 가져가는 장비로 신고하라는 제안이다.",
         "difficulty": 3,
         "trap": [
           "related-word",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 157,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -630,14 +630,14 @@
         "q": "Why did the speaker skip the photographs in the printed program?",
         "choices": [
           "Below the first photograph, in the speaker's handwriting.",
-          "That prototype had been withdrawn.",
+          "The prototype in those photos had been withdrawn.",
           "Much lighter than the exhibition catalog."
         ],
         "ko": {
           "q": "발표자가 인쇄물에 실린 사진들을 건너뛴 이유가 뭐예요?",
           "choices": [
             "첫 사진 밑에 연사의 손글씨로요.",
-            "그 시제품은 이미 철회됐어요.",
+            "사진 속 시제품은 이미 철회됐어요.",
             "전시 카탈로그보다 훨씬 가벼워요."
           ]
         },
@@ -1378,7 +1378,7 @@
               "The timings begin at different events and cannot yet be compared fairly.",
               "One clock stopped working during the delivery.",
               "The two riders went to different kitchens.",
-              "The riders used different types of bicycle races."
+              "The riders competed in different cycling events."
             ],
             "ko": {
               "q": "여자가 “Those clocks aren't running the same race”라고 한 뜻은 무엇인가?",
@@ -1772,7 +1772,7 @@
         "script": [
           {
             "s": "W",
-            "t": "The neighborhood orchestra's membership form asks whether applicants have an instrument. One applicant checked no but wrote that she can borrow a violin from her school every rehearsal evening. Should we turn her down?"
+            "t": "The neighborhood orchestra's membership form asks whether applicants own an instrument. One applicant checked no but wrote that she can borrow a violin from her school every rehearsal evening. Should we turn her down?"
           },
           {
             "s": "M",
@@ -1788,7 +1788,7 @@
           }
         ],
         "scriptKo": [
-          "동네 오케스트라 가입서에는 악기가 있는지 물어요. 한 지원자가 아니라고 했지만 연습하는 저녁마다 학교에서 바이올린을 빌릴 수 있다고 적었어요. 거절해야 하나요?",
+          "동네 오케스트라 가입서에는 지원자 본인의 악기가 있는지 물어요. 한 지원자가 아니라고 했지만 연습하는 저녁마다 학교에서 바이올린을 빌릴 수 있다고 적었어요. 거절해야 하나요?",
           "요건은 소유권이 아니라 악기를 확실히 사용할 수 있는지예요. 양식이 규정보다 좁게 물었네요. 학교 대여에 연습뿐 아니라 공연일도 포함되는지 확인해야 해요.",
           "연습 저녁만 언급해서 공연 때는 몰라요. 자리를 약속하거나 바로 거절하기 전에 물어볼게요.",
           "좋아요. 다음 신청부터 소유 여부 대신 필수 행사 때 악기를 쓸 수 있는지 묻게 바꿔요. 그러면 빌려 쓰는 지원자를 처음부터 잘못 제외하지 않겠죠."
@@ -3148,7 +3148,7 @@
         "script": [
           {
             "s": "M",
-            "t": "Before the afternoon shift, I need to explain the new labels for return bins. Gray labels are for items that go back on the shelves immediately. Orange labels are for items that need a battery check. If there is no receipt in the bag, put the whole bag on the manager's desk instead of opening it. The manager can look up the purchase before we decide where things belong."
+            "t": "Before the afternoon shift, I need to explain the new labels for return bins. Gray labels are for items that go back on the shelves immediately. Orange labels are for items that need a battery check. If there is no receipt attached to the outside of the bag, put the whole bag on the manager's desk instead of opening it. The manager can look up the purchase before we decide where things belong."
           },
           {
             "s": "M",
@@ -3160,7 +3160,7 @@
           }
         ],
         "scriptKo": [
-          "오후 근무에 앞서 반품 상자의 새 라벨을 설명하겠습니다. 회색 라벨은 즉시 진열대로 돌아갈 상품에 붙입니다. 주황색은 배터리 점검이 필요한 상품용입니다. 봉투에 영수증이 없으면 열지 말고 봉투째 관리자 책상에 두세요. 배치 위치를 결정하기 전에 관리자가 구매 내역을 조회할 수 있습니다.",
+          "오후 근무에 앞서 반품 상자의 새 라벨을 설명하겠습니다. 회색 라벨은 즉시 진열대로 돌아갈 상품에 붙입니다. 주황색은 배터리 점검이 필요한 상품용입니다. 봉투 바깥에 영수증이 붙어 있지 않으면 열지 말고 봉투째 관리자 책상에 두세요. 배치 위치를 결정하기 전에 관리자가 구매 내역을 조회할 수 있습니다.",
           "오늘 두 상자는 계산대 옆 통로가 아니라 재고실 문 옆에 놓습니다. 그쪽 바닥 공사가 끝나면 원래 자리로 돌려놓겠습니다. 당분간 근무가 끝날 때 작성한 수량표를 저에게 가져다주세요.",
           "각 상자에 빈 수량표를 한 장씩 꽂아 두었습니다."
         ],
@@ -3194,7 +3194,7 @@
           },
           {
             "type": "suggest",
-            "q": "What should workers do with a bag that contains no receipt?",
+            "q": "What should workers do if there is no receipt attached to the outside of a bag?",
             "choices": [
               "Put it in the bin for battery checks",
               "Remove anything that does not have a label",
@@ -3202,7 +3202,7 @@
               "Carry it to the register aisle"
             ],
             "ko": {
-              "q": "영수증이 없는 봉투는 직원이 어떻게 처리해야 하는가?",
+              "q": "봉투 바깥에 영수증이 붙어 있지 않으면 직원이 어떻게 해야 하는가?",
               "choices": [
                 "배터리 점검용 상자에 넣는다",
                 "라벨이 없는 물건을 꺼낸다",
@@ -3513,13 +3513,13 @@
           },
           {
             "s": "W",
-            "t": "Please bring the collection slip, even if someone else picks them up."
+            "t": "Whoever picks up the pictures should bring the collection slip."
           }
         ],
         "scriptKo": [
           "안녕하세요, 크레센트 액자 공방의 라일라입니다. 맡기신 그림 두 점 때문에 연락드렸습니다. 정사각형 인쇄물은 찾으실 수 있지만 긴 사진은 하루 더 걸립니다. 사진 바깥 치수에 맞춰 매트를 주문했습니다. 포장을 열고 보니 매트가 사진작가의 서명을 가려 저희가 직접 개구부를 더 넓게 자를 예정입니다.",
           "수정 비용은 없습니다. 오늘 어차피 시내에 오신다면 지금 인쇄물을 찾고 사진은 나중에 찾아도 됩니다. 아니면 금요일 영업 종료까지 두 점 다 보관하겠습니다. 미리 전화 주시면 둘을 한 상자에 넣어 드릴 수 있습니다. 두꺼운 상자는 위층에 보관하고 있습니다.",
-          "다른 분이 찾으러 오더라도 수령증을 가져오셔야 합니다."
+          "누가 사진을 찾으러 오든 수령증을 가져와야 합니다."
         ],
         "questions": [
           {
@@ -4511,10 +4511,10 @@
         "difficulty": 3,
         "passageType": "article",
         "heading": [
-          "Why the walking guide drops a hill"
+          "Why Hillgate’s revised walking route skips the private lane"
         ],
         "headingKo": [
-          "도보 안내서에서 언덕길 하나를 뺀 이유"
+          "힐게이트의 개정 산책로에서 사유 도로를 제외한 이유"
         ],
         "paragraphs": [
           "The first Hillgate walking guide advertised an unbroken route through four public gardens. A reader later pointed out that a short stretch of the route crossed a private lane. The owner allowed walkers on weekdays but shut the gate every Sunday. The publisher could not {1} year-round access.",
@@ -4657,14 +4657,14 @@
               "how many",
               "which",
               "either",
-              "whose"
+              "whom"
             ],
             "ko": {
               "choices": [
                 "몇 개의",
                 "어느",
                 "둘 중 하나의",
-                "누구의"
+                "누구를"
               ]
             },
             "answer": 1,

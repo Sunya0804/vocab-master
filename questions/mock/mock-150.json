@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 150,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -20,7 +20,7 @@
           ]
         },
         "answer": 0,
-        "explain": "(A) 손잡이 끝에 달린 원통이 종이 표면에 닿는 것이 단서다. 종이 자체를 말거나 자르는 모습과 구별한다.",
+        "explain": "(A) 손잡이 끝에 달린 롤러가 종이 표면에 닿아 있다. 종이를 가위로 자르거나, 말아 놓은 종이를 통에 넣거나, 붓을 헹구는 모습은 아니다.",
         "difficulty": 2,
         "photoType": "single",
         "place": "print-shop",
@@ -629,20 +629,20 @@
         "type": "wh",
         "q": "How did the library choose the volunteers for the oral-history project?",
         "choices": [
-          "Applicants each submitted a short sample interview.",
+          "By evaluating the sample interviews the applicants submitted.",
           "Until next spring, when the project finishes.",
-          "They interviewed people at the library."
+          "The recordings are stored at the library."
         ],
         "ko": {
           "q": "도서관이 구술사 사업 자원봉사자를 어떻게 뽑았나요?",
           "choices": [
-            "지원자가 짧은 인터뷰 견본을 하나씩 제출했어요.",
+            "지원자들이 제출한 인터뷰 샘플을 평가해서요.",
             "프로젝트가 끝나는 내년 봄까지요.",
-            "그들은 도서관에서 사람들을 인터뷰했어요."
+            "녹음 자료는 도서관에 보관돼요."
           ]
         },
         "answer": 0,
-        "explain": "(A)가 정답이다. 지원자가 낸 인터뷰 견본이 선발 방법을 설명한다.",
+        "explain": "(A)가 정답이다. 인터뷰 샘플을 평가해 선발했다고 답한다. (C)는 녹음 자료의 보관 장소를 알려 준다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -5933,7 +5933,7 @@
           },
           {
             "type": "insertion",
-            "q": "Where does the sentence “There are therefore two gates, but only the nearer one is for workshop visitors.” best belong?",
+            "q": "Where does the sentence “The farther of the two gates is reserved for deliveries.” best belong?",
             "choices": [
               "[2]",
               "[4]",
@@ -5942,7 +5942,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "“그러므로 문은 두 개지만 가까운 쪽만 워크숍 방문객용이다.”라는 문장을 넣기에 가장 알맞은 곳은?",
+              "q": "“두 문 중 더 먼 쪽은 배송 전용입니다.”라는 문장을 넣기에 가장 알맞은 곳은?",
               "choices": [
                 "[2]",
                 "[4]",
@@ -5950,7 +5950,7 @@
                 "[1]"
               ]
             },
-            "explain": "(C) 파란 문 너머의 녹색 문을 처음 소개한 뒤 들어가야 두 문과 거리의 뜻이 명확해진다.",
+            "explain": "(C) 두 번째 문을 소개한 뒤 더 먼 녹색 문이 배송 전용임을 밝히면, 바로 뒤의 it이 제과점 기사가 이용하는 녹색 문을 가리킨다.",
             "choiceOrder": [
               1,
               3,

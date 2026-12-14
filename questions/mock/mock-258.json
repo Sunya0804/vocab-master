@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 258,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -413,14 +413,14 @@
         "q": "Whose permission is needed to play the recording in the hotel lobby?",
         "choices": [
           "The recording lasts just over four minutes.",
-          "Our contract names the record label.",
+          "The contract says we need written permission from the record label.",
           "I'll play in the lobby tournament."
         ],
         "ko": {
           "q": "호텔 로비에서 그 녹음을 재생하려면 누구의 허락이 필요해요?",
           "choices": [
             "그 녹음은 4분이 조금 넘어요.",
-            "우리 계약에는 음반사가 명시돼요.",
+            "계약서에는 음반사의 서면 허가를 받아야 한다고 나와요.",
             "저는 로비에서 열리는 대회에 나갈 거예요."
           ]
         },
@@ -505,14 +505,14 @@
         "type": "wh",
         "q": "When will our revised door code stop working for contractors?",
         "choices": [
-          "At midnight on their last workday.",
+          "At midnight as their last workday ends.",
           "I revised the contract on Monday.",
           "They work mostly near the main door."
         ],
         "ko": {
           "q": "새 출입 코드로 외부 작업자가 언제부터 못 들어오죠?",
           "choices": [
-            "작업 마지막 날 자정에요.",
+            "마지막 근무일이 끝나 다음 날로 넘어가는 자정에요.",
             "저는 월요일에 계약서를 수정했어요.",
             "그분들은 주로 정문 근처에서 일해요."
           ]
@@ -817,18 +817,18 @@
         "choices": [
           "I can mark the entrances on the map.",
           "We held the rehearsal on a Tuesday.",
-          "Leave it visible so members know what changed."
+          "Leave it on the calendar, but mark it as canceled."
         ],
         "ko": {
           "q": "취소된 리허설은 일정표에서 없앨까요, 취소 표시를 남길까요?",
           "choices": [
             "지도에 출입구들을 표시할 수 있어요.",
             "화요일에 리허설을 했어요.",
-            "단원들이 변경 내용을 알게 보이도록 두세요."
+            "달력에 남겨 두되 취소됐다고 표시하세요."
           ]
         },
         "answer": 2,
-        "explain": "(C)가 정답이다. 변경을 알리기 위해 일정과 취소 표시를 남긴다.",
+        "explain": "(C) 달력에서 리허설을 지우는 대신 취소 표시를 하라고 답한다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -4035,7 +4035,7 @@
         "type": "vocab",
         "q": "The tasting guide recommends steeping the leaves for two minutes to ------- a lighter cup of tea.",
         "choices": [
-          "serve",
+          "sweeten",
           "rinse",
           "grind",
           "brew"
@@ -4170,7 +4170,7 @@
           "beside",
           "behind",
           "upon",
-          "during"
+          "beneath"
         ],
         "ko": "고객이 선결제 시음 상자를 수령하면 시음 안내문을 받는다.",
         "answer": 2,
@@ -4284,7 +4284,7 @@
         ],
         "ko": "음료에는 소량의 천연 바닐라 외에는 추가 향료가 없다.",
         "answer": 1,
-        "explain": "(B) apart from. 추가되지 않은 향료 중 유일한 예외는 apart from으로 제시한다.",
+        "explain": "(B) apart from. 천연 바닐라만 향으로 추가됐다. apart from은 그 예외를 나타낸다.",
         "difficulty": 2,
         "id": "m-p5-258-24",
         "test": 258,

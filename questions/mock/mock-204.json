@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 204,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -3957,16 +3957,16 @@
       },
       {
         "type": "prep-conj",
-        "q": "Please rinse off ------- entering the pool, not after stepping into the water.",
+        "q": "Please rinse off ------- entering the pool.",
         "choices": [
           "in exchange for",
           "irrespective of",
           "prior to",
           "along with"
         ],
-        "ko": "물에 들어간 뒤가 아니라 들어가기 전에 샤워를 하세요.",
+        "ko": "수영장 물에 들어가기 전에 샤워를 하세요.",
         "answer": 2,
-        "explain": "(C) prior to. not after와 대조해 이전을 뜻하는 prior to가 맞다.",
+        "explain": "(C) prior to는 ‘~하기 전에’라는 뜻이다. 물에 들어가기 전에 씻으라는 안내다.",
         "difficulty": 2,
         "id": "m-p5-204-11",
         "test": 204,
@@ -4529,10 +4529,10 @@
         "difficulty": 2,
         "passageType": "memo",
         "heading": [
-          "Do not count a transfer as a donation"
+          "Weekly collection report: west reading room"
         ],
         "headingKo": [
-          "이관을 새 기증으로 세지 마세요"
+          "서부 열람실 주간 장서 보고"
         ],
         "paragraphs": [
           "A set of theater programs arrived at our west reading room on Tuesday. The box came from our north reading room, not from the public. Its contents have been part of the library's collection for twenty years. In the weekly report, record the change as a {1}, not as a new donation.",
@@ -5332,7 +5332,7 @@
               "Closed packages reached the workshop.",
               "The first box on the slip was signed.",
               "Every listed handle was included.",
-              "A clerk accepted a late delivery."
+              "Someone accepted the delivery at the workshop."
             ],
             "answer": 2,
             "ko": {
@@ -5341,7 +5341,7 @@
                 "닫힌 포장이 작업장에 도착했다.",
                 "납품서의 첫 칸에 서명이 있었다.",
                 "목록에 있는 손잡이가 모두 있었다.",
-                "직원이 늦은 배송을 받아들였다."
+                "작업장에서 누군가 배송 물품을 받았다."
               ]
             },
             "explain": "(C) 구성품 완전성은 직접 열어 대조한 두 번째 단계가 필요하다.",
@@ -5476,7 +5476,7 @@
             "heading": [],
             "body": [
               "A narrator correcting one line of an audio guide should send both the replacement recording and the number of the line it replaces. Our editor works from a numbered script, not from the order in which email attachments arrive. [1] Two narrators may send corrections on the same morning, so the newest file is not necessarily the last line in the guide. Please use the existing line number even if your revised sentence contains fewer words than the original sentence on the script.",
-              "[2] If your replacement contains a few seconds of silence before the first word, leave a note telling us where speech begins. [3] The editor can then distinguish an intentional pause from time spent waiting for the recorder to start. [4] Do not renumber the remaining guide lines because of that pause; its duration affects the recording, not the identity of the sentence being replaced. Keeping the number stable also lets us find the corresponding sentence in the translated versions of the guide."
+              "[2] If your replacement contains a few seconds of silence before the first word, leave a note telling us whether to keep the pause. [3] With that instruction, the editor can distinguish an intentional pause from an accidental delay. [4] Do not renumber the remaining guide lines because of that pause; its duration affects the recording, not the identity of the sentence being replaced. Keeping the number stable also lets us find the corresponding sentence in the translated versions of the guide."
             ]
           }
         ],
@@ -5486,7 +5486,7 @@
             "heading": [],
             "body": [
               "음성 안내 한 줄을 고친 낭독자는 교체 녹음과 교체할 기존 줄 번호를 함께 보내세요. 편집자는 메일 도착 순서가 아니라 번호 있는 대본을 사용합니다. [1] 같은 오전에 둘 이상이 보낼 수 있어 최신 파일이 안내 마지막 줄이라는 뜻이 아닙니다. 고친 문장이 짧아져도 기존 번호를 쓰세요.",
-              "[2] 교체본 첫 단어 앞에 몇 초 정적이 있다면 발화 시작 위치를 메모하세요. [3] 편집자가 의도한 쉼과 녹음 시작을 기다린 시간을 구분할 수 있습니다. [4] 쉼으로 녹음 시간은 달라져도 교체하는 문장의 신원이 바뀌지는 않으므로 뒤의 줄 번호는 그대로 두세요. 번호가 유지되면 번역판에서도 같은 문장을 찾을 수 있습니다."
+              "[2] 교체본 첫 단어 앞에 몇 초 정적이 있다면 그 부분을 남길지 메모하세요. [3] 그 지시를 보면 편집자가 의도된 쉼과 의도치 않은 지연을 구분할 수 있습니다. [4] 쉼으로 녹음 시간은 달라져도 교체할 문장이 달라지지는 않으므로 뒤의 줄 번호는 그대로 두세요. 번호가 유지되면 번역판에서도 같은 문장을 찾을 수 있습니다."
             ]
           }
         ],
@@ -5520,7 +5520,7 @@
           },
           {
             "type": "insertion",
-            "q": "Where does “A time such as ‘speech at three seconds’ is enough for this note.” fit best?",
+            "q": "Where does “A note such as ‘Keep the three-second pause’ will do.” fit best?",
             "choices": [
               "[3]",
               "[2]",
@@ -5529,7 +5529,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "‘이 메모에는 “3초에 발화” 같은 시점만 적어도 충분합니다.’가 들어갈 곳은?",
+              "q": "‘“3초간의 쉼을 남겨 주세요”라고만 적어도 됩니다.’가 들어갈 곳은?",
               "choices": [
                 "[3]",
                 "[2]",
@@ -5537,7 +5537,7 @@
                 "[4]"
               ]
             },
-            "explain": "(A) 발화 시작 위치를 적는 메모가 처음 나온 직후 [3]에서 구체 예를 제시하고 편집 목적을 설명한다.",
+            "explain": "(A) 쉼을 남길지 여부를 적는 메모가 처음 나온 직후 [3]에서 구체 예를 제시하고 편집 목적을 설명한다.",
             "choiceOrder": [
               0,
               2,

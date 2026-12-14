@@ -6301,7 +6301,7 @@
           },
           {
             "type": "inference",
-            "q": "What will the company pay for the first three months?",
+            "q": "What is the total base retainer fee for the first three months, excluding any charges for extra work?",
             "choices": [
               "$4,860",
               "$5,400",
@@ -6310,7 +6310,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "회사는 첫 석 달 동안 얼마를 내는가?",
+              "q": "추가 업무 비용을 제외한 첫 세 달의 기본 자문료 합계는 얼마인가?",
               "choices": [
                 "4,860달러",
                 "5,400달러",
@@ -6880,5 +6880,6 @@
         ]
       }
     ]
-  }
+  },
+  "revision": 1
 }

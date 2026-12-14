@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 166,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -536,20 +536,20 @@
         "type": "choice",
         "q": "Do the survey replies go to the team leader or directly to the research office?",
         "choices": [
-          "Your manager never sees individual responses.",
+          "Your team leader never sees individual responses.",
           "Our researchers designed last year's survey too.",
           "Just three minutes to finish it."
         ],
         "ko": {
           "q": "설문 응답은 팀장에게 가나요, 연구 부서에 바로 가나요?",
           "choices": [
-            "여러분의 관리자는 개별 응답을 볼 수 없어요.",
+            "팀장은 개인 응답을 볼 수 없어요.",
             "우리 연구진이 작년 설문도 설계했어요.",
             "작성에 3분밖에 안 걸려요."
           ]
         },
         "answer": 0,
-        "explain": "(A)가 정답이다. 두 선택지 중 개별 응답이 팀장에게 전달되는 경로를 배제한다.",
+        "explain": "(A) 팀장은 응답을 건별로 볼 수 없다고 답한다. (B)는 설문을 만든 사람, (C)는 응답 소요 시간에 관한 내용이다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -3942,14 +3942,14 @@
       },
       {
         "type": "vocab",
-        "q": "The fruit buyer will ------- a few peaches from each crate to check their ripeness without opening all the packages.",
+        "q": "The fruit buyer will ------- a few peaches from each crate to check their ripeness without inspecting every peach.",
         "choices": [
           "sample",
           "replant",
           "insure",
           "plant"
         ],
-        "ko": "과일 구매 담당자는 포장을 모두 열지 않고 숙도를 알아보기 위해 상자마다 복숭아 몇 개씩을 표본으로 검사한다.",
+        "ko": "과일 구매 담당자는 모든 복숭아를 검사하는 대신 상자마다 몇 개씩 골라 익은 정도를 확인할 것이다.",
         "answer": 0,
         "explain": "(A) sample. 전체를 확인하지 않고 일부를 골라 검사하므로 sample이 맞다.",
         "difficulty": 2,
@@ -4497,7 +4497,7 @@
               ]
             },
             "answer": 0,
-            "explain": "의상 두 벌은 도착 때의 포장 그대로 반송하기로 했으므로 original packaging이 필요하다.",
+            "explain": "두 상자에 든 의상은 도착 때의 포장 그대로 반송하기로 했으므로 original packaging이 필요하다.",
             "blank": 4,
             "choiceOrder": [
               3,
@@ -5380,7 +5380,7 @@
             "title": "The speaker's notes in the draft",
             "heading": [],
             "body": [
-              "In the packet for tomorrow's training, the sentences in gray boxes are notes to the presenter, not instructions for participants. For example, the gray box beside the exercise says to wait until everyone has finished the first page before revealing the answer. If we send the gray boxes to participants, we will give away the answer before they attempt the exercise. The blue boxes, on the other hand, contain definitions that participants need while reading.",
+              "In the packet for tomorrow's training, the sentences in gray boxes are notes to the presenter, not instructions for participants. For example, the gray box beside the exercise gives the answer and tells the presenter not to reveal it until everyone has finished the first page. If we send the gray boxes to participants, we will give away the answer before they attempt the exercise. The blue boxes, on the other hand, contain definitions that participants need while reading.",
               "Please export two files from the same draft. Keep both kinds of box in the presenter's copy. Remove only the gray boxes from the participants' copy, leaving the exercise itself in place. Do not remove all colored material simply because it looks different from the running text. I will check the first exercise in both files before they are sent. It is not necessary to change the wording of the exercise or the definition to make this separation work."
             ]
           }
@@ -5390,7 +5390,7 @@
             "title": "초안에 있는 발표자 메모",
             "heading": [],
             "body": [
-              "내일 교육 자료에서 회색 상자의 문장은 발표자 메모이지 참가자 지시가 아닙니다. 예를 들어 연습 문제 옆 회색 칸에는 모두 첫 쪽을 끝낸 뒤 답을 공개하라고 쓰였습니다. 회색 칸까지 참가자에게 보내면 풀기 전에 답을 알려주게 됩니다. 반대로 파란 칸은 읽을 때 필요한 정의입니다.",
+              "내일 교육 자료에서 회색 상자의 문장은 발표자 메모이지 참가자 지시가 아닙니다. 예를 들어 연습 문제 옆 회색 칸에는 답과 함께 모두 첫 쪽을 끝낸 뒤 공개하라는 지시가 적혀 있습니다. 회색 칸까지 참가자에게 보내면 풀기 전에 답을 알려주게 됩니다. 반대로 파란 칸은 읽을 때 필요한 정의입니다.",
               "같은 초안에서 파일 두 개를 만드세요. 발표자용에는 두 색 모두 유지합니다. 참가자용에서는 회색 상자만 빼고 연습 문제는 남겨 두세요. 본문과 달라 보인다고 모든 색 요소를 삭제하지 마세요. 발송 전 두 파일의 첫 연습 문제를 제가 확인하겠습니다. 이렇게 나누기 위해 문제나 정의 문구를 바꿀 필요는 없습니다."
             ]
           }
@@ -6549,7 +6549,7 @@
             "type": "detail",
             "q": "What does a same-day return include?",
             "choices": [
-              "One outward ride and one return to the original landing that evening",
+              "One outward ride and one ride back to the original landing on the same day",
               "Unlimited rides for the whole group",
               "An outward ride and any return within a week",
               "A boat ride and a train trip home"
@@ -6558,7 +6558,7 @@
             "ko": {
               "q": "당일 왕복표에 포함되는 것은 무엇인가?",
               "choices": [
-                "한 번 건너가고 그날 저녁 원래 선착장으로 돌아오는 한 번",
+                "한 번 건너가고 같은 날 원래 선착장으로 한 번 돌아오는 승선",
                 "단체 전원의 무제한 승선",
                 "한 번 건너가고 일주일 내 아무 날 복귀",
                 "배편과 귀가 기차편"

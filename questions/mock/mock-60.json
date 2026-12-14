@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 60,
   "parts": {
@@ -1745,7 +1745,7 @@
           },
           {
             "type": "next",
-            "q": "What will the woman give the man?",
+            "q": "What will the woman give the man before he leaves the store?",
             "choices": [
               "A new case",
               "A receipt",
@@ -1754,7 +1754,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "여자는 남자에게 무엇을 줄 것인가?",
+              "q": "남자가 매장을 떠나기 전에 여자가 건네줄 것은 무엇인가?",
               "choices": [
                 "새 캐리어",
                 "영수증",
@@ -1819,24 +1819,24 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What does the invoice show?",
+            "q": "How many cartons are listed on the invoice?",
             "choices": [
               "Twelve cartons",
               "Ten cartons",
-              "A March shipment",
-              "Two signatures"
+              "Eight cartons",
+              "Two cartons"
             ],
             "answer": 1,
             "ko": {
-              "q": "청구서에는 무엇이라고 적혀 있는가?",
+              "q": "청구서에 기재된 상자 수는 몇 개인가?",
               "choices": [
                 "상자 12개",
                 "상자 10개",
-                "3월 출하",
-                "서명 두 개"
+                "상자 8개",
+                "상자 2개"
               ]
             },
-            "explain": "“The invoice shows only ten”(청구서에는 10개만 적혀 있다)에서 (B)다. (A)의 12개는 실제로 대조하려는 배송분이고, (C)의 3월은 배송 월이다. (D)는 서명 두 개가 아니라 서명된 전표 한 부를 찾는다. carton은 물품 포장 상자다."
+            "explain": "(B) 청구서에는 상자가 10개만 기재돼 있다. 실제 배송분인 12개와 달라 대조가 필요하다."
           },
           {
             "type": "detail",
@@ -2134,7 +2134,7 @@
                 "전시회 날짜"
               ]
             },
-            "explain": "“I’ll confirm the pickup time for the equipment with the supplier”(업체에 장비 픽업 시각을 확인하겠다)라 (A)다. (B)의 500건과 (C)의 일일 보고는 이미 안내됐다. (D)의 전시 시기는 다음 달이다. pickup time은 장비를 찾아가는 시간이다."
+            "explain": "“I’ll confirm the pickup time for the equipment with the supplier”(업체에 장비 픽업 시각을 확인하겠다)라 (A)다. (B)의 스캔 한도는 이미 안내됐고, (C)의 일일 보고서는 제공되지만 형식을 확인하겠다는 말은 없다.. (D)의 전시 시기는 다음 달이다. pickup time은 장비를 찾아가는 시간이다."
           }
         ]
       },
@@ -2712,7 +2712,7 @@
               "Books cost more",
               "Returns have fallen",
               "Staff work fewer hours",
-              "The press is repaired"
+              "The press has been repaired"
             ],
             "answer": 1,
             "ko": {
@@ -2721,7 +2721,7 @@
                 "책 가격이 올랐다.",
                 "반품이 줄었다.",
                 "직원 근무 시간이 줄었다.",
-                "프레스를 수리했다."
+                "압착기가 수리되었다"
               ]
             },
             "explain": "“Has cut returns from book clubs by half”(독서 모임에서 온 반품을 절반으로 줄였다)가 (B)다. (A)의 책값이 아니라 반품 수이고, (C)와 달리 책마다 작업이 2분 늘었다. (D)의 옛 접착 장비는 팔 예정이다. cut by half는 절반만큼 줄이다이다."
@@ -2995,7 +2995,7 @@
           },
           {
             "s": "M",
-            "t": "Since then, I ask two questions before any quote: what does success look like, and who will use it."
+            "t": "Since then, I’ve made a point of asking two questions before quoting a price: What does success look like? Who will use the finished product?"
           },
           {
             "s": "M",
@@ -3011,7 +3011,7 @@
           "예산이 작아 보였기 때문에 고객이 기본 패키지를 원한다고 생각했습니다.",
           "너무 낮게 견적을 냈고, 팀은 약속한 것을 지키려고 주말 세 번을 일했습니다.",
           "고객이 오히려 정중했기에 그 일은 더 부끄러웠습니다.",
-          "그 이후로 견적 전에 두 가지를 묻습니다. 성공이 어떤 모습인지, 그리고 누가 사용하는지입니다.",
+          "그 뒤로는 견적을 내기 전에 꼭 두 가지를 묻습니다. 어떤 결과를 원하시나요? 완성품은 누가 사용하나요?",
           "제가 '가장 싼 답이 가장 짧은 길은 아니다'라고 할 때, 낮은 가격이 오히려 긴 프로젝트를 만든다는 뜻입니다.",
           "그 교훈은 시간이 들었지만 같은 실수를 반복하지 않게 해 주었습니다."
         ],
@@ -3147,7 +3147,7 @@
                 "오늘 밤 행사의 변경"
               ]
             },
-            "explain": "“Tonight’s star party will begin in the north field instead of the dome”(오늘 밤 관측 행사는 돔 대신 북쪽 들판에서 시작한다)이므로 (D)다. (A)의 신규 전시가 아니고, (B)의 요금을 바꾸지 않는다. (C)의 점검은 장소 변경의 원인이다. star party는 여럿이 별을 관찰하는 행사다."
+            "explain": "“Tonight’s star party will begin in the north field instead of the dome”(오늘 밤 관측 행사는 돔 대신 북쪽 들판에서 시작한다)이므로 (D)다. (A)의 신규 전시가 아니고, (B)의 요금을 바꾸지 않는다. (C) 지붕 수리는 장소 변경의 원인이지 안내의 주제가 아니다. star party는 여럿이 별을 관찰하는 행사다."
           },
           {
             "type": "detail",
@@ -3676,7 +3676,7 @@
         ],
         "answer": 1,
         "ko": "비야누에바 씨는 인턴에게 서명한 서류를 자신에게 우편으로 보내 달라고 요청했다.",
-        "explain": "우편으로 보내는 물건이 the signed forms이고 빌라누에바 씨는 받는 대상이므로 간접목적어 (B)다. (A)는 주격, (C)는 소유대명사, (D)는 주어 자신을 뜻하는 재귀형이다. mail someone a form은 누구에게 서류를 우편으로 보내다이다."
+        "explain": "우편으로 보내는 물건이 the signed forms이고 비야누에바 씨는 받는 대상이므로 간접목적어 (B)다. (A)는 주격, (C)는 소유대명사, (D)는 주어 자신을 뜻하는 재귀형이다. mail someone a form은 누구에게 서류를 우편으로 보내다이다."
       },
       {
         "id": "m-p5-60-06",
@@ -4125,7 +4125,7 @@
                 "손상된"
               ]
             },
-            "explain": "방문 기록부가 거의 다 찼고 교체품이 화요일에 도착했다. 목요일부터 쓸 것은 (A)의 새 기록부다. (B)는 이전 기록 열람용이고, (C)는 분실된, (D)는 손상된이라는 뜻이라 막 도착한 교체 기록부를 가리키지 않는다. replacement는 기존 물건을 대신하는 교체품이다.",
+            "explain": "방문 기록부가 거의 다 찼고 교체품이 화요일에 도착했다. 목요일부터 쓸 것은 (A)의 새 기록부다. (B)는 이전 기록 열람용이고, (C)는 ‘분실된’, (D)는 ‘손상된’이라는 뜻이라 막 도착한 교체 기록부를 가리키지 않는다. replacement는 기존 물건을 대신하는 교체품이다.",
             "answer": 0
           },
           {
@@ -4357,7 +4357,7 @@
                 "비어 있는"
               ]
             },
-            "explain": "여전히 맡을 사람이 없는 근무를 나타내는 보어가 필요해 (D)의 형용사다. (A)는 가능 여부라는 명사, (B)는 가능한 방식이라는 부사, (C)는 이용하거나 도움이 되다는 동사다. available shift는 아직 빈 근무 시간대다.",
+            "explain": "여전히 맡을 사람이 없는 근무를 나타내는 보어가 필요해 (D)의 형용사다. (A)는 가능 여부라는 명사, (B)는 가능한 방식이라는 부사, (C)는 도움이 되거나 이용한다는 뜻의 동사다. available shift는 아직 빈 근무 시간대다.",
             "answer": 3
           },
           {
@@ -4613,7 +4613,7 @@
                 "고객에게 직접 전화한다."
               ]
             },
-            "explain": "“They add missing items to the next delivery”이므로 (C)다. (A)의 별도 운행은 없고, (B)의 주문 전체 환불이 아니라 빠진 것만 보충한다. (D)와 달리 직원은 카페에 직접 알리지 않는다. missing item은 주문에서 빠진 품목이다."
+            "explain": "“They add missing items to the next delivery”이므로 (C)다. (A)의 별도 운행은 없고, (B)의 주문 전체 환불이 아니라 빠진 것만 보충한다. (D) 카페에서 고객에게 직접 전화한다는 내용은 없다. missing item은 주문에서 빠진 품목이다."
           }
         ]
       },
@@ -5510,7 +5510,7 @@
                 "포장 순서를 확인한다."
               ]
             },
-            "explain": "기한을 넘긴 도서는 환급 대상에서 제외되며, 돌려보내기 전에 “The warehouse writes to the customer”라고 해 (B)다. (A) 창고가 먼저 폐기한다는 말은 없다. (C) 기한을 지킨 반품의 환급액은 다음 명세서에 반영하고, 지각 반품에는 적용하지 않는다. (D) 앞 문단의 검수도 포장 순서가 아닌 도서 제목 기준으로 한다. return shipment는 ‘도로 보내는 발송 건’이다."
+            "explain": "기한을 넘긴 도서는 환급 대상에서 제외되며, 돌려보내기 전에 “The warehouse writes to the customer”라고 해 (B)다. (A) 창고가 먼저 폐기한다는 말은 없다. (C) 기한을 지킨 반품의 환급액은 다음 명세서에 반영하고, 기한이 지난 반품에는 적용하지 않는다. (D) 앞 문단의 검수도 포장 순서가 아닌 도서 제목 기준으로 한다. return shipment는 ‘되돌려 보내는 물품’이다."
           }
         ]
       },
@@ -5794,7 +5794,7 @@
                 "기록을 공개할 준비가 되었는지"
               ]
             },
-            "explain": "“Please check that the calendar entry for Milan shows the new time”이라고 해 (A)다. (B)의 참관자는 발신자가 여유가 있으면 보낸다. (C)는 자료가 세 개만 보인다는 별도 사실이고, (D)의 결과 공개는 이 요청이 아니다. calendar entry는 달력에 올린 일정 항목이다."
+            "explain": "“Please check that the calendar entry for Milan shows the new time”이라고 해 (A)다. (B) 참관할 사람이 있으면 발신자가 보내겠다는 별도 내용이다. (C)는 자료가 세 개만 보인다는 별도 사실이고, (D)의 결과 공개는 이 요청이 아니다. calendar entry는 달력에 올린 일정 항목이다."
           }
         ],
         "crossRefValidation": [
@@ -5993,7 +5993,7 @@
                 "목요일 시연"
               ]
             },
-            "explain": "리나에게 맡긴 것은 물이 “how acidic the discharge is”에 관한 보고라 산도 탐침 시연일 (A) 금요일이다. (B)의 월요일은 온도, (C)의 화요일은 유량, (D)의 목요일은 색상을 측정한다. acidity probe는 산의 정도를 재는 탐침이다.",
+            "explain": "리나의 보고 주제는 배출수의 산도이므로 산도 측정 탐침을 시연하는 금요일(A)이 맞다. (B)의 월요일은 온도, (C)의 화요일은 유량, (D)의 목요일은 색상을 측정한다. acidity probe는 산의 정도를 재는 탐침이다.",
             "crossRef": true
           },
           {
@@ -6528,7 +6528,7 @@
                 "작업 단말기로 가져가 폐기한다."
               ]
             },
-            "explain": "장비에서 뺀 부품은 검사 여부를 “until the equipment office decides”로 기다리며 아래 선반에 두므로 (C)다. (A)처럼 즉시 보내지 않는다. (B)의 incoming은 신품이며, (D)의 폐기는 결정하기 전 하지 않는다. while a decision is pending은 결정을 기다리는 동안이다."
+            "explain": "장비에서 뺀 부품은 설비 담당 부서가 외부 검사에 보낼지 결정할 때까지 아래 선반에 두므로 (C)다. (A)처럼 즉시 보내지 않는다. (B)의 incoming은 신품이며, (D)의 폐기는 결정하기 전 하지 않는다. while a decision is pending은 결정을 기다리는 동안이다."
           },
           {
             "type": "inference",
@@ -6717,7 +6717,7 @@
               [
                 "Baslen",
                 "June 19",
-                "Counter pickup only"
+                "Counter pickup only; no couriers"
               ]
             ]
           },
@@ -6778,7 +6778,7 @@
               [
                 "바슬런",
                 "6월 19일",
-                "안내 데스크 수령만 가능"
+                "창구 수령만 가능, 배송 기사 수거 불가"
               ]
             ]
           },
@@ -6881,7 +6881,7 @@
                 "기존 안내서 원본을 동봉한다고 적혀 있다."
               ]
             },
-            "explain": "공기 중 습기 변화는 바슬런이 기록하고 표에서 “Counter pickup only”라 (A)다. (B)의 택배 가능은 델트, (C)의 케이스는 메로, (D)의 원본 안내서는 올렌에 표기됐다. counter pickup은 창구에서 직접 수령하다이다.",
+            "explain": "(A) 습도 변화를 기록하는 장비는 바슬런이다. 표에 따르면 창구에서 수령해야 하며 배송 기사는 수거할 수 없다. 휴대 가방과 안내서 원본에 관한 비고는 다른 장비에 붙어 있다.",
             "crossRef": true
           },
           {

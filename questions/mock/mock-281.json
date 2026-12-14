@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 281,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -259,14 +259,14 @@
         "choices": [
           "The display clock has larger numerals.",
           "We changed platforms at the junction.",
-          "They now change minutes together."
+          "They show the same time now and switch to the next minute together."
         ],
         "ko": {
           "q": "새 역 시계를 승강장 표시 장치와 동기화했나요?",
           "choices": [
             "표시 장치의 시계는 숫자가 더 커요.",
             "분기역에서 승강장을 바꿨어요.",
-            "이제 동시에 분이 바뀌어요."
+            "이제 같은 시각을 표시하고 분도 동시에 바뀌어요."
           ]
         },
         "answer": 2,
@@ -3901,14 +3901,14 @@
       },
       {
         "type": "prep-conj",
-        "q": "Members receive reciprocal access to the city archives ------- a new agreement between the two libraries.",
+        "q": "Members of either library can now use the other library’s archives ------- a new agreement between the two libraries.",
         "choices": [
           "even if",
           "in addition to",
           "in place of",
           "by virtue of"
         ],
-        "ko": "두 도서관의 새 협약에 따라 회원들은 시 기록 보관소를 상호 이용할 수 있다.",
+        "ko": "두 도서관의 새 협약 덕분에 이제 어느 쪽 도서관 회원이든 다른 쪽 도서관의 자료실을 이용할 수 있다.",
         "answer": 3,
         "explain": "(D) by virtue of. 협약이 접근 자격의 근거임을 나타내는 by virtue of가 맞다.",
         "difficulty": 2,

@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 21,
   "parts": {
@@ -4086,12 +4086,12 @@
           "제목: 하역장 도어의 두 번째 스캔 지점"
         ],
         "paragraphs": [
-          "Starting April 14, every pallet loaded at the Bramwell distribution center will pass a second scanning point before the trailer door closes. The reader is mounted at waist height beside the dock light, so operators will no longer need to step down and {1} each label by hand. For years the dock crew wrote pallet numbers on paper sheets after each shift. Those sheets {2} to the central office every Friday, and a clerk retyped the totals into the tracking system. We kept the paper system in place during the March trial. On April 14, we will stop retyping the totals and remove the paper forms from the dock.",
+          "Starting April 14, every pallet loaded at the Bramwell distribution center will pass a second scanning point before the trailer door closes. The reader is mounted at waist height beside the dock light, so operators will no longer need to step down and {1} each label with a handheld reader. For years the dock crew wrote pallet numbers on paper sheets after each shift. Those sheets {2} to the central office every Friday, and a clerk retyped the totals into the tracking system. We kept the paper system in place during the March trial. On April 14, we will stop retyping the totals and remove the paper forms from the dock.",
           "The reader records the time and the door number with every scan. When one door falls behind, the supervisor's screen marks it in red. {3}, the shift leader can move a worker there before a line forms.",
           "The equipment was tested at two doors in March. {4} Send questions about the new step to the warehouse office by April 10."
         ],
         "paragraphsKo": [
-          "4월 14일부터 브램웰 유통 센터에서 상차되는 모든 팔레트는 트레일러 문이 닫히기 전에 두 번째 스캔 지점을 지나게 됩니다. 판독기는 하역장 조명 옆 허리 높이에 설치되어 있어, 작업자가 내려가 손으로 각 라벨을 {1} 일이 없습니다. 수년 동안 하역반은 교대가 끝날 때마다 팔레트 번호를 종이에 적었습니다. 그 용지는 매주 금요일 본사 사무실로 {2}, 사무실 직원이 합계를 다시 추적 시스템에 입력했습니다. 3월 시험 운영 중에는 종이 양식을 계속 썼습니다. 4월 14일부터 합계를 다시 입력하는 절차를 없애고 하역장에서 종이 양식을 치울 예정입니다.",
+          "4월 14일부터 브램웰 유통 센터에서 상차되는 모든 팔레트는 트레일러 문이 닫히기 전에 두 번째 스캔 지점을 지나게 됩니다. 판독기는 하역장 조명 옆 허리 높이에 설치되어 있어, 작업자가 내려가 휴대용 판독기로 각 라벨을 {1} 필요가 없습니다. 수년 동안 하역반은 교대가 끝날 때마다 팔레트 번호를 종이에 적었습니다. 그 용지는 매주 금요일 본사 사무실로 {2}, 사무실 직원이 합계를 다시 추적 시스템에 입력했습니다. 3월 시험 운영 중에는 종이 양식을 계속 썼습니다. 4월 14일부터 합계를 다시 입력하는 절차를 없애고 하역장에서 종이 양식을 치울 예정입니다.",
           "판독기는 스캔할 때마다 시각과 도어 번호를 기록합니다. 어느 도어가 뒤처지면 관리자 화면에 빨간색으로 표시됩니다. {3}, 교대 반장은 트레일러가 줄을 서기 전에 작업자를 그쪽으로 옮길 수 있습니다.",
           "이 장비는 3월에 두 개 도어에서 시험되었습니다. {4} 새 절차에 관한 질문은 4월 10일까지 창고 사무실로 보내 주십시오."
         ],
@@ -4101,18 +4101,18 @@
             "choices": [
               "scan",
               "print",
-              "copy",
+              "staple",
               "sort"
             ],
             "ko": {
               "choices": [
                 "스캔하다",
                 "인쇄하다",
-                "베끼다",
+                "스테이플러로 고정하다",
                 "분류하다"
               ]
             },
-            "explain": "하역 중 판독기가 라벨의 정보를 읽으므로 (A) scan이 맞다. (B) print는 새 라벨을 출력하고, (C) copy는 내용을 복제하는 동작이다. (D) sort는 라벨을 분류한다는 뜻이라 기록 장치의 기능과 다르다.",
+            "explain": "하역 중 판독기가 라벨의 정보를 읽으므로 (A) scan이 맞다. (B) print는 새 라벨을 출력하고, (C) staple은 스테이플러로 고정하는 동작이다. (D) sort는 라벨을 분류한다는 뜻이라 기록 장치의 기능과 다르다.",
             "blank": 1,
             "answer": 0
           },

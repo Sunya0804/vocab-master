@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 296,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -289,19 +289,19 @@
         "q": "Are staff allowed to remove papers from the archive box during the scan?",
         "choices": [
           "Staff will scan the archive in July.",
-          "The archivist asked them to keep every document in its original folder.",
+          "They can take the folders out, but the papers must stay in them.",
           "The red box contains fewer papers."
         ],
         "ko": {
           "q": "스캔 중 직원이 기록 상자에서 서류를 빼도 되나요?",
           "choices": [
             "직원들은 7월에 기록을 스캔할 거예요.",
-            "기록 담당자가 모든 문서를 원래 폴더에 둔 채로 하라고 했어요.",
+            "상자에서 폴더는 꺼내도 되지만 서류는 그 폴더에 그대로 두어야 해요.",
             "빨간 상자에는 서류가 더 적어요."
           ]
         },
         "answer": 1,
-        "explain": "(B)가 정답이다. 원래 폴더를 유지하라는 조건으로 분리 불가를 전한다.",
+        "explain": "(B) 폴더째 꺼내는 것은 가능하지만, 서류는 원래 폴더에서 분리하지 말라는 뜻이다.",
         "difficulty": 2,
         "trap": [
           "related-word",

@@ -162,14 +162,14 @@
           "There is a bicycle rack in front of the shelter.",
           "The benches are facing a solid brick screen.",
           "Bicycles are lined up behind the glass panels.",
-          "The roof has been stacked next to the benches."
+          "Some roof panels have been stacked next to the benches."
         ],
         "ko": {
           "choices": [
             "쉼터 앞에 자전거 거치대가 하나 있다.",
             "벤치는 속이 보이지 않는 벽돌 가림막을 향하고 있다.",
             "유리판 뒤에 자전거가 나란히 서 있다.",
-            "지붕을 분리해 벤치 옆에 쌓았다."
+            "지붕 패널 일부가 벤치 옆에 쌓여 있다."
           ]
         },
         "trap": [
@@ -177,7 +177,7 @@
           "related-object",
           "wrong-position"
         ],
-        "explain": "(A) “a bicycle rack in front of the shelter”처럼 빈 자전거 거치대가 쉼터의 앞쪽에 있다. (B)(X) 벤치 뒤 벽은 투명하고, (C)(X) 유리 뒤에는 자전거가 없다. (D)(X) 지붕은 기둥 위에 있으며, shelter는 ‘비바람을 피하는 쉼터’다.",
+        "explain": "(A) “a bicycle rack in front of the shelter”처럼 빈 자전거 거치대가 쉼터의 앞쪽에 있다. (B)(X) 벤치가 바라보는 쪽에 벽돌 가림막은 없고, (C)(X) 유리 뒤에는 자전거가 없다. (D)(X) 지붕은 기둥 위에 있어 패널이 벤치 옆에 쌓여 있지 않으며, shelter는 ‘비바람을 피하는 쉼터’다.",
         "answer": 0,
         "image": "images/mock/m1-72-6.webp",
         "id": "m-p1-72-06",
@@ -1630,7 +1630,7 @@
               "The main speaker at the exchange",
               "A member of the garden committee",
               "A worker from the market",
-              "The woman preparing the slips"
+              "The woman introducing the main speaker"
             ],
             "ko": {
               "q": "누가 개회 인사를 하는가?",
@@ -1638,7 +1638,7 @@
                 "교환 행사의 주 발표자",
                 "정원 위원회 회원",
                 "시장의 직원",
-                "정정 쪽지를 준비하는 여자"
+                "주 발표자를 소개하는 여자"
               ]
             },
             "answer": 1,
@@ -2011,7 +2011,7 @@
               ]
             },
             "answer": 1,
-            "explain": "상자 35kg과 소포 4kg을 “take the whole load earliest”여야 한다. (B) Briar가 40kg에 8:30으로 가장 빠르다. (A) Carlis와 (D) Bram은 가능하지만 나중에 오고, (C) Ancel은 38kg이 한도다. maximum load는 ‘최대 적재량’이다."
+            "explain": "상자 35kg과 소포 4kg, 총 39kg을 한꺼번에 가장 먼저 실어 갈 기사를 고른다. (B) Briar가 40kg에 8:30으로 가장 빠르다. (A) Carlis와 (D) Bram은 가능하지만 나중에 오고, (C) Ancel은 38kg이 한도다. maximum load는 ‘최대 적재량’이다."
           },
           {
             "type": "suggest",
@@ -2151,7 +2151,7 @@
           },
           {
             "type": "suggest",
-            "q": "What should be left off the labels for now?",
+            "q": "What will the inspectors write on the labels themselves?",
             "choices": [
               "The length of the strips",
               "The cabinet letter",
@@ -2159,7 +2159,7 @@
               "The pipe numbers"
             ],
             "ko": {
-              "q": "지금은 라벨에 무엇을 쓰지 않아야 하는가?",
+              "q": "검사원이 라벨에 직접 적을 내용은 무엇인가?",
               "choices": [
                 "띠의 길이",
                 "캐비닛 글자",
@@ -2598,7 +2598,7 @@
               ]
             },
             "answer": 3,
-            "explain": "“The pocket opens from both ends”라고 했으므로 (D) 어느 쪽에서든 열 수 있다. (A) 뒤쪽 주머니는 작으며, (B) 영수증이 있어야 열린다는 말은 없다. (C) 끈도 필요하지 않다고 했다. either end는 ‘양 끝 중 어느 쪽이든’이다."
+            "explain": "“The pocket opens from both ends”라고 했으므로 (D) 어느 쪽에서든 열 수 있다. (A) 뒤쪽 주머니는 작으며, (B) 영수증이 있어야 열린다는 말은 없다. (C) 끈 없이 고정된다는 설명은 앞면 덮개에 관한 것이고, 주머니를 끈으로 묶는다는 내용은 없다. either end는 ‘양 끝 중 어느 쪽이든’이다."
           },
           {
             "type": "detail",
@@ -3140,11 +3140,11 @@
           },
           {
             "s": "M",
-            "t": "The driver brings three empty crates. Each one needs its own marked position until we can check the handles."
+            "t": "The driver is bringing three empty crates. Each one needs its own marked position until we can check the handles."
           },
           {
             "s": "M",
-            "t": "The door must also be level with the vehicle floor. The driver cannot lower the crates this time because his adjustable platform is being repaired."
+            "t": "The loading area at the door must also be level with the truck bed. The driver cannot lower the crates this time because his adjustable platform is being repaired."
           },
           {
             "s": "M",
@@ -3158,7 +3158,7 @@
         "scriptKo": [
           "오늘 옆 창고 바닥을 닦아 그 방을 닫습니다. 모든 상자 반납품은 주 작업장에서 자리가 있는 하역 문으로 받겠습니다.",
           "기사가 빈 상자 세 개를 가져옵니다. 손잡이를 점검할 때까지 상자마다 표시된 자리 하나가 필요합니다.",
-          "문은 차량 바닥과도 높이가 같아야 합니다. 차량의 높이 조절 발판이 수리 중이어서 이번에 기사가 상자를 낮출 수 없습니다.",
+          "출입구의 하역 바닥과 트럭 적재함 바닥의 높이가 같아야 합니다. 차량의 높이 조절 발판이 수리 중이어서 이번에 기사가 상자를 낮출 수 없습니다.",
           "출입문 현황판을 보세요. 빈자리 수와 바닥 가장자리 높이가 일치하는지가 나옵니다.",
           "상자를 자리에 둔 뒤에는 수령 직원이 볼 때까지 종이 표찰을 떼지 마세요."
         ],
@@ -3234,7 +3234,7 @@
               ]
             },
             "answer": 2,
-            "explain": "상자 세 자리와 “level with the vehicle floor”가 모두 필요하므로 (C) Cedar다. (A)(X) Crest에는 한 자리, (B)(X) Ash에는 두 자리만 있다. (D)(X) Birch는 네 자리이지만 바닥 높이가 맞지 않으며, level with는 ‘~와 높이가 같은’이다."
+            "explain": "상자 세 자리와 “level with the truck bed”가 모두 필요하므로 (C) Cedar다. (A)(X) Crest에는 한 자리, (B)(X) Ash에는 두 자리만 있다. (D)(X) Birch는 네 자리이지만 바닥 높이가 맞지 않으며, level with는 ‘~와 높이가 같은’이다."
           },
           {
             "type": "suggest",
@@ -5194,7 +5194,7 @@
               ]
             },
             "answer": 3,
-            "explain": "“Wait until the two locking buttons can be seen before you let go of the lever”라고 했으므로 (D)다. (A) 받침판을 닦거나 (B) 끝이 마르기를 기다리는 것은 사용 뒤 정리다. (C) 카드 홀더도 운반 전에 뺀다. let go of는 ‘~을 놓다’다."
+            "explain": "“Wait until the two locking buttons can be seen before you let go of the lever”라고 했으므로 (D)다. (A) 받침판을 닦거나 (B) 받침판을 말리는 것은 사용 뒤 정리다. (C) 카드 홀더도 운반 전에 뺀다. let go of는 ‘~을 놓다’다."
           },
           {
             "type": "reason",
@@ -5959,7 +5959,7 @@
               ]
             },
             "answer": 1,
-            "explain": "“every point at which a part attaches to a frame”을 도면에 표시하므로 (B)다. (A)(X) 폴더 치수는 배송 규격이고, (C)(X) 표지에 쓰는 것은 예약 번호다. (D)(X) 실제 견본과 가격은 검토 도면에 넣지 않으며, attach는 ‘부착하다’다."
+            "explain": "“every point at which a part attaches to a frame”을 도면에 표시하므로 (B)다. (A)(X) 폴더 치수는 배송 규격이고, (C)(X) 표지에 쓰는 것은 예약 번호다. (D)(X) 가격을 기입하라는 지시는 없으며, attach는 ‘부착하다’다."
           },
           {
             "type": "detail",
@@ -6776,5 +6776,6 @@
         ]
       }
     ]
-  }
+  },
+  "revision": 1
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 184,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -472,14 +472,14 @@
       },
       {
         "type": "statement",
-        "q": "The price on our shelf tag is lower than the till total.",
+        "q": "This item scans at a higher price than the one on the shelf tag.",
         "choices": [
           "Shall I count the cartons on the shelf?",
           "I'll check which notes the till accepts.",
           "Let's check which price is current before charging."
         ],
         "ko": {
-          "q": "선반 가격표가 계산대 합계보다 싸게 나와요.",
+          "q": "이 상품을 계산대에서 찍으면 진열대 가격표보다 더 비싸게 나와요.",
           "choices": [
             "선반 위 상자 수를 셀까요?",
             "계산기가 어느 지폐를 받는지 확인할게요.",
@@ -630,19 +630,19 @@
         "q": "Is the first hour of the public lecture open to nonmembers?",
         "choices": [
           "You enter from Bridge Street.",
-          "Anyone can attend that opening session.",
+          "Anyone can attend during the first hour.",
           "The lecturer joined the society in May."
         ],
         "ko": {
           "q": "공개 강연의 첫 한 시간은 비회원도 들을 수 있나요?",
           "choices": [
             "브리지 스트리트에서 들어가요.",
-            "그 첫 회차는 누구나 들을 수 있어요.",
+            "첫 한 시간에는 누구나 참석할 수 있어요.",
             "연사는 5월에 협회에 가입했어요."
           ]
         },
         "answer": 1,
-        "explain": "(B)가 정답이다. 대상 제한 없이 처음 회차에 참석 가능하다는 말로 답한다.",
+        "explain": "(B)가 정답이다. 첫 한 시간은 회원 여부와 관계없이 참석할 수 있다고 답한다.",
         "difficulty": 1,
         "trap": [
           "related-word",
@@ -1158,7 +1158,7 @@
             "q": "What is expected of the new employee?",
             "choices": [
               "The ability to create the shop's weekly schedule",
-              "Availability for five late shifts each week",
+              "Working five late shifts each week",
               "A fixed pair of evening shifts every week",
               "Flexibility about which two evenings are worked"
             ],
@@ -1166,7 +1166,7 @@
               "q": "신입 직원에게 무엇을 기대하는가?",
               "choices": [
                 "매장의 주간 일정을 직접 짜는 능력",
-                "매주 다섯 번 늦은 근무 가능",
+                "매주 다섯 번 저녁에 근무하기",
                 "매주 고정된 이틀의 저녁 근무",
                 "주 2회 저녁 근무 요일의 유연성"
               ]
@@ -4903,7 +4903,7 @@
             "title": "Jewelry counter: choosing a chain length",
             "heading": [],
             "body": [
-              "The sample chains on our counter are measured from one end of the clasp to the other when laid straight. The number on a tag is therefore the full length, not the distance from the back of the neck to the pendant while the chain is being worn. If you are replacing a chain that fits well, bring it in and lay it beside a sample. A photograph of the old pendant alone does not tell us how long the chain was."
+              "The sample chains on our counter are measured from end to end, including the clasp, when laid straight. The number on a tag is therefore the full length, not the distance from the back of the neck to the pendant while the chain is being worn. If you are replacing a chain that fits well, bring it in and lay it beside a sample. A photograph of the old pendant alone does not tell us how long the chain was."
             ]
           }
         ],
@@ -4912,7 +4912,7 @@
             "title": "장신구 매장: 목걸이 줄 길이 고르기",
             "heading": [],
             "body": [
-              "매장 견본 목걸이 줄은 곧게 펴서 잠금장치 양 끝 사이를 잽니다. 라벨 수치는 착용한 목 뒤부터 펜던트까지가 아니라 전체 길이입니다. 잘 맞는 줄을 교체하려면 가져와 견본 옆에 펴 보세요. 옛 펜던트 사진만으로 줄 길이는 알 수 없습니다."
+              "매장 견본 목걸이 줄은 곧게 편 다음 잠금장치를 포함해 줄의 양 끝 사이를 잽니다. 라벨 수치는 착용한 목 뒤부터 펜던트까지가 아니라 전체 길이입니다. 잘 맞는 줄을 교체하려면 가져와 견본 옆에 펴 보세요. 옛 펜던트 사진만으로 줄 길이는 알 수 없습니다."
             ]
           }
         ],
@@ -4936,7 +4936,7 @@
                 "펜던트의 최대 너비"
               ]
             },
-            "explain": "(A) 곧게 편 상태에서 잠금장치 양 끝 사이 전체를 잰다.",
+            "explain": "(A) 줄을 곧게 펴서 잠금장치를 포함한 전체 길이를 잰다.",
             "choiceOrder": [
               0,
               3,

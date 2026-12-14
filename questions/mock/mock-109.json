@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 109,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -674,7 +674,7 @@
             "작업대에는 바이스가 딸려 왔어요."
           ]
         },
-        "explain": "(B) “No, we're waiting for longer fasteners”는 더 긴 고정 부품을 기다리고 있어 새 벤치를 아직 바닥에 고정하지 않았다는 뜻이다. (A) 벤치가 아닌 대문의 볼트를 말한다, (C) 바이스가 딸린 작업대를 말한다. fastener는 ‘고정 부품’이다.",
+        "explain": "(B) “No, we're waiting for longer fasteners”는 더 긴 고정 부품을 기다리고 있어 새 벤치를 아직 바닥에 고정하지 않았다는 뜻이다. (A) 벤치가 아닌 출입문의 빗장을 말한다, (C) 바이스가 딸린 작업대를 말한다. fastener는 ‘고정 부품’이다.",
         "trap": [
           "wrong-subject",
           "similar-sound"
@@ -2777,7 +2777,7 @@
                 "여러 공급업체의 배송 서비스 공동 운영"
               ]
             },
-            "explain": "(D) “timber yards has started sharing a single delivery vehicle”는 여러 목재 판매장이 공동 배송 차량 한 대를 쓰기 시작했다는 소식이다. (A) 긴 목재의 가격 변경이 아니다, (B) 모든 차량에 대한 새로운 통행 제한이 아니다, (C) 물류 창고는 상업 지구 바깥에 있다. timber yard는 ‘목재 판매장’이다."
+            "explain": "(D) “A group of timber yards has started sharing a single delivery vehicle”는 여러 목재 판매장이 공동 배송 차량 한 대를 쓰기 시작했다는 소식이다. (A) 긴 목재의 가격 변경이 아니다, (B) 모든 차량에 대한 새로운 통행 제한이 아니다, (C) 물류 창고는 상업 지구 바깥에 있다. timber yard는 ‘목재 판매장’이다."
           },
           {
             "type": "detail",
@@ -3635,7 +3635,7 @@
         "test": 109,
         "type": "vocab",
         "difficulty": 3,
-        "q": "Although the repair price was fixed, the building manager asked the supplier to ------- it into labor, materials, and travel expenses.",
+        "q": "Although the repair price was fixed, the building manager asked the supplier to ------- the total cost into labor, materials, and travel expenses.",
         "choices": [
           "carry forward",
           "break down",
@@ -3643,8 +3643,8 @@
           "set aside"
         ],
         "answer": 1,
-        "ko": "수리비는 확정됐지만 건물 관리자는 공급업체에 인건비와 자재비, 출장비로 나눠 달라고 했다.",
-        "explain": "(B) 총액을 인건비와 자재비와 출장비의 구성 항목으로 나누어 보여 달라는 요청이다. (A) 다음 기간으로 이월한다는 뜻이다, (C) 숫자를 반올림한다는 뜻이다, (D) 따로 떼어 둔다는 뜻이다. expense는 ‘비용’이다."
+        "ko": "수리비는 확정됐지만 건물 관리자는 공급업체에 총액을 인건비와 자재비, 출장비로 나눠 달라고 했다.",
+        "explain": "(B) break down the total cost는 총비용을 항목별로 나누어 제시하라는 뜻이다. 목적어가 대명사라면 break it down으로 쓴다. carry forward는 이월하다, round off는 반올림하다, set aside는 따로 떼어 두다이다."
       },
       {
         "id": "m-p5-109-17",
@@ -5006,7 +5006,7 @@
               {
                 "time": "7:45 A.M.",
                 "name": "Mara Norviken",
-                "t": "That seat has to work in both directions."
+                "t": "We need to check both sight lines."
               },
               {
                 "time": "7:46 A.M.",
@@ -5038,7 +5038,7 @@
               "오전 7시 42분, 마라 노비컨: 통역사가 시연용 탁자에 더 가까운 좌석을 요청했어요. 리허설에서 큰 화면은 볼 수 있었지만 우리가 들어 보인 작은 부속품 두 개는 안 보였대요.",
               "오전 7시 43분, 놀런 오터벨: 카메라 옆 의자를 쓸 수 있나요? 어제는 영상 전환 담당자가 그 자리가 넓게 찍는 화면을 가린다고 해서 비워 뒀어요.",
               "오전 7시 44분, 우나 머빅: 맨 앞줄 끝에 빈자리가 있어요. 발표자가 탁자를 떠나지 않고 부속품을 통역사 쪽으로 조금만 돌릴 수 있어요.",
-              "오전 7시 45분, 마라 노비컨: 그 자리는 두 가지를 충족해야 해요.",
+              "오전 7시 45분, 마라 노비컨: 양쪽 시야를 모두 확인해야 해요.",
               "오전 7시 46분, 마라 노비컨: 그 앞줄 의자를 쓰고 카메라로 확인하세요. 통역사가 지금 화면 범위보다 아래에 앉으면 촬영 담당자는 제자리에 있어도 돼요.",
               "오전 7시 47분, 놀런 오터벨: 문을 열기 전에 통역사에게 그 자리에 앉아 보라고 할게요. 그러고 나서 의자 등받이에 예약 표지를 달겠습니다.",
               "오전 7시 48분, 우나 머빅: 발표자에게 새 자리를 알리고 시작하기 전에 두 부속품을 탁자 왼쪽에 놓아 둘게요.",
@@ -5070,24 +5070,24 @@
           },
           {
             "type": "intention",
-            "q": "At 7:45 A.M., what does Ms. Norviken mean by \"That seat has to work in both directions\"?",
+            "q": "At 7:45 A.M., what does Ms. Norviken mean by \"We need to check both sight lines\"?",
             "choices": [
               "The camera should record only the interpreter's hands.",
-              "The interpreter should see the details without appearing in the video.",
+              "The interpreter must be able to see the fittings without blocking the camera’s wide shot.",
               "The presenter should show a picture of the interpreter.",
               "The interpreter should explain the recording after the workshop."
             ],
             "answer": 1,
             "ko": {
-              "q": "오전 7시 45분에 노비컨 씨가 “그 자리는 두 가지를 충족해야 해요”라고 한 것은 무슨 뜻인가?",
+              "q": "오전 7시 45분에 노비컨 씨가 “양쪽 시야를 모두 확인해야 해요”라고 한 것은 무슨 뜻인가?",
               "choices": [
                 "카메라는 통역사의 손만 촬영해야 한다.",
-                "통역사가 영상에 나오지 않으면서 시연의 세부 내용을 볼 수 있어야 한다.",
+                "통역사가 카메라의 전체 화면을 가리지 않으면서 부속품을 볼 수 있어야 한다.",
                 "발표자는 통역사의 사진을 보여 줘야 한다.",
                 "통역사가 워크숍 후 녹화물을 설명해야 한다."
               ]
             },
-            "explain": "(B) “without leaving the table” 및 “if the interpreter sits below the current frame”에서 진행자는 부품을 보여 주고 통역사는 카메라 구도 밖에 있어야 한다는 두 조건을 확인한다. (A) 통역사의 손만 촬영하자는 말이 아니다, (C) 통역사 사진을 보여 주는 것이 아니다, (D) 워크숍 후 녹화 내용을 설명할 사람이 필요한 게 아니다. frame은 ‘촬영 화면의 경계’이다."
+            "explain": "(B) 통역사가 작은 부속품을 볼 수 있으면서 카메라의 전체 촬영 구도도 가리지 않는지 확인하자는 뜻이다. 영상에 절대로 등장해서는 안 된다는 의미는 아니다."
           },
           {
             "type": "detail",
@@ -5940,24 +5940,24 @@
           },
           {
             "type": "detail",
-            "q": "What specific change does Mr. Omber request?",
+            "q": "Why can’t Mr. Omber collect his order in person?",
             "choices": [
-              "Assign a different code to the order.",
-              "Hold the delivery until next weekend.",
-              "Have the supervisor sign at the market.",
-              "Use a larger inner envelope."
+              "He has misplaced the order code.",
+              "He has to prepare seeds for a school project.",
+              "He is waiting for a delivery at home.",
+              "He has to supervise repairs at the market."
             ],
             "answer": 3,
             "ko": {
-              "q": "옴버 씨는 무엇을 바꿔 달라고 구체적으로 요청하는가?",
+              "q": "옴버 씨는 왜 주문품을 직접 찾으러 갈 수 없는가?",
               "choices": [
-                "주문에 다른 코드를 할당한다.",
-                "다음 주말까지 배송을 보류한다.",
-                "감독자가 시장에서 서명하게 한다.",
-                "안쪽 봉투를 더 큰 것으로 바꾼다."
+                "주문 코드를 잃어버려서",
+                "학교 프로젝트에 쓸 씨앗을 준비해야 해서",
+                "집에서 배송을 기다리고 있어서",
+                "시장에서 수리 작업을 감독해야 해서"
               ]
             },
-            "explain": "(D) “replace the small plain envelope inside with a larger one”은 안쪽의 작은 봉투를 더 큰 것으로 바꿔 남은 씨앗을 보관하게 해 달라는 말이다. (A) 바깥쪽 주문 코드는 그대로 둔다, (B) 동료가 이번 토요일에 받으러 온다, (C) 대리 수령자에게 서명을 허락했다. inner envelope는 ‘안쪽 봉투’이다."
+            "explain": "(D) 메일 첫 단락에서 시장에 남아 수리 작업을 감독해야 한다고 했으므로 동료에게 수령을 부탁했다. 다른 선택지에 해당하는 사유는 나오지 않는다."
           }
         ]
       },
@@ -6410,7 +6410,7 @@
           },
           {
             "type": "detail",
-            "q": "What is the latest time the hotel can accept a change to the group's meal count?",
+            "q": "If the hotel agrees to the pickup time proposed in the e-mail, when must it receive a change to the number of boxes at the latest?",
             "choices": [
               "5:00 A.M.",
               "4:40 A.M.",
@@ -6419,7 +6419,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "호텔이 단체 식사 상자 수량을 늦어도 몇 시까지 바꿔 줄 수 있는가?",
+              "q": "호텔이 이메일에서 제안한 수령 시각에 동의한다면, 수량 변경 요청을 늦어도 언제까지 받아야 하는가?",
               "choices": [
                 "오전 5시",
                 "오전 4시 40분",

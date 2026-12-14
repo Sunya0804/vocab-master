@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 197,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -782,14 +782,14 @@
       },
       {
         "type": "statement",
-        "q": "The supplier's total weight includes the pallet, not just our goods.",
+        "q": "We need the net weight for inventory, but the supplier’s figure includes the pallet.",
         "choices": [
           "Shall I wash the spare pallets?",
           "Let's check the lift's weight limit.",
           "Then subtract the pallet's weight for our stock entry."
         ],
         "ko": {
-          "q": "공급업체의 총중량에는 상품 외에 팔레트도 포함됐어요.",
+          "q": "재고 기록에는 순중량이 필요한데, 공급업체가 준 수치에는 팔레트 무게까지 포함됐어요.",
           "choices": [
             "여분 받침대를 씻을까요?",
             "승강기 허용 하중을 확인하죠.",
@@ -844,14 +844,14 @@
       },
       {
         "type": "request",
-        "q": "Could you check whether Friday's customer visit counts as billable time?",
+        "q": "Could you check whether we can bill for the time we spent traveling to the client’s office on Friday?",
         "choices": [
           "Should I ask who visited the billing office?",
           "I'll check how long the visit lasted.",
           "I'll look up the travel clause in their contract."
         ],
         "ko": {
-          "q": "금요일 고객 방문이 청구 가능한 시간인지 확인해 주실래요?",
+          "q": "금요일에 고객사 사무실까지 이동한 시간을 청구할 수 있는지 확인해 주실래요?",
           "choices": [
             "요금 사무실에 누가 방문했는지 물어볼까요?",
             "방문이 얼마나 걸렸는지 확인할게요.",
@@ -1186,7 +1186,7 @@
             "choices": [
               "Exchange the two artists' files.",
               "Remove the sales reference numbers.",
-              "Raise the audio guide disk.",
+              "Move the audio guide disk closer to eye level.",
               "Place the pieces farther apart."
             ],
             "ko": {
@@ -1194,7 +1194,7 @@
               "choices": [
                 "두 작가의 음성 파일을 맞바꾼다.",
                 "판매용 참조 번호를 없앤다.",
-                "음성 안내 번호 표지를 높인다.",
+                "음성 안내용 원형 표지를 눈높이에 더 가깝게 옮긴다.",
                 "두 작품을 더 멀리 둔다."
               ]
             },
@@ -2120,7 +2120,7 @@
         "questions": [
           {
             "type": "reason",
-            "q": "Why was the afternoon listing removed?",
+            "q": "Why does the woman ask for the afternoon listing to be removed?",
             "choices": [
               "The morning session received too few bookings.",
               "The room was given to another department.",
@@ -2128,7 +2128,7 @@
               "Team leaders could not use the projector."
             ],
             "ko": {
-              "q": "오후 일정 게시물을 내린 이유는 무엇인가?",
+              "q": "여자가 오후 일정 게시를 내려 달라고 하는 이유는 무엇인가?",
               "choices": [
                 "오전 회차 신청자가 너무 적었다.",
                 "회의실이 다른 부서로 배정됐다.",
@@ -2631,7 +2631,7 @@
         "script": [
           {
             "s": "W",
-            "t": "My colleague will demonstrate how to mix the glaze, and I have to photograph the moment the sample changes color. I can't watch the whole session because I'm taking class portraits upstairs."
+            "t": "My colleague will demonstrate how to mix the glaze, and I have to photograph the moment the sample first turns green. I can't watch the whole session because I'm taking class portraits upstairs."
           },
           {
             "s": "M",
@@ -2651,7 +2651,7 @@
           }
         ],
         "scriptKo": [
-          "동료가 유약 섞는 법을 시연하는데 견본 색이 달라지는 순간을 제가 찍어야 해요. 위층에서 반별 사진도 찍어야 해서 계속 지켜볼 수 없어요.",
+          "동료가 유약 섞는 법을 시연하는데 견본이 처음 초록색으로 바뀌는 순간을 제가 찍어야 해요. 위층에서 반별 사진도 찍어야 해서 계속 지켜볼 수 없어요.",
           "시험 기록으로 언제 돌아올지 가늠해요. 시연자가 말을 시작할 때가 아니라 분말을 넣을 때부터 시간을 재요.",
           "소개는 10시에 시작하지만 분말은 10시 10분에 넣어요. 시험에선 대략 언제 색이 바뀌었죠?",
           "처음 초록색이라고 기록된 시점이에요. 사진 구도를 잡으려면 그 시점 1분 전에 아래층에 와요.",
@@ -3927,7 +3927,7 @@
         ],
         "ko": "손님이 입장할 때 사용한 출입증은 나갈 때도 스캔해야 한다.",
         "answer": 3,
-        "explain": "(D) which. use the pass, 또는 enter with the pass의 with를 관계절 앞으로 옮기면 with which다.",
+        "explain": "(D) which. enter with the pass에서 with를 관계절 앞으로 옮기고 the pass를 which로 받으면 with which다.",
         "difficulty": 2,
         "id": "m-p5-197-09",
         "test": 197,
@@ -4292,14 +4292,14 @@
       },
       {
         "type": "prep-conj",
-        "q": "The class reached its booking limit ------- five exercise bikes were still visible at the back of the room.",
+        "q": "The class was fully booked ------- five exercise bikes were still available.",
         "choices": [
           "alongside",
           "owing to",
           "although",
           "despite"
         ],
-        "ko": "교실 뒤에 운동용 자전거가 다섯 대 보였지만 수업은 예약 정원에 도달했다.",
+        "ko": "운동용 자전거가 다섯 대나 남았지만 수업 예약은 마감됐다.",
         "answer": 2,
         "explain": "(C) although. 예상과 다른 상황을 주어·동사가 있는 절로 양보 연결하는 것은 although다.",
         "difficulty": 2,
@@ -6435,7 +6435,7 @@
             "title": "A bulk price for the studio aprons",
             "heading": [],
             "body": [
-              "We sell the studio apron in two lengths and several colors. Five or more aprons of the same length on one final order cost sixteen dollars each. A group of fewer than five of the same length costs twenty dollars each. You may combine colors to reach the group price, but you may not combine lengths. Once a group qualifies, the lower price applies to every apron in that group, not just to the fifth and later pieces. There is no separate packing charge on the orders described here.",
+              "We sell the studio apron in two lengths and several colors. Five or more aprons of the same length on one final order cost sixteen dollars each. If you order fewer than five aprons of the same length, each costs twenty dollars. You may combine colors to reach the group price, but you may not combine lengths. Once a group qualifies, the lower price applies to every apron in that group, not just to the fifth and later pieces. There is no separate packing charge on the orders described here.",
               "Until the parcel has been sent, a customer may reduce the quantity without paying a cancellation fee. Recalculate both the quantities and the unit prices on the revised final order. The figure on a first estimate is not a guaranteed total after the number of aprons changes. We issue one new bill replacing the estimate rather than showing a refund on a sale that has never been paid."
             ]
           },

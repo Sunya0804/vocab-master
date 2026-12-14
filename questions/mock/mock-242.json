@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 242,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -751,22 +751,22 @@
       },
       {
         "type": "statement",
-        "q": "This replacement pedal fits the bicycle, but the reflector faces backward on one side.",
+        "q": "This replacement pedal won’t screw into the left crank.",
         "choices": [
-          "I'll count our blank reflector labels.",
+          "I had the reflectors cleaned yesterday.",
           "Did we pay by card for the bicycle?",
-          "Let's check which pedal belongs on that side."
+          "Let’s check whether they sent us a right pedal."
         ],
         "ko": {
-          "q": "교체 페달이 자전거에 맞긴 하지만 한쪽 반사판이 뒤를 향해요.",
+          "q": "교체용 페달이 왼쪽 크랭크에 나사로 고정되지 않아요.",
           "choices": [
-            "빈 반사판 라벨을 셀게요.",
+            "반사판은 어제 닦아 뒀어요.",
             "자전거 대금을 카드로 냈나요?",
-            "어느 페달을 그쪽에 달아야 하는지 확인하죠."
+            "오른쪽 페달이 온 건 아닌지 확인해 봐요."
           ]
         },
         "answer": 2,
-        "explain": "(C)가 정답이다. 좌우에 알맞은 부품을 사용했는지 확인해 방향 문제를 해결한다.",
+        "explain": "(C)가 정답이다. 왼쪽 크랭크에 페달이 맞지 않으므로 오른쪽 페달이 잘못 배송됐는지 확인하자는 응답이 적절하다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -816,19 +816,19 @@
         "q": "Who can explain the raised markings on the museum's tactile floor plan?",
         "choices": [
           "The plan is raised on a low stand.",
-          "They mark the route to the west gallery.",
+          "The west gallery opens next week.",
           "The access guide at the entry desk."
         ],
         "ko": {
           "q": "박물관 촉각 평면도의 돌출 표시를 누가 설명해 줄 수 있어요?",
           "choices": [
             "평면도는 낮은 받침 위에 있어요.",
-            "서쪽 전시실까지의 길을 표시해요.",
+            "서쪽 전시실은 다음 주에 열려요.",
             "입구 데스크의 접근성 안내원이요."
           ]
         },
         "answer": 2,
-        "explain": "(C)가 정답이다. 표시 자체의 의미나 지도 높이 대신 담당 안내원을 알려 준다.",
+        "explain": "(C)가 정답이다. 설명을 해 줄 사람을 묻고 있으므로 전시실 개관 일정이나 지도 위치가 아닌 안내원을 알려 주는 응답이 적절하다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -4130,7 +4130,7 @@
           "inviting",
           "invite"
         ],
-        "ko": "결선에 초대된 지원자는 지점장을 직접 만난다.",
+        "ko": "최종 전형에 초청된 지원자는 지점장을 직접 만난다.",
         "answer": 1,
         "explain": "(B) invited. 지원자가 초대를 받는 관계이므로 과거분사 invited가 맞다.",
         "difficulty": 2,
@@ -4608,11 +4608,11 @@
         ],
         "paragraphs": [
           "{1} The education team has lent us six teaching objects for the school visit. Three may be handled by students and three are for looking only. They arrive in identical padded boxes because both types need protection during transport. Please do not treat the type of box as permission to {2} its contents.",
-          "A blue dot on the object's record card means handling is allowed. Put only those objects on the open table. The others belong behind glass, even if their boxes look less worn. Return each card with its object after the visit so the {3} can be checked the next time the objects are used. Keep the boxes until {4}."
+          "A blue dot on the object's record card means handling is allowed. Put only those objects on the open table. The others belong behind glass, even if their boxes look less worn. The cards record the {3} to handle each object. Return each card with its object at the end of the visit. Keep the boxes until {4}."
         ],
         "paragraphsKo": [
           "{1}물건을 어디에 둘지는 기록 카드부터 확인해 정하세요. 교육팀이 견본 여섯 점을 빌려주었는데 세 점은 만져 보고 세 점은 보기만 합니다. 운반 보호가 모두 필요해 같은 완충 상자로 옵니다. 상자의 종류를 내용물을 {2}만질 허가로 보지 마세요.",
-          "기록 카드 파란 점은 취급 허용입니다. 점이 있는 것만 열린 탁자에, 나머지는 상자가 덜 낡아 보여도 유리 뒤에 둡니다. 끝나면 카드와 물건을 함께 돌려줘 다음번에도 {3}허용 여부을 확인하게 하세요. 상자는 {4}그때까지 보관하세요."
+          "파란 점이 있는 기록 카드의 교구만 만질 수 있습니다. 해당 교구만 열린 탁자에 놓고 나머지는 상자가 덜 낡아 보여도 유리장 안에 두세요. 카드에는 각 교구의 취급 {3}허용 여부가 적혀 있습니다. 방문이 끝나면 각 카드를 해당 교구와 함께 반납하세요. 상자는 {4}그때까지 보관하세요."
         ],
         "questions": [
           {
@@ -5898,7 +5898,7 @@
               "The cost of the office tape",
               "The closing supervisor's shift time",
               "The most recent borrower's name",
-              "The page requiring repair"
+              "A note identifying the page that needs repair"
             ],
             "answer": 3,
             "ko": {
@@ -5907,7 +5907,7 @@
                 "사무용 테이프의 가격",
                 "마감 담당자의 근무 시간",
                 "직전 대출자의 이름",
-                "수선할 페이지"
+                "수선할 쪽을 표시한 메모"
               ]
             },
             "explain": "(D) 다음 담당자가 이어서 할 수 있게 손볼 페이지를 기록한다.",

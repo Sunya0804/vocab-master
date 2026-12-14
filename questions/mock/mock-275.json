@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 275,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -537,14 +537,14 @@
         "q": "Did the evening students receive the same amount of practice time as the morning group?",
         "choices": [
           "Morning students use the smaller entrance.",
-          "Their demonstration ended early, so they got more.",
+          "The evening group got more practice time because its demonstration ended early.",
           "I practiced that demonstration at home."
         ],
         "ko": {
           "q": "저녁반 학생들도 오전반만큼 실습 시간이 있었어요?",
           "choices": [
             "오전반은 더 작은 입구를 써요.",
-            "시연이 일찍 끝나서 오히려 더 많이 했어요.",
+            "저녁반은 시연이 일찍 끝나 실습 시간이 더 길었어요.",
             "집에서 그 시연을 연습했어요."
           ]
         },
@@ -4047,7 +4047,7 @@
         "choices": [
           "recording",
           "be recorded",
-          "is recorded",
+          "has recorded",
           "records"
         ],
         "ko": "점검원은 터널 양쪽 끝에서 온도를 기록할 것을 권했다.",
@@ -4065,16 +4065,16 @@
       },
       {
         "type": "pronoun",
-        "q": "The reception desk accepts payment in ------- of two currencies, but not a mixture of both.",
+        "q": "For any single transaction, guests must pay in ------- of the two currencies, not a mixture of the two.",
         "choices": [
           "another",
           "every",
           "either",
           "both"
         ],
-        "ko": "접수처는 두 통화 중 어느 하나로 결제할 수 있지만 둘을 섞어 받지는 않는다.",
+        "ko": "한 번 결제할 때는 두 통화 중 한 가지로만 내야 하며, 둘을 섞어 낼 수 없다.",
         "answer": 2,
-        "explain": "(C) either. 두 가지 중 하나를 고르는 문맥에서 either of two currencies가 맞으며 both는 둘 다를 뜻하므로 뒤의 조건과 충돌한다.",
+        "explain": "(C) either는 여기서 두 통화 중 하나를 뜻한다. 한 거래에서 두 통화를 혼합할 수 없으므로 both는 맞지 않는다.",
         "difficulty": 2,
         "id": "m-p5-275-20",
         "test": 275,

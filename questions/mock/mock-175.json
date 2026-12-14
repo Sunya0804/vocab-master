@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 175,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -662,14 +662,14 @@
         "choices": [
           "The staff worked past eight yesterday.",
           "They close their catering office at eight.",
-          "Finance asked for a cost estimate before deciding."
+          "Finance is waiting for a cost estimate before making a decision."
         ],
         "ko": {
           "q": "여덟 시 이후까지 일하는 직원의 식비 지원이 승인됐나요?",
           "choices": [
             "직원들은 어제 여덟 시를 넘겨 일했어요.",
             "그 업체 사무실은 8시에 닫아요.",
-            "재무팀이 결정하기 전에 비용 추정을 요청했어요."
+            "재무팀은 견적을 받은 뒤 결정하려고 기다리고 있어요."
           ]
         },
         "answer": 2,
@@ -2385,7 +2385,7 @@
           },
           {
             "type": "graphic",
-            "q": "Look at the graphic. Which option gives the lowest qualifying total?",
+            "q": "Look at the graphic. If the team buys just one type of pack, which option will cost the least?",
             "choices": [
               "Delta",
               "Hill",
@@ -2393,7 +2393,7 @@
               "Lane"
             ],
             "ko": {
-              "q": "도표를 보고 답하시오. 필요량을 채우는 최저 총액 옵션은 무엇인가?",
+              "q": "도표를 보고 답하시오. 한 종류의 팩만 사서 필요한 수량을 채울 때 가장 저렴한 선택지는?",
               "choices": [
                 "델타",
                 "힐",
@@ -2402,7 +2402,7 @@
               ]
             },
             "answer": 3,
-            "explain": "(D)가 맞다. 최소 구매 총액은 델타 두 팩 18달러, 파크 한 팩 20달러, 레인 세 팩 15달러, 힐 두 팩 24달러이다.",
+            "explain": "(D) 한 종류의 팩만으로 65장을 채우려면 델타 두 팩 18달러, 파크 한 팩 20달러, 레인 세 팩 15달러, 힐 두 팩 24달러가 든다.",
             "choiceOrder": [
               3,
               1,
@@ -2760,11 +2760,11 @@
         "script": [
           {
             "s": "M",
-            "t": "Before we open the new bread counter, take a look at these sample slices. Our customers kept asking whether a loaf would fit into a standard toaster. We used to give them the weight, which didn't really answer that question. Starting today, the widest slice of each loaf will be shown on a card at actual size. A drawing won't go stale. That's why I asked the art department for outlines instead of putting yesterday's slices under glass. If you notice that this week's bake differs from its card, trace a fresh slice and leave the outline in my tray. Don't change the price ticket; that still refers to the whole loaf."
+            "t": "Before we open the new bread counter, take a look at these sample slices. Our customers kept asking whether a slice from each loaf would fit into a standard toaster. We used to give them the weight, which didn't really answer that question. Starting today, the widest slice of each loaf will be shown on a card at actual size. A drawing won't go stale. That's why I asked the art department for outlines instead of putting yesterday's slices under glass. If you notice that this week's bake differs from its card, trace a fresh slice and leave the outline in my tray. Don't change the price ticket; that still refers to the whole loaf."
           }
         ],
         "scriptKo": [
-          "새 빵 판매대를 열기 전 이 견본 조각을 보세요. 고객들은 빵이 일반 토스터에 들어가는지 계속 물었습니다. 예전에는 무게를 알려 드려서 제대로 답하지 못했죠. 오늘부터는 빵마다 가장 넓은 조각을 카드에 실물 크기로 표시합니다. 그림은 오래되어 딱딱해지지 않죠. 그래서 어제의 빵을 유리 밑에 두지 않고 미술 부서에 윤곽선을 요청했습니다. 이번 주 빵이 카드와 다르면 새 조각의 윤곽을 따라 그려 제 서류함에 넣으세요. 가격표는 여전히 빵 한 덩이 기준이므로 바꾸지 마세요."
+          "새 빵 판매대를 열기 전 이 견본 조각을 보세요. 고객들은 각 빵에서 자른 한 조각이 일반 토스터에 들어가는지 계속 물었습니다. 예전에는 무게를 알려 드려서 제대로 답하지 못했죠. 오늘부터는 빵마다 가장 넓은 조각을 카드에 실물 크기로 표시합니다. 그림은 오래되어 딱딱해지지 않죠. 그래서 어제의 빵을 유리 밑에 두지 않고 미술 부서에 윤곽선을 요청했습니다. 이번 주 빵이 카드와 다르면 새 조각의 윤곽을 따라 그려 제 서류함에 넣으세요. 가격표는 여전히 빵 한 덩이 기준이므로 바꾸지 마세요."
         ],
         "questions": [
           {
@@ -4757,11 +4757,11 @@
           "실습 셔틀 이용자 점심권"
         ],
         "paragraphs": [
-          "The shuttle from the morning workshop arrives at the dining hall shortly before one. Participants traveling on it will receive a lunch coupon from the driver. This is not a free meal: the coupon reserves one of the lunches already {1} for on your registration form. If you did not order lunch when registering, you can still buy food at the café.",
+          "The shuttle from the morning workshop arrives at the dining hall shortly before one. Passengers who ordered lunch in advance will receive a coupon from the driver. This is not a free meal: the coupon reserves one of the lunches already {1} for on your registration form. If you did not order lunch when registering, you can still buy food at the café.",
           "Give the coupon to the server at the main counter {2} asking for a meal. A bus ticket by itself is not a lunch coupon, even if both show the same date. {3} Please keep it separate from your return ticket to avoid {4}."
         ],
         "paragraphsKo": [
-          "오전 실습 셔틀은 한 시 직전 식당에 도착합니다. 탑승자는 기사에게 점심권을 받습니다. 무료 식사가 아니라 등록 양식에서 이미 {1}결제한 점심 한 몫을 확보하는 표입니다. 등록할 때 주문하지 않았다면 카페에서 별도로 살 수 있습니다.",
+          "오전 실습 셔틀은 한 시 직전 식당에 도착합니다. 점심을 미리 주문한 탑승자는 기사에게 점심권을 받습니다. 무료 식사가 아니라 등록 양식에서 이미 {1}결제한 점심 한 몫을 확보하는 표입니다. 등록할 때 주문하지 않았다면 카페에서 별도로 살 수 있습니다.",
           "식사를 요청{2}할 때 중앙 창구 직원에게 점심권을 주세요. 버스표와 점심권에 같은 날짜가 있어도 서로 같지 않습니다. {3}식사를 따로 확보했음을 직원에게 알려 주는 것은 점심권뿐입니다. {4}혼동을 막으려면 점심권은 돌아가는 버스표와 따로 보관하세요."
         ],
         "questions": [
@@ -5345,7 +5345,7 @@
             "title": "접이식 책 받침대를 분해하는 법",
             "heading": [],
             "body": [
-              "열람실에서는 대형 참고서용 목제 받침대를 빌립니다. 비스듬한 두 판 사이에 완충 띠가 끼워져 있습니다. 반납 전에 양손으로 책을 들어 책상 위에 평평하게 놓으세요. [1] 책을 펼쳐 놓은 채 띠를 빼면 책등이 두 판 사이로 빠질 수 있습니다. 책을 치운 뒤에는 도구 없이 띠를 곧장 들어 올립니다.",
+              "열람실에서는 대형 참고서용 목제 받침대를 빌려 줍니다. 비스듬한 두 판 사이에 완충 띠가 끼워져 있습니다. 반납 전에 양손으로 책을 들어 책상 위에 평평하게 놓으세요. [1] 책을 펼쳐 놓은 채 띠를 빼면 책등이 두 판 사이로 빠질 수 있습니다. 책을 치운 뒤에는 도구 없이 띠를 곧장 들어 올립니다.",
               "[2] 중앙 지지물이 빠지면 빈 나무 받침을 접을 수 있습니다. 두 판을 안쪽으로 가볍게 접어 맞댑니다. [3] 접은 판과 띠를 얕은 반납 서랍에 겹치지 말고 나란히 놓으세요. [4] 그러면 다음 이용자가 무거운 받침을 들지 않고도 두 부품을 확인할 수 있습니다."
             ]
           }
@@ -6054,7 +6054,7 @@
             "choices": [
               "The video can be played free at the desk.",
               "The two rooms share the same chairs and equipment.",
-              "The instructor will move the supplies, and split bookings are not themselves charged.",
+              "The instructor will move the supplies, and there is no extra fee for using two rooms at different times.",
               "Fourteen learners qualify for a discount in either room."
             ],
             "answer": 2,
@@ -6063,7 +6063,7 @@
               "choices": [
                 "데스크에서 영상을 무료로 틀 수 있어서",
                 "두 방의 의자·장비가 같아서",
-                "강사가 직접 옮기고 시간대 분리 예약 자체는 유료가 아니어서",
+                "강사가 물품을 직접 옮기며, 다른 시간대에 두 방을 쓰는 데 추가 요금이 없어서",
                 "14명이 양쪽 방 할인 대상이라서"
               ]
             },
@@ -6359,7 +6359,7 @@
             "title": "Wednesday at Orchard Square",
             "heading": [],
             "body": [
-              "A plant sale will cover Orchard Square on Wednesday. We inspected two nearby substitutes. The school gate is only one minute away, but a flower stall would stand immediately to the right of the van. Its delivery alley would also require the driver to back out through the sale. The tennis court entrance takes four minutes to reach on foot. There is a paved bay on the right and a straight exit to Cedar Road. The caretaker has agreed to unlock that exit before the van arrives.",
+              "A plant sale will cover Orchard Square on Wednesday. We inspected two nearby substitutes. The school gate is only one minute away, but a flower stall would stand immediately to the right of the van. Its delivery alley would also require the driver to back out through the sale. The tennis court entrance takes four minutes to reach on foot. There is a level, paved bay on the right and a straight exit to Cedar Road. The caretaker has agreed to unlock that exit before the van arrives.",
               "The west van can arrive at the substitute at ten twenty. We need the first ten minutes to unload the return cartons. The normal half hour of borrowing can follow. The van then leaves for its next stop without another public session. Please send me the wording of the sign before our volunteers print it. We do not want families waiting beside the original square a second time later in the morning."
             ]
           },
@@ -6398,7 +6398,7 @@
             "title": "수요일 오처드 광장",
             "heading": [],
             "body": [
-              "수요일 광장 식물 장터 때문에 후보 둘을 봤습니다. 학교 문은 1분 거리이나 오른쪽에 꽃 가판이 붙고 배송 골목에서 장터로 후진해야 합니다. 테니스장 입구는 4분 거리이고 오른쪽 포장 구역과 시더 로드로 직진 출구가 있습니다. 관리인이 차량 도착 전 출구를 열기로 했습니다.",
+              "수요일 광장 식물 장터 때문에 후보 둘을 봤습니다. 학교 문은 1분 거리이나 오른쪽에 꽃 가판이 붙고 배송 골목에서 장터로 후진해야 합니다. 테니스장 입구는 4분 거리이고 오른쪽에는 평평하게 포장된 구역이 있고, 출구에서 직진하면 시더 로드로 나갈 수 있습니다. 관리인이 차량 도착 전 출구를 열기로 했습니다.",
               "서쪽 차는 10시 20분 도착해 처음 10분 동안 반납 상자를 내립니다. 이어 평소대로 30분 대출 후 다음 장소로 떠나며 추가 대출 시간은 없습니다. 오전에 가족들이 다시 원래 광장에서 기다리지 않게 인쇄할 안내문을 먼저 보내 주세요."
             ]
           },

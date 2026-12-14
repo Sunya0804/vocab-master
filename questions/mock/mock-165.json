@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 165,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -441,14 +441,14 @@
       },
       {
         "type": "wh",
-        "q": "Why did the museum ask for an unframed photograph of the drawing?",
+        "q": "Why did the museum ask us to take the drawing out of its frame before photographing it?",
         "choices": [
           "The mount hides part of the artist's signature.",
           "From the riverbank, where the artist sat.",
           "The museum supplied the original frame."
         ],
         "ko": {
-          "q": "박물관은 왜 액자를 벗긴 소묘 사진을 요청했나요?",
+          "q": "박물관은 왜 그림을 액자에서 꺼낸 다음 촬영해 달라고 했나요?",
           "choices": [
             "받침 테두리가 작가 서명 일부를 가려요.",
             "작가가 앉았던 강둑에서요.",
@@ -2476,7 +2476,7 @@
               ]
             },
             "answer": 0,
-            "explain": "(A)가 맞다. 발표자가 수상자의 이름을 말하는 순간에 해당하는 신호가 LX-5다.",
+            "explain": "(A)가 맞다. 진행자가 수상자 이름을 부른 직후에 해당하는 신호가 LX-5다.",
             "choiceOrder": [
               0,
               1,
@@ -3254,7 +3254,7 @@
           },
           {
             "type": "detail",
-            "q": "Under what condition can the cake be delivered?",
+            "q": "What is required before the driver can leave the cake outside?",
             "choices": [
               "Another order is dropped off first.",
               "The reception desk moves its sign.",
@@ -3262,7 +3262,7 @@
               "An adult signs for it."
             ],
             "ko": {
-              "q": "어떤 조건이 충족되어야 케이크를 받을 수 있는가?",
+              "q": "기사가 케이크를 밖에 두려면 무엇이 필요한가?",
               "choices": [
                 "다른 주문이 먼저 배송된다.",
                 "안내 데스크에서 표지판을 옮긴다.",
@@ -3271,7 +3271,7 @@
               ]
             },
             "answer": 3,
-            "explain": "(D)가 정답이다. 기사가 케이크를 넘길 때 성인이 수령 서명을 해야 한다.",
+            "explain": "(D)가 정답이다. 기사가 케이크를 밖에 두려면 성인의 수령 서명이 필요하다.",
             "choiceOrder": [
               0,
               2,
@@ -3903,7 +3903,7 @@
           "inscribe",
           "imply",
           "trace",
-          "attribute"
+          "calculate"
         ],
         "ko": "감사 기록을 통해 관리자는 재고 수량 변경 내역을 실제 입력한 직원에게까지 추적할 수 있다.",
         "answer": 2,
@@ -4640,10 +4640,10 @@
         "difficulty": 2,
         "passageType": "article",
         "heading": [
-          "Why a company stopped making a pocket map"
+          "Why Sandel Tours Prints Fewer Maps"
         ],
         "headingKo": [
-          "회사가 접이식 지도를 더 만들지 않은 이유"
+          "샌델 투어스가 지도 인쇄량을 줄인 이유"
         ],
         "paragraphs": [
           "Every spring Sandel Tours gave hotel guests a folded map of three walking routes. The map was popular, yet almost half the print run went unused because summer road work made a route {1}. Printing early kept the cost low, but it meant the company could not change the route once repairs began.",
@@ -6571,7 +6571,7 @@
                 "4장"
               ]
             },
-            "explain": "(A) R의 작은 상자 11개로 한 묶음, 큰 상자 7개로 한 묶음이 된다. 각 라벨 하나씩을 붙일 수 있지만 세 번째 같은 크기 여섯 개가 없다.",
+            "explain": "(A) R의 작은 상자 11개로 한 묶음, 큰 상자 7개로 한 묶음이 된다. 두 세트에 라벨을 한 묶음씩 넣으면 라벨이 한 묶음 남지만 세 번째 같은 크기 여섯 개가 없다.",
             "choiceOrder": [
               1,
               0,

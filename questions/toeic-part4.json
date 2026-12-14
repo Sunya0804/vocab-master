@@ -856,7 +856,7 @@
             "The delivery instructions need to be rewritten.",
             "The new distributor discounts should be withdrawn.",
             "The old pricing sheet can be retained.",
-            "The introductory illustrations can remain in use."
+            "Only the pricing sheet needs to be updated."
           ],
           "answer": 3,
           "ko": {
@@ -865,10 +865,10 @@
               "배송 안내를 다시 작성해야 한다.",
               "새 유통업체 할인을 철회해야 한다.",
               "기존 가격 안내를 유지할 수 있다.",
-              "도입부의 그림 자료를 계속 사용할 수 있다."
+              "가격 안내 한 장만 수정하면 된다."
             ]
           },
-          "explain": "표지와 제품 사진은 현재 자료이고 가격 안내 한 장만 교체하므로 (D)가 맞다. 기존 가격표는 새 할인 때문에 바꿔야 한다."
+          "explain": "(D) 표지, 제품 사진, 배송 정보는 여전히 유효하고, 새 할인으로 가격 안내 한 장만 교체하면 된다."
         }
       ]
     },
@@ -14681,7 +14681,7 @@
         },
         {
           "s": "W",
-          "t": "Please check the swing of your door at home. The thickest mat is an excellent scraper, but it may sit too high under a low door."
+          "t": "Please measure the gap under your door as it swings open. The thickest mat is an excellent scraper, but it may sit too high under a low door."
         }
       ],
       "scriptKo": [
@@ -14689,7 +14689,7 @@
         "견본 매트는 크기가 모두 같으니 바닥을 얼마나 차지하는지보다 표면이 어떤 역할을 하는지에 집중해 보세요.",
         "도자기 시장 손님들이 통을 나르다 보면 계단에 고운 먼지가 남는다고 하셨습니다. 그 문제에는 마른 가루를 잡아 주는 모델을 권합니다.",
         "흙이 젖은 덩어리째 장화에 달라붙는다면 더 깊은 홈이 좋습니다. 전시 공간에는 시험용 자갈 구역도 조그맣게 마련돼 있어요.",
-        "집에서 문이 열리는 높이도 확인해 주세요. 가장 두꺼운 매트는 잘 긁어 내지만 문 아래 여유가 적으면 걸릴 수 있어요."
+        "집에서 문을 여는 동안 문 아래쪽과 바닥 사이의 틈을 재 보세요. 가장 두꺼운 매트는 잘 긁어 내지만 문 아래 여유가 적으면 걸릴 수 있어요."
       ],
       "graphic": {
         "title": "Berin Sample Mats",
@@ -14773,12 +14773,12 @@
             "q": "화자는 청자들에게 무엇을 요청하는가?",
             "choices": [
               "시험에 앞서 견본을 주문한다.",
-              "문 아래의 공간을 확인한다.",
+              "문 아래의 틈을 잰다.",
               "매장을 방문할 때 젖은 흙을 가져온다.",
               "용도와 관계없이 홈이 가장 깊은 매트를 고른다."
             ]
           },
-          "explain": "두꺼운 매트가 문에 걸릴 수 있어 집의 문 아래 여유를 확인하라고 한다.",
+          "explain": "두꺼운 매트가 문에 걸릴 수 있어 문을 열면서 바닥과 문 사이의 틈을 재라고 한다.",
           "answer": 1
         }
       ]
@@ -19398,7 +19398,7 @@
         },
         {
           "s": "M",
-          "t": "Our timetable shows several collection locations. Because we are counting stock at the front counter, you'll need the collection point that usually takes damaged items."
+          "t": "Our counter guide shows what each counter normally handles. Because we are counting stock at the front counter, you'll need the collection point that usually takes damaged items."
         },
         {
           "s": "M",
@@ -19412,7 +19412,7 @@
       "scriptKo": [
         "안녕하세요, 수키. 사무용품 창고의 벤입니다. 어제 매장이 문을 닫은 뒤 문의하셨던 왼손잡이용 가위를 찾았습니다.",
         "고르신 카탈로그 모델은 끝이 직선형입니다. 그 대신 끝이 둥근 제품을 찾았습니다. 날 길이는 두 제품이 같아요.",
-        "안내표에 수령 장소가 여러 곳 있습니다. 앞 카운터에서 재고를 세는 중이라 평소 손상 상품을 받는 곳에서 수령하셔야 해요.",
+        "안내표에 각 창구의 담당 업무가 나와 있습니다. 앞 카운터에서 재고를 세는 중이라 평소 손상 상품을 받는 곳에서 수령하셔야 해요.",
         "둥근 모델을 원하시면 정오까지 답 주세요. 그곳으로 옮겨 두겠습니다. 결제 전에 상품을 확인해도 됩니다.",
         "이게 맞지 않으면 다음 주에 카탈로그의 직선형 제품을 주문할 수 있습니다."
       ],
@@ -33433,7 +33433,7 @@
               "산책 전에 회고 몇 편을 읽는다."
             ]
           },
-          "explain": "안내가 시작되기 전에 등록 회원들의 글을 읽는다.",
+          "explain": "안내 산책이 시작되기 전에 옛 회원들이 쓴 회고문을 몇 편 읽어 달라는 요청이다.",
           "answer": 3
         }
       ]
@@ -40274,7 +40274,7 @@
         },
         {
           "s": "M",
-          "t": "Please photograph the connector before you leave home rather than disconnecting it. Its pin count determines which reader our technician will set aside."
+          "t": "Please photograph the connector before you leave home rather than disconnecting it. The number of pins and their arrangement determine which reader our technician will set aside."
         },
         {
           "s": "M",
@@ -40291,7 +40291,7 @@
       ],
       "scriptKo": [
         "안녕하세요, 내일 오전 저희 정비소에서 전동 팔레트 리프트의 전원 점검을 예약하신 분께 노스사이드 배터리 서비스에서 전화드렸습니다.",
-        "커넥터는 분리하지 말고 출발 전에 사진을 찍어 주세요. 핀의 개수에 따라 기술자가 준비할 판독기가 달라집니다.",
+        "커넥터는 분리하지 말고 출발 전에 사진을 찍어 주세요. 핀의 개수와 배열에 따라 기술자가 준비할 판독기가 달라집니다.",
         "핀 여섯 개가 두 줄로 배열되어 있다고 하셨지요. 안내표를 확인해 보니 해당 배열에 맞는 판독기가 있습니다.",
         "같은 기술자가 여러 리프트를 동시에 점검할 수 있으므로 수령하실 분은 정비소에 계속 계실 필요가 없습니다.",
         "점검이 끝나면 문자로 알려 드리겠습니다. 찾으러 오시기 전에 문자로 리프트 접수 번호를 회신해 주세요."
@@ -40362,7 +40362,7 @@
               "배터리의 일련번호를 기록하려고"
             ]
           },
-          "explain": "핀 모양과 개수에 따라 판독기를 준비하므로 분리 대신 촬영하라고 한다.",
+          "explain": "핀의 배열과 개수에 따라 판독기를 준비하므로 분리 대신 촬영하라고 한다.",
           "answer": 0
         },
         {
@@ -42710,7 +42710,7 @@
       "script": [
         {
           "s": "W",
-          "t": "This is Riverton Sheet Metal returning your call. We cannot cut the spare panel this afternoon because your drawing does not show the corner folds."
+          "t": "This is Riverton Sheet Metal returning your call. We haven’t cut your spare panel yet because the drawing doesn’t show the corner folds."
         },
         {
           "s": "W",
@@ -42722,7 +42722,7 @@
         },
         {
           "s": "W",
-          "t": "If you send the photograph by noon tomorrow, I can keep your original slot in the cutting schedule. Later messages will move to the following week."
+          "t": "If you send the photograph by noon tomorrow, I can keep your original cutting slot for tomorrow afternoon. Otherwise, we’ll have to reschedule for next week."
         },
         {
           "s": "W",
@@ -42730,10 +42730,10 @@
         }
       ],
       "scriptKo": [
-        "리버턴 판금입니다. 요청 도면에 모서리 접힘이 표시되지 않아 오늘 오후에는 여분의 판을 절단할 수 없어서 회신드립니다.",
+        "리버턴 판금입니다. 남겨 주신 전화에 회신드립니다. 도면에 모서리 접힘이 표시되어 있지 않아 여분의 판을 아직 절단하지 않았습니다.",
         "새 판은 점검구에 달리고 기존 판은 볼트 머리 아래에 있다고 하셨습니다. 그 접힌 측면이 필요합니다.",
         "전체 부품을 다시 그리는 대신 일반 자를 노출된 한쪽 가장자리에 대고 옆에서 사진을 찍으세요. 그 정도면 됩니다.",
-        "내일 정오까지 사진을 보내 주시면 기존 절단 시간대는 유지하겠습니다. 그 이후에 보내면 다음 주로 넘어갑니다.",
+        "내일 정오까지 사진을 보내 주시면 내일 오후로 잡힌 절단 일정을 유지할 수 있습니다. 그렇지 않으면 다음 주로 미뤄야 합니다.",
         "새 메시지를 시작하지 말고 사진을 첨부해 원래 견적에 회신해 주세요. 그러면 작업 번호가 메시지에 남습니다."
       ],
       "graphic": null,
@@ -42782,15 +42782,15 @@
         },
         {
           "type": "inference",
-          "q": "How can the caller keep the current appointment?",
+          "q": "What must the customer do to keep the original cutting slot?",
           "choices": [
-            "Send the image by tomorrow noon",
+            "Send the photo by noon tomorrow",
             "Order a new hatch before closing",
             "Book a new cutting slot online",
             "Bring the old panel next week"
           ],
           "ko": {
-            "q": "현재 잡힌 일정을 유지하려면 어떻게 해야 합니까?",
+            "q": "고객이 기존 절단 일정을 유지하려면 어떻게 해야 합니까?",
             "choices": [
               "내일 정오까지 사진을 보내기",
               "마감 전에 새 점검구를 주문하기",
@@ -44802,7 +44802,7 @@
         },
         {
           "type": "next",
-          "q": "What will the speaker most likely do next?",
+          "q": "What will the technician do after the speech?",
           "choices": [
             "Remove a box from storage",
             "Play part of a recording",
@@ -44810,7 +44810,7 @@
             "Issue passes for a parade"
           ],
           "ko": {
-            "q": "화자는 다음으로 무엇을 할 가능성이 가장 높은가?",
+            "q": "연설이 끝나면 기술자는 무엇을 할 예정인가?",
             "choices": [
               "보관소에서 상자를 꺼내기",
               "녹음 일부를 재생하기",
@@ -45762,7 +45762,7 @@
         },
         {
           "type": "next",
-          "q": "What will the speaker most likely do next?",
+          "q": "What will Maria do after the speaker finishes?",
           "choices": [
             "Open a parcel of retirement gifts",
             "Display a photograph of some signs",
@@ -45770,7 +45770,7 @@
             "Weigh a new delivery cart"
           ],
           "ko": {
-            "q": "화자는 다음으로 무엇을 할 가능성이 가장 높은가?",
+            "q": "발표가 끝나면 마리아는 무엇을 할 예정인가?",
             "choices": [
               "은퇴 선물이 든 소포를 열기",
               "표지 사진을 보여 주기",
@@ -47631,7 +47631,7 @@
         },
         {
           "type": "suggest",
-          "q": "What are listeners asked to do?",
+          "q": "What does the caller want the listener’s assistant to do?",
           "choices": [
             "Check the packing before discarding it",
             "Ask students to print the reference",
@@ -47639,7 +47639,7 @@
             "Remove the note before transport"
           ],
           "ko": {
-            "q": "화자는 청자들에게 무엇을 요청하는가?",
+            "q": "전화를 건 사람은 전화를 받은 사람의 조수에게 무엇을 부탁하는가?",
             "choices": [
               "포장을 버리기 전에 확인하기",
               "학생에게 참조 번호를 인쇄하라고 하기",
@@ -47647,7 +47647,7 @@
               "운반 전에 확인서를 떼기"
             ]
           },
-          "explain": "투명 주머니가 일반 포장처럼 보이므로 버리기 전에 치아가 있는지 확인해야 한다.",
+          "explain": "조수에게 포장을 버리기 전에 투명 주머니 안에 모형 치아가 있는지 확인해 달라고 했다.",
           "answer": 0
         },
         {
@@ -49572,7 +49572,7 @@
         },
         {
           "type": "next",
-          "q": "What will the speaker most likely do next?",
+          "q": "What can the volunteer do in the next room?",
           "choices": [
             "Invite people to sweep the terrace",
             "Remove some of the newer seats",
@@ -49580,15 +49580,15 @@
             "Show how to fold a model flag"
           ],
           "ko": {
-            "q": "화자는 다음으로 무엇을 할 가능성이 가장 높은가?",
+            "q": "다음 방에서 자원봉사자가 할 수 있는 일은 무엇인가?",
             "choices": [
-              "테라스를 쓰는 데 참여시켜 주기",
+              "사람들에게 테라스를 쓸어 달라고 부탁하기",
               "새로 교체된 좌석 일부를 빼기",
               "자전거를 수리한 방법을 설명하기",
               "모형 깃발을 접는 방법을 보여 주기"
             ]
           },
-          "explain": "자원봉사자가 모형을 가져와 깃발 접는 법을 보여 준다.",
+          "explain": "자원봉사자가 모형 깃발을 다음 방으로 가져가 접는 방법을 보여 줄 수 있다.",
           "answer": 3
         }
       ]
@@ -50732,7 +50732,7 @@
         },
         {
           "type": "next",
-          "q": "What will the speaker most likely do next?",
+          "q": "What should visitors do after trying the lightweight chain?",
           "choices": [
             "Inspect a showroom crane",
             "Order a copy of a catch",
@@ -50740,7 +50740,7 @@
             "Continue to a lower level"
           ],
           "ko": {
-            "q": "화자는 다음으로 무엇을 할 가능성이 가장 높은가?",
+            "q": "방문객들은 가벼운 사슬을 체험한 후 무엇을 해야 하는가?",
             "choices": [
               "전시실 크레인을 조사하기",
               "걸쇠 복제품을 주문하기",
@@ -51398,11 +51398,11 @@
         },
         {
           "s": "M",
-          "t": "There is limited clearance inside the case. A low model should fit without letting the lid touch a cable when you close the whole case."
+          "t": "There is limited clearance inside the case. A low-profile model should fit without letting the lid touch a cable when you close the whole case."
         },
         {
           "s": "M",
-          "t": "You will find the dimensions in the graphic I sent yesterday. There is no additional charge for fastening the correct set along the back rail."
+          "t": "The chart I sent yesterday shows the pad type and profile of each model. There is no additional charge for fastening the correct set along the back rail."
         },
         {
           "s": "M",
@@ -51413,7 +51413,7 @@
         "리지라인 악기 서비스의 에두아르도입니다. 나무 상자에 담아 맡기신 음향 거치대에 쓸 케이블 집게 네 개를 준비했습니다.",
         "얇은 코팅을 보호하려면 부드러운 패드가 있는 집게를 고르세요. 딱딱한 패드는 떼어 낸 다음에 자국이 보일 수 있습니다.",
         "케이스 안의 공간이 작습니다. 높이가 낮은 모델이어야 케이스를 닫을 때 덮개가 케이블을 건드리지 않습니다.",
-        "어제 보내 드린 표에 치수가 나옵니다. 뒤쪽 레일을 따라 맞는 집게를 장착하는 데는 추가 금액이 없습니다.",
+        "어제 보내 드린 표에서 모델별 패드 유형과 높이를 확인할 수 있습니다. 뒤쪽 레일을 따라 맞는 집게를 장착하는 데는 추가 금액이 없습니다.",
         "열한 시 이후 장착할 시간이 있습니다. 오늘 점심 전에 모든 물건을 찾아가셔야 하면 글을 쓰는 대신 전화해 주세요."
       ],
       "graphic": {
@@ -52104,7 +52104,7 @@
           "q": "Why does the speaker say, \"That does not mean your crate was packed incorrectly.\"?",
           "choices": [
             "The missing weights have been ordered again",
-            "The speaker is not blaming the caller",
+            "The speaker wants to reassure Carla that the extra weights may not be her fault",
             "The stage office did not open the crate",
             "The stage equipment all belongs to the classroom"
           ],
@@ -52112,7 +52112,7 @@
             "q": "화자는 왜 “상자를 잘못 포장하셨다는 뜻은 아닙니다.”라고 말하는가?",
             "choices": [
               "잃어버린 추를 다시 주문했다",
-              "화자는 통화 상대를 탓하지 않는다",
+              "여분의 추 두 개가 칼라의 실수 때문은 아닐 수도 있다고 안심시키려고 한다",
               "무대 사무실이 상자를 열지 않았다",
               "무대 장비는 모두 교실 것이다"
             ]
@@ -52510,7 +52510,7 @@
       "questions": [
         {
           "type": "reason",
-          "q": "Why does the caller need a fixed base?",
+          "q": "Why does Lee recommend a fixed base for Siobhan’s platform?",
           "choices": [
             "A folding base could move under weight",
             "The deck supports a heavier door",
@@ -52518,7 +52518,7 @@
             "The platform must be wrapped in wood"
           ],
           "ko": {
-            "q": "전화 상대에겐 왜 고정 받침이 필요합니까?",
+            "q": "리가 시오반의 승선 발판에 고정 받침을 권하는 이유는 무엇입니까?",
             "choices": [
               "접이식 받침은 무게가 실리면 움직일 수 있어서",
               "갑판이 더 무거운 문을 지지해서",

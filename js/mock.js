@@ -133,9 +133,11 @@
     const {choiceOrder:order} = q;
     if (!order) return q;
     const letterFor = value => String.fromCharCode(65 + order.indexOf(value.charCodeAt(0) - 65));
-    // Only a leading parenthesized answer label denotes an option. Bare letters
-    // elsewhere can name a chart row, shipment, or variable (e.g. "C는 38달러").
-    const explain = q.explain.replace(/^\(([A-D])\)/, (match, value) =>
+    // A reviewed explanation may explicitly enumerate all the choices. Remap
+    // those references together. For older, unmarked prose only the leading
+    // label is known to be an option, not chart codes or grammar variables.
+    const refs = q.explainChoiceRefs === true ? /\(([A-D])\)/g : /^\(([A-D])\)/;
+    const explain = q.explain.replace(refs, (match, value) =>
       value.charCodeAt(0) - 65 < order.length ? `(${letterFor(value)})` : match);
     const ko = Array.isArray(q.ko?.choices) ? {...q.ko, choices:order.map(index => q.ko.choices[index])} : q.ko;
     return {...q, choices:order.map(index => q.choices[index]), ko, explain, answer:order.indexOf(q.answer)};

@@ -1,4 +1,5 @@
 'use strict';
+const {auditedBaseline}=require('./toeic-audit-baseline.cjs');
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
@@ -22,13 +23,13 @@ const bank=p=>{
   return json.questions||json.sets;
 };
 const slots=a=>a.reduce((n,q)=>n+(q.questions?.length??1),0);
-test('all seven practice banks have twice their baseline content with unchanged original items',()=>{
+test('all seven practice banks have twice their baseline content with original items verified apart from logged text repairs',()=>{
   let all=0;
   for (let p=1;p<=7;p++) {
     const a=bank(p),n=baseline[p-1],m=baselinePositions[p-1];
     assert.equal(a.length,n*8,`Part ${p} entries`);
     assert.equal(slots(a.slice(n,n*2)),m,`Part ${p} new graded positions`);
-    const hash=createHash('sha256').update(JSON.stringify(a.slice(0,n))).digest('hex');
+    const hash=createHash('sha256').update(JSON.stringify(auditedBaseline(a.slice(0,n),p))).digest('hex');
     assert.equal(hash,originalSignatures[p-1],`Part ${p} original data`);
     a.forEach((q,i)=>assert.equal(q.id,`p${p}-${String(i+1).padStart(3,'0')}`));
     all+=slots(a);

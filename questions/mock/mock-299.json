@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 299,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -631,18 +631,18 @@
         "choices": [
           "The vest rack is near the main depot entrance.",
           "We received more safety equipment from the supplier today.",
-          "Right, any size is free."
+          "Right, all sizes cost the same."
         ],
         "ko": {
           "q": "더 큰 안전 조끼는 추가 요금이 없죠?",
           "choices": [
             "조끼 거치대는 차고 정문 근처에 있어요.",
             "오늘 공급업체에서 안전 장비를 더 받았어요.",
-            "맞아요. 어느 크기든 무료예요."
+            "네, 어떤 크기든 가격이 같아요."
           ]
         },
         "answer": 2,
-        "explain": "(C)가 정답이다. 크기와 무관하게 요금이 없다고 확인한다.",
+        "explain": "(C) 큰 크기에도 추가 요금이 없어 모든 크기의 가격이 같다고 확인한다.",
         "difficulty": 3,
         "trap": [
           "related-word",

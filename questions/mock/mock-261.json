@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 261,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -379,14 +379,14 @@
       },
       {
         "type": "wh",
-        "q": "Whose vote counts if a club member and a guest give different answers on the ballot?",
+        "q": "If members and guests disagree about a proposal, whose votes are counted?",
         "choices": [
           "My guest answered the door for me.",
           "We counted the ballots in the clubroom.",
           "Guests may comment, but only members vote."
         ],
         "ko": {
-          "q": "투표에서 회원과 손님이 서로 다른 답을 고르면 누구 표가 집계되나요?",
+          "q": "회원과 손님의 안건에 대한 의견이 다르면 누구의 표를 집계하나요?",
           "choices": [
             "제 손님이 대신 문을 열었어요.",
             "클럽 방에서 표를 셌어요.",
@@ -4128,12 +4128,12 @@
       },
       {
         "type": "vocab",
-        "q": "The two panels meet ------- at the center, with neither surface projecting beyond the other.",
+        "q": "The two panels fit ------- against each other, with neither surface projecting beyond the other.",
         "choices": [
           "flush",
-          "exactly",
+          "with a gap",
           "steadily",
-          "levelly"
+          "unevenly"
         ],
         "ko": "가운데서 패널 두 장이 어느 쪽도 튀어나오지 않고 같은 면으로 맞닿는다.",
         "answer": 0,

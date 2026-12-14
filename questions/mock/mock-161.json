@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 161,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -475,14 +475,14 @@
         "q": "Has the sound booth been told that the opening song is shorter now?",
         "choices": [
           "They cut yesterday's rehearsal short.",
-          "Not until six, when the booth opened.",
+          "The booth opens at six every evening.",
           "I sent the revised timing to the singers, not the booth."
         ],
         "ko": {
           "q": "첫 곡이 짧아졌다고 음향실에 알렸나요?",
           "choices": [
             "그분들은 어제 연습을 일찍 마쳤어요.",
-            "부스가 문을 연 6시가 되어서야요.",
+            "음향실은 매일 저녁 6시에 문을 열어요.",
             "수정한 시간은 가수들에게만 보냈고 음향실에는 안 보냈어요."
           ]
         },
@@ -1316,7 +1316,7 @@
         "script": [
           {
             "s": "M",
-            "t": "The city choir's rehearsal calendar says we meet every other Tuesday. Our next date should be the sixteenth, but the room confirmation is for the ninth. Did we skip a week by accident?"
+            "t": "The city choir's rehearsal calendar says we meet every other Tuesday. Our next date should be the sixteenth, but the room confirmation is for the ninth. Did we accidentally move the rehearsal up by a week?"
           },
           {
             "s": "W",
@@ -1332,7 +1332,7 @@
           }
         ],
         "scriptKo": [
-          "시 합창단 일정표에 격주 화요일 연습이라고 해요. 다음은 16일이어야 하는데 방 예약은 9일이에요. 실수로 한 주를 건너뛴 건가요?",
+          "시 합창단 일정표에 격주 화요일 연습이라고 해요. 다음은 16일이어야 하는데 방 예약은 9일이에요. 실수로 연습을 한 주 앞당긴 건가요?",
           "9일이 전체 연습인지 파트 연습인지 보세요. 파트 연습은 특정 성부의 추가 모임이고 격주 전체 연습을 대체하진 않아요. 방 크기도 단서예요.",
           "12석 작은 방이고 예약 메모에 ‘테너’라고 돼 있네요. 전체 합창단은 여전히 16일 큰 홀에 오면 되겠군요.",
           "맞아요. 9일 방 안내는 테너에게만 보내고 전체 일정은 그대로 두세요. 지난 학기에 두 날짜를 전부에게 보내서 일정이 바뀌었다고 오해했어요."
@@ -1662,7 +1662,7 @@
           },
           {
             "s": "M",
-            "t": "The volunteers could use the tag colors, but the photos from yesterday show both dogs wearing green collars. Nia, do the kennel cards have individual identification numbers?"
+            "t": "The volunteers could use the collar colors, but the photos from yesterday show both dogs wearing green collars. Nia, do the kennel cards have individual identification numbers?"
           },
           {
             "s": "W2",
@@ -1675,7 +1675,7 @@
         ],
         "scriptKo": [
           "보호센터 입양 행사에 페퍼라는 개가 두 마리 있어요. 한 마리는 입양 상담용이고 다른 한 마리는 미용 시연만 해요. 서로 바뀌면 안 돼요.",
-          "봉사자들이 꼬리표 색을 볼 수도 있지만 어제 사진에는 둘 다 초록 목줄이에요. 니아, 견사 카드에 개별 번호가 있나요?",
+          "봉사자들이 목줄 색을 볼 수도 있지만 어제 사진에는 둘 다 초록 목줄이에요. 니아, 견사 카드에 개별 번호가 있나요?",
           "네. 가족을 만날 페퍼는 입양 명단에서 17번이고 시연견은 71번이에요. 인솔자가 개를 꺼내기 전에 번호를 대조할 수 있어요.",
           "오늘 공개 시간표에도 이름 옆에 번호를 넣되 견사 위치는 빼겠어요. 방문객이 직접 견사에 들어가지 말고 인솔자에게 물어야 해요."
         ],
@@ -2293,7 +2293,7 @@
         "questions": [
           {
             "type": "detail",
-            "q": "How many badges are being compared?",
+            "q": "How many badges do the speakers need?",
             "choices": [
               "Three",
               "Twenty-one",
@@ -2301,7 +2301,7 @@
               "Twenty-four"
             ],
             "ko": {
-              "q": "몇 개의 명찰을 기준으로 비교하는가?",
+              "q": "화자들에게 명찰 몇 개가 필요한가?",
               "choices": [
                 "3개",
                 "21개",
@@ -3508,7 +3508,7 @@
         "script": [
           {
             "s": "M",
-            "t": "Hello, Aria. It's Leon at Northbank Letterpress. I have a question about the invitations you ordered. The script typeface in your file is available here, but two of the capital letters look nearly identical when printed small. On the sample in front of me, the guest's initials look like a single word. I suggest adding a little space between the letters rather than changing the typeface throughout the card."
+            "t": "Hello, Aria. It's Leon at Northbank Letterpress. I have a question about the invitations you ordered. The script typeface in your file is available here, but two of the capital letters run together at that size. On the sample in front of me, the guest's initials look like a single word. I suggest adding a little space between the letters rather than changing the typeface throughout the card."
           },
           {
             "s": "M",
@@ -3520,7 +3520,7 @@
           }
         ],
         "scriptKo": [
-          "아리아 씨, 안녕하세요. 노스뱅크 활판 인쇄소의 리온입니다. 주문하신 초대장 때문에 확인할 게 있습니다. 파일의 필기체 글꼴을 저희도 쓸 수 있지만 작게 인쇄하면 대문자 두 개가 거의 똑같이 보입니다. 앞에 놓인 견본에서는 손님의 이니셜이 한 단어처럼 보입니다. 카드 전체의 글꼴을 바꾸기보다 글자 사이를 조금 띄우는 편을 권합니다.",
+          "아리아 씨, 안녕하세요. 노스뱅크 활판 인쇄소의 리온입니다. 주문하신 초대장 때문에 확인할 게 있습니다. 파일의 필기체 글꼴을 저희도 쓸 수 있지만 이 크기로 인쇄하면 대문자 두 개가 서로 붙어 보입니다. 앞에 놓인 견본에서는 손님의 이니셜이 한 단어처럼 보입니다. 카드 전체의 글꼴을 바꾸기보다 글자 사이를 조금 띄우는 편을 권합니다.",
           "간격에 따라 첫 줄이 어떻게 보이는지 두 장의 확대 사진을 이메일로 보내겠습니다. 오늘 인쇄 시간대를 유지하시려면 11시까지 답해 주세요. 보증금은 접수됐고 간격을 바꾸는 데 추가 비용은 없습니다.",
           "사진을 보기 전에는 주문 페이지의 이전 미리보기를 승인하지 마세요."
         ],
@@ -3544,7 +3544,7 @@
               ]
             },
             "answer": 3,
-            "explain": "(D)가 정답이다. 작은 필기체에서 대문자가 비슷해 이니셜을 구별하기 어렵다.",
+            "explain": "(D) 작은 크기로 인쇄하면 대문자 두 개가 서로 붙어 이니셜을 구분하기 어렵다.",
             "choiceOrder": [
               0,
               1,
@@ -4395,11 +4395,11 @@
         ],
         "paragraphs": [
           "Yesterday's meeting with the design office began ten minutes late because two participants waited in the call from last month. Both links were still visible in the calendar. Deleting the earlier meeting would also erase its notes, so please do not {1} it. We have found a way to keep the notes without leaving an active link in the old entry.",
-          "{2} Put the word “finished” where the link used to appear. The new invitation is the {3} entry that should contain a link for this afternoon. Please open it with the sound turned off {4} you need to speak."
+          "{2} Put the word “finished” where the link used to appear. The new invitation is the {3} entry that should contain a link for this afternoon. Please keep your microphone muted {4} you need to speak."
         ],
         "paragraphsKo": [
           "어제 디자인실과의 회의는 두 명이 지난달 통화방에서 기다리는 바람에 10분 늦게 시작했습니다. 달력에 두 링크가 모두 보였습니다. 예전 일정을 지우면 메모도 사라지므로 그 일정을 {1}삭제하지 마세요. 메모는 보존하고 이전 일정의 활성 링크만 없애는 방법이 있습니다.",
-          "{2}이전 회의의 메모가 아니라 위치 입력란을 수정하세요. 링크가 있던 곳에는 ‘종료’라고 적으세요. 오늘 오후용 링크는 새 초대장에{3}만 있어야 합니다. 말해야 할 {4}때까지 음소거 상태로 접속하세요."
+          "{2}이전 회의의 메모가 아니라 위치 입력란을 수정하세요. 링크가 있던 곳에는 ‘종료’라고 적으세요. 오늘 오후용 링크는 새 초대장에{3}만 있어야 합니다. 말해야 할 {4}때까지 마이크를 음소거 상태로 두세요."
         ],
         "questions": [
           {
@@ -4773,11 +4773,11 @@
         ],
         "paragraphs": [
           "I approved the cream paper for the reunion booklet when we expected to use black ink only. Since then, three alumni have sent us color photographs. {1} Could the printer run one of the pictures on both the cream sheet and a white sheet? It is more useful to see the same picture twice than two {2} pictures on different paper.",
-          "Please choose the photograph of the blue school door, since its color is familiar to everyone. Send the samples to me {3} by noon on Monday so I can bring them to the reunion committee. We will choose the paper at that meeting rather than {4}."
+          "Please choose the photograph of the blue school door, since its color is familiar to everyone. Send the samples to me {3} by noon on Monday so I can bring them to the reunion committee. Since the members won’t see the samples until the meeting, we’ll choose the paper there rather than {4}."
         ],
         "paragraphsKo": [
           "동창회 책자에 검은 먹만 쓸 계획이었을 때 크림색 종이를 승인했습니다. 그 후 동문 세 명이 컬러 사진을 보냈습니다. {1}크림색 배경에서 사진 색이 어떻게 보일지 모르겠습니다. 인쇄소에서 같은 사진 한 장을 크림색 종이와 흰 종이에 각각 인쇄해 줄 수 있을까요? 종이가 다른 조건에서 {2}서로 다른 사진 두 장보다는 같은 사진을 두 번 보는 편이 유용합니다.",
-          "모두가 색을 아는 파란 교문 사진으로 골라 주세요. 월요일 정오까지 견본을 제게 {3}직접 보내 주시면 동창회 위원회에 가져가겠습니다. 결정은 {4}미리 하지 않고 그 회의 때 하겠습니다."
+          "모두가 색을 아는 파란 교문 사진으로 골라 주세요. 월요일 정오까지 견본을 제게 {3}직접 보내 주시면 동창회 위원회에 가져가겠습니다. 위원들이 회의 때 처음 견본을 보게 되므로 용지 결정은 {4}미리 하지 않고 그 회의 때 하겠습니다."
         ],
         "questions": [
           {
@@ -5152,7 +5152,7 @@
         "passages": [
           {
             "type": "advertisement",
-            "title": "Borrow a loom before you buy",
+            "title": "Check the fit before you buy a loom",
             "heading": [],
             "body": [
               "Need to find out whether a small loom will fit your table? Our shop lends a wooden outline of the base for one day. Lay it flat on the table and check whether you can still reach your tools around it. The outline is the size of the base only; it does not show how high the full loom will stand. If an overhead cupboard may get in the way, take a height measurement at home and compare it with the height in our catalog before ordering."
@@ -5161,7 +5161,7 @@
         ],
         "passagesKo": [
           {
-            "title": "구매 전 직조기 대여",
+            "title": "구매 전 직조기 크기 확인",
             "heading": [],
             "body": [
               "작은 직조기를 놓을 공간이 궁금하신가요? 매장에서 밑면 크기의 나무 모형을 하루 빌려드립니다. 탁자에 눕혀 놓고 주변 도구에 손이 닿는지 확인하세요. 밑면 크기만 보여주며 실제 직조기 높이는 알 수 없습니다. 위쪽 찬장이 걸릴 수 있다면 집에서 높이를 잰 뒤 주문 전 카탈로그의 직조기 높이와 비교하세요."
@@ -5522,7 +5522,7 @@
                 "안내원이 버스 정류장에서 기다린다."
               ]
             },
-            "explain": "(C) 건물을 외부에서 보는 경로이고 상점 중에는 투어 후 개점하는 곳도 있다.",
+            "explain": "(C) 건물을 외부에서 보는 경로이고 상점 중에는 투어가 시작된 뒤에 문을 여는 곳도 있다.",
             "choiceOrder": [
               2,
               0,
@@ -6652,7 +6652,7 @@
           },
           {
             "type": "inference",
-            "q": "Which envelope and value should the buyer receive for the chosen strip?",
+            "q": "Which envelope letter and stretch measurement should be reported to the buyer?",
             "choices": [
               "B, 25 centimeters",
               "B, 0.5 centimeter",
@@ -6661,7 +6661,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "선정할 천의 봉투와 양식 수치 조합은 무엇인가?",
+              "q": "구매 담당자에게 알려 줄 봉투 문자와 신장값은 무엇인가?",
               "choices": [
                 "B, 25cm",
                 "B, 0.5cm",

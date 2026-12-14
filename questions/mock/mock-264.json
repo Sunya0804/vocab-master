@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 264,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -487,7 +487,7 @@
           ]
         },
         "answer": 1,
-        "explain": "(B)가 정답이다. 확인된 보고서는 변경 이후 점검의 근거가 되지 않는다.",
+        "explain": "(B) 기술자가 방문한 것은 난간을 옮기기 전 한 번뿐이므로, 옮긴 뒤에는 점검하지 않았다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -598,20 +598,20 @@
         "type": "request",
         "q": "Please fold the portable tray with its legs facing away from the glass case.",
         "choices": [
-          "I'll move it clear of the glass first.",
+          "Sure. I’ll turn the legs away from the case before I fold it up.",
           "They keep extra glasses on that tray.",
           "I folded the leaflets beside the case."
         ],
         "ko": {
           "q": "휴대용 받침대를 접을 때 다리 쪽이 유리 진열장을 향하지 않게 해 주세요.",
           "choices": [
-            "먼저 유리에서 멀리 옮길게요.",
+            "네. 다리가 진열장 반대쪽을 향하게 한 뒤 접을게요.",
             "그 받침대 위에 여분 잔을 보관해요.",
             "진열장 옆에서 전단들을 접었어요."
           ]
         },
         "answer": 0,
-        "explain": "(A)가 정답이다. 받침대를 안전한 곳으로 옮긴 뒤 접겠다는 답이다.",
+        "explain": "(A)가 정답이다. 받침대를 접기 전에 다리가 진열장과 반대 방향을 향하게 하겠다고 답한다.",
         "difficulty": 2,
         "trap": [
           "related-word",

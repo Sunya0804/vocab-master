@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 158,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -228,18 +228,18 @@
         "choices": [
           "Northern districts only.",
           "Shall I check the fixed scanning fee?",
-          "I'll weight the edge with a ruler."
+          "I’ll smooth the crease with a ruler."
         ],
         "ko": {
           "q": "이 지도를 스캔하기 전에 접힌 자국을 펴 주실래요?",
           "choices": [
             "북부 지역만요.",
             "정해진 스캔 요금을 확인할까요?",
-            "자로 가장자리를 눌러 둘게요."
+            "자로 접힌 부분을 펴 볼게요."
           ]
         },
         "answer": 2,
-        "explain": "(C)가 정답이다. 자로 접힌 부분을 눌러 평평하게 하겠다는 응답이다.",
+        "explain": "(C) 지도 스캔 전에 접힌 부분을 펴 달라는 요청에 자로 펴겠다고 답했다. (A)는 지역, (B)는 스캔 요금에 관한 내용이다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -1829,7 +1829,7 @@
           },
           {
             "type": "reason",
-            "q": "Why were the two children listed for Wednesday?",
+            "q": "Why were the children taking part in the school concert listed for Wednesday?",
             "choices": [
               "The entire cast was copied onto every date.",
               "The final scene was added to Wednesday.",
@@ -1837,7 +1837,7 @@
               "The director changed their roles."
             ],
             "ko": {
-              "q": "두 아이가 수요일 명단에 오른 이유는 무엇인가?",
+              "q": "학교 음악회에 참여하는 아이들이 수요일 명단에 오른 이유는 무엇인가?",
               "choices": [
                 "전체 배우 명단을 모든 날짜에 복사했다.",
                 "수요일에 마지막 장면도 추가됐다.",
@@ -4438,14 +4438,14 @@
             "choices": [
               "Two passengers must return before the rest of the group.",
               "We can hold the smaller boat until the entire group arrives.",
-              "Alternatively, up to eight of you can take the earlier sailing.",
+              "Alternatively, eight of you could take the four o'clock boat.",
               "The nine passengers should share the eight seats in pairs."
             ],
             "ko": {
               "choices": [
                 "두 분은 나머지보다 먼저 돌아와야 합니다.",
                 "단체 전체가 올 때까지 더 작은 배를 기다리게 할 수 있습니다.",
-                "다른 방법으로는 최대 여덟 분까지 먼저 출발하는 배를 탈 수 있습니다.",
+                "또는 일행 중 여덟 분이 네 시 배를 타실 수 있습니다.",
                 "아홉 분은 여덟 좌석을 둘씩 나누어 사용하세요."
               ]
             },
@@ -5472,7 +5472,7 @@
             "heading": [],
             "body": [
               "When the clock in the reading lounge stopped striking the hour, a few readers assumed the mechanism had finally failed. In fact, the library had asked the clockmaker to silence the bell during an eight-week study. The hands continued to show the time, and the clockmaker wound the mechanism on its usual schedule. The study was intended to find out whether the hourly sound, rather than the sight of the clock face, interrupted readers who were taking timed practice tests.",
-              "On alternate weeks the bell sounded normally. Volunteers wrote down whether they had looked up, but not why; a person's reason for lifting their head cannot always be seen from the next table. The final report therefore describes changes in the frequency of this movement. It does not claim that everyone who looked up had lost concentration. Readers who want a copy can ask at the lounge desk after the trustees have discussed the results."
+              "On alternate weeks the bell sounded normally. Volunteers wrote down whether the readers had looked up, but not why; a person's reason for lifting their head cannot always be seen from the next table. The final report therefore describes changes in the frequency of this movement. It does not claim that everyone who looked up had lost concentration. Readers who want a copy can ask at the lounge desk after the trustees have discussed the results."
             ]
           }
         ],
@@ -5882,7 +5882,7 @@
         "passages": [
           {
             "type": "article",
-            "title": "Why buy a ticket for a free ride?",
+            "title": "Why issue tickets for free rides?",
             "heading": [],
             "body": [
               "On the first Sunday of every month the short railway at Clover Orchard carries passengers without a fare. The volunteer at the gate nevertheless gives every passenger a paper ticket. [1] At first the railway did this merely to count visitors, but the maintenance team has since found another use for the tickets. Each one carries a letter corresponding to a carriage. The volunteer punches the ticket when a passenger boards, rather than when someone asks about the next ride. [2] A family that takes two rides therefore contributes two sets of punched tickets to the count.",

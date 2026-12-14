@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 262,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -319,20 +319,20 @@
         "type": "request",
         "q": "Could you ask one of the porters to steady the ramp when we bring the harp down?",
         "choices": [
-          "I'll have Ren wait at the lower end.",
+          "I’ll ask Ren to hold the bottom of the ramp steady.",
           "The harps are tuned on the lower floor.",
           "We brought the old ramp back yesterday."
         ],
         "ko": {
           "q": "하프를 내릴 때 짐꾼 한 분에게 경사판을 잡아 달라고 해 주실래요?",
           "choices": [
-            "렌에게 아래쪽 끝에서 기다리라고 할게요.",
+            "렌에게 경사로 아래쪽을 흔들리지 않게 잡아 달라고 할게요.",
             "하프는 아래층에서 조율해요.",
             "어제 옛 경사판을 돌려줬어요."
           ]
         },
         "answer": 0,
-        "explain": "(A)가 정답이다. 구체적인 사람과 위치를 정해 도움을 배치한다.",
+        "explain": "(A) 하프를 내리는 동안 경사로를 고정할 사람과 위치를 지정한다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -352,14 +352,14 @@
         "choices": [
           "The table has room for a larger vase.",
           "We stopped ordering vases in September.",
-          "Tell me when it reaches the right angle."
+          "Tell me when the narrow side is facing you."
         ],
         "ko": {
           "q": "꽃병의 좁은 면이 저를 향하게 회전대를 멈춰 주세요.",
           "choices": [
             "탁자에는 더 큰 꽃병을 놓을 자리가 있어요.",
             "9월부터 꽃병 주문을 중단했어요.",
-            "알맞은 각도가 되면 말해 주세요."
+            "좁은 면이 그쪽을 향하면 말해 주세요."
           ]
         },
         "answer": 2,
@@ -4218,7 +4218,7 @@
       },
       {
         "type": "pos",
-        "q": "The visitor guide uses a ------- striped symbol for routes suitable for bicycles.",
+        "q": "The visitor guide uses a striped and ------- symbol for routes suitable for bicycles.",
         "choices": [
           "distinctively",
           "distinguish",
@@ -4227,7 +4227,7 @@
         ],
         "ko": "방문자 안내서는 자전거로 갈 수 있는 노선을 알아보기 쉬운 줄무늬 기호로 표시한다.",
         "answer": 2,
-        "explain": "(C) distinctive. symbol의 뚜렷한 특징을 나타내는 형용사는 distinctive다.",
+        "explain": "(C) striped와 나란히 and로 연결되어 symbol을 꾸미는 형용사 distinctive가 필요하다. (A)는 부사, (B)는 동사, (D)는 명사다.",
         "difficulty": 2,
         "id": "m-p5-262-24",
         "test": 262,
@@ -4535,7 +4535,7 @@
               ]
             },
             "answer": 0,
-            "explain": "노선의 위치를 한 방향만 정차하는 이유로 든다.",
+            "explain": "빈칸 뒤에는 주어 the hall과 동사 is가 있는 이유절이 온다. 절을 이끌 수 있는 because가 맞고, because of나 as a result of 뒤에는 명사구가 온다.",
             "blank": 1,
             "choiceOrder": [
               1,

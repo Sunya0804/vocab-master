@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 65,
   "parts": {
@@ -374,7 +374,7 @@
         "q": "When will the final schedule be posted?",
         "choices": [
           "The schedule has three tracks.",
-          "Yes, it's posted online.",
+          "I printed three copies of the draft.",
           "Not sure yet; the program is still being finalized."
         ],
         "answer": 2,
@@ -382,7 +382,7 @@
           "q": "최종 일정은 언제 게시되나요?",
           "choices": [
             "일정은 세 개 트랙으로 나뉘어요.",
-            "네, 이미 온라인에 올라와 있어요.",
+            "초안을 세 부 인쇄했어요.",
             "아직 몰라요, 프로그램을 마무리 중이에요."
           ]
         },
@@ -390,7 +390,7 @@
           "repeat-word",
           "yes-no-to-wh"
         ],
-        "explain": "“Not sure yet; the program is still being finalized”(아직 확정 작업 중이라 언제인지는 몰라요)라는 (C)가 시점을 정할 수 없는 이유를 준다. (A) 세 개의 세션 분류는 게시일이 아니고, (B)의 Yes는 이미 게시됐는지를 확인하는 응답이라 When이 묻는 최종 일정의 게시 시점에 답하지 않는다. finalize는 최종 확정하다라는 뜻이다.",
+        "explain": "(C) 아직 프로그램을 확정하는 중이라 게시 시점을 모른다는 말이다. (A)는 일정의 구성, (B)는 초안 인쇄 부수에 대한 답이다.",
         "test": 65,
         "id": "m-p2-65-08"
       },
@@ -761,7 +761,7 @@
       {
         "type": "statement",
         "difficulty": 2,
-        "q": "I've finished the attendee survey we discussed.",
+        "q": "I’ve finished collecting the responses to our attendee survey.",
         "choices": [
           "Great, I'll review the responses tonight.",
           "The attendees came from six countries.",
@@ -769,7 +769,7 @@
         ],
         "answer": 0,
         "ko": {
-          "q": "논의했던 참석자 설문을 마쳤어요.",
+          "q": "참석자 설문 응답을 모두 모았어요.",
           "choices": [
             "좋아요, 오늘 밤에 응답을 검토할게요.",
             "참석자들은 여섯 나라에서 왔어요.",
@@ -780,7 +780,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“Great, I'll review the responses tonight”(잘됐어요. 오늘 저녁에 답변을 검토할게요)라는 (A)가 설문 완료를 받아 다음 조치를 말한다. (B) 참가자의 국적 수와 (C) 익명 여부는 모은 응답을 검토하겠다는 답과 다르다. response는 여기서 설문 답변이다.",
+        "explain": "“Great, I'll review the responses tonight”(잘됐어요. 오늘 저녁에 답변을 검토할게요)라는 (A)가 설문 완료를 받아 다음 조치를 말한다. (B) 참가자들이 온 나라 수와 (C) 익명 여부는 모은 응답을 검토하겠다는 답과 다르다. response는 여기서 설문 답변이다.",
         "test": 65,
         "id": "m-p2-65-23"
       },
@@ -1246,7 +1246,7 @@
           },
           {
             "s": "M",
-            "t": "I'm the grilled corn stall, and I was assigned space twelve. Space seven is still empty."
+            "t": "I run the grilled corn stall, and I was assigned space twelve. Space seven is still empty."
           },
           {
             "s": "W",
@@ -1275,7 +1275,7 @@
         ],
         "scriptKo": [
           "타코 가게 두 곳이 음식 구역에서 나란히 배치됐어요. 각 업체에는 서로 다른 종류의 음식이 가까이 오도록 약속했는데요.",
-          "저는 구운 옥수수 가게고 12번 자리를 배정받았어요. 7번 자리는 아직 비어 있어요.",
+          "저는 구운 옥수수 가게를 운영하고 12번 자리를 배정받았어요. 7번 자리는 아직 비어 있어요.",
           "제 실수네요. 7번은 타코 트럭, 12번은 사장님 자리로 되어 있었어요.",
           "옥수수 찜솥을 위해 수도 연결도 필요해요. 12번에는 있지만 7번에는 없어요.",
           "그럼 사장님은 12번에 두고 타코 트럭을 7번으로 옮길게요. 준비 시작 전에 두 업체에 알릴게요.",
@@ -1325,7 +1325,7 @@
                 "상수도가 들어와서"
               ]
             },
-            "explain": "찜기에 물이 필요한 상황에서 “Space twelve has one, but seven doesn't”(12번에는 급수가 되고 7번에는 안 된다)라 (D)다. (A) 입구 거리, (B) 간판 크기, (C) 타코 트럭과의 인접 여부 때문이 아니다. water connection은 물을 공급받는 연결 구멍이다.",
+            "explain": "찜기에 물이 필요한 상황에서 “Space twelve has one, but seven doesn't”(12번에는 급수가 되고 7번에는 안 된다)라 (D)다. (A) 입구 거리, (B) 간판 크기, (C) 타코 트럭과의 인접 여부 때문이 아니다. water connection은 물이 공급되는 수도 연결 시설이다.",
             "choiceOrder": [
               0,
               1,
@@ -2964,7 +2964,7 @@
               "The museum's opening hours",
               "The names of the exhibition rooms",
               "The narrator's background",
-              "The changed route caused by the lift closure"
+              "The two entrances and the lift closure"
             ],
             "answer": 3,
             "ko": {
@@ -2973,7 +2973,7 @@
                 "미술관 운영 시간",
                 "전시실 이름",
                 "성우의 경력",
-                "엘리베이터 폐쇄로 바뀐 동선"
+                "두 곳의 입구와 승강기 폐쇄"
               ]
             },
             "explain": "“mentions the two entrances and the closed lift, because the route to the upper floor has changed”(위층 경로가 바뀌어 입구 두 곳과 승강기 폐쇄를 언급)라 (D)다. (A) 개관 시간이나 (C) 성우 이력이 아니고, (B) 전시실 명칭은 교육팀이 확인한다. lift는 승강기다.",
@@ -3003,7 +3003,7 @@
                 "미술관을 방문해 달라"
               ]
             },
-            "explain": "“rewrite it to about sixty seconds and send it to me by Friday”(60초쯤으로 다시 써서 금요일까지 보내 달라)라 (A)다. (B) 가족판 녹음은 별도이고, (C) 청구서 발송 기한은 이때가 아니며, (D) 박물관 방문을 요청하지 않는다. rewrite는 글을 다시 쓰다라는 뜻이다.",
+            "explain": "“rewrite it to about sixty seconds and send it to me by Friday”(60초쯤으로 다시 써서 금요일까지 보내 달라)라 (A)다. (B) 가족판 녹음은 별도이고, (C) 청구서를 금요일까지 보내라는 말은 없으며, (D) 박물관 방문을 요청하지 않는다. rewrite는 ‘글을 다시 쓰다’라는 뜻이다.",
             "choiceOrder": [
               2,
               1,
@@ -4215,7 +4215,7 @@
         ],
         "answer": 2,
         "ko": "가이드는 그 그림의 역사에 대해 자세한 설명을 했다.",
-        "explain": "회화의 역사에 대해 자세한 설명을 했으므로 explanation을 수식하는 (C) detailed다. (A) detail과 (B) details는 세부 사항이라는 명사이고, (D) detailing은 보통 무엇을 상세히 기술하는지 목적어와 함께 쓴다. give an explanation은 설명하다라는 뜻이다."
+        "explain": "해당 그림의 내력에 대해 자세한 설명을 했으므로 explanation을 수식하는 (C) detailed다. (A) detail과 (B) details는 세부 사항이라는 명사이고, (D) detailing은 보통 무엇을 상세히 기술하는지 목적어와 함께 쓴다. give an explanation은 설명하다라는 뜻이다."
       },
       {
         "id": "m-p5-65-16",
@@ -4263,7 +4263,7 @@
         ],
         "answer": 1,
         "ko": "갤러리는 월요일을 제외하고 매일 문을 연다. 월요일은 정비를 위해 휴관한다.",
-        "explain": "월요일에 시설 정비로 문을 닫으므로 매일에서 그날을 제외하는 (B) except다. (A) besides는 덧붙이고, (C) including은 포함하므로 폐관과 맞지 않으며, (D) despite는 예외가 아닌 양보를 표시한다. maintenance는 유지 보수다."
+        "explain": "월요일에 시설 정비로 문을 닫으므로 매일에서 그날을 제외하는 (B) except다. (A) besides는 덧붙이고, (C) including은 포함하므로 휴관과 맞지 않으며, (D) despite는 예외가 아닌 양보를 표시한다. maintenance는 유지 보수다."
       },
       {
         "id": "m-p5-65-19",
@@ -5304,7 +5304,7 @@
           },
           {
             "type": "detail",
-            "q": "What is required to arrange a curator introduction?",
+            "q": "What is required to arrange an introductory talk by the curator?",
             "choices": [
               "Buying a printed guide",
               "Visiting on a weekday",
@@ -5313,7 +5313,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "큐레이터 해설을 마련하려면 무엇이 필요한가?",
+              "q": "학예사의 전시 해설을 들으려면 무엇이 필요한가?",
               "choices": [
                 "인쇄 안내서를 산다.",
                 "평일에 방문한다.",
@@ -5321,7 +5321,7 @@
                 "회원으로 가입한다."
               ]
             },
-            "explain": "별도 학예사 소개는 “must be arranged at least a week ahead”(최소 일주일 전에 잡아야 한다)라 (C)다. (A) 인쇄 안내서 구매는 선택이고, (B) 평일에만 하거나 (D) 회원만 이용한다는 조건은 없다. curator는 전시를 담당하는 학예사다."
+            "explain": "학예사의 별도 전시 해설는 “must be arranged at least a week ahead”(최소 일주일 전에 잡아야 한다)라 (C)다. (A) 인쇄 안내서 구매는 선택이고, (B) 평일에만 하거나 (D) 회원만 이용한다는 조건은 없다. curator는 전시를 담당하는 학예사다."
           }
         ]
       },
@@ -5519,7 +5519,7 @@
           },
           {
             "type": "insertion",
-            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Each one is named after a former chairman, and the name is shown beside the door.\"",
+            "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Each of these four small meeting rooms is named after a former chairman, and the name is shown beside the door.\"",
             "choices": [
               "[1]",
               "[2]",
@@ -5528,7 +5528,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "다음 문장이 들어갈 가장 적절한 위치는 어디인가? “각 방은 전직 이사의 이름을 따서 지어졌고, 그 이름은 문 옆에 표시되어 있다.”",
+              "q": "다음 문장이 들어갈 가장 적절한 위치는 어디인가? “이 소회의실 네 곳은 각각 역대 의장의 이름을 따서 지어졌고, 그 이름은 문 옆에 표시되어 있다.”",
               "choices": [
                 "[1]",
                 "[2]",
@@ -5536,7 +5536,7 @@
                 "[4]"
               ]
             },
-            "explain": "[3]의 앞 문장이 “Rooms 301 to 304”를 복수로 소개하고 뒤에서 그 방들을 계속 설명해 Each one이 가리킬 대상으로 자연스러워 (C)다. (A)는 층 번호 체계, (B)는 단일 105호, (D)는 하역 구역의 뒤다. former chairman은 전임 의장이다."
+            "explain": "(C) [3] 직전의 301~304호가 네 소회의실에 해당한다. 첫 단락에는 전체 층 번호가 나오고 105호와 하역 구역도 네 소회의실이 아니다."
           }
         ]
       },
@@ -6003,7 +6003,7 @@
                 "새 사과주 브랜드를 홍보하기 위해서"
               ]
             },
-            "explain": "“the market stalls will run along Ockham Street instead of the recreation ground”(가판대를 운동장 대신 오컴 스트리트에 둔다)라 (B)다. (A) 판매자 모집이나 (D) 사이다 상품 광고가 아니고, (C) 배수 공사는 취소되지 않고 미완료 상태다. recreation ground는 야외 운동이나 여가 활동에 쓰는 터다."
+            "explain": "“the market stalls will run along Ockham Street instead of the recreation ground”(가판대를 운동장 대신 오컴 스트리트에 둔다)라 (B)다. (A) 판매자 모집이나 (D) 사과주 브랜드 광고가 아니고, (C) 배수 공사는 취소되지 않고 미완료 상태다. recreation ground는 야외 운동이나 여가 활동에 쓰는 터다."
           },
           {
             "type": "detail",
@@ -7471,7 +7471,7 @@
                 "나이 제한 없이 보존 스튜디오 방문"
               ]
             },
-            "explain": "Patron은 “one private curator-led tour each year for up to six people”(연 1회 최대 여섯 명의 학예사 투어)을 이용해 (C)다. (A) 무료 동반은 두 명이고, (B) 투어는 사전 예약, (D) 보존실은 12세 이상이다. curator-led는 학예사가 이끄는이라는 뜻이다."
+            "explain": "Patron은 “one private curator-led tour each year for up to six people”(연 1회 최대 여섯 명의 학예사 투어)을 이용해 (C)다. (A) 무료 동반은 두 명이고, (B) 개인 투어는 14일 전까지 예약해야 하고, (D) 보존실은 12세 이상이다. curator-led는 ‘학예사가 이끄는’이라는 뜻이다."
           },
           {
             "type": "inference",

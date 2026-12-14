@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 193,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -1207,7 +1207,7 @@
         "script": [
           {
             "s": "M",
-            "t": "The florist packed our bouquets in three buckets. Each bucket has a ribbon tied to its handle. Do those colors indicate which table each bouquet goes on?"
+            "t": "The florist’s truck has three buckets of bouquets on it. Each bucket has a ribbon tied to its handle. Do those colors indicate which table each bouquet goes on?"
           },
           {
             "s": "W",
@@ -1231,7 +1231,7 @@
           }
         ],
         "scriptKo": [
-          "꽃집이 꽃다발을 통 세 개에 포장했어요. 손잡이마다 달린 리본 색으로 어느 테이블에 꽃을 둘지 아나요?",
+          "꽃집 트럭에 꽃다발을 담은 통이 세 개 있어요. 손잡이마다 달린 리본 색으로 어느 테이블에 꽃을 둘지 아나요?",
           "아뇨, 손잡이 리본은 배송지 세 곳 구분이에요. 우리 곳에서는 파란 리본 통만 내리고 테이블 번호는 각 꽃다발의 작은 꼬리표에 있어요.",
           "그럼 파란 통 꽃을 전부 파란 러너가 있는 테이블에 두면 안 되겠네요.",
           "맞아요. 러너 일부가 우연히 파란 것이지 그 색은 배치 지시와 무관해요.",
@@ -1945,7 +1945,7 @@
           },
           {
             "s": "W",
-            "t": "Ask one detail we haven't already advertised. Did either caller describe the case or a mark on the frame?"
+            "t": "Ask them for a detail we left out of the notice. Did either caller describe the case or a mark on the frame?"
           },
           {
             "s": "M",
@@ -2702,7 +2702,7 @@
               ]
             },
             "answer": 2,
-            "explain": "(C)가 정답이다. 1965년에 없어진 승강장이 사진에 보이므로 1978년 인화가 촬영 시점을 뜻하지 않음을 보여 준다.",
+            "explain": "(C)가 정답이다. 1965년에는 이미 사라진 승강장이 사진에 보이므로 1978년 인화가 촬영 시점을 뜻하지 않음을 보여 준다.",
             "choiceOrder": [
               0,
               2,
@@ -3122,7 +3122,7 @@
         "script": [
           {
             "s": "M",
-            "t": "The clock in front of us came from the dispatch room, where buses once waited for a signal to leave the depot. It did not control the signal. Drivers used it to see whether they would be sent out before or after the shift change. The small red numbers along the bottom were fitted by the dispatch manager so that drivers who came in from outdoors could find their shift at a glance."
+            "t": "The clock in front of us came from the dispatch room, where drivers once waited for a signal to leave the depot. It did not control the signal. Drivers used it to see whether they would be sent out before or after the shift change. The small red numbers along the bottom were fitted by the dispatch manager so that drivers who came in from outdoors could find their shift at a glance."
           },
           {
             "s": "M",
@@ -3130,7 +3130,7 @@
           }
         ],
         "scriptKo": [
-          "앞에 보이는 시계는 예전에 버스가 차고지 출발 신호를 기다리던 배차실에 있었습니다. 시계가 신호를 조절한 것은 아닙니다. 운전자는 교대 전후 어느 때 출발할지 보려고 사용했습니다. 아래의 작은 빨간 숫자는 밖에서 들어온 기사가 근무조를 한눈에 찾도록 배차 관리자가 붙였습니다.",
+          "앞에 보이는 시계는 예전에 운전기사들이 차고지 출발 신호를 기다리던 배차실에 있었습니다. 시계가 신호를 조절한 것은 아닙니다. 운전자는 교대 전후 어느 때 출발할지 보려고 사용했습니다. 아래의 작은 빨간 숫자는 밖에서 들어온 기사가 근무조를 한눈에 찾도록 배차 관리자가 붙였습니다.",
           "다음으로 이동하기 전에 시계 옆 운전기사 일기를 보세요. 마지막 쪽에는 배차실에서 시계의 교대 표시 대신 인쇄 일정표를 쓰기 시작할 때 있었던 일을 적었습니다."
         ],
         "questions": [
@@ -3950,7 +3950,7 @@
         "type": "pos",
         "q": "The grant covers the purchase and ------- of the new rainwater tank but not its annual cleaning.",
         "choices": [
-          "install",
+          "installs",
           "installed",
           "installable",
           "installation"
@@ -5404,7 +5404,7 @@
         "questions": [
           {
             "type": "insertion",
-            "q": "Where would “Its position on the table is therefore not proof that it belongs with the case beneath it.” fit best?",
+            "q": "Where would “Its position on the table is therefore not proof that it belongs with the case next to it.” fit best?",
             "choices": [
               "[2]",
               "[1]",
@@ -5413,7 +5413,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "‘그러므로 탁자에서 놓인 위치만으로는 그것이 밑의 케이스 짝이라는 증거가 되지 않는다.’는 어디에 넣는가?",
+              "q": "‘따라서 탁자에 놓인 위치만으로는 뚜껑이 그 옆의 케이스 짝임을 알 수 없습니다.’는 어디에 넣는가?",
               "choices": [
                 "[2]",
                 "[1]",
@@ -6456,7 +6456,7 @@
             "title": "Drivers' written confirmation",
             "heading": [],
             "body": [
-              "This is Pia writing with Sol copied on the message. I cannot drive on October 8 because my car will be at the garage, and Sol cannot drive on October 22 because of an appointment. We have agreed that Sol will take my October 8 trip and I will take Sol's October 22 trip. Sol has replied below confirming those two dates. We have not asked Oren or Qin to change any Tuesday duty, and nobody has proposed changing the order after October 22.",
+              "This is Pia writing with Sol copied on the message. My car was at the garage on October 8, so Sol took my regular trip. Sol has an appointment on October 22, so I’ve agreed to take that trip in return. Sol has replied below confirming those two dates. We have not asked Oren or Qin to change any Tuesday duty, and nobody has proposed changing the order after October 22.",
               "Qin kindly drove to collect the display board on Saturday, October 12, after a passenger told him it was needed before Monday. That favor is separate from our Tuesday exchange. It should be thanked in the meeting notes, not entered as though it canceled a regular driving turn. The passenger who came along on the Saturday trip did not negotiate our swap.",
               "Please send both of us the revised calendar so we can check the exchanged dates before the next regular departure."
             ]
@@ -6504,7 +6504,7 @@
             "title": "운전자 서면 합의",
             "heading": [],
             "body": [
-              "피아입니다. 솔을 참조에 넣었습니다. 10월 8일 제 차가 정비소에 있고 22일에는 솔에게 약속이 있어 8일은 솔, 22일은 제가 운전하기로 했습니다. 아래 솔의 두 날짜 확인 회신도 있습니다. 오렌·친에게 화요일 근무 변경을 요청하지 않았고 22일 이후 순서 변경도 제안하지 않았습니다.",
+              "피아입니다. 솔을 참조에 넣었습니다. 10월 8일 제 차가 정비소에 있어 솔이 대신 운전했습니다. 22일에는 솔에게 약속이 있어 제가 대신 운전하기로 했습니다. 아래 솔의 두 날짜 확인 회신도 있습니다. 오렌·친에게 화요일 근무 변경을 요청하지 않았고 22일 이후 순서 변경도 제안하지 않았습니다.",
               "친은 월요일 전 필요한 전시판을 위해 10월 12일 토요일 호의로 운전했습니다. 그것은 화요일 교대와 별건이므로 회의록으로 감사하되 정규 차례 취소로 적지 마세요. 토요일 동승한 승객은 우리 교대를 합의한 사람이 아닙니다.",
               "다음 정규 출발 전에 서로 바꾼 날짜를 확인할 수 있게 수정 달력을 두 사람 모두에게 보내 주세요."
             ]

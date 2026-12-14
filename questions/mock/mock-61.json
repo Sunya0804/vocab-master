@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 61,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -215,7 +215,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -1066,7 +1067,7 @@
           },
           {
             "s": "M",
-            "t": "I can serve her a separate plate with herb-roasted vegetables. The sauce has no seafood."
+            "t": "Yes, it does. I can serve her a separate plate of herb-roasted vegetables without any seafood sauce."
           },
           {
             "s": "W",
@@ -1089,7 +1090,7 @@
           "할번 재단 갈라 만찬 메뉴를 마무리하고 있어요. 손님은 120명 정도예요.",
           "시식은 목요일 2시예요. 닭 요리와 농어 요리 둘 다 준비할게요.",
           "이사 한 분이 갑각류나 조개류를 못 드세요. 농어 요리에는 새우 소스가 들어가지 않나요?",
-          "그분께는 허브로 구운 채소를 따로 담아 드릴 수 있어요. 소스에는 해산물이 없어요.",
+          "네, 농어에는 새우 소스가 들어가요. 그분께는 해산물 소스 없이 허브로 구운 채소를 따로 내드릴 수 있어요.",
           "좋아요. 디저트에도 표시를 해 주실 수 있나요? 견과류를 피하는 손님이 몇 분 계세요.",
           "물론이죠. 테이블마다 작은 카드를 인쇄할게요. 최종 인원은 아시나요?",
           "월요일이 되어야 알 수 있어요. 초대가 마감되는 대로 이메일로 보낼게요.",
@@ -1143,7 +1144,7 @@
                 "구운 채소"
               ]
             },
-            "explain": "“A separate plate with herb-roasted vegetables”(허브에 구운 채소를 별도 접시에)라고 해 (D)다. (A)의 닭은 시식할 요리이고, (B)의 새우가 든 소스를 피하려는 상황이다. (C)의 작은 스테이크 역시 대체 접시가 아니다. separate plate는 따로 낸 접시다."
+            "explain": "(D) 이사는 갑각류나 조개류를 먹지 못한다. 요리사는 새우 소스가 들어가는 농어 대신 허브로 구운 채소를 따로 내겠다고 했다."
           },
           {
             "type": "next",
@@ -1432,7 +1433,7 @@
           },
           {
             "s": "W",
-            "t": "I'm very sorry. The marker may have come from the pressing machine. We can treat it again, but the ink has set."
+            "t": "I'm very sorry. The mark may have come from the pressing machine. We can treat it again, but the ink has set."
           },
           {
             "s": "M",
@@ -2716,7 +2717,7 @@
             "q": "What does the speaker say about the guest's room?",
             "choices": [
               "It will be cleaned after two o'clock",
-              "It has been moved to a corner room",
+              "The guest has been assigned a corner room.",
               "It faces the courtyard instead of the harbor",
               "It costs more than the booked rate"
             ],
@@ -2725,7 +2726,7 @@
               "q": "화자는 투숙객의 객실에 대해 무엇이라고 하는가?",
               "choices": [
                 "2시 이후에 청소될 것이다.",
-                "코너 객실로 옮겨졌다.",
+                "투숙객에게 코너 객실이 배정됐다.",
                 "항만 대신 안뜰을 향한다.",
                 "예약 요금보다 비싸다."
               ]
@@ -2836,7 +2837,7 @@
                 "프런트 직원을 교육하고 있다."
               ]
             },
-            "explain": "“welcome to the twelfth annual Harborlight Lodging Forum”(제12회 하버라이트 숙박업 포럼에 오신 것을 환영한다)이라 (A)다. (B) 수상자 소개가 없고, (C) 호텔은 행사장으로 언급되며, (D) 인력 문제는 업계 참석자들이 논의할 주제다. annual은 매년 열리는이라는 뜻이다."
+            "explain": "“welcome to the twelfth annual Harborlight Lodging Forum”(제12회 하버라이트 숙박업 포럼에 오신 것을 환영한다)이라 (A)다. (B) 수상자 소개가 없고, (C) 호텔은 행사장으로 언급되며, (D) 인력 문제는 업계 참석자들이 논의할 주제다. annual은 ‘매년 열리는’이라는 뜻이다."
           },
           {
             "type": "detail",
@@ -3853,7 +3854,7 @@
         "test": 61,
         "type": "vocab",
         "difficulty": 1,
-        "q": "Guests who reserve through the hotel's own website receive a ten percent ------- on the room rate.",
+        "q": "Guests who book through the hotel’s website receive a ten percent ------- on the room rate before payment is collected.",
         "choices": [
           "receipt",
           "deposit",
@@ -3861,7 +3862,7 @@
           "refund"
         ],
         "answer": 2,
-        "ko": "호텔 자체 웹사이트로 예약한 투숙객은 객실 요금에서 10퍼센트 할인을 받는다.",
+        "ko": "호텔 웹사이트로 예약하는 고객은 결제 전에 객실 요금의 10퍼센트를 할인받는다.",
         "explain": "숙박 요금에서 10%를 빼 주므로 (C) discount다. (A) receipt는 영수증이라 요금에 적용할 비율이 아니며, (B) deposit은 미리 내는 보증금, (D) refund는 이미 낸 돈을 돌려받는 것이다. room rate는 객실 요금이다."
       },
       {
@@ -6360,21 +6361,21 @@
           },
           {
             "type": "detail",
-            "q": "Who may use the pool and steam room?",
+            "q": "Which condition determines whether a guest may use the pool and steam room?",
             "choices": [
-              "Hotel residents only",
-              "Guests who book any facial",
-              "Guests whose treatment lasts an hour or more",
-              "Guests who pay the suite fee"
+              "Being a hotel resident",
+              "Booking any facial",
+              "Booking a treatment of at least 60 minutes",
+              "Paying the suite fee"
             ],
             "answer": 2,
             "ko": {
-              "q": "누가 수영장과 스팀룸을 이용할 수 있는가?",
+              "q": "수영장과 스팀룸 이용 자격을 결정하는 조건은 무엇인가?",
               "choices": [
-                "호텔 투숙객만",
-                "페이셜을 예약한 손님 모두",
-                "한 시간 이상 트리트먼트를 예약한 손님",
-                "스위트 이용료를 내는 손님"
+                "호텔에 투숙하는 것",
+                "종류와 관계없이 페이셜을 예약하는 것",
+                "60분 이상의 시술을 예약하는 것",
+                "스위트 이용료를 내는 것"
               ]
             },
             "explain": "“a treatment of 60 minutes or longer”(60분 이상 시술)를 예약한 사람에게 열어 (C)다. (A) 숙박 여부 조건은 없고, (B) 익스프레스 페이셜은 30분이라 부족하며, (D) 전용실료를 내는지는 기준이 아니다. steam room은 증기 사우나다."
@@ -6529,7 +6530,7 @@
             ],
             "body": [
               "Hello,",
-              "The Ellery Foundation will hold its annual planning day on October 17. About 150 people will attend the morning address. After lunch we will run two workshops at the same time, each with 22 participants. One is a drawing session and needs natural light; the other is a budget session and can use any room. Both workshops need a projector.",
+              "The Ellery Foundation will hold its annual planning day on October 17. About 150 people will attend the morning address, and all of them will stay for lunch. After lunch we will run two workshops at the same time, each with 22 participants. One is a drawing session and needs natural light; the other is a budget session and can use any room. Both workshops need a projector.",
               "Coffee should be ready at 10:30, and we would like a buffet lunch at 12:30. Twelve of our guests are vegetarian and three cannot eat gluten.",
               "We would also like a table in the entrance hall for our registration packs and a microphone for the morning address. Our chair will test the sound system at 8:30.",
               "Please confirm the room assignments and let me know when you need our final lunch numbers. Most guests will arrive by train, so we will not need the car park.",
@@ -6622,7 +6623,7 @@
             ],
             "body": [
               "안녕하세요.",
-              "엘러리 재단은 10월 17일에 연례 기획의 날 행사를 엽니다. 오전 기조 연설에는 약 150명이 참석합니다. 점심 후에는 각 22명씩 두 개의 워크숍을 동시에 진행합니다. 하나는 드로잉 세션으로 자연 채광이 필요하고, 다른 하나는 예산 세션으로 어느 공간이든 괜찮습니다. 두 워크숍 모두 프로젝터가 필요합니다.",
+              "엘러리 재단은 10월 17일에 연례 기획의 날 행사를 엽니다. 오전 기조 연설에는 약 150명이 참석하며 전원이 점심 식사까지 함께합니다. 점심 후에는 각 22명씩 두 개의 워크숍을 동시에 진행합니다. 하나는 드로잉 세션으로 자연 채광이 필요하고, 다른 하나는 예산 세션으로 어느 공간이든 괜찮습니다. 두 워크숍 모두 프로젝터가 필요합니다.",
               "커피는 오전 10시 30분에 준비해 주시고, 오후 12시 30분에는 뷔페 점심을 원합니다. 참석자 중 12명은 채식주의자이고 3명은 글루텐을 먹을 수 없습니다.",
               "입구 홀에 등록 자료를 놓을 테이블 하나와 오전 연설용 마이크도 필요합니다. 저희 의장이 오전 8시 30분에 음향 시스템을 점검할 예정입니다.",
               "공간 배정을 확인해 주시고 최종 점심 인원을 언제까지 알려 드려야 하는지도 알려 주십시오. 대부분 기차로 오기 때문에 주차장은 필요하지 않습니다.",
@@ -6716,7 +6717,7 @@
                 "아트리움"
               ]
             },
-            "explain": "메일은 “About 150 people will attend”(약 150명 참석)라고 하고 웹페이지에서 120명 초과 단체는 Atrium에서 먹는다고 해 (D)다. (A) 오전에 쓰는 홀에 남는 방식은 120명 이하에만 적용되고, (B)와 (C)는 식사장으로 지정되지 않았다. catering은 식음료 제공 서비스다."
+            "explain": "(D) 오전 참석자 약 150명이 모두 점심을 먹는다. 120명이 넘는 단체는 아트리움에서 식사하며 이곳은 160명까지 수용할 수 있다."
           },
           {
             "type": "synonym",

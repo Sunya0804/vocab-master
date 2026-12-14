@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 243,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -2967,7 +2967,7 @@
         "script": [
           {
             "s": "M",
-            "t": "From the gallery doorway, you can see three model bridges cut from the same kind of wood. The maker trained as a carpenter but never built full-size bridges. He made these to test how a crew could fit parts together while working above water. Notice the evenly spaced pencil numbers. They show the order in which he intended the pieces to be joined, not the age of the wood. A descendant gave us both the bridges and the numbers' key. There's a copy of the key next to the exit if you'd like to see the assembly sequence in more detail."
+            "t": "From the gallery doorway, you can see three model bridges cut from the same kind of wood. The maker trained as a carpenter but never built full-size bridges. He made these to test how a crew could fit parts together while working above water. Notice the evenly spaced pencil numbers. They show the order in which he intended the pieces to be joined, not the age of the wood. A descendant gave us both the bridges and the key to the numbers. There's a copy of the key next to the exit if you'd like to see the assembly sequence in more detail."
           }
         ],
         "scriptKo": [
@@ -3030,7 +3030,7 @@
           },
           {
             "type": "suggest",
-            "q": "What may visitors pick up by the exit?",
+            "q": "What can visitors consult by the exit?",
             "choices": [
               "A copy of the numbering key",
               "A photograph of a full-size bridge",
@@ -3038,7 +3038,7 @@
               "A catalogue of carpentry courses"
             ],
             "ko": {
-              "q": "방문객들이 출구 근처에서 무엇을 가져가도 되는가?",
+              "q": "방문객들은 출구 근처에서 어떤 자료를 확인할 수 있는가?",
               "choices": [
                 "번호 범례 복사본",
                 "실물 크기 다리 사진",
@@ -3169,12 +3169,12 @@
           }
         ],
         "scriptKo": [
-          "지난주 자전거 보관함 문 하나가 세 번 열린 채로 남아 잠깐 모였습니다. 문은 쉽게 닫히지만 사람들이 열쇠를 끝까지 돌리기 전에 놓으면 손잡이가 튕겨 나옵니다. 수리업체 사람이 이곳에 올 때까지 손잡이를 교체할 수 없습니다. 그동안 잠근 뒤에 문을 당겨 보라고 눈높이에 작은 안내 카드를 붙이세요. 우산 물에 젖을 수 있는 손잡이에는 아무것도 붙이지 마세요. 내일 입구에서 이용자들이 안내를 보는지 살펴볼 겁니다."
+          "지난주 자전거 보관함 문 하나가 세 번 열린 채로 남아 잠깐 모였습니다. 문은 쉽게 닫히지만 사람들이 열쇠를 끝까지 돌리기 전에 손잡이를 놓으면 손잡이가 튕겨 나옵니다. 수리업체 사람이 이곳에 올 때까지 손잡이를 교체할 수 없습니다. 그동안 잠근 뒤에 문을 당겨 보라고 눈높이에 작은 안내 카드를 붙이세요. 우산 물에 젖을 수 있는 손잡이에는 아무것도 붙이지 마세요. 내일 입구에서 이용자들이 안내를 보는지 살펴볼 겁니다."
         ],
         "questions": [
           {
             "type": "detail",
-            "q": "What is wrong when users release the key too early?",
+            "q": "What happens if riders let go of the handle before they finish turning the key?",
             "choices": [
               "The locker wheel jams.",
               "The door strikes bicycles inside.",
@@ -3182,7 +3182,7 @@
               "The handle springs back."
             ],
             "ko": {
-              "q": "이용자가 열쇠를 너무 일찍 놓으면 어떤 문제가 생기는가?",
+              "q": "이용자가 열쇠를 끝까지 돌리기 전에 손잡이를 놓으면 어떻게 되는가?",
               "choices": [
                 "보관함 바퀴가 걸린다.",
                 "문이 안의 자전거에 부딪힌다.",
@@ -3191,7 +3191,7 @@
               ]
             },
             "answer": 3,
-            "explain": "(D)가 정답이다. 끝까지 돌리기 전에 놓으면 손잡이가 되튄다.",
+            "explain": "(D) 열쇠를 끝까지 돌리기 전에 손잡이를 놓으면 손잡이가 되튄다고 했다.",
             "choiceOrder": [
               3,
               2,
@@ -3698,7 +3698,7 @@
           "as far as",
           "in contrast"
         ],
-        "ko": "이전 표지는 길 건너에서도 읽었지만 대조적으로 작은 새 표지는 보도에서만 보인다.",
+        "ko": "기존 표지판은 길 건너에서도 읽을 수 있었지만 새로 단 작은 표지판은 인도에서만 보인다.",
         "answer": 3,
         "explain": "(D) in contrast. 두 문장 내용을 대비시키는 독립 부사구는 in contrast다.",
         "difficulty": 2,
@@ -3896,7 +3896,7 @@
           "customization",
           "customary"
         ],
-        "ko": "연례회의에서 나가는 의장이 새 의장을 소개하는 것이 관례다.",
+        "ko": "연례회의에서 이임하는 의장이 신임 의장을 소개하는 것이 관례다.",
         "answer": 3,
         "explain": "(D) customary. it is 뒤에 관례라는 의미를 더하는 형용사는 customary다.",
         "difficulty": 2,
@@ -4006,7 +4006,7 @@
           "is going to omit",
           "must omit tomorrow"
         ],
-        "ko": "어제 두 합계가 달라서 한 직원이 서명된 집계에서 마지막 상자를 누락했을 수 있다.",
+        "ko": "어제 집계한 두 합계가 일치하지 않는다. 한 직원이 서명한 집계표에서 마지막 상자를 빠뜨렸을 수 있다.",
         "answer": 1,
         "explain": "(B) may have omitted. 과거 누락 가능성을 나타내려면 may have omitted를 쓴다.",
         "difficulty": 2,

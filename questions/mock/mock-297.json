@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 297,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -352,14 +352,14 @@
         "choices": [
           "Our warehouse will close earlier during the holiday week.",
           "Both printers work.",
-          "Our local branch has them in stock."
+          "They’re coming from the local warehouse; it has them in stock."
         ],
         "ko": {
           "q": "프린터 카트리지는 브리스틀에서 오나요, 지역 창고에서 오나요?",
           "choices": [
             "우리 연휴 주간에는 창고가 더 일찍 닫을 거예요.",
             "프린터 두 대 모두 작동해요.",
-            "지역 지점에 재고가 있어요."
+            "지역 창고에서 와요. 거기에 재고가 있거든요."
           ]
         },
         "answer": 2,
@@ -3891,14 +3891,14 @@
       },
       {
         "type": "vocab",
-        "q": "We can ------- a small deposit from the refund if a borrowed item comes back with missing parts.",
+        "q": "If any parts are missing when you return a rental item, we can ------- the replacement cost from your deposit before issuing the refund.",
         "choices": [
           "deduct",
           "enquire",
           "advise",
           "compare"
         ],
-        "ko": "대여 물품에 빠진 부품이 있으면 환불액에서 소액의 보증금을 차감할 수 있다.",
+        "ko": "대여 물품을 반납할 때 빠진 부품이 있으면 보증금에서 부품 교체 비용을 빼고 나머지를 환불할 수 있다.",
         "answer": 0,
         "explain": "(A) deduct. 전체 금액에서 일정액을 빼는 뜻의 deduct A from B를 쓴다.",
         "difficulty": 2,

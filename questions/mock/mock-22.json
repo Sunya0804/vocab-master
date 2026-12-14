@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 22,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -4438,17 +4438,17 @@
               "will be updated",
               "has been updated",
               "is updating",
-              "updated"
+              "will be updating"
             ],
             "ko": {
               "choices": [
                 "업데이트될 것이다",
                 "업데이트되었다",
                 "업데이트하고 있다",
-                "업데이트했다"
+                "업데이트하고 있을 것이다"
               ]
             },
-            "explain": "소프트웨어 업데이트가 끝난 결과 새 메뉴가 이미 보이므로 (B) has been updated가 맞다. (A)는 앞으로 업데이트될 예정이다. (C)는 진행 중인 능동형, (D)는 소프트웨어가 업데이트하는 능동 동작으로 읽혀 완료된 수동 처리와 맞지 않는다. to the latest version은 ‘최신 버전으로’이다.",
+            "explain": "(B) 새 메뉴가 이미 표시되므로 업데이트를 마친 결과를 나타내는 has been updated가 맞다. (A)와 (D)는 미래, (C)는 진행 중인 동작을 나타낸다.",
             "blank": 3,
             "answer": 1
           },

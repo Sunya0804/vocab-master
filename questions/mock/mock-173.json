@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 173,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -2384,14 +2384,14 @@
           },
           {
             "s": "M",
-            "t": "I'll put the start and finish in the calendar invitation so the contractor doesn't assume the room is available for the whole interval shown on the sheet."
+            "t": "I'll put the start and finish in the calendar invitation so the contractor knows we're meeting for just thirty minutes, not for the whole time the room is free."
           }
         ],
         "scriptKo": [
           "수리업체와 건물 관리자의 회의 시간을 잡아야 해요. 업체는 정오부터 가능하고 관리자는 1시 반에 떠나야 해요. 같이 연속 반 시간이 필요해요.",
           "회의실 표는 고정 회의가 아니라 비어 있는 구간을 보여 줘요. 한 구간은 1시 반을 넘기니 관리자가 떠나기 전 부분만 쓸 수 있어요.",
           "두 사람이 있을 때 실제로 30분을 쓸 수 있는 가장 이른 빈 방을 골라요. 다른 일정을 바꾸게 하고 싶지 않아요.",
-          "업체가 표의 공실 시간 전부를 쓴다고 생각하지 않게 초대장에 회의 시작과 끝을 적을게요."
+          "표의 공실 시간 전체가 아니라 30분만 회의한다는 걸 업체가 알도록 초대장에 시작과 종료 시각을 적을게요."
         ],
         "graphic": {
           "title": "Open room intervals",
@@ -3416,7 +3416,7 @@
           }
         ],
         "scriptKo": [
-          "북집에 실 감는 방법이 생각나지 않아 재봉틀을 쓰지 않고 있나요? 동네 공예실에서 소형 가정용 재봉틀을 이미 갖고 있는 분을 위한 주말 복습을 제공합니다. 실 감기 그림이 있는 판을 찍어 오세요. 시연용 기기 여러 대가 있어 사진을 보고 가장 비슷한 것을 고를 수 있습니다. 기기 자체를 위층까지 들고 올 필요는 없습니다.",
+          "북알(보빈)에 밑실 감는 방법이 생각나지 않아 재봉틀을 쓰지 않고 있나요? 동네 공예실에서 소형 가정용 재봉틀을 이미 갖고 있는 분을 위한 주말 복습을 제공합니다. 실 감기 그림이 있는 판을 찍어 오세요. 시연용 기기 여러 대가 있어 사진을 보고 가장 비슷한 것을 고를 수 있습니다. 기기 자체를 위층까지 들고 올 필요는 없습니다.",
           "매시간 짧은 연습 세션이 열립니다. 강사가 실을 주지만 전체 작품을 만들 천은 가져오지 마세요. 저녁 수업 전에 방을 닫아 연습을 20분 만에 끝내도록 짰습니다. 남아서 작품을 하고 싶다면 일요일 개방 작업실에 따로 신청하세요.",
           "복습 수업은 무료입니다."
         ],
@@ -3435,12 +3435,12 @@
               "choices": [
                 "새 산업용 재봉틀을 산다",
                 "작품 전체에 필요한 천을 고른다",
-                "북집에 실 감는 방법을 다시 익힌다",
+                "북알에 밑실 감는 방법을 다시 익힌다",
                 "무거운 재봉틀을 안전하게 위로 옮긴다"
               ]
             },
             "answer": 2,
-            "explain": "(C)가 정답이다. 기존 소형 재봉틀에서 북집에 실을 감는 방법을 복습한다.",
+            "explain": "(C)가 정답이다. 기존 소형 재봉틀에서 북알에 밑실을 감는 방법을 복습한다.",
             "choiceOrder": [
               2,
               0,
@@ -6014,7 +6014,7 @@
             "heading": [],
             "body": [
               "We have finished the complete run of fifty numbered Canal Window posters. Five numbered copies went straight to the artist. Twelve were committed to accepted preorders; eight of those twelve have already been collected and the other four are packed in the shop with the buyers' names attached. No numbered copy has been sold or removed for any other reason. Three unnumbered proofs remain on a side table, but all are marked proof in pencil and none is available as an edition copy.",
-              "The artist called to ask how many new visitors could buy one copy each this afternoon. Our assistant counted everything under the shop roof and got a different figure. Please explain which figure answers the artist's question and, separately, how many numbered posters remain physically here. She wants to avoid promising a wrapped preorder to someone who walks in without a reservation."
+              "The artist called to ask how many new visitors could buy one copy each this afternoon. Our assistant counted everything under the shop roof and got a different figure. Please explain which figure answers the artist's question and, separately, how many numbered posters remain physically here. The artist wants to make sure we don’t promise a reserved poster to a walk-in customer."
             ]
           }
         ],
@@ -6032,7 +6032,7 @@
             "heading": [],
             "body": [
               "번호가 있는 ‘운하 창문’ 50장 인쇄를 모두 마쳤습니다. 작가에게 바로 간 번호판이 5장입니다. 사전 주문 12장 중 8장은 이미 수령했고 4장은 구매자 이름을 붙여 매장 안에 포장해 뒀습니다. 다른 이유로 판매되거나 반출된 번호판은 없습니다. 옆 탁자에는 번호 없는 교정쇄 3장이 있지만 모두 연필로 표시돼 있고 번호판으로 팔 수 없습니다.",
-              "작가는 오늘 오후 새 방문객이 한 사람당 한 장씩 몇 명 구입할 수 있는지 물었습니다. 직원이 매장 안에 있는 것을 전부 세니 다른 수가 나왔습니다. 작가의 질문에 답하는 수와 실제로 매장에 남은 번호판 수를 나눠 설명해 주세요. 예약 없이 방문한 사람에게 포장된 사전 주문분을 약속하지 않으려 합니다."
+              "작가는 오늘 오후 새 방문객이 한 사람당 한 장씩 몇 명 구입할 수 있는지 물었습니다. 직원이 매장 안에 있는 것을 전부 세니 다른 수가 나왔습니다. 작가의 질문에 답하는 수와 실제로 매장에 남은 번호판 수를 나눠 설명해 주세요. 작가는 우리가 현장 구매자에게 예약분을 주겠다고 할까 봐 걱정합니다."
             ]
           }
         ],
@@ -6164,7 +6164,7 @@
                 "수령 뒤 사전 주문에 서명하지 않을 수 있다."
               ]
             },
-            "explain": "(A) 포장된 예약분과 실제 판매 가능분을 혼동하지 않으려는 문의다.",
+            "explain": "(A) 예약분과 실제 판매 가능분을 혼동하지 않으려는 문의다.",
             "choiceOrder": [
               2,
               1,

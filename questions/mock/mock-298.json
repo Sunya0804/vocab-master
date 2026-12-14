@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 298,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -290,18 +290,18 @@
         "choices": [
           "That paint has dried completely.",
           "Our classes start after lunch.",
-          "Their coordinators both said we can keep the leftovers in one cupboard."
+          "Both coordinators agreed that either team can use the leftover paint in the next class."
         ],
         "ko": {
           "q": "두 팀 모두 다음 수업에 여분 페인트를 함께 쓰기로 했나요?",
           "choices": [
             "그 페인트가 완전히 말랐어요.",
             "우리 수업은 점심 뒤에 시작해요.",
-            "양쪽 담당자가 남은 것을 한 장롱에 같이 보관해도 된다고 했어요."
+            "두 팀 담당자가 다음 수업에 어느 팀이든 남은 페인트를 써도 된다고 했어요."
           ]
         },
         "answer": 2,
-        "explain": "(C)가 정답이다. 두 팀 담당자가 여분을 공동 보관하기로 동의했다.",
+        "explain": "(C) 두 팀 담당자가 어느 팀이나 남은 페인트를 쓸 수 있도록 동의했다고 답하므로 자재를 공동으로 사용하기로 했다는 뜻이다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -692,19 +692,19 @@
         "q": "Should the apprentice be trained on the morning shift or the evening shift?",
         "choices": [
           "Our morning shift usually has four people.",
-          "Let her start when Robin is there, just after the lunch crew leaves.",
+          "Put her on the evening shift with Robin.",
           "Our apprentice arrived early today."
         ],
         "ko": {
           "q": "수습생은 오전 근무조와 저녁 근무조 중 어디에서 훈련할까요?",
           "choices": [
             "오전 근무조는 보통 네 명이에요.",
-            "점심 근무조가 떠난 뒤 로빈이 있을 때 시작하게 해요.",
+            "로빈과 함께 저녁 근무조에서 훈련하게 하세요.",
             "우리 수습생은 오늘 일찍 왔어요."
           ]
         },
         "answer": 1,
-        "explain": "(B)가 정답이다. 점심 근무조 이후에 훈련을 시작하라고 한다.",
+        "explain": "(B) 로빈과 같은 저녁 근무조에 배정하라고 답한다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -3721,14 +3721,14 @@
       },
       {
         "type": "prep-conj",
-        "q": "The delivery was signed for at noon; -------, the carton did not reach the office until four.",
+        "q": "The receptionist signed for the delivery at noon; -------, the carton did not reach our upstairs office until four.",
         "choices": [
           "owing to",
           "so that",
           "however",
           "as long as"
         ],
-        "ko": "배달은 정오에 수령 서명을 받았지만 상자는 4시가 되어서야 사무실에 도착했다.",
+        "ko": "접수 담당자는 정오에 배송 물품에 서명했지만 상자는 오후 4시가 되어서야 위층 사무실에 도착했다.",
         "answer": 2,
         "explain": "(C) however. 둘 다 완전한 절이고 시간 차이를 대비시키므로 접속부사 however가 맞다.",
         "difficulty": 2,

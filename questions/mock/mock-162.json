@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 162,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -321,14 +321,14 @@
         "choices": [
           "The latest reading was taken near the back of the case.",
           "The sensor records it hourly.",
-          "Once a season, for a change of exhibits."
+          "The exhibits change once a season."
         ],
         "ko": {
           "q": "기록관은 진열장 안의 습도를 얼마나 자주 점검하나요?",
           "choices": [
             "가장 최근 측정은 진열장 뒤쪽에서 했어요.",
             "센서가 한 시간마다 기록해요.",
-            "전시물을 바꿀 때는 계절마다 한 번이요."
+            "전시물은 계절마다 한 번 바뀌어요."
           ]
         },
         "answer": 1,
@@ -567,14 +567,14 @@
         "type": "wh",
         "q": "Which receipts belong in the file for expenses paid out of pocket?",
         "choices": [
-          "Only the ones staff paid for themselves.",
+          "Receipts for purchases made with personal cards or cash.",
           "In date order, beside the cash drawer.",
           "On the last working day, when payroll gets the report."
         ],
         "ko": {
           "q": "본인 돈으로 낸 경비 파일에는 어느 영수증을 넣나요?",
           "choices": [
-            "직원들이 자기 돈으로 결제한 것만요.",
+            "개인 카드나 현금으로 결제한 물품의 영수증이에요.",
             "현금 서랍 옆에 날짜순으로요.",
             "급여팀이 보고서를 받는 마지막 영업일에요."
           ]
@@ -970,14 +970,14 @@
         "type": "yesno",
         "q": "Has the repair shop returned the camera body as well as the lens?",
         "choices": [
-          "It came back in a padded sleeve.",
+          "We bought a padded sleeve for the lens.",
           "Our camera has a wide lens.",
           "The body's still on their workbench."
         ],
         "ko": {
           "q": "수리점에서 렌즈뿐 아니라 카메라 본체도 돌려줬나요?",
           "choices": [
-            "그 렌즈는 완충 주머니에 담겨 돌아왔어요.",
+            "렌즈용 완충 주머니를 샀어요.",
             "우리 카메라는 광각 렌즈를 써요.",
             "본체는 아직 그쪽 작업대에 있어요."
           ]
@@ -3264,7 +3264,7 @@
           },
           {
             "s": "W",
-            "t": "From Tuesday, the corner protectors will be stocked by the packing counter instead of in the main display. If you want to try one before buying, bring the frame in an empty case. Don't bring a frame with loose glass; we can advise you by phone on getting it repaired first. The packing counter closes at six on weekdays."
+            "t": "From Tuesday, the corner protectors will be stocked by the packing counter instead of in the main display. If you want to try one before buying, bring the frame in a carrying case. Don't bring a frame with loose glass; we can advise you by phone on getting it repaired first. The packing counter closes at six on weekdays."
           },
           {
             "s": "W",
@@ -3273,7 +3273,7 @@
         ],
         "scriptKo": [
           "액자에 넣은 인쇄물을 기차로 옮길 계획인가요? 루센트 액자점에는 가위 없이 잘라 쓸 수 있는 재사용 모서리 보호재가 있습니다. 각 시트에는 크기별로 모서리 조각을 떼어 낼 수 있는 절취선이 있습니다. 그림의 폭이 아니라 액자의 두께를 재세요. 맞는 보호재는 마감 표면에 테이프를 붙이지 않아도 자리를 유지합니다.",
-          "화요일부터 모서리 보호재는 주요 진열대가 아니라 포장 창구 옆에서 판매합니다. 구매 전에 시험해 보려면 빈 케이스에 액자를 넣어 가져오세요. 유리가 들뜬 액자는 들고 오지 마세요. 먼저 수리하는 방법을 전화로 안내해 드릴 수 있습니다. 평일 포장 창구는 6시에 닫습니다.",
+          "화요일부터 모서리 보호재는 주요 진열대가 아니라 포장 창구 옆에서 판매합니다. 구매 전에 시험해 보려면 운반용 케이스에 액자를 넣어 가져오세요. 유리가 들뜬 액자는 들고 오지 마세요. 먼저 수리하는 방법을 전화로 안내해 드릴 수 있습니다. 평일 포장 창구는 6시에 닫습니다.",
           "시트 한 장에서 네 가지 크기로 쓸 수 있습니다."
         ],
         "questions": [
@@ -3373,7 +3373,7 @@
           },
           {
             "s": "M",
-            "t": "The covers are folded inside light canvas sleeves. Keep the sleeve at the table after you unpack the cover. The event office will collect the covers at the end of the day and needs to store them in those same sleeves. If you find a missing strap, tell the morning shift lead before the gates open."
+            "t": "The covers are folded inside light canvas sleeves. Keep the sleeve at the table after you unpack the cover. The event office will collect the covers at the end of the day and needs to store them in those same sleeves. If you notice that a strap is missing, tell the morning shift lead before the gates open."
           },
           {
             "s": "M",
@@ -4399,7 +4399,7 @@
         ],
         "paragraphsKo": [
           "다음 주 극단에 저희 합창단의 마이크 스탠드를 기꺼이 빌려드리겠습니다. 겨울 연주회에서 쓴 목록을 첨부했습니다. 연필로 적은 수량은 학교에서 빌렸던 것이지 보유 장비가 아닙니다. {1}대여 계획을 세울 때 연필로 적힌 수는 제외해 주세요. 그렇지 않으면 저희에게 더는 없는 스탠드도 가져올 것으로 기대하게 됩니다.",
-          "실제 보유분은 잉크로 적혀 있습니다. 나머지는 연습용으로 남겨야 하니 필요한 {2}물품만 동그라미 치세요. 목록을 회신하면 수령 시간을 {3}정하려고 전화하겠습니다. 귀하 {4}대신 무대 감독이 전화를 받아야 한다면 알려 주세요."
+          "실제 보유분은 잉크로 적혀 있습니다. 나머지는 연습용으로 남겨야 하니 {2}필요한 물품에만 동그라미 치세요. 목록을 회신하면 수령 시간을 {3}정하려고 전화하겠습니다. 귀하 {4}대신 무대 감독이 전화를 받아야 한다면 알려 주세요."
         ],
         "questions": [
           {
@@ -4438,10 +4438,10 @@
             ],
             "ko": {
               "choices": [
-                "수리품",
-                "판매품",
-                "물품",
-                "보유품"
+                "수리하다",
+                "팔다",
+                "필요로 하다",
+                "소유하다"
               ]
             },
             "answer": 2,
@@ -5893,7 +5893,7 @@
             "q": "Which task pair will the volunteers exchange?",
             "choices": [
               "Selling tickets and delivering art",
-              "Answering artist questions and counting visitors",
+              "Answering questions about the artists and counting visitors",
               "Cleaning the display and checking coats",
               "Closing the desk and opening the café"
             ],
@@ -6148,7 +6148,7 @@
                 "악보대 추가 요금"
               ]
             },
-            "explain": "(A) 메일 처음에 피아노 사용만 포함됐다고 밝힌다.",
+            "explain": "(A) 메일 처음에 피아노 사용이 포함됐고, 창 쪽으로 옮기려면 별도 허가를 받아야 한다고 밝힌다.",
             "choiceOrder": [
               2,
               0,

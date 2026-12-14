@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 58,
   "parts": {
@@ -1202,7 +1202,7 @@
           },
           {
             "s": "W",
-            "t": "The sales team already sent the contacts. What's still missing?"
+            "t": "The sales team already sent the contact list, and Finance gave us the billing contact. What's still missing?"
           },
           {
             "s": "M",
@@ -1228,7 +1228,7 @@
         "scriptKo": [
           "다음 주에 카든 거래처 온보딩을 해요. 새 체크리스트 보셨나요?",
           "네, 연락처 목록, 착수 날짜, 청구 담당자를 요구하더라고요.",
-          "영업팀이 연락처는 이미 보냈어요. 무엇이 빠졌나요?",
+          "영업팀에서 연락처 목록을 이미 보냈고 재무팀에서 청구 담당자를 알려 줬어요. 아직 뭐가 빠졌나요?",
           "착수 날짜요. 계약서에 서명하기 전에 정하고 싶대요.",
           "9일로 하면 어떨까요? 그날 고객사 프로젝트 매니저가 시작해요.",
           "좋아요. 공유 폴더에 넣고 재무팀에 알릴게요.",
@@ -1256,7 +1256,7 @@
                 "청구 담당자"
               ]
             },
-            "explain": "“The sales team already sent the contacts”(영업팀에서 연락처들을 이미 보냈다)라 (A)다. (B)의 시작일은 아직 미정이고 (C)의 계약은 서명 전이다. (D)의 청구 담당은 체크리스트에 있지만 제공했다고 한 것은 연락처 목록이다. contact list는 연락처 명단이다."
+            "explain": "영업팀에서 이미 보낸 것은 (A) 연락처 목록이다. 청구 담당자는 재무팀이 알려 줬고, 착수일은 아직 정하지 않았으며 계약도 서명 전이다."
           },
           {
             "type": "reason",
@@ -1450,7 +1450,7 @@
           },
           {
             "s": "M",
-            "t": "Would a larger order make a difference to the price?"
+            "t": "Could you include anything else at that price?"
           },
           {
             "s": "W",
@@ -1468,7 +1468,7 @@
           "이해합니다. 책상은 몇 개를 고려하고 계신가요?",
           "새 프로젝트 팀용으로 여섯 개요. 수량 때문에 가격이 달라질까요?",
           "매니저에게 확인해 볼게요. 오늘 중으로 전화드릴게요.",
-          "주문량이 늘면 가격이 달라질까요?",
+          "그 가격에 다른 혜택을 더해 주실 수 있나요?",
           "무료 책상 조명도 문의하겠지만 가격은 그대로예요.",
           "감사합니다. 새 팀을 위해 20일까지 여섯 개가 모두 필요해요."
         ],
@@ -1535,7 +1535,7 @@
                 "매니저 승인이 필요하다."
               ]
             },
-            "explain": "여자는 “The price won’t change”(가격은 변하지 않는다)라고 재차 밝힌다. 따라서 (C)다. (A)처럼 할인하지 않고 (B)의 무료로 검토하는 물건은 책상이 아니라 조명등이다. (D)의 관리자 문의도 추가 혜택에 관한 것이다. best price는 제시할 수 있는 가장 좋은 가격이다."
+            "explain": "여자는 “The price won’t change”(가격은 변하지 않는다)라고 재차 밝힌다. 따라서 (C)다. (A)처럼 할인하지 않고 (B)의 무료로 검토하는 물건은 책상이 아니라 조명등이다. (D)의 관리자에게 확인하겠다는 말은 수량에 관한 후속 질문에 대한 답이고, 인용문은 현재 견적이 최저가라는 뜻이다. best price는 제시할 수 있는 가장 좋은 가격이다."
           }
         ]
       },
@@ -1883,7 +1883,7 @@
                 "주말 배송"
               ]
             },
-            "explain": "“I’ll file a claim with the carrier and request a replacement”(운송업체에 이의를 제기하고 대체품을 요청하겠다)라고 해 (A)다. (B)의 돈을 돌려받는 것보다 의자가 필요하고, (C)의 번호 발급은 요청하지 않는다. (D)는 주말이 아니라 월요일 신입에 맞춰 받고자 한다. file a claim은 이의나 보상 청구를 접수하다이다."
+            "explain": "“I’ll file a claim with the carrier and request a replacement”(운송업체에 이의를 제기하고 대체품을 요청하겠다)라고 해 (A)다. (B)의 돈을 돌려받는 것보다 의자가 필요하고, (C)의 번호 발급은 요청하지 않는다. (D) 의자는 월요일에 신입 직원이 쓸 예정이지만 주말 배송을 요청하지는 않는다. file a claim은 이의나 보상 청구를 접수하다이다."
           }
         ]
       },
@@ -2401,7 +2401,7 @@
                 "112달러"
               ]
             },
-            "explain": "“Six checks and two refills”(점검 6건과 충전 2건)이므로 12달러×6과 20달러×2를 합친 (D) 112달러다. (A)는 충전비를 빼고, (B)는 한 번만 넣었다. (C)는 60달러 최소액을 두 항목에 적용한 값으로, 최소액은 방문 전체 기준이다. refill은 소화제를 다시 채우다이다."
+            "explain": "“Six checks and two refills”(점검 6건과 충전 2건)이므로 12달러×6과 20달러×2를 합친 (D) 112달러다. (A)는 충전비를 빼고, (B)는 한 번만 넣었다. (C)는 최소액 60달러를 두 번 단순히 더한 값이다. 최소액은 방문 전체에 적용되며 실제 합계가 이미 60달러를 넘는다. refill은 ‘소화제를 다시 채우다’라는 뜻이다."
           },
           {
             "type": "next",
@@ -2624,7 +2624,7 @@
           },
           {
             "type": "next",
-            "q": "What do early buyers receive?",
+            "q": "What extra item is offered free to customers who order before the end of the month?",
             "choices": [
               "A free wall bracket",
               "A refill pack",
@@ -2633,7 +2633,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "일찍 주문한 사람은 무엇을 받는가?",
+              "q": "이달 말까지 주문하는 고객에게 무료로 추가 제공되는 품목은 무엇인가?",
               "choices": [
                 "무료 벽 브래킷",
                 "보충 팩",
@@ -2878,7 +2878,7 @@
           },
           {
             "s": "M",
-            "t": "Inside, the bricks stack in tunnels where hot air moves slowly from one end to the other."
+            "t": "Inside, the bricks are stacked in tunnels where hot air moves slowly from one end to the other."
           },
           {
             "s": "M",
@@ -2927,7 +2927,7 @@
                 "적재장 조명 방식"
               ]
             },
-            "explain": "“The bricks stack in tunnels where hot air moves slowly”(뜨거운 공기가 천천히 흐르는 터널에 벽돌을 쌓는다)처럼 제조 과정을 설명해 (A)다. (B)의 아파트는 납품 사례, (C)의 채굴장은 점토 공급처다. (D)의 야적장은 다음 방문 장소다. kiln은 벽돌을 굽는 가마다."
+            "explain": "“The bricks are stacked in tunnels where hot air moves slowly”(뜨거운 공기가 천천히 흐르는 터널에 벽돌을 쌓는다)처럼 제조 과정을 설명해 (A)다. (B)의 아파트는 납품 사례, (C)의 채굴장은 점토 공급처다. (D)의 야적장은 다음 방문 장소다. kiln은 벽돌을 굽는 가마다."
           },
           {
             "type": "detail",
@@ -2969,7 +2969,7 @@
                 "견본 벽돌을 가져간다."
               ]
             },
-            "explain": "“At the end, you can pick up a small brick from the sample table”(마지막에 견본대에서 작은 벽돌을 가져갈 수 있다)에서 (D)다. (A)의 팔레트는 아파트용 생산품이고, (B)의 가마 주변은 통로를 지켜야 한다. (C)의 점토 채굴장은 앞에서 설명했다. pick up은 들러서 물건을 가져가다이다."
+            "explain": "“At the end, you can pick up a small brick from the sample table”(마지막에 견본대에서 작은 벽돌을 가져갈 수 있다)에서 (D)다. (A)의 팔레트에 놓인 벽돌은 아파트 사업에 쓰이는 제품이고, (B)의 가마 주변은 통로를 지켜야 한다. (C)의 점토 채굴장은 앞에서 설명했다. pick up은 들러서 물건을 가져가다이다."
           }
         ]
       },
@@ -3148,7 +3148,7 @@
           },
           {
             "type": "detail",
-            "q": "Where can large items be wrapped today?",
+            "q": "Where can shoppers still get large items wrapped after six today?",
             "choices": [
               "At the service desk",
               "At the east entrance",
@@ -3157,7 +3157,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "오늘 큰 물건은 어디에서 포장할 수 있는가?",
+              "q": "오늘 6시 이후에도 큰 물건을 포장할 수 있는 곳은 어디인가?",
               "choices": [
                 "응대 데스크에서",
                 "동쪽 입구에서",
@@ -3621,7 +3621,7 @@
         ],
         "answer": 3,
         "ko": "새 근무시간 기록기의 위치는 조립장에 들어오는 작업자들에게 편리하다.",
-        "explain": "근로자가 시계를 찍기 편리한 위치라는 보어가 필요해 형용사 (D)다. (A)는 편의라는 명사, (B)는 편리하게라는 부사, (C)는 회의를 소집한다는 동사다. time clock은 출퇴근 시각을 기록하는 기기다."
+        "explain": "직원들이 출근 기록을 남기기에 편리한 위치라는 뜻이므로, is 뒤의 보어로 형용사 (D) convenient가 맞다. (A)는 편의라는 명사, (B)는 편리하게라는 부사, (C)는 회의를 소집한다는 동사다. time clock은 출퇴근 시각을 기록하는 기기다."
       },
       {
         "id": "m-p5-58-04",
@@ -4230,7 +4230,7 @@
                 "거치대는 이번 달 말에 철거된다."
               ]
             },
-            "explain": "로비의 자전거 거치대가 통로를 막고 입주자들은 9월 30일까지 자전거를 옮겨야 하므로 해당 거치대가 제거된다는 (D)다. (A)의 지하실 정원과 (B)의 로비 문에 새 자물쇠를 다는 일은 옮길 이유를 설명하지 않는다. (C)는 다른 통로까지 막게 된다. take out은 설치한 물건을 제거하다이다.",
+            "explain": "로비의 자전거 거치대가 통로를 막고 입주자들은 9월 30일 전에 자전거를 옮겨야 하므로 해당 거치대가 제거된다는 (D)다. (A)의 지하실 정원과 (B)의 로비 문에 새 자물쇠를 다는 일은 옮길 이유를 설명하지 않는다. (C)는 다른 통로까지 막게 된다. take out은 설치한 물건을 제거하다이다.",
             "answer": 3
           },
           {
@@ -4571,7 +4571,7 @@
                 "인쇄소의 주문 번호이다."
               ]
             },
-            "explain": "“Use the desk number from the seating plan”이라고 하므로 (B)다. (A)의 문에 붙은 번호는 쓰지 말고, (C)의 옛 책상 번호는 명단에서 바로잡을 부분이다. (D)의 인쇄소는 주문번호 대신 인쇄 시안을 보낸다. seating plan은 자리 배치도다."
+            "explain": "“Use the desk number from the seating plan”이라고 하므로 (B)다. (A)의 문에 붙은 번호는 쓰지 말고, (C)의 옛 책상 번호는 명단에서 바로잡을 부분이다. (D)의 인쇄소 주문번호를 쓰라는 내용은 없다. seating plan은 자리 배치도다."
           },
           {
             "type": "detail",
@@ -5150,7 +5150,7 @@
                 "보관실에 놓인다."
               ]
             },
-            "explain": "“I can put the unit behind the last row”의 위치가 (B)다. (A)의 앞방은 청소팀이 먼저 갈 곳이고, (C)의 탁자는 바람이 지나갈 방향이다. (D)의 창고는 기기를 꺼내 오는 곳이다. last row는 맨 뒤 줄이다."
+            "explain": "“I can put the unit behind the last row”의 위치가 (B)다. (A)의 앞문은 언급되지 않고, 청소팀이 먼저 갈 곳은 앞쪽 방이며, (C)의 탁자는 바람이 지나갈 방향이다. (D)의 창고는 기기를 꺼내 오는 곳이다. last row는 맨 뒤 줄이다."
           },
           {
             "type": "detail",
@@ -5866,7 +5866,7 @@
             "q": "What is the article mainly about?",
             "choices": [
               "A proposed relocation of a dispatch office",
-              "A producers' effort to create new vehicle markings",
+              "An effort by producers to create new vehicle markings",
               "The extension of an experiment in moving goods",
               "An accountant's report on a completed budget review"
             ],

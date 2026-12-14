@@ -1,4 +1,5 @@
 'use strict';
+const {auditedBaseline}=require('./toeic-audit-baseline.cjs');
 const {test}=require('node:test'),assert=require('node:assert/strict'),{createHash}=require('node:crypto');
 const counts=[432,1200,328,248,2016,272,420];
 const qcounts=[432,1200,984,744,2016,1088,1516];
@@ -15,11 +16,11 @@ const bank=p=>{const d=require(`../questions/toeic-part${p}.json`);return d.ques
 const slot=a=>a.reduce((n,q)=>n+(q.questions?.length??1),0);
 const sha=a=>createHash('sha256').update(JSON.stringify(a)).digest('hex');
 const norm=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-test('third expansion retains exact v65 objects and doubles each part',()=>{
+test('third expansion doubles each part and verifies the v65 snapshot apart from logged text repairs',()=>{
   let total=0;
   for(let p=1;p<=7;p++){
     const a=bank(p),n=counts[p-1];
-    assert.equal(sha(a.slice(0,n)),baseline[p-1],`Part ${p} v65 baseline`);
+    assert.equal(sha(auditedBaseline(a.slice(0,n),p)),baseline[p-1],`Part ${p} v65 baseline`);
     assert.equal(a.length,2*n);
     assert.equal(slot(a.slice(n)),qcounts[p-1]);
     total+=slot(a);

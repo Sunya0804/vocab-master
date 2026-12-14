@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 239,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -1884,7 +1884,7 @@
           },
           {
             "type": "inference",
-            "q": "Why cannot the oak be confirmed as the property's oldest tree?",
+            "q": "Why can’t the oak be confirmed as the oldest tree on the property?",
             "choices": [
               "The book doesn't cover all existing trees.",
               "The gardener disputed the book's start date.",
@@ -1941,7 +1941,7 @@
         "script": [
           {
             "s": "M",
-            "t": "The garden journal asks whether the oak by the gate is the oldest tree on the property. Our gardener says it's the oldest tree listed in our planting book. Can I just say oldest tree?"
+            "t": "The garden journal asks whether the oak by the gate is the oldest tree on the property. Our gardener says it has the earliest planting date in our records. Can I just say oldest tree?"
           },
           {
             "s": "W",
@@ -1961,7 +1961,7 @@
           }
         ],
         "scriptKo": [
-          "정원 잡지에서 대문 옆 참나무가 부지에서 가장 오래된 나무냐고 물어요. 정원사는 식재 장부에 기록된 것 중 가장 오래됐대요. 그냥 최고령 나무라고 해도 될까요?",
+          "정원 잡지에서 대문 옆 참나무가 부지에서 가장 오래된 나무냐고 물어요. 정원사 말로는 식재 장부에 이 나무를 심은 날짜가 가장 이르게 기록돼 있대요. 그냥 최고령 나무라고 해도 될까요?",
           "장부는 언제 시작됐나요? 기록을 시작하기 전부터 있던 나무도 있을 수 있죠.",
           "1948년에 시작했고 경계 쪽 나무 몇 그루는 부지 소유자가 바뀔 때 이미 자라 있어서 실려 있지 않아요.",
           "그럼 참나무를 그 장부에서 가장 이른 식재 기록이라고 표현해요. 현존 최고령이라고는 말하지 말고요. 근거 있는 사실만 전할 수 있어요.",
@@ -6388,7 +6388,7 @@
             "title": "첫 시계 판독 결과",
             "heading": [],
             "body": [
-              "오언, 오늘 아침 두 시계를 접수 창구 옆에 두고 같은 조명을 썼습니다. 장식판 기록은 정답 9, 오답 3, 줄표 2였고 단색판은 정답 11, 오답 2, 줄표 1이었습니다. 멀리서 볼 시계니 다가간 사람을 오답으로 세자는 의견도 있었지만 지침에 따라 줄표로 뒀습니다. 첫 묶음 결과만으로 주문하지 않고 나머지 참가자 기록 검토를 기다리겠습니다. 외관만으로 추천한 사람이 있었는데 시각 판독으로 넣지 않고 별도 메모했습니다. 비나"
+              "오언, 오늘 아침 두 시계를 접수 창구 옆에 두고 같은 조명을 썼습니다. 장식판 기록은 정답 9, 오답 3, 줄표 2였고 단색판은 정답 11, 오답 2, 줄표 1이었습니다. 멀리서 볼 시계니 다가간 사람을 오답으로 세자는 의견도 있었지만 지침에 따라 줄표로 뒀습니다. 첫 묶음 결과만으로 주문하지 않고 나머지 참가자 기록 검토를 기다리겠습니다. 한 분이 외관만 보고 디자인을 추천해도 되는지 물으셔서, 시각 판독 결과에 포함하지 않고 그 질문을 따로 기록했습니다. 비나"
             ]
           }
         ],
@@ -6476,7 +6476,7 @@
           },
           {
             "type": "detail",
-            "q": "How was a preference based only on appearance handled?",
+            "q": "How did Bina handle the question about choosing a clock based on appearance alone?",
             "choices": [
               "It was noted separately from the readings.",
               "It determined which clock to order.",
@@ -6485,7 +6485,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "외관만 고려한 선호 응답은 어떻게 처리됐는가?",
+              "q": "비나는 외관만 보고 시계를 골라도 되느냐는 질문을 어떻게 처리했는가?",
               "choices": [
                 "시각 판독과 따로 기록했다.",
                 "주문할 시계를 결정했다.",

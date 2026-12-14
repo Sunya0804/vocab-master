@@ -1198,7 +1198,7 @@
             "choices": [
               "Call the supplier",
               "Inform the line cooks",
-              "Pick the herb pots",
+              "Pick basil leaves from the pots",
               "Rewrite the menu"
             ],
             "answer": 1,
@@ -1207,7 +1207,7 @@
               "choices": [
                 "공급업체에 전화한다",
                 "라인 요리사들에게 알린다",
-                "허브 화분을 딴다",
+                "화분에서 바질 잎을 딴다",
                 "메뉴를 다시 쓴다"
               ]
             },
@@ -3558,7 +3558,7 @@
                 "3월 16일"
               ]
             },
-            "explain": "“nine new hires”이고 가까운 북쪽 회의실에서 12일 전 교육을 받아야 하므로 표의 12석 남은 3월 5일 (B)다. (A)는 버스로 가는 중앙 시설, (C)는 6석뿐, (D)는 근무 시작 뒤다. new hire는 새로 채용된 직원이다."
+            "explain": "“nine new hires”이고 12일 전에 수료증이 필요하고 9명 전원이 참가해야 한다. 가까운 장소를 선호하므로 북쪽 회의실에 12석이 남은 3월 5일 (B)가 가장 적합하다. (A)는 버스로 가는 중앙 시설, (C)는 6석뿐, (D)는 근무 시작 뒤다. new hire는 새로 채용된 직원이다."
           },
           {
             "type": "detail",
@@ -4393,7 +4393,7 @@
                 "손님은 주문할 때 알레르기를 문의해야 합니다."
               ]
             },
-            "explain": "보증금을 식후 돌려준다는 안내의 예외로 48시간 이내 취소 시 돌려주지 않는 (C)가 맞다. (A) 룸 수용 인원, (B) 계절 메뉴, (D) 주문할 때 알레르기 문의는 앞 문장의 반환 조건을 구체화하지 않는다. deposit은 여기서 예약 보증금이다.",
+            "explain": "보증금을 식후 돌려준다는 안내의 예외로 예약 시각까지 48시간 미만 남았을 때 취소하면 돌려주지 않는 (C)가 맞다. (A) 룸 수용 인원, (B) 계절 메뉴, (D) 주문할 때 알레르기 문의는 앞 문장의 반환 조건을 구체화하지 않는다. deposit은 여기서 예약 보증금이다.",
             "answer": 2
           },
           {
@@ -4585,13 +4585,13 @@
           "Thank you for choosing Ondrel Kitchen for your September 30 reception. The contract below covers 120 guests, a three-course dinner, and two servers per table. The room will be set by 5 P.M., and dinner will begin at 6:30.",
           "The {1} for the evening is $48 per guest, including table linens and glassware. A deposit of $1,000 is due by August 28 to {2} the date.",
           "Tastings are offered by appointment only, after payment clears. {3} the deposit has cleared, we will send you a link to select a tasting time.",
-          "The final guest count is due on September 20 so we can plan the table layout. {4} Any changes after that date may affect the invoice."
+          "The final guest count is due on September 20 so we can plan the table layout. {4} We need this information to plan meals for guests with food allergies."
         ],
         "paragraphsKo": [
           "9월 30일 리셉션 장소로 온드렐 키친을 선택해 주셔서 감사합니다. 아래 계약은 손님 120명, 코스 요리 세 가지, 테이블당 서버 두 명을 포함합니다. 행사장은 오후 5시까지 준비되고 저녁은 6시 30분에 시작됩니다.",
           "그날 저녁의 {1}은 1인당 48달러이며 테이블 린넨과 유리잔이 포함됩니다. 8월 28일까지 1,000달러의 보증금을 내고 날짜를 {2}.",
           "시식은 입금이 확인된 뒤 예약제로 진행합니다. 입금이 확인되는 {3} 시식 일정을 고를 수 있는 링크를 보내 드립니다.",
-          "최종 인원은 테이블 배치를 계획할 수 있도록 9월 20일까지 알려 주십시오. {4} 그날 이후의 변경은 청구서에 영향을 줄 수 있습니다."
+          "최종 인원은 테이블 배치를 계획할 수 있도록 9월 20일까지 알려 주십시오. {4} 음식 알레르기가 있는 손님들의 식사를 준비하려면 이 정보가 필요합니다."
         ],
         "questions": [
           {
@@ -4631,7 +4631,7 @@
                 "확정하다"
               ]
             },
-            "explain": "계약금을 마감까지 내고 날짜를 확보하는 것이므로 (D) secure다. (A) separate는 분리, (B) select는 날짜를 선택하는 일로 이미 9월 30일이 정해졌으며, (C) settle은 대금을 결제하거나 문제를 해결한다는 뜻이다. be due by는 ~까지 내야 한다는 뜻이다.",
+            "explain": "계약금을 마감까지 내고 날짜를 확보하는 것이므로 (D) secure다. (A) separate는 분리, (B) select는 날짜를 선택하는 일로 이미 9월 30일이 정해졌으며, (C) settle a date는 날짜를 합의한다는 뜻이다. 여기서는 이미 정한 날을 보증금으로 확보하므로 맞지 않는다. be due by는 ~까지 내야 한다는 뜻이다.",
             "answer": 3
           },
           {
@@ -4665,13 +4665,13 @@
             ],
             "ko": {
               "choices": [
-                "그 숫자와 함께 식이 요구 사항도 알려 주십시오.",
+                "최종 인원을 알려 주실 때 식사 제한 사항도 함께 적어 주십시오.",
                 "보증금은 9월 1일까지 환불됩니다.",
-                "저희 서버들은 검은 앞치마를 입습니다.",
+                "저희 서빙 직원들은 검은 앞치마를 입습니다.",
                 "행사장은 손님 150명을 수용할 수 있습니다."
               ]
             },
-            "explain": "9월 20일까지 보낼 최종 인원과 함께 식이 제한도 보내라는 (A)가 맞다. (B) 보증금 환불일, (C) 유니폼, (D) 홀 정원은 다음 문장의 “after that date”가 받는 최종 인원 마감에 덧붙일 정보가 아니다. dietary requirement는 식사 시 지켜야 할 제한 사항이다.",
+            "explain": "(A) 최종 인원을 알릴 때 식사 제한 사항도 함께 적어 달라는 요청이다. 뒤 문장의 this information은 음식 알레르기가 있는 손님을 위해 필요한 정보이므로 보증금 환불일, 유니폼, 행사장 정원은 맞지 않는다.",
             "answer": 0
           }
         ]
@@ -5315,7 +5315,7 @@
               "오후 6시 12분, 이보 페트라크: 개인실은 최대 12명까지 앉고, 소방 규정상 의자를 더 놓을 수 없습니다. 14명이라면 메인 홀에 자리를 마련하고 정원 옆 긴 테이블을 예약해 드리겠습니다.",
               "오후 6시 14분, 데니스 아체베: 정원 쪽이 앞쪽보다 조용해서 저희에게 맞습니다. 세트 메뉴를 꼭 주문해야 하나요?",
               "오후 6시 16분, 이보 페트라크: 10명을 넘으면 그렇습니다. 생선, 고기, 채식 세 가지 버전을 보내 드릴 수 있습니다. 채식 메뉴는 시장 상황에 따라 바뀌므로 월요일에 확인해 드리겠습니다.",
-              "오후 6시 18분, 마라 보스: 한 분이 조개류를 드시지 못합니다. 생선 메뉴에 조개류가 들어가나요?",
+              "오후 6시 18분, 마라 보스: 한 분이 갑각류나 조개류를 드시지 못합니다. 생선 메뉴에 그런 재료가 들어가나요?",
               "오후 6시 20분, 이보 페트라크: 전채에 새우가 들어가지만 주방에서 같은 가격으로 버섯 타르트로 바꿔 드릴 수 있습니다.",
               "오후 6시 22분, 데니스 아체베: 좋습니다. 보증금은 얼마인가요?",
               "오후 6시 24분, 이보 페트라크: 1인당 20달러입니다. 5일 전까지 취소하면 돌려드리고, 만찬이 예정대로 열리면 최종 청구서에서 차감합니다.",
@@ -5371,16 +5371,16 @@
           },
           {
             "type": "detail",
-            "q": "What will be done about the shellfish allergy?",
+            "q": "What alternative does Mr. Petrak offer the guest who cannot eat shellfish?",
             "choices": [
               "The guest will order from the vegetable menu.",
               "The prawns will be served on a separate plate.",
-              "A different starter will be served at the same price.",
+              "The kitchen can serve a different starter at the same price.",
               "The group will pay a substitution fee."
             ],
             "answer": 2,
             "ko": {
-              "q": "조개류 알레르기에 대해 어떻게 하기로 하는가?",
+              "q": "갑각류나 조개류를 먹을 수 없는 손님에게 페트락 씨가 제안하는 대안은 무엇인가?",
               "choices": [
                 "그 손님이 채식 메뉴에서 주문한다.",
                 "새우를 따로 접시에 담아 낸다.",
@@ -6414,7 +6414,7 @@
               ],
               [
                 "Included",
-                "Round tables, chairs, and linens for 80; cake cutting and plating"
+                "Round tables and chairs; cake cutting and plating. Linens for 80 are billed separately."
               ],
               [
                 "Extras",
@@ -6422,7 +6422,7 @@
               ]
             ],
             "body": [
-              "The client will supply the cake, and the hall will cut and plate it without charge. Staff will set the room from 3 P.M.; the client may bring decorations from 2 P.M. and will have until 4:30 P.M. to finish. The guaranteed number may be raised until 72 hours before the event, and the final number is the number billed. Any cancellation after November 1 would keep the deposit. The hall provides coat rails, a gift table, and a lectern at no extra cost. The Cedar Room has its own entrance from the courtyard, and guests will not pass through the main restaurant. Music must finish by 10:15 P.M. because of the hall's licence, and the bar closes at 10:30 P.M."
+              "The client will supply the cake, and the hall will cut and plate it without charge. Staff will set the room from 3 P.M.; the client may bring decorations from 2 P.M. and will have until 4:30 P.M. to finish. The guaranteed number may be raised until 72 hours before the event, and the final number is the number billed. The hall will retain the deposit for any cancellation after November 1. The hall provides coat rails, a gift table, and a lectern at no extra cost. The Cedar Room has its own entrance from the courtyard, and guests will not pass through the main restaurant. Music must finish by 10:15 P.M. because of the hall's licence, and the bar closes at 10:30 P.M."
             ]
           },
           {
@@ -6525,7 +6525,7 @@
               ],
               [
                 "포함",
-                "80명용 둥근 테이블·의자·린넨, 케이크 자르기와 접시 담기"
+                "둥근 테이블·의자, 케이크 자르기와 접시에 담기. 80명분 린넨은 별도 청구합니다."
               ],
               [
                 "추가",
@@ -6636,7 +6636,7 @@
                 "바 서비스"
               ]
             },
-            "explain": "“the hall will cut and plate it without charge”(회관에서 케이크를 무료로 잘라 접시에 담는다)라 (C)다. (A) 추가 식사는 46달러, (B) 특별 식단은 9달러 추가, (D) 바 요금은 행사 뒤 별도 청구한다. plate는 요리를 접시에 담다라는 동사다."
+            "explain": "“the hall will cut and plate it without charge”(회관에서 케이크를 무료로 잘라 접시에 담는다)라 (C)다. (A) 추가 식사는 46달러, (B) 특별 식단은 9달러 추가, (D) 바 요금은 행사 뒤 별도 청구한다. plate는 ‘요리를 접시에 담다’라는 동사다."
           },
           {
             "type": "inference",
@@ -7342,5 +7342,6 @@
         ]
       }
     ]
-  }
+  },
+  "revision": 1
 }

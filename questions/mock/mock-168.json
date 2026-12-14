@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 168,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -751,14 +751,14 @@
       },
       {
         "type": "request",
-        "q": "Could you attach the unsigned version as well, so the supplier can fill it in?",
+        "q": "Could you attach a blank form as well, so the supplier can fill it in?",
         "choices": [
           "I'll check which orders we filled last week.",
           "Shall I ask which pen color they use?",
           "I'll include the blank copy too."
         ],
         "ko": {
-          "q": "공급업체가 기입할 수 있게 서명하지 않은 판본도 첨부해 주시겠어요?",
+          "q": "공급업체가 작성할 수 있도록 빈 양식도 첨부해 주시겠어요?",
           "choices": [
             "지난주에 처리한 주문을 확인할게요.",
             "어떤 색 펜을 쓰는지 물어볼까요?",
@@ -1031,7 +1031,7 @@
           },
           {
             "type": "detail",
-            "q": "What did the woman do when the driver left the box?",
+            "q": "What was the woman doing when the driver left the box?",
             "choices": [
               "Signing the delivery note",
               "Serving a customer",
@@ -3173,7 +3173,7 @@
             "q": "What is wrong with the temporary clock?",
             "choices": [
               "It is installed near the wrong room.",
-              "It displays a time that is too early.",
+              "It is about ten minutes fast.",
               "It stops every hour.",
               "Its hands cannot be seen from the desks."
             ],
@@ -3181,7 +3181,7 @@
               "q": "임시 시계에는 어떤 문제가 있는가?",
               "choices": [
                 "다른 방 근처에 달렸다.",
-                "실제보다 앞선 시각을 표시한다.",
+                "실제 시각보다 약 10분 빠르다.",
                 "매시간 멈춘다.",
                 "책상에서 바늘을 볼 수 없다."
               ]
@@ -4646,12 +4646,12 @@
           "비가 와도 쓸모 있는 포스터"
         ],
         "paragraphs": [
-          "The summer dance series in Little Yard has two possible venues: the courtyard on dry evenings and the old reading hall on wet ones. Last year printed posters gave only the courtyard address. {1} Some visitors stood outside the locked courtyard while the show had already begun indoors. The organizers cannot print a new poster for every change in weather.",
-          "Instead, this year's poster shows both addresses and a short telephone number. Callers will hear a message {2} that evening's location. The message is replaced at four each afternoon, so calling the day {3} will not give the right answer. The change has made the printed poster useful {4} the forecast."
+          "The summer dance series in Little Yard has two possible venues: the courtyard on dry evenings and the old reading hall on wet ones. Last year printed posters gave only the courtyard address. {1} Some visitors were still waiting outside the locked courtyard after the show had started indoors. The organizers cannot print a new poster for every change in weather.",
+          "Instead, this year's poster shows both addresses and a short telephone number. Callers will hear a message {2} that evening's location. The message is updated at four each afternoon. To avoid getting outdated information, wait until then rather than calling the day {3} the performance. The change has made the printed poster useful {4} the forecast."
         ],
         "paragraphsKo": [
-          "리틀 야드 여름 무용 공연은 맑으면 안뜰, 비 오면 옛 열람실에서 열립니다. 지난해 포스터에는 안뜰 주소만 실렸습니다. {1}비 오는 날에는 유일하게 적힌 그 주소가 사람들을 엉뚱한 입구로 이끌었습니다. 공연이 이미 실내에서 시작됐는데도 몇 사람은 잠긴 안뜰 앞에 서 있었습니다. 날씨가 바뀔 때마다 포스터를 새로 인쇄할 수는 없습니다.",
-          "올해 포스터에는 두 주소와 짧은 전화번호가 나옵니다. 전화하면 당일 저녁 장소를 {2}확인해 주는 안내가 나옵니다. 매일 오후 네 시에 메시지를 교체하므로 {3}전날 전화해서는 알맞은 답을 들을 수 없습니다. 이제 예보{4}와 관계없이 포스터를 쓸 수 있습니다."
+          "리틀 야드 여름 무용 공연은 맑으면 안뜰, 비 오면 옛 열람실에서 열립니다. 지난해 포스터에는 안뜰 주소만 실렸습니다. {1}비 오는 날에는 유일하게 적힌 그 주소가 사람들을 엉뚱한 입구로 이끌었습니다. 공연이 이미 실내에서 시작됐는데도 몇 사람은 잠긴 안뜰 앞에서 계속 기다리고 있었습니다. 날씨가 바뀔 때마다 포스터를 새로 인쇄할 수는 없습니다.",
+          "올해 포스터에는 두 주소와 짧은 전화번호가 나옵니다. 전화하면 당일 저녁 장소를 {2}확인해 주는 안내가 나옵니다. 안내 메시지는 매일 오후 4시에 갱신됩니다. 지난 안내를 듣지 않으려면 공연 {3}전날에 전화하지 말고 당일 오후 4시까지 기다리세요. 이제 예보{4}와 관계없이 포스터를 쓸 수 있습니다."
         ],
         "questions": [
           {
@@ -4712,18 +4712,18 @@
               "before",
               "ahead",
               "later",
-              "after"
+              "since"
             ],
             "ko": {
               "choices": [
                 "전날",
                 "앞으로",
                 "나중에",
-                "다음 날"
+                "~이후로"
               ]
             },
             "answer": 0,
-            "explain": "당일 오후에 바뀌므로 전날 미리 걸면 최신 정보가 없다. the day before는 전날이다.",
+            "explain": "지난 안내가 나오지 않도록 당일 오후 4시까지 기다리라는 말이다. the day before the performance는 공연 전날이다.",
             "blank": 3,
             "choiceOrder": [
               0,
@@ -6025,7 +6025,7 @@
             "title": "두 방은 다른 건물에 있습니다",
             "heading": [],
             "body": [
-              "두 공사 모두 고사리색 무지 타일을 골랐습니다. 애시 로 14번지 주방에 여덟 상자, 뱅크 레인 6번지 세면실에 네 상자가 필요합니다. 최초 요청에는 두 주소 없이 ‘열두 상자’라고만 적었습니다. 마지막 네 상자도 주방에 내려 시공업체가 시내 반대편까지 나르도록 할 수는 없습니다. 여기 설명된 대로 배송료를 내 주세요. 두 곳 다 지역 배송 구역입니다.",
+              "두 공사 모두 고사리색 무지 타일을 골랐습니다. 애시 로 14번지 주방에 여덟 상자, 뱅크 레인 6번지 세면실에 네 상자가 필요합니다. 최초 요청에는 두 주소 없이 ‘열두 상자’라고만 적었습니다. 마지막 네 상자도 주방에 내려 시공업체가 시내 반대편까지 나르도록 할 수는 없습니다. 위에 설명한 두 배송 건의 견적을 내 주세요. 두 곳 다 지역 배송 구역입니다.",
               "두 방의 주인은 견본 색에 만족해 두 번째 카드가 필요 없습니다. 열두 상자인데도 배송료가 나올 수 있는 이유를 설명하도록 타일과 운송을 구분해 적어 주세요. 작은 방에 쓰는 상자에 별도 할인을 요구하는 것은 아닙니다.",
               "각 건물에 수령인이 있으므로 한 주인이 건물 사이를 이동할 때까지 기사가 기다릴 필요는 없습니다."
             ]
@@ -6871,7 +6871,7 @@
             "title": "Selecting a runner for the club relay",
             "heading": [],
             "body": [
-              "Four club runners have entered for the last place on the mixed relay team. Each has been offered two timed runs over the same marked course. The selection score is the faster valid run, not the sum or the average of the two. A lower time is better. To be valid, a runner must start from the marked line after the signal and complete the entire course. A starter who clearly leaves before the signal is given is recorded as an early start, and that run is not used for selection.",
+              "Four club runners have entered for the last place on the mixed relay team. Each has been offered two timed runs over the same marked course. The selection score is the faster valid run, not the sum or the average of the two. A lower time is better. To be valid, a runner must start from the marked line after the signal and complete the entire course. A runner who leaves before the signal is charged with a false start, and that run is not used for selection.",
               "A runner with one invalid attempt can still be selected on the strength of the other attempt. When two runners have the same best valid time, compare their second valid times. Someone with no second valid time loses that tie against someone with two valid attempts. If scores remain equal after that, a further trial will be held. Do not announce a winner while an official's signed correction to the trial sheet is waiting to be entered."
             ]
           },
@@ -6925,7 +6925,7 @@
             "title": "클럽 계주 주자 선발",
             "heading": [],
             "body": [
-              "클럽 선수 네 명이 혼성 계주팀의 마지막 자리에 지원했습니다. 각자 같은 표시 코스에서 기록 주행을 두 번 할 수 있습니다. 선발 기준은 두 차례의 합계나 평균이 아니라 유효한 기록 중 더 빠른 하나입니다. 시간이 짧을수록 좋습니다. 유효하려면 표시된 선에서 신호 후 출발해 전 코스를 마쳐야 합니다. 명백히 신호 전에 출발하면 조기 출발로 기록하고 그 주행은 선발에서 제외합니다.",
+              "클럽 선수 네 명이 혼성 계주팀의 마지막 자리에 지원했습니다. 각자 같은 표시 코스에서 기록 주행을 두 번 할 수 있습니다. 선발 기준은 두 차례의 합계나 평균이 아니라 유효한 기록 중 더 빠른 하나입니다. 시간이 짧을수록 좋습니다. 유효하려면 표시된 선에서 신호 후 출발해 전 코스를 마쳐야 합니다. 신호 전에 출발하면 부정 출발로 기록하고 그 주행은 선발에서 제외합니다.",
               "한 번이 무효라도 다른 시도가 유효하면 선발될 수 있습니다. 유효 최고 기록이 같으면 유효한 두 번째 기록을 비교하며, 유효 기록이 하나뿐인 사람은 유효 기록 두 개를 가진 사람과의 동률에서 밀립니다. 그래도 같으면 추가 선발전을 엽니다. 심판이 서명한 정정이 반영되기 전에는 우승자를 발표하지 마세요."
             ]
           },

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 191,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -351,19 +351,19 @@
         "q": "Could you ask the conference hotel not to combine the two room bills?",
         "choices": [
           "I'll check whether the guests combined their slides.",
-          "I'll request a separate invoice for each guest.",
+          "I’ll ask them to bill each room separately.",
           "Shall I reserve conference rooms with a view?"
         ],
         "ko": {
           "q": "회의 호텔에 객실 청구서 두 건을 합치지 말라고 해 주시겠어요?",
           "choices": [
             "두 손님이 슬라이드를 합쳤는지 확인할게요.",
-            "투숙객별로 청구서를 요청할게요.",
+            "객실별로 따로 청구해 달라고 할게요.",
             "전망 좋은 회의실을 예약할까요?"
           ]
         },
         "answer": 1,
-        "explain": "(B)가 정답이다. 각 사람 앞으로 따로 발행해 달라고 전달한다.",
+        "explain": "(B) 두 객실 요금을 합치지 말아 달라는 부탁에 객실별로 나누어 청구를 요청하겠다고 답한다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -1755,7 +1755,7 @@
               ]
             },
             "answer": 2,
-            "explain": "(C)가 맞다. 방 위치에 붙인 별은 오후에도 생방식 시연을 한다는 인상을 준다.",
+            "explain": "(C)가 맞다. 방 위치에 붙인 별은 오후에도 현장 시연을 한다는 인상을 준다.",
             "choiceOrder": [
               0,
               2,
@@ -1822,7 +1822,7 @@
         "script": [
           {
             "s": "W",
-            "t": "The map for our campus open day uses a star for rooms offering a live demonstration. One department has a star beside its morning session, but this afternoon it only shows a recorded demonstration. Should the star stay?"
+            "t": "The map for our campus open day uses a star for rooms offering a live demonstration. One room is marked with a star, but the demonstration there is live only in the morning. In the afternoon, visitors see a recording. Should the star stay?"
           },
           {
             "s": "M",
@@ -1846,7 +1846,7 @@
           }
         ],
         "scriptKo": [
-          "캠퍼스 공개 행사 지도에는 현장 시연이 있는 교실에 별표가 있어요. 한 학과는 오전에 별표를 달았는데 오후에는 녹화 영상만 틀어요. 그대로 둘까요?",
+          "캠퍼스 공개 행사 지도에는 현장 시연이 있는 교실에 별표가 있어요. 별표가 붙은 교실 한 곳은 오전에만 현장 시연을 하고 오후에는 녹화 영상만 틀어요. 그대로 둘까요?",
           "별표 위치에 따라요. 방 이름 옆이면 언제 가든 그 방에서 현장 시연한다는 인상을 줄 수 있어요.",
           "지금 일정표가 아니라 공간 지도에 있어요.",
           "그럼 일정표의 특정 오전 회차에 옮기세요. 지도에는 방 이름과 필요하면 회차 상세 링크를 남기고요.",
@@ -3821,7 +3821,7 @@
         ],
         "ko": "모든 지점이 같은 가격을 안내하도록 서기가 합의된 요율표를 지점 담당자들에게 회람할 예정이다.",
         "answer": 3,
-        "explain": "(D) circulate. 자료를 여러 수신자에게 돌려보내는 동사는 circulate다.",
+        "explain": "(D) circulate. 자료를 여러 수신자에게 회람하는 동사는 circulate다.",
         "difficulty": 2,
         "id": "m-p5-191-02",
         "test": 191,
@@ -4164,16 +4164,16 @@
       },
       {
         "type": "vocab",
-        "q": "The insurer will temporarily ------- cover on the stored motorcycles while the owner changes the registered site.",
+        "q": "The insurer will temporarily ------- cover on the stored motorcycles while the owner changes the registered site. No claims will be covered during that period.",
         "choices": [
           "increase",
           "suspend",
           "enter",
           "repay"
         ],
-        "ko": "소유자가 등록 보관 장소를 변경하는 동안 보험사는 보관 오토바이의 보장을 일시 중지한다.",
+        "ko": "소유자가 등록 보관 장소를 변경하는 동안 보험사는 보관 오토바이의 보장을 일시 중지한다. 그 기간에는 어떤 보험금 청구도 보장되지 않는다.",
         "answer": 1,
-        "explain": "(B) suspend. 담보를 없애지 않고 일시 정지하는 것은 suspend cover다.",
+        "explain": "(B) 그 기간 동안 보장을 받을 수 없으므로 보장을 일시 중단한다는 suspend가 맞다. increase는 보장을 확대한다는 뜻이어서 뒤 문장과 맞지 않는다.",
         "difficulty": 2,
         "id": "m-p5-191-18",
         "test": 191,
@@ -5422,7 +5422,7 @@
         "questions": [
           {
             "type": "insertion",
-            "q": "Where should “In an unresolved case, there may be nothing to put under the decision heading.” be inserted?",
+            "q": "Where should “Record that person’s name under ‘Follow-up,’ even if ‘Agreed’ remains blank.” be inserted?",
             "choices": [
               "[3]",
               "[1]",
@@ -5431,7 +5431,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "‘미결 사안이라면 결정란에 넣을 사항이 전혀 없을 수도 있다.’의 위치는?",
+              "q": "‘합의란이 비어 있더라도 그 사람의 이름을 후속 조치란에 기록하세요.’를 어디에 넣어야 하는가?",
               "choices": [
                 "[3]",
                 "[1]",
@@ -5439,7 +5439,7 @@
                 "[2]"
               ]
             },
-            "explain": "(A) 결정하지 못했을 때의 처리법 바로 뒤, 서기가 대신 정하면 안 된다는 설명 전에 맞는다.",
+            "explain": "(A) that person은 추가 정보를 가져올 사람을 가리킨다. 그 사람이 처음 언급되는 문장 바로 뒤인 [3]이 적절하다.",
             "choiceOrder": [
               3,
               2,

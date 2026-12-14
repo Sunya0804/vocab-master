@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 141,
   "parts": {
@@ -191,19 +191,19 @@
         "q": "Why was the curtain lowered before the demonstration ended?",
         "choices": [
           "The demonstration took twenty minutes.",
-          "The UV lamp needed warming up.",
+          "To shield the audience from the UV light.",
           "The curtains were replaced last month."
         ],
         "ko": {
           "choices": [
             "시연은 20분 걸렸어요.",
-            "자외선 램프를 예열해야 했어요.",
+            "관객을 자외선으로부터 보호하려고요.",
             "커튼은 지난달에 교체했어요."
           ],
           "q": "시연이 끝나기 전에 왜 커튼을 내렸나요?"
         },
         "answer": 1,
-        "explain": "(B)는 램프를 예열하려고 커튼을 내렸다는 이유다. (A)는 시연 시간, (C)는 커튼 교체 시점을 말한다.",
+        "explain": "(B)는 관객을 자외선으로부터 보호하기 위해 커튼을 내렸다고 설명한다. (A)는 시연 시간, (C)는 커튼 교체 시점이다.",
         "difficulty": 3,
         "trap": [
           "similar-sound",
@@ -3839,7 +3839,7 @@
         ],
         "ko": "반납 양식을 승인하면 빌린 장비의 청구서를 이메일 주소로 발송할 예정이다.",
         "answer": 1,
-        "explain": "청구서는 보내는 주체가 아니라 받는 대상이고 승인은 이후 일이므로 미래 수동태 (B)가 맞다. (A)는 현재완료 능동, (D)는 현재진행 능동, (C)는 미래 능동이다. approve는 승인하다이다.",
+        "explain": "청구서는 발송되는 물건이고, 승인 뒤에 발송할 예정이므로 미래 수동태 (B)가 맞다. (A)는 현재완료 능동, (D)는 현재진행 능동, (C)는 미래 능동이다. approve는 승인하다이다.",
         "difficulty": 3,
         "id": "m-p5-141-29",
         "test": 141
@@ -4327,7 +4327,7 @@
               "q": "빌린 소책자는 어디에 두어야 하는가?"
             },
             "answer": 0,
-            "explain": "(A)가 맞다. “return borrowed copies to the table at the stage door”가 반납 장소다. (D)는 대여를 돕는 사람, (B)는 연필을 두고 갈 방, (C)는 관객 매표 창구라는 별개 기능이다. borrowed copy는 빌린 사본이다."
+            "explain": "(A)가 맞다. “return borrowed copies to the table at the stage door”가 반납 장소다. (D)의 직원은 대여를 돕지만 책상 서랍은 반납 장소가 아니고, (B)는 연필을 두고 갈 방, (C)는 관객 매표 창구라는 별개 기능이다. borrowed copy는 빌린 사본이다."
           }
         ],
         "setType": "single",
@@ -4676,7 +4676,7 @@
               "q": "다음 학기에 무엇을 추가할 예정인가?"
             },
             "answer": 3,
-            "explain": "(D)가 맞다. “add two routes near the sports building”이 다음 학기 계획이다. (B)는 녹음 과제의 유형, (A)는 소음 예시, (C)는 이미 대여할 수 있는 헤드폰과 다르다. route는 경로다."
+            "explain": "(D)가 맞다. “add two routes near the sports building”이 다음 학기 계획이다. (B) 영상 인터뷰를 추가한다는 말은 없고, (A)는 소음 예시, (C)는 이미 대여할 수 있는 헤드폰과 다르다. route는 경로다."
           }
         ],
         "setType": "single",
@@ -5221,7 +5221,7 @@
               "q": "제이디는 무엇을 가져올 계획인가?"
             },
             "answer": 2,
-            "explain": "(C)가 맞다. “bring the bubble level”로 설치 전에 문틀을 확인한다. (D)는 번 책상에 있는 물품, (B)는 문틀 번호를 확인하는 자료, (A)는 좁은 문을 먼저 시험한다는 계획과 다르다. bubble level은 기포 수평계다."
+            "explain": "(C)가 맞다. “bring the bubble level”로 설치 전에 문틀을 확인한다. (D)는 번의 책상에 있는 경첩이지만 배송 기사가 줬다는 말은 없다, (B)는 문틀 번호를 확인하는 자료, (A)는 좁은 문을 먼저 시험한다는 계획과 다르다. bubble level은 기포 수평계다."
           }
         ],
         "setType": "single",
@@ -5626,7 +5626,7 @@
               "To Zeke Varden, From Yvette Wynell"
             ],
             "body": [
-              "The long envelope in the practice window held the only large sample that makes a tree on the other side appear as several separate stripes. I found a crack through the middle and took the envelope out of the window. A visiting class will be here next Tuesday, so could you bring one replacement with the same effect? It must be wide enough for an entire row of students to see at once.",
+              "The frame in the practice window held the only large sample that makes a tree on the other side appear as several separate stripes. I found a crack through the middle and removed the sample from the frame. A visiting class will be here next Tuesday, so could you bring one replacement with the same effect? It must be wide enough for an entire row of students to see at once.",
               "I also found several usable pieces in the crate marked for table practice. The assistant has smoothed all the edges, but the envelopes were used up in the morning. I can collect more empty envelopes from the print room. Please leave the pieces in the crate until I return. The ones we don't use next week can go into the lower drawer."
             ]
           }
@@ -5646,7 +5646,7 @@
               "수신 지크 바든, 발신 이베트 와이넬"
             ],
             "body": [
-              "실습 창의 긴 봉투에는 맞은편 나무를 서로 분리된 여러 줄처럼 보이게 하는 큰 견본이 하나뿐이었습니다. 가운데를 가로지르는 금을 발견해 봉투를 창에서 뺐습니다. 다음 화요일에 방문 수업이 있으니 같은 효과를 내는 교체품 한 개를 가져오시겠어요? 수강생 한 줄 전체가 한꺼번에 볼 수 있을 만큼 넓어야 합니다.",
+              "실습 창틀에는 맞은편 나무를 서로 분리된 여러 줄처럼 보이게 하는 큰 견본이 하나뿐이었습니다. 가운데를 가로지르는 금을 발견해 견본을 창틀에서 뺐습니다. 다음 화요일에 방문 수업이 있으니 같은 효과를 내는 교체품 한 개를 가져오시겠어요? 수강생 한 줄 전체가 한꺼번에 볼 수 있을 만큼 넓어야 합니다.",
               "탁자 실습용이라고 표시된 상자에서도 쓸 만한 조각을 여러 개 찾았습니다. 보조 직원이 가장자리를 모두 매끄럽게 했지만 오전에 봉투를 다 썼습니다. 인쇄실에서 빈 봉투를 더 가져올 수 있습니다. 돌아올 때까지 조각을 상자에 두십시오. 다음 주에 쓰지 않을 조각은 아래 서랍에 넣으면 됩니다."
             ]
           }
@@ -6113,14 +6113,14 @@
             "type": "purpose",
             "q": "What does the article mainly describe?",
             "choices": [
-              "Why contributors now send views at two distances",
+              "Why contributors now submit both an overview photo and a close-up",
               "When the collection buys equipment for workshops",
               "Where classroom instructors display finished models",
               "How apprentices learn to polish new worktops"
             ],
             "ko": {
               "choices": [
-                "기고자가 이제 두 거리에서 찍은 사진을 보내는 이유",
+                "이제 기고자가 전체 사진과 근접 사진을 함께 제출하는 이유",
                 "자료관이 작업실 장비를 구매하는 시기",
                 "교실 강사가 완성 모형을 전시하는 장소",
                 "견습생이 새 조리대를 연마하는 방법"

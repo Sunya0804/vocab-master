@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 188,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -720,14 +720,14 @@
       },
       {
         "type": "statement",
-        "q": "The sample board is heavier than the stand we brought for it.",
+        "q": "The sample board exceeds the weight limit on our stand.",
         "choices": [
           "Should we count the samples on the board?",
           "Let's borrow a sturdier stand from the gallery.",
           "Let's visit the gallery's new sample room."
         ],
         "ko": {
-          "q": "견본판이 우리가 가져온 받침대보다 무거워요.",
+          "q": "견본판 무게가 우리가 가져온 받침대의 허용 하중을 넘어요.",
           "choices": [
             "판에 있는 견본 수를 셀까요?",
             "갤러리에서 더 튼튼한 받침을 빌리죠.",
@@ -813,14 +813,14 @@
       },
       {
         "type": "wh",
-        "q": "Why does the interview sheet have two spaces for the same date?",
+        "q": "Why are there two date fields on the interview form?",
         "choices": [
           "Two applicants requested an earlier date.",
           "In a shared office for the interview.",
           "One records when the applicant was notified."
         ],
         "ko": {
-          "q": "면접 기록지에 같은 날짜를 쓰는 칸이 왜 두 개인가요?",
+          "q": "면접 양식에 날짜를 쓰는 칸이 왜 두 개 있나요?",
           "choices": [
             "지원자 두 명이 더 빠른 날짜를 원했어요.",
             "면접은 공동 사무실에서요.",
@@ -1956,7 +1956,7 @@
         "script": [
           {
             "s": "M",
-            "t": "The sports center installed a new speed display above the indoor running track. The sign says personal best, but when I ran another lap slowly the number stayed high."
+            "t": "The sports center installed a new speed display above the indoor running track. The sign says personal best, but it shows a speed higher than I’ve ever reached."
           },
           {
             "s": "W",
@@ -1980,7 +1980,7 @@
           }
         ],
         "scriptKo": [
-          "체육관이 실내 육상 트랙 위에 새 속도 표시를 달았어요. 개인 최고라고 쓰였는데 한 바퀴 더 천천히 돌아도 숫자가 높게 남았어요.",
+          "체육관이 실내 육상 트랙 위에 새 속도 표시를 달았어요. 개인 최고라고 쓰였는데 제가 지금까지 달린 최고 속도보다 높은 숫자가 떠요.",
           "마지막 초기화 뒤 누구든 낸 가장 빠른 랩을 보여 줘요. 어떤 주자가 당신인지 장치가 알 방법이 없어요.",
           "그럼 개인 최고는 안 맞네요. 이번 회차 최고 랩으로 붙이면 어때요?",
           "회차를 정하고 시작할 때 실제로 초기화한다면 돼요. 아침에도 코치가 지우기 전까지 어제 값이 남았어요.",
@@ -2484,7 +2484,7 @@
           },
           {
             "s": "W",
-            "t": "They can, but they'll pay any time beyond the two hours themselves. Make sure the handout says two hours included rather than parking free for the day."
+            "t": "They can, but they’ll have to pay for any time beyond the first two hours. Make sure the handout says two hours included rather than parking free for the day."
           },
           {
             "s": "M",
@@ -2903,12 +2903,12 @@
           },
           {
             "s": "W",
-            "t": "The supply shown here was checked at noon. It can change quickly, so tap the bike-share map once more before setting out. If the first station has emptied, a museum volunteer may have two rental helmets ready for people who arrive with bikes from another location."
+            "t": "The supply shown here was checked at noon. It can change quickly, so tap the bike-share map once more before setting out. If the first station has emptied, a museum volunteer can point you to another station with bikes available."
           }
         ],
         "scriptKo": [
           "오늘 자전거 안내 투어에 참여하는 분들을 위한 소식입니다. 박물관 출발 시간이 12시 30분에서 1시로 바뀌었고, 안내자는 중앙 마당이 아니라 골목 입구 옆에 있습니다. 긴 오르막에서 전기 자전거 배터리가 부족해질 수 있어 안내자는 일반 자전거를 권합니다. 두 대를 빌려야 한다면 한 거치소에서 일반 자전거 두 대 이상을 확보하세요.",
-          "여기 표시한 수량은 정오에 확인했습니다. 빨리 바뀔 수 있으니 출발 전에 공유 자전거 지도를 한 번 더 눌러 확인하세요. 처음 본 거치소에 자전거가 없다면, 다른 곳에서 자전거를 가져오는 분들을 위해 박물관 자원봉사자가 대여 헬멧 두 개를 준비해 둘 수도 있습니다."
+          "여기 표시한 수량은 정오에 확인했습니다. 빨리 바뀔 수 있으니 출발 전에 공유 자전거 지도를 한 번 더 눌러 확인하세요. 처음 본 거치소에 자전거가 없다면, 박물관 자원봉사자가 자전거를 빌릴 수 있는 다른 거치소를 알려 줄 수 있습니다."
         ],
         "questions": [
           {
@@ -6793,7 +6793,7 @@
             "choices": [
               "Go to the reading room tomorrow afternoon without confirming.",
               "Wait for the buyer to pay before requesting the rug.",
-              "Arrange the seller's driver to collect from the linen office tomorrow morning.",
+              "Arrange for the seller's driver to collect the rug from the linen office tomorrow morning.",
               "Ask Nel to post the rug back to the address on the wrap."
             ],
             "answer": 2,
@@ -6802,7 +6802,7 @@
               "choices": [
                 "확인 없이 내일 오후 독서실로 간다.",
                 "구매자가 결제할 때까지 회수 요청을 미룬다.",
-                "판매자 기사가 내일 아침 린넨 사무실에서 회수하도록 정한다.",
+                "판매자 쪽 기사가 내일 아침 린넨 사무실에서 깔개를 회수하도록 일정을 잡는다.",
                 "넬에게 포장 주소로 러그를 우송해 달라고 한다."
               ]
             },

@@ -204,7 +204,7 @@
           "q": "이달 급여 명세서에 업무 통화 수당이 없어요."
         },
         "answer": 0,
-        "explain": "(A)는 ‘submit your phone bill before the deadline’으로 수당을 처리할 서류가 제때 제출됐는지 확인한다. (B)는 방문 인원 제한이고 (C)는 급여팀이 지점에 전화하는 요일이라 누락을 설명하지 않는다. pay statement는 ‘급여 명세서’다.",
+        "explain": "(A)는 ‘submit your phone bill before the deadline’으로 수당을 처리할 서류가 제때 제출됐는지 확인한다. (B)는 방문 인원 제한이고 (C)는 급여팀이 지점에 전화하는 요일이라 누락을 설명하지 않는다. payslip은 ‘급여 명세서’다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",
@@ -3002,7 +3002,7 @@
               "q": "일행은 나중에 무엇을 해 볼 수 있는가?"
             },
             "answer": 2,
-            "explain": "‘open a spare filter and see what’s inside it’가 (C) 나중 활동이다. (A) 모래 추가, (B) 배관 압력 변경, (D) 게이지 조정은 관람객에게 허용하지 않았다. spare filter는 ‘여분 필터’다."
+            "explain": "‘open a spare filter and see what’s inside it’가 (C) 나중 활동이다. (A) 모래 추가, (B) 배관 압력 변경, (D) 게이지 조정은 관람객 체험으로 안내되지 않았다. spare filter는 ‘여분 필터’다."
           }
         ]
       },
@@ -3686,7 +3686,7 @@
         "test": 97,
         "type": "vocab",
         "difficulty": 3,
-        "q": "The team decided to pay down the loan principal by making a large ------- payment two years before the final installment was due.",
+        "q": "The team made a single ------- payment on next year’s installment, well before it was due.",
         "choices": [
           "advance",
           "overdue",
@@ -3694,8 +3694,8 @@
           "residual"
         ],
         "answer": 0,
-        "ko": "팀은 최종 분납금 지급 기한보다 2년 먼저 큰 금액을 선납하여 대출 원금을 줄이기로 했다.",
-        "explain": "문장의 단서는 “two years before the final installment was due”, 즉 “마지막 분납금 납부 기한보다 2년 앞서”이다. 마지막 납기보다 2년 일찍 원금을 갚으므로 (A) advance payment다. (B)는 기한을 넘긴, (C)는 정기적으로 반복되는, (D)는 남아 있는이라는 뜻이다. pay down the principal은 ‘원금을 일부 갚아 줄이다’라는 뜻이다."
+        "ko": "팀은 내년 분납금을 납기일보다 훨씬 앞서 한 번에 선납했다.",
+        "explain": "납기일보다 훨씬 이른 시점에 한 번만 낸 돈이므로 (A) advance payment(선납금)가 맞다. (B) overdue는 연체된, (C) recurring은 반복되는, (D) residual은 남아 있는이라는 뜻이다."
       },
       {
         "id": "m-p5-97-22",
@@ -3807,7 +3807,7 @@
         ],
         "answer": 0,
         "ko": "경영진은 방음 공사에 제한된 자금만 지원하기로 했으며 2단계 공사에는 따로 배정한 금액이 없다.",
-        "explain": "수여한 자금이 제한적이라는 뜻의 불가산 명사 (A) funding이 맞다. (B)는 과거분사, (C)는 여기서 관사가 필요한 가산 명사, (D)는 자금 지원을 할 수 있다는 형용사다. reserve an amount for는 ‘~에 쓸 금액을 따로 배정하다’라는 뜻이다."
+        "explain": "수여한 자금이 제한적이라는 뜻의 불가산 명사 (A) funding이 맞다. (B)는 과거분사, (C)는 여기서 관사가 필요한 가산 명사, (D)는 자금 지원을 받을 수 있다는 형용사다. reserve an amount for는 ‘~에 쓸 금액을 따로 배정하다’라는 뜻이다."
       },
       {
         "id": "m-p5-97-29",
@@ -3915,14 +3915,14 @@
             "blank": 3,
             "type": "sentence",
             "choices": [
-              "Be sure to keep the current number visible on the card.",
+              "Be sure to keep the supplier’s old number visible on the card.",
               "The older cards cannot be distributed under any circumstances.",
               "You do not have to reprint the cards from scratch.",
               "Only the supplier will be able to call the new number."
             ],
             "ko": {
               "choices": [
-                "카드에 현재 번호가 보이도록 해 주세요.",
+                "카드에 공급업체의 이전 번호가 보이도록 해 주세요.",
                 "이전 카드는 어떤 경우에도 배포할 수 없습니다.",
                 "카드를 새로 인쇄할 필요는 없습니다.",
                 "공급업체만 새 번호로 전화할 수 있습니다."
@@ -4070,12 +4070,12 @@
         ],
         "paragraphs": [
           "Does your payment processor charge a separate amount for every refunded sale? Even a small {1} can add up if you issue dozens of refunds during a busy week. We'll read the terms of your merchant agreement and classify each fee on a recent statement.",
-          "{2} To get that rate, have the same person submit both documents on one form. Send copies of the statements rather than giving us your online account details. Our reviewers use a system {3} from the one where you run payments.",
+          "{2} To get that rate, have the same person submit both documents on one form. Send copies of the statements rather than giving us your online account details. Our review system is entirely {3} from your payment system.",
           "Last spring, clients had to choose between a video consultation and a written report. That restriction ended with our updated service agreement. Under the new plan, we {4} both at the single quoted price. You can now book a call whenever the completed report has been sent to you."
         ],
         "paragraphsKo": [
           "결제 처리 업체에서 환불 거래마다 별도 금액을 청구하나요? {1}가 적어도 바쁜 주에 수십 건을 환불하면 비용이 쌓일 수 있습니다. 저희는 가맹점 계약 조항을 읽고 최근 내역서의 수수료를 분류해 드립니다.",
-          "{2} 그 요율을 적용받으려면 같은 사람이 양식 하나로 두 문서를 함께 제출해야 합니다. 온라인 계정 정보 대신 내역서 사본을 보내 주세요. 저희 검토자는 귀사에서 결제에 쓰는 시스템과 {3} 시스템을 사용합니다.",
+          "{2} 그 요율을 적용받으려면 같은 사람이 양식 하나로 두 문서를 함께 제출해야 합니다. 온라인 계정 정보 대신 내역서 사본을 보내 주세요. 저희 검토 시스템은 귀사의 결제 시스템과 완전히 {3} 시스템입니다.",
           "지난봄에는 고객이 화상 상담과 서면 보고서 중 하나를 골라야 했습니다. 서비스 약정을 갱신하면서 그 제한이 사라졌습니다. 새 상품에서는 견적가 하나에 두 서비스를 모두 {4}. 이제 보고서가 도착한 뒤 언제든 통화를 예약할 수 있습니다."
         ],
         "questions": [
@@ -4137,7 +4137,7 @@
               ]
             },
             "answer": 1,
-            "explain": "결제 시스템과 분리된 시스템을 뜻하는 ‘a system separate from ...’의 (B)가 맞다. (A)는 부사, (C)는 명사, (D)는 동사 단수형이라 system 뒤에서 해당 상태를 설명하지 못한다. separate from은 ‘~와 분리된’이라는 뜻이다."
+            "explain": "be동사 is 뒤에서 주어의 상태를 나타내며 entirely의 수식을 받는 형용사 (B) separate가 적절하다. separate from은 ‘~와 별개인’이라는 뜻이다. (A)는 부사이고, (C)는 명사이며, (D)는 동사 형태다."
           },
           {
             "blank": 4,
@@ -5321,7 +5321,7 @@
             "title": "Cutoff for the shop floor report",
             "body": [
               "At the end of each month we prepare a separate list of goods available for immediate sale. The list includes merchandise held in the shop for our own account. It also includes goods bought outright that have arrived in our receiving room and been cleared for sale. A product stays off the list if it is still waiting for inspection, even when we paid for it before delivery.",
-              "Borrowed display stock is included only when the supplier has granted written permission to sell it at the displayed price. Goods held for another shop's customers should be kept off the report, even when they sit beside our own merchandise. Use the status at five o'clock on the last day of the month, not the time when a staff member types the list.",
+              "Borrowed display stock is included only if the shop has received written permission from the supplier by the cutoff to sell it at the displayed price. Goods held for another shop's customers should be kept off the report, even when they sit beside our own merchandise. Use the status at five o'clock on the last day of the month, not the time when a staff member types the list.",
               "Managers can check last month's list for reference, but they must prepare a new one using the information received this month."
             ]
           },
@@ -5342,7 +5342,7 @@
             "title": "매장 재고 보고서 마감 기준",
             "body": [
               "매달 말 즉시 판매할 수 있는 물품을 따로 목록으로 작성합니다. 우리 소유로 판매 매장에 보관한 상품을 목록에 넣습니다. 직접 매입한 상품이 입고실에 도착해 판매 승인이 난 경우에도 포함합니다. 인도 전에 대금을 냈더라도 아직 검사를 기다리는 상품은 목록에 넣지 않습니다.",
-              "빌려서 진열 중인 재고는 공급업체가 표시 가격에 판매하도록 서면 허락한 경우에만 포함합니다. 다른 매장 고객을 위해 보관하는 물품은 우리 상품 바로 옆에 있어도 보고서에서 제외하세요. 직원이 목록을 입력한 시간이 아니라 매월 마지막 날 5시 현재의 상태를 기준으로 삼으세요.",
+              "빌려서 진열 중인 재고는 마감 시각까지 표시 가격에 판매해도 된다는 공급업체의 서면 허가를 받은 경우에만 포함합니다. 다른 매장 고객을 위해 보관하는 물품은 우리 상품 바로 옆에 있어도 보고서에서 제외하세요. 직원이 목록을 입력한 시간이 아니라 매월 마지막 날 5시 현재의 상태를 기준으로 삼으세요.",
               "책임자는 지난달 목록을 참고할 수 있지만 이번 달에 받은 정보를 바탕으로 새 목록을 작성해야 합니다."
             ]
           },
@@ -5961,8 +5961,8 @@
             "title": "Monday's remaining batch",
             "body": [
               "Hi, Jora,",
-              "We've assigned our only large batch to Station L this afternoon. That station hasn't received any new panels since this morning. The small batch at Station M will need two panels that are already there, even though it won't start until tomorrow.",
-              "Station J won't cool any castings today or tomorrow, so all three panels there are available. Station K is using one panel to complete its current work and won't be able to release that panel until after our afternoon shift. Please arrange the loan so we can start at three. Station N has reserved its panels for a late batch and cannot lend them until four. Let me know as soon as you've arranged the transfer.",
+              "We've assigned our only large batch to Station L this afternoon. That station hasn't received any new panels since this morning. Station M has reserved two panels for tomorrow’s small batch and cannot lend those two out today.",
+              "Station J won't cool any castings today or tomorrow, so all three panels there are available. Station K has set one panel aside for repairs and can lend only the other one today. Please arrange the loan so we can start at three. Station N has reserved its panels for a late batch and cannot lend them until four. Let me know as soon as you've arranged the transfer.",
               "Regards, Liane Jorris"
             ]
           }
@@ -6018,8 +6018,8 @@
             "title": "월요일에 남은 생산 물량",
             "body": [
               "조라 님, 안녕하세요.",
-              "오늘 오후의 유일한 대량 생산 물량을 L 구역에 배정했습니다. 해당 구역에는 오늘 아침 이후에 새 차열판이 들어오지 않았습니다. M 구역의 소량 생산은 내일 시작하지만 그곳에 이미 있는 차열판 두 개가 필요합니다.",
-              "J 구역은 오늘과 내일 주조물을 냉각하지 않으므로 차열판 세 개를 다 쓸 수 있습니다. K 구역은 현재 작업을 마치려고 하나를 쓰고 있으며 오후 교대 근무가 끝날 때까지 그 차열판을 내줄 수 없습니다. 3시에 시작할 수 있도록 대여를 준비해 주세요. N 구역은 나중에 진행할 생산 물량에 차열판을 쓰기로 해 4시까지 빌려줄 수 없습니다. 이동을 준비하는 대로 알려 주세요.",
+              "오늘 오후의 유일한 대량 생산 물량을 L 구역에 배정했습니다. 해당 구역에는 오늘 아침 이후에 새 차열판이 들어오지 않았습니다. M 구역은 내일 소량 생산에 쓸 차열판 두 개를 따로 확보해 두어 오늘은 그 두 개를 빌려줄 수 없습니다.",
+              "J 구역은 오늘과 내일 주조물을 냉각하지 않으므로 차열판 세 개를 다 쓸 수 있습니다. K 구역은 차열판 하나를 수리용으로 빼 두어 오늘은 나머지 하나만 빌려줄 수 있습니다. 3시에 시작할 수 있도록 대여를 준비해 주세요. N 구역은 나중에 진행할 생산 물량에 차열판을 쓰기로 해 4시까지 빌려줄 수 없습니다. 이동을 준비하는 대로 알려 주세요.",
               "리앤 조리스 드림"
             ]
           }
@@ -6375,5 +6375,6 @@
         ]
       }
     ]
-  }
+  },
+  "revision": 1
 }

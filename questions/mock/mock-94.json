@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 94,
   "parts": {
@@ -2620,7 +2620,7 @@
           },
           {
             "s": "W",
-            "t": "We will review telephone questions again after the new page goes live for a week."
+            "t": "We will review telephone questions again once the new page has been live for a week."
           }
         ],
         "scriptKo": [
@@ -4154,7 +4154,7 @@
             "choices": [
               "has yet to coat",
               "was coating",
-              "had planned to coat",
+              "is about to coat",
               "will be coating"
             ],
             "answer": 1,
@@ -4162,11 +4162,11 @@
               "choices": [
                 "아직 코팅하지 않았습니다",
                 "코팅하고 있었습니다",
-                "코팅할 계획이었습니다",
+                "막 코팅하려고 합니다",
                 "코팅하고 있을 것입니다"
               ]
             },
-            "explain": "(B) 아침에 작업 중이었으나 개장 전 끝나지 않았고 이후 코팅이 말랐다는 순서가 과거 진행을 뒷받침한다. (A)와 (C)는 실제 코팅이 끝났다는 사실을 담지 못하고 (D)는 미래다. coating 코팅층."
+            "explain": "(B) 개장 전에는 작업을 마치지 못했지만 지금은 코팅이 말랐으므로 아침 당시 진행 중이던 작업을 나타내는 was coating이 맞다. (A), (C), (D)는 아직 시작하지 않았거나 앞으로 할 작업을 뜻한다."
           },
           {
             "blank": 3,
@@ -5680,7 +5680,7 @@
               ],
               "q": "그레이 씨는 수업 전 무엇을 확인하고 싶어 하는가?"
             },
-            "explain": "(C) “check the booth numbers”가 여자의 목표다. (D)의 물감 비용, (A)의 배터리 크기, (B)의 예약 이름 대신 인쇄 안내에 적힌 번호를 확인한다. overview 전체 안내."
+            "explain": "(C) “check the booth numbers”가 그레이 씨가 수업 전에 하려는 일이다. (D)의 물감 비용, (A)의 배터리 크기, (B)의 예약 이름 대신 인쇄 안내에 적힌 번호를 확인한다. overview 전체 안내."
           }
         ]
       },
@@ -5843,7 +5843,7 @@
               ],
               "q": "그레이 씨는 인쇄업체에 무엇을 보내 달라고 하는가?"
             },
-            "explain": "(D) “smallest sample of unprinted white cotton”이 요청이다. (C)의 네 곳은 자신이 소개했고 (B)의 방패는 아직 주문할 그림이다. (A)의 기사 견적은 이번 부탁이 아니다. unprinted 인쇄하지 않은."
+            "explain": "(D) “smallest sample of unprinted white cotton”이 요청이다. (C) 시장에서 배송을 받는 고객은 한 곳뿐이고 그 명단을 요청하지 않았다. 또한 (B)의 방패는 아직 주문할 그림이다. (A)의 기사 견적은 이번 부탁이 아니다. unprinted 인쇄하지 않은."
           }
         ]
       },
@@ -6163,7 +6163,7 @@
               "Subject: Earlier requests from the school"
             ],
             "body": [
-              "The garden club needs the short saw and the rake on Tuesday if possible. We can wait until Friday for the shears and the fork. Please tell the teachers if a tool will not be ready on the requested day. Nobody can visit the shop to collect anything before Thursday, so use a delivery if you can.",
+              "The garden club needs the short saw and the rake tomorrow (Tuesday) if possible. We can wait until Friday for the shears and the fork. Please tell the teachers if a tool will not be ready on the requested day. Nobody can visit the shop to collect anything before Thursday, so use a delivery if you can.",
               "I will be at the school office from noon. Ask the van driver to leave the goods with me so I can show them to the teachers before the afternoon session. Use the gate by the sports field."
             ]
           }
@@ -6228,7 +6228,7 @@
               "제목: 학교의 앞당긴 요청"
             ],
             "body": [
-              "원예 동아리는 가능하면 짧은 톱과 갈퀴가 화요일에 필요합니다. 가위와 쇠스랑은 금요일까지 기다릴 수 있습니다. 요청한 날 공구가 준비되지 않으면 교사들에게 알려 주세요. 목요일 전에는 아무도 매장에 올 수 없으니 가능하면 배송해 주세요.",
+              "원예 동아리는 가능하면 짧은 톱과 갈퀴가 내일(화요일)에 필요합니다. 가위와 쇠스랑은 금요일까지 기다릴 수 있습니다. 요청한 날 공구가 준비되지 않으면 교사들에게 알려 주세요. 목요일 전에는 아무도 매장에 올 수 없으니 가능하면 배송해 주세요.",
               "정오부터 학교 사무실에 있을 것입니다. 오후 수업 전에 교사들에게 보여 줄 수 있게 밴 기사에게 저에게 맡겨 달라고 하세요. 운동장 옆 문을 이용하세요."
             ]
           }
@@ -6293,9 +6293,9 @@
                 "I57",
                 "G13"
               ],
-              "q": "화요일에 요청한 공구 중 그날 준비할 수 없는 것은 어느 것인가?"
+              "q": "화요일까지 준비해 달라고 요청한 공구 중 그날 준비할 수 없는 것은 어느 것인가?"
             },
-            "explain": "(C) 이메일에서 “the short saw and the rake on Tuesday”를 요청한다. 표의 I57은 날이 있는 톱이고 웹페이지에 따르면 기술자가 수요일에만 보호대를 시험한다. (B)는 날이 없는 재고이고 (A), (D)는 금요일 납품을 기다릴 수 있다. blade guard 날 보호대.",
+            "explain": "(C) 이메일에서 “the short saw and the rake tomorrow (Tuesday)”를 요청한다. 표의 I57은 날이 있는 톱이고 웹페이지에 따르면 기술자가 수요일에만 보호대를 시험한다. (B)는 날이 없는 재고이고 (A), (D)는 금요일 납품을 기다릴 수 있다. blade guard 날 보호대.",
             "crossRef": true
           },
           {

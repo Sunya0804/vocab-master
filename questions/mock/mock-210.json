@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 210,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -1743,7 +1743,7 @@
         "questions": [
           {
             "type": "reason",
-            "q": "Why is Dara needed for the first item?",
+            "q": "Why is Dara needed for the budget discussion?",
             "choices": [
               "She booked the team's return trains.",
               "She is delivering the general update.",
@@ -1751,7 +1751,7 @@
               "She prepared the budget figures."
             ],
             "ko": {
-              "q": "첫 안건에 다라가 필요한 이유는 무엇인가?",
+              "q": "예산 논의에 다라가 필요한 이유는 무엇인가?",
               "choices": [
                 "팀원 귀가 열차를 예약했다.",
                 "일반 공지를 발표한다.",
@@ -1831,7 +1831,7 @@
           },
           {
             "s": "M",
-            "t": "The first item is a decision about next month's budget. Dara prepared the figures, so it matters that she can answer questions. The rest is a general update we could send her afterward."
+            "t": "We need to make a decision about next month's budget. Dara prepared the figures, so it matters that she can answer questions. The rest is a general update we could send her afterward."
           },
           {
             "s": "W",
@@ -1848,7 +1848,7 @@
         ],
         "scriptKo": [
           "다음 금요일 팀 회의 시간을 바꿔 달라는 요청이 있어요. 다라는 점심 뒤에만 현장 참석이 되고 대부분은 그날 오후 귀가편을 잡았어요. 모두가 방에 있어야 하나요?",
-          "첫 안건이 다음 달 예산 결정이에요. 다라가 수치를 준비해서 질문에 답할 수 있어야 해요. 나머지는 일반 소식이라 나중에 보내도 돼요.",
+          "다음 달 예산을 결정해야 해요. 다라가 수치를 준비해서 질문에 답할 수 있어야 해요. 나머지는 일반 소식이라 나중에 보내도 돼요.",
           "오전에는 영상으로 20분 참여 가능하대요. 예산을 먼저 하고 기존 회의 시간을 유지할까요?",
           "모두 기차를 바꾸는 것보다 낫네요. 예산 안건에 접속하고 자료는 미리 보내 달라고 하세요.",
           "접속 링크를 확인하고 예산을 안건 첫 순서로 둘게요."
@@ -2460,7 +2460,7 @@
           },
           {
             "s": "W",
-            "t": "Are the weights for the contents alone or for the packed parcels? The carrier uses the packed weight, including the box. We shouldn't add the packing weight twice."
+            "t": "Are the weights for the contents alone or for the packed parcels? The carrier uses the packed weight, including the box. If one column gives the total and the other just the contents, adding them would count the contents twice."
           },
           {
             "s": "M",
@@ -2477,7 +2477,7 @@
         ],
         "scriptKo": [
           "문구점 청구서에 배송분 하나의 추가 요금이 있어요. 맞는지 보려면 표준 한도를 초과한 소포를 찾아야 해요. 정확히 같은 건 아니고요. 이 서비스 한도는 5킬로예요.",
-          "내용물 무게예요, 포장까지 한 소포 무게예요? 운송사는 상자를 포함한 포장 중량을 써요. 포장 무게를 두 번 더하면 안 돼요.",
+          "내용물만 잰 건가요, 포장까지 한 소포를 잰 건가요? 운송사는 상자를 포함한 총중량을 기준으로 해요. 한 열이 총중량이고 다른 열이 내용물 무게라면 둘을 더할 때 내용물 무게가 두 번 들어가요.",
           "둘째 열은 내용물만, 셋째 열은 포장 후 소포 전체예요. 두 값은 더하는 양이 아니라 별개 측정치예요.",
           "그럼 셋째 열을 5와 비교해 정확히 넘는 값을 찾으세요. 무게 전표도 청구서와 보관하고요.",
           "해당 소포 코드를 적을게요."
@@ -3121,13 +3121,13 @@
               "q": "어떤 문제를 해결하는 제품인가?",
               "choices": [
                 "작업실 온도 추적",
-                "완성품을 만든 사람과 matching",
+                "완성된 작품의 제작자를 찾아 주는 일",
                 "소성 중 균열 방지",
                 "신입에게 색 섞는 법 교육"
               ]
             },
             "answer": 1,
-            "explain": "(B)가 정답이다. 완성된 작품을 올바른 제작자가 찾아가도록 표로 연결한다.",
+            "explain": "(B)가 정답이다. 같은 번호가 적힌 꼬리표를 이용해 각자 만든 작품을 찾아갈 수 있게 한다.",
             "choiceOrder": [
               3,
               0,
@@ -3637,15 +3637,15 @@
             "type": "detail",
             "q": "What are the colored squares for?",
             "choices": [
-              "Handling practice samples",
+              "Letting visitors examine carpet textures",
               "Packing finished rugs for sale",
               "Holding customers' tickets",
               "Showing prices for lunch"
             ],
             "ko": {
-              "q": "색 네모는 무엇에 쓰이는가?",
+              "q": "색색의 정사각형 조각은 무엇에 쓰이는가?",
               "choices": [
-                "실습 견본 다루기",
+                "방문객이 카펫의 질감을 살펴보도록 하기",
                 "판매용 완성 카펫 포장",
                 "고객 표 보관",
                 "점심 가격 표시"
@@ -3774,7 +3774,7 @@
         ],
         "ko": "저녁 항만 유람선에 타는 어린이는 등록된 성인 손님이 동반해야 한다.",
         "answer": 2,
-        "explain": "(C) be accompanied. 어린이가 동반을 받는 구조이므로 must be accompanied가 맞다.",
+        "explain": "(C) be accompanied. 등록된 성인이 어린이와 동행해야 한다. 문장의 주어는 어린이이므로 수동 표현 must be accompanied by가 맞다.",
         "difficulty": 2,
         "id": "m-p5-210-03",
         "test": 210,

@@ -28,3 +28,15 @@ test('published mocks without choice ordering keep their original explanation an
   const q = { answer: 0, explain: '(A)가 정답이다.' };
   assert.equal(orderMockChoices(q), q);
 });
+
+test('reviewed option explanations follow the same shuffle for correct and incorrect choices', () => {
+  const q = {
+    choices: ['maintain', 'maintenance', 'maintainers', 'maintainable'],
+    answer: 1, choiceOrder: [1, 3, 0, 2],
+    explainChoiceRefs: true,
+    explain: '(B) is correct. (A) is a verb; (C) is plural; (D) is an adjective. Room C stays literal.'
+  };
+  const ordered = orderMockChoices(q);
+  assert.equal(ordered.choices[ordered.answer], 'maintenance');
+  assert.equal(ordered.explain, '(A) is correct. (C) is a verb; (D) is plural; (B) is an adjective. Room C stays literal.');
+});

@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 28,
   "parts": {
@@ -215,7 +215,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -246,7 +247,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -277,7 +279,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -334,7 +337,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -365,7 +369,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -422,7 +427,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -453,7 +459,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -484,7 +491,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -515,7 +523,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -546,7 +555,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -577,7 +587,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -608,7 +619,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -639,7 +651,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "negative-tag",
@@ -670,7 +683,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "negative-tag",
@@ -701,7 +715,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "choice",
@@ -732,7 +747,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "choice",
@@ -763,7 +779,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -794,7 +811,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -825,7 +843,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -856,7 +875,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "statement",
@@ -887,7 +907,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "statement",
@@ -918,7 +939,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "statement",
@@ -949,7 +971,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       }
     ],
     "3": [
@@ -4181,14 +4204,14 @@
         "difficulty": 1,
         "q": "The instructor ------- the class into four groups for the practical exercise.",
         "choices": [
-          "gathered",
+          "attended",
           "divided",
           "joined",
           "repeated"
         ],
         "answer": 1,
         "ko": "강사는 실습을 위해 반을 네 개 조로 나누었다.",
-        "explain": "(B) 학급 인원을 네 팀으로 나눈다는 표현은 divide the class into four groups입니다. (A) 모으고, (C) 합치고, (D) 반복한다는 동사는 집단을 여러 조로 나누는 뜻이 아닙니다. practical exercise는 ‘실습 과제’입니다."
+        "explain": "(B) 학급 인원을 네 팀으로 나눈다는 표현은 divide the class into four groups입니다. (A) 참석하고, (C) 합치고, (D) 반복한다는 동사는 집단을 여러 조로 나누는 뜻이 아닙니다. practical exercise는 ‘실습 과제’입니다."
       }
     ],
     "6": [
@@ -6114,7 +6137,7 @@
               "It was printed upside down.",
               "It is missing from the current printing.",
               "It shows data from another chapter.",
-              "Its units do not match the text."
+              "It uses a different unit notation from the text."
             ],
             "answer": 3,
             "ko": {
@@ -6123,10 +6146,10 @@
                 "거꾸로 인쇄되었다.",
                 "현재 인쇄본에서 빠져 있다.",
                 "다른 장의 데이터를 보여 준다.",
-                "단위가 본문과 맞지 않는다."
+                "단위 표기가 본문과 다르다."
               ]
             },
-            "explain": "(D) “the figure should use the same unit notation as the text”라 도표와 본문이 동등한 값을 서로 다른 단위로 씁니다. (A) 뒤집혀 찍혔거나 (B) 빠진 것이 아니고, (C) 다른 장의 데이터도 아닙니다. unit notation은 ‘단위 표기’입니다."
+            "explain": "(D) “the figure should use the same unit notation as the text”라 1 g/L와 1 kg/m³는 값이 같지만 도표와 본문의 단위 표기가 서로 다릅니다. (A) 뒤집혀 찍혔거나 (B) 빠진 것이 아니고, (C) 다른 장의 데이터도 아닙니다. unit notation은 ‘단위 표기’입니다."
           },
           {
             "type": "inference",
@@ -6907,7 +6930,7 @@
           },
           {
             "type": "inference",
-            "q": "How many more online credits may she count this year?",
+            "q": "How many more online credits can she apply toward the annual 20-credit requirement?",
             "choices": [
               "Ten",
               "Four",
@@ -6916,7 +6939,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "올해 그녀가 더 인정받을 수 있는 온라인 크레딧은 몇 개인가?",
+              "q": "연간 필수 20학점에 포함할 수 있는 온라인 학점은 몇 학점 더 남았는가?",
               "choices": [
                 "10크레딧",
                 "4크레딧",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 164,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -724,14 +724,14 @@
         "choices": [
           "I'll get last week's soil invoice.",
           "Do we water the entrance planter daily?",
-          "I'll compare their ratings before we hang it."
+          "I’ll check the planter’s weight against the hook’s load limit."
         ],
         "ko": {
           "q": "천장 고리가 이 화분 무게를 버틸 수 있는지 확인해 주세요.",
           "choices": [
             "지난주 흙 구매 청구서를 가져올게요.",
             "입구 화분에 매일 물을 주나요?",
-            "매달기 전에 허용 하중과 무게를 비교할게요."
+            "화분 무게가 고리의 허용 하중을 넘지 않는지 확인할게요."
           ]
         },
         "answer": 2,
@@ -906,14 +906,14 @@
       },
       {
         "type": "wh",
-        "q": "What proved the archive photograph had been printed backwards?",
+        "q": "The lettering on the shop signs was reversed, as if in a mirror.",
         "choices": [
           "The shop signs read from right to left.",
           "It was printed from a glass negative.",
           "The archive owns the original."
         ],
         "ko": {
-          "q": "기록 사진이 좌우가 뒤집혀 인쇄됐다는 걸 무엇으로 입증했나요?",
+          "q": "상점 간판의 글자가 거울에 비친 것처럼 좌우 반대로 보였어요.",
           "choices": [
             "상점 간판 글자가 오른쪽에서 왼쪽으로 보였어요.",
             "유리 원판으로 인쇄했어요.",
@@ -2428,7 +2428,7 @@
           "titleKo": "과학관 인수 지침",
           "rows": [
             [
-              "Slip color",
+              "Ink color on slip",
               "Kitchen instruction"
             ],
             [
@@ -2711,7 +2711,7 @@
         "script": [
           {
             "s": "M",
-            "t": "Attention, conference attendees using the quiet workroom. The room is still open, but we have covered one wall outlet while a technician checks it. Please use an outlet with a green sticker or charge your device at one of the shared stations in the lobby. The green stickers are on the table legs rather than on the wall so they can be seen from a seated position."
+            "t": "Attention, conference attendees using the quiet workroom. The room is still open, but we have covered one wall outlet while a technician checks it. Please use the outlet beside a table marked with a green sticker or charge your device at one of the shared stations in the lobby. The green stickers are on the table legs rather than on the wall so they can be seen from a seated position."
           },
           {
             "s": "M",
@@ -2723,7 +2723,7 @@
           }
         ],
         "scriptKo": [
-          "조용한 작업실을 이용하는 학회 참석자께 알려 드립니다. 작업실은 계속 열려 있지만 기술자가 점검하는 동안 벽 콘센트 하나를 가렸습니다. 초록 스티커가 있는 콘센트를 이용하거나 로비의 공용 충전대에서 충전해 주세요. 앉아서도 보이도록 초록 스티커는 벽이 아니라 테이블 다리에 붙였습니다.",
+          "조용한 작업실을 이용하는 학회 참석자께 알려 드립니다. 작업실은 계속 열려 있지만 기술자가 점검하는 동안 벽 콘센트 하나를 가렸습니다. 초록 스티커가 붙은 테이블 옆 콘센트를 이용하거나 로비의 공용 충전대에서 충전해 주세요. 앉아서도 보이도록 초록 스티커는 벽이 아니라 테이블 다리에 붙였습니다.",
           "맨 뒷줄 책상은 오후 세션을 준비하는 자막 담당자 전용입니다. 메시지를 잠깐 확인할 곳만 필요하면 작업실 줄에 서지 않아도 됩니다. B홀 바깥 로비에 높은 테이블이 여러 개 있습니다. 통화 소리가 로비까지 들리지 않게 건물 밖에서 통화해 주세요.",
           "점검은 2시 전에 끝날 예정입니다."
         ],
@@ -3773,13 +3773,13 @@
         "q": "This is the only platform from ------- the signal operator can see both entrances to the tunnel.",
         "choices": [
           "what",
-          "where",
+          "whose",
           "that",
           "which"
         ],
         "ko": "이 승강장은 신호 담당자가 터널 양쪽 입구를 모두 볼 수 있는 유일한 곳이다.",
         "answer": 3,
-        "explain": "(D) which. 바라보는 출발 위치를 나타내는 from 바로 뒤에서는 장소 선행사를 받는 which가 온다.",
+        "explain": "(D) which. from의 목적어로 앞의 platform을 받는 관계대명사 which를 쓴다. 전치사 바로 뒤에 관계대명사 that은 쓸 수 없고, whose 뒤에는 명사가 필요하며, what은 별도의 선행사를 받지 않는다.",
         "difficulty": 3,
         "id": "m-p5-164-02",
         "test": 164,
@@ -4188,16 +4188,16 @@
       },
       {
         "type": "vocab",
-        "q": "Please ------- the covered dish on the cart; lifting the cover would allow steam to escape before the demonstration.",
+        "q": "Please ------- the cover on the dish until the demonstration begins; lifting it early would let steam escape.",
         "choices": [
           "strike",
           "leave",
           "wipe out",
           "spread"
         ],
-        "ko": "시연 전에 증기가 빠져나갈 수 있으므로 덮개를 씌운 접시는 카트에 그대로 두세요.",
+        "ko": "뚜껑을 일찍 열면 김이 빠지므로 시연이 시작될 때까지 접시의 뚜껑을 그대로 두세요.",
         "answer": 1,
-        "explain": "(B) leave. 덮개를 열지 말고 그대로 두라는 뜻은 leave the covered dish on the cart다.",
+        "explain": "(B) leave. leave the cover on the dish는 접시에 뚜껑을 덮어 둔 상태를 유지하라는 뜻이다.",
         "difficulty": 2,
         "id": "m-p5-164-21",
         "test": 164,
@@ -6761,7 +6761,7 @@
             "heading": [],
             "body": [
               "A colleague says the new board failed because nine is larger than six. Another says it succeeded because the raw number of ingredient questions rose by only one despite the extra orders. Before we make a claim, please apply the committee's stated measure to both days and give both proportions. We can then describe what happened in these two observed sessions without promising that the same result will occur every week.",
-              "We did not collect taste ratings or information about what was served on future days. Please avoid claiming that the new board made the food more popular on the basis of this count. The editor needs one sentence about the measured need for ingredient help, not a review of the dishes.",
+              "We did not collect taste ratings or information about what would be served on later dates. Please avoid claiming that the new board made the food more popular on the basis of this count. The editor needs one sentence about the measured need for ingredient help, not a review of the dishes.",
               "If we repeat the trial, record the number of ordering customers again rather than assuming another Tuesday will have the same attendance."
             ]
           }

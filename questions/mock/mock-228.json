@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 228,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -2244,7 +2244,7 @@
         "questions": [
           {
             "type": "graphic",
-            "q": "Look at the graphic. How many prepared bag uses are needed over the two days?",
+            "q": "Look at the graphic. Counting each day separately, how many bags must the crew pack in total?",
             "choices": [
               "Four",
               "Six",
@@ -2252,16 +2252,16 @@
               "Eight"
             ],
             "ko": {
-              "q": "도표를 보라. 이틀간 준비 가방 사용 횟수는 얼마인가?",
+              "q": "도표를 보시오. 매일 준비할 가방 수를 따로 세어 합하면 총 몇 개인가?",
               "choices": [
-                "4회",
-                "6회",
-                "5회",
-                "8회"
+                "4개",
+                "6개",
+                "5개",
+                "8개"
               ]
             },
             "answer": 1,
-            "explain": "(B)가 맞다. 월요일 고유 장소는 Park·Mill·Hill 3곳, 화요일은 Mill·Gate·Park 3곳으로 합계 6회다.",
+            "explain": "(B)가 맞다. 월요일은 Park·Mill·Hill 세 곳, 화요일은 Mill·Gate·Park 세 곳이므로 하루에 세 개씩 총 여섯 개를 준비한다.",
             "choiceOrder": [
               3,
               2,
@@ -2344,7 +2344,7 @@
           },
           {
             "s": "M",
-            "t": "Exactly. We need the number of prepared bag uses over the two days, even if the same physical bags are refilled overnight."
+            "t": "Exactly. We need to count how many bags we pack each day and add those numbers together, even if we refill the same bags overnight."
           }
         ],
         "scriptKo": [
@@ -2352,7 +2352,7 @@
           "같은 곳이 다른 날 또 나오면 어때요? 전날 가방도 남아 있나요?",
           "아뇨. 저녁팀이 매일 가방을 전부 회수하므로 아침마다 새로 세요. 표에 이틀간 방문 순서가 있어요.",
           "그럼 행마다 서로 다른 장소 수를 세서 더하고 전체 기간 고유 장소 하나로 합치진 않을게요.",
-          "맞아요. 실제 가방을 밤에 다시 채울 수 있더라도 이틀간 준비해야 할 가방 사용 횟수가 필요해요."
+          "맞아요. 밤에 같은 가방을 다시 채우더라도 매일 준비할 가방 수를 따로 세서 합해야 해요."
         ],
         "graphic": {
           "title": "Mobile library route stops",
@@ -3419,7 +3419,7 @@
           }
         ],
         "scriptKo": [
-          "오리엔테이션 예약자는 열두 명이고 둘은 학교 방문 재사용 명찰이 있습니다. 그 둘에게 다시 주지 않습니다. 못 가진 사람 수를 충족하는 최저가 한 묶음을 사세요. 묶음은 공란 명찰이고 앞 데스크에서 탈착 표로 이름을 넣습니다. 새것을 옆 서랍 파란 직원증과 섞지 마세요. 방문객 것은 하루 뒤 반납하고 직원증은 계속 씁니다."
+          "오리엔테이션에 열두 명이 예약했는데 두 명은 학교 방문 때 받은 재사용 명찰을 갖고 있어 새로 줄 필요가 없습니다. 나머지 인원에게 줄 명찰이 충분히 들어 있는 묶음 중 가장 저렴한 것을 하나 사세요. 빈 명찰만 들어 있으니 안내 데스크에서 떼었다 붙일 수 있는 이름표를 붙이겠습니다. 보조 직원에게 새 명찰과 옆 서랍에 있는 파란 직원증을 섞지 말라고 하세요. 방문객은 그날 일정이 끝나면 명찰을 반납하고, 직원은 직원증을 계속 사용합니다."
         ],
         "questions": [
           {
@@ -3738,16 +3738,16 @@
     "5": [
       {
         "type": "pronoun",
-        "q": "The group has recorded one version of the song and will record ------- with a guest singer tomorrow.",
+        "q": "The group plans to record exactly two versions of the song. It has already recorded one and will record ------- with a guest singer tomorrow.",
         "choices": [
-          "others",
+          "other",
           "all of",
           "each other",
           "another"
         ],
-        "ko": "그룹은 곡의 한 버전을 녹음했고 내일 초빙 가수와 다른 버전 하나를 녹음한다.",
+        "ko": "이 그룹은 곡을 두 가지 버전으로만 녹음할 계획이다. 한 버전은 이미 녹음했고 내일은 초청 가수와 다른 한 버전을 녹음한다.",
         "answer": 3,
-        "explain": "(D) another. 같은 곡의 다른 한 버전을 대신하는 대명사는 another다.",
+        "explain": "(D) another는 여기서 같은 곡의 다른 한 버전을 가리킨다. other는 이 문맥에서 단독으로 가산명사 단수를 대신할 수 없다.",
         "difficulty": 2,
         "id": "m-p5-228-01",
         "test": 228,
@@ -4404,10 +4404,10 @@
         "difficulty": 3,
         "passageType": "email",
         "heading": [
-          "Subject: Removing the wrong date from the program"
+          "Subject: Moving the date of the drawing in the exhibition program"
         ],
         "headingKo": [
-          "제목: 프로그램에서 잘못된 날짜 지우기"
+          "제목: 전시 프로그램의 그림 제작일 표기 위치 조정"
         ],
         "paragraphs": [
           "There are two dates beneath the title of our new exhibition. The first is the opening date this year. The second is the date an old drawing was made. In the proof, both dates are printed on the same line without a description, so the exhibition appears to run {1} two dates almost a century apart.",
@@ -5370,7 +5370,7 @@
         "questions": [
           {
             "type": "insertion",
-            "q": "In which position does the sentence \"Smooth out any fold before you take the picture.\" best belong?",
+            "q": "In which position does the sentence \"Align its zero mark with the edge of the fabric.\" best belong?",
             "choices": [
               "[3]",
               "[4]",
@@ -5379,7 +5379,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "“촬영하기 전에 접힌 부분을 펴세요.”가 들어갈 가장 알맞은 곳은?",
+              "q": "“자의 0 눈금을 천 가장자리에 맞추세요.”가 들어갈 가장 알맞은 곳은?",
               "choices": [
                 "[3]",
                 "[4]",
@@ -5387,7 +5387,7 @@
                 "[1]"
               ]
             },
-            "explain": "(D) 자 사용 뒤 접힌 부분을 펴라는 지시가 이어지고 다음 문장이 치수를 읽기 어려운 이유를 설명한다.",
+            "explain": "(D) [1] 직전 문장에 자가 처음 등장하며, 자의 0 눈금 위치를 지시한 다음 측정값이 사진에 보여야 하는 이유가 이어진다.",
             "choiceOrder": [
               1,
               0,

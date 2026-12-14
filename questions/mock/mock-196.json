@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 196,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -658,18 +658,18 @@
       },
       {
         "type": "wh",
-        "q": "Which account was used to pay the visiting illustrator?",
+        "q": "Which budget covered the visiting illustrator’s fee?",
         "choices": [
-          "For the whole seminar in the illustrator's case.",
-          "The account number appears on her invoice.",
-          "The education program's events account."
+          "She spoke during the morning session.",
+          "She sent us an invoice last week.",
+          "The education program’s events budget."
         ],
         "ko": {
-          "q": "초청 삽화가에게 어느 계정에서 돈을 지급했나요?",
+          "q": "초청 삽화가의 사례비는 어느 예산으로 지급했나요?",
           "choices": [
-            "삽화가는 세미나 전체 시간 동안이요.",
-            "그분 청구서에 계좌번호가 나와요.",
-            "교육 프로그램의 행사 계정이요."
+            "그분은 오전 세션에서 발표했어요.",
+            "그분은 지난주에 청구서를 보내 왔어요.",
+            "교육 프로그램의 행사 예산이요."
           ]
         },
         "answer": 2,
@@ -754,14 +754,14 @@
         "q": "Where should the guide leave the coach driver's lunch ticket?",
         "choices": [
           "Lunch starts when the tour ends.",
-          "With his own mug for the driver's lunch.",
+          "The driver usually brings his own mug.",
           "In the driver's welcome envelope."
         ],
         "ko": {
           "q": "안내원이 버스 기사의 식권을 어디에 두면 되나요?",
           "choices": [
             "점심은 견학이 끝나면 시작해요.",
-            "기사 식사 때는 자기 컵을 들고요.",
+            "기사님은 보통 자기 컵을 가져오세요.",
             "기사용 환영 봉투 안에요."
           ]
         },
@@ -1335,7 +1335,7 @@
           },
           {
             "s": "W",
-            "t": "There are two lifts on that floor. The main lift is near reception, but a guest lift is just around the corner from two eighteen."
+            "t": "There are two passenger lifts on that floor. The main lift is near reception, but a guest lift is just around the corner from two eighteen."
           },
           {
             "s": "M",
@@ -1352,7 +1352,7 @@
         ],
         "scriptKo": [
           "학회 손님이 승강기 가까운 방을 원해 호텔이 218호를 확정했어요. 도면을 보니 주 승강기와 먼데 바꿔야 할까요?",
-          "그 층에는 승강기가 둘이에요. 주 승강기는 접수대 쪽이지만 투숙객용은 218호 모퉁이만 돌면 있어요.",
+          "그 층에는 승객용 승강기가 둘이에요. 주 승강기는 접수대 쪽이지만 투숙객용은 218호 모퉁이만 돌면 있어요.",
           "아침에 투숙객용이 열어요? 첫 회차가 일찍 시작해요.",
           "네. 서비스 승강기는 밤에 닫지만 투숙객용은 밤낮으로 운행해요. 도면의 표기를 혼동하기 쉬워요.",
           "그럼 방을 바꿀 필요 없네요. 가까운 투숙객용 승강기와 회의 층으로 가는 길을 설명해 보낼게요."
@@ -2656,7 +2656,7 @@
         "script": [
           {
             "s": "W",
-            "t": "This is the midmorning update from Beacon Radio. Workers have removed the large letters from the old ferry shed, but they aren't throwing them away. The historical society will display them at a height that visitors can inspect without binoculars. Several letters still show pencil marks from the carpenter who installed them. Admission to the temporary display is free on weekdays; the workshops on Saturday still require tickets. If you remember the names of any boats that used the shed, write them on a card at the information desk. The society hopes to compare personal recollections with the handwritten timetable it found behind a cabinet."
+            "t": "This is the midmorning update from Beacon Radio. Workers have removed the large letters from the old ferry shed, but they aren't throwing them away. The historical society will display them low enough for visitors to examine them without binoculars. Several letters still show pencil marks from the carpenter who installed them. Admission to the temporary display is free on weekdays; the workshops on Saturday still require tickets. If you remember the names of any boats that used the shed, write them on a card at the information desk. The society hopes to compare personal recollections with the handwritten timetable it found behind a cabinet."
           }
         ],
         "scriptKo": [
@@ -3181,11 +3181,11 @@
         "script": [
           {
             "s": "M",
-            "t": "If you serve soup at an outdoor market, try the folding menu holder from East Yard Supplies. Its bottom edge clips onto a shallow table, so it won't fall onto a bowl when the wind changes. Lift out the paper from the side without removing the holder. That means you can update a sold-out item while your other prices stay visible. The holder's clear cover will resist a splash, but do not leave it out in heavy rain. We sell a replacement cover separately if the original gets scratched. Bring your table's thickness when you order, since the clip comes in two sizes."
+            "t": "If you serve soup at an outdoor market, try the folding menu holder from East Yard Supplies. Its bottom edge clips onto a shallow table, so it won't fall onto a bowl when the wind changes. Each menu line has its own paper strip. Slide it out from the side without removing the holder. That means you can update a sold-out item while your other prices stay visible. The holder's clear cover will resist a splash, but do not leave it out in heavy rain. We sell a replacement cover separately if the original gets scratched. Bring your table's thickness when you order, since the clip comes in two sizes."
           }
         ],
         "scriptKo": [
-          "야외 시장에서 수프를 낸다면 이스트 야드의 접이식 메뉴판을 써 보세요. 아래쪽을 얕은 탁자에 끼우므로 바람이 바뀌어도 그릇 위에 떨어지지 않습니다. 본체를 떼지 않고 옆에서 종이를 뺄 수 있어 다른 가격을 그대로 표시하면서 품절 품목을 알릴 수 있습니다. 투명 덮개는 물이 조금 튀어도 괜찮지만 폭우에 두면 안 됩니다. 긁히면 덮개만 따로 판매합니다. 집게가 두 가지 크기이니 주문 시 탁자의 두께를 알려 주세요."
+          "야외 시장에서 수프를 낸다면 이스트 야드의 접이식 메뉴판을 써 보세요. 아래쪽을 얕은 탁자에 끼우므로 바람이 바뀌어도 그릇 위에 떨어지지 않습니다. 메뉴 한 줄마다 종이 띠가 따로 있습니다. 본체를 떼지 않고 띠를 옆으로 밀어 뺄 수 있어 다른 가격을 그대로 표시하면서 품절 품목을 알릴 수 있습니다. 투명 덮개는 물이 조금 튀어도 괜찮지만 폭우에 두면 안 됩니다. 긁히면 덮개만 따로 판매합니다. 집게가 두 가지 크기이니 주문 시 탁자의 두께를 알려 주세요."
         ],
         "questions": [
           {
@@ -6185,7 +6185,7 @@
             "heading": [],
             "body": [
               "Dear Ms. Fosse, your drawing of the baker's morning delivery is nearly ready to print. The dotted line goes from the oven room to Mill Street, then to the post office and finally back to the oven room. The label beside the line currently reads “one delivery.” Before we settle on that wording, could you explain what the line represents? Our readers might think the baker delivered to a single customer and then returned. We cannot tell from the drawing alone how many customers were served at each stop.",
-              "We have space for a short label in the picture and a full sentence below it. Please suggest a label that describes the entire line without making an unsupported claim about customers. We can retain both street names and the arrows showing the direction of travel. The arrows will not be used to show the order in which individual packages were handed over at one address."
+              "We have space for a short label in the picture and a full sentence below it. Please suggest a label that describes the entire line without making an unsupported claim about customers. We can retain the names of both stops and the arrows showing the direction of travel. The arrows will not be used to show the order in which individual packages were handed over at one address."
             ]
           },
           {
@@ -6204,7 +6204,7 @@
             "heading": [],
             "body": [
               "포세 님, 제빵사의 아침 배달 그림이 거의 인쇄 준비되었습니다. 점선은 오븐실을 출발해 밀 스트리트와 우체국을 거쳐 다시 오븐실로 돌아옵니다. 현재 점선의 설명은 ‘배달 한 건’입니다. 그 문구를 확정하기 전에 점선이 무엇을 나타내는지 설명해 주시겠어요? 독자는 손님 한 명에게 배달하고 돌아온 것으로 생각할 수 있습니다. 그림만으로는 정거장별 고객 수를 알 수 없습니다.",
-              "그림 안에 짧은 설명, 아래에 한 문장을 넣을 자리가 있습니다. 고객 수를 추정하지 않고 선 전체를 설명할 표현을 제안해 주세요. 거리 이름과 이동 방향 화살표는 유지할 수 있습니다. 한 주소에서 개별 소포를 건넨 순서를 나타내는 데 화살표를 쓰지는 않습니다."
+              "그림 안에 짧은 설명, 아래에 한 문장을 넣을 자리가 있습니다. 고객 수를 추정하지 않고 선 전체를 설명할 표현을 제안해 주세요. 두 정차 지점의 이름과 이동 방향 화살표는 유지할 수 있습니다. 한 주소에서 개별 소포를 건넨 순서를 나타내는 데 화살표를 쓰지는 않습니다."
             ]
           },
           {
@@ -6317,7 +6317,7 @@
                 "이후 개별 빵의 행선지"
               ]
             },
-            "explain": "(A) 거리 사이 이동 방향을 표시하고 같은 장소의 배부 순서는 표시하지 않는다.",
+            "explain": "(A) 정차 지점 사이의 이동 방향을 표시하고 같은 장소의 배부 순서는 표시하지 않는다.",
             "choiceOrder": [
               2,
               3,
@@ -6374,7 +6374,7 @@
             "title": "Inspection sheets from two delivery runs",
             "heading": [],
             "body": [
-              "The numbers below refer to distinct parcels that an inspector opened and examined at the receiving desk. “One tear” and “two tears” are separate groups; no parcel appears in more than one column. The parcel remaining intact in transit also appears in the total as “no tear.” Do not use the total number of notebooks in the mail sacks in place of the number of parcels inspected. Several sacks were passed directly to shops without being sampled."
+              "The numbers below refer to distinct parcels that an inspector opened and examined at the receiving desk. “One tear” and “two tears” are separate groups; no parcel appears in more than one column. Parcels that arrived intact are included in the “No tear” column. Do not use the total number of notebooks in the mail sacks in place of the number of parcels inspected. Several sacks were passed directly to shops without being sampled."
             ],
             "table": [
               [

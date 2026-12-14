@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 268,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -474,14 +474,14 @@
         "type": "wh",
         "q": "Where can the guest drummer warm up without being heard in the foyer?",
         "choices": [
-          "In the treated room below the stage.",
+          "In the soundproof rehearsal room below the stage.",
           "The guests warmed up after their walk.",
           "The foyer has space for the drum case."
         ],
         "ko": {
           "q": "초청 드러머가 로비에 소리가 들리지 않게 연습할 곳은 어디죠?",
           "choices": [
-            "무대 아래 방음 처리된 방이요.",
+            "무대 아래 방음 연습실에서요.",
             "손님들은 산책 후 몸을 녹였어요.",
             "로비에 드럼 케이스를 놓을 자리가 있어요."
           ]
@@ -3697,14 +3697,14 @@
     "5": [
       {
         "type": "vocab",
-        "q": "Only a supervisor can ------- the automatic limit and allow a fifth active reservation.",
+        "q": "Only a supervisor has permission to ------- the system’s automatic limit and approve a fifth active reservation.",
         "choices": [
-          "overcome",
+          "overstate",
           "override",
-          "overlook",
+          "oversee",
           "overhear"
         ],
-        "ko": "자동 한도를 무시하고 다섯 번째 예약을 허용할 수 있는 사람은 감독자뿐이다.",
+        "ko": "시스템의 자동 제한을 해제하고 다섯 번째 예약을 승인할 권한은 감독자에게만 있다.",
         "answer": 1,
         "explain": "(B) override. 규칙이나 시스템의 결정을 우선 권한으로 무효화하는 동사는 override다.",
         "difficulty": 3,

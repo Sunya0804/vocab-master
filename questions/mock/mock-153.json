@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 153,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -599,7 +599,7 @@
         "q": "Have we received consent to show the children's sketches online?",
         "choices": [
           "The children used pastel pencils.",
-          "All but one parent has returned the permission form.",
+          "All but one of the parents have returned their permission forms.",
           "The sketches fill two pages of the catalog."
         ],
         "ko": {
@@ -2823,7 +2823,7 @@
           },
           {
             "s": "M",
-            "t": "She'll bring padding to protect the floor, so you don't have to put a mat down ahead of time. Do please clear the narrow shelf beside the door, as it sticks into the space where the new pane needs to turn."
+            "t": "She'll bring padding to protect the floor, so you don't have to put a mat down ahead of time. Please move the narrow shelf away from the door so the installer has room to turn the pane."
           },
           {
             "s": "M",
@@ -2832,7 +2832,7 @@
         ],
         "scriptKo": [
           "안녕하세요. 솔트마시 유리의 휴고입니다. 사무실 문 교체용 유리판을 재단해 준비했습니다. 설치 기사는 수요일에 갈 수 있는데, 여덟 시 전에 계단 통행문을 열어 줄 사람이 필요합니다. 같은 날 오전 조금 뒤 작업자들이 중앙 복도를 봉쇄하면 기사가 유리를 들고 지나갈 수 없습니다.",
-          "기사가 바닥을 보호할 완충재를 가져갈 테니 매트를 먼저 깔아둘 필요는 없습니다. 다만 문 옆 좁은 선반은 유리판을 돌려야 할 공간으로 튀어나와 있으니 꼭 비워서 치워 주세요.",
+          "기사가 바닥을 보호할 완충재를 가져갈 테니 매트를 먼저 깔아둘 필요는 없습니다. 설치 기사가 유리판을 돌릴 공간이 필요하니 문 옆의 좁은 선반을 다른 곳으로 옮겨 주세요.",
           "그 이른 시간에 만날 수 있는 분이 없다면 화요일 오후 전까지 전화해서 더 늦은 날짜를 정하세요."
         ],
         "questions": [
@@ -2868,7 +2868,7 @@
             "q": "How should the customer prepare the area?",
             "choices": [
               "Lay down a protective mat",
-              "Clear the shelf by the door",
+              "Move the shelf away from the door",
               "Lock the stairwell entrance",
               "Take the old glass to the hallway"
             ],
@@ -4396,14 +4396,14 @@
             "type": "vocab",
             "choices": [
               "mutual",
-              "permanent",
+              "decorative",
               "gradual",
               "separate"
             ],
             "ko": {
               "choices": [
                 "상호의",
-                "영구적인",
+                "장식용의",
                 "점진적인",
                 "별도의"
               ]
@@ -4630,10 +4630,10 @@
         "difficulty": 2,
         "passageType": "email",
         "heading": [
-          "Subject: The two weights on your return label"
+          "Subject: Why the weight on your return label differs from your receipt"
         ],
         "headingKo": [
-          "제목: 반송 라벨의 두 가지 중량"
+          "제목: 반송 라벨과 영수증의 중량이 다른 이유"
         ],
         "paragraphs": [
           "You asked why the label on your return parcel shows a weight higher than the one on the sale receipt. Our receipt gives the weight of the glass bowl {1} its box. The shipping label gives the weight of the packed parcel, including the cardboard collar that protects the rim.",
@@ -4774,14 +4774,14 @@
             "type": "vocab",
             "choices": [
               "along",
-              "across",
+              "beyond",
               "behind",
               "apart"
             ],
             "ko": {
               "choices": [
                 "함께",
-                "가로질러",
+                "너머로",
                 "뒤에",
                 "따로"
               ]
@@ -5734,7 +5734,7 @@
             "heading": [],
             "body": [
               "Twelve years after the hill market moved indoors, the neighborhood library decided to publish a short recording of the old outdoor market. The recording had been made by a librarian walking slowly between the stalls. In one section her footsteps stopped, the stallholders' voices became faint, and there was a click. An editor proposed cutting out the pause, thinking she had switched the recorder off to buy something. [1] Removing the pause would make the piece livelier, but it might also remove information about her route.",
-              "Before deciding, archivist Lio compared the sound with the librarian's notebook. It said, “Step into the covered weigh-house; shut the wooden gate; hear the voices through the slats.” An old photograph showed that the weigh-house stood next to the last stall heard clearly on the recording. [2] The click was therefore more likely the gate closing than the recorder stopping. After the click a child's laugh could still be heard, which confirmed that the machine continued recording. [3]",
+              "Before deciding, archivist Lio compared the sound with the librarian's notebook. It said, “Step into the covered weigh-house; shut the wooden gate; hear the voices through the slats.” An old photograph showed that the weigh-house stood next to the last stall heard clearly on the recording. [2] The click was therefore more likely the gate closing than the recorder stopping. A child’s laugh began before the click and continued through it without a break. [3]",
               "The library kept the quiet section and added a short explanation to the listening notes. It did not add an imitation gate sound to make the event more obvious. Lio said the value lay in hearing the original change of space, not a modern guess at how loud the gate ought to have been. [4]"
             ]
           }
@@ -5745,7 +5745,7 @@
             "heading": [],
             "body": [
               "언덕 시장이 실내로 옮긴 지 12년 뒤 지역 도서관에서 옛 노천 시장 녹음을 짧게 공개하기로 했다. 사서가 가판대 사이를 천천히 걸으며 녹음한 것이었다. 어느 구간에서 발걸음이 멈추고 상인 목소리가 약해지더니 딸깍 소리가 났다. 편집자는 사서가 뭔가 사려고 녹음기를 껐을 것이라 보고 그 멈춤을 자르자고 했다. [1] 자르면 더 생동감 있겠지만 이동 경로에 관한 정보도 사라질 수 있었다.",
-              "기록 담당 리오는 결정 전 음향과 사서의 수첩을 비교했다. 수첩에는 ‘지붕 달린 계량소에 들어간다. 나무문을 닫는다. 틈 사이로 목소리가 들린다’고 적혔다. 옛 사진에서 계량소는 녹음에서 마지막으로 또렷하게 들린 매대 옆에 있었다. [2] 따라서 딸깍 소리는 녹음 정지보다 문이 닫힌 소리일 가능성이 컸다. 이후에도 아이 웃음소리가 들려 기계가 계속 녹음했음이 확인됐다. [3]",
+              "기록 담당 리오는 결정 전 음향과 사서의 수첩을 비교했다. 수첩에는 ‘지붕 달린 계량소에 들어간다. 나무문을 닫는다. 틈 사이로 목소리가 들린다’고 적혔다. 옛 사진에서 계량소는 녹음에서 마지막으로 또렷하게 들린 매대 옆에 있었다. [2] 따라서 딸깍 소리는 녹음 정지보다 문이 닫힌 소리일 가능성이 컸다. 아이의 웃음소리가 딸깍 소리 직전에 시작해 그 전후로 끊기지 않고 들렸다. [3]",
               "도서관은 조용한 부분을 남기고 감상 안내에 짧은 설명을 넣었다. 사건을 강조하려고 흉내 낸 문소리를 보태지는 않았다. 리오는 새로 추정한 문소리 크기가 아니라 실제 공간 변화의 원음을 듣는 것이 가치라고 말했다. [4]"
             ]
           }
@@ -5797,7 +5797,7 @@
                 "계량소 저울이 정확했다."
               ]
             },
-            "explain": "(A) 딸깍 소리 뒤에 실제 음향이 계속 기록돼 기계를 껐다는 설명을 반박한다. 누가 문을 닫았는지는 웃음만으로 알 수 없다.",
+            "explain": "(A) 아이의 웃음소리가 딸깍 소리 전후에 끊기지 않고 기록돼 기계를 껐다는 설명을 반박한다. 누가 문을 닫았는지는 웃음만으로 알 수 없다.",
             "choiceOrder": [
               2,
               0,
@@ -6205,7 +6205,7 @@
             "title": "A print for my sister and a question about samples",
             "heading": [],
             "body": [
-              "I plan to use the included cotton bag for my sister. My design is a dark outline of a pear, roughly the size of a playing card, with no shading. I also have a personal bag with a tiny cotton label and a waterproof outer surface. I was hoping to print the pear on that outside surface as a second copy, not on the label. I am willing to pay the extra setup charge, but I do not want to bring it if the surface cannot accept the print.",
+              "I plan to use the included cotton bag for my sister. My design is a pear drawn with a thick, dark outline, roughly the size of a playing card, with no shading. I also have a personal bag with a tiny cotton label and a waterproof outer surface. I was hoping to print the pear on that outside surface as a second copy, not on the label. I am willing to pay the extra setup charge, but I do not want to bring it if the surface cannot accept the print.",
               "My sister would also enjoy seeing how the design looked on paper before it went on the bag. If one of the two trial sheets turns out well, may I take it with me? I can stay until the ink is dry. I have seen workshops where all practice samples are collected for grading; I do not know whether yours does that. Please confirm what I can reasonably expect to take home. Mina"
             ]
           }
@@ -6223,7 +6223,7 @@
             "title": "동생 선물용 인쇄와 견본 문의",
             "heading": [],
             "body": [
-              "기본 면 가방은 여동생에게 줄 계획입니다. 디자인은 트럼프 카드 정도 크기의 짙은 배 윤곽으로 명암은 없습니다. 작은 면 라벨이 달렸으나 겉면은 방수인 개인 가방도 있습니다. 라벨이 아니라 그 겉면에 두 번째 배를 인쇄하고 싶었습니다. 추가 준비비를 낼 생각은 있지만 인쇄가 안 되는 표면이라면 가져가지 않겠습니다.",
+              "기본 면 가방은 여동생에게 줄 계획입니다. 디자인은 트럼프 카드 정도 크기의 배를 굵고 짙은 선으로 그렸으며 명암은 없습니다. 작은 면 라벨이 달렸으나 겉면은 방수인 개인 가방도 있습니다. 라벨이 아니라 그 겉면에 두 번째 배를 인쇄하고 싶었습니다. 추가 준비비를 낼 생각은 있지만 인쇄가 안 되는 표면이라면 가져가지 않겠습니다.",
               "동생은 가방에 찍기 전 종이에서는 어떻게 보였는지도 보고 싶어 합니다. 연습지 두 장 중 하나가 잘 나오면 가져가도 될까요? 잉크가 마를 때까지 있을 수 있습니다. 연습 견본을 모두 걷어 평가하는 수업도 봤지만 여기도 그런지는 모릅니다. 어떤 것을 가져갈 수 있는지 알려 주세요. 미나"
             ]
           }
@@ -6262,7 +6262,7 @@
             "choices": [
               "It requires no ink to dry.",
               "It covers a surface larger than a postcard.",
-              "It uses a bold small outline without fine shading.",
+              "It uses a thick outline in a small design without fine shading.",
               "It already has a waterproof coating."
             ],
             "answer": 2,
@@ -6271,7 +6271,7 @@
               "choices": [
                 "마를 잉크가 전혀 필요 없어서",
                 "엽서보다 넓은 면을 덮어서",
-                "작고 굵은 윤곽을 쓰며 세밀한 명암이 없어서",
+                "작은 그림에 굵은 윤곽을 쓰고 섬세한 명암이 없어서",
                 "이미 방수 코팅이 있어서"
               ]
             },

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 260,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -507,14 +507,14 @@
         "choices": [
           "The school ordered fresh writing paper.",
           "I printed the letters before class.",
-          "Look at the children's page from 1980."
+          "We published letters from local pupils in 1980."
         ],
         "ko": {
           "q": "지역 신문에 학생들의 편지가 실린 게 이번이 처음인가요?",
           "choices": [
             "학교에서 새 편지지를 주문했어요.",
             "수업 전에 편지들을 인쇄했어요.",
-            "1980년 어린이 지면을 보세요."
+            "1980년에 지역 학생들이 보낸 편지를 실었어요."
           ]
         },
         "answer": 2,
@@ -4335,16 +4335,16 @@
       },
       {
         "type": "verb",
-        "q": "Even if the old cabinet had arrived yesterday, it ------- through the new doorway without dismantling.",
+        "q": "Even if the old cabinet had arrived on time, it ------- through the new doorway during yesterday’s installation without being dismantled.",
         "choices": [
           "will not fit",
-          "cannot fit tomorrow",
+          "cannot fit",
           "is unlikely to fit",
           "could not have fitted"
         ],
-        "ko": "어제 기존 수납장이 도착했더라도 분해하지 않고는 새 출입구를 통과할 수 없었을 것이다.",
+        "ko": "기존 수납장이 제때 도착했더라도 분해하지 않고는 어제 설치 때 새 출입구를 통과할 수 없었을 것이다.",
         "answer": 3,
-        "explain": "(D) could not have fitted. 과거 실현되지 않은 불가능성을 나타내는 could not have fitted가 맞다.",
+        "explain": "(D) could not have fitted. 과거 사실과 다른 조건에서 불가능했을 결과를 나타내는 could not have fitted가 맞다.",
         "difficulty": 3,
         "id": "m-p5-260-29",
         "test": 260,

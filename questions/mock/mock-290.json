@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 290,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -598,20 +598,20 @@
         "type": "request",
         "q": "Please announce which part of tonight's planetarium program is live narration.",
         "choices": [
-          "I'll introduce the astronomer before she speaks.",
+          "I'll tell the audience which segment will be narrated live.",
           "Our narrator lives close to the planetarium.",
           "The program was printed before tonight's event."
         ],
         "ko": {
           "q": "오늘 천문관 프로그램에서 어느 부분이 실시간 해설인지 안내해 주세요.",
           "choices": [
-            "천문학자가 말하기 전에 소개할게요.",
+            "어느 구간에서 실시간으로 해설하는지 관객에게 안내할게요.",
             "해설자는 천문관 근처에 살아요.",
             "프로그램은 오늘 행사 전에 인쇄했어요."
           ]
         },
         "answer": 0,
-        "explain": "(A)가 정답이다. 실시간 해설 시작을 소개로 알린다.",
+        "explain": "(A)가 정답이다. 프로그램 중 어느 구간이 실시간 해설인지 관객에게 알리겠다는 응답이다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -4083,14 +4083,14 @@
       },
       {
         "type": "vocab",
-        "q": "Touch the parcel symbol to ------- the delivery note you saved earlier.",
+        "q": "Touch the parcel symbol to ------- the saved delivery note and view it without making changes.",
         "choices": [
           "retouch",
           "resolve",
           "rewrite",
           "retrieve"
         ],
-        "ko": "앞서 저장한 배송 메모를 불러오려면 소포 기호를 누르라.",
+        "ko": "저장한 배송 메모를 불러와 수정하지 않고 보려면 소포 아이콘을 누르세요.",
         "answer": 3,
         "explain": "(D) retrieve. 저장한 정보를 다시 찾아 화면에 불러오는 동사는 retrieve이다.",
         "difficulty": 2,

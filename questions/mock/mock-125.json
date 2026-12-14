@@ -3851,16 +3851,16 @@
    {
     "type": "vocab",
     "difficulty": 2,
-    "q": "Because the shipment record shows two identical entries for the same carton, please ------- one of them before closing the file.",
+    "q": "The shipment record lists the same carton twice. Please ------- one of the entries so that only one remains on file.",
     "choices": [
-     "retain",
+     "forward",
      "confirm",
      "delete",
      "highlight"
     ],
     "answer": 2,
-    "ko": "발송 기록에 동일한 상자 항목이 두 번 있으니 파일을 닫기 전에 하나를 삭제해 주세요.",
-    "explain": "“two identical entries for the same carton”이므로 중복분을 없애는 (C) delete가 맞다. (B)는 확인하다, (A)는 계속 남겨 두다, (D)는 강조하다라 중복 입력을 없애지 않는다. entry는 여기서 ‘기록에 입력한 항목’이다.",
+    "ko": "배송 기록에 같은 상자가 두 번 기재되어 있습니다. 기록에 한 건만 남도록 둘 중 하나를 삭제해 주세요.",
+    "explain": "(C) delete는 삭제한다는 뜻이다. 한 건만 남기려면 중복 항목을 삭제해야 한다. (A) 전달하다, (B) 확인하다, (D) 강조하다는 항목 수를 줄이지 않는다.",
     "id": "m-p5-125-30",
     "test": 125
    }
@@ -6202,24 +6202,24 @@
      },
      {
       "type": "detail",
-      "q": "Which board will be taken away this week?",
+      "q": "What does Ms. Penn say about the label on the board going back this week?",
       "choices": [
-       "PC17",
-       "PC20",
-       "PC11",
-       "PC19"
+       "It fell off when she lifted the board.",
+       "It has been replaced with a note.",
+       "It is inside the return form.",
+       "It is still attached underneath the board."
       ],
       "answer": 3,
       "ko": {
        "choices": [
-        "PC17",
-        "PC20",
-        "PC11",
-        "PC19"
+        "판을 들어 올릴 때 떨어졌다.",
+        "메모로 교체되었다.",
+        "반납 양식 안에 있다.",
+        "판 아래쪽에 그대로 붙어 있다."
        ],
-       "q": "이번 주에 어느 판을 가져갈 것인가?"
+       "q": "펜 씨에 따르면 이번 주에 반납할 판의 라벨은 어떤 상태인가?"
       },
-      "explain": "메일의 “only board PC19 is going back this week”에서 (D)가 맞다. (C)는 이미 반납했다고 했으며, (A)와 (B)는 월요일에 처리할 판들이다. go back은 여기서 물건이 ‘반납되다’다."
+      "explain": "(D) 이메일에서 라벨이 판 아래쪽에 그대로 붙어 있다고 했다. 판 번호를 적은 메모는 라벨을 대신한 것이 아니다."
      },
      {
       "type": "detail",
@@ -6609,5 +6609,6 @@
     "test": 125
    }
   ]
- }
+ },
+ "revision": 1
 }

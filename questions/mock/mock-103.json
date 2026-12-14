@@ -2114,14 +2114,14 @@
             "q": "What must the speakers avoid doing to the cabinet?",
             "choices": [
               "Passing a cable through the middle",
-              "Using an existing fastener",
+              "Reusing the existing screw holes",
               "Taking out the existing screws",
               "Making new holes"
             ],
             "ko": {
               "choices": [
                 "가운데로 케이블을 통과시키기",
-                "기존 고정 부품을 사용하기",
+                "기존 나사 구멍을 다시 사용하기",
                 "기존 나사를 빼기",
                 "구멍을 새로 뚫기"
               ],
@@ -3434,14 +3434,14 @@
         "difficulty": 2,
         "q": "The caller ------- the policy number when the office alarm interrupted the conversation.",
         "choices": [
-          "had been read",
+          "reads",
           "was reading",
           "will read",
-          "has been read"
+          "will be reading"
         ],
         "answer": 1,
         "ko": "사무실 경보가 통화를 끊었을 때 전화한 사람은 보험 번호를 읽고 있었다.",
-        "explain": "(B) 경보가 대화를 중단한 과거 시점에 번호를 읽고 있었으므로 was reading이다. (C)는 미래, (D)와 (A)는 caller가 읽히는 대상이 되는 수동이다. interrupt는 ‘진행 중인 일을 끊다’라는 뜻이다."
+        "explain": "(B) 사무실 경보가 통화를 방해한 과거 시점에 발신자가 보험 번호를 읽는 중이었으므로 과거진행형 was reading이 맞다. (A)는 현재, (C)는 미래, (D)는 미래진행형이다."
       },
       {
         "id": "m-p5-103-05",
@@ -6267,5 +6267,6 @@
         ]
       }
     ]
-  }
+  },
+  "revision": 1
 }

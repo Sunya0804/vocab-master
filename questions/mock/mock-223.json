@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 223,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -2923,11 +2923,11 @@
         "script": [
           {
             "s": "M",
-            "t": "The two shelves inside this former ticket booth are almost at the same height. The lower one isn't worn because clerks rested their arms on it. It held a row of stamp pads that different workers moved from left to right as the day went on. At the far right there was an empty pad for checks that didn't need ink. A space could be a decision. We've reproduced that arrangement beside the wall chart. You may move the replica pads to learn how the clerks changed tasks, but please do not slide the glass cover over the printed ledger beside them."
+            "t": "The two shelves inside this former ticket booth are almost at the same height. The lower one isn't worn because clerks rested their arms on it. It held a row of stamp pads that different workers moved from left to right as the day went on. Clerks left the last slot empty when no stamp was required. That gap was a signal. We've reproduced that arrangement beside the wall chart. You may move the replica pads to learn how the clerks changed tasks, but please do not slide the glass cover over the printed ledger beside them."
           }
         ],
         "scriptKo": [
-          "옛 매표소 선반 두 개는 높이가 거의 같습니다. 아래는 팔을 받쳐 닳은 게 아니라 직원이 하루 중 왼쪽에서 오른쪽으로 옮긴 인주를 뒀습니다. 끝 오른쪽 빈 인주에는 잉크가 필요 없는 확인 건을 나타냈습니다. 빈 곳도 결정의 표시였죠. 벽 차트 옆에 그 배열을 복제했습니다. 직원이 절차를 바꾼 방식을 알려면 복제 패드를 옮겨도 되지만 옆의 장부 유리 덮개는 밀지 마세요."
+          "옛 매표소 선반 두 개는 높이가 거의 같습니다. 아래는 팔을 받쳐 닳은 게 아니라 직원이 하루 중 왼쪽에서 오른쪽으로 옮긴 인주를 뒀습니다. 도장을 찍을 필요가 없을 때는 맨 끝 칸을 비워 두었습니다. 그 빈칸은 일종의 신호였죠. 벽 차트 옆에 그 배열을 복제했습니다. 직원이 절차를 바꾼 방식을 알려면 복제 패드를 옮겨도 되지만 옆의 장부 유리 덮개는 밀지 마세요."
         ],
         "questions": [
           {
@@ -2959,7 +2959,7 @@
           },
           {
             "type": "intention",
-            "q": "What does “A space could be a decision” mean?",
+            "q": "What does the speaker mean by “That gap was a signal”?",
             "choices": [
               "A clerk chose not to open the booth.",
               "The wall chart was lost during restoration.",
@@ -2967,16 +2967,16 @@
               "An empty position indicated that no ink was needed."
             ],
             "ko": {
-              "q": "‘빈 곳도 결정의 표시였죠’는 무슨 뜻인가?",
+              "q": "화자가 “그 빈칸은 일종의 신호였죠”라고 말한 이유는 무엇인가?",
               "choices": [
                 "직원이 매표소를 열지 않기로 했다.",
                 "복원 중 벽 차트를 잃었다.",
                 "손상으로 선반에 물건을 줄여야 했다.",
-                "빈 위치가 잉크가 필요 없다는 신호였다."
+                "빈칸은 도장을 찍을 필요가 없다는 뜻이었다."
               ]
             },
             "answer": 3,
-            "explain": "(D)가 정답이다. 잉크 없는 위치도 확인 작업에서 도장이 필요 없다는 뜻을 담았다.",
+            "explain": "(D)가 정답이다. 직원들이 마지막 칸을 비워 두면 도장을 찍지 않아도 된다는 뜻이었다.",
             "choiceOrder": [
               3,
               2,
@@ -3851,16 +3851,16 @@
       },
       {
         "type": "pronoun",
-        "q": "After completing one cycle of mentoring, a volunteer may sign up for -------.",
+        "q": "After completing one cycle of mentoring, a volunteer may sign up for -------, for a maximum of two cycles in all.",
         "choices": [
           "others",
-          "ours",
-          "each",
+          "otherwise",
+          "each other",
           "another"
         ],
-        "ko": "멘토링 한 주기를 마친 후 자원봉사자는 다음 주기를 하나 더 신청할 수 있다.",
+        "ko": "자원봉사자는 멘토링 한 주기를 마친 뒤 한 번 더 신청해 총 두 주기까지 참여할 수 있다.",
         "answer": 3,
-        "explain": "(D) another. 이미 한 주기에 이어 다른 한 주기를 대신하는 말은 another다.",
+        "explain": "(D) another는 앞서 언급한 멘토링 주기 하나를 더 가리킨다. 총 두 주기까지만 가능하므로 복수인 others는 쓸 수 없다. otherwise는 부사이고, each other는 서로를 가리킨다.",
         "difficulty": 2,
         "id": "m-p5-223-06",
         "test": 223,
@@ -3873,16 +3873,16 @@
       },
       {
         "type": "prep-conj",
-        "q": "No payment ------- travel expenses is offered to the volunteer mentors.",
+        "q": "Volunteer mentors must cover all expenses ------- travel costs, which the program reimburses.",
         "choices": [
-          "including",
-          "on top of",
+          "included",
+          "instead",
           "other than",
-          "alongside"
+          "regardless"
         ],
-        "ko": "자원봉사 멘토에게는 교통비를 제외한 어떠한 보수도 지급하지 않는다.",
+        "ko": "자원봉사 멘토는 프로그램에서 환급해 주는 교통비 이외의 모든 비용을 직접 부담해야 한다.",
         "answer": 2,
-        "explain": "(C) other than. 유일하게 지급되는 항목을 예외로 드는 other than이 맞다.",
+        "explain": "(C) other than은 ‘~ 이외의’라는 뜻이다. 프로그램에서 교통비를 환급하므로 멘토가 부담할 항목에서 제외한다. instead와 regardless는 뒤에 of가 있어야 명사구를 이끌 수 있고 included는 이 자리에서 예외를 나타내지 못한다.",
         "difficulty": 2,
         "id": "m-p5-223-07",
         "test": 223,
@@ -6894,7 +6894,7 @@
             "title": "오후 방문자에게 견본 검토실 배정",
             "heading": [],
             "body": [
-              "직물 시험 사무실에는 디자이너가 자연광 전구 아래에서 견본을 보는 작은 방이 있습니다. 고객 일부는 창고의 별도 회의를 마친 뒤 그 방을 쓰려 합니다. 예약 시작 뒤 15분 이상 방을 비워 기다릴 수는 없습니다. 디자이너가 그 시간에 못 오면 다음 고객을 기다리게 하지 말고 늦은 시간대로 옮깁니다. 직물 폴더에 든 견본은 볼 수 있지만 주인 없는 상자는 들어가지 않아 배송 창구에 둬야 합니다.",
+              "직물 시험 사무실에는 디자이너가 자연광 전구 아래에서 견본을 보는 작은 방이 있습니다. 고객 일부는 창고의 별도 회의를 마친 뒤 그 방을 쓰려 합니다. 예약 시작 시각이 지나면 최대 15분까지만 방을 비워 두고 기다립니다. 디자이너가 그 시간에 못 오면 다음 고객을 기다리게 하지 말고 늦은 시간대로 옮깁니다. 직물 폴더에 든 견본은 볼 수 있지만 주인 없는 상자는 들어가지 않아 배송 창구에 둬야 합니다.",
               "자르거나 다른 천에 붙이는 일이 있을 때만 별도 작업대를 예약합니다. 직원은 조명 검토실에 치수 띠를 가져올 수 있습니다. 비슷한 색 두 개를 비교할 때 바깥빛으로 색이 달라 보이지 않도록 사용 중 커튼을 닫습니다."
             ]
           },
@@ -6965,7 +6965,7 @@
                 "오 분"
               ]
             },
-            "explain": "(A) 예약 시작 후 15분 이상은 비워 두지 않는다.",
+            "explain": "(A) 예약 시작 시각에서 15분을 넘겨서는 기다려 주지 않으므로 최대 15분까지 늦을 수 있다.",
             "choiceOrder": [
               0,
               3,

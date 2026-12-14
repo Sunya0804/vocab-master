@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 126,
   "parts": {
@@ -773,7 +773,7 @@
         "ko": {
           "choices": [
             "다른 편집본을 아직 못 받았어요.",
-            "네, 계정에 사용 가능한 적립금이 있어요.",
+            "네, 계좌에 쓸 수 있는 신용 한도가 남아 있어요.",
             "개막식은 밖에서 시작해요."
           ],
           "q": "오프닝 크레디트 두 버전을 비교해 봤나요?"
@@ -1428,7 +1428,7 @@
               ],
               "q": "무엇 때문에 대화가 시작됐는가?"
             },
-            "explain": "(D) ‘lists someone else's account number’는 새 청구서에 다른 팀의 계정 번호가 적혀 있다는 뜻이다. (A)는 장비 목록 자체에는 문제가 없다고 했다, (B)는 공급자가 예약을 취소하지 않았다, (C)는 대여비는 이미 재무팀이 승인했다. ‘invoice’는 거래 금액을 청구하는 청구서다."
+            "explain": "(D) ‘lists someone else's account number’는 새 청구서에 다른 팀의 계정 번호가 적혀 있다는 뜻이다. (A)는 장비 목록 자체에는 문제가 없다고 했다, (B)는 예약은 취소되지 않았으며 조명팀 계정으로 접수됐다, (C)는 대여비는 이미 재무팀이 승인했다. ‘invoice’는 거래 금액을 청구하는 청구서다."
           },
           {
             "type": "suggest",
@@ -2646,7 +2646,7 @@
           },
           {
             "s": "M",
-            "t": "One stove will do."
+            "t": "One setup will do."
           },
           {
             "s": "M",
@@ -2661,7 +2661,7 @@
           "주말 워크숍 등록을 열기 전에 지난 기획 회의에서 나온 문제를 정리하고 싶습니다.",
           "등록 페이지 초안에는 서로 다른 오전 수업 두 개가 나와 있으나 두 강사 모두 시연에 같은 작업대와 위쪽 카메라가 필요합니다.",
           "참석자를 별도 강의실에 배치할 공간은 있지만 시간 안에 같은 설비를 두 벌 갖출 수는 없습니다.",
-          "화구 하나면 됩니다.",
+          "설비는 한 세트면 됩니다.",
           "두 번째 강사는 카메라를 다시 맞출 시간 30분만 주면 점심 뒤에 시작할 수 있다고 했습니다.",
           "오늘 늦게 초대장을 보내기 전에 등록 페이지에서 일정을 그렇게 수정해 주세요."
         ],
@@ -2690,12 +2690,12 @@
           },
           {
             "type": "intention",
-            "q": "What does the speaker mean by “One stove will do”?",
+            "q": "What does the speaker mean by “One setup will do”?",
             "choices": [
               "The instructors can share a setup at different times.",
               "The workshop should enroll a smaller group.",
               "Each instructor can demonstrate a simpler recipe.",
-              "An extra camera is unnecessary for cooking lessons."
+              "The cameras must be replaced before class."
             ],
             "answer": 0,
             "ko": {
@@ -2703,11 +2703,11 @@
                 "강사들이 다른 시간에 같은 설비를 써도 된다.",
                 "워크숍 참가자 수를 줄이면 된다.",
                 "강사마다 더 간단한 조리법을 시연하면 된다.",
-                "요리 수업에는 카메라를 더 둘 필요가 없다."
+                "수업 전에 카메라를 교체해야 한다."
               ],
-              "q": "화자가 “화구 하나면 됩니다”라고 말한 뜻은 무엇인가?"
+              "q": "화자가 “설비는 한 세트면 됩니다”라고 말한 뜻은 무엇인가?"
             },
-            "explain": "(A) ‘The second instructor ... can start after lunch’가 뒷받침하듯 ‘One stove will do’는 시간을 나눠 시연 설비 한 세트를 공유하자는 뜻이다. (B)는 수강 인원을 줄이자는 말은 없다, (C)는 시연 메뉴의 난이도를 바꾸지 않는다, (D)는 카메라를 없애기보다 다음 강사가 설정을 다시 맞춘다. ‘will do’는 해당 용도에 충분하다는 뜻이다."
+            "explain": "(A) 두 번째 강사가 점심 후에 시작할 수 있으므로 두 강사가 시간을 나누어 같은 설비를 쓸 수 있다. 카메라는 설정만 다시 맞추면 되므로 교체할 필요가 없다. will do는 이 용도로 충분하다는 뜻이다."
           },
           {
             "type": "suggest",
@@ -3737,7 +3737,7 @@
         ],
         "answer": 0,
         "ko": "교육 진행자는 새 녹음 조작 장치를 짧게 시연했다.",
-        "explain": "(A) ‘a brief ... of’에서 설명자가 한 번 보여 준 시연을 뜻하는 명사가 필요하다. (B)는 demonstrative는 감정을 표현하거나 무엇을 나타낸다는 형용사다, (C)는 demonstrate는 시연하다는 동사다, (D)는 demonstrably는 입증될 정도로라는 부사다. ‘demonstration’은 직접 보여 주는 시연이다."
+        "explain": "(A) gave a brief ___ of에서 a brief 뒤에는 명사가 온다. demonstration은 장치를 직접 작동해 보여 주는 시연이다. demonstrative는 형용사, demonstrate는 ‘시연하다’라는 동사, demonstrably는 부사다."
       },
       {
         "id": "m-p5-126-20",
@@ -3833,7 +3833,7 @@
         ],
         "answer": 3,
         "ko": "비상구의 밝은 스티커는 하역장 맨 끝에서도 여전히 또렷이 보인다.",
-        "explain": "(D) ‘is still clearly’ 뒤에서 출입구 스티커의 상태를 나타내는 형용사 visible이 올 자리다. (A)는 visibly는 부사라 clearly 뒤에 상태 보어가 되지 못한다, (B)는 visibility는 명사다, (C)는 visualize는 마음속에 그리다는 동사다. ‘visible from’은 지정한 위치에서 보인다는 뜻이다."
+        "explain": "(D) ‘is still clearly’ 뒤에서 출입구 스티커의 상태를 나타내는 형용사 visible이 올 자리다. (A)는 visibly는 부사라 clearly 뒤에 상태 보어가 되지 못한다, (B)는 visibility는 명사다, (C)는 visualize는 ‘마음속에 그리다’라는 뜻의 동사다. ‘visible from’은 지정한 위치에서 보인다는 뜻이다."
       },
       {
         "id": "m-p5-126-26",

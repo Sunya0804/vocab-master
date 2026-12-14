@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 163,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -689,14 +689,14 @@
       },
       {
         "type": "statement",
-        "q": "The late screening is sold out, but the matinee still has a waiting list button.",
+        "q": "The matinee still has seats available, but its booking page says “Join the waiting list.”",
         "choices": [
           "Let's check which show the button actually opens.",
           "I saw the late show on Saturday.",
           "Let's check the two o'clock start time first."
         ],
         "ko": {
-          "q": "심야 상영은 매진인데 낮 상영 쪽에도 대기 신청 버튼이 남아 있어요.",
+          "q": "낮 공연 좌석이 아직 남았는데 예약 페이지에는 “대기 명단 등록”이라고 나와요.",
           "choices": [
             "버튼을 누르면 실제로 어느 회차가 뜨는지 확인하죠.",
             "저는 토요일에 심야 상영을 봤어요.",
@@ -3641,7 +3641,7 @@
         "questions": [
           {
             "type": "reason",
-            "q": "Why should runners look at the seating chart?",
+            "q": "Why should staff check the seating chart before putting meals on the shelves?",
             "choices": [
               "All paper tickets have been removed.",
               "The window tables are closed at lunch.",
@@ -3649,7 +3649,7 @@
               "Some tables have been moved."
             ],
             "ko": {
-              "q": "음식을 나르는 직원은 왜 좌석 배치도를 봐야 하는가?",
+              "q": "직원은 왜 음식을 선반에 놓기 전에 좌석 배치도를 확인해야 하는가?",
               "choices": [
                 "종이 주문표를 전부 치웠다.",
                 "점심시간에 창가 테이블을 쓰지 않는다.",
@@ -4526,11 +4526,11 @@
         ],
         "paragraphs": [
           "Thank you for printing the welcoming speech in large type. There are two readers: the mayor will speak in the town hall, while an interpreter in a side room will translate the speech into Korean. Sending one copy to the hall is not {1}, since the interpreter cannot see the mayor's page from the side room.",
-          "Please print a second copy with precisely the same line breaks. The mayor may sometimes pause halfway down a page. {2} A signal such as “page two, line six” will then help the interpreter resume in the right place. Do not reformat the second copy to save paper {3} both readers have finished. The two copies must stay {4} until then."
+          "Please print a second copy with precisely the same line breaks. The mayor may sometimes pause halfway down a page. {2} A signal such as “page two, line six” will then help the interpreter resume in the right place. Please don’t change the line breaks {3} both speakers have finished reading. The two copies must stay {4} until then."
         ],
         "paragraphsKo": [
           "환영사를 큰 글자로 인쇄해 주셔서 감사합니다. 시장은 시청 회관에서 말하고 통역사는 옆방에서 한국어로 옮깁니다. 옆방에서는 시장의 종이를 볼 수 없으므로 회관에 한 부만 보내는 것으로는 {1}충분하지 않습니다.",
-          "줄바꿈까지 같은 사본 하나를 더 인쇄해 주세요. 시장이 페이지 중간에서 잠시 멈출 수도 있습니다. {2}두 사본의 각 줄에 같은 방식으로 번호를 매겨 주세요. 그러면 ‘2쪽 6행’ 같은 신호로 통역사가 올바른 위치에서 다시 시작할 수 있습니다. 두 사람이 다 읽기 {3}전에 종이를 아끼려고 두 번째 사본의 서식을 바꾸지 마세요. 그때까지 두 사본은 {4}동일해야 합니다."
+          "줄바꿈까지 같은 사본 하나를 더 인쇄해 주세요. 시장이 페이지 중간에서 잠시 멈출 수도 있습니다. {2}두 사본의 각 줄에 같은 방식으로 번호를 매겨 주세요. 그러면 ‘2쪽 6행’ 같은 신호로 통역사가 올바른 위치에서 다시 시작할 수 있습니다. 두 사람이 다 읽기 {3}전에 줄바꿈을 바꾸지 마세요. 그때까지 두 사본은 {4}동일해야 합니다."
         ],
         "questions": [
           {
@@ -5587,7 +5587,7 @@
               {
                 "time": "16:06",
                 "name": "Mia",
-                "t": "It says Sunday the eighth, morning only. The manager has written her name on the eighth as well. I copied it one square to the left of where it belonged on our version, because I was matching squares by eye rather than reading the numbers. No one else is listed in Sunday's morning slot."
+                "t": "It says Sunday the eighth, morning only. The manager has written her name on the eighth as well. I meant to put her name in the last column of our calendar, but I wrote it one box too far to the left. No one else is listed in Sunday's morning slot."
               },
               {
                 "time": "16:09",
@@ -5608,7 +5608,7 @@
             "lines": [
               "매장 인쇄 근무표에는 엘라가 7일 근무한다고 나와요. 관리자 작은 달력에서 베꼈는데 엘라는 토요일이 아니라 일요일로 합의했대요. 서로 다른 주를 보는 걸까요?",
               "달력 두 개를 나란히 두고 열 위의 요일을 읽어 봐요. 관리자 달력의 첫 열은 일요일이고 매장 양식은 월요일부터 시작해요. 한 줄에서 같은 위치라고 같은 요일을 뜻하지 않아요. 엘라가 쓴 요청에는 뭐라고 되어 있죠?",
-              "일요일 8일 오전만이라고 되어 있어요. 관리자도 8일에 이름을 적었네요. 저는 숫자를 읽지 않고 칸 모양으로 맞추다 새 양식에서 한 칸 왼쪽에 복사했어요. 일요일 오전에는 다른 직원이 없어요.",
+              "일요일 8일 오전만이라고 되어 있어요. 관리자도 8일에 이름을 적었네요. 우리 달력의 마지막 열에 엘라 이름을 적으려다가 한 칸 왼쪽에 적었어요. 일요일 오전에는 다른 직원이 없어요.",
               "그러면 근무를 새로 협의하는 게 아니라 옮겨 적은 것을 고치는 거예요. 이름을 8일 오전으로 옮기고 오후는 비워 두세요. 안전하게 한다고 이틀 모두 표시하면 한 번만 합의했는데 두 번 근무로 보일 거예요.",
               "퇴근 전에 출력물을 바꾸고 수정한 날짜 사진을 관리자에게 보낼게요. 관리자 작은 달력은 고칠 필요가 없어요. 매장 양식으로 옮기는 과정에서 잘못됐으니까요."
             ]
@@ -5733,7 +5733,7 @@
         "passages": [
           {
             "type": "article",
-            "title": "Why a pottery shop stopped counting boxes",
+            "title": "Why a pottery shop stopped using box counts to check deliveries",
             "heading": [],
             "body": [
               "The owner of a pottery shop used to judge its busiest delivery day by counting empty boxes beside the back door. A large pile generally meant that many bowls had arrived. One spring the pile suddenly became smaller, although the display shelves looked as full as before. [1] The owner thought the supplier might have sent fewer bowls without mentioning a change to the order. Before asking for a credit, she checked the delivery slips for the two previous weeks.",
@@ -5744,7 +5744,7 @@
         ],
         "passagesKo": [
           {
-            "title": "도자기 가게가 상자 수 대신 다른 것을 세는 이유",
+            "title": "도자기 가게가 납품량을 상자 수로 확인하지 않게 된 이유",
             "heading": [],
             "body": [
               "한 도자기 가게 주인은 뒷문 옆 빈 상자를 세고 언제 가장 많은 물건이 왔는지 판단했다. 보통 더미가 크면 그릇도 많이 들어온 것이었다. 어느 봄, 진열 선반은 예전처럼 차 있는데 상자 더미가 갑자기 작아졌다. [1] 주인은 공급사가 알리지 않고 그릇을 덜 보냈을 가능성을 떠올렸다. 할인 정산을 요구하기 전에 전 2주의 납품표를 확인했다.",
@@ -6799,7 +6799,7 @@
             "heading": [],
             "body": [
               "The booking desk checked the Friday file on Wednesday afternoon. It contained the form with three player names and the note replacing Uma with Lee. The clerk changed the list to Kira, Dae and Lee, then sent a message headed “Friday confirmed” giving Room C, table 6. The message addressed Kira as the contact. A copy went into the Friday booking file and no separate fourth place was entered under Kira's name.",
-              "The automatic response sent when the online form first arrived said only that Friday was the team's preference. It showed no table number. The Thursday file, which is separate, still contains last month's result and its own table confirmation. We do not delete past results when a familiar team returns, but an old confirmation does not override a later one for another session."
+              "The first automatic response acknowledged receipt of the online form, named Green Gate as the team, and listed Friday as its preferred evening. It showed no table number. The Thursday file, which is separate, still contains last month's result and its own table confirmation. We do not delete past results when a familiar team returns, but an old confirmation does not override a later one for another session."
             ]
           }
         ],
@@ -6825,7 +6825,7 @@
             "heading": [],
             "body": [
               "수요일 오후 예약 데스크가 금요일 파일을 확인했다. 세 이름이 있는 양식과 우마를 리로 바꾸는 메모가 있었다. 직원은 키라·대·리로 수정한 뒤 ‘금요일 확정’ 제목에 C실 6번 탁자를 적어 연락 담당자 키라에게 보냈다. 금요일 예약 기록에 사본을 남겼고 키라 이름으로 별도의 네 번째 자리를 만들지 않았다.",
-              "처음 양식이 들어왔을 때 자동 답신에는 금요일 희망이라고만 쓰였고 탁자 번호가 없었다. 별도의 목요일 파일에는 지난달 결과와 그때의 탁자 확정이 남아 있다. 다시 오는 팀의 옛 결과를 지우지는 않지만 이전 확정이 다른 회차의 새 확정을 대신하지는 않는다."
+              "첫 자동 답신에는 온라인 신청서 접수 사실과 팀명 그린 게이트, 희망 요일인 금요일이 적혀 있었다. 탁자 번호는 없었다. 별도의 목요일 파일에는 지난달 결과와 그때의 탁자 확정이 남아 있다. 다시 오는 팀의 옛 결과를 지우지는 않지만 이전 확정이 다른 회차의 새 확정을 대신하지는 않는다."
             ]
           }
         ],
@@ -6915,7 +6915,7 @@
             "type": "detail",
             "q": "What did the first automatic response lack?",
             "choices": [
-              "A reference to the requested evening",
+              "The team's name",
               "The team's preference for Friday",
               "A record that a form had arrived",
               "A table number"
@@ -6924,13 +6924,13 @@
             "ko": {
               "q": "첫 번째 자동 답신에는 무엇이 없었는가?",
               "choices": [
-                "신청한 저녁 회차 언급",
+                "팀 이름",
                 "금요일 희망",
                 "신청이 접수됐다는 내용",
                 "탁자 번호"
               ]
             },
-            "explain": "(D) 자동 답신은 금요일 희망만 기록했고 방·탁자 확정 단계가 아니었다.",
+            "explain": "(D) 첫 자동 답신은 접수 사실과 팀명, 금요일 희망을 알렸지만 탁자 번호는 나중에 확정 메시지에서 안내했다.",
             "choiceOrder": [
               2,
               1,

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 205,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -3968,7 +3968,7 @@
         ],
         "ko": "모든 가구의 온수 공급이 복구되어 임시 샤워장이 더는 필요하지 않다.",
         "answer": 1,
-        "explain": "(B) has been restored. 복구된 현재 결과이며 온수가 복구를 받는 관계라 현재완료 수동태다.",
+        "explain": "(B) has been restored. 온수 공급이 복구되었고 그 결과 지금 임시 샤워장이 필요 없다는 뜻이므로 현재완료 수동태를 쓴다.",
         "difficulty": 2,
         "id": "m-p5-205-12",
         "test": 205,
@@ -4120,7 +4120,7 @@
           "remote",
           "chronic"
         ],
-        "ko": "한 곳을 제외하면 모두 입주했으며 비어 있는 집은 관람을 시작하기 전에 새로 칠하고 있다.",
+        "ko": "한 곳을 빼고는 모두 입주한 상태다. 빈집은 집을 보러 오는 사람들에게 공개하기 전에 새로 칠하고 있다.",
         "answer": 0,
         "explain": "(A) vacant. occupied와 반대되는 빈집의 상태는 vacant다.",
         "difficulty": 2,
@@ -4292,13 +4292,13 @@
         "q": "If the first proposed viewing time is inconvenient, the agent can suggest -------.",
         "choices": [
           "theirs",
-          "others",
+          "other",
           "anyone",
           "another"
         ],
         "ko": "첫 방문 시간이 불편하면 중개인이 다른 시간 하나를 제안할 수 있다.",
         "answer": 3,
-        "explain": "(D) another. 여러 후보 중 다른 시간 하나를 대신하는 대명사는 another다.",
+        "explain": "(D) another는 앞에서 언급한 것과 다른 방문 시간 하나를 가리킨다. other가 같은 뜻으로 단독으로 쓰일 수는 없다.",
         "difficulty": 2,
         "id": "m-p5-205-27",
         "test": 205,
@@ -5638,21 +5638,21 @@
           },
           {
             "type": "detail",
-            "q": "Why is the café asking for an earlier decision today?",
+            "q": "What has the kitchen requested for today’s lunch order?",
             "choices": [
-              "Reception closes before the café opens.",
-              "The interview panel has grown to six members.",
-              "The train will not run after midday.",
-              "The kitchen wants a firm count by eleven."
+              "An earlier closing time for reception",
+              "A sixth meal for the interview panel",
+              "The train schedule for the afternoon",
+              "A final meal count by eleven"
             ],
             "answer": 3,
             "ko": {
-              "q": "오늘 카페에서 더 이른 결정을 요구하는 사정은?",
+              "q": "주방에서는 오늘 점심 주문과 관련해 무엇을 요청했는가?",
               "choices": [
-                "카페 개점 전에 접수처가 닫는다.",
-                "면접위원이 여섯 명으로 늘었다.",
-                "정오 이후에는 기차가 운행하지 않는다.",
-                "주방이 열한 시까지 확정 수량을 원한다."
+                "접수처 조기 마감",
+                "면접위원을 위한 여섯 번째 식사",
+                "오후 열차 시간표",
+                "열한 시까지 확정된 식사 수량"
               ]
             },
             "explain": "(D) 보통 추가 주문은 정오까지지만 오늘은 열한 시까지 수량 확정이 필요하다.",

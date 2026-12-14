@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 189,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -1130,7 +1130,7 @@
             "type": "reason",
             "q": "Why is the filename insufficient?",
             "choices": [
-              "A French filename may contain English-only audio.",
+              "A file with a French name may contain only English audio.",
               "The two talks have different lengths listed.",
               "Neither recording has a file name.",
               "The coordinator asked for a written translation."
@@ -1138,7 +1138,7 @@
             "ko": {
               "q": "파일명만으로 부족한 이유는 무엇인가?",
               "choices": [
-                "프랑스어 파일명 안에 영어만 나올 수 있다.",
+                "파일명이 프랑스어여도 녹음은 전부 영어일 수 있다.",
                 "두 강연에 표시된 길이가 다르다.",
                 "두 녹음 모두 파일명이 없다.",
                 "담당자가 서면 번역을 요청했다."
@@ -1802,7 +1802,7 @@
               "The floor plan has no room numbers.",
               "The cabinet was replaced this morning.",
               "It describes door colors but not keys.",
-              "The rooms were rearranged this spring."
+              "Both locks were replaced this spring."
             ],
             "ko": {
               "q": "여기서 작년 목록을 믿기 어려운 이유는 무엇인가?",
@@ -1810,11 +1810,11 @@
                 "배치도에 방 번호가 없다.",
                 "오늘 아침 보관함을 바꿨다.",
                 "문 색만 있고 열쇠가 나오지 않는다.",
-                "올봄에 방 배치가 달라졌다."
+                "올봄 두 자물쇠를 모두 교체했다."
               ]
             },
             "answer": 3,
-            "explain": "(D)가 맞다. 올봄 방 배치 변경이 있어 예전 열쇠 목록을 그대로 신뢰할 수 없다.",
+            "explain": "(D) 올봄 두 자물쇠를 바꿨으므로 작년 열쇠 목록의 번호를 그대로 믿을 수 없다.",
             "choiceOrder": [
               2,
               0,
@@ -1847,7 +1847,7 @@
           },
           {
             "s": "M",
-            "t": "The two rooms were rearranged this spring. A label copied from that list would only repeat an assumption."
+            "t": "We replaced both locks this spring. A label copied from that list would only repeat an assumption."
           }
         ],
         "scriptKo": [
@@ -1856,7 +1856,7 @@
           "대신 방 번호를 쓸까요?",
           "네. 배치도의 방 번호는 고정돼요. 새 태그를 만들기 전 관리인과 각 열쇠를 실제 자물쇠에 시험하세요.",
           "작년 열쇠 목록에서 번호를 베끼면 안 돼요?",
-          "올봄 두 방을 재배치했어요. 그 목록을 복사하면 추측만 옮기는 거예요."
+          "올봄 두 자물쇠를 모두 교체했어요. 그 목록을 복사하면 추측만 옮기는 거예요."
         ],
         "graphic": null,
         "id": "m-p3-189-07",
@@ -2472,7 +2472,7 @@
         "script": [
           {
             "s": "W",
-            "t": "The rowing club is ordering a rain cover for a pair of oars kept together in one bag. The pair measures one hundred eighty centimeters from end to end."
+            "t": "The rowing club needs one waterproof bag for a pair of oars. The pair measures one hundred eighty centimeters from end to end."
           },
           {
             "s": "M",
@@ -2492,7 +2492,7 @@
           }
         ],
         "scriptKo": [
-          "조정 동호회에서 노 한 쌍을 가방 하나에 넣을 비 덮개를 주문해요. 함께 놓은 노 길이가 끝에서 끝까지 180센티예요.",
+          "조정 동호회에서 노 한 쌍을 함께 넣을 방수 가방 하나가 필요해요. 함께 놓은 노 길이가 끝에서 끝까지 180센티예요.",
           "업체 말로는 끝 덮개를 닫으려면 노보다 전체 5센티 이상 여유가 필요해요. 양끝마다 5센티가 아니고요.",
           "끝이 열린 망인 모델은요?",
           "빼세요. 실외 거치대에 두니까 끝이 막힌 방수가 필요해요. 거치대가 깊지 않아 적합한 것 중 가장 짧게 고르세요.",
@@ -2633,7 +2633,7 @@
           },
           {
             "s": "W",
-            "t": "It's already included in the slots the dispatcher marked available. Just choose the available slot in the right interval. Don't pick a blank-looking slot marked held, since another driver is using it."
+            "t": "It's already included in the slots the dispatcher marked available. Just choose the available slot in the right interval. Don't pick the slot marked Held; it's reserved for another driver."
           },
           {
             "s": "M",
@@ -2644,7 +2644,7 @@
           "오후 배송 일정이 바뀌었어요. 도서관은 학교 뒤, 시장 전에 받아야 해요. 기존 약속을 바꾸지 않고 어디 넣을까요?",
           "경로표에는 고정 시각이 있어요. 도서관은 두 정차 사이에 비어 있는 시간 하나가 필요하고 둘 중 하나와 합칠 수는 없어요.",
           "운전 시간도 따로 계산하나요?",
-          "배차 담당자가 가능으로 표시할 때 이미 반영했어요. 알맞은 구간에서 가능 시간을 고르세요. 비어 보이더라도 다른 기사가 쓰는 보류 슬롯은 안 돼요.",
+          "배차 담당자가 가능으로 표시할 때 이미 반영했어요. 알맞은 구간에서 가능 시간을 고르세요. 다른 기사에게 배정된 ‘보류(Held)’ 슬롯은 고르지 마세요.",
           "배차팀 확인을 받으면 선택한 시각을 도서관에 보낼게요."
         ],
         "graphic": {
@@ -3984,14 +3984,14 @@
       },
       {
         "type": "prep-conj",
-        "q": "The auditor requested original receipts ------- accepting a spreadsheet with totals only.",
+        "q": "The auditor would not accept a summary alone. She asked the client to send original receipts ------- simply sending a spreadsheet with the totals.",
         "choices": [
           "provided that",
-          "when",
+          "so that",
           "instead of",
-          "although"
+          "even if"
         ],
-        "ko": "감사인은 총액만 나오는 스프레드시트를 받는 대신 영수증 원본을 요청했다.",
+        "ko": "감사인은 요약만으로는 받지 않겠다며, 총액만 적은 스프레드시트 대신 영수증 원본을 보내라고 고객에게 요청했다.",
         "answer": 2,
         "explain": "(C) instead of. 하나의 방식이 다른 것을 대체한다는 뜻의 instead of 뒤에는 동명사가 올 수 있다.",
         "difficulty": 2,
@@ -4182,14 +4182,14 @@
       },
       {
         "type": "vocab",
-        "q": "The agent can ------- the cancellation charge only if the organizer itself moved the event to a new date.",
+        "q": "The agent can ------- the cancellation fee so that the customer pays nothing, but only if the organizer has rescheduled the event.",
         "choices": [
-          "credit",
+          "calculate",
           "waive",
           "issue",
           "charge"
         ],
-        "ko": "주최자가 직접 행사 날짜를 바꾼 경우에만 담당자가 취소 수수료를 면제할 수 있다.",
+        "ko": "주최자가 행사 일정을 변경한 경우에만 담당자가 취소 수수료를 면제해 고객이 아무것도 내지 않도록 할 수 있다.",
         "answer": 1,
         "explain": "(B) waive. 특수 사정 때문에 받아야 할 요금을 포기하는 동사가 waive다.",
         "difficulty": 3,
@@ -4899,14 +4899,14 @@
           {
             "type": "pos",
             "choices": [
-              "separated",
+              "separateness",
               "separation",
               "separately",
               "separates"
             ],
             "ko": {
               "choices": [
-                "분리된",
+                "분리된 상태",
                 "분리",
                 "따로",
                 "분리한다"

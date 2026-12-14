@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 154,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -2240,14 +2240,14 @@
           },
           {
             "s": "M",
-            "t": "Then I'll select the one offer meeting all three conditions and note the narrow entrance on the delivery instructions, so the driver doesn't unload at the rear by mistake."
+            "t": "Then I'll select the one offer meeting all three conditions and ask the driver to deliver the boxes to the front door."
           }
         ],
         "scriptKo": [
           "우리 빵집은 월요일 일찍 종이봉투를 받아야 해요. 최소 600장이 필요하고 앞문으로 팔레트가 못 들어오니 박스 배송이 되는 업체여야 해요.",
           "견적표에는 한 주문의 수량과 배송 방식이 있어요. 봉투가 많고 싸도 팔레트면 소용없어요. 시간 조건은 어떻게 돼요?",
           "늦어도 아홉 시 도착이어야 해요. 아홉 시 반에 문을 열고 직원들이 창구 근처에 봉투를 정리하는 데 반 시간이 필요해요.",
-          "그럼 세 조건을 모두 만족하는 견적을 고르고 기사가 실수로 뒤에 내리지 않게 배송 안내에 좁은 출입구를 적을게요."
+          "그럼 세 조건을 모두 만족하는 견적을 고르고 기사에게 박스를 앞문으로 배달해 달라고 요청할게요."
         ],
         "graphic": {
           "title": "Monday Bag Deliveries",
@@ -3001,7 +3001,7 @@
               ]
             },
             "answer": 2,
-            "explain": "(C)가 정답이다. 창구에 도착하면 예약에 쓴 이름을 말하면 된다.",
+            "explain": "(C)가 정답이다. 입구의 봉사자에게 예약에 쓴 이름을 말하면 된다.",
             "choiceOrder": [
               3,
               1,
@@ -3508,7 +3508,7 @@
         "script": [
           {
             "s": "W",
-            "t": "A message for passengers with tickets for the afternoon heritage train. The engine is ready, but boarding won't begin until the volunteer crew finishes replacing two steps on the platform ramp. Please wait by the striped awning rather than forming a queue beside the ticket office. The office needs a clear path for passengers buying tickets for the evening trip."
+            "t": "A message for passengers with tickets for the afternoon heritage train. The engine is ready, but boarding won't begin until the volunteer crew finishes replacing two boards on the platform ramp. Please wait by the striped awning rather than forming a queue beside the ticket office. The office needs a clear path for passengers buying tickets for the evening trip."
           },
           {
             "s": "W",
@@ -3520,7 +3520,7 @@
           }
         ],
         "scriptKo": [
-          "오후 관광열차 승차권을 가진 승객께 안내드립니다. 기관차는 준비됐지만 자원봉사 작업팀이 승강장 경사로의 단 두 개를 교체할 때까지는 탑승을 시작하지 않습니다. 매표소 옆에 줄을 서지 말고 줄무늬 차양 옆에서 기다려 주세요. 저녁 열차 표를 사는 승객을 위해 매표소로 가는 길을 비워 두어야 합니다.",
+          "오후 관광열차 승차권을 가진 승객께 안내드립니다. 기관차는 준비됐지만 자원봉사 작업팀이 승강장 경사로의 판재 두 장를 교체할 때까지는 탑승을 시작하지 않습니다. 매표소 옆에 줄을 서지 말고 줄무늬 차양 옆에서 기다려 주세요. 저녁 열차 표를 사는 승객을 위해 매표소로 가는 길을 비워 두어야 합니다.",
           "좌석 지정이 안 된 초록 표를 갖고 계시면 출발 안내판에서 배정 객차 번호를 확인하세요. 차장이 탑승구에서 번호를 확인할 테니 좌석이 인쇄된 표로 교환하실 필요는 없습니다.",
           "열차에서는 평소처럼 카페 서비스를 이용할 수 있습니다."
         ],
@@ -3531,7 +3531,7 @@
             "choices": [
               "Some afternoon tickets have been printed incorrectly.",
               "The locomotive has not arrived.",
-              "Platform ramp steps are being replaced.",
+              "Two boards on the platform ramp are being replaced.",
               "The conductor must leave for another trip."
             ],
             "ko": {
@@ -3539,12 +3539,12 @@
               "choices": [
                 "일부 오후 열차 표가 잘못 인쇄됐다.",
                 "기관차가 도착하지 않았다.",
-                "승강장 경사로의 단을 교체 중이다.",
+                "승강장 경사로의 판재 두 장을 교체하고 있다.",
                 "차장이 다른 열차 운행으로 떠나야 한다."
               ]
             },
             "answer": 2,
-            "explain": "(C)가 정답이다. 작업팀이 승강장 경사로의 단 두 곳을 교체하고 있다.",
+            "explain": "(C) 기관차는 준비되었지만 자원봉사 작업팀이 승강장 경사로의 판재 두 장을 교체할 때까지 탑승을 시작하지 않는다.",
             "choiceOrder": [
               2,
               1,
@@ -3942,14 +3942,14 @@
       },
       {
         "type": "vocab",
-        "q": "A thick curtain separates the rehearsal rooms to ------- sound from one group reaching the other.",
+        "q": "A thick curtain separates the rehearsal rooms to ------- one group’s music from disturbing the other.",
         "choices": [
           "let",
           "hold on",
           "keep",
           "save"
         ],
-        "ko": "두 그룹의 소리가 서로에게 들리지 않도록 두꺼운 커튼이 연습실을 나눈다.",
+        "ko": "한 팀의 연주가 다른 팀을 방해하지 않도록 두꺼운 커튼이 연습실을 나눈다.",
         "answer": 2,
         "explain": "(C) keep. keep A from -ing는 A가 ~하지 못하게 한다는 뜻이다. let은 반대로 허용한다는 뜻이다.",
         "difficulty": 2,
@@ -4647,11 +4647,11 @@
         ],
         "paragraphs": [
           "For Saturday's sky talk, the seats under the round screen will be grouped by the direction they face. The first half of the talk will feature stars near the eastern horizon; the second will show the same part of the sky several hours {1}. The sky moves across the screen, so you will not need to change seats.",
-          "Some online tickets say EAST and some say WEST. These words {2} the entrance to use, not the part of the sky you will see. The two doors close at the same time, {3} means neither group will enter late. {4}"
+          "Some online tickets say EAST and some say WEST. These words {2} the entrance to use, not the part of the sky you will see. Both doors close when the talk begins, {3} means latecomers cannot enter. {4}"
         ],
         "paragraphsKo": [
           "토요일 별자리 해설 때는 원형 화면 밑의 좌석을 바라보는 방향별로 묶습니다. 전반에는 동쪽 지평선 근처 별을, 후반에는 같은 하늘의 몇 시간 {1}후 모습을 상영합니다. 하늘이 화면을 가로질러 움직이므로 좌석을 옮길 필요가 없습니다.",
-          "온라인 입장권에는 EAST 또는 WEST가 적혀 있습니다. 이는 볼 하늘이 아니라 이용할 입구를 {2}나타냅니다. 두 문은 동시에 닫힙니다. {3}따라서 어느 쪽도 나중에 입장하는 것은 아닙니다. {4}입장권에 어느 문이 적혀 있든 해설 시작 전에 도착하세요."
+          "온라인 입장권에는 EAST 또는 WEST가 적혀 있습니다. 이는 볼 하늘이 아니라 이용할 입구를 {2}나타냅니다. 해설을 시작하면 양쪽 문을 닫습니다. {3} 이 때문에 지각한 관람객은 입장할 수 없습니다. {4}입장권에 어느 문이 적혀 있든 해설 시작 전에 도착하세요."
         ],
         "questions": [
           {
@@ -4723,7 +4723,7 @@
               ]
             },
             "answer": 0,
-            "explain": "쉼표 앞의 두 문이 동시에 닫힌다는 사실 전체를 받는 계속적 용법의 which다.",
+            "explain": "쉼표 앞의 ‘해설을 시작하면 양쪽 문이 닫힌다’는 사실 전체를 받는 계속적 용법의 관계대명사 which가 들어간다.",
             "blank": 3,
             "choiceOrder": [
               0,
@@ -4773,11 +4773,11 @@
         ],
         "paragraphs": [
           "The upholstery sample book lists cloth by fabric number, but the new pages are slightly thicker than the old ones. When the book is full, the last metal ring no longer closes {1}. A loose ring could let several pages slide out together. Do not solve this by removing pages with unpopular colors; clients may still order them.",
-          "{2} Put the odd numbers in one binder and the even numbers in the other. Use the labels supplied with the binders, and file a new page in the correct one as soon as it {3}. Clients should be able to find every fabric {4} asking which colors we sell most often."
+          "{2} Put the odd numbers in one binder and the even numbers in the other. Use the labels supplied with the binders, and file a new page in the correct one as soon as it {3}. Clients should be able to find every fabric {4} asking a staff member where to look."
         ],
         "paragraphsKo": [
           "가구 천 견본 책은 천 번호 순서로 정리하지만 새 장이 예전보다 조금 두껍습니다. 책을 꽉 채우면 마지막 금속 고리가 {1}단단히 닫히지 않습니다. 느슨하면 여러 장이 한꺼번에 빠질 수 있습니다. 인기 없는 색이 실린 장을 빼지 마세요. 고객이 주문할 수 있습니다.",
-          "{2}전체 견본을 바인더 두 개에 나누세요. 홀수 번호는 한 바인더에, 짝수는 다른 바인더에 넣으세요. 함께 제공한 라벨을 쓰고 새 장이 {3}도착하면 즉시 알맞은 쪽에 꽂으세요. 고객은 인기 색이 무엇인지 묻지 {4}않고도 모든 천을 찾을 수 있어야 합니다."
+          "{2}전체 견본을 바인더 두 개에 나누세요. 홀수 번호는 한 바인더에, 짝수는 다른 바인더에 넣으세요. 함께 제공한 라벨을 쓰고 새 장이 {3}도착하면 즉시 알맞은 쪽에 꽂으세요. 고객은 어디를 찾아야 하는지 직원에게 묻지 {4} 않고도 모든 천을 찾을 수 있어야 합니다."
         ],
         "questions": [
           {
@@ -4875,7 +4875,7 @@
               ]
             },
             "answer": 2,
-            "explain": "천 번호만 알면 인기 순위를 묻지 않고도 찾을 수 있어야 하므로 without asking이 자연스럽다.",
+            "explain": "손님이 직원에게 어디를 찾아볼지 묻지 않고도 천 번호로 견본을 찾게 한다는 뜻이므로 without asking이 맞다.",
             "blank": 4,
             "choiceOrder": [
               1,
@@ -4898,7 +4898,7 @@
             "title": "Reading the sample menu",
             "heading": [],
             "body": [
-              "At the food hall's preview tonight, a triangle beside a dish means that visitors can watch it being prepared. It does not mean that samples are available. Where the kitchen has prepared samples, a small bowl will be pictured beside the dish instead. A dish may carry both symbols. Visitors who have already bought tickets can collect a printed menu at the entrance. The online menu lists regular opening hours, not the demonstration times for this evening. Those times will be on the board beside the kitchens."
+              "At the food hall's preview tonight, a triangle beside a dish means that visitors can watch it being prepared. It does not mean that samples are available. A small bowl beside the dish means samples are available. A dish may carry both symbols. Visitors who have already bought tickets can collect a printed menu at the entrance. The online menu lists regular opening hours, not the demonstration times for this evening. Those times will be on the board beside the kitchens."
             ]
           }
         ],
@@ -5655,7 +5655,7 @@
               "All visitors shared a single umbrella.",
               "Umbrellas were collected after both concerts ended.",
               "There was no way to count seats.",
-              "Some concertgoers arrived without umbrellas."
+              "Attendance alone does not tell us how many umbrellas people brought."
             ],
             "answer": 3,
             "ko": {
@@ -5664,10 +5664,10 @@
                 "모두가 한 우산을 함께 썼다.",
                 "두 공연이 끝난 뒤에만 우산을 받았다.",
                 "좌석 수를 셀 수 없었다.",
-                "우산 없이 온 관객도 있었다."
+                "관객 수만으로는 사람들이 우산을 몇 개 가지고 왔는지 알 수 없었다."
               ]
             },
-            "explain": "(D) 알고 싶은 것은 들어온 우산 가운데 맡긴 비율이지 전체 관객 가운데 우산을 맡긴 수가 아니다.",
+            "explain": "(D) 우산을 함께 쓰는 사람도 있어 관객 수로는 반입된 우산 수를 알 수 없다. 맡긴 우산 비율을 구하려면 반입된 우산 수가 분모여야 한다.",
             "choiceOrder": [
               3,
               1,
@@ -6184,7 +6184,7 @@
           },
           {
             "type": "email",
-            "title": "Approval for the reed case",
+            "title": "Approval for accordion repairs",
             "heading": [],
             "body": [
               "I found your estimate for my accordion behind two messages about a different instrument, so I nearly missed it. It lists a bench fee of twenty dollars, reseating the loose reed plate under Now at sixty dollars, replacing the worn shoulder strap under Consider at thirty dollars, and fitting new corner caps under Consider at forty dollars. Please go ahead with the repair under Now. I would also like the shoulder strap replaced. The caps are scratched but will do for another season, so please leave them as they are.",
@@ -6202,7 +6202,7 @@
             ]
           },
           {
-            "title": "리드 케이스 견적 승인",
+            "title": "아코디언 수리 승인",
             "heading": [],
             "body": [
               "다른 악기 메일 두 통 뒤에 제 아코디언 견적이 있어 놓칠 뻔했습니다. 기본 점검료 20달러, ‘즉시’에는 헐거운 리드판 재고정 60달러, ‘검토’에는 낡은 어깨끈 교체 30달러와 모서리 보호대 교체 40달러가 있네요. ‘즉시’ 수리를 진행하시고 어깨끈 교체도 부탁드립니다. 보호대는 긁혔지만 한 시즌은 더 쓸 수 있으니 그대로 두세요.",
@@ -6694,7 +6694,7 @@
           },
           {
             "type": "detail",
-            "q": "What did the seller ask volunteers to do with the postcard?",
+            "q": "What does the memo ask volunteers to do with the postcard?",
             "choices": [
               "Sell it at a separate counter.",
               "Exchange it for another postcard.",
@@ -6703,7 +6703,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "판매자는 엽서를 어떻게 해 달라고 했는가?",
+              "q": "메모는 자원봉사자에게 엽서를 어떻게 처리하라고 요청하는가?",
               "choices": [
                 "별도 카운터에서 판다.",
                 "다른 엽서로 교환한다.",
@@ -6760,7 +6760,7 @@
             "heading": [],
             "body": [
               "For Saturday's staged reading, a group may reserve up to four admissions under one name. A reservation says how many people may enter, but does not put them next to one another. At the desk we assign numbered seats using the requirements written on the booking, then issue the actual seat slips. If the group includes a reader who will briefly join the cast on stage, that reader must have an aisle seat. A companion assisting the reader must sit immediately beside the reader in the same row. Other members may sit elsewhere.",
-              "Rows in the small hall are numbered from the wall towards a single aisle, so the highest-numbered seat in each row is the aisle seat. Seats in different rows are never treated as adjacent for this purpose. An usher cannot turn an ordinary chair into an aisle seat by moving it into a passage."
+              "Seats in each row in the small hall are numbered from the wall towards a single aisle, so the highest-numbered seat in each row is the aisle seat. Seats in different rows are never treated as adjacent for this purpose. An usher cannot turn an ordinary chair into an aisle seat by moving it into a passage."
             ]
           },
           {
@@ -6788,7 +6788,7 @@
             "heading": [],
             "body": [
               "토요일 낭독극은 한 이름으로 네 명까지 입장을 예약할 수 있습니다. 예약은 입장 인원을 보장하지만 일행의 연석을 뜻하지 않습니다. 데스크가 예약 조건대로 좌석을 정하고 번호표를 줍니다. 잠시 무대에 올라 출연진과 낭독할 사람은 통로석에, 보조 동반자는 같은 줄의 바로 옆자리에 앉아야 합니다. 나머지는 다른 위치에 앉아도 됩니다.",
-              "소극장의 각 줄은 벽에서 유일한 통로 방향으로 번호가 매겨지므로 가장 큰 번호가 통로석입니다. 다른 줄의 두 자리는 이 규정에서 인접석으로 인정되지 않습니다. 안내원이 일반 의자를 통로에 옮겨 통로석으로 만들 수는 없습니다."
+              "소극장에서는 각 줄의 좌석에 벽에서 유일한 통로 방향으로 번호가 매겨지므로 가장 큰 번호가 통로석입니다. 다른 줄의 두 자리는 이 규정에서 인접석으로 인정되지 않습니다. 안내원이 일반 의자를 통로에 옮겨 통로석으로 만들 수는 없습니다."
             ]
           },
           {

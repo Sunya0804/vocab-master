@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 251,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -971,19 +971,19 @@
         "q": "Could you switch our table to the side of the café without the loudspeaker?",
         "choices": [
           "The switch is beside our front door.",
-          "There's a free corner by the plants.",
+          "There’s a free table by the plants, away from the loudspeaker.",
           "Would you like to hear the café playlist?"
         ],
         "ko": {
           "q": "우리 자리를 스피커 없는 쪽으로 바꿔 주시겠어요?",
           "choices": [
             "스위치는 우리 현관문 옆에 있어요.",
-            "화분 옆 구석 자리가 비어 있어요.",
+            "식물 옆에 스피커에서 떨어진 빈 테이블이 있어요.",
             "카페 재생 목록을 들어보실래요?"
           ]
         },
         "answer": 1,
-        "explain": "(B)가 정답이다. 옮겨 줄 수 있는 구체적인 빈자리를 안내한다.",
+        "explain": "(B) 스피커가 없는 쪽으로 옮길 수 있도록 그쪽의 빈 테이블을 안내한다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -3881,14 +3881,14 @@
       },
       {
         "type": "vocab",
-        "q": "Guests may ------- for an audio tour instead of the printed guide at no additional cost.",
+        "q": "At the desk, every visitor may freely ------- for an audio tour at no additional cost rather than take a printed guide.",
         "choices": [
-          "commit",
-          "settle",
+          "refer",
+          "dispense",
           "opt",
-          "enroll"
+          "charge"
         ],
-        "ko": "방문객은 추가 비용 없이 인쇄 안내서 대신 음성 투어를 선택할 수 있다.",
+        "ko": "안내 데스크에서 방문객은 누구나 인쇄 안내서 대신 음성 투어를 추가 비용 없이 자유롭게 선택할 수 있다.",
         "answer": 2,
         "explain": "(C) opt. 여러 대안 가운데 선택한다는 표현은 opt for다.",
         "difficulty": 2,

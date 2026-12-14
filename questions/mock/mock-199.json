@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 199,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -289,19 +289,19 @@
         "q": "The customer wants the display delivered, but no one's agreed to assemble it.",
         "choices": [
           "Shall I measure its flat carton?",
-          "I'll find out who assembled our showroom sample.",
+          "Our showroom sample arrived last month.",
           "Let's specify whether assembly is included before confirming."
         ],
         "ko": {
           "q": "고객은 진열대 배송을 원하지만 조립을 맡기로 한 사람은 없어요.",
           "choices": [
             "납작한 상자의 치수를 잴까요?",
-            "전시장 견본을 누가 조립했는지 알아볼게요.",
+            "전시장 견본은 지난달에 도착했어요.",
             "확정하기 전에 조립 포함 여부를 명시하죠."
           ]
         },
         "answer": 2,
-        "explain": "(C)가 정답이다. 서비스 범위에서 빠진 조립 여부를 인수 전에 분명히 한다.",
+        "explain": "(C)가 정답이다. 서비스 범위에서 빠진 조립 여부를 주문을 확정하기 전에 분명히 한다.",
         "difficulty": 3,
         "trap": [
           "related-word",
@@ -723,14 +723,14 @@
         "q": "Did the travel office book a room accessible without stairs?",
         "choices": [
           "We carpeted those stairs earlier this year.",
-          "They confirmed one on the ground floor.",
+          "They confirmed a ground-floor room with step-free access.",
           "The travel office works with several hotels."
         ],
         "ko": {
           "q": "출장 담당 부서가 계단 없이 갈 수 있는 객실을 예약했나요?",
           "choices": [
             "올해 초에 그 계단에 카펫을 깔았어요.",
-            "1층 방 하나를 확정했어요.",
+            "계단 없이 출입할 수 있는 1층 객실을 확정했어요.",
             "출장 부서는 호텔 여러 곳과 거래해요."
           ]
         },
@@ -1336,7 +1336,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Can you listen to this opening for the podcast? We hear the guest say she was nervous about the exhibition, then we cut straight to her standing in front of an applauding crowd."
+            "t": "Can you listen to this opening for the podcast? We hear the guest say she was nervous about the exhibition, then we cut straight to the sound of applause."
           },
           {
             "s": "M",
@@ -1360,7 +1360,7 @@
           }
         ],
         "scriptKo": [
-          "팟캐스트 도입을 들어 줄래요? 출연자가 전시를 앞두고 긴장했다고 말한 뒤 곧바로 박수 치는 관객 앞에 선 장면으로 이어요.",
+          "팟캐스트 도입을 들어 줄래요? 출연자가 전시를 앞두고 긴장했다고 말한 뒤 곧바로 박수 소리로 넘어가요.",
           "생동감 있지만 그 전시에서 박수가 나온 것처럼 들려요. 반년 후 워크숍에서 녹음한 거 아니었어요?",
           "맞아요. 처음에 활기를 주려던 거예요. 전시 반응의 증거라고 생각하게 하고 싶진 않아요.",
           "전시장 문 열리는 소리는 어때요? 당일 녹음한 소리이고 이야기로 자연스럽게 연결돼요.",
@@ -4072,14 +4072,14 @@
       },
       {
         "type": "comparison",
-        "q": "The new bottle uses twenty percent ------- glass than the lightest model, so it is reserved for return customers only.",
+        "q": "The new bottle uses twenty percent ------- glass than the lightest model, making it more expensive to produce.",
         "choices": [
           "most",
           "many",
           "much",
           "more"
         ],
-        "ko": "새 병은 가장 가벼운 모델보다 유리를 20퍼센트 더 써서 재방문 고객에게만 제공한다.",
+        "ko": "새 병은 가장 가벼운 모델보다 유리를 20퍼센트 더 써서 제조 비용이 더 든다.",
         "answer": 3,
         "explain": "(D) more. 불가산명사 glass의 양이 더 많다는 비교급은 more glass than이다.",
         "difficulty": 2,
@@ -5353,7 +5353,7 @@
         "passages": [
           {
             "type": "instructions",
-            "title": "A pocket for a note inside a returned book",
+            "title": "How to store a loose page in a returned book",
             "heading": [],
             "body": [
               "This library sometimes finds a loose page that clearly belongs to a book being returned. Do not glue the page back yourself. [1] Even when the page number makes its position obvious, the binding staff need to examine the torn edge before choosing a repair. Put the loose page into a plain paper pocket with the book's reference number written on the outside. That number lets staff reconnect the two items if the pocket slips off the cart.",
@@ -5363,7 +5363,7 @@
         ],
         "passagesKo": [
           {
-            "title": "반납 책 안에 넣는 메모 주머니",
+            "title": "반납 도서에서 떨어진 낱장 보관법",
             "heading": [],
             "body": [
               "도서관에 돌아온 책에서 그 책의 것임이 분명한 낱장이 빠져 있으면 직접 풀로 붙이지 마세요. [1] 쪽수로 자리가 분명해도 제본 담당 직원이 찢긴 가장자리를 봐야 수리 방법을 결정할 수 있습니다. 바깥에 책 등록 번호를 적은 종이 주머니에 낱장을 넣으세요. 운반 카트에서 주머니가 떨어져도 번호로 책과 다시 연결할 수 있습니다.",
@@ -5483,7 +5483,7 @@
               {
                 "time": "14:15",
                 "name": "Paz",
-                "t": "Good. We can put our spare mugs on the side table and keep the finished students' pieces in the display case. That should also help separate this simple tracing task from the exhibition that starts next week."
+                "t": "Good. We can put our spare mugs on the side table and keep the students' finished pieces in the display case. That should also help separate this simple tracing task from the exhibition that starts next week."
               }
             ]
           }

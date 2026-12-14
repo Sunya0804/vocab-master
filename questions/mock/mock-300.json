@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 300,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -3802,16 +3802,16 @@
       },
       {
         "type": "vocab",
-        "q": "The manager chose to ------- two of the smallest orders to meet the carrier's minimum volume.",
+        "q": "The manager chose to ------- the shipments for the two smallest orders to meet the carrier’s minimum shipment volume.",
         "choices": [
           "simplify",
           "reject",
           "isolate",
           "consolidate"
         ],
-        "ko": "관리자는 운송업체의 최소 부피를 맞추려고 가장 작은 주문 두 건을 통합했다.",
+        "ko": "관리자는 운송업체의 최소 발송 물량을 맞추기 위해 수량이 가장 적은 두 주문을 묶어 배송하기로 했다.",
         "answer": 3,
-        "explain": "(D) consolidate. 개별 주문을 하나로 합치는 동사는 consolidate이다.",
+        "explain": "(D) consolidate는 여기서 여러 배송 건을 하나로 합친다는 뜻이다.",
         "difficulty": 3,
         "id": "m-p5-300-08",
         "test": 300,
@@ -4179,7 +4179,7 @@
         "q": "This path has ------- steep steps than the alternative route on the other side of the hill.",
         "choices": [
           "lowest",
-          "smaller",
+          "short",
           "fewer",
           "fewest"
         ],

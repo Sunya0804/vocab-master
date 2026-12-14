@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 172,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -20,7 +20,7 @@
           ]
         },
         "answer": 1,
-        "explain": "(B) 손은 과일을 직접 쥐어짜는 것이 아니라 위에서 지렛대 손잡이를 내린다. 칼이나 물이 나오는 수도꼭지는 손에 없다.",
+        "explain": "(B) 손은 과일을 직접 쥐어짜는 것이 아니라 위에서 지렛대 손잡이를 내린다. (C) 가위로 오렌지를 자르거나 (D) 수도꼭지 아래서 과일을 씻는 장면이 아니다.",
         "difficulty": 1,
         "photoType": "single",
         "place": "juice-counter",
@@ -1062,7 +1062,7 @@
             "choices": [
               "The last two months added together",
               "A list of all returned drills only",
-              "Inventory items marked checked out today",
+              "All items currently listed as checked out",
               "A list of every item ever borrowed in June"
             ],
             "ko": {
@@ -2824,7 +2824,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Hello, Mr. Keene. I'm Nela at North Lane Leather. We found a buckle for the old camera strap you brought in, but the bar in it is a little narrower than the old one. The strap can still be made to fit by trimming a few millimeters from its end. Since that's not something we can undo, I'm holding the order until you tell me whether you're comfortable with the change."
+            "t": "Hello, Mr. Keene. I'm Nela at North Lane Leather. We found a buckle for the old camera strap you brought in, but the bar in it is a little narrower than the old one. The strap can still be made to fit by trimming a few millimeters off the sides of the strap near the buckle. Since that's not something we can undo, I'm holding the order until you tell me whether you're comfortable with the change."
           },
           {
             "s": "W",
@@ -2836,7 +2836,7 @@
           }
         ],
         "scriptKo": [
-          "킨 씨, 안녕하세요. 노스 레인 가죽공방의 넬라입니다. 맡기신 옛 카메라 끈에 쓸 버클을 찾았는데 가로 막대가 예전 것보다 조금 좁습니다. 끈 끝을 몇 밀리미터 자르면 맞출 수 있습니다. 되돌릴 수 없는 작업이라 변경에 동의하시는지 알려 주실 때까지 보류합니다.",
+          "킨 씨, 안녕하세요. 노스 레인 가죽공방의 넬라입니다. 맡기신 옛 카메라 끈에 쓸 버클을 찾았는데 가로 막대가 예전 것보다 조금 좁습니다. 버클 가까운 부분에서 끈 양옆을 몇 밀리미터씩 잘라 내면 맞출 수 있습니다. 되돌릴 수 없는 작업이라 변경에 동의하시는지 알려 주실 때까지 보류합니다.",
           "다른 방법은 기존 버클의 부러진 핀만 교체하는 것입니다. 다만 그 치수의 핀은 다음 주 수요일에야 들어옵니다. 두 작업의 수리비는 같습니다. 이번 주말 카메라가 필요하다면 오늘 작업할 수 있도록 4시 전에 새 버클에 대해 회신해 주세요.",
           "결정하실 때까지 끈을 수리 작업대에 두겠습니다."
         ],
@@ -2887,7 +2887,7 @@
               ]
             },
             "answer": 3,
-            "explain": "(D)가 정답이다. 끈 끝을 자르면 되돌리기 어려워 고객 동의를 받으려 한다.",
+            "explain": "(D) 폭이 좁은 버클에 맞춰 끈 양옆을 잘라 폭을 줄이면 되돌릴 수 없으므로 고객 동의를 기다린다.",
             "choiceOrder": [
               3,
               2,
@@ -2937,7 +2937,7 @@
           },
           {
             "s": "M",
-            "t": "Please put a card on each item that shows the approximate width. We aren't using the old cards that asked for price because there is no sale at this event. You can take something home even if you didn't bring furniture yourself. When you leave, hand the card to a volunteer at the gate so the table can be checked off the list."
+            "t": "Please put a card on each item that shows the approximate width. We aren't using the old cards that asked for price because there is no sale at this event. You can take something home even if you didn't bring furniture yourself. When you leave, hand the card to a volunteer at the gate so the item can be checked off the list."
           },
           {
             "s": "M",
@@ -2946,7 +2946,7 @@
         ],
         "scriptKo": [
           "주말 가구 교환 행사가 토요일 9시에 시청에서 열립니다. 작은 테이블을 가져오시면 정문 옆이 아니라 옆뜰 안에 두세요. 큰 장을 홀로 옮기기 전에 바퀴 달린 받침에 실어야 하므로 정문을 비워야 합니다. 옆뜰 차선이 꽉 차면 봉사자가 주차칸을 안내합니다.",
-          "물품마다 대략적인 폭을 적은 카드를 붙이세요. 판매 행사가 아니므로 가격을 묻던 예전 카드는 쓰지 않습니다. 가구를 가져오지 않은 사람도 물건을 가져갈 수 있습니다. 나갈 때 출입구 봉사자에게 카드를 건네 목록에서 그 테이블의 반출을 표시할 수 있게 해 주세요.",
+          "물품마다 대략적인 폭을 적은 카드를 붙이세요. 판매 행사가 아니므로 가격을 묻던 예전 카드는 쓰지 않습니다. 가구를 가져오지 않은 사람도 물건을 가져갈 수 있습니다. 나갈 때 출입구 봉사자에게 카드를 건네 목록에서 그 물품의 반출을 표시할 수 있게 해 주세요.",
           "교환 행사는 1시에 끝납니다."
         ],
         "questions": [
@@ -3890,14 +3890,14 @@
       },
       {
         "type": "vocab",
-        "q": "The bicycle cooperative will ------- its assembly fee for customers who bring in a worn helmet for recycling.",
+        "q": "The bicycle cooperative will ------- its assembly fee for customers who bring in a worn helmet for recycling, so they will pay nothing for assembly.",
         "choices": [
           "raise",
           "waive",
           "collect",
           "split"
         ],
-        "ko": "자전거 협동조합은 낡은 헬멧을 재활용하러 가져온 고객에게 조립비를 면제한다.",
+        "ko": "자전거 협동조합은 낡은 헬멧을 재활용하러 가져오는 고객에게 조립비를 면제해 조립 비용을 전혀 받지 않는다.",
         "answer": 1,
         "explain": "(B) waive. 요금 자체를 받지 않는 혜택이므로 waive a fee가 맞다.",
         "difficulty": 2,
@@ -4044,14 +4044,14 @@
       },
       {
         "type": "vocab",
-        "q": "With the new lamps hanging lower, the ------- between the bus roof and the depot ceiling is now just twelve centimeters.",
+        "q": "With the new lamps hanging lower, the ------- between the bus roof and the lamps is now just twelve centimeters.",
         "choices": [
           "forecast",
           "discount",
           "surplus",
           "clearance"
         ],
-        "ko": "새 조명이 더 낮게 달려 버스 지붕과 차고 천장 사이 여유 공간이 이제 12센티미터밖에 안 된다.",
+        "ko": "새 조명이 더 낮게 달려 버스 지붕과 조명 사이 여유 공간이 이제 12센티미터밖에 안 된다.",
         "answer": 3,
         "explain": "(D) clearance. 두 표면 사이에서 통과할 때 남는 공간을 clearance라고 한다.",
         "difficulty": 2,
@@ -4075,7 +4075,7 @@
         ],
         "ko": "우리 계산대는 6시에 닫지만 옆 가게 주인들은 자신의 계산대를 한 시간 더 열어 둔다.",
         "answer": 1,
-        "explain": "(B) theirs. 서점 측 계산대를 대신하는 소유대명사 theirs가 목적어 자리에 온다.",
+        "explain": "(B) theirs는 옆 가게 주인들의 계산대(their counters)를 대신하는 소유대명사다.",
         "difficulty": 2,
         "id": "m-p5-172-18",
         "test": 172,
@@ -4630,14 +4630,14 @@
               "separates",
               "separation",
               "separately",
-              "separated"
+              "separator"
             ],
             "ko": {
               "choices": [
                 "분리한다",
                 "분리",
                 "따로",
-                "분리된"
+                "분리 장치"
               ]
             },
             "answer": 2,
@@ -5344,7 +5344,7 @@
         "questions": [
           {
             "type": "insertion",
-            "q": "Where does the sentence “The permission to explore with a finger applies to the wooden map only.” fit best?",
+            "q": "Where does the sentence “That freedom to explore on your own does not extend to touching the other map.” fit best?",
             "choices": [
               "[2]",
               "[4]",
@@ -5353,7 +5353,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "‘손가락으로 탐색해도 된다는 안내는 나무 지도에만 해당합니다.’를 어디에 넣는 것이 가장 적절한가?",
+              "q": "‘이처럼 혼자 자유롭게 살펴볼 수 있다고 해서 다른 지도까지 만져도 된다는 뜻은 아닙니다.’를 어디에 넣는 것이 가장 적절한가?",
               "choices": [
                 "[2]",
                 "[4]",
@@ -5361,7 +5361,7 @@
                 "[1]"
               ]
             },
-            "explain": "(A) 나무 지도 촉각 탐색 방법을 설명한 후 석고 지도의 관람 제한으로 넘어가는 [2]가 가장 적절하다.",
+            "explain": "(A) That freedom은 가이드를 기다리지 않아도 된다는 바로 앞 문장을 받으며, 이어서 다른 지도를 만지면 안 되는 이유가 나온다.",
             "choiceOrder": [
               2,
               3,
@@ -5546,7 +5546,7 @@
             "title": "Why the model has no painted roof",
             "heading": [],
             "body": [
-              "Visitors to North Square may notice a model of the proposed market hall inside the planning office. Its walls are painted the pale green chosen for the building, but its roof is plain white. A visitor wrote to the local paper objecting to a white roof beside the red roofs around the square. The project architect explained that the model was built for a daylight study. Its roof can be lifted so that staff can see how light falls onto the stalls below. The white card is simply the material from which the removable piece was cut.",
+              "Visitors to North Square may notice a model of the proposed market hall inside the planning office. Its walls are painted the pale green chosen for the building, but its roof is plain white. A visitor wrote to the local paper objecting to a white roof beside the red roofs around the square. The project architect explained that the model was built for a daylight study. Staff can lift the roof to position light sensors on the stalls, then put it back before taking readings. The white card is simply the material from which the removable piece was cut.",
               "The architects have already specified the wall finish, which is why the model walls are painted. The roof finish remains under discussion and will be shown on a separate material board when a decision is made. The white roof on the model should therefore be treated neither as a promise nor as a proposal for the final color. It does not show that a red finish has been accepted or ruled out. The planning office has put a short explanation next to the model instead of painting the roof in another unapproved shade.",
               "At the next public viewing, staff will lift the removable piece at regular intervals. Visitors will then be able to see the question the model was actually made to answer."
             ]
@@ -5557,7 +5557,7 @@
             "title": "왜 모형의 지붕을 칠하지 않았을까",
             "heading": [],
             "body": [
-              "노스 스퀘어를 찾으면 기획 사무실에서 새 시장 회관 모형을 볼 수 있다. 벽은 실제 건물에 선정한 연두색이지만 지붕은 흰색이다. 한 방문객이 광장 주변의 붉은 지붕 옆에 흰 지붕을 짓는 데 반대한다며 지역지에 글을 썼다. 설계자는 이 모형이 채광 연구용이라고 설명했다. 윗부분을 들어 직원이 매대에 빛이 드는 모양을 본다. 흰 판지는 분리 부재를 잘라 만든 재료일 뿐이다.",
+              "노스 스퀘어를 찾으면 기획 사무실에서 새 시장 회관 모형을 볼 수 있다. 벽은 실제 건물에 선정한 연두색이지만 지붕은 흰색이다. 한 방문객이 광장 주변의 붉은 지붕 옆에 흰 지붕을 짓는 데 반대한다며 지역지에 글을 썼다. 설계자는 이 모형이 채광 연구용이라고 설명했다. 직원은 지붕을 들어 매대에 조도 센서를 설치한 뒤 지붕을 다시 씌우고 빛을 측정한다. 흰 판지는 분리 부재를 잘라 만든 재료일 뿐이다.",
               "벽의 마감은 이미 정해서 모형에 색을 칠했다. 지붕 마감은 협의 중이고 결정되면 별도 재료판에 제시한다. 따라서 모형의 흰색은 확정안도 제안안도 아니며 빨간 마감이 채택 또는 배제됐다는 의미도 아니다. 기획 사무실은 승인되지 않은 다른 색을 칠하는 대신 모형 옆에 짧은 설명을 붙였다.",
               "다음 공개 열람 때 직원이 일정 간격으로 지붕 부재를 들어 모형이 실제로 검토하려던 것을 방문객에게 보여 줄 예정이다."
             ]
@@ -5583,7 +5583,7 @@
                 "실물 지붕재 무게를 시험하려고"
               ]
             },
-            "explain": "(A) 설계자는 채광 연구용이라며 지붕을 들어 내부 빛을 본다고 했다.",
+            "explain": "(A) 설계자는 채광 연구용이라며 지붕을 분리해 센서를 놓고 다시 씌워 매대에 드는 빛을 측정한다고 했다.",
             "choiceOrder": [
               3,
               1,

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 56,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -665,7 +665,7 @@
         "q": "Has the legal team reviewed the rental agreement?",
         "choices": [
           "Agreements have ten pages.",
-          "I sent it to legal yesterday.",
+          "I sent the catering invoice yesterday.",
           "Not yet; they're still reviewing it."
         ],
         "answer": 2,
@@ -673,7 +673,7 @@
           "q": "법무팀이 임대 계약서를 검토했나요?",
           "choices": [
             "계약서는 10페이지예요.",
-            "저는 어제 법무팀에 보냈어요.",
+            "어제 케이터링 청구서를 보냈어요.",
             "아직요, 검토 중이에요."
           ]
         },
@@ -681,7 +681,7 @@
           "related-word",
           "wrong-subject"
         ],
-        "explain": "“They’re still reviewing it”(아직 검토 중이다)라는 (C)는 법무팀이 검토를 마쳤는지에 직접 답한다. (A)는 계약서 분량을 말하고, (B)의 어제 발송 사실은 검토 완료를 뜻하지 않는다. still reviewing은 아직 검토하고 있다는 뜻이다.",
+        "explain": "“They’re still reviewing it”(아직 검토 중이다)라는 (C)는 법무팀이 검토를 마쳤는지에 직접 답한다. (A)는 계약서 분량을 말하고, (B)는 다른 서류의 발송에 관한 답이다. still reviewing은 아직 검토하고 있다는 뜻이다.",
         "test": 56,
         "id": "m-p2-56-19"
       },
@@ -1045,7 +1045,7 @@
                 "다른 케이블을 써 본다"
               ]
             },
-            "explain": "여자가 먼저 “Did you try a different cable?”(다른 케이블을 써 봤는가?)라고 물어 (D)가 맞다. (A)의 휴대폰은 교체가 아니라 충전기를 시험할 때 나왔고, (B)의 교환은 충전 시도 후 제안한다. (C)와 달리 케이스를 꽂아 두라고 한다. plugged in은 플러그가 꽂힌 상태다."
+            "explain": "여자가 먼저 “Did you try a different cable?”(다른 케이블을 써 봤는가?)라고 물어 (D)가 맞다. (A)의 휴대폰은 교체가 아니라 충전기를 시험할 때 나왔고, 반품(B)이 아니라 충전이 되지 않으면 나중에 교환하겠다고 제안한다. (C)와 달리 케이스를 꽂아 두라고 한다. plugged in은 플러그가 꽂힌 상태다."
           },
           {
             "type": "next",
@@ -1898,7 +1898,7 @@
           },
           {
             "s": "M",
-            "t": "The dates are right, but the card numbers end in four seven, not our fleet cards."
+            "t": "The dates are right, but the card numbers end in four seven, and none of our fleet cards do."
           },
           {
             "s": "W",
@@ -1924,9 +1924,9 @@
         "scriptKo": [
           "유류카드 명세서에 저희가 모르는 주유소 두 곳 이용 내역이 있어요.",
           "배달 밴에서 쓴 걸까요? 기사들이 이동 중에 연료를 넣을 때가 있잖아요.",
-          "날짜는 맞는데 카드 번호 끝자리가 47이에요. 저희 차량 카드랑 달라요.",
+          "날짜는 맞지만 결제에 쓰인 카드의 번호는 47로 끝나요. 저희 차량 카드 중에는 그렇게 끝나는 게 없어요.",
           "영업팀에 발급된 카드 같네요. 등록부를 확인해 볼게요.",
-          "구매 사실도 같이 확인해 달세요. 정당한 청구에 이의를 제기하고 싶진 않아요.",
+          "구매 사실도 같이 확인해 달라고 하세요. 정당한 청구에 이의를 제기하고 싶진 않아요.",
           "영업팀에 이메일할게요. 오늘 답이 없으면 카드사에 전화할게요.",
           "그때까지 결제는 보류하죠. 청구서는 28일까지면 돼요.",
           "그러죠. 등록부 받는 대로 바로 보내 드릴게요."
@@ -1952,7 +1952,7 @@
                 "밴이 차고에 있었다."
               ]
             },
-            "explain": "“The dates are right, but the card numbers end in four seven, not our fleet cards”(날짜는 맞지만 끝 번호가 47인 카드는 차량용이 아니다)라서 (C)다. (A)의 요일이나 (B)의 금액이 아닌 번호가 단서이며, (D)와 달리 운전자가 노선 중 주유하기도 한다. fleet card는 회사 차량용 카드다."
+            "explain": "“The dates are right, but the card numbers end in four seven, and none of our fleet cards do”(날짜는 맞지만 결제 카드 번호 끝자리가 47이고, 저희 차량 카드 중에는 그렇게 끝나는 게 없다)라서 (C)다. (A)의 요일이나 (B)의 금액이 아닌 번호가 단서이며, (D)와 달리 운전자가 노선 중 주유하기도 한다. fleet card는 회사 차량용 카드다."
           },
           {
             "type": "detail",
@@ -2404,7 +2404,7 @@
                 "택배 기사"
               ]
             },
-            "explain": "“A same-day review by our legal editor”(사내 법무 편집자가 당일 검토한다)라고 하므로 (B)다. (A)의 고객 법무팀은 인증본을 받는 쪽이고, (C)의 담당자는 청구서를 준비한다. (D)와 달리 파일과 청구서는 전자적으로 보낸다. same-day는 당일에 이루어지는이라는 뜻이다."
+            "explain": "“A same-day review by our legal editor”(사내 법무 편집자가 당일 검토한다)라고 하므로 (B)다. (A)의 고객 법무팀은 인증본을 받는 쪽이고, 청구서 준비는 남자가 맡지만 (C)의 거래처 담당자가 번역을 검토한다고 하지 않았다. (D)와 달리 파일과 청구서는 전자적으로 보낸다. same-day는 당일에 이루어지는이라는 뜻이다."
           },
           {
             "type": "graphic",
@@ -2703,7 +2703,7 @@
                 "새 확대경 앱을 시험한다."
               ]
             },
-            "explain": "“A watchmaker is fitting the balance wheel”(시계 제작자가 밸런스 휠을 끼우고 있다)고 설명해 조립을 관찰하는 (C)다. (A)의 전시실은 나중에 방문하고, (B)는 수리가 아니라 조립이다. (D)의 확대경은 제작자가 부품을 볼 때 사용한다. fit은 부품을 끼우다이다."
+            "explain": "“A watchmaker is fitting the balance wheel”(시계 제작자가 밸런스 휠을 끼우고 있다)고 설명해 조립을 관찰하는 (C)다. (A)의 전시실은 나중에 방문하고, (B)는 수리가 아니라 조립이다. (D) 제작자는 실제 확대경을 쓸 뿐 확대경 앱을 시험하지 않는다. fit은 부품을 끼우다이다."
           },
           {
             "type": "detail",
@@ -2936,7 +2936,7 @@
                 "누가 언제 열쇠를 가져갔는지"
               ]
             },
-            "explain": "기록에 “who took it and when”(누가 언제 열쇠를 가져갔는지)이 나타나므로 (D)다. (A)의 고장 여부보다 가져간 사람을 추적하며, (B)의 건물 폐점은 점검 시점이다. (C)의 20분은 별도로 안내한 설치 시간이다. log는 기록부다."
+            "explain": "기록에 “who took it and when”(누가 언제 열쇠를 가져갔는지)이 나타나므로 (D)다. (A)의 고장 여부보다 가져간 사람을 추적하며, (B)의 건물 폐점은 점검 시점일 뿐 기록부에 문을 여는 시각을 적는다는 말은 없다. (C)의 20분은 별도로 안내한 설치 시간이다. log는 기록부다."
           },
           {
             "type": "suggest",
@@ -3422,7 +3422,7 @@
                 "체험 계정을 요청한다"
               ]
             },
-            "explain": "“I’ll request a trial account on Friday”(금요일에 체험 계정을 신청하겠다)라는 (D)가 맞다. (A)의 녹화는 원하는 기능이고, (B)의 신입은 요금제를 정하는 기한과 관련된다. (C)처럼 전화기를 바꾸는 것이 아니라 화상회의 서비스를 고른다. trial account는 체험용 계정이다."
+            "explain": "“I’ll request a trial account on Friday”(금요일에 체험 계정을 신청하겠다)라는 (D)가 맞다. (A)의 녹화는 원하는 기능이고, (B) 신입사원 입사는 요금제 결정 기한과 관련되며, 강사 고용은 언급하지 않는다. (C)처럼 전화기를 바꾸는 것이 아니라 화상회의 서비스를 고른다. trial account는 체험용 계정이다."
           }
         ]
       },
@@ -4158,7 +4158,7 @@
                 "요청은 기자재 메일함이 아니라 저에게 직접 보내 주십시오."
               ]
             },
-            "explain": "“The equipment mailbox is no longer monitored”라고 했으므로 요청은 작성자에게 직접 하라는 (D)가 뒤따른다. (A)의 워크숍 일정은 이미 옮겨졌고, (B)의 배송 지점은 아직 확정하지 않았다. (C)는 상자를 그대로 두라는 지시지만 문단은 요청 연락처를 정한다. monitor는 여기서 메일함을 확인하다이다.",
+            "explain": "“The equipment mailbox is no longer monitored”라고 했으므로 요청은 작성자에게 직접 하라는 (D)가 뒤따른다. (A)의 워크숍 일정은 이미 옮겨졌고, (B)의 배송 지점은 아직 확정하지 않았다. (C)는 상자를 그대로 두라는 지시지만 문단은 요청 연락처를 정한다. monitor는 여기서 ‘메일함을 확인하다’라는 뜻이다.",
             "answer": 3
           }
         ]
@@ -4812,7 +4812,7 @@
                 "무대 요원 교육 프로그램이다."
               ]
             },
-            "explain": "“The Rilwick W-2 wrist radio gives each staff member a clear channel”이라고 해 행사 요원용 통신 기기 (B)를 홍보한다. (A)의 충전 트레이는 구성품, (C)의 수리 보증은 무전기의 판매 조건이다. (D)의 현장 시연은 제품을 보여 주는 것으로 요원 교육과 다르다. wrist radio는 손목형 무전기다."
+            "explain": "“The Rilwick W-2 wrist radio gives each staff member a clear channel”이라고 해 행사 요원용 통신 기기 (B)를 홍보한다. (A)의 충전 트레이는 구성품, (C)의 무대 장비 수리 보증과 달리 이 무전기에 적용되는 것은 2년 교체 보증이다. (D)의 현장 시연은 제품을 보여 주는 것으로 요원 교육과 다르다. wrist radio는 손목형 무전기다."
           },
           {
             "type": "detail",
@@ -5421,7 +5421,7 @@
             "choices": [
               "A first postponement may last up to thirty days",
               "A second postponement needs a note explaining why",
-              "A device used for a regulated test cannot be postponed",
+              "Calibration cannot be postponed for a device used in a regulated test",
               "A certificate is issued before a postponement ends"
             ],
             "answer": 3,
@@ -5430,11 +5430,11 @@
               "choices": [
                 "첫 연기는 최대 30일까지 가능하다.",
                 "두 번째 연기에는 이유를 적은 메모가 필요하다.",
-                "규제 시험에 쓰는 기기는 연기할 수 없다.",
+                "규제 시험에 쓰이는 기기는 교정을 연기할 수 없다.",
                 "연기가 끝나기 전에 증명서가 발급된다."
               ]
             },
-            "explain": "“After calibration … issues a certificate”라고 해 교정 연기가 끝나기도 전에 발급한다는 (D)가 규칙에 없다. (A)는 첫 연기 30일 상한이고, (B)는 두 번째 연기 사유서를 말한다. (C)의 규제 시험용 기기는 연기가 불가하다. postponement는 연기다."
+            "explain": "“After calibration … issues a certificate”라고 해 교정 연기가 끝나기도 전에 발급한다는 (D)가 규칙에 없다. (A)는 첫 연기 30일 상한이고, (B)는 두 번째 연기 사유서를 말한다. (C)의 규제 시험용 기기는 교정을 연기할 수 없다. postponement는 연기다."
           },
           {
             "type": "insertion",
@@ -5896,7 +5896,7 @@
               "Hello,",
               "I have checked the three branches you asked about. At Ridgeway, staff unlock the shutters from 8 A.M., there is no outdoor power outlet, and the pavement displays are taken in every evening. The branch must look presentable before the street fair on the 14th. Its shutter key is also held by the cleaner.",
               "At Fenwick, staff do not arrive until 10 A.M. There is an outlet at the front of the building, on a separate meter. The displays stay on the pavement during business hours.",
-              "At Old Mill, the branch is closed on weekdays while the interior is being renovated. The pavement is fenced, and the neighboring café has agreed to hold a gate key for the crew. An outdoor outlet is available and the display area along the entire shopfront is clear on Saturdays. The renovation runs until the end of the month.",
+              "At Old Mill, the branch is closed on weekdays while the interior is being renovated. The pavement is fenced, and the café owner next door will leave a key in the lockbox at the Old Mill gate. An outdoor outlet is available and the display area along the entire shopfront is clear on Saturdays. The renovation runs until the end of the month.",
               "The booking form for each branch is attached. Please let me know which plan you would like me to enter.",
               "Best, Ines Galloway"
             ]
@@ -5926,7 +5926,7 @@
               "안녕하세요.",
               "문의하신 세 지점을 확인했습니다. 리지웨이 지점은 오전 8시부터 직원이 셔터를 열 수 있고 야외 전원 콘센트가 없으며 보도 진열물은 매일 저녁 치워집니다. 14일 거리 축제 전에 지점이 단정해 보여야 합니다. 셔터 열쇠는 청소업자도 가지고 있습니다.",
               "페닉 지점은 직원이 오전 10시가 되어야 출근합니다. 건물 앞에 별도 계량기의 콘센트가 있고, 영업 시간에는 진열물을 보도에 내어 둡니다.",
-              "올드밀 지점은 내부를 개조하는 동안 평일에 문을 닫습니다. 인도에 울타리가 있어 옆 카페가 작업팀에 줄 열쇠를 보관하기로 했습니다. 실외 콘센트가 있고 토요일에는 매장 앞 작업 공간 전체가 비어 있습니다. 공사는 이달 말까지 계속됩니다.",
+              "올드밀 지점은 내부를 개조하는 동안 평일에 문을 닫습니다. 인도에 울타리가 있어 옆 카페 주인이 올드밀 지점 출입문의 열쇠 보관함에 열쇠를 넣어 두기로 했습니다. 실외 콘센트가 있고 토요일에는 매장 앞 작업 공간 전체가 비어 있습니다. 공사는 이달 말까지 계속됩니다.",
               "각 지점 예약 양식을 첨부했습니다. 어떤 플랜을 선택하실지 알려 주시기 바랍니다.",
               "이네스 갤러웨이 드림"
             ]
@@ -6017,7 +6017,7 @@
                 "어느 지점도 아니다"
               ]
             },
-            "explain": "올드밀에는 옆 카페가 맡기로 한 출입문 열쇠와 실외 콘센트가 있고 “the display area along the entire shopfront is clear on Saturdays”라 (C)다. (A)는 전원이 없고, (B)는 영업 중 진열물을 내어 둔다. (D)와 달리 올드밀이 주말 요건에 맞는다. clear는 여기서 작업 공간이 비어 있는이다."
+            "explain": "올드밀에는 현장 보관함에 둘 출입문 열쇠와 실외 콘센트가 있고 “the display area along the entire shopfront is clear on Saturdays”라 (C)다. (A)는 전원이 없고, (B)는 영업 중 진열물을 내어 둔다. (D)와 달리 올드밀이 주말 요건에 맞는다. clear는 여기서 작업 공간이 비어 있는이다."
           },
           {
             "type": "detail",
@@ -6124,7 +6124,7 @@
             "type": "form",
             "title": "Late-shift claim sheet",
             "heading": [
-              "Week of June 2",
+              "Shifts worked on June 2",
               "Compiled by team supervisors",
               "Times in the fifth column noted by supervisors"
             ],
@@ -6213,7 +6213,7 @@
           {
             "title": "야근 청구서",
             "heading": [
-              "6월 2일 주",
+              "6월 2일 근무 내역",
               "각 팀 감독관 작성",
               "다섯 번째 열의 시각은 감독관이 기록"
             ],
@@ -6266,7 +6266,7 @@
           {
             "title": "이메일",
             "heading": [
-              "수신: payroll@mor valley.example",
+              "수신: payroll@morvalley.example",
               "발신: 놀라 트래스크, 직원지원팀",
               "날짜: 6월 4일",
               "제목: 이번 주 서류 관련 메모"
@@ -6371,7 +6371,7 @@
                 "포장팀"
               ]
             },
-            "explain": "접수 마감은 다음 날 정오인데 출하팀은 “Staff Services logged it at 1:05 P.M.”이므로 (A)다. (B)의 문제는 부서장 서명, (C)는 오전 11시 15분 접수다. (D)는 인원이 적어 정액 지급을 받는 경우다. log a sheet는 서류 접수를 기록하다이다."
+            "explain": "6월 2일 야근분의 접수 마감은 6월 3일 정오인데 출하팀은 “Staff Services logged it at 1:05 P.M.”이므로 (A)다. (B)의 문제는 부서장 서명, (C)는 오전 11시 15분 접수다. (D)는 인원이 적어 정액 지급을 받는 경우다. log a sheet는 서류 접수를 기록하다이다."
           },
           {
             "type": "detail",
@@ -6380,7 +6380,7 @@
               "Its supervisor added initials on June 3.",
               "It listed eight team members.",
               "Its shift ended at 5 P.M.",
-              "It was found by the payroll office after lunch."
+              "The payroll office found it at 1 P.M. on June 3."
             ],
             "answer": 3,
             "ko": {
@@ -6389,7 +6389,7 @@
                 "감독관이 6월 3일에 서명했다.",
                 "8명이 적혀 있었다.",
                 "교대가 오후 5시에 끝났다.",
-                "급여팀이 점심시간이 지난 뒤 찾았다."
+                "급여팀이 6월 3일 오후 1시에 찾았다."
               ]
             },
             "explain": "“Payroll found it at 1 P.M. on June 3”에서 (D)가 맞다. (A)의 서명 문제는 절단팀이고, (B)의 8명은 라벨링팀 인원이다. (C)의 오후 5시는 출하팀 실제 퇴근 시각인 오후 8시 30분과 다르다. payroll office는 급여 담당 부서다."
@@ -6697,7 +6697,7 @@
           },
           {
             "type": "inference",
-            "q": "Which item is most likely to be marked for follow-up?",
+            "q": "According to the e-mail and the checkout log, which item is scheduled to be returned after its due date?",
             "choices": [
               "Alma's lamp",
               "Ben's chair",
@@ -6707,7 +6707,7 @@
             "answer": 3,
             "crossRef": true,
             "ko": {
-              "q": "후속 확인 대상으로 표시될 가능성이 가장 높은 품목은 무엇인가?",
+              "q": "이메일과 반출 기록부에 따르면 반납 예정일이 반납 기한보다 늦은 품목은 무엇인가?",
               "choices": [
                 "앨마의 조명",
                 "벤의 의자",
@@ -6715,7 +6715,7 @@
                 "카라의 거울"
               ]
             },
-            "explain": "거울의 표에 적힌 반납 기한은 16일인데 “bring it back on the seventeenth”라고 해 기한이 지나므로 (D)다. (A)는 알마가 다음 날 돌려놓을 예정이고, (B)의 의자는 별도 서명이 빠진 문제다. (C)와 달리 표에서 늦을 것으로 확인되는 품목이 있다. mark for follow-up은 후속 확인 대상으로 표시하다이다."
+            "explain": "거울은 6월 16일까지 반납해야 하지만 카라는 17일에 돌려주겠다고 했다. 앨마는 조명을 다음 날 반납할 예정이고, 벤의 의자는 서명 누락만 확인되므로 기한보다 늦게 반납하겠다고 밝힌 품목은 (D)뿐이다."
           },
           {
             "type": "detail",

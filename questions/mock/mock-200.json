@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 200,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -2785,11 +2785,11 @@
         "script": [
           {
             "s": "M",
-            "t": "Neha, it's Lucas from the school photo office. The class portrait is ready, but a bright strip on the left makes the edge look uneven when placed in the frame you ordered. We can either add a wider white border or trim a few millimeters from just that edge. Nobody is standing near it, so trimming will not remove a student. The wider border, however, would cover part of the date printed underneath. Please choose before lunch, when the finishing machine will be free. Don't send the original order form again. Just reply to this message and write border or trim on the first line."
+            "t": "Neha, it's Lucas from the school photo office. The class portrait is ready, but a bright strip on the left makes the edge look uneven when placed in the frame you ordered. We can either add a wider white border or trim a few millimeters from just that edge. Nobody is standing near it, so trimming will not remove a student. The wider border, however, would cover part of the date printed underneath. Please choose before lunch, when the finishing machine will be free. Don't send the original order form again. I’ve emailed you the options. Please reply with “border” or “trim” in the subject line."
           }
         ],
         "scriptKo": [
-          "네하, 학교 사진 사무실의 루카스입니다. 반 단체 사진은 준비됐는데 왼쪽 밝은 띠 때문에 주문한 액자에서 가장자리가 고르지 않아 보입니다. 흰 테두리를 넓히거나 그쪽만 몇 밀리미터 자를 수 있습니다. 그 근처에 학생은 없지만 테두리를 넓히면 아래 인쇄 날짜 일부를 가립니다. 마감 기계가 비는 점심 전까지 선택해 주세요. 원래 주문서를 다시 보내지 말고 답장 첫 줄에 테두리 또는 자르기라고 쓰세요."
+          "네하, 학교 사진 사무실의 루카스입니다. 반 단체 사진은 준비됐는데 왼쪽 밝은 띠 때문에 주문한 액자에서 가장자리가 고르지 않아 보입니다. 흰 테두리를 넓히거나 그쪽만 몇 밀리미터 자를 수 있습니다. 그 근처에 학생은 없지만 테두리를 넓히면 아래 인쇄 날짜 일부를 가립니다. 마감 기계가 비는 점심 전까지 선택해 주세요. 원래 주문서를 다시 보내지 마세요. 선택지를 이메일로 보내 드렸으니 제목에 “border”(테두리) 또는 “trim”(자르기)을 적어 회신해 주세요."
         ],
         "questions": [
           {
@@ -2865,7 +2865,7 @@
               ]
             },
             "answer": 2,
-            "explain": "(C)가 정답이다. 답장 첫 줄에 선택 이름을 적는다.",
+            "explain": "(C)가 정답이다. 이메일에 회신할 때 제목에 선택한 옵션 이름을 적어 달라고 한다.",
             "choiceOrder": [
               0,
               2,
@@ -3319,20 +3319,20 @@
         "questions": [
           {
             "type": "detail",
-            "q": "Where is the short bar?",
+            "q": "How can Jo identify the short bar?",
             "choices": [
-              "Inside the gong",
-              "Wrapped in blue paper",
-              "Under the customer's sticks on stage",
-              "Beside the old drawing in the studio"
+              "It has a red handle.",
+              "It is wrapped in blue paper.",
+              "It has a ribbon tied around it.",
+              "It is marked with a gold star."
             ],
             "ko": {
-              "q": "짧은 막대는 어디에 있는가?",
+              "q": "조는 짧은 막대를 어떻게 구별할 수 있는가?",
               "choices": [
-                "징 안에",
-                "파란 종이에 싸여 있다",
-                "무대에서 고객 채 아래",
-                "작업실의 옛 도면 옆"
+                "빨간 손잡이가 달려 있다.",
+                "파란 종이에 싸여 있다.",
+                "리본이 묶여 있다.",
+                "금색 별이 표시되어 있다."
               ]
             },
             "answer": 1,
@@ -4357,7 +4357,7 @@
         ],
         "ko": "지하 통로 끝에는 승객들이 동네 셔틀을 기다릴 수 있는 지붕 있는 안뜰이 있다.",
         "answer": 2,
-        "explain": "(C) where. 장소를 나타내며 뒤 절의 주어와 목적어가 갖춰져 있어 where가 알맞다.",
+        "explain": "(C) where. 앞의 장소인 courtyard를 꾸미며 passengers can wait for the neighborhood shuttle이라는 완전한 절을 이끄므로 where가 맞다.",
         "difficulty": 2,
         "id": "m-p5-200-29",
         "test": 200,
@@ -5727,7 +5727,7 @@
             "title": "Entering two addresses on a supplier form",
             "heading": [],
             "body": [
-              "The supplier form has one box for delivery and another for billing. Enter the address where the goods will be received in the delivery box. Enter the address to which the supplier should send its invoice in the billing box. [1] The same building can appear in both boxes if that is genuinely where both tasks take place. Do not copy one address into the other box merely because the spaces look alike or because you wish to finish the form more quickly.",
+              "The supplier form has one box for delivery and another for billing. Enter the address where the goods will be received in the delivery box. Enter the address to which the supplier should send its invoice in the billing box. [1] For example, a small office might receive both goods and invoices at the same address. Do not copy one address into the other box merely because the spaces look alike or because you wish to finish the form more quickly.",
               "A temporary exhibition often receives goods at its hall while its accounts office remains at the organizer's usual office. For such an order, check the hall's delivery entrance with the exhibition team. [2] The address advertised for visitors may lead to a front door where large cartons cannot be accepted. Give the supplier the entrance named by the receiving team rather than guessing from a publicity leaflet. [3] The accounts office has no need to receive the cartons in order to pay the invoice.",
               "When the supplier sends its confirmation, compare both addresses with the original instructions while changes are still possible. [4] A correct billing address does not prove that the delivery address is also correct. If only one field is wrong, identify that field clearly when requesting a correction instead of telling the supplier simply that the address is wrong."
             ]
@@ -5738,7 +5738,7 @@
             "title": "공급자 양식에 주소 두 개 입력하기",
             "heading": [],
             "body": [
-              "공급자 양식에는 배송지와 청구지 칸이 따로 있습니다. 물건을 받을 주소는 배송지에, 청구서를 보낼 주소는 청구지에 적습니다. [1] 실제로 두 업무가 한곳이면 같은 건물이 두 칸에 들어갈 수 있습니다. 칸 모양이 비슷하거나 빨리 끝내고 싶다는 이유로 복사하지 마세요.",
+              "공급자 양식에는 배송지와 청구지 칸이 따로 있습니다. 물건을 받을 주소는 배송지에, 청구서를 보낼 주소는 청구지에 적습니다. [1] 예를 들어 작은 사무실이라면 한 주소에서 물건과 청구서를 모두 받을 수도 있습니다. 칸 모양이 비슷하거나 빨리 끝내고 싶다는 이유로 복사하지 마세요.",
               "임시 전시장에 물건을 받더라도 회계 사무실은 주최자의 평소 사무실일 수 있습니다. 이런 주문에서는 전시팀에 납품 입구를 확인하세요. [2] 방문객용 입구에서는 큰 상자를 받지 못할 수 있으므로 홍보지를 보고 짐작하지 말고 인수팀이 지정한 입구를 알려 주세요. [3] 회계팀은 청구서를 결제하려고 직접 상자를 받을 필요가 없습니다.",
               "공급업체 확인서를 받으면 아직 수정할 수 있을 때 두 주소 모두 원지시와 맞춰 보세요. [4] 청구지가 맞는다고 배송지도 맞는 것은 아닙니다. 한 칸만 틀리면 ‘주소가 잘못됐다’고만 하지 말고 어느 칸인지 분명히 말하세요."
             ]
@@ -5747,7 +5747,7 @@
         "questions": [
           {
             "type": "insertion",
-            "q": "Where should \"These are destinations for two different things: a parcel and a bill.\" appear?",
+            "q": "Where should \"Although you have just filled in two separate boxes, the addresses need not be different.\" appear?",
             "choices": [
               "[3]",
               "[1]",
@@ -5756,7 +5756,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "‘이는 소포와 청구서라는 서로 다른 두 가지의 목적지입니다.’는 어디에 들어가는가?",
+              "q": "“방금 별도의 두 칸을 채웠지만 주소가 반드시 달라야 하는 것은 아닙니다.”는 어디에 들어가는가?",
               "choices": [
                 "[3]",
                 "[1]",
@@ -5764,7 +5764,7 @@
                 "[4]"
               ]
             },
-            "explain": "(B) 처음 두 주소의 정의를 제시한 직후 그 차이를 정리하고 같은 곳일 수 있는 예외로 이어진다.",
+            "explain": "(B) 두 칸에 주소를 적는 절차 직후에 넣으면, 뒤의 작은 사무실 예시가 같은 주소를 쓸 수 있는 경우를 보여 준다.",
             "choiceOrder": [
               3,
               2,

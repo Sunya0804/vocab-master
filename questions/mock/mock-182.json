@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 182,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -188,14 +188,14 @@
         "choices": [
           "A pair of glasses is lying beside an open case.",
           "A case has been closed around a pair of glasses.",
-          "Several cases are stacked on a bedside lamp.",
+          "Several cases are stacked beside the bedside lamp.",
           "Someone is taking off a pair of glasses."
         ],
         "ko": {
           "choices": [
             "안경 한 개가 열린 케이스 옆에 놓여 있다.",
             "안경을 넣은 케이스가 닫혀 있다.",
-            "등 위에 케이스 여러 개가 포개져 있다.",
+            "침대 옆 탁상등 가까이에 안경집 여러 개가 포개져 있다.",
             "누군가 안경을 벗고 있다."
           ]
         },
@@ -1336,7 +1336,7 @@
         "script": [
           {
             "s": "W",
-            "t": "The maintenance team painted an arrow beside the workshop door. In the staff photo it points toward the street, but I thought it was meant to guide delivery drivers inside."
+            "t": "The maintenance team painted an arrow on the outside of the workshop’s glass door. In the staff photo it points toward the street, but I thought it was meant to guide delivery drivers inside."
           },
           {
             "s": "M",
@@ -1360,7 +1360,7 @@
           }
         ],
         "scriptKo": [
-          "정비팀이 작업장 문 옆에 화살표를 그렸어요. 직원 사진에는 거리 쪽을 향하는데 배송 기사를 안으로 안내하는 표시 아닌가요?",
+          "정비팀이 작업장 유리문의 바깥 면에 화살표를 그렸어요. 직원 사진에는 거리 쪽을 향하는데 배송 기사를 안으로 안내하는 표시 아닌가요?",
           "안쪽으로 안내하는 게 맞아요. 사진은 유리문 안쪽을 찍은 거라 유리를 통해 바깥 면 화살표가 보여요.",
           "그럼 카메라 위치에서는 반대로 보이는 거군요?",
           "맞아요. 보도에서는 하역 차선을 향해요. 다시 칠할 필요는 없어요.",
@@ -2115,17 +2115,17 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What information is missing from the outside labels?",
+            "q": "Which part of the order code appears on the invoices but not on the cartons?",
             "choices": [
-              "The supplier's full order number in words",
+              "The number before the slash",
               "The letter after the order number",
               "The name of the printer's delivery driver",
               "The total number of boxes delivered"
             ],
             "ko": {
-              "q": "상자 겉면 표시에 빠진 정보는 무엇인가?",
+              "q": "청구서에는 있지만 상자 겉면에는 빠져 있는 주문 코드의 구성 요소는 무엇인가?",
               "choices": [
-                "글자로 풀어 쓴 전체 주문 번호",
+                "빗금 앞의 숫자",
                 "주문 번호 뒤의 글자",
                 "인쇄소 배송 기사 이름",
                 "배송된 전체 상자 수"
@@ -2203,7 +2203,7 @@
           },
           {
             "s": "W",
-            "t": "Did you use the number after the slash? Order fifty slash A was placed by Marketing, and fifty slash B was placed by Training."
+            "t": "Did you check the letter after the slash? Order fifty slash A was placed by Marketing, and fifty slash B was placed by Training."
           },
           {
             "s": "M2",
@@ -2220,7 +2220,7 @@
         ],
         "scriptKo": [
           "어제 인쇄소 청구서와 상자를 대조했는데 같은 업체의 두 상자 겉에 모두 주문 50이라고 쓰여 있어요. 어느 부서가 결제해야 하죠?",
-          "빗금 뒤의 기호를 봤어요? 50/A는 마케팅, 50/B는 교육팀이 주문했어요.",
+          "빗금 뒤의 글자를 봤어요? 50/A는 마케팅, 50/B는 교육팀이 주문했어요.",
           "청구서에는 붙어 있는데 상자 겉에는 50만 있어요. 하나에는 접힌 메뉴, 다른 것에는 수업 유인물이 들었어요.",
           "그럼 청구서의 품목 설명을 보세요. 부서 문에 더 가까이 놓여 있었다는 이유로 그 부서에 배정하지는 마세요.",
           "내용물과 설명을 맞춰 보고 각각 알맞은 상자에 청구서를 같이 둘게요."
@@ -2322,7 +2322,7 @@
           },
           {
             "s": "M",
-            "t": "Check the adhesive and print columns on the order sheet. For this job the adhesive must be on the same side as the printed face, so the words face outward against the glass."
+            "t": "Check the adhesive position and adhesive type columns on the order sheet. For this job the adhesive must be on the same side as the printed face, so the words face outward against the glass."
           },
           {
             "s": "W",
@@ -2339,7 +2339,7 @@
         ],
         "scriptKo": [
           "역 창문에는 어느 포스터 묶음을 써야 하죠? 밖의 보행자가 읽어야 하고 직원들은 유리 안에서 붙일 거예요.",
-          "주문표의 접착제와 인쇄 열을 보세요. 인쇄된 면과 같은 쪽에 접착제가 있어야 유리를 향해 글자가 밖으로 보여요.",
+          "주문표의 접착 위치와 접착제 종류 열을 보세요. 인쇄된 면과 같은 쪽에 접착제가 있어야 유리를 향해 글자가 밖으로 보여요.",
           "역에서 영구 접착제를 요청했나요?",
           "아니요. 축제가 일요일에 끝나고 긁지 않고 떼어야 해요. 역용은 제거형 접착제로 주문했어요.",
           "봉사자가 역에 가져가기 전 올바른 상자에 표시할게요."
@@ -2785,11 +2785,11 @@
         "script": [
           {
             "s": "M",
-            "t": "We have to coat the entrance to the costume store between the morning and afternoon fittings. People will be out of the room for exactly three hours. Choose a finish that will be dry by the time they return and that can later be washed; the floor often gets chalk on it. The sample with the shortest drying time isn't automatically the answer. It's the cleaning staff who have to live with the choice. Once you've selected the sample, give its name to the contractor. We need the name rather than the lid color because two manufacturers delivered their tins with almost identical gray lids."
+            "t": "We have to coat the entrance to the costume store between the morning and afternoon fittings. The finish will have exactly three hours to dry before people return. Choose a finish that will be dry by the time they return and that can later be washed; the floor often gets chalk on it. The sample with the shortest drying time isn't automatically the answer. It's the cleaning staff who have to live with the choice. Once you've selected the sample, give its name to the contractor. We need the name rather than the lid color because two manufacturers delivered their tins with almost identical gray lids."
           }
         ],
         "scriptKo": [
-          "오전·오후 피팅 사이에 의상 보관실 입구를 도장해야 합니다. 방이 비는 시간은 정확히 3시간입니다. 돌아올 때까지 마르고 나중에 물청소도 가능한 마감재를 고르세요. 바닥에 분필이 자주 묻습니다. 가장 빨리 마르는 견본이 반드시 답은 아닙니다. 그 선택을 감당해야 하는 건 청소 직원입니다. 고른 뒤 시공업체에 이름을 알려 주세요. 두 제조사가 거의 같은 회색 뚜껑으로 보내서 뚜껑 색 대신 이름이 필요합니다."
+          "오전·오후 피팅 사이에 의상 보관실 입구를 도장해야 합니다. 사람들이 돌아오기까지 마감재를 말릴 수 있는 시간은 정확히 3시간입니다. 돌아올 때까지 마르고 나중에 물청소도 가능한 마감재를 고르세요. 바닥에 분필이 자주 묻습니다. 가장 빨리 마르는 견본이 반드시 답은 아닙니다. 그 선택을 감당해야 하는 건 청소 직원입니다. 고른 뒤 시공업체에 이름을 알려 주세요. 두 제조사가 거의 같은 회색 뚜껑으로 보내서 뚜껑 색 대신 이름이 필요합니다."
         ],
         "questions": [
           {
@@ -3886,16 +3886,16 @@
       },
       {
         "type": "pos",
-        "q": "Paint cans must remain in a ------- cabinet whenever the workshop is closed.",
+        "q": "The cabinet used to store paint cans must remain ------- whenever the workshop is closed.",
         "choices": [
           "secure",
           "securely",
           "security",
           "secures"
         ],
-        "ko": "작업장이 닫혀 있을 때 페인트 통은 안전한 수납장 안에 두어야 한다.",
+        "ko": "작업장이 문을 닫은 동안에는 페인트 통 보관장을 안전하게 잠가 두어야 한다.",
         "answer": 0,
-        "explain": "(A) secure. cabinet의 안전 상태를 나타내는 형용사 secure가 맞다.",
+        "explain": "(A) secure. 연결동사 remain 뒤에서 수납장의 상태를 나타내려면 형용사 secure가 필요하다.",
         "difficulty": 2,
         "id": "m-p5-182-08",
         "test": 182,
@@ -4194,14 +4194,14 @@
       },
       {
         "type": "pos",
-        "q": "The morning temperature log is not -------: the sensor was disconnected for an hour.",
+        "q": "The morning temperature log is not -------: the sensor consistently read five degrees too high.",
         "choices": [
           "accuracy",
           "accurate",
           "accuracies",
           "accurately"
         ],
-        "ko": "센서가 한 시간 동안 연결되지 않아 오전 온도 기록은 정확하지 않다.",
+        "ko": "센서가 계속 실제보다 5도 높게 측정해 오전 온도 기록은 정확하지 않다.",
         "answer": 1,
         "explain": "(B) accurate. is not 뒤에서 기록의 정확 여부를 나타내는 형용사 accurate가 맞다.",
         "difficulty": 2,
@@ -4307,7 +4307,7 @@
         "q": "Please use the account number on the revised invoice to ------- the outstanding balance.",
         "choices": [
           "file",
-          "deposit",
+          "allocate",
           "settle",
           "serve"
         ],
@@ -6826,7 +6826,7 @@
             "heading": [],
             "body": [
               "The first column shows when the ferry leaves Birch landing. The second column gives the last time passengers may enter through the gate. Please compare a passenger's expected arrival at the gate with the second column, rather than comparing it only with the time the boat begins moving. Both sailings below arrive at the same town pier. There is a ticket machine beside the gate that sells a single return fare of nine dollars. The machine does not change the last boarding time or give its users priority at the gate.",
-              "The office on Alder uses its own departure sheet. No boat in the table above makes a stop at Alder on the way back to town, so a passenger waiting at the Alder gate should not rely on these times."
+              "The office on Alder uses its own departure sheet. Neither of the listed ferries stops at Alder on the way back to town, so a passenger waiting at the Alder gate should not rely on these times."
             ],
             "table": [
               [
@@ -6866,7 +6866,7 @@
             "heading": [],
             "body": [
               "첫 열은 버치 선착장 출항, 둘째 열은 출입구 승선 마감입니다. 방문객 예상 출입구 도착과 비교할 때는 배가 움직일 시각이 아니라 둘째 열을 쓰세요. 아래 항차는 같은 시내 부두에 닿습니다. 출입구 옆 기계에서 편도 귀환권을 9달러에 팝니다. 기계 사용으로 마감이 연장되거나 우선권이 생기지는 않습니다.",
-              "앨더에는 별도 출항표가 있습니다. 위 두 항차는 귀환 중 앨더에 들르지 않아 앨더 출입구 이용자는 이 시간을 참고하면 안 됩니다."
+              "앨더에는 별도 출항표가 있습니다. 표에 나온 두 항차는 귀환 중 앨더에 들르지 않아 앨더 출입구 이용자는 이 시간을 참고하면 안 됩니다."
             ],
             "table": [
               [

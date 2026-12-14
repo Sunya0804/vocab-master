@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 235,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -2184,7 +2184,7 @@
         "script": [
           {
             "s": "W",
-            "t": "The producer wants a map for the film crew showing where the story takes place. I've marked the actual building where they filmed the doctor's office. It's on King Street."
+            "t": "The producer has asked me to draw a map for the film. I've marked the actual building where they filmed the doctor's office. It's on King Street."
           },
           {
             "s": "M",
@@ -2204,7 +2204,7 @@
           }
         ],
         "scriptKo": [
-          "제작자가 이야기의 배경을 보여 줄 지도를 원해서 의사 진료실을 실제로 촬영한 건물을 표시했어요. 킹스트리트에 있어요.",
+          "제작자가 영화와 관련된 지도를 그려 달라고 해서 의사 진료실을 실제로 촬영한 건물을 표시했어요. 킹스트리트에 있어요.",
           "잠깐요. 스태프가 촬영 장소를 오갈 지도예요, 관객이 등장인물을 따라갈 지도예요? 서로 다른 지도예요.",
           "관객 책자에 들어갈 부록이에요. 이야기에서는 진료실이 철도 호텔 맞은편인데 실제 두 장면은 다른 마을에서 찍었어요.",
           "그럼 진료실을 호텔 맞은편에 그려요. 킹스트리트 주소는 제작 과정 별도 기사에 써요.",
@@ -3579,7 +3579,7 @@
               "Which pastries to order in greater quantities"
             ],
             "ko": {
-              "q": "표시 숫자는 어떤 결정에 쓰이는가?",
+              "q": "집계한 수치는 어떤 결정을 내리는 데 쓰이는가?",
               "choices": [
                 "어느 현금 보고서를 먼저 보낼지",
                 "어느 고객이 줄을 건너뛸지",
@@ -3588,7 +3588,7 @@
               ]
             },
             "answer": 3,
-            "explain": "(D)가 정답이다. 수요가 모자란 제품의 다음 주말 주문량을 늘릴지 판단한다.",
+            "explain": "(D) 품절 뒤에도 손님들이 찾은 횟수를 집계해 다음 주말에 어느 빵을 더 많이 주문할지 결정한다.",
             "choiceOrder": [
               2,
               3,
@@ -6996,7 +6996,7 @@
           },
           {
             "type": "when",
-            "q": "By what time should the sender confirm the additional delivery?",
+            "q": "By what time should the recipient confirm the additional delivery?",
             "choices": [
               "At the usual Tuesday restock",
               "After Monday's desk closes",
@@ -7005,7 +7005,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "발신자가 추가 배송을 언제까지 확정해야 하는가?",
+              "q": "수신자는 추가 배송을 언제까지 확정해야 하는가?",
               "choices": [
                 "보통 화요일 재입고 시",
                 "월요일 자료대가 닫힌 뒤",
@@ -7013,7 +7013,7 @@
                 "오늘 세 시 전까지"
               ]
             },
-            "explain": "(D) 오늘 세 시 전 확정하면 도보로 다섯 부를 추가할 수 있다.",
+            "explain": "(D) 발신자가 수신자에게 오늘 3시 전에 확정해 주면 도우미가 다섯 부를 더 가져올 수 있다고 알렸다.",
             "choiceOrder": [
               2,
               3,

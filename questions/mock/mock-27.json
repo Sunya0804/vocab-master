@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 27,
   "parts": {
@@ -215,7 +215,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -246,7 +247,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -277,7 +279,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -308,7 +311,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -391,7 +395,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -422,7 +427,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -453,7 +459,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -484,7 +491,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -593,7 +601,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -624,7 +633,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "negative-tag",
@@ -655,7 +665,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "negative-tag",
@@ -686,7 +697,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "choice",
@@ -717,7 +729,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "choice",
@@ -748,7 +761,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -779,7 +793,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -810,7 +825,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -867,7 +883,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "statement",
@@ -898,7 +915,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "statement",
@@ -929,7 +947,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       }
     ],
     "3": [
@@ -5275,7 +5294,7 @@
                 "일주일에 두 번"
               ]
             },
-            "explain": "(D) “A nurse reviews every patient's readings twice a week”라 간호사는 주 두 번 확인합니다. (A) 매일 두 번은 환자가 재는 횟수이고, (B) 격일이나 (C) 월 1회로 정하지 않았습니다. reading은 ‘측정값’입니다."
+            "explain": "(D) “A nurse reviews every patient's readings twice a week”라 간호사는 주 두 번 확인합니다. (A) 하루 한 번이 아니며, 환자가 직접 측정하는 횟수는 하루 두 번입니다. 또한 (B) 격일이나 (C) 월 1회로 정하지 않았습니다. reading은 ‘측정값’입니다."
           },
           {
             "type": "detail",
@@ -6078,7 +6097,7 @@
             "type": "purpose",
             "q": "Why did Ms. Montrose write to Dr. Kirkbride?",
             "choices": [
-              "To confirm a permission and explain its conditions",
+              "To grant permission and explain the conditions",
               "To refuse his request for a new edition",
               "To order copies of a course pack",
               "To ask him to review a textbook chapter"
@@ -6087,7 +6106,7 @@
             "ko": {
               "q": "몬트로즈가 커크브라이드에게 편지를 쓴 이유는 무엇인가?",
               "choices": [
-                "허가를 확정하고 조건을 설명하기 위해",
+                "허가를 내주고 조건을 설명하기 위해",
                 "새 판에 대한 요청을 거절하기 위해",
                 "교재 묶음을 주문하기 위해",
                 "교과서 장을 검토해 달라고 부탁하기 위해"

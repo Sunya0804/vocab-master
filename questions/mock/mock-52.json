@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 52,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -30,7 +30,7 @@
           "association",
           "position"
         ],
-        "explain": "(B) ‘a book in each hand’는 양손에 책을 한 권씩 들었다는 뜻이다. 진열대 앞에 선 여자의 양손에 책이 각각 보인다. (A) 펼쳐 놓은 페이지에 글을 쓰지 않고, (C) 책을 가방에 넣지 않으며, (D) 가격표를 뒤집지 않는다.",
+        "explain": "(B) ‘a book in each hand’는 양손에 책을 한 권씩 들었다는 뜻이다. 진열대 앞에 선 여자의 양손에 책이 각각 보인다. (A) 펼쳐 놓은 페이지에 글을 쓰지 않고, (C) 공책을 가방에 넣지 않으며, (D) 가격표를 뒤집지 않는다.",
         "id": "m-p1-52-01",
         "test": 52,
         "image": "images/mock/m1-52-1-v2.webp"
@@ -638,7 +638,7 @@
         "difficulty": 3,
         "q": "Why hasn't the training budget been released?",
         "choices": [
-          "Training starts next month.",
+          "The training room is upstairs.",
           "The budget is for training.",
           "Finance is waiting on the director's signature."
         ],
@@ -646,7 +646,7 @@
         "ko": {
           "q": "교육 예산을 왜 아직 사용할 수 없나요?",
           "choices": [
-            "교육은 다음 달에 시작해요.",
+            "교육실은 위층에 있어요.",
             "그 예산은 교육용이에요.",
             "재무팀이 이사 서명을 기다리고 있어요."
           ]
@@ -655,7 +655,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "“Why hasn't the training budget been released”에서 교육비 예산을 쓸 수 없는 이유가 재무팀에서 책임자 서명을 기다리고 있기 때문이라고 설명한다. 정답은 (C)다. (A) 교육 시작 시점을 말하고, (B) 예산의 용도를 되풀이한다. 핵심 표현은 release a budget(예산의 집행을 허용하다)이다.",
+        "explain": "“Why hasn't the training budget been released”에서 교육비 예산을 쓸 수 없는 이유가 재무팀에서 책임자 서명을 기다리고 있기 때문이라고 설명한다. 정답은 (C)다. (A) 교육실의 위치를 말하고, (B) 예산의 용도를 되풀이한다. 핵심 표현은 release a budget(예산의 집행을 허용하다)이다.",
         "test": 52,
         "id": "m-p2-52-18"
       },
@@ -929,7 +929,7 @@
                 "목요일 아침"
               ]
             },
-            "explain": "“same-day service if you drop it off before ten”에서 10시 전에 맡겨야 당일 세탁이 가능하고, 그때까지 맡기지 못하면 금요일에 찾을 수 있다. 정답은 (A)다. (D) 목요일 오전은 회의 전 시점이고, (B) 당일 서비스에는 마감이 있으며, (C) 다음 월요일까지 기다리지 않는다. 핵심 표현은 drop off(맡기다)이다.",
+            "explain": "“same-day service if you drop it off before ten”에서 10시 전에 맡겨야 당일 세탁이 가능하고, 그때까지 맡기지 못하면 금요일에 찾을 수 있다. 정답은 (A)다. (D) 회의가 목요일이라는 말은 있지만 목요일 오전 수령은 안내하지 않았고, (B) 당일 서비스에는 마감이 있으며, (C) 다음 월요일까지 기다리지 않는다. 핵심 표현은 drop off(맡기다)이다.",
             "choiceOrder": [
               3,
               1,
@@ -2775,7 +2775,7 @@
           },
           {
             "s": "M",
-            "t": "About nine thousand were activated, but only a third were used a second time."
+            "t": "About nine thousand cards were activated at the time of the first purchase, but only a third were used a second time."
           },
           {
             "s": "M",
@@ -2800,7 +2800,7 @@
         ],
         "scriptKo": [
           "봄 프로모션 때 나눠 준 단골 카드 이야기를 해보죠.",
-          "약 9천 장이 활성화됐지만, 두 번째로 사용한 비율은 3분의 1에 불과했어요.",
+          "첫 구매 때 활성화된 카드가 약 9천 장이었지만, 두 번째로 사용한 비율은 3분의 1에 불과했어요.",
           "마케팅팀은 다섯 번 구매하면 음료를 한 잔 무료로 주자고 제안합니다. 활성 회원당 약 2달러 비용이 들어요.",
           "그 숫자가 걱정됐는데, 방문할 때마다 이미 음료를 사는 회원이 얼마나 되는지 확인하고 나서 달라졌어요.",
           "그들은 습관을 바꾸는 게 아니라, 원래 하는 일에 대해 보상을 받는 것이죠.",
@@ -3166,13 +3166,13 @@
             "ko": {
               "q": "화자가 '셔츠는 고객에게 스스로를 설명할 수 없어요'라고 말하는 이유는 무엇인가?",
               "choices": [
-                "까다로운 고객을 불평하려고",
+                "까다로운 고객에 대해 불평하기 위해",
                 "검사 비용이 많이 든다는 걸 보이려고",
                 "판매 전에 결함을 잡아야 한다는 점을 강조하려고",
                 "셔츠 설계 방식을 설명하려고"
               ]
             },
-            "explain": "“the customer sees the defect, not the reason for it”에서 고객은 원단 결함을 보면 그 원인을 알지 못한 채 옷을 반품하므로 판매 전에 시험해 찾아야 한다는 뜻이다. 정답은 (C)다. (A) 까다로운 고객에게 불평하지 않고, (B) 시험 비용을 말하지 않으며, (D) 디자인 과정 자체를 설명하지 않는다. 핵심 표현은 catch defects(결함을 찾아내다)이다."
+            "explain": "“the customer sees the defect, not the reason for it”에서 고객은 원단 결함을 보면 그 원인을 알지 못한 채 옷을 반품하므로 판매 전에 시험해 찾아야 한다는 뜻이다. 정답은 (C)다. (A) 까다로운 고객에 대해 불평하려는 말이 아니고, (B) 시험 비용을 말하지 않으며, (D) 디자인 과정 자체를 설명하지 않는다. 핵심 표현은 catch defects(결함을 찾아내다)이다."
           },
           {
             "type": "detail",
@@ -3316,7 +3316,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Good afternoon, attendees of the Selwick Pharma Forum. 'We're almost ready' is not the same as ready, so please keep your seats for a moment."
+            "t": "Good afternoon, attendees of the Selwick Pharma Forum. We're not quite ready to start, so please remain seated for a moment."
           },
           {
             "s": "W",
@@ -3324,7 +3324,7 @@
           },
           {
             "s": "W",
-            "t": "Posters with odd numbers will present first, and even numbers will follow after a short break."
+            "t": "Authors of odd-numbered posters will present first, followed by those with even-numbered posters after a short break."
           },
           {
             "s": "W",
@@ -3344,9 +3344,9 @@
           }
         ],
         "scriptKo": [
-          "안녕하세요, 셀윅 제약 포럼 참석자 여러분. '거의 준비됐다'와 '준비됐다'는 다릅니다. 잠시 자리를 지켜 주십시오.",
+          "안녕하세요, 셀윅 제약 포럼 참석자 여러분. 아직 시작할 준비가 끝나지 않았습니다. 잠시 자리에 앉아 계십시오.",
           "3시에 예정된 포스터 발표는 동쪽 갤러리로 옮겨졌습니다.",
-          "홀수 번호 포스터가 먼저 발표하고, 짝수 번호는 짧은 휴식 후에 이어집니다.",
+          "홀수 번호 포스터의 발표자가 먼저 발표하고, 짧은 휴식 후 짝수 번호 포스터의 발표자가 이어서 발표합니다.",
           "발표를 지연하지 않도록 저자들은 10분 전에 자기 게시판 앞에 서 계셔야 합니다.",
           "동쪽 갤러리 커피 서비스는 5시까지 계속됩니다.",
           "길을 모르시면 초록 리본을 단 직원에게 물어보십시오.",
@@ -3356,24 +3356,24 @@
         "questions": [
           {
             "type": "intention",
-            "q": "Why does the speaker say, \"We're almost ready\" is not the same as ready?",
+            "q": "Why does the speaker say, \"please remain seated for a moment\"?",
             "choices": [
-              "To announce that the forum is canceled",
-              "To ask people to leave the room",
-              "To praise the staff for being prepared",
-              "To ask the attendees to stay seated until preparations are complete."
+              "The forum has been canceled.",
+              "The room is about to close.",
+              "The staff are ready for questions.",
+              "Preparations are not yet complete."
             ],
             "answer": 3,
             "ko": {
-              "q": "화자가 '거의 준비됐다와 준비됐다는 다르다'고 말하는 이유는 무엇인가?",
+              "q": "화자는 왜 “잠시 자리에 앉아 계십시오”라고 말하는가?",
               "choices": [
-                "포럼이 취소됐음을 알리려고",
-                "사람들에게 자리를 떠나라고 하려고",
-                "직원들의 준비를 칭찬하려고",
-                "준비가 끝날 때까지 참석자들에게 자리에 앉아 있으라고 하려고"
+                "포럼이 취소되어서",
+                "곧 회의실을 닫아서",
+                "직원들이 질문을 받을 준비가 끝나서",
+                "발표 준비가 아직 끝나지 않아서"
               ]
             },
-            "explain": "“please keep your seats for a moment”에서 발표 장소는 옮겨졌지만 준비가 아직 덜 끝나 참석자에게 잠시 앉아 있으라고 한다. 정답은 (D)다. (A) 포럼을 취소하지 않고, (B) 회의실을 나가라고 하지 않으며, (C) 준비를 마쳤다고 직원을 칭찬하지 않는다. 핵심 표현은 keep your seats(자리에 앉아 계시다)이다."
+            "explain": "(D) “We’re not quite ready to start”라고 하며 발표 준비가 아직 끝나지 않았으니 잠시 자리에 앉아 있으라고 요청한다. 포럼을 취소하거나 회의실을 닫는다는 말은 없다. remain seated는 자리에 앉아 있으라는 뜻이다."
           },
           {
             "type": "detail",
@@ -3572,7 +3572,7 @@
           },
           {
             "s": "W",
-            "t": "The venue must seat all of them in one room, and most guests arrive by train, so the walk should be short."
+            "t": "The venue must seat all of them in one room, and most guests arrive by train, so the hotel must be within a ten-minute walk of the station."
           },
           {
             "s": "W",
@@ -3597,7 +3597,7 @@
         ],
         "scriptKo": [
           "지역 대리점 회의 장소를 골라야 하는데, 참석자 명단이 110명으로 늘었습니다.",
-          "모두 한 행사장에 앉을 수 있어야 하고, 대부분 기차로 오므로 걸어서 가까워야 합니다.",
+          "모두 한 행사장에 앉을 수 있어야 하고, 대부분 기차로 오므로 호텔은 역에서 걸어서 10분 이내 거리에 있어야 합니다.",
           "화면에 네 호텔의 연회장 수용 인원과 역에서의 도보 시간을 올려 놨습니다.",
           "가격이 가장 낮은 곳은 80명만 수용되므로 올해는 제외됩니다.",
           "가장 큰 연회장은 가능하지만 도보 12분 거리여서 지난번에 이미 탈락했습니다.",
@@ -3909,7 +3909,7 @@
         ],
         "answer": 3,
         "ko": "새 정책은 대형 임대업자만 보호했기 때문에 편파적이라는 비판을 받았다.",
-        "explain": "“it protected only the largest landlords”에서 규정이 가장 큰 임대인만 보호해 한쪽으로 치우쳤다는 비판을 받았으므로 partial이 맞다. 정답은 (D)다. (A) impartial은 공정하다는 뜻이고, (B) objective는 객관적이며, (C) neutral은 중립적이라는 뜻이다. 핵심 표현은 partial(편파적인)이다."
+        "explain": "“it protected only the largest landlords”에서 규정이 규모가 가장 큰 임대업자들만 보호해 한쪽으로 치우쳤다는 비판을 받았으므로 partial이 맞다. 정답은 (D)다. (A) impartial은 공정하다는 뜻이고, (B) objective는 객관적이며, (C) neutral은 중립적이라는 뜻이다. 핵심 표현은 partial(편파적인)이다."
       },
       {
         "id": "m-p5-52-14",
@@ -4496,7 +4496,7 @@
                 "출입 데스크는 24시간 운영된다."
               ]
             },
-            "explain": "“The escort carries the badge while moving between rooms”에서 출입증을 누가 들고 다니는지 설명한 뒤 방문객을 등록한 직원의 책임과 반납 지침으로 이어진다. 정답은 (C)다. (A) 서버실 출입을 허가하지 않고, (B) 카페테리아 영업 시간은 관계없으며, (D) 데스크의 근무 시간도 출입증 책임과 별개다. 핵심 표현은 be responsible for(…을 책임지다)이다.",
+            "explain": "“The escort carries the badge while moving between rooms”에서 출입증을 누가 들고 다니는지 설명한 뒤 방문객을 등록한 직원의 책임과 반납 지침으로 이어진다. 정답은 (C)다. (A) 서버실 출입 조건은 출입증 관리 지침과 이어지지 않고, (B) 카페테리아 영업 시간은 관계없으며, (D) 데스크의 근무 시간도 출입증 책임과 별개다. 핵심 표현은 be responsible for(…을 책임지다)이다.",
             "answer": 2
           },
           {
@@ -5771,7 +5771,7 @@
               "To: property@ardentps.com",
               "From: Neil Voss, Office Manager, Halden Insurance",
               "Date: March 3",
-              "Subject: Containers for next week"
+              "Subject: Containers for this week"
             ],
             "body": [
               "Hello,",
@@ -5800,7 +5800,7 @@
               "수신: property@ardentps.com",
               "발신: 할덴 보험 사무관리자 닐 보스",
               "날짜: 3월 3일",
-              "제목: 다음 주 수거 용기"
+              "제목: 이번 주 수거 용기"
             ],
             "body": [
               "안녕하세요.",
@@ -5856,7 +5856,7 @@
           },
           {
             "type": "inference",
-            "q": "Which morning will the tenant's paper bin be missed?",
+            "q": "Which scheduled paper pickup is the tenant at risk of missing this week?",
             "choices": [
               "Monday",
               "Wednesday",
@@ -5865,7 +5865,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "어느 날 아침에 종이 수거함이 수거되지 않을 것인가?",
+              "q": "입주 업체가 이번 주에 놓칠 위험이 있는 정기 종이 수거일은 언제인가?",
               "choices": [
                 "월요일",
                 "수요일",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 176,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -382,14 +382,14 @@
         "q": "Which shelf do you use for parcels awaiting collection?",
         "choices": [
           "The one with the orange edge.",
-          "Two rear shelves in the van.",
+          "We installed new shelves in the van yesterday.",
           "I collect postcards from different cities."
         ],
         "ko": {
           "q": "수령을 기다리는 소포는 어느 선반에 두나요?",
           "choices": [
             "주황색 테두리가 있는 선반이요.",
-            "승합차 안 뒤쪽에 선반 두 개요.",
+            "어제 승합차에 새 선반을 설치했어요.",
             "저는 여러 도시의 엽서를 모아요."
           ]
         },
@@ -691,14 +691,14 @@
         "type": "request",
         "q": "Could you count the return envelopes before you seal those parcels?",
         "choices": [
-          "Shall I check the return address too?",
+          "The return address is printed on the back.",
           "Sure; how many go in each parcel?",
           "I'll check my return train's departure time."
         ],
         "ko": {
           "q": "소포를 봉하기 전에 반송 봉투를 세어 주실래요?",
           "choices": [
-            "반송 주소도 확인할까요?",
+            "반송 주소는 뒷면에 인쇄되어 있어요.",
             "네, 소포 하나당 몇 장씩 넣나요?",
             "귀가 열차의 출발 시각을 확인할게요."
           ]
@@ -2159,7 +2159,7 @@
           },
           {
             "type": "suggest",
-            "q": "What does the woman recommend doing first?",
+            "q": "What does the woman recommend doing with the screws before assembly?",
             "choices": [
               "Sort the screws by length",
               "Return the two shorter screws",
@@ -2167,7 +2167,7 @@
               "Replace the clips with long screws"
             ],
             "ko": {
-              "q": "여자는 먼저 무엇을 하라고 권하는가?",
+              "q": "여자는 조립 전에 나사를 어떻게 하라고 권하는가?",
               "choices": [
                 "길이별로 나사를 나눈다.",
                 "짧은 두 개를 반송한다.",
@@ -4174,7 +4174,7 @@
         "type": "relative",
         "q": "The caravan stops at a community kitchen ------- volunteers prepare breakfast for early-shift workers.",
         "choices": [
-          "whose",
+          "whom",
           "which",
           "where",
           "what"
@@ -5580,7 +5580,7 @@
             "title": "Counting home visits without counting the journey twice",
             "heading": [],
             "body": [
-              "Two members of our home repair team sometimes travel together to one appointment. Their timesheets each show the time spent traveling and working, because each person must be paid for that time. The service report, however, asks how many households received a visit. Two staff members who repair one door together have made one household visit, not two. Do not use the number of completed timesheets as a substitute for the number of households. Last month's summary included an extra visit wherever a trainee rode with an experienced worker.",
+              "Two members of our home repair team sometimes travel together to one appointment. Their timesheets each show the time spent traveling and working, because each person must be paid for that time. The service report, however, asks how many household visits were made. Two staff members who repair one door together have made one household visit, not two. Do not use the number of completed timesheets as a substitute for the number of household visits. Last month's summary included an extra visit wherever a trainee rode with an experienced worker.",
               "For the revised report, use the appointment reference assigned by the dispatch desk. Staff on the same appointment should have the same reference. If you find two references at one address, do not assume either that the visits were duplicates or that they were necessarily separate. A second visit later in the day may have been needed to bring a part. Compare the arrival notes and call the dispatcher if the notes are unclear. Leave the original timesheets alone while you correct the service summary. A visit count and a payroll record describe different work questions, and adjusting the first should not reduce the pay earned by a trainee who genuinely attended the appointment."
             ]
           }
@@ -5590,7 +5590,7 @@
             "title": "방문 횟수와 이동 시간을 중복하지 않는 법",
             "heading": [],
             "body": [
-              "주택 수리팀 두 명이 동행하면 각자 이동과 근무 시간에 급여를 받아 각각 근무표를 씁니다. 서비스 보고서는 방문을 받은 가구 수를 묻습니다. 문 하나를 함께 수리했다면 한 가구 방문이지 두 건이 아닙니다. 근무표 수를 가구 수로 대신하지 마세요. 지난달에는 숙련자와 함께 간 수습자 때문에 방문이 중복됐습니다.",
+              "주택 수리팀 두 명이 동행하면 각자 이동과 근무 시간에 급여를 받아 각각 근무표를 씁니다. 서비스 보고서에는 가구 방문 건수를 적습니다. 문 하나를 함께 수리했다면 한 가구 방문이지 두 건이 아닙니다. 근무표 수를 방문 건수로 대신하지 마세요. 지난달에는 숙련자와 함께 간 수습자 때문에 방문이 중복됐습니다.",
               "수정 보고에는 배차 담당자가 부여한 예약 번호를 쓰세요. 같은 예약에 동행하면 같은 번호입니다. 같은 주소에 두 번호가 있어도 중복이나 별도 방문으로 단정하지 마세요. 오후에 부품을 가져오려고 다시 갔을 수 있습니다. 도착 메모를 대조하고 모호하면 배차 담당자에게 문의하세요. 실적표를 고칠 때 근무표는 그대로 두세요. 방문 집계와 급여 기록은 목적이 다르며 집계를 고친다고 실제로 출근한 수습자의 정당한 급여를 줄여서는 안 됩니다."
             ]
           }
@@ -6032,7 +6032,7 @@
             "title": "야외 스케치 동아리 장비 예약",
             "heading": [],
             "body": [
-              "토요일에 접이식 의자 8개, 그림판 12개를 빌립니다. 같은 사람이 둘 다 써도 별도 물품이므로 필요한 것만 예약하세요. 인솔자도 실제 빌릴 때만 집계합니다. 집에서 가져오는 그림판은 동아리 재고를 차지하지 않습니다.",
+              "동아리에서 토요일 활동용으로 빌려줄 수 있는 접이식 의자는 8개, 그림판은 12개입니다. 같은 사람이 둘 다 써도 별도 물품이므로 필요한 것만 예약하세요. 인솔자도 실제 빌릴 때만 집계합니다. 집에서 가져오는 그림판은 동아리 재고를 차지하지 않습니다.",
               "의자는 7시 30분부터 창고에서, 그림판은 회관 안 보관장이 8시에 열려 그 뒤에 찾을 수 있습니다. 둘이 다 필요하면 나눠 찾거나 8시에 모두 찾습니다. 일찍 출발한다고 앞당겨 열 수는 없습니다. 취소는 해당 보관소에 알려 다른 물품은 유지하도록 하세요."
             ]
           },
@@ -6706,7 +6706,7 @@
             "choices": [
               "Sending only the cuff photograph",
               "Sending the altered sleeve measurement alone",
-              "Returning the uncut circular sheet itself",
+              "Returning the uncut sheet bearing the circular stamp",
               "Returning a newly cut square sheet as an original"
             ],
             "answer": 2,
@@ -6715,7 +6715,7 @@
               "choices": [
                 "커프스 사진만 보내기",
                 "수정 치수만 보내기",
-                "자르지 않은 원 표시 종이 자체 반납",
+                "원형 도장이 찍힌 자르지 않은 도안 반납",
                 "자른 네모 도안을 원본으로 반납"
               ]
             },

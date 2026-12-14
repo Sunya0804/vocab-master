@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 271,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -816,14 +816,14 @@
         "q": "Please print the exercise without the vocabulary hints for the advanced class.",
         "choices": [
           "Would the advanced class like a longer break?",
-          "I'll use the version marked Independent Practice.",
+          "I’ll print the version marked “No Vocabulary Hints.”",
           "She teaches vocabulary on alternate Tuesdays."
         ],
         "ko": {
           "q": "고급반에는 어휘 힌트를 뺀 문제를 인쇄해 주세요.",
           "choices": [
             "고급반은 더 긴 휴식을 원하나요?",
-            "독립 연습이라고 표시된 판을 쓸게요.",
+            "‘어휘 힌트 없음’이라고 적힌 버전을 인쇄할게요.",
             "그분은 격주 화요일에 어휘를 가르쳐요."
           ]
         },
@@ -3916,16 +3916,16 @@
       },
       {
         "type": "vocab",
-        "q": "The sketch was -------: the paper bore no artist's name, only a handwritten date.",
+        "q": "The sketch, listed in the exhibition catalogue as Morning Light, was -------: the paper bore no artist's name, only a handwritten date.",
         "choices": [
           "unpaid",
           "untitled",
           "unsigned",
           "unlisted"
         ],
-        "ko": "스케치는 작가 서명이 없었고 종이에는 손으로 쓴 날짜만 있었다.",
+        "ko": "전시 도록에 ‘아침 햇살’이라는 제목으로 실린 이 스케치에는 서명이 없었다. 종이에는 작가 이름 없이 손으로 쓴 날짜만 있었다.",
         "answer": 2,
-        "explain": "(C) unsigned. 서명 없는 작품이라는 뜻은 unsigned다.",
+        "explain": "(C) unsigned는 작가가 서명하지 않았다는 뜻이다. 종이에는 날짜만 있고 작가 이름이 없다. 도록에 제목을 올렸으므로 untitled(제목 없는)나 unlisted(목록에 없는)는 맞지 않는다.",
         "difficulty": 2,
         "id": "m-p5-271-13",
         "test": 271,
@@ -4246,12 +4246,12 @@
       },
       {
         "type": "pronoun",
-        "q": "The artist considered two frames but chose -------; both were too ornate for the simple picture.",
+        "q": "The artist considered two frames but chose ------- of the two; both were too ornate for the simple picture.",
         "choices": [
           "either",
           "neither",
           "each",
-          "another"
+          "every"
         ],
         "ko": "작가는 액자 두 개를 검토했지만 둘 다 단순한 그림에 비해 화려해서 아무것도 고르지 않았다.",
         "answer": 1,

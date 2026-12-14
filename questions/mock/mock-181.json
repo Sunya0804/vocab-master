@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 181,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -81,14 +81,14 @@
           "Two musicians are playing their cellos together.",
           "One person is passing a bow across a counter.",
           "One person steadies the cello while another adjusts it.",
-          "An instrument is being packed into a closed case."
+          "An instrument is being lowered into a case."
         ],
         "ko": {
           "choices": [
             "두 연주자가 함께 첼로를 연주하고 있다.",
             "한 사람이 카운터 너머로 활을 건네고 있다.",
             "한 사람이 첼로를 잡아 주고 다른 사람이 악기를 조정하고 있다.",
-            "악기를 닫힌 케이스 안에 포장하고 있다."
+            "악기를 케이스 안으로 내리고 있다."
           ]
         },
         "answer": 2,
@@ -1031,7 +1031,7 @@
           },
           {
             "type": "detail",
-            "q": "What does seventeen refer to?",
+            "q": "According to the man, what does the number seventeen in the email refer to?",
             "choices": [
               "An orientation group",
               "A permanent desk",
@@ -1039,7 +1039,7 @@
               "A training room floor"
             ],
             "ko": {
-              "q": "17이라는 숫자는 무엇을 가리키는가?",
+              "q": "남자에 따르면 이메일에 나온 17은 무엇을 가리키는가?",
               "choices": [
                 "입문 교육 조",
                 "고정 좌석",
@@ -1449,7 +1449,7 @@
           },
           {
             "s": "M",
-            "t": "She isn't. Our guest is introducing the director's work, not the director herself. A few people have already asked me if they can get autographs."
+            "t": "She isn't. Our guest is introducing the director's work, not the director herself. We put the same wording on our website yesterday, and a few people have already asked me if they can get autographs."
           },
           {
             "s": "W",
@@ -1466,7 +1466,7 @@
         ],
         "scriptKo": [
           "영화 모임 공지 초안이에요. 목요일에 초대 손님이 감독을 소개한다고 되어 있는데 감독은 안 오는 걸로 알았어요.",
-          "안 와요. 초대 손님이 소개하는 건 감독 본인이 아니라 작품이에요. 벌써 사인을 받을 수 있는지 물어본 분들이 있어요.",
+          "안 와요. 초대 손님이 소개하는 건 감독 본인이 아니라 작품이에요. 어제 같은 문구를 웹사이트에 올렸더니 벌써 사인을 받을 수 있는지 물어본 분들이 있어요.",
           "그럼 문구가 오해를 주네요. 영화에 대한 짧은 소개라고 할까요?",
           "네. 손님이 원본 대본을 번역했다는 점도 넣죠. 그래서 초대한 거예요. 자막으로는 잘 드러나지 않는 농담 두 개를 설명해 줄 수 있어요.",
           "오늘 저녁 소식지에 싣기 전에 그 부분들을 바꿀게요."
@@ -2812,11 +2812,11 @@
         "script": [
           {
             "s": "W",
-            "t": "We're looking for a frame for a print that's thirty-eight centimeters wide. The restorer requires at least two extra centimeters of space overall, not on each side, for a protective strip. Check the inside width listed on your sheet. Among the frames wide enough, rent the one with the lowest daily fee. A wider frame is fine; the technician has spare backing to center the print. Don't cut the print or remove the strip to fit a smaller frame. Return the receipt to the exhibition secretary when you collect the frame. She needs the cost for this week's account and will handle payment herself."
+            "t": "We're looking for a frame for a print that's thirty-eight centimeters wide. The restorer requires at least two extra centimeters of space overall, not on each side, for a protective strip. Check the inside width listed on your sheet. Among the frames wide enough, rent the one with the lowest daily fee. A wider frame is fine; the technician has spare backing to center the print. Don't cut the print or remove the strip to fit a smaller frame. Give the invoice to the exhibition secretary when you collect the frame. She needs the cost for this week's account and will handle payment herself."
           }
         ],
         "scriptKo": [
-          "폭 38센티미터 판화용 액자를 찾고 있습니다. 복원 담당자는 보호 띠 때문에 양쪽 각각이 아니라 합쳐서 최소 2센티미터의 여유를 요구합니다. 표의 내부 폭을 보고 충분히 넓은 액자 중 하루 대여료가 가장 싼 것을 빌리세요. 기사가 여분의 뒷판으로 중앙에 맞출 수 있어 더 넓어도 괜찮습니다. 작은 액자를 쓰려고 판화를 자르거나 보호 띠를 빼지 마세요. 액자를 받으면 전시 서기에게 영수증을 주세요. 이번 주 회계에 비용을 넣고 직접 결제할 겁니다."
+          "폭 38센티미터 판화용 액자를 찾고 있습니다. 복원 담당자는 보호 띠 때문에 양쪽 각각이 아니라 합쳐서 최소 2센티미터의 여유를 요구합니다. 표의 내부 폭을 보고 충분히 넓은 액자 중 하루 대여료가 가장 싼 것을 빌리세요. 기사가 여분의 뒷판으로 중앙에 맞출 수 있어 더 넓어도 괜찮습니다. 작은 액자를 쓰려고 판화를 자르거나 보호 띠를 빼지 마세요. 액자를 받으면 전시 서기에게 청구서를 주세요. 이번 주 회계에 비용을 넣고 직접 결제할 겁니다."
         ],
         "questions": [
           {
@@ -4276,14 +4276,14 @@
       },
       {
         "type": "pos",
-        "q": "The crate was low enough to pass ------- beneath the temporary bridge without touching the rails.",
+        "q": "The crate was low enough to pass ------- beneath the temporary bridge without hitting the beams.",
         "choices": [
           "safely",
           "safe",
           "safest",
           "safety"
         ],
-        "ko": "상자는 충분히 낮아 난간에 닿지 않고 임시 교량 아래를 안전하게 통과했다.",
+        "ko": "상자는 충분히 낮아 교량 하부의 보에 부딪히지 않고 임시 교량 아래를 안전하게 통과했다.",
         "answer": 0,
         "explain": "(A) safely. pass의 방식을 나타내고 충돌이 없었다는 근거에 맞는 부사는 safely다.",
         "difficulty": 2,
@@ -5661,7 +5661,7 @@
               {
                 "time": "14:18",
                 "name": "Ari",
-                "t": "That helped. Just before the highlighted line she says her father walked along the river to a building where grain was ground. There is a short pause, then she says the disputed word and explains that its flour went to the baker. I can hear the final sound much more clearly with a few seconds on either side."
+                "t": "That helped. Just before the highlighted line she says her father walked along the river to a building where grain was ground. There is a short pause, then she says the disputed word and explains that its flour went to the baker. With that extra context, I can tell she means the building, not a meal."
               },
               {
                 "time": "14:21",
@@ -5677,7 +5677,7 @@
             "lines": [
               "면담 녹취에서 편집자가 mill을 표시했어요. 다음 문장이 빵 이야기라 meal이었을 것 같대요. 지역사 모임에 보내기 전에 조용히 바꿀까요? 가족도 사본을 기다려요.",
               "아직요. 그 단어만 듣지 말고 조금 앞에서부터 틀어 보세요. 밀가루를 공급한 건물 이야기일 수 있잖아요. 정말 안 들리면 그럴듯한 추측을 발언인 것처럼 만들지 말고 불확실하다고 표시해요.",
-              "도움 됐어요. 표시 직전 아버지가 강가를 따라 곡식을 가는 건물로 갔다고 해요. 잠깐 쉬고 문제의 단어 뒤 그곳의 밀가루가 제빵사에게 갔다고 해요. 앞뒤 몇 초를 들으니 끝소리도 또렷해요.",
+              "도움 됐어요. 표시 직전 아버지가 강가를 따라 곡식을 가는 건물로 갔다고 해요. 잠깐 쉬고 문제의 단어 뒤 그곳의 밀가루가 제빵사에게 갔다고 해요. 앞뒤 맥락을 들으니 식사가 아니라 방앗간을 뜻한다는 걸 알겠어요.",
               "좋아요. 원래 철자를 유지하고 무엇을 확인했는지 편집자용 메모로 남겨요. 공개 녹취에 편집 논쟁은 넣지 않으면서 다음 교정 담당자에게 같은 질문이 되풀이되지 않게요."
             ]
           }
@@ -5941,7 +5941,7 @@
             "title": "Subject: A sensible way to divide the interpreting job",
             "heading": [],
             "body": [
-              "For the supplier visit on Thursday, we need interpreting in two different places. Our production engineer will show the cutting room to six visitors from 10:00 until 10:50. At 10:30 the purchasing manager will take two other visitors into a quiet office for a price discussion lasting forty minutes. The two price visitors will not join the factory tour, so they cannot simply hear an interpretation delivered to the larger group. Both groups speak the same visiting language, but the topics and the times overlap. We should not assume that one interpreter can circulate between the rooms.",
+              "For the supplier visit on Thursday, we need interpreting in two different places. Our production engineer will show the cutting room to six visitors from 10:00 until 10:50. At 10:30 the purchasing manager will take two other visitors into a quiet office for a price discussion lasting forty minutes. The two price visitors will not join the factory tour, so they cannot simply hear an interpretation delivered to the larger group. The two groups speak the same language, but they’ll discuss different subjects at the same time. We should not assume that one interpreter can circulate between the rooms.",
               "The engineer wants someone familiar with machine descriptions. The purchasing manager would prefer someone who regularly interprets commercial terms. We can send each interpreter background material in advance. If the agency can suggest two suitable people, I will cancel the tentative request for a single person for the entire morning. Please include each arrival time in your reply. Our front desk needs to know when to issue the two visitor badges, and the engineer will meet the tour interpreter there before taking the group downstairs."
             ]
           },
@@ -5960,7 +5960,7 @@
             "title": "제목: 통역 업무를 나누는 방법",
             "heading": [],
             "body": [
-              "목요일 공급업체 방문 때 통역 장소가 둘입니다. 생산기술자가 10시~10시 50분에 여섯 명에게 절단실을 안내합니다. 구매 책임자는 다른 두 명과 10시 30분부터 40분간 별실에서 가격을 논의합니다. 두 명은 공장 견학에 합류하지 않아 일행 통역을 들을 수 없습니다. 방문객 언어는 같지만 주제·시간이 겹쳐 한 사람이 방을 오가면 된다고 보면 안 됩니다.",
+              "목요일 공급업체 방문 때 통역 장소가 둘입니다. 생산기술자가 10시~10시 50분에 여섯 명에게 절단실을 안내합니다. 구매 책임자는 다른 두 명과 10시 30분부터 40분간 별실에서 가격을 논의합니다. 두 명은 공장 견학에 합류하지 않아 일행 통역을 들을 수 없습니다. 두 일행은 같은 언어를 쓰지만 같은 시간에 서로 다른 주제를 다룹니다. 한 사람이 방을 오가며 통역할 수 있다고 보면 안 됩니다.",
               "기술자는 기계 설명에 익숙한 사람, 구매 책임자는 거래 조건 통역 경험자를 원합니다. 자료는 미리 전달할 수 있습니다. 적합한 두 분을 제안받으면 오전 내내 한 분을 쓰려던 임시 신청을 취소하겠습니다. 안내대에서 출입증 둘을 준비하고 기술자가 아래층으로 가기 전 견학 통역사를 만나도록 도착 시각도 알려 주세요."
             ]
           },
@@ -5968,7 +5968,7 @@
             "title": "통역사 답신: 목요일 인력",
             "heading": [],
             "body": [
-              "이번 주 해당 언어 통역사는 셋입니다. 미라는 도구 제조사의 기계 시연 경험이 많고 9시 45분부터 11시까지 가능합니다. 안톤은 구매 계약 경험이 많고 10시 20분부터 정오까지 가능합니다. 다비는 오전 내내 가능하고 주로 문화 행사를 맡았습니다. 인사말은 가능하지만 두 분야 경험은 없습니다. 명시된 가능 시간 중간에 나갈 사람은 없습니다.",
+              "이번 주 해당 언어 통역사는 셋입니다. 미라는 여러 공구 제조사의 기계 시연을 통역해 왔으며 9시 45분부터 11시까지 가능합니다. 그 뒤에는 기차를 타러 떠나야 합니다. 안톤은 구매 계약 통역 경험이 많고 10시 20분부터 정오까지 가능합니다. 다비는 오전 내내 가능하고 주로 문화 행사를 맡았습니다. 인사말은 가능하지만 두 분야 경험은 없습니다. 명시된 가능 시간 중간에 나갈 사람은 없습니다.",
               "기계 슬라이드는 견학 담당자에게만 보내세요. 거래 브리핑에는 기밀 가격이 있으니 별실 담당자에게만 전달하세요. 두 업무를 예약하려고 후보 셋에게 자료 전부를 보낼 필요는 없습니다."
             ]
           }

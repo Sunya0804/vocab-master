@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 64,
   "parts": {
@@ -2259,7 +2259,7 @@
           },
           {
             "type": "detail",
-            "q": "What will the woman ask the man to print?",
+            "q": "What does the woman ask the man to print?",
             "choices": [
               "Two copies of the inventory sheet",
               "A new promotion sign",
@@ -3421,7 +3421,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Thanks for having me. You've heard the saying, \"A demonstration is worth ten pages of specifications,\" so I'll keep the talk short and let the machine speak for itself."
+            "t": "Thanks for having me. I’d rather show you how it works than read through a list of specifications, so I’ll keep my opening remarks brief."
           },
           {
             "s": "W",
@@ -3433,7 +3433,7 @@
           },
           {
             "s": "W",
-            "t": "The filter can be washed rather than replaced, so the running cost over five years is lower than the model you stock now."
+            "t": "The filter can be washed rather than replaced, so it costs less to run over five years than the model you stock now."
           },
           {
             "s": "W",
@@ -3453,10 +3453,10 @@
           }
         ],
         "scriptKo": [
-          "불러 주셔서 감사합니다. '시연 한 번이 스펙 열 장의 값어치를 한다'는 말 아시죠? 그래서 설명은 짧게 하고 기계가 직접 보여 주게 하겠습니다.",
+          "초대해 주셔서 감사합니다. 사양을 하나하나 읽기보다 직접 어떻게 작동하는지 보여 드리고 싶습니다. 그래서 도입 설명은 짧게 하겠습니다.",
           "설문에서 고객이 무게, 필터 비용, 소음을 가장 중요하게 본다고 하셨으니 그 순서대로 말씀드릴게요.",
           "4킬로그램이 조금 안 되니 한 손으로 위층까지 들고 갈 수 있습니다. 좁은 집에서는 중요한 점이죠.",
-          "필터는 교체하지 않고 씻어 쓸 수 있어서, 5년 동안의 유지비가 지금 들여오시는 모델보다 낮습니다.",
+          "필터는 교체하지 않고 씻어 쓸 수 있어서, 지금 들여오시는 모델보다 5년간 운용 비용이 적게 듭니다.",
           "가장 낮은 설정에서는 아기가 자는 동안 써도 될 만큼 조용하고, 소음계로 입증할 수 있습니다.",
           "가격이 현재 라인보다 높다는 건 압니다. 그래서 직접 써 보시라고 한 대를 가져왔습니다.",
           "이번 달 말 전에 주문하시면 진열대를 포함하고 매장 직원 두 명을 교육해 드립니다.",
@@ -3466,24 +3466,24 @@
         "questions": [
           {
             "type": "intention",
-            "q": "Why does the speaker say, \"A demonstration is worth ten pages of specifications\"?",
+            "q": "Why does the speaker say, \"I’d rather show you how it works than read through a list of specifications\"?",
             "choices": [
-              "To invite the buyers to try the product",
+              "To explain why the introductory remarks will be brief",
               "To criticize the customer survey",
               "To explain the higher price",
               "To request a written order"
             ],
             "answer": 0,
             "ko": {
-              "q": "화자가 '시연 한 번이 스펙 열 장의 값어치를 한다'라고 말하는 이유는 무엇인가?",
+              "q": "화자는 왜 “사양을 하나하나 읽기보다 직접 어떻게 작동하는지 보여 드리고 싶습니다”라고 말하는가?",
               "choices": [
-                "구매 담당자들에게 제품을 직접 써 보라고 권하려고",
+                "도입 설명을 짧게 하려는 이유를 밝히려고",
                 "고객 설문을 비판하려고",
                 "가격이 더 높은 이유를 설명하려고",
                 "서면 주문을 요청하려고"
               ]
             },
-            "explain": "“let the machine speak for itself”(기계로 직접 보여 주겠다)라고 덧붙이고 시연용 제품을 가져와 (A)다. (B) 설문을 비판하는 게 아니라 그 결과를 순서대로 설명하고, (C) 가격 차이만의 설명이나 (D) 서면 주문 요구도 아니다. specifications는 제품 사양이다."
+            "explain": "(A) 사양을 읽기보다 실제 작동 모습을 보여 주겠다고 한 뒤 도입 설명을 짧게 하겠다고 말한다. 나중에 청중이 직접 써 보도록 하는 제안과는 구분된다."
           },
           {
             "type": "detail",
@@ -4554,7 +4554,7 @@
         ],
         "paragraphsKo": [
           "엘름스워스 홈은 매장 계산대를 하나의 재고 시스템에 연결했습니다. 직원들은 이제 손님이 계산대에 있는 동안 다른 지점의 재고를 볼 수 있습니다. 회사에 따르면 이 변경으로 놓친 판매가 줄었습니다.",
-          "매장에 상품이 없으면 직원은 근처 지점이나 온라인 창고에서 해당 상품을 {1}. 지난해 손님들은 다른 매장에 가거나 일주일을 기다려야 {2}. 예전 방식은 손님과 직원 모두에게 느렸습니다. 새 시스템은 그 단계를 없앱니다.",
+          "매장에 상품이 없으면 직원은 근처 지점이나 온라인 창고에서 해당 상품을 {1}. 지난해 손님들은 다른 매장에 가거나 배송을 일주일 기다려야 {2}. 예전 방식은 손님과 직원 모두에게 느렸습니다. 새 시스템은 그 단계를 없앱니다.",
           "시스템이 3월에 도입된 {3} 매장에서 수령하는 온라인 주문이 두 배가 되었습니다.",
           "직원들은 수령 준비가 된 온라인 주문 목록을 매일 받습니다. {4} 대부분의 손님이 이틀 안에 찾아가므로 새 상품을 위한 진열 공간이 확보됩니다."
         ],
@@ -4586,17 +4586,17 @@
               "have had",
               "had had",
               "had",
-              "were having"
+              "have"
             ],
             "ko": {
               "choices": [
                 "해야 했다(현재까지)",
                 "그전에 해야 했다",
-                "해야 했다",
-                "하고 있었다"
+                "했다",
+                "해야 한다"
               ]
             },
-            "explain": "작년에는 고객이 다른 지점을 방문하거나 기다려야 했다는 과거 사정을 “had to”로 나타내 (C)다. (A) have had는 작년과 시제가 충돌하고, (B) had had에는 더 늦은 과거 기준이 필요하며, (D) were having은 이 문장의 의무를 자연스럽게 표현하지 않는다. wait for delivery는 배송을 기다리다라는 뜻이다.",
+            "explain": "Last year로 과거의 의무를 말하므로 had to가 되는 (C)가 맞다. (A)는 현재완료, (B)는 과거완료, (D)는 현재형이다. 더 늦은 과거 기준 시점은 제시되지 않았다.",
             "answer": 2
           },
           {
@@ -4702,7 +4702,7 @@
                 "진열"
               ]
             },
-            "explain": "점포를 확보하려 먼저 내고 나중에 돌려받을 수 있는 금액이라 (B) deposit이다. (A) discount는 할인, (C) delivery는 배송, (D) display는 진열로 공간을 잡아 두는 보증금이 아니다. refundable은 환급받을 수 있는이라는 뜻이다.",
+            "explain": "점포를 확보하려 먼저 내고 나중에 돌려받을 수 있는 금액이라 (B) deposit이다. (A) discount는 할인, (C) delivery는 배송, (D) display는 진열로 공간을 잡아 두는 보증금이 아니다. refundable은 ‘환급받을 수 있는’이라는 뜻이다.",
             "answer": 1
           },
           {
@@ -4983,7 +4983,7 @@
                 "상품 사진"
               ]
             },
-            "explain": "“Bring the receipt or the order confirmation”(영수증이나 주문 확인서를 가져오라)라 (A)다. (B) 원래 포장이나 (C) 상품권은 구매 증빙으로 제시되지 않고, (D) 사진은 파손해 도착한 상품을 신고할 때 낸다. credit note는 매장에서 쓸 수 있는 금액을 표시한 증서다."
+            "explain": "“Bring the receipt or the order confirmation”(영수증이나 주문 확인서를 가져오라)라 (A)다. (B) 원래 포장이나 (C) 상품권은 구매 증빙으로 제시되지 않고, (D) 사진은 파손된 채 배송된 상품을 신고할 때 낸다. credit note는 매장에서 쓸 수 있는 금액을 표시한 증서다."
           },
           {
             "type": "synonym",
@@ -5263,7 +5263,7 @@
             "choices": [
               "Updating an e-mail address",
               "Downloading the store app",
-              "Using a birthday voucher",
+              "Receiving a birthday voucher",
               "Making any purchase"
             ],
             "answer": 3,
@@ -5272,11 +5272,11 @@
               "choices": [
                 "이메일 주소 갱신",
                 "매장 앱 내려받기",
-                "생일 상품권 사용",
+                "생일 상품권을 받는 것",
                 "어떤 구매든 하기"
               ]
             },
-            "explain": "“Any purchase, including a small one, resets the clock”(소액도 포함해 구매하면 기한이 다시 시작한다)라 (D)다. (A) 주소 수정과 (B) 앱 설치는 거래가 아니고, (C) 생일 상품권을 써야 한다는 조건도 없다. reset the clock은 기간을 다시 세기 시작하다라는 뜻이다."
+            "explain": "“Any purchase, including a small one, resets the clock”(소액도 포함해 구매하면 기한이 다시 시작한다)라 (D)다. (A) 주소 수정과 (B) 앱 설치는 거래가 아니고, (C) 생일 상품권을 받는 것 역시 구매가 아니다. reset the clock은 기간을 다시 세기 시작하다라는 뜻이다."
           },
           {
             "type": "synonym",
@@ -5687,7 +5687,7 @@
             "heading": [],
             "body": [
               "Every week, Harrow & Loom sends about four thousand parcels from a warehouse outside the city. Until last autumn, each order went into one of three cartons, chosen by the packer's judgment. Many arrived with a third of the space filled by paper. [1] A trial last October gave packers seven sizes and a scanner that measures each item and names the smallest carton that will hold it.",
-              "The early figures are promising. The average parcel now occupies fourteen percent less space, and the number of damaged claims has fallen by a fifth. [2] The finance team estimates the saving at about $9,000 a month. Customers notice the difference too: a survey in January found fewer complaints about excessive packaging.",
+              "The early figures are promising. The average parcel now occupies fourteen percent less space, and the number of damage claims has fallen by a fifth. [2] The finance team estimates the saving at about $9,000 a month. Customers notice the difference too: a survey in January found fewer complaints about excessive packaging.",
               "Packing is slower. Choosing among seven cartons, folding the thinner board, and sealing the smaller flaps adds about nine seconds to each order. [3] The company says the extra labour is outweighed by lower freight charges, since carriers bill by volume as well as weight.",
               "The trial will continue until August. If the results hold, the warehouse will stop ordering the largest carton entirely. [4] A second site will begin testing the same system in September, starting with its smallest product line."
             ]

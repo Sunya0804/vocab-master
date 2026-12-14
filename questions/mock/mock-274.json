@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 274,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -724,18 +724,18 @@
         "choices": [
           "Both groups signed the garden visitor book.",
           "The librarian lent me a gardening book.",
-          "You'll be beside the beds of herbs at the end."
+          "In the kitchen garden, beside the herb beds."
         ],
         "ko": {
           "q": "정원 투어는 씨앗 도서관에서 끝나나요, 채소밭에서 끝나나요?",
           "choices": [
             "두 단체 모두 정원 방명록에 서명했어요.",
             "사서가 원예 책을 빌려줬어요.",
-            "마지막에는 허브를 기르는 화단 옆에 있게 돼요."
+            "채소밭의 허브 화단 옆에서 끝나요."
           ]
         },
         "answer": 2,
-        "explain": "(C)가 정답이다. 허브 화단이 있는 채소밭을 간접적으로 가리킨다.",
+        "explain": "(C)가 정답이다. 마지막 위치가 채소밭이라고 답하고 허브 화단을 구체적인 지점으로 안내한다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -782,14 +782,14 @@
       },
       {
         "type": "wh",
-        "q": "Why does the guesthouse label its front doors with building names rather than numbers?",
+        "q": "Why does the guesthouse put building names on the entrances as well as room numbers on the room doors?",
         "choices": [
           "The front doors were painted last spring.",
           "Room numbers repeat in different buildings.",
           "We put brass numbers on the key rings."
         ],
         "ko": {
-          "q": "게스트하우스는 왜 현관문에 번호 대신 건물명을 적어요?",
+          "q": "숙소에서 객실 문에 방 번호를 붙이고 건물 입구에는 건물 이름을 표시하는 이유는 무엇인가?",
           "choices": [
             "현관문은 지난봄에 칠했어요.",
             "여러 건물에서 방 번호가 반복돼요.",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 202,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -2476,7 +2476,7 @@
           },
           {
             "s": "M",
-            "t": "The envelope log records the action for each date. Marked up means she sent suggestions back; signed off means she approved the revised text for use."
+            "t": "The log lists what was done to the proof in each marked envelope. Marked up means she sent suggestions back; signed off means she approved the revised text for use."
           },
           {
             "s": "W",
@@ -2484,7 +2484,7 @@
           },
           {
             "s": "M",
-            "t": "No. That's a separate check. Take the envelope whose action approves the corrected wording. Don't pick one just because its date is the latest."
+            "t": "No. That's a separate check. Take the envelope whose action approves the corrected wording."
           },
           {
             "s": "W",
@@ -2493,9 +2493,9 @@
         ],
         "scriptKo": [
           "인쇄소에서 박물관 지도 교정쇄 봉투 네 개를 받았어요. 큐레이터가 의견 쓴 첫 버전이 아니라 철자 수정 뒤 승인한 것을 찾아요.",
-          "봉투 기록에 각 날짜의 작업이 있어요. 수정 표시란 의견을 보냈다는 뜻이고 최종 승인은 수정 문안을 써도 된다는 뜻이에요.",
+          "기록표에 각 표시의 봉투 속 교정쇄에 어떤 작업을 했는지 나와요. 수정 표시란 의견을 보냈다는 뜻이고 최종 승인은 수정 문안을 써도 된다는 뜻이에요.",
           "그 승인이 더 나중의 색상 시험도 포함하나요? 텍스트 승인 뒤 인쇄소가 진한 잉크로 견본을 찍었어요.",
-          "아니요, 별도 점검이에요. 고친 문구를 승인한 작업의 봉투를 골라요. 날짜가 최신이라는 이유만으로 고르지 마세요.",
+          "아니요, 별도 점검이에요. 고친 문구를 승인한 작업의 봉투를 골라요.",
           "우리가 같은 교정쇄를 지칭하도록 식별 표시를 찍어 인쇄소에 보낼게요."
         ],
         "graphic": {
@@ -3434,11 +3434,11 @@
         "script": [
           {
             "s": "M",
-            "t": "Rae, the slip that came with your repaired watch says the shop opens every Saturday at nine. Those slips were printed before we changed our summer schedule. This week the shop will open at ten, though the repair desk doesn't start taking customers until eleven. If you need the watch earlier, call me by Friday evening and I'll place your sealed packet at the sales till. The cashier can hand it over at ten as long as you bring the reference from the original repair order. Please don't use the printed opening time to arrange a lift; you'll be waiting outside an empty shop."
+            "t": "Rae, the slip we gave you when you dropped off your watch says the shop opens every Saturday at nine. Those slips were printed before we changed our summer schedule. This week the shop will open at ten, though the repair desk doesn't start taking customers until eleven. If you need the watch earlier, call me by Friday evening and I'll place your sealed packet at the sales till. The cashier can hand it over at ten as long as you bring the reference from the original repair order. Please don't use the printed opening time to arrange a lift; you'll be waiting outside an empty shop."
           }
         ],
         "scriptKo": [
-          "래이, 수리한 시계와 함께 받은 표에 토요일 9시 개점이라고 적혔죠. 여름 시간표를 바꾸기 전에 인쇄한 표입니다. 이번 주 매장은 10시, 수리 창구는 11시부터입니다. 더 일찍 필요하면 금요일 저녁까지 전화하시면 밀봉 봉투를 판매 계산대에 둘게요. 원래 수리 접수 번호를 가져오면 계산원이 10시에 줄 수 있습니다. 인쇄 시간을 기준으로 차편을 잡으면 빈 매장 앞에서 기다리게 됩니다."
+          "레이 씨, 시계를 수리 맡기실 때 드린 접수증에 토요일 9시 개점이라고 적혔죠. 여름 시간표를 바꾸기 전에 인쇄한 표입니다. 이번 주 매장은 10시, 수리 창구는 11시부터입니다. 더 일찍 필요하면 금요일 저녁까지 전화하시면 밀봉 봉투를 판매 계산대에 둘게요. 원래 수리 접수 번호를 가져오면 계산원이 10시에 줄 수 있습니다. 인쇄 시간을 기준으로 차편을 잡으면 빈 매장 앞에서 기다리게 됩니다."
         ],
         "questions": [
           {
@@ -3890,7 +3890,7 @@
         ],
         "ko": "일부 지점에서는 한 덩이로 팔고 다른 지점에서는 점심 판매대용으로 두껍게 썬다.",
         "answer": 3,
-        "explain": "(D) others. 일부와 나머지 복수 지점을 대조하는 some ... others 구조다.",
+        "explain": "(D) others. 일부 지점과 또 다른 지점들을 대조하는 some ... others 구조다.",
         "difficulty": 2,
         "id": "m-p5-202-08",
         "test": 202,
@@ -4242,7 +4242,7 @@
         ],
         "ko": "정오 이후 접수한 주문은 다음 날 아침이 되어야 분점에 배송할 수 있다.",
         "answer": 3,
-        "explain": "(D) be delivered. 주문이 배송을 받는 대상이므로 cannot 뒤에 be delivered를 쓴다.",
+        "explain": "(D) 주문한 물품이 배송되는 것이므로 cannot 뒤에 수동태 be delivered를 쓴다.",
         "difficulty": 2,
         "id": "m-p5-202-24",
         "test": 202,
@@ -5246,7 +5246,7 @@
             "heading": [],
             "body": [
               "The welcome desk sign has two printed faces. One says “Collect tour tickets here,” and the other says “Collect tour tickets at the shop.” The desk staff issue tickets before lunch, but during the afternoon the shop takes over that duty while the desk continues answering general questions. [1] The desk does not close, and visitors who simply want a map should still be directed there. Changing the sign is meant to move the ticket queue rather than to send every visitor away from the desk.",
-              "[2] The shop manager will telephone once a member of staff is ready to issue tickets. [3] Wait for that call before turning the sign toward arriving visitors. [4] Moving the ticket line too early would leave people standing at a counter that is not ready to help them. The timetable printed in the staff folder gives an approximate handover time, but the telephone call is the signal to act."
+              "[2] The shop manager will telephone once a member of staff is ready to issue tickets. [3] Wait for that phone to ring before turning the sign toward arriving visitors. [4] Moving the ticket line too early would leave people standing at a counter that is not ready to help them. The timetable printed in the staff folder gives an approximate handover time, but the telephone call is the signal to act."
             ]
           }
         ],
@@ -5256,7 +5256,7 @@
             "heading": [],
             "body": [
               "안내대 양면 표지에는 ‘관람권은 이곳에서 수령’과 ‘관람권은 매장에서 수령’이 적혀 있습니다. 점심 전에는 안내대가 표를 발급하고 오후에는 매장이 그 일을 맡되 안내대는 일반 문의를 받습니다. [1] 안내대가 닫는 것은 아니어서 지도만 원하는 사람은 여전히 그쪽으로 갑니다. 표지 변경은 티켓 줄을 옮길 뿐 모든 방문객을 돌려보내라는 뜻이 아닙니다.",
-              "[2] 표를 발급할 직원이 준비되면 매장 관리자가 전화합니다. [3] 그 전화가 올 때까지 기다렸다가 도착하는 방문객 쪽으로 표지를 돌리세요. [4] 너무 일찍 줄을 옮기면 아직 응대하지 못하는 창구에 사람이 서게 됩니다. 직원용 일정은 예상 교대 시각일 뿐 실제 행동 신호는 전화입니다."
+              "[2] 표를 발급할 직원이 준비되면 매장 관리자가 전화합니다. [3] 그 전화기의 벨이 울릴 때까지 기다렸다가 도착하는 방문객 쪽으로 표지를 돌리세요. [4] 너무 일찍 줄을 옮기면 아직 응대하지 못하는 창구에 사람이 서게 됩니다. 직원용 일정은 예상 교대 시각일 뿐 실제 행동 신호는 전화입니다."
             ]
           }
         ],
@@ -5290,7 +5290,7 @@
           },
           {
             "type": "insertion",
-            "q": "Where should “That call confirms the new ticket counter is actually staffed.” be inserted?",
+            "q": "Where should “The manager will call the direct line, which rings only at the welcome desk.” be inserted?",
             "choices": [
               "[3]",
               "[2]",
@@ -5299,7 +5299,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "‘그 전화는 새 발급 창구에 실제로 사람이 배치됐음을 확인해 줍니다.’를 넣을 곳은?",
+              "q": "‘관리자는 안내대에서만 벨이 울리는 직통전화로 연락할 것입니다.’를 넣을 곳은?",
               "choices": [
                 "[3]",
                 "[2]",
@@ -5307,7 +5307,7 @@
                 "[4]"
               ]
             },
-            "explain": "(A) 전화의 발신자와 조건이 처음 나오는 바로 뒤 [3]에서 의미를 설명하고 전화를 기다리라는 지시가 이어진다.",
+            "explain": "(A) 매장 관리자가 언제 전화할지 밝힌 뒤 [3]에서 직통전화를 소개해야 다음 문장의 that phone이 가리키는 대상이 분명하다.",
             "choiceOrder": [
               2,
               3,
@@ -5575,8 +5575,8 @@
             "title": "Handing over a partly completed stock count",
             "heading": [],
             "body": [
-              "If a shift ends before your stock count is finished, leave the count sheet where the next clerk can find it. Record the last shelf you actually completed, not the shelf you intended to reach before the delivery van arrived. [1] Some shelves have two rows of tins, one behind the other, so a shelf is not complete until both rows have been counted. A quick glance at the visible row is not enough. If you discover that you counted the front row only, the shelf should still be marked as unfinished when the next person takes over.",
-              "[2] On the unfinished shelf, place the yellow card between the last group you counted and the first group you did not. [3] Write the shelf number on the card in case it is moved during cleaning. [4] The next clerk should compare that number with the count sheet before continuing. If the card and the sheet disagree, check the shelf again instead of choosing the larger figure. A repeated check takes a little time, but adding an uncertain quantity to the finished total makes the final difference much harder to trace back to a single shelf. It also lets the incoming clerk explain any correction to the person who began the count."
+              "If a shift ends before your stock count is finished, leave the count sheet where the next clerk can find it. Record the last shelf you actually completed, not the shelf you intended to reach before the delivery van arrived. In a separate box, enter the number of the shelf still in progress. [1] Some shelves have two rows of tins, one behind the other, so a shelf is not complete until both rows have been counted. A quick glance at the visible row is not enough. If you discover that you counted the front row only, the shelf should still be marked as unfinished when the next person takes over.",
+              "[2] On the unfinished shelf, place the yellow card between the last group you counted and the first group you did not. [3] Write the shelf number on the card in case it is moved during cleaning. [4] The next clerk should compare that number with the entry for the unfinished shelf on the count sheet before continuing. If the card and the sheet disagree, check the shelf again instead of choosing the larger figure. A repeated check takes a little time, but adding an uncertain quantity to the finished total makes the final difference much harder to trace back to a single shelf. It also lets the incoming clerk explain any correction to the person who began the count."
             ]
           }
         ],
@@ -5585,8 +5585,8 @@
             "title": "진행 중인 재고 조사를 다음 담당자에게 넘길 때",
             "heading": [],
             "body": [
-              "교대 전 재고 조사를 못 끝내면 조사표를 다음 직원이 찾을 곳에 두고 목표가 아니라 실제로 끝낸 마지막 선반을 적으세요. [1] 통이 앞뒤 두 줄인 선반은 두 줄을 모두 세야 완료입니다. 앞줄만 봤다면 인계 시 미완료로 표시하세요.",
-              "[2] 미완성 선반에서는 마지막으로 센 묶음과 아직 안 센 첫 묶음 사이에 노란 카드를 놓으세요. [3] 청소 중 카드가 옮겨질 수 있어 선반 번호도 카드에 씁니다. [4] 다음 직원은 계속하기 전 번호를 조사표와 대조하고 불일치하면 큰 수치를 택하지 말고 선반을 다시 봅니다. 시간을 조금 들여 재확인하는 편이 불확실한 수량을 더해 나중에 해당 선반을 역추적하는 것보다 낫습니다. 이어받은 직원이 수정 사항을 처음 조사한 사람에게 설명하기도 쉽습니다."
+              "교대 전 재고 조사를 못 끝내면 조사표를 다음 직원이 찾을 곳에 두고 목표가 아니라 실제로 끝낸 마지막 선반을 적으세요. 별도 칸에는 아직 조사 중인 선반의 번호를 쓰세요. [1] 통이 앞뒤 두 줄인 선반은 두 줄을 모두 세야 완료입니다. 앞줄만 봤다면 인계 시 미완료로 표시하세요.",
+              "[2] 미완성 선반에서는 마지막으로 센 묶음과 아직 안 센 첫 묶음 사이에 노란 카드를 놓으세요. [3] 청소 중 카드가 옮겨질 수 있어 선반 번호도 카드에 씁니다. [4] 다음 직원은 계속하기 전 번호를 조사표의 미완료 선반 번호와 대조하고 불일치하면 큰 수치를 택하지 말고 선반을 다시 봅니다. 시간을 조금 들여 재확인하는 편이 불확실한 수량을 더해 나중에 해당 선반을 역추적하는 것보다 낫습니다. 이어받은 직원이 수정 사항을 처음 조사한 사람에게 설명하기도 쉽습니다."
             ]
           }
         ],

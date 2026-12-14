@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 67,
   "parts": {
@@ -1276,7 +1276,7 @@
           },
           {
             "s": "M",
-            "t": "\"What if we turn the chairs around?\" The night shift ends forty minutes before the speaker comes in."
+            "t": "What if we move the talk up? The night shift ends forty minutes before the speaker comes in."
           },
           {
             "s": "W",
@@ -1294,7 +1294,7 @@
         "scriptKo": [
           "다음 금요일 강연은 주간조 직원이 들을 수 있어요. 다음 주에 녹화본을 야간조에 틀어 주면 좋겠어요.",
           "금요일 이후에는 녹화본을 쓸 수 없어요. 강연자와의 계약에는 진행 중 한 차례 실시간으로 전송할 수 있다고 되어 있어요.",
-          "“의자를 반대로 돌리면 어떨까요?” 강연자가 오기 40분 전에 야간 근무가 끝나요.",
+          "강연을 앞당기면 어떨까요? 강연자가 오기 40분 전에 야간 근무가 끝나요.",
           "더 일찍 시작하면 되겠네요. 야간조가 퇴근하기 전에 강연자가 도착할 수 있는지 확인해 볼게요.",
           "가능하면 인수인계 설명을 작은 방으로 옮길게요. 평소 쓰던 공간을 여분 의자 놓는 데 써야 해요.",
           "답을 듣고 나서 설명 장소를 옮겨요."
@@ -1324,24 +1324,24 @@
           },
           {
             "type": "intention",
-            "q": "Why does the man say, \"What if we turn the chairs around?\"",
+            "q": "Why does the man say, \"What if we move the talk up?\"",
             "choices": [
               "To suggest using the usual space for the briefing",
               "To suggest moving the day crew into a smaller room",
-              "To propose holding the talk for an earlier audience",
+              "To let the night crew attend before going home",
               "To propose making the chairs face a screen"
             ],
             "ko": {
-              "q": "남자는 왜 “의자를 반대로 돌리면 어떨까요?”라고 하는가?",
+              "q": "남자는 왜 “강연을 앞당기면 어떨까요?”라고 하는가?",
               "choices": [
                 "인수인계 설명은 늘 쓰던 곳에서 하자고 하려고",
                 "주간조를 더 작은 방으로 옮기자고 하려고",
-                "앞 시간대 근무조가 들을 수 있게 강연을 앞당기자고 하려고",
+                "야간조가 퇴근 전에 강연을 들을 수 있도록 하려고",
                 "의자를 화면 쪽으로 돌리자고 하려고"
               ]
             },
             "answer": 2,
-            "explain": "남자가 야간조 퇴근과 발표자 도착 사이 간격을 말하자 여자가 “An earlier start might work”라고 받아 (C)다. (A) 인수인계는 작은 방으로 옮길 수 있고, (B) 주간조를 작은 방으로 보내자는 말은 없다. (D) 녹화물을 틀 수 없으므로 화면 쪽으로 의자를 돌리자는 제안이 아니다. night shift는 ‘야간조’다."
+            "explain": "남자가 야간조 퇴근과 발표자 도착 사이 간격을 말하자 여자가 “An earlier start might work”라고 받아 (C)다. (A) 인수인계는 작은 방으로 옮길 수 있고, (B) 주간조를 작은 방으로 보내자는 말은 없다. (D) move the talk up은 강연을 앞당기자는 뜻이며 의자를 돌리는 것과는 관계없다. night shift는 ‘야간조’다."
           },
           {
             "type": "next",
@@ -3266,7 +3266,7 @@
           },
           {
             "s": "W",
-            "t": "The two adjoining aisles in the middle of our plan are separated by a mesh screen. That screen has a sliding opening on the repair side only."
+            "t": "The two adjoining aisles in the middle of our plan are separated by a wire mesh screen. That screen has a sliding opening on the repair side only."
           },
           {
             "s": "W",
@@ -3356,7 +3356,7 @@
               ]
             },
             "answer": 2,
-            "explain": "가운데 두 통로가 “separated by a mesh screen”이라고 했으므로 (C) 철망이 사이를 가른다. (A) 낮은 계단이나 (D) 빈 받침대 대신 철망이 명시됐다. (B) 팔레트는 개구부를 막지 않게 둘 물건이다. mesh screen은 ‘망으로 된 가림막’이다."
+            "explain": "가운데 두 통로가 “separated by a wire mesh screen”이라고 했으므로 (C) 철망이 사이를 가른다. (A) 낮은 계단이나 (D) 빈 받침대 대신 철망이 명시됐다. (B) 팔레트는 개구부를 막지 않게 둘 물건이다. mesh screen은 ‘망으로 된 가림막’이다."
           },
           {
             "type": "graphic",
@@ -3903,7 +3903,7 @@
               ]
             },
             "answer": 0,
-            "explain": "뒤에서 “Use the tabs rather than a blade”라고 하므로 슬리브 이음새에 달린 탭을 먼저 소개하는 (A)가 맞다. (B) 제품 번호는 제거 방법을 알려 주지 않고, (C) 받침대 고정 탭은 포장지 제거에 못 쓴다. (D) 칼을 쓰는 설명은 뒤 지시와 반대다. seam은 ‘이음새’다."
+            "explain": "뒤에서 “Use the tabs rather than a blade”라고 하므로 슬리브 이음새에 달린 탭을 먼저 소개하는 (A)가 맞다. (B) 제품 번호는 제거 방법을 알려 주지 않고, (C) 받침대 고정 탭은 포장지 제거에 못 쓴다. (D) 팔레트 테이프를 자르는 말은 슬리브 이음새의 탭 사용법을 소개하지 못한다. seam은 ‘이음새’다."
           },
           {
             "blank": 2,
@@ -4073,7 +4073,7 @@
               ]
             },
             "answer": 2,
-            "explain": "이름이 거의 같은 패널이 있으므로 재고 번호를 말하면 “confusion at the counter”를 막을 수 있다. (C) prevent가 맞으며, (A) measure는 측정하다, (B) delay는 미루다, (D) track은 추적하다라 혼동을 피한다는 뜻이 없다. stock number는 ‘재고 번호’다."
+            "explain": "이름이 거의 같은 패널이 있으므로 재고 번호를 말하면 “confusion at the counter”를 막을 수 있다. (C) prevent가 맞으며, (A) measure는 측정하다, (B) delay는 미루다, (D) track은 ‘추적하다’라는 뜻이라 혼동을 피한다는 뜻이 없다. stock number는 ‘재고 번호’다."
           }
         ],
         "id": "m-p6-67-02",
@@ -4482,7 +4482,7 @@
               ]
             },
             "answer": 0,
-            "explain": "“There are padded vises on every bench”라고 했으므로 각 작업대에 완충재가 댄 바이스를 두는 (A)다. (B) 대형 전동 드릴은 금지된다. (C) 건조 받침은 별도 회차에 제공하며, (D) 공구 상자는 안내 데스크에서 빌린다. padded vise는 ‘완충재를 댄 바이스’다."
+            "explain": "“There are padded vises on every bench”라고 했으므로 각 작업대에 완충재를 댄 바이스를 두는 (A)다. (B) 대형 전동 드릴은 금지된다. (C) 건조 받침은 별도 회차에 제공하며, (D) 공구 상자는 안내 데스크에서 빌린다. padded vise는 ‘완충재를 댄 바이스’다."
           },
           {
             "type": "detail",

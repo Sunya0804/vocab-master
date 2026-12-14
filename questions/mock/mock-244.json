@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 244,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -1014,7 +1014,7 @@
             "ko": {
               "q": "전화한 분은 언제 문제를 알렸는가?",
               "choices": [
-                "전반부를 듣고 난 뒤",
+                "강연 전반부가 끝난 뒤",
                 "표를 찍기 전",
                 "강연 일주일 전",
                 "환불 승인 뒤"
@@ -1110,7 +1110,7 @@
         "scriptKo": [
           "전화한 분이 저녁 강연을 자리에서 못 들어 환불을 요청해요. 행사 불참자용 양식을 보내려는데 맞을까요?",
           "강연에 못 온 거예요, 참석했는데 현장에서 문제가 있었던 거예요?",
-          "참석했어요. 표를 찍고 전반부를 듣다가 안내원에게 음향 문제를 말했대요.",
+          "참석했어요. 표를 찍고 강연 전반부가 끝난 뒤에 안내원에게 음향 문제를 알렸대요.",
           "그럼 행사 의견 양식이에요. 좌석 번호와 문제를 알린 시각을 쓰게 돼 있어요. 환불을 약속하지 말고 행사 책임자가 검토한다고 하세요.",
           "해당 양식을 보내고 이후 단계를 설명할게요."
         ],
@@ -2167,7 +2167,7 @@
           },
           {
             "s": "W",
-            "t": "Silent drawing runs from nine until ten forty-five. We compare sketches from then until eleven thirty. The musicians arrive at eleven but may set up earlier. That's the point I haven't checked."
+            "t": "Silent drawing runs from nine until ten forty-five. We compare sketches from then until eleven thirty. The rehearsal starts at eleven, but the musicians may arrive earlier to set up. That's the point I haven't checked."
           },
           {
             "s": "M",
@@ -2181,7 +2181,7 @@
         "scriptKo": [
           "공예 모임의 조용한 드로잉 오전을 준비하는데 예약 메일에 옆방 음악 11시부터라고 있어요. 회원이 오전 내내 소리가 난다며 취소하고 싶대요. 우린 9시에 시작해요.",
           "조용해야 하는 활동은 언제 끝나요? 마지막 30분은 조용한 드로잉이 아니라 정리와 토론일 수 있잖아요.",
-          "조용한 그리기는 9시부터 10시 45분이고 이후 11시 반까지 스케치를 비교해요. 음악가가 11시에 오는데 준비가 이를 수도 있어 그걸 확인 안 했어요.",
+          "조용히 그림을 그리는 시간은 9시부터 10시 45분까지이고, 그 뒤 11시 반까지는 서로 스케치를 비교해요. 리허설은 11시에 시작하지만 연주자들이 더 일찍 와서 준비할 수도 있어요. 그 점은 아직 확인하지 못했어요.",
           "회관에 소리 나는 준비가 실제로 언제 시작되는지 물어요. 10시 45분 이후면 조용한 활동과 겹치지 않아요.",
           "방을 취소하기 전에 확인할게요."
         ],
@@ -4136,16 +4136,16 @@
       },
       {
         "type": "pos",
-        "q": "A double row of stitches holds the carrying strap ------- in place.",
+        "q": "Before shipping, check that the carrying strap is ------- stitched to the bag.",
         "choices": [
           "security",
           "secure",
           "secures",
           "securely"
         ],
-        "ko": "두 줄의 바느질이 운반용 끈을 제자리에 단단히 고정한다.",
+        "ko": "발송 전에 운반용 끈이 가방에 튼튼하게 꿰매져 있는지 확인하세요.",
         "answer": 3,
-        "explain": "(D) securely. 고정되는 방식을 설명하는 부사는 securely다.",
+        "explain": "(D) securely는 끈을 얼마나 단단히 꿰맸는지 나타내는 부사로 stitched를 꾸민다.",
         "difficulty": 2,
         "id": "m-p5-244-21",
         "test": 244,
@@ -4187,7 +4187,7 @@
           "more tightness",
           "more tightly"
         ],
-        "ko": "두꺼운 면직물은 실패에 고정되도록 얇은 안감보다 더 촘촘히 감아야 한다.",
+        "ko": "두꺼운 면직물이 롤에서 풀리지 않게 하려면 얇은 안감보다 더 팽팽하게 감아야 한다.",
         "answer": 3,
         "explain": "(D) more tightly. 감는 방식을 than과 비교하는 부사 비교급은 more tightly다.",
         "difficulty": 2,
@@ -4872,7 +4872,7 @@
             "title": "A chair for the camera",
             "heading": [],
             "body": [
-              "Please leave the empty chair in the second row until the group photograph has been taken. It is not a seat for a late guest. The photographer placed it there to keep a clear view of the people in the back row while everyone is arriving. She will take it away herself just before making the photograph. After that, the room staff can add the spare chairs for the afternoon lectures. No lecture seats have been sold by row, so the empty chair does not represent a canceled booking."
+              "Please leave the empty chair in the second row until the photographer is ready to take the group photo. It is not a seat for a late guest. The photographer placed it there to keep a clear view of the people in the back row while everyone is arriving. She will take it away herself just before taking the picture. After that, the room staff can add the spare chairs for the afternoon lectures. No lecture seats have been sold by row, so the empty chair does not represent a canceled booking."
             ]
           }
         ],
@@ -4881,7 +4881,7 @@
             "title": "카메라 자리를 위한 의자",
             "heading": [],
             "body": [
-              "단체 사진을 찍을 때까지 둘째 줄 빈 의자를 그대로 두세요. 늦은 손님용이 아닙니다. 사진가가 사람들이 오는 동안 뒷줄을 볼 공간을 확보하려고 놓았고 촬영 직전에 직접 치울 겁니다. 그 뒤 직원들이 오후 강연용 여분 의자를 추가하면 됩니다. 강연 좌석은 열 단위로 판매하지 않아 이 빈 의자가 취소 예약을 나타내는 것도 아닙니다."
+              "사진가가 단체 사진을 찍을 준비를 마칠 때까지 둘째 줄 빈 의자를 그대로 두세요. 늦은 손님용이 아닙니다. 사진가가 사람들이 오는 동안 뒷줄을 볼 공간을 확보하려고 놓았고 촬영 직전에 직접 치울 겁니다. 그 뒤 직원들이 오후 강연용 여분 의자를 추가하면 됩니다. 강연 좌석은 열 단위로 판매하지 않아 이 빈 의자가 취소 예약을 나타내는 것도 아닙니다."
             ]
           }
         ],

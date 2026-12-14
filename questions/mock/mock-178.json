@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 178,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -289,14 +289,14 @@
         "q": "Could you leave the disputed line off the estimate for the moment?",
         "choices": [
           "Shall I reorder our recycled stationery?",
-          "I'll show it separately as pending.",
+          "I'll leave it off the estimate and mark it as pending in my email.",
           "I'll ask the customer to join the queue."
         ],
         "ko": {
           "q": "의견이 갈린 항목을 일단 견적에서 빼 주시겠어요?",
           "choices": [
             "재생 문구용지를 다시 주문할까요?",
-            "확정 전 항목으로 따로 표시할게요.",
+            "견적서에서는 빼고, 미확정 항목이라고 이메일에 따로 적을게요.",
             "고객에게 줄을 서 달라고 할게요."
           ]
         },
@@ -751,18 +751,18 @@
       },
       {
         "type": "wh",
-        "q": "Why are these envelopes being opened at the counter in pairs?",
+        "q": "Why do the clerks work in pairs when they open these envelopes and count the cash?",
         "choices": [
           "Each count needs a witness.",
           "A pair of scissors is in the drawer.",
           "Near the entrance, where the counter widens."
         ],
         "ko": {
-          "q": "왜 창구에서 두 명씩 짝을 지어 이 봉투를 여나요?",
+          "q": "직원들은 왜 이 봉투를 열고 현금을 셀 때 두 명씩 짝을 지어 일하나요?",
           "choices": [
-            "매번 세는 것을 입회자가 확인해야 해요.",
+            "현금을 셀 때마다 입회자가 필요해요.",
             "서랍에 가위가 있어요.",
-            "카운터가 넓어지는 입구 근처에요."
+            "카운터가 넓어지는 입구 근처예요."
           ]
         },
         "answer": 0,
@@ -3301,16 +3301,16 @@
         "script": [
           {
             "s": "M",
-            "t": "I was asked to explain how our volunteer translation group reduced mistakes in street signs. We didn't buy a larger dictionary. We took a bus. Every translator was paired with a visitor who knew the destination but not the street. The visitor followed a draft sign while the translator walked twenty steps behind and said nothing. At a fork, three visitors turned toward a bicycle shop when the sign meant the cycle path. On paper the difference had seemed obvious. We changed a single noun and tried the route with a fresh group. My advice is to watch a reader make a decision before asking whether a translation sounds elegant."
+            "t": "I was asked to explain how our volunteer translation group reduced mistakes in street signs. We didn't buy a larger dictionary. We took a bus to the streets where the signs would go. Every translator was paired with a visitor who knew the destination but not the street. The visitor followed a draft sign while the translator walked twenty steps behind and said nothing. At a fork, three visitors turned toward a bicycle shop when the sign meant the cycle path. On paper the difference had seemed obvious. We changed a single noun and tried the route with a fresh group. My advice is to watch a reader make a decision before asking whether a translation sounds elegant."
           }
         ],
         "scriptKo": [
-          "봉사 번역팀이 거리 표지판의 오류를 어떻게 줄였는지 말씀드리겠습니다. 더 큰 사전을 사지 않고 버스를 탔습니다. 번역가마다 목적지는 알지만 거리는 모르는 방문객과 짝을 이뤘어요. 방문객은 표지 초안을 따라가고 번역가는 20걸음 뒤에서 조용히 지켜봤습니다. 갈림길에서 ‘자전거 길’을 뜻한 표지를 보고 셋이 자전거 가게로 갔습니다. 문서에서는 차이가 분명해 보였죠. 명사 하나를 바꾸고 새 그룹으로 경로를 다시 시험했습니다. 번역이 우아한지 묻기 전에 독자가 실제로 어떤 선택을 하는지 보라는 게 제 조언입니다."
+          "봉사 번역팀이 거리 표지판의 오류를 어떻게 줄였는지 말씀드리겠습니다. 더 큰 사전을 사지 않고 표지판을 설치할 거리로 버스를 타고 갔습니다. 번역가마다 목적지는 알지만 거리는 모르는 방문객과 짝을 이뤘어요. 방문객은 표지 초안을 따라가고 번역가는 20걸음 뒤에서 조용히 지켜봤습니다. 갈림길에서 ‘자전거 길’을 뜻한 표지를 보고 셋이 자전거 가게로 갔습니다. 문서에서는 차이가 분명해 보였죠. 명사 하나를 바꾸고 새 그룹으로 경로를 다시 시험했습니다. 번역이 우아한지 묻기 전에 독자가 실제로 어떤 선택을 하는지 보라는 게 제 조언입니다."
         ],
         "questions": [
           {
             "type": "intention",
-            "q": "What does the speaker illustrate with “We took a bus”?",
+            "q": "What does the speaker illustrate by saying, “We took a bus to the streets where the signs would go”?",
             "choices": [
               "The group tested its work in the field.",
               "A dictionary was left on public transport.",
@@ -3318,7 +3318,7 @@
               "Visitors were only asked about bus routes."
             ],
             "ko": {
-              "q": "화자는 ‘버스를 탔습니다’라는 말로 무엇을 보여 주는가?",
+              "q": "화자는 “표지판을 설치할 거리로 버스를 타고 갔습니다”라고 해서 무엇을 설명하는가?",
               "choices": [
                 "팀이 현장에서 결과물을 시험했다.",
                 "대중교통에 사전을 두고 내렸다.",
@@ -3924,13 +3924,13 @@
         "q": "The two studios reached an agreement after a brief ------- with the building owner.",
         "choices": [
           "consultative",
-          "consult",
+          "consults",
           "consultation",
           "consulted"
         ],
         "ko": "두 작업실은 건물주와 간단히 협의한 뒤 합의에 이르렀다.",
         "answer": 2,
-        "explain": "(C) consultation. a brief 뒤에 오며 with로 상대를 연결하는 명사는 consultation이다.",
+        "explain": "(C) consultation. 단수 관사 a 뒤에 올 수 있는 명사로, consultation with the building owner는 건물주와의 협의를 뜻한다. 복수형 consults에는 a를 붙일 수 없다.",
         "difficulty": 2,
         "id": "m-p5-178-10",
         "test": 178,
@@ -4297,14 +4297,14 @@
         "type": "vocab",
         "q": "A single backstage pass ------- its holder to one locker and one equipment shelf for the duration of the event.",
         "choices": [
-          "allocates",
+          "provides",
           "entitles",
-          "assigns",
+          "guarantees",
           "applies"
         ],
         "ko": "백스테이지 출입증 한 장으로 행사 기간 동안 보관함 하나와 장비 선반 하나를 사용할 권리가 주어진다.",
         "answer": 1,
-        "explain": "(B) entitles. entitle + 사람 + to + 혜택은 사람에게 특정 자격을 부여하는 구문이다.",
+        "explain": "(B) entitle + 사람 + to + 혜택은 특정 자격을 부여한다는 뜻이다. provide는 사람 뒤에 with를 쓰고 guarantee는 이 문맥에서 사람 뒤에 혜택을 바로 쓴다. apply는 출입증으로 사용 권리를 부여한다는 뜻을 나타내지 못한다.",
         "difficulty": 2,
         "id": "m-p5-178-27",
         "test": 178,
@@ -5458,7 +5458,7 @@
         "passages": [
           {
             "type": "webpage",
-            "title": "An exchange window at the shoe repair stall",
+            "title": "Collecting your shoes after a repair",
             "heading": [],
             "body": [
               "A collection message from our repair stall gives a date and a letter. The date tells you when the shoes are expected to be ready. The letter identifies the shelf holding the completed pair; it is not an appointment time. You may collect during any of our advertised opening hours on or after the given date. A letter near the beginning of the alphabet does not require an early morning visit. We assign shelf letters to fit the size of the boxes, not the order in which customers arrive.",
@@ -5468,7 +5468,7 @@
         ],
         "passagesKo": [
           {
-            "title": "구두 수선점 수령 시간대",
+            "title": "수선한 신발을 찾아가는 방법",
             "heading": [],
             "body": [
               "수령 알림의 날짜는 완성 예정일, 문자는 완성품 선반 표시이지 방문 시간은 아닙니다. 지정일부터 영업시간 중 언제든 수령하며 이른 알파벳이라고 아침에 와야 하는 게 아닙니다. 문자는 고객 도착 순서가 아니라 상자 크기에 맞춰 정합니다.",

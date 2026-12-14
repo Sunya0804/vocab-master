@@ -1,4 +1,5 @@
 'use strict';
+const {auditedBaseline}=require('./toeic-audit-baseline.cjs');
 const {test}=require('node:test'),assert=require('node:assert/strict'),{createHash}=require('node:crypto');
 const priorItems=[216,600,164,124,1008,136,210];
 const priorQuestions=[216,600,492,372,1008,544,758];
@@ -23,11 +24,11 @@ const longestGuess=(qs)=>qs.reduce((sum,q)=>{
   return sum+(sizes[q.answer]===longest?1/sizes.filter(n=>n===longest).length:0);
 },0)/qs.length;
 
-test('second expansion adds equal counts without editing any of the 3,990 v64 practice questions',()=>{
+test('second expansion adds equal counts while preserving the v64 snapshot apart from logged text repairs',()=>{
  let total=0;
  for(let p=1;p<=7;p++){
   const a=items(p), prior=a.slice(0,priorItems[p-1]),added=a.slice(priorItems[p-1],2*priorItems[p-1]);
-  assert.equal(fingerprint(prior),previousSignatures[p-1],`Part ${p} baseline changed`);
+  assert.equal(fingerprint(auditedBaseline(prior,p)),previousSignatures[p-1],`Part ${p} baseline changed`);
   assert.equal(added.length,priorItems[p-1]);
   assert.equal(positions(added).length,priorQuestions[p-1]);
   total+=positions(prior).length+positions(added).length;

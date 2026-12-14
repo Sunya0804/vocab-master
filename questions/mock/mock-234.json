@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 234,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -412,20 +412,20 @@
         "type": "choice",
         "q": "Should teams carry the sandbags back to the start or leave them at the finish?",
         "choices": [
-          "The next event starts here.",
+          "The next event starts at the finish line, so leave them there.",
           "We'll fill them with dry sand.",
           "The teams started five minutes apart."
         ],
         "ko": {
           "q": "팀들은 모래주머니를 출발점으로 가져가요, 아니면 결승점에 둬요?",
           "choices": [
-            "다음 경기가 여기서 시작돼요.",
+            "다음 경기는 결승점에서 시작하니까 거기 두세요.",
             "마른 모래로 채울 거예요.",
             "각 팀은 5분 간격으로 출발했어요."
           ]
         },
         "answer": 0,
-        "explain": "(A)가 정답이다. 다음 경기 시작 장소가 이곳이어서 모래주머니를 결승점에 둔다.",
+        "explain": "(A)가 정답이다. 다음 경기가 결승점에서 시작하므로 모래주머니를 그곳에 두라고 했다.",
         "difficulty": 2,
         "trap": [
           "related-word",
@@ -2631,11 +2631,11 @@
         "script": [
           {
             "s": "W",
-            "t": "We have ten new trainees this morning and each one needs an unreserved kit. Don't open packs that are already marked for a later class. Check the chart to find all rooms with at least ten usable kits after removing their reserved ones from the count. We can collect from either of those rooms, but start with the one nearer the training desk: room B is by the desk and room A is upstairs. Leave a note documenting the exact number taken. Please don't transfer any surplus. The next class may ask for additional kits after its attendance list is checked."
+            "t": "We have ten new trainees this morning and each one needs an unreserved kit. Don't open packs that are already marked for a later class. Check the chart to find all rooms with at least ten usable kits after removing their reserved ones from the count. Start with the nearest room that has enough kits. Room B is right next to the training desk, so try it first if it qualifies. Leave a note documenting the exact number taken. Please don't transfer any surplus. The next class may ask for additional kits after its attendance list is checked."
           }
         ],
         "scriptKo": [
-          "오전 신규 교육생 10명에게 예약 없는 세트가 필요합니다. 뒷 수업용 표 붙은 것은 열지 마세요. 보유에서 예약을 빼 10개 이상 남는 방을 모두 찾습니다. 어느 곳이든 가능하나 교육 창구 가까운 B가 먼저이며 A는 위층입니다. 가져간 수를 정확히 적으세요. 여분은 옮기지 마세요. 다음 반의 출석 확인 뒤 추가 요청이 올 수 있습니다."
+          "오늘 오전 신규 교육생 열 명에게 예약되지 않은 실습 키트가 하나씩 필요합니다. 다음 수업에 쓸 표시가 붙은 키트는 열지 마세요. 표에서 예약 수량을 빼고도 키트가 열 개 이상 남는 방을 모두 찾으세요. 그중 가장 가까운 방부터 가세요. B실은 교육 안내 데스크 바로 옆에 있으니 수량이 충분하다면 그곳부터 가면 됩니다. 가져간 수량을 정확히 기록하고 여분은 옮기지 마세요. 다음 반에서 출석 인원을 확인한 후 키트를 더 요청할 수 있습니다."
         ],
         "questions": [
           {
@@ -2859,11 +2859,11 @@
         "script": [
           {
             "s": "W",
-            "t": "Look at the wall chart in our old music classroom. The lowest line looks as if someone forgot to fill it in. In fact the teacher left it free for the children to mark a tune they had made up themselves. The blank line invited an answer. We copied the chart for today's lesson, but there is no blank space on the original anymore. A former student filled it with a row of pencil notes shortly before the school closed. You can add a short example to a copy on the center table. Leave the original notes alone so they can be photographed tomorrow."
+            "t": "Look at this early photograph of the wall chart in our old music classroom. The lowest line looks as if someone forgot to fill it in. In fact the teacher left it free for the children to mark a tune they had made up themselves. The blank line invited an answer. We copied the chart for today's lesson, but there is no blank space on the original anymore. A former student filled it with a row of pencil notes shortly before the school closed. You can add a short example to a copy on the center table. Leave the original notes alone so they can be photographed tomorrow."
           }
         ],
         "scriptKo": [
-          "옛 음악 교실의 벽 도표를 보세요. 맨 아래 줄은 깜빡한 것 같지만 교사가 아이들이 만든 곡을 쓸 공간으로 비웠습니다. 빈 줄이 답을 청했죠. 오늘 그 표를 복제했지만 진품의 빈 줄은 이제 없습니다. 학교 닫기 직전 옛 학생이 연필로 음을 적었습니다. 중앙 탁자의 사본에 짧은 예를 쓰고 원래 연필 음은 내일 찍을 수 있게 그대로 두세요."
+          "옛 음악 교실의 벽 도표를 초기에 찍은 이 사진을 보세요. 맨 아래 줄은 깜빡한 것 같지만 교사가 아이들이 만든 곡을 쓸 공간으로 비웠습니다. 빈 줄이 답을 청했죠. 오늘 그 표를 복제했지만 진품의 빈 줄은 이제 없습니다. 학교 닫기 직전 옛 학생이 연필로 음을 적었습니다. 중앙 탁자의 사본에 짧은 예를 쓰고 원래 연필 음은 내일 찍을 수 있게 그대로 두세요."
         ],
         "questions": [
           {
@@ -3354,11 +3354,11 @@
         "script": [
           {
             "s": "W",
-            "t": "All of today's snack packs should have one receipt each. Nobody bought more than one pack at a time during this first session, so a difference between the two figures signals a record we need to review. This is only an initial check. We don't know whether a receipt is missing or whether a sale was counted twice. Take a copy of the matching row to the supervisor without changing the sheet. Please don't ask a cashier to collect another payment until she reviews the original receipt copies. The first review will take place after the counter closes at noon."
+            "t": "All of today's snack packs should have one receipt each. Nobody bought more than one pack at a time during this first session, so a difference between the two figures signals a record we need to review. This is only an initial check. We don't know whether a receipt is missing or whether a sale was counted twice. Take a copy of the row where the figures differ to the supervisor without changing the sheet. Please don't ask a cashier to collect another payment until she reviews the original receipt copies. The first review will take place after the counter closes at noon."
           }
         ],
         "scriptKo": [
-          "오늘 간식 팩에는 각각 영수증 하나가 있어야 합니다. 첫 회에는 한 번에 두 팩 이상 산 사람이 없으므로 두 열 차이가 있으면 검토합니다. 영수증이 빠졌거나 판매를 두 번 센 것인지는 아직 모릅니다. 표는 수정하지 말고 해당 줄 복사본을 감독자에게 가져가세요. 원 사본 확인 전 계산원에게 재결제를 받으라고 하지 마세요. 정오 마감 이후 첫 검토를 합니다."
+          "오늘 간식 팩에는 각각 영수증 하나가 있어야 합니다. 첫 회에는 한 번에 두 팩 이상 산 사람이 없으므로 두 열 차이가 있으면 검토합니다. 영수증이 빠졌거나 판매를 두 번 센 것인지는 아직 모릅니다. 표는 수정하지 말고 두 수치가 다른 행의 복사본을 감독자에게 가져가세요. 원 사본 확인 전 계산원에게 재결제를 받으라고 하지 마세요. 정오 마감 이후 첫 검토를 합니다."
         ],
         "questions": [
           {
@@ -3582,11 +3582,11 @@
         "script": [
           {
             "s": "M",
-            "t": "If you are taking the first workshop for new cake decorators, leave the finished icing bags at your table and take only the empty practice bag to the instructor's counter. Each full bag has already been weighed for a group exercise. Removing one now would affect another person's materials. You can test the pressure on a small sheet of paper using the practice bag. At the end of this exercise, the instructor will give you a card showing which nozzle to use in the second activity. Leave the practice bag open on the tray rather than folding it into your apron pocket."
+            "t": "If you are taking the first workshop for new cake decorators, leave the finished icing bags at your table and take only the empty practice bag to the instructor's counter. Each full bag has already been weighed for a group exercise. Removing one now would affect another person's materials. The instructor will put a little icing in your practice bag. Try piping a line on a small sheet of paper to see how hard you need to squeeze. At the end of this exercise, the instructor will give you a card showing which nozzle to use in the second activity. Leave the practice bag open on the tray rather than folding it into your apron pocket."
           }
         ],
         "scriptKo": [
-          "첫 케이크 장식 실습이면 채운 아이싱 백은 탁자에 두고 빈 연습용만 강사 창구에 가져가세요. 가득 찬 것은 단체 단계를 위해 이미 무게를 쟀으니 지금 하나를 가져가면 다른 사람 재료에 영향이 있습니다. 연습용으로 종이에 압력을 시험합니다. 끝나면 두 번째 활동의 노즐을 알려 주는 카드를 받습니다. 연습용 봉투는 앞치마에 접지 말고 쟁반에 연 상태로 두세요."
+          "케이크 장식 입문 실습 참가자는 아이싱이 채워진 짤주머니는 탁자에 두고 빈 연습용 짤주머니만 강사에게 가져오세요. 채워진 짤주머니는 단체 실습을 위해 미리 무게를 재 두어 하나라도 가져가면 다른 사람의 재료가 부족해집니다. 강사가 연습용 짤주머니에 아이싱을 조금 넣어 줄 겁니다. 작은 종이 위에 선을 그어 보면서 얼마나 힘을 줘야 하는지 확인하세요. 연습 후에는 다음 활동에 쓸 깍지가 표시된 카드를 드립니다. 연습용 짤주머니는 앞치마 주머니에 접어 넣지 말고 입구를 열어 쟁반에 두세요."
         ],
         "questions": [
           {
@@ -3626,16 +3626,16 @@
               "By trying it on a small sheet of paper"
             ],
             "ko": {
-              "q": "참가자는 연습 백을 어떻게 시험하는가?",
+              "q": "참가자들은 연습용 짤주머니를 어떻게 시험해 보는가?",
               "choices": [
                 "모든 팀의 아이싱을 채워",
                 "창구에서 가격을 비교하여",
                 "앞치마에 접어 넣어",
-                "작은 종이에서 써 보며"
+                "작은 종이에 아이싱을 짜 보며"
               ]
             },
             "answer": 3,
-            "explain": "(D)가 정답이다. 작은 종이 위에서 압력을 연습한다.",
+            "explain": "(D)가 정답이다. 작은 종이에 아이싱을 짜 보며 힘을 조절하라고 했다.",
             "choiceOrder": [
               0,
               3,
@@ -4143,12 +4143,12 @@
         "choices": [
           "instruct",
           "instructional",
-          "instruction",
+          "instructs",
           "instructively"
         ],
         "ko": "각 자료 묶음에는 워크숍 활동 방법을 설명하는 학습용 안내서가 있다.",
         "answer": 1,
-        "explain": "(B) instructional. guide의 교육 목적을 나타내는 형용사는 instructional이다.",
+        "explain": "(B) instructional. guide의 용도를 나타내는 형용사가 필요하다. instruct와 instructs는 동사이고 instructively는 부사다.",
         "difficulty": 2,
         "id": "m-p5-234-22",
         "test": 234,
@@ -6783,7 +6783,7 @@
         "passages": [
           {
             "type": "memo",
-            "title": "Finding a second light inspection for a sign painter",
+            "title": "Follow-up inspection for painted signs",
             "heading": [],
             "body": [
               "The small signs painted last week should be inspected again after standing against the south wall for five days. Our supervisor can check for fading in fifteen minutes if the painter is present. An assistant can move a sign but cannot confirm a colour defect on his own. Bring the original colour strip to the inspection, since the catalogue shows a slightly different shade. We want to reuse a sign that still matches the strip before buying any replacement. Do not take the signs outside just to check them in different light.",
@@ -6832,7 +6832,7 @@
           },
           {
             "type": "email",
-            "title": "Our painter has half an hour after bringing back the strip",
+            "title": "35 minutes between the painter’s appointments",
             "heading": [],
             "body": [
               "Joel will bring the original colour strip back on Friday at two twenty-five. His next job starts at three and cannot move. Please book a full inspection led by a supervisor entirely within that gap. Don't ask the assistant to make a separate fifteen-minute check first; Joel will need to use the time to finish a note for the next job. Everything is already set up in the workroom, so he need not bring any tools apart from the colour strip. An envelope is available if it starts to rain as he walks over.",
@@ -6842,7 +6842,7 @@
         ],
         "passagesKo": [
           {
-            "title": "간판 도장 작업자의 두 번째 조명 점검 찾기",
+            "title": "도색한 간판의 변색 여부 재점검",
             "heading": [],
             "body": [
               "지난주 칠한 작은 표지는 남쪽 벽에 닷새 세워 둔 뒤 다시 점검해야 합니다. 도장 담당자가 있으면 감독자가 15분에 색 바램을 볼 수 있습니다. 보조원은 표지를 옮길 수 있지만 색상 결함을 단독으로 확정할 수 없습니다. 카탈로그는 색이 조금 달라 원본 색상 띠를 가져오세요. 새로 사기 전에 띠와 맞는 표지를 재사용합니다. 다른 빛으로 확인하려고 표지를 바깥에 가져가지 마세요.",
@@ -6889,7 +6889,7 @@
             ]
           },
           {
-            "title": "도장 담당자는 색상 띠 반환 뒤 30분 시간이 있습니다",
+            "title": "도장 담당자의 두 일정 사이에 남는 시간은 35분입니다",
             "heading": [],
             "body": [
               "조엘은 금요일 두 시 25분에 원본 색 띠를 갖고 돌아옵니다. 다음 작업은 세 시에 시작하고 옮길 수 없습니다. 간격 안에서 감독자가 맡는 전체 점검을 잡아 주세요. 보조원 15분 점검을 별도로 앞에 잡지 마세요. 조엘은 그 시간을 다음 작업 메모를 마치는 데 써야 합니다. 모든 장비는 작업실에 있으므로 색 띠 외에 도구를 가져올 필요는 없습니다. 걸어 오는 중 비가 오면 봉투를 쓸 수 있습니다.",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 277,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -565,17 +565,17 @@
       },
       {
         "type": "wh",
-        "q": "Who booked the sign-language presenter for the televised debate?",
+        "q": "Who booked the sign-language interpreter for the televised debate?",
         "choices": [
           "The presenters are debating in pairs.",
-          "Luca handles our accessible broadcasts.",
+          "Luca did. He handles accessibility for our broadcasts.",
           "We booked tickets for the debate."
         ],
         "ko": {
-          "q": "텔레비전 토론의 수어 진행자를 누가 섭외했어요?",
+          "q": "TV 토론의 수어 통역사는 누가 섭외했나요?",
           "choices": [
             "진행자들은 두 명씩 토론해요.",
-            "루카가 접근성 방송을 담당해요.",
+            "루카가 했어요. 우리 방송의 접근성 업무를 맡고 있거든요.",
             "토론 방청권을 예매했어요."
           ]
         },
@@ -3862,16 +3862,16 @@
       },
       {
         "type": "verb",
-        "q": "Neither of the two hallway lamps ------- on automatically when someone opens the door.",
+        "q": "Neither of the two hallway lamps ------- on automatically when someone opens the door, even though both are working normally now.",
         "choices": [
-          "turn",
+          "turn on",
           "turns",
           "to turn",
           "turned"
         ],
-        "ko": "복도 등 두 개 중 어느 것도 누군가 문을 열 때 자동으로 켜지지 않는다.",
+        "ko": "복도 조명 두 개가 지금은 모두 정상적으로 작동하지만, 문을 열어도 둘 다 자동으로 켜지지 않는다.",
         "answer": 1,
-        "explain": "(B) turns. 주어의 중심 neither가 단수이고 일반적 동작이므로 turns다.",
+        "explain": "(B) neither를 단수로 받아 현재의 동작을 설명하는 turns가 맞다. turn on을 넣으면 바로 뒤에 있는 on과 중복된다.",
         "difficulty": 2,
         "id": "m-p5-277-11",
         "test": 277,
@@ -4038,16 +4038,16 @@
       },
       {
         "type": "vocab",
-        "q": "The research team was the first to ------- a way of printing directly onto curved glass.",
+        "q": "The research team set out to ------- a way of printing directly onto curved glass that no one had tried before.",
         "choices": [
           "license",
           "pioneer",
           "occupy",
           "cancel"
         ],
-        "ko": "연구팀은 곡면 유리에 직접 인쇄하는 방법을 최초로 개척했다.",
+        "ko": "연구팀은 아무도 시도하지 않았던 곡면 유리 직접 인쇄 방법을 개척하겠다고 나섰다.",
         "answer": 1,
-        "explain": "(B) pioneer. 새 방식을 처음 개발했다는 단서에 pioneer가 가장 정확하다.",
+        "explain": "(B) pioneer는 새로운 기술이나 방식을 개척한다는 뜻이다. 아무도 시도하지 않은 인쇄 방법에 착수하는 상황에 맞는다.",
         "difficulty": 2,
         "id": "m-p5-277-19",
         "test": 277,
@@ -4082,16 +4082,16 @@
       },
       {
         "type": "relative",
-        "q": "The card lists three emergency contacts, the first of ------- is available around the clock.",
+        "q": "The card lists three emergency hotlines, the first of ------- is available around the clock.",
         "choices": [
           "whose",
           "where",
           "which",
           "who"
         ],
-        "ko": "카드에는 비상 연락처 세 곳이 나와 있는데 그중 첫 번째는 24시간 이용할 수 있다.",
+        "ko": "카드에는 비상 상담 전화 세 곳이 적혀 있는데, 첫 번째 번호는 24시간 이용할 수 있다.",
         "answer": 2,
-        "explain": "(C) which. 연락처 항목을 받는 비제한적 관계절에서 the first of which를 쓴다.",
+        "explain": "(C) which. 전화 서비스 세 곳을 받는 비제한적 관계절에서 the first of which를 쓴다.",
         "difficulty": 3,
         "id": "m-p5-277-21",
         "test": 277,

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 215,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -1255,7 +1255,7 @@
             "q": "Why can the same banner be used again?",
             "choices": [
               "The market runs every weekend.",
-              "It gives weekdays without specific dates.",
+              "It lists the days of the week but not the dates.",
               "It advertises all the evening classes.",
               "It lists the dance festival as well."
             ],
@@ -2271,7 +2271,7 @@
           },
           {
             "type": "detail",
-            "q": "For which requests is the visit column used?",
+            "q": "For which requests is the “Visit requested” column on the intake form checked?",
             "choices": [
               "All calls mentioning a visit",
               "Only jobs already in progress",
@@ -2279,7 +2279,7 @@
               "Only requests sent by technicians"
             ],
             "ko": {
-              "q": "어떤 요청에 방문 여부 열을 적용하는가?",
+              "q": "접수 양식의 ‘방문 요청’ 열은 어떤 요청에 대해 확인하는가?",
               "choices": [
                 "방문을 언급한 모든 전화에",
                 "진행 중인 작업에만",
@@ -2288,7 +2288,7 @@
               ]
             },
             "answer": 2,
-            "explain": "(C)가 맞다. 기존 작업 여부를 먼저 구분하고 신규에만 방문 열을 쓴다.",
+            "explain": "(C)가 맞다. 접수 양식의 ‘방문 요청’ 열은 새 작업에 관한 요청의 경우에만 확인한다. 함께 제시된 표는 배정처 약자 목록이다.",
             "choiceOrder": [
               2,
               0,
@@ -2332,7 +2332,7 @@
           },
           {
             "s": "W",
-            "t": "Right. First ask whether it's about an existing job. If it is, pass it to the job coordinator, regardless of whether a visit is requested. Only new requests use the visit column."
+            "t": "Right. First ask whether it's about an existing job. If it is, pass it to the job coordinator, regardless of whether a visit is requested. On the intake form, we only check the “Visit requested” column for new jobs."
           },
           {
             "s": "M",
@@ -2349,7 +2349,7 @@
         ],
         "scriptKo": [
           "안내에서 접수한 고객 요청의 후속 절차를 이사회에 보여 주고 싶어요. 옛 흐름도는 모두 기사에게 직행하는데 지금은 그렇지 않죠.",
-          "맞아요. 먼저 기존 작업에 관한 건지 봐요. 그렇다면 방문 요청 여부와 관계없이 담당 조정자에게 보내요. 새 요청에만 방문 여부 열을 적용해요.",
+          "맞아요. 먼저 기존 작업에 관한 건지 봐요. 그렇다면 방문 요청 여부와 관계없이 담당 조정자에게 보내요. 접수 양식에서 ‘방문 요청’ 열은 새 작업에만 확인해요.",
           "어제 이미 진행 중인 수리에 방문을 추가해 달라는 전화를 예로 들죠.",
           "좋아요. 도식이 간결하게 표에 있는 담당처 약자를 쓰세요.",
           "발표할 때 약자를 풀어서 설명할게요."
@@ -3948,14 +3948,14 @@
       },
       {
         "type": "vocab",
-        "q": "The narrow lip around the tray helps keep drinks from tipping and prevents liquid from reaching the floor if they -------.",
+        "q": "The narrow lip around the tray helps keep cups from tipping and catches the drinks if they -------.",
         "choices": [
           "drift",
           "spill",
           "tilt",
           "fade"
         ],
-        "ko": "쟁반의 얕은 테두리는 음료가 넘어지는 것을 막고 쏟아져도 바닥으로 흐르는 것을 방지한다.",
+        "ko": "쟁반의 좁은 테두리는 컵이 넘어지지 않게 하고, 음료가 쏟아져도 바닥으로 흐르지 않게 해 준다.",
         "answer": 1,
         "explain": "(B) spill. 음료가 흘러나오거나 쏟아진다는 동사는 spill이다.",
         "difficulty": 2,
@@ -6235,21 +6235,21 @@
         "questions": [
           {
             "type": "detail",
-            "q": "What do both archive products allow?",
+            "q": "What do both archive products allow users to do?",
             "choices": [
               "Read the downloaded file offline.",
               "View all three original diagrams.",
               "Read the audience questions verbatim.",
-              "Print a copy supplied by the archive."
+              "Receive a printed copy from the archive."
             ],
             "answer": 0,
             "ko": {
-              "q": "기록관의 두 상품 모두 무엇을 할 수 있는가?",
+              "q": "기록관의 두 상품을 이용할 때 공통으로 할 수 있는 일은 무엇인가?",
               "choices": [
                 "내려받은 파일을 오프라인으로 읽는다.",
                 "주요 도표 세 개를 모두 본다.",
                 "청중 질문을 그대로 읽는다.",
-                "기록관이 제공한 인쇄본을 이용한다."
+                "기록관에서 인쇄본을 받는다."
               ]
             },
             "explain": "(A) 둘 다 내려받은 파일은 연결 없이 읽을 수 있지만 질문과 그림은 상품별로 다르다.",
@@ -6588,8 +6588,8 @@
             "title": "Friday contact record for one canceled place",
             "heading": [],
             "body": [
-              "At ten in the morning I sent a place offer to Dana, first on the waiting list, with a noon deadline. At eleven fifteen a message arrived from Pavel saying that Dana had forwarded the offer and he would take it instead. Dana did not send an acceptance before noon. At twelve ten I contacted the next person on the list, Inez, giving her until one o'clock to respond. At twelve forty she sent an acceptance from the address used on her application.",
-              "Only one place became available. I did not issue another offer or promise an additional drawing table. The time beside each entry is when our office received the message, not when the sender began composing it. I have kept the correspondence for Saturday's welcome team."
+              "At ten in the morning I sent a place offer to Dana, first on the waiting list, with a noon deadline. At eleven fifteen a message arrived from Pavel saying that Dana had forwarded the offer and he would take it instead. Dana did not send an acceptance before noon. At twelve ten I contacted the next person on the list, Inez, giving her until one o'clock to respond. At twelve forty we received her acceptance from the address used on her application.",
+              "Only one place became available. I did not issue another offer or promise an additional drawing table. For incoming replies, the time shown is when our office received the message, not when the sender began composing it. I have kept the correspondence for Saturday's welcome team."
             ]
           },
           {
@@ -6615,8 +6615,8 @@
             "title": "취소석 한 자리의 금요일 연락 기록",
             "heading": [],
             "body": [
-              "오전 10시 대기 1번 데이나에게 정오까지 유효한 자리 제안을 보냈습니다. 11시 15분에 파벨이 데이나가 제안을 전달했다며 대신 받겠다고 했습니다. 데이나 본인은 정오 전에 수락하지 않았습니다. 12시 10분에 다음 순서 이네스에게 연락해 1시까지 답을 달라고 했습니다. 12시 40분에 이네스가 신청에 사용한 주소로 수락을 보냈습니다.",
-              "빈자리는 딱 하나였습니다. 추가 제안이나 추가 테이블 약속은 없었습니다. 표기 시각은 작성 시작이 아니라 사무실 수신 시각입니다. 토요일 접수팀을 위해 연락 기록을 보관했습니다."
+              "오전 10시 대기 1번 데이나에게 정오까지 유효한 자리 제안을 보냈습니다. 11시 15분에 파벨이 데이나가 제안을 전달했다며 대신 받겠다고 했습니다. 데이나 본인은 정오 전에 수락하지 않았습니다. 12시 10분에 다음 순서 이네스에게 연락해 1시까지 답을 달라고 했습니다. 12시 40분에 이네스가 신청할 때 사용한 주소에서 보낸 수락 메일이 도착했습니다.",
+              "빈자리는 딱 하나였습니다. 추가 제안이나 추가 테이블 약속은 없었습니다. 받은 답장에 표시된 시각은 작성 시작이 아니라 사무실 수신 시각입니다. 토요일 접수팀을 위해 연락 기록을 보관했습니다."
             ]
           },
           {
@@ -6712,7 +6712,7 @@
           },
           {
             "type": "detail",
-            "q": "What do the recorded times indicate?",
+            "q": "What do the times recorded for Pavel’s and Inez’s replies indicate?",
             "choices": [
               "When the welcome team printed each badge",
               "When the sender began writing the reply",
@@ -6721,7 +6721,7 @@
             ],
             "answer": 3,
             "ko": {
-              "q": "기록된 시각은 무엇을 뜻하는가?",
+              "q": "파벨과 이네스의 답장에 기록된 시각은 무엇을 뜻하는가?",
               "choices": [
                 "접수팀이 명찰을 인쇄한 시각",
                 "발신자가 답을 쓰기 시작한 시각",
@@ -6729,7 +6729,7 @@
                 "사무실에서 각 메시지를 받은 시각"
               ]
             },
-            "explain": "(D) 연락 기록은 작성 시작 시각이 아니라 수신 시각이라고 명시한다.",
+            "explain": "(D) 두 답장에 표시된 시각은 작성을 시작한 때가 아니라 사무실이 답장을 받은 때다.",
             "choiceOrder": [
               0,
               1,

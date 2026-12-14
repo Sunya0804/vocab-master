@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 29,
   "parts": {
@@ -215,7 +215,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -246,7 +247,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -277,7 +279,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -308,7 +311,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -339,7 +343,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -370,7 +375,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -427,7 +433,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -458,7 +465,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -489,7 +497,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -546,7 +555,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -577,7 +587,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -634,7 +645,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "negative-tag",
@@ -717,7 +729,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "choice",
@@ -748,7 +761,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -779,7 +793,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -810,7 +825,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -841,7 +857,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "statement",
@@ -872,7 +889,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "statement",
@@ -5168,7 +5186,7 @@
                 "다른 저자에게 조언을 구한다"
               ]
             },
-            "explain": "(B) “contact the production office if you are unsure which format to use”라 형식이 헷갈리면 제작팀에 문의합니다. (A) 두 색공간으로 내지 않고, (C) 다음 호를 기다리거나 (D) 다른 저자에게 얻게 될 답도 요구하지 않습니다. file format은 ‘파일 형식’입니다.",
+            "explain": "(B) “contact the production office if you are unsure which format to use”라 형식이 헷갈리면 제작팀에 문의합니다. (A) 두 색공간으로 내지 않고, (C) 다음 호까지 기다리거나 (D) 다른 저자에게 조언을 구하라는 안내는 없습니다. file format은 ‘파일 형식’입니다.",
             "choiceOrder": [
               0,
               3,

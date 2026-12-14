@@ -402,14 +402,14 @@
         "choices": [
           "We sent the invoice to the buyer yesterday.",
           "The samples are in a green box.",
-          "Her message says the blue ones are already approved."
+          "She asked us to send the blue ones she approved."
         ],
         "answer": 2,
         "ko": {
           "choices": [
             "어제 구매 담당자에게 송장을 보냈어요.",
             "견본은 초록 상자에 들어 있어요.",
-            "메시지에 파란 견본은 이미 승인했다고 나와요."
+            "승인한 파란 견본을 보내 달라고 했어요."
           ],
           "q": "구매 담당자에게 파란 견본과 초록 견본 중 뭘 보낼까요?"
         },
@@ -417,7 +417,7 @@
           "wrong-subject",
           "repeat-word"
         ],
-        "explain": "(C) “the blue ones are already approved”라 구매자가 승인한 파란 견본을 보내자는 뜻이다. (A)의 어제 발송품은 송장이고 (B)의 초록은 견본이 아니라 상자 색이다. already approved 이미 승인된."
+        "explain": "(C) 구매자가 승인한 파란 견본을 보내 달라고 했다. (A)는 송장을 보낸 시점이고, (B)는 견본이 아니라 상자의 색이다."
       },
       {
         "id": "m-p2-95-10",
@@ -739,14 +739,14 @@
         "q": "How far is the collection counter from the parking bay?",
         "choices": [
           "Parking bays are marked in white.",
-          "About twenty meters past the side entrance.",
+          "About twenty meters from the bay, just past the side entrance.",
           "The counter closes at four."
         ],
         "answer": 1,
         "ko": {
           "choices": [
             "주차 구역은 흰색으로 표시했어요.",
-            "옆 입구를 지나 20미터쯤이에요.",
+            "주차 구역에서 20미터쯤 가면 옆 출입구 바로 너머에 있어요.",
             "데스크는 네 시에 닫아요."
           ],
           "q": "수령 데스크가 주차 구역에서 얼마나 멀리 있나요?"
@@ -755,7 +755,7 @@
           "related-word",
           "wh-mismatch"
         ],
-        "explain": "(B)의 “About twenty meters past the side entrance”는 옆 입구를 지나 20미터쯤이라고 거리를 답한다. (A)는 주차 구역 선의 색이고 (C)의 네 시는 수령 창구 마감 시각이다. past ~을 지나."
+        "explain": "(B)는 주차 구역에서 약 20미터라고 거리를 답한다. (A)는 주차 구역 선의 색, (C)는 수령 창구의 마감 시각이다. past는 ‘~을 지나’라는 뜻이다."
       },
       {
         "id": "m-p2-95-23",
@@ -1347,7 +1347,7 @@
               ],
               "q": "계산대 표면에 무엇을 덮어야 하는가?"
             },
-            "explain": "(B) 반사를 우려하자 “Put a dark mat over the shiny surface”라고 한다. (D)의 화면을 덮지 않고 (C)의 소식지나 (A)의 이름 카드는 반사를 막으라고 제시한 물품이 아니다. shiny 광택 있는."
+            "explain": "(B) 반사를 우려하자 “Put a dark mat over the shiny surface”라고 한다. (D) 두 번째 화면으로 덮으라는 말은 없고 (C)의 소식지나 (A)의 이름 카드도 반사를 막는 물품으로 제시되지 않았다. shiny 광택 있는."
           },
           {
             "type": "next",
@@ -1432,7 +1432,7 @@
               ],
               "q": "높은 선반의 어느 부분이 접히는가?"
             },
-            "explain": "(D) “The listing describes the feet only”라고 한다. (A)와 (B)의 위쪽은 고정돼 있고, (C)의 부품 쟁반은 나사를 들여 두는 별도 물건이다. frame 틀."
+            "explain": "(D) “The listing describes the feet only”라고 한다. (A)와 (B)의 위쪽은 고정돼 있고, (C)의 부품 쟁반은 나사를 담아 두는 별도 물건이다. frame 틀."
           },
           {
             "type": "reason",
@@ -1877,7 +1877,7 @@
               ],
               "q": "남자는 어떻게 그 우산을 다른 우산과 구별하는가?"
             },
-            "explain": "(C) “a long mark near the end”와 고리가 없다는 점으로 맞는 것을 찾아낸다. (D)의 표지는 아직 없고, (B)의 외투 주머니엔 여자가 뗀 고리가 있다. (A)의 개방 시험은 하지 않는다. tip 끝부분."
+            "explain": "(C) “a long mark near the end”와 고리가 없다는 점으로 맞는 것을 찾아낸다. (D) 천 아래에서 라벨을 확인했다는 말은 없고, (B)의 외투 주머니엔 여자가 뗀 고리가 있다. (A)의 개방 시험은 하지 않는다. tip 끝부분."
           },
           {
             "type": "next",
@@ -2883,7 +2883,7 @@
               ],
               "q": "고객은 무엇을 위에 놓아 달라고 할 수 있는가?"
             },
-            "explain": "(A) “which fruit you plan to serve first”를 말하면 칸막이 위에 둔다. (B)의 빈 상자는 전날 주문을 풀면 받을 물건이고 (C)는 금요일에 요청하는 청구서다. (D)의 위치 안내는 포장 내용물이 아니다. divider 칸막이."
+            "explain": "(A) “which fruit you plan to serve first”를 말하면 칸막이 위에 둔다. (B)의 빈 상자는 기사가 회수할 물건이고 (C)는 금요일에 요청하는 청구서다. (D)의 위치 안내는 포장 내용물이 아니다. divider 칸막이."
           },
           {
             "type": "suggest",
@@ -2924,7 +2924,7 @@
           },
           {
             "s": "M",
-            "t": "Let's pencil in the space before we write in the heat."
+            "t": "Let’s pencil you in while we wait for the electrician’s report."
           },
           {
             "s": "M",
@@ -2938,7 +2938,7 @@
         "scriptKo": [
           "사업자 담당 부서의 그레이엄 인우드입니다. 시식 부스 신청서가 오늘 아침 도착했습니다. 보온 쟁반이 있어서 주방과 가장 가까운 자리를 요청하셨습니다.",
           "부스를 쓸 수 있지만 전기 기사가 벽 콘센트 두 개를 점검 중입니다. 자리를 지금 잡아 두고 전원 공급은 내일 확인할 수 있습니다.",
-          "전원 공급은 확인 전이지만 자리부터 잠정적으로 잡아 두죠.",
+          "전기 기사의 점검 결과를 기다리는 동안 일단 예약을 잡아 두죠.",
           "점검 후 전화할 수 있는 시각을 알려 주세요. 홀 반대편에 콘센트가 있는 부스도 보여 드릴 수 있습니다.",
           "부서에 방문하시면 신청 번호를 가져오세요."
         ],
@@ -2967,12 +2967,12 @@
           },
           {
             "type": "intention",
-            "q": "Why does the speaker say, \"Let's pencil in the space before we write in the heat\"?",
+            "q": "Why does the speaker say, \"Let’s pencil you in while we wait for the electrician’s report\"?",
             "choices": [
               "To ask for a new application written in pencil",
               "To report that the heated tray was delivered already",
               "To propose heating food away from the booth",
-              "To offer a provisional booking before the outlet check"
+              "To offer a tentative booking pending the inspection results"
             ],
             "answer": 3,
             "ko": {
@@ -2980,9 +2980,9 @@
                 "연필로 쓴 새 신청서를 요청하려고",
                 "보온 쟁반이 이미 배송됐다고 알리려고",
                 "부스 밖에서 음식을 데우자고 하려고",
-                "콘센트 점검 전에 잠정 예약을 제안하려고"
+                "점검 결과가 나올 때까지 임시로 예약을 잡아 주려고"
               ],
-              "q": "화자는 왜 “전원 공급은 확인 전이지만 자리부터 잠정적으로 잡아 두죠”라고 하는가?"
+              "q": "화자는 왜 “전기 기사의 점검 결과를 기다리는 동안 일단 예약을 잡아 두죠”라고 말하는가?"
             },
             "explain": "(D) “reserve the space now and confirm the power supply tomorrow”라 부스부터 잠정 배정한다. (A)의 신청서는 이미 받았고 (B)의 보온 쟁반이 도착했다고 알리지 않는다. (C)의 조리 장소 변경 대신 부스의 콘센트를 점검한다. pencil in 잠정적으로 일정을 잡다."
           },
@@ -3193,7 +3193,7 @@
             "q": "What will the company compare next month?",
             "choices": [
               "The number of clerks at other stores",
-              "The time required for each booking",
+              "How long each gift-wrapping appointment takes",
               "The cost of printing a new schedule",
               "The length of all the prints sold last year"
             ],
@@ -3201,7 +3201,7 @@
             "ko": {
               "choices": [
                 "다른 매장의 점원 수",
-                "예약마다 걸린 시간",
+                "각 예약 건의 선물 포장에 걸리는 시간",
                 "새 일정표 인쇄 비용",
                 "지난해 판매한 인쇄물의 전체 길이"
               ],
@@ -3481,7 +3481,7 @@
               ],
               "q": "작업자들은 왜 절단기 G를 피해야 하는가?"
             },
-            "explain": "(A) “Its guide is still being repaired”가 이유다. (C)의 아홉 시는 제시되지 않았고 (D)와 달리 쓰는 사람이 없다. (B)의 기사는 아직 도착하지 않았다. guide 위치를 맞추는 안내 부품."
+            "explain": "(A) “Its guide is still being repaired”가 이유다. (C)의 아홉 시는 제시되지 않았고 (D) 오후 수업에서 빌려 쓴 것이 아니라 안내 부품 수리 때문에 사용할 수 없다. (B)의 기사는 아직 도착하지 않았다. guide 위치를 맞추는 안내 부품."
           },
           {
             "type": "graphic",
@@ -3543,7 +3543,7 @@
         ],
         "answer": 3,
         "ko": "판매 페이지 위의 명확한 공지가 고객에게 행사가 언제 끝나는지 알려 준다.",
-        "explain": "(D) a clear 다음에 문장의 주어인 단수 명사가 필요하다. (C)는 동사, (A)는 과거형이나 분사, (B)는 목적어를 딸린 동명사구로 기한을 표시하는 공지문을 뜻하지 못한다. promotion 판매 행사."
+        "explain": "(D) a clear 다음에 문장의 주어인 단수 명사가 필요하다. (C)는 동사, (A)는 과거형이나 분사, (B)는 목적어가 딸린 동명사구로 기한을 표시하는 공지문을 뜻하지 못한다. promotion 판매 행사."
       },
       {
         "id": "m-p5-95-02",
@@ -3854,7 +3854,7 @@
         "test": 95,
         "type": "vocab",
         "difficulty": 2,
-        "q": "To ------- the original artwork for future exhibitions, the gallery will send a copy to the shop.",
+        "q": "To ------- the original artwork for future exhibitions, the gallery will keep it in climate-controlled storage and send a copy to the shop.",
         "choices": [
           "duplicate",
           "preserve",
@@ -3862,8 +3862,8 @@
           "promote"
         ],
         "answer": 1,
-        "ko": "원래 작품을 향후 전시를 위해 보존하고자 전시장은 상점에 사본을 보낼 것이다.",
-        "explain": "(B) 원본 대신 사본을 보내는 목적은 원본을 나중에도 쓰도록 보존하는 것이다. (A)의 복제는 이미 만드는 사본이고 (D)의 홍보, (C)의 기증은 원본을 전시장에 남긴다는 취지와 다르다. artwork 작품."
+        "ko": "미술관은 향후 전시를 위해 원작을 보존하고자 온습도가 조절되는 수장고에 원작을 두고 매장에는 사본을 보낼 것이다.",
+        "explain": "(B) preserve는 보존하다는 뜻이다. 향후 전시를 위해 원작을 온습도가 조절되는 수장고에 보관한다는 단서와 맞는다."
       },
       {
         "id": "m-p5-95-22",
@@ -4387,7 +4387,7 @@
                 "시험할 것입니다"
               ]
             },
-            "explain": "(C) 이틀 동안 시작해 여전히 벽에서 사용 중이므로 현재완료 진행이다. (D)는 미래, (B)는 과거의 중단, (A)는 과거 습관이라 지금도 쓰는 상황과 맞지 않는다. for the last two days 지난 이틀 동안."
+            "explain": "(C) 이틀 전부터 사용하기 시작해 여전히 벽에서 사용 중이므로 현재완료 진행이다. (D)는 미래, (B)는 과거의 중단, (A)는 과거 습관이라 지금도 쓰는 상황과 맞지 않는다. for the last two days 지난 이틀 동안."
           },
           {
             "blank": 3,
@@ -4863,7 +4863,7 @@
               ],
               "q": "길 씨는 안쪽 문에서 무엇을 요청하라고 하는가?"
             },
-            "explain": "(D) “Ask at the inner door for a gate pass”가 상차용 출입을 원활히 한다. (A)의 탁자 두 개를 그대로 쓰고 (B)의 그림은 필요 없으며 (C)의 천은 비품장에서 빌린다. gate pass 출입증."
+            "explain": "(D) “Ask at the inner door for a gate pass”가 차에서 행사장으로 상자를 들여오는 시간을 줄인다. (A)의 탁자 두 개를 그대로 쓰고 (B)의 그림은 필요 없으며 (C)의 천은 비품장에서 빌린다. gate pass 출입증."
           }
         ]
       },
@@ -5467,7 +5467,7 @@
               ],
               "q": "학생들은 버스에 무엇을 두고 갈 수 있는가?"
             },
-            "explain": "(B) “leave the large bags on the bus”라고 한다. (D)의 공책은 관측소에 가져가며 (A)의 받침은 시연 장비다. (C)의 그림은 받침 틀에 기초한 수업 자료다. take up space 공간을 차지하다."
+            "explain": "(B) “leave the large bags on the bus”라고 한다. (D)의 공책은 관측소에 가져가며 (A)의 받침은 시연 장비다. 수업 자료는 (C)의 작업대가 아니라 망원경 받침대 그림이다. take up space 공간을 차지하다."
           },
           {
             "type": "detail",
@@ -6615,5 +6615,6 @@
         ]
       }
     ]
-  }
+  },
+  "revision": 1
 }

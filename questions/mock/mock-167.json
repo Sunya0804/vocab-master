@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 167,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -270,7 +270,7 @@
           ]
         },
         "answer": 1,
-        "explain": "(B)가 정답이다. 적용할 요금 분류를 답한다. 차량이 비었다는 점과 요금표 보관 위치는 별개다.",
+        "explain": "(B)가 정답이다. 적용할 요금 분류를 답한다. (A)는 기사용 서류가 있는 위치를 말할 뿐 빈 차량에 적용할 요금을 알려 주지 않는다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -689,17 +689,17 @@
       },
       {
         "type": "request",
-        "q": "Could you put the larger printout near the sign-in tablet for visitors?",
+        "q": "Could you put the large-print version near the sign-in tablet for visitors?",
         "choices": [
           "Shall I rotate the tablet screen?",
-          "I'll swap it for the small-print sheet.",
+          "I'll replace the small-print sheet by the tablet with the large-print one.",
           "I'll count visitors who used the side entrance."
         ],
         "ko": {
           "q": "더 큰 글씨로 출력한 안내문을 방문객용 체크인 태블릿 옆에 두시겠어요?",
           "choices": [
             "태블릿 화면을 돌릴까요?",
-            "작은 글씨로 된 안내문과 바꿔 놓을게요.",
+            "태블릿 옆의 작은 글씨 안내문을 큰 글씨 안내문으로 바꿔 놓을게요.",
             "옆문을 이용한 방문객 수를 셀게요."
           ]
         },
@@ -846,20 +846,20 @@
         "type": "wh",
         "q": "Why does the notice tell cyclists to dismount at the ticket gates?",
         "choices": [
-          "The sensors can mistake a moving bicycle for a second passenger.",
+          "Someone walking through the gates could get hit by a passing cyclist.",
           "Beyond the gates, next to the bicycle racks.",
           "The notice has a picture of a bicycle."
         ],
         "ko": {
           "q": "안내문은 왜 자전거 이용자에게 개찰구에서 내리라고 하나요?",
           "choices": [
-            "센서가 움직이는 자전거를 두 번째 승객으로 오인할 수 있거든요.",
+            "개찰구를 걸어서 통과하는 사람이 지나가는 자전거에 부딪힐 수 있어요.",
             "개찰구 너머 자전거 거치대 옆에요.",
             "안내문에는 자전거 그림이 있어요."
           ]
         },
         "answer": 0,
-        "explain": "(A)가 정답이다. 센서 오인식을 막는 것이 자전거에서 내리게 하는 이유다.",
+        "explain": "(A) 자전거에서 내리라는 이유로 통행인과 충돌할 위험을 든다. (B)는 자전거 거치대 위치, (C)는 안내판 그림에 관한 말이다.",
         "difficulty": 2,
         "trap": [
           "wh-mismatch",
@@ -2630,7 +2630,7 @@
             "q": "Why was a smoother tile included?",
             "choices": [
               "It is the cheapest sample on the front rack.",
-              "Its color matches a tile in a photo.",
+              "It is close in color to a tile in a photo.",
               "The textured tiles are out of stock.",
               "It is the only tile available for an overnight loan."
             ],
@@ -2638,7 +2638,7 @@
               "q": "왜 더 매끈한 타일이 포함됐는가?",
               "choices": [
                 "앞 진열대에서 가장 싼 견본이다.",
-                "사진 속 타일과 색이 비슷하다.",
+                "사진에 나온 타일과 색이 비슷하다.",
                 "질감이 있는 타일의 재고가 없다.",
                 "하룻밤 대여할 수 있는 유일한 타일이다."
               ]
@@ -3160,7 +3160,7 @@
           },
           {
             "s": "M",
-            "t": "You can help us identify stalls that aren't labeled yet. Write the picture number and any details you recognize on a card near the exit. Please don't rely on the year alone; two stallholders used the same awning at different times, so other details such as the counter or hanging signs are useful too."
+            "t": "You can help us identify stalls that aren't labeled yet. Write the picture number and any details you recognize on a card near the exit. Please don't rely on the year alone; two stallholders used the same awning in different months of the same year, so other details such as the counter or hanging signs are useful too."
           },
           {
             "s": "M",
@@ -3169,7 +3169,7 @@
         ],
         "scriptKo": [
           "커틴 도서관 사진 전시를 열게 되어 기쁩니다. 처음에는 옛 시장이 문을 닫기 전 찍은 사진을 보내 달라고 했습니다. 그런데 은퇴한 배송 기사로부터 시장에서 일하던 사람들은 카메라를 잘 가져오지 않았지만 손글씨 배송 기록을 갖고 있는 경우가 많았다는 말을 들었습니다. 관람객이 특정 날짜에 누가 현장에 있었는지 볼 수 있도록 기록 일부를 사진 옆에 두었습니다.",
-          "아직 이름표가 없는 판매대를 확인하는 데 여러분도 도울 수 있습니다. 출구 근처 카드에 사진 번호와 알아본 특징을 적으세요. 연도만으로 판단하지 마세요. 판매자 두 명이 다른 시기에 같은 차양을 썼으므로 계산대나 걸린 간판 같은 다른 특징도 유용합니다.",
+          "아직 이름표가 없는 판매대를 확인하는 데 여러분도 도울 수 있습니다. 출구 근처 카드에 사진 번호와 알아본 특징을 적으세요. 연도만으로 판단하지 마세요. 판매자 두 명이 같은 해의 서로 다른 달에 같은 차양을 썼으므로 계산대나 걸린 간판 같은 다른 특징도 유용합니다.",
           "정보가 확인되는 대로 설명문을 갱신하겠습니다."
         ],
         "questions": [
@@ -3246,7 +3246,7 @@
               ]
             },
             "answer": 1,
-            "explain": "(B)가 정답이다. 다른 시기에 같은 차양을 쓴 판매자가 둘이어서 추가 단서도 중요하다.",
+            "explain": "(B)가 정답이다. 판매자 두 명이 같은 해 다른 달에 같은 차양을 썼으므로 연도와 차양만으로 판매대를 구분할 수 없다.",
             "choiceOrder": [
               3,
               2,
@@ -3622,7 +3622,7 @@
         "script": [
           {
             "s": "M",
-            "t": "If you are packing orders after the market, make one last address check before sealing each box. Match the order name and postal code to the delivery slip. Several customers are sending gifts to a different address from the one on their payment receipt, so don't use the receipt address to correct a slip. If the two sources disagree and the order doesn't say that it's a gift, bring the unopened box to the orange cart."
+            "t": "If you are packing orders after the market, make one last address check before sealing each box. Match the order name and postal code to the delivery slip. Several customers are sending gifts to a different address from the one on their payment receipt, so don't use the receipt address to correct a slip. If the two sources disagree and the order doesn't say that it's a gift, bring the unsealed box to the orange cart."
           },
           {
             "s": "M",
@@ -4651,11 +4651,11 @@
           "발송 우편물의 보조 쟁반"
         ],
         "paragraphs": [
-          "Mail for the morning collection goes in the gray tray. Envelopes sometimes arrive after the courier has left but before the gray tray has been carried back to its shelf. Until now a few of these late envelopes have been mixed in with mail already marked as {1}. Our log then shows a dispatch that did not take place.",
+          "Mail for the morning collection goes in the gray tray. Envelopes sometimes arrive after the courier has left but before the gray tray has been carried back to its shelf. Until now some of these late envelopes have been entered in the dispatch log as {1}. Our log then shows a dispatch that did not take place.",
           "There is now a yellow tray for anything left after collection. Move its contents into the gray tray the {2} morning, not the same afternoon. The yellow tray must be empty before the next courier arrives. {3} It records what the courier took, not what we {4} to send tomorrow."
         ],
         "paragraphsKo": [
-          "오전 수거 우편은 회색 쟁반에 놓습니다. 배송원이 떠났지만 쟁반은 아직 선반으로 돌아가지 않은 사이에 봉투가 들어오기도 합니다. 이런 봉투가 이미 {1}발송 처리한 우편물과 섞여 실제로는 없었던 발송이 기록되기도 했습니다.",
+          "오전 수거 우편은 회색 쟁반에 놓습니다. 배송원이 떠났지만 쟁반은 아직 선반으로 돌아가지 않은 사이에 봉투가 들어오기도 합니다. 이런 봉투가 발송 장부에 {1}발송 완료로 잘못 올라가기도 했습니다.",
           "이제 수거 뒤 남은 우편에는 노란 쟁반을 씁니다. 그날 오후가 아니라 {2}다음 날 아침에 회색 쟁반으로 옮기세요. 다음 수거 때는 노란 쟁반이 비어 있어야 합니다. {3}수거 시점에 회색 쟁반을 기준으로 발송 장부를 갱신하세요. 장부는 배송원이 가져간 것을 기록하지, 내일 보내려고 {4}계획한 것을 기록하지 않습니다."
         ],
         "questions": [
@@ -4777,11 +4777,11 @@
           "계곡 영화관의 지각 관객"
         ],
         "paragraphs": [
-          "Several patrons complained that the valley cinema started its first film before the bus from the station arrived. The posted times suggested the opposite: the bus was due at six and the film at ten past. {1} In wet weather, walking that distance often took more than ten minutes. The cinema moved the film back by a quarter of an hour.",
+          "Several patrons complained that the valley cinema started its first film before passengers on the six o’clock bus could get to the cinema. The posted times seemed to leave enough time: the bus was due at six and the film at ten past. {1} In wet weather, walking that distance often took more than ten minutes. The cinema moved the film back by a quarter of an hour.",
           "It did not ask the bus operator to change the route or the {2}. A later screening was easier to arrange than an earlier bus. During the first month, fewer viewers entered after the opening scene {3} begun. The cinema will keep the change for the {4} of the rainy season."
         ],
         "paragraphsKo": [
-          "계곡 영화관 첫 회차가 역에서 오는 버스가 오기 전에 시작한다는 불만이 있었다. 시간표상으로는 버스가 여섯 시, 영화가 여섯 시 십 분이라 반대였다. {1}그러나 정류장은 영화관 입구에서 여러 블록 떨어져 있었다. 비가 오면 그 거리를 걷는 데 10분이 넘었다. 영화관은 영화를 15분 늦췄다.",
+          "계곡 영화관 첫 회차가 6시 버스 승객이 영화관에 도착하기 전에 시작한다는 불만이 있었다. 시간표상으로는 버스가 여섯 시, 영화가 여섯 시 십 분이라 시간이 충분해 보였다. {1}그러나 정류장은 영화관 입구에서 여러 블록 떨어져 있었다. 비가 오면 그 거리를 걷는 데 10분이 넘었다. 영화관은 영화를 15분 늦췄다.",
           "버스 회사에 노선이나 {2}시간표 변경을 요청하지 않았다. 버스를 앞당기기보다 상영을 늦추기 쉬웠다. 첫 한 달 동안 도입 장면이 이미 {3}시작된 뒤에 들어오는 사람이 줄었다. 영화관은 우기의 {4}남은 기간 동안 이 변경을 유지한다."
         ],
         "questions": [
@@ -5077,7 +5077,7 @@
               {
                 "time": "10:04",
                 "name": "Ari",
-                "t": "Then the music stand can stay in the cupboard. I had taken it out because I thought a performer would come with the instrument."
+                "t": "Then I can put the music stand back in the cupboard. I had taken it out because I thought a performer would come with the instrument."
               },
               {
                 "time": "10:05",
@@ -5093,7 +5093,7 @@
             "lines": [
               "배달원이 좁은 상자를 가져왔어요. 주문 번호는 우리 것이지만 표시에 ‘벨 부분만’이라고 쓰여 있어요. 저는 촬영할 트럼펫 한 대가 올 줄 알았어요.",
               "벨만 온 게 맞아요. 기사는 연주가 아니라 나팔처럼 벌어진 끝부분의 모양에 관한 거예요. 편집자는 옆에서 본 윤곽이 선명하기를 원해요.",
-              "그러면 보면대는 찬장에 둬도 되겠네요. 악기와 함께 연주자가 올 줄 알고 꺼내 뒀거든요.",
+              "그러면 보면대를 찬장에 다시 넣어도 되겠네요. 악기와 함께 연주자가 올 줄 알고 꺼내 뒀거든요.",
               "맞아요. 탁자 옆에 단색 배경과 조명 하나를 준비해 뒀어요."
             ]
           }
@@ -5128,7 +5128,7 @@
           },
           {
             "type": "intention",
-            "q": "What does Ari mean by saying, “the music stand can stay in the cupboard”?",
+            "q": "What does Ari mean by saying, “I can put the music stand back in the cupboard”?",
             "choices": [
               "No playing demonstration is needed for the photograph.",
               "The bell must be supported by the closed cupboard.",
@@ -5137,7 +5137,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "아리가 ‘보면대는 찬장에 둬도 되겠네요’라고 한 뜻은 무엇인가?",
+              "q": "아리가 “보면대를 찬장에 다시 넣어도 되겠네요”라고 한 뜻은 무엇인가?",
               "choices": [
                 "사진을 찍을 때 연주 시연이 필요하지 않다.",
                 "벨을 닫힌 찬장으로 받쳐야 한다.",
@@ -5578,7 +5578,7 @@
         "passages": [
           {
             "type": "report",
-            "title": "Why the second tray stayed dry",
+            "title": "Why the second tray appeared dry",
             "heading": [],
             "body": [
               "We tested two countertop dispensers in the staff cafeteria to see how much water landed on the counter when people filled the same size of cup. The first dispenser stood over a shallow tray with a flat bottom. Water in that tray could be poured into a measuring jug after each trial. The second dispenser had its own built-in tray. Its shiny top looked like a solid plate from a distance, but it was actually a cover with a thin opening along each side.",
@@ -5589,7 +5589,7 @@
         ],
         "passagesKo": [
           {
-            "title": "두 번째 받침 쟁반이 마른 이유",
+            "title": "두 번째 받침 쟁반이 말라 보인 이유",
             "heading": [],
             "body": [
               "직원 식당에서 같은 크기의 컵에 물을 받을 때 조리대에 떨어지는 물의 양을 알아보기 위해 탁상형 급수기 두 대를 시험했다. 첫 급수기 아래에는 바닥이 평평하고 얕은 쟁반을 뒀다. 매회 그 안의 물을 계량 용기에 부을 수 있었다. 둘째 급수기에는 받침대가 내장돼 있었다. 반짝이는 윗면은 멀리서 보면 막힌 판처럼 보였지만 양쪽 가장자리에 가는 틈이 있는 덮개였다.",

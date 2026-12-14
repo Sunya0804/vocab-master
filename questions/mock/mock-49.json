@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 49,
   "parts": {
@@ -1281,7 +1281,7 @@
           },
           {
             "type": "suggest",
-            "q": "What will the woman do?",
+            "q": "What does the woman say she will do this morning?",
             "choices": [
               "Call the auditor",
               "Export the raw files",
@@ -1290,7 +1290,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "여자는 무엇을 할 것인가?",
+              "q": "여자는 오늘 아침에 무엇을 하겠다고 하는가?",
               "choices": [
                 "감사관에게 전화한다",
                 "원본 파일을 추출한다",
@@ -1298,7 +1298,7 @@
                 "기금 코드를 바꾼다"
               ]
             },
-            "explain": "“I'll call her this morning and see if she can come in tomorrow”에서 여자는 기금 코드를 잘 아는 회계 담당자에게 오늘 전화해 내일 와서 도와줄 수 있는지 물으려 한다. 정답은 (C)다. (A) 감사관에게 전화하지 않고, (B) 원자료 전송만으로 끝내지 않으며, (D) 코드 자체를 바꾸는 일은 없다. 핵심 표현은 bookkeeper(회계 장부 담당자)이다."
+            "explain": "“I'll call her this morning and see if she can come in tomorrow”에서 여자는 기금 코드를 잘 아는 회계 담당자에게 오늘 전화해 내일 와서 도와줄 수 있는지 물으려 한다. 정답은 (C)다. (A) 감사관에게 전화하지 않고, (B) 원본 파일 추출은 언제 할지 밝히지 않았으며, (D) 코드 자체를 바꾸는 일은 없다. 핵심 표현은 bookkeeper(회계 장부 담당자)이다."
           }
         ]
       },
@@ -4819,7 +4819,7 @@
                 "페인트와 정원용 화학제품"
               ]
             },
-            "explain": "“Residents may bring paint, batteries, garden chemicals, and old medicines”에서 시민이 창고에 가져올 수 있는 품목에 페인트와 정원용 화학제품이 함께 들어 있다. 정답은 (D)다. (A) 석면과, (B) 타이어는 받지 않으며, (C) 사업장에서 나온 폐기물도 제외된다. 핵심 표현은 hazardous waste(유해 폐기물)이다."
+            "explain": "“Residents may bring paint, batteries, garden chemicals, and old medicines”에서 주민이 수거장에 가져갈 수 있는 품목에 페인트와 정원용 화학제품이 함께 들어 있다. 정답은 (D)다. (A) 석면과, (B) 타이어는 받지 않으며, (C) 사업장에서 나온 폐기물도 제외된다. 핵심 표현은 hazardous waste(유해 폐기물)이다."
           },
           {
             "type": "detail",
@@ -5337,7 +5337,7 @@
                 "다음 점검 때까지 방치된다."
               ]
             },
-            "explain": "“A light that flickers is treated as a fault”에서 깜빡이는 가로등은 고장으로 등록해 보통 10영업일 안에 수리한다. 정답은 (B)다. (A) 완전히 꺼질 때까지 기다리는 것은 단순히 어두운 가로등이고, (C) 낮에도 켜지는 경우만 에너지팀에 보내며, (D) 다음 점검 때까지 그대로 두지 않는다. 핵심 표현은 flicker(깜빡이다)이다."
+            "explain": "“A light that flickers is treated as a fault”에서 깜빡이는 가로등은 수리가 필요한 고장으로 처리한다. 시청의 수리 목표는 영업일 기준 10일 이내다. 정답은 (B)다. (A) 완전히 꺼질 때까지 기다리는 것은 단순히 어두운 가로등이고, (C) 낮에도 켜지는 경우만 에너지팀에 보내며, (D) 다음 점검 때까지 그대로 두지 않는다. 핵심 표현은 flicker(깜빡이다)이다."
           },
           {
             "type": "inference",
@@ -5881,7 +5881,7 @@
                 "미루다"
               ]
             },
-            "explain": "“arrange a collection”에서 주민이 웹사이트에서 원하는 날 수거를 예약하고 준비한다는 뜻이므로 organize가 가깝다. 정답은 (A)다. (B) 수거를 취소하지 않고, (C) 요금 지불만을 뜻하지 않으며, (D) 수거를 미루는 것도 아니다. 핵심 표현은 arrange a collection(수거를 주선하다)이다.",
+            "explain": "“arrange a collection”에서 주민이 웹사이트에서 원하는 날 수거를 예약하고 준비한다는 뜻이므로 organize가 가깝다. 정답은 (A)다. (B) 수거를 취소하지 않고, (C) 요금 지불만을 뜻하지 않으며, (D) 수거를 미루는 것도 아니다. 핵심 표현은 arrange a collection(수거 일정을 잡다)이다.",
             "ref": {
               "passage": 0,
               "paragraph": 0
@@ -6012,7 +6012,7 @@
               ]
             ],
             "body": [
-              "Erik is qualified for route 7. Felix has worked route 7 for four years and covered Erik's shift once in April. Both operators have signed the online form, and the depot supervisor has seen it. Erik has not taken a night shift in the previous two weeks. Either operator may withdraw the request by noon on June 9."
+              "Erik is qualified for route 7, and both shifts in this request are on that route. Felix has worked route 7 for four years and covered Erik's shift once in April. Both operators have signed the online form, and the depot supervisor has seen it. Erik has not taken a night shift in the previous two weeks. Either operator may withdraw the request by noon on June 9."
             ]
           }
         ],
@@ -6067,7 +6067,7 @@
               ]
             ],
             "body": [
-              "에리크는 7번 노선 자격이 있습니다. 펠릭스는 7번 노선에서 4년간 일했고 4월에 에리크의 근무를 한 번 대신했습니다. 두 운전기사 모두 온라인 양식에 서명했고 차고 관리자도 확인했습니다. 에리크는 지난 2주 동안 야간 근무를 하지 않았습니다. 두 운전기사 중 누구든 6월 9일 정오까지 신청을 철회할 수 있습니다."
+              "에리크는 7번 노선 자격이 있으며, 이 신청서의 두 근무는 모두 그 노선에 해당합니다. 펠릭스는 7번 노선에서 4년간 일했고 4월에 에리크의 근무를 한 번 대신했습니다. 두 운전기사 모두 온라인 양식에 서명했고 차고 관리자도 확인했습니다. 에리크는 지난 2주 동안 야간 근무를 하지 않았습니다. 두 운전기사 중 누구든 6월 9일 정오까지 신청을 철회할 수 있습니다."
             ]
           }
         ],
@@ -6176,7 +6176,7 @@
                 "차고의 신입 직원이다."
               ]
             },
-            "explain": "“Felix has worked route 7 for four years”에서 알토는 요한손이 자격을 보유한 7번 노선에서 4년간 일했으므로 그 노선을 운행할 수 있다. 정답은 (B)다. (A) 야간 근무 경험이 없다는 근거가 없고, (C) 서류에는 6월 8일로 적혀 있으며, (D) 4년 경력이 있는 직원이다. 핵심 표현은 qualified to work(근무할 자격을 갖춘)이다."
+            "explain": "(B) 교환할 두 근무는 모두 7번 노선이다. 신청서의 상대방 자격란에 알토가 3번과 7번 노선을 운행할 수 있다고 적혀 있다."
           }
         ]
       },

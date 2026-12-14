@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 203,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -4181,16 +4181,16 @@
       },
       {
         "type": "pronoun",
-        "q": "Although several designs were discussed, Ms. Park ultimately submitted one of -------.",
+        "q": "The team discussed several designs by Ms. Park's colleagues, but she decided to submit only work she had created herself. In the end, she submitted one of -------.",
         "choices": [
           "itself",
           "theirs",
           "them",
           "her own"
         ],
-        "ko": "여러 디자인을 검토했지만 박 씨는 결국 자기가 직접 만든 디자인 중 하나를 제출했다.",
+        "ko": "팀은 박 씨의 동료들이 만든 디자인 여러 개를 검토했지만, 박 씨는 자신이 직접 만든 작업물만 내기로 했다. 결국 자신의 디자인 중 하나를 제출했다.",
         "answer": 3,
-        "explain": "(D) her own. 여성 단수 주어가 직접 만든 것을 가리키는 소유 표현은 her own이다.",
+        "explain": "(D) 자신의 디자인만 제출하기로 했으므로 her own이 맞다. them은 앞서 검토한 디자인들을, theirs는 다른 동료들의 디자인을 가리킨다.",
         "difficulty": 2,
         "id": "m-p5-203-23",
         "test": 203,
@@ -6159,8 +6159,8 @@
             "title": "Early-morning access to the design school",
             "heading": [],
             "body": [
-              "Students may enter the studio corridor from 7:30 using their registered entry cards. This early access applies to independent work at desks only. The equipment room opens at 9:00, when a technician comes on duty. A tutor's email confirming an early studio booking does not change the equipment room hours or authorize an unattended equipment loan. A student planning to work before nine should collect any reserved equipment the previous afternoon during the published collection period, provided the equipment has been approved for overnight borrowing.",
-              "Some equipment must remain in the building and cannot be taken away overnight. For such an item, arrange the work for the technician's opening hours or ask whether a permitted alternative can be borrowed. Security staff at the front entrance can help with a card that does not open the corridor, but they do not issue equipment-room keys."
+              "Students may enter the studio corridor from 7:30 using their registered entry cards. This early access applies to independent work at desks only. The equipment room opens at 9:00, when a technician comes on duty. A tutor's email confirming an early studio booking does not change the equipment room hours or authorize an unattended equipment loan. A student planning to work before nine should collect any reserved equipment on the afternoon of the previous business day during the published collection period, provided the equipment has been approved for overnight borrowing.",
+              "Students may keep approved Friday loans until Monday. Some equipment must remain in the building and cannot be taken away overnight. For such an item, arrange the work for the technician's opening hours or ask whether a permitted alternative can be borrowed. Security staff at the front entrance can help with a card that does not open the corridor, but they do not issue equipment-room keys."
             ]
           },
           {
@@ -6178,8 +6178,8 @@
             "title": "디자인학교 이른 아침 출입",
             "heading": [],
             "body": [
-              "등록 출입카드가 있으면 7시 30분부터 작업실 복도에 들어가 책상에서 개인 작업을 할 수 있습니다. 장비실은 기술자가 출근하는 9시에 엽니다. 지도자에게서 이른 작업실 예약 메일을 받아도 장비실 시간이 바뀌거나 무인 대여가 허용되지 않습니다. 아침 장비가 필요하면 익일 대여가 승인된 품목에 한해 전날 오후 수령 시간에 찾아 두세요.",
-              "일부 장비는 건물 밖 야간 반출이 불가하므로 개실 시간으로 작업을 옮기거나 허용되는 대체품을 문의하세요. 입구 보안 직원은 복도 출입카드 문제는 돕지만 장비실 열쇠는 내주지 않습니다."
+              "등록 출입카드가 있으면 7시 30분부터 작업실 복도에 들어가 책상에서 개인 작업을 할 수 있습니다. 장비실은 기술자가 출근하는 9시에 엽니다. 지도자에게서 이른 작업실 예약 메일을 받아도 장비실 시간이 바뀌거나 무인 대여가 허용되지 않습니다. 아침 장비가 필요하면 밤새 빌릴 수 있도록 승인된 품목에 한해 직전 영업일 오후 수령 시간에 찾아 두세요.",
+              "금요일에 승인받아 빌린 장비는 월요일까지 보관할 수 있습니다. 일부 장비는 건물 밖 야간 반출이 불가하므로 개실 시간으로 작업을 옮기거나 허용되는 대체품을 문의하세요. 입구 보안 직원은 복도 출입카드 문제는 돕지만 장비실 열쇠는 내주지 않습니다."
             ]
           },
           {
@@ -6233,12 +6233,12 @@
               "q": "월요일 8시에 장비를 사용할 수 있는 계획은?",
               "choices": [
                 "책상 출입카드로 7시 30분 장비실에 들어간다.",
-                "지도자 메일로 익일 대여 승인을 대신한다.",
+                "지도자의 책상 사용 승인을 대형 조명 대여 허가로 대신한다.",
                 "월요일 오전 보안 직원에게 큰 등을 받는다.",
                 "금요일 오후 승인된 패드를 받는다."
               ]
             },
-            "explain": "(D) 승인된 소형 패드만 전날 수령 가능하고 주말 휴무로 금요일 오후가 마지막이다.",
+            "explain": "(D) 월요일 오전 8시에는 장비실이 아직 열리지 않는다. 소형 패드는 주말 대여가 승인되었으므로 직전 영업일인 금요일 오후에 받으면 된다.",
             "choiceOrder": [
               1,
               0,

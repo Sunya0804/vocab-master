@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 224,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -3312,11 +3312,11 @@
         "script": [
           {
             "s": "M",
-            "t": "Mira, I can confirm the boxes for your shop's Tuesday restock will come on two vans instead of one. The first driver will bring the large mirror stands before noon. The second driver has the replacement labels, which won't take much storage space. Please check the doorway is clear for the first van rather than waiting for both drivers to arrive. You can sign for the labels at the main counter when they arrive later. The purchase statement will still show everything together under one number. If you see two delivery messages, don't pay the total twice. Both messages refer to the same order."
+            "t": "Mira, I can confirm the boxes for your shop's Tuesday restock will come on two vans instead of one. The first driver will bring the large mirror stands before noon. The second driver will arrive at 2 p.m. with the replacement labels, which won't take much storage space. Please check the doorway is clear for the first van rather than waiting for both drivers to arrive. You can sign for the labels at the main counter when they arrive later. The purchase statement will still show everything together under one number. If you see two delivery messages, don't pay the total twice. Both messages refer to the same order."
           }
         ],
         "scriptKo": [
-          "미라, 화요일 재고 보충 상자가 차 두 대로 옵니다. 첫 기사가 정오 전 큰 거울 받침을 가져옵니다. 둘째 기사는 작은 교체 라벨입니다. 두 차량을 기다리지 않고 첫차를 위해 출입문을 먼저 비워 주세요. 나중에 라벨은 주 계산대에서 서명할 수 있습니다. 청구서에는 모두 한 번호로 나옵니다. 배달 메시지가 두 개여도 합계를 두 번 내지 마세요. 같은 주문입니다."
+          "미라, 화요일 재고 보충 상자가 차 두 대로 옵니다. 첫 기사가 정오 전 큰 거울 받침을 가져옵니다. 두 번째 기사는 오후 2시에 교체용 라벨을 가져옵니다. 라벨은 보관 공간을 많이 차지하지 않습니다. 두 차량을 기다리지 않고 첫차를 위해 출입문을 먼저 비워 주세요. 나중에 라벨은 주 계산대에서 서명할 수 있습니다. 청구서에는 모두 한 번호로 나옵니다. 배달 메시지가 두 개여도 합계를 두 번 내지 마세요. 같은 주문입니다."
         ],
         "questions": [
           {
@@ -3338,7 +3338,7 @@
               ]
             },
             "answer": 0,
-            "explain": "(A)가 정답이다. 첫 기사 차량에 큰 거울 받침이 실린다.",
+            "explain": "(A)가 정답이다. 거울 받침은 정오 전, 교체용 라벨은 오후 2시에 도착한다.",
             "choiceOrder": [
               2,
               3,
@@ -3939,7 +3939,7 @@
           "across",
           "as"
         ],
-        "ko": "예전 현금 사무실은 현재 재고팀 회의 공간으로 사용된다.",
+        "ko": "예전에 현금 정산실로 쓰던 공간은 지금 재고팀 회의실이다.",
         "answer": 3,
         "explain": "(D) as. ~로 기능하다는 serve as 구문이다.",
         "difficulty": 2,
@@ -6539,24 +6539,24 @@
           },
           {
             "type": "reason",
-            "q": "Why is N71 not the answer?",
+            "q": "What does the shop charge an extra twelve dollars for?",
             "choices": [
-              "Its frame is too wide for the booth.",
-              "With a sleeve, it is over the budget.",
-              "It is not ready to collect on Monday.",
-              "It cannot stand without a wall mount."
+              "A wider frame",
+              "A padded carry sleeve",
+              "A Monday pickup",
+              "A trial in the booth"
             ],
             "answer": 1,
             "ko": {
-              "q": "왜 N71은 정답이 아닌가?",
+              "q": "매장에서 12달러를 추가로 받는 항목은 무엇인가?",
               "choices": [
-                "부스에 비해 틀 폭이 크다.",
-                "운반 커버를 더하면 예산을 넘는다.",
-                "월요일 수령 준비가 안 되어 있다.",
-                "벽에 붙이지 않으면 설 수 없다."
+                "더 넓은 틀",
+                "완충재가 든 운반 커버",
+                "월요일 수령",
+                "부스 내 시험 사용"
               ]
             },
-            "explain": "(B) 174+12로 186달러가 되어 180달러를 초과한다.",
+            "explain": "(B) 매장 메일에 따르면 어떤 모델이든 운반 커버를 추가하면 단가에 12달러가 더해진다.",
             "choiceOrder": [
               0,
               2,

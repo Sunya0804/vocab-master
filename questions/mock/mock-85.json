@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "version": 1,
   "test": 85,
   "parts": {
@@ -244,7 +244,7 @@
         "type": "yesno",
         "q": "Have you sent the revised menu to the travel group?",
         "choices": [
-          "The group's organizer replied to my e-mail this morning.",
+          "The group’s organizer thanked me for the revised menu this morning.",
           "Our travel office is closed today.",
           "The menu has three kinds of soup."
         ],
@@ -252,12 +252,12 @@
         "ko": {
           "q": "여행 단체에 수정 메뉴를 보냈나요?",
           "choices": [
-            "단체 진행 담당자가 오늘 아침 제 이메일에 답했어요.",
+            "오늘 아침에 단체 담당자가 수정 메뉴를 보내 줘서 고맙다고 했어요.",
             "저희 여행 사무실은 오늘 닫아요.",
             "메뉴에 수프가 세 종류 있어요."
           ]
         },
-        "explain": "수정 메뉴를 보냈느냐는 말에 ‘The group’s organizer replied to my e-mail this morning’(A)이 이미 메일이 갔다는 간접 확인이다. (B)의 사무실 휴무와 (C)의 수프 종류는 전송 여부를 알려 주지 않는다. reply to an e-mail 이메일에 답하다.",
+        "explain": "수정 메뉴를 보냈느냐는 질문에 단체 담당자가 수정 메뉴를 받고 감사를 전했다고 답한 (A)가 자연스럽다. (B) 사무실 휴무와 (C) 수프 종류는 전송 여부를 알려 주지 않는다.",
         "difficulty": 3,
         "trap": [
           "repeat-word",
@@ -632,7 +632,7 @@
         "id": "m-p2-85-18",
         "test": 85,
         "type": "choice",
-        "q": "Will you bring a cloth cover or a plastic one?",
+        "q": "Will you bring a cloth cover or a plastic one for the outdoor display?",
         "choices": [
           "I borrowed a cloth for the chairs.",
           "I'll bring the plastic one in case it rains.",
@@ -640,7 +640,7 @@
         ],
         "answer": 1,
         "ko": {
-          "q": "천 덮개를 가져올 건가요, 비닐 덮개를 가져올 건가요?",
+          "q": "야외 전시용으로 천 덮개를 가져올 건가요, 비닐 덮개를 가져올 건가요?",
           "choices": [
             "의자에 씌울 천은 빌렸어요.",
             "비가 올지도 모르니 비닐로 가져갈게요.",
@@ -2925,7 +2925,7 @@
                 "돌 안뜰 건너편에서"
               ]
             },
-            "explain": "‘take a printed outline of the project from the exit shelf’에 따라 출구 쪽 선반(B)에서 개요를 받는다. (A) 원형 책상은 뒤쪽 벽에 전시하고, (C) 배송 작업실은 배부처가 아니며, (D) 돌이 깔린 안뜰은 예전 모델의 운반 문제와 관련된다. a printed outline of the project 인쇄한 프로젝트 개요."
+            "explain": "‘take a printed outline of the project from the exit shelf’에 따라 출구 쪽 선반(B)에서 개요를 받는다. (A) 초기 모델의 이동식 체크인 데스크은 뒤쪽 벽에 전시하고, (C) 배송 작업실은 배부처가 아니며, (D) 돌이 깔린 안뜰은 예전 모델의 운반 문제와 관련된다. a printed outline of the project 인쇄한 프로젝트 개요."
           }
         ]
       },
@@ -4994,7 +4994,7 @@
                 "조명들을 한데 묶어야 한다."
               ]
             },
-            "explain": "‘The florist needs the tie back to identify the basket at pickup tomorrow’라서 회수할 바구니를 알아볼 끈을 남긴다(A). (B) 서명지는 장식장에 두고, (C) 운반실에 끈을 펼치거나 (D) 램프를 묶는 용도는 아니다. identify the basket at pickup 수거할 때 바구니를 식별하다."
+            "explain": "‘The florist needs the tie back to identify the basket at pickup tomorrow’라서 회수할 바구니를 알아볼 끈을 남긴다(A). (B) 서명지는 장식장에 두고, (C) 운반 담당자가 홀을 가로질러 끈을 치거나 (D) 램프를 묶는 용도는 아니다. identify the basket at pickup 수거할 때 바구니를 식별하다."
           },
           {
             "type": "next",
@@ -5424,7 +5424,7 @@
             "title": "Repair returns for coach seat accessories",
             "body": [
               "Darnwell Seat Supply sends repair samples back with whichever collection service meets the packaging conditions. A sample small enough to fit inside a padded envelope goes with the bicycle courier. A sample that needs a box goes with the morning road van. If it still contains a liquid or grease, use the sealed freight service instead, no matter how small the part is. The freight attendant will inspect the seal while it is still at the receiving window. Do not put a paper receipt in the same sealed container as the part. Attach the receipt to the outside once the package is ready.",
-              "Every package must show whether the part will be reused. A green stamp indicates that the workshop wants the part back after inspection. A blue stamp means the part can be discarded if it cannot be repaired. Add the stamp before taking the package out to the loading area."
+              "Every package must show whether the part must be returned. A green stamp indicates that the sender wants the part back after inspection. A blue stamp means the part can be discarded if it cannot be repaired. Add the stamp before taking the package out to the loading area."
             ]
           },
           {
@@ -5443,7 +5443,7 @@
             "title": "버스 좌석 부속품 수리 반납",
             "body": [
               "다른웰 시트 서플라이는 포장 조건에 맞는 수거 서비스를 통해 수리 견본을 보냅니다. 완충 봉투에 들어갈 작은 견본은 자전거 배송편을 씁니다. 상자가 필요한 견본은 아침 도로 밴으로 보냅니다. 액체나 그리스가 여전히 들어 있으면 부품 크기와 상관없이 밀봉 화물 서비스를 이용하십시오. 화물 직원이 수령 창구에서 봉인 상태를 검사합니다. 종이 영수증을 부품과 같은 밀봉 용기에 넣지 마십시오. 포장이 준비되면 영수증을 겉면에 붙이십시오.",
-              "소포마다 부품을 다시 쓸지 표시해야 합니다. 초록색 도장은 작업실에서 검사 후 부품을 돌려받고 싶다는 뜻입니다. 파란 도장은 수리할 수 없으면 버려도 된다는 뜻입니다. 상차 구역으로 옮기기 전에 도장을 찍으십시오."
+              "소포마다 부품을 돌려줘야 하는지 표시해야 합니다. 초록색 도장은 발송인이 검사 후 부품을 돌려받고 싶다는 뜻입니다. 파란 도장은 수리할 수 없으면 버려도 된다는 뜻입니다. 상차 구역으로 옮기기 전에 도장을 찍으십시오."
             ]
           },
           {
@@ -5498,7 +5498,7 @@
                 "초록색"
               ]
             },
-            "explain": "고칠 수 없어도 돌려받으려 하므로 ‘A green stamp indicates that the workshop wants the part back’에 따라 초록색(D)을 쓴다. (A) 파랑은 수리 불가 시 폐기 허용이고, (B) 검정과 (C) 빨강은 절차에 정의되지 않았다. a green stamp 초록 도장.",
+            "explain": "고칠 수 없어도 돌려받으려 하므로 ‘A green stamp indicates that the sender wants the part back’에 따라 초록색(D)을 쓴다. (A) 파랑은 수리 불가 시 폐기 허용이고, (B) 검정과 (C) 빨강은 절차에 정의되지 않았다. a green stamp 초록 도장.",
             "crossRef": true
           },
           {

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 68,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -442,7 +442,7 @@
           "repeat-word",
           "repeat-word"
         ],
-        "explain": "왼쪽 칸에 운송 허가증을 넣어 달라는 말에 (C) “Certainly. I’ll put it there now”라고 바로 하겠다고 한다. (A) 운송 사무소의 개업 시각이나 (B) 칸의 통풍구 유무는 요청을 이행하겠다는 응답이 아니다. transit permit은 ‘운송 허가증’이다.",
+        "explain": "왼쪽 칸에 운송 허가증을 넣어 달라는 말에 (C) “Certainly. I’ll put it there now”라고 바로 하겠다고 한다. (A) 운송 사무소의 업무 시작 시각이나 (B) 칸의 통풍구 유무는 요청을 이행하겠다는 응답이 아니다. transit permit은 ‘운송 허가증’이다.",
         "id": "m-p2-68-10",
         "test": 68
       },
@@ -609,7 +609,7 @@
         "choices": [
           "The empty boxes can stay blank.",
           "It goes next to the date at the top.",
-          "The person who checked the boxes."
+          "Use the initials of whoever checked each box."
         ],
         "answer": 2,
         "ko": {
@@ -617,14 +617,14 @@
           "choices": [
             "체크하지 않은 칸은 비워도 돼요.",
             "맨 위의 날짜 옆에 들어가요.",
-            "확인한 사람의 이니셜이요."
+            "각 칸에 체크한 사람의 이니셜을 쓰세요."
           ]
         },
         "trap": [
           "repeat-word",
           "wh-mismatch"
         ],
-        "explain": "표시한 칸 옆에 누구의 이니셜을 쓰느냐에 (C) “The person who checked the boxes”가 해당 작성자를 지정한다. (A) 빈 칸은 비워 두라는 지시이고, (B) 날짜 옆이라는 말은 위치를 설명한다. initials는 ‘이름의 머리글자’다.",
+        "explain": "(C) 체크한 칸 옆에 누구의 이니셜을 쓰는지 묻고, 각 칸에 체크한 사람의 이니셜을 쓰라고 답한다.",
         "id": "m-p2-68-17",
         "test": 68
       },
@@ -685,16 +685,16 @@
         "difficulty": 3,
         "q": "Where is the finished sign for the loading canopy?",
         "choices": [
-          "There is a sign on the staff door.",
-          "The second coat of paint still has to dry.",
+          "The staff door has a sign with our office hours.",
+          "It's still in the paint shop. The second coat needs to dry.",
           "The canopy blocks strong sunlight."
         ],
         "answer": 1,
         "ko": {
           "q": "상차 구역 지붕에 달 완성 표지판은 어디에 있나요?",
           "choices": [
-            "직원 출입문에 표지판이 하나 붙어 있어요.",
-            "두 번째로 바른 페인트가 아직 말라야 해요.",
+            "직원용 문에 운영 시간이 적힌 표지판이 있어요.",
+            "아직 도장 작업실에 있어요. 두 번째 칠이 말라야 해요.",
             "상차 구역 지붕은 강한 햇빛을 가려요."
           ]
         },
@@ -702,7 +702,7 @@
           "repeat-word",
           "related-word"
         ],
-        "explain": "완성된 하역장 차양 표지판을 어디서 찾냐고 하자 (B) “The second coat of paint still has to dry”라 아직 마감 중이라고 답한다. (A) 직원용 문에 붙은 건 다른 표지판이고, (C) 차양이 햇빛을 막는다는 설명에는 표지판이 나오지 않는다. second coat는 ‘두 번째 도막’이다.",
+        "explain": "(B) 표지판은 아직 도장 작업실에 있고 두 번째 칠이 마르지 않았다. (A)는 직원용 문의 운영 시간 표지판, (C)는 차양에 관한 내용이다.",
         "id": "m-p2-68-20",
         "test": 68
       },
@@ -712,7 +712,7 @@
         "q": "The wooden blocks weren't planed on both sides, were they?",
         "choices": [
           "You can still see the saw marks on the underside.",
-          "It was cut from the same tree.",
+          "They were cut from the same tree.",
           "The block is longer than the plane."
         ],
         "answer": 0,
@@ -1991,7 +1991,7 @@
               ]
             },
             "answer": 2,
-            "explain": "도면은 “behind the picture in the clear folder”에 있다고 하므로 (C) 투명 폴더에 있다. (A) 가열관 옆은 걸쇠의 설치 위치이며, (B) 냉장 장 안에서 찾는 것이 아니다. (D) 카탈로그 카드에는 모델 사양이 나온다. clear folder는 ‘투명 서류철’이다."
+            "explain": "도면은 “behind the picture in the clear folder”에 있다고 하므로 (C) 투명 폴더에 있다. (A) 가열관 옆은 걸쇠의 설치 위치이며, (B) 냉장 수납장 안에서 찾는 것이 아니다. (D) 카탈로그 카드에는 모델 사양이 나온다. clear folder는 ‘투명 서류철’이다."
           },
           {
             "type": "graphic",
@@ -2627,7 +2627,7 @@
         "script": [
           {
             "s": "M",
-            "t": "\"The pages can come apart.\" That's what the dealer said when I asked him why our kiosk brochure was being opened halfway and left on the counter."
+            "t": "\"Why bind the pages together in the first place?\" That's what the dealer said when I asked him why our kiosk brochure was being opened halfway and left on the counter."
           },
           {
             "s": "M",
@@ -2647,7 +2647,7 @@
           }
         ],
         "scriptKo": [
-          "“페이지가 나뉠 수 있어요.” 안내 부스 브로슈어를 왜 사람들이 반쯤 펼쳐 놓고 창구에 두는지 물었더니 판매점에서 그렇게 말했습니다.",
+          "“애초에 왜 페이지를 하나로 묶죠?” 안내 부스 브로슈어를 왜 사람들이 반쯤 펼쳐 놓고 창구에 두는지 물었더니 판매점에서 그렇게 말했습니다.",
           "사람들은 보러 온 모델이 나온 페이지만 원합니다. 나머지는 안으로 접어 철심을 따라 종이가 곧 찢어집니다.",
           "이번에는 모델마다 별도 종이에 인쇄하세요. 각 종이가 같은 책자의 일부처럼 보이도록 표지 디자인을 상단에 유지하세요.",
           "판매점에 오늘 남은 브로슈어를 받아서 시험 운영 중 일부를 수정판 옆에 놓겠습니다.",
@@ -2657,7 +2657,7 @@
         "questions": [
           {
             "type": "intention",
-            "q": "What does the dealer mean by \"The pages can come apart\"?",
+            "q": "What does the dealer suggest by asking, \"Why bind the pages together in the first place?\"",
             "choices": [
               "The old staples should be replaced with larger ones.",
               "The printed sheets should be arranged by size.",
@@ -2665,7 +2665,7 @@
               "The brochure could be offered as individual model sheets."
             ],
             "ko": {
-              "q": "판매점 담당자가 “페이지가 나뉠 수 있어요”라고 말한 뜻은 무엇인가?",
+              "q": "판매점 담당자가 “애초에 왜 페이지를 하나로 묶죠?”라고 물으며 제안한 것은 무엇인가?",
               "choices": [
                 "기존 철심을 큰 것으로 교체해야 한다.",
                 "인쇄물을 크기별로 정리해야 한다.",
@@ -2674,7 +2674,7 @@
               ]
             },
             "answer": 3,
-            "explain": "관심 있는 모델만 고를 수 있게 “print each model on a separate sheet”라고 하므로 (D)다. (A)(X) 큰 철심으로 바꾸면 페이지는 여전히 묶이고, (B)(X) 인쇄물 크기가 분류 기준이 아니다. (C)(X) 안내 부스별로 나누라는 지시도 없으며, come apart는 ‘분리되다’다."
+            "explain": "관심 있는 모델만 고를 수 있게 “print each model on a separate sheet”라고 하므로 (D)다. (A)(X) 큰 철심으로 바꾸면 페이지는 여전히 묶이고, (B)(X) 인쇄물 크기가 분류 기준이 아니다. (C)(X) 안내 부스별로 나누라는 지시도 없으며, bind는 여기서 ‘제본하다’라는 뜻이다."
           },
           {
             "type": "detail",
@@ -3770,7 +3770,7 @@
         ],
         "answer": 2,
         "ko": "폭풍 전에 느슨한 가림막을 떼었더라면 어제 바람이 그것을 화물 출입문 쪽으로 날리지 않았을 것이다.",
-        "explain": "“Had the loose screen been removed”는 이미 지나간 폭풍 전의 일을 반대로 가정해 (C) would not have blown으로 어제의 결과를 말한다. (A) will not blow는 미래, (B) does not blow는 현재 일반 사실, (D) would not be blowing now는 현재 진행 결과다. blow into는 ‘~ 안으로 날려 보내다’다.",
+        "explain": "“Had the loose screen been removed”는 이미 지나간 폭풍 전의 일을 반대로 가정해 (C) would not have blown으로 어제의 결과를 말한다. (A) will not blow는 미래, (B) does not blow는 현재 일반 사실, (D) would not be blowing now는 현재 진행 결과다. 여기서 blow the screen into the doors는 바람이 가림막을 날려 화물 출입문에 부딪히게 한다는 뜻이다.",
         "id": "m-p5-68-24",
         "test": 68
       },
@@ -4133,18 +4133,18 @@
               "transfer",
               "polish",
               "specify",
-              "insert"
+              "distort"
             ],
             "ko": {
               "choices": [
                 "옮기세요",
                 "연마하세요",
                 "명시하세요",
-                "삽입하세요"
+                "왜곡하세요"
               ]
             },
             "answer": 2,
-            "explain": "원하는 펀치 크기를 받으려면 요청 카드에 ‘its diameter’를 명시하는 (C) specify가 맞다. (A) transfer는 옮기다, (B) polish는 닦다, (D) insert는 끼우다라 요청란에 지름을 정확히 밝힌다는 뜻에 어울리지 않는다. diameter는 ‘지름’이다."
+            "explain": "원하는 펀치 크기를 받으려면 요청 카드에 ‘its diameter’를 명시하는 (C) specify가 맞다. (A) transfer는 옮기다, (B) polish는 닦다, (D) distort는 왜곡하다는 뜻이라 요청란에 지름을 정확히 밝힌다는 뜻에 어울리지 않는다. diameter는 ‘지름’이다."
           },
           {
             "blank": 3,
@@ -5570,7 +5570,7 @@
               ]
             },
             "answer": 2,
-            "explain": "전자판에 싣려면 “the stamp is above the handwritten note”여야 하고, 표의 C21 매표소가 해당하므로 (C)다. (A)(X) 신호 교량과 (D)(X) 방파제는 도장이 메모 아래여서 종이판에만 쓸 수 있다. (B)(X) 옛 경사로에는 도장이 없으며, reproduction은 ‘복제’다.",
+            "explain": "전자판에 실으려면 “the stamp is above the handwritten note”여야 하고, 표의 C21 매표소가 해당하므로 (C)다. (A)(X) 신호 교량과 (D)(X) 방파제는 도장이 메모 아래여서 종이판에만 쓸 수 있다. (B)(X) 옛 경사로에는 도장이 없으며, reproduction은 ‘복제’다.",
             "crossRef": true
           },
           {
@@ -5592,7 +5592,7 @@
               ]
             },
             "answer": 0,
-            "explain": "“send only one size per view”라 같은 장면의 서로 다른 크기를 함께 보내지 말라는 (A)다. (B) 매표소 사진은 도장 조건을 충족하고, (C) 대형 스캔도 인쇄소에서 받는다. (D) 사진가 이름을 자막 기록에 넣는 건 허용된다. per view는 ‘장면마다’다."
+            "explain": "“send only one size per view”라 같은 장면의 서로 다른 크기를 함께 보내지 말라는 (A)다. (B) 매표소 사진은 도장 조건을 충족하고, (C) 대형 스캔도 인쇄소에서 받는다. (D) 사진가 이름을 사진 설명 대장에 넣는 건 허용된다. per view는 ‘장면마다’다."
           },
           {
             "type": "detail",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 273,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -441,14 +441,14 @@
       },
       {
         "type": "negative-tag",
-        "q": "Hasn't the rain garden already passed its first inspection?",
+        "q": "Has the completed rain garden already passed its final inspection?",
         "choices": [
           "We've already had our first autumn rain.",
           "Only the excavation was approved, not the finished bed.",
           "The inspector parked beside the finished path."
         ],
         "ko": {
-          "q": "빗물 정원은 첫 검사를 이미 통과하지 않았나요?",
+          "q": "완공된 빗물 정원은 이미 최종 검사를 통과했나요?",
           "choices": [
             "이미 가을 첫비가 왔어요.",
             "굴착만 승인됐고 완성된 화단은 아직이에요.",
@@ -598,14 +598,14 @@
         "type": "choice",
         "q": "Will the language partner correct every mistake or only ones that block understanding?",
         "choices": [
-          "For this conversation, keep communication flowing.",
+          "They'll only step in if they can't follow what you're saying.",
           "The partners use the same exercise book.",
           "The conversation ran from ten until eleven."
         ],
         "ko": {
           "q": "언어 교환 상대는 모든 오류를 고쳐 주나요, 이해를 방해하는 것만 고쳐 주나요?",
           "choices": [
-            "이번 대화에서는 말의 흐름을 유지하세요.",
+            "무슨 말인지 이해가 안 될 때만 상대가 개입할 거예요.",
             "짝꿍들은 같은 문제집을 써요.",
             "대화는 열 시부터 열한 시까지 이어졌어요."
           ]
@@ -3676,14 +3676,14 @@
       },
       {
         "type": "vocab",
-        "q": "The gallery obtained the photographer's written ------- before using her portrait in a brochure.",
+        "q": "The gallery obtained the photographer’s written ------- before using a portrait she had taken in its brochure.",
         "choices": [
           "contractor",
           "consensus",
           "consent",
           "census"
         ],
-        "ko": "갤러리는 안내 책자에 인물 사진을 사용하기 전에 사진가의 서면 동의를 받았다.",
+        "ko": "갤러리는 그 사진가가 촬영한 인물 사진을 안내 책자에 싣기 전에 사진가의 서면 동의를 받았다.",
         "answer": 2,
         "explain": "(C) consent. 사용을 허락하는 행위는 written consent다.",
         "difficulty": 2,
@@ -4072,14 +4072,14 @@
       },
       {
         "type": "vocab",
-        "q": "Unused guest passes ------- at the end of the month and cannot be carried into July.",
+        "q": "Unused guest passes ------- on June 30 and cannot be carried into July.",
         "choices": [
           "expire",
           "retire",
           "derive",
           "conspire"
         ],
-        "ko": "미사용 출입권은 이달 말 만료돼 7월로 이월할 수 없다.",
+        "ko": "미사용 출입권은 6월 30일에 만료돼 7월로 이월할 수 없다.",
         "answer": 0,
         "explain": "(A) expire. 기한이 지나 효력이 사라지는 동사는 expire다.",
         "difficulty": 2,

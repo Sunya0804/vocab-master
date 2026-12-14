@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 107,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -3177,7 +3177,7 @@
             [
               "N870",
               "Cleaning between tenants",
-              "Unscheduled visit"
+              "Unscheduled work"
             ],
             [
               "O410",
@@ -3187,7 +3187,7 @@
             [
               "M330",
               "Preparing model suites",
-              "Unscheduled visit"
+              "Unscheduled work"
             ]
           ]
         },
@@ -3211,7 +3211,7 @@
                 "M330"
               ]
             },
-            "explain": "(B) “cover turnover cleaning” 및 “work outside the staffing plan”은 임차인 교체 청소 중 계획 외 근무를 뜻해 ‘Unscheduled visit’ 줄의 계정 N870이 맞다. (A) 견본 사무실 준비의 정규 근무다, (C) 교체 청소의 정규 근무다, (D) 견본 사무실 준비의 비정규 근무다. turnover cleaning은 ‘임차인 교체 청소’이다."
+            "explain": "(B) “cover turnover cleaning” 및 “work outside the staffing plan”은 임차인 교체 청소 중 계획 외 근무를 뜻해 ‘Unscheduled work’ 줄의 계정 N870이 맞다. (A) 견본 사무실 준비의 정규 근무다, (C) 교체 청소의 정규 근무다, (D) 견본 사무실 준비의 비정규 근무다. turnover cleaning은 ‘임차인 교체 청소’이다."
           },
           {
             "type": "suggest",
@@ -3667,7 +3667,7 @@
         "test": 107,
         "type": "verb",
         "difficulty": 3,
-        "q": "Had the warehouse crew counted the crates before loading, it ------- the missing carton sooner.",
+        "q": "Had the warehouse workers counted the crates before loading, they ------- the missing crate sooner.",
         "choices": [
           "would notice",
           "had noticed",
@@ -3676,7 +3676,7 @@
         ],
         "answer": 3,
         "ko": "창고 직원들이 싣기 전에 상자를 셌더라면 빠진 상자를 더 일찍 발견했을 것이다.",
-        "explain": "(D) Had the warehouse crew counted는 과거에 화물을 세지 않았다는 가정을 도치한 형태이므로 결과에는 would have와 과거분사를 쓴다. (A) would 뒤 원형은 완료되지 않은 과거 가정의 결과를 표현하지 못한다, (B) 조건절에 맞는 형태다, (C) 현재완료는 가정의 과거 결과를 표현하지 못한다. crate는 ‘큰 운송 상자’이다."
+        "explain": "(D) Had the warehouse workers counted는 If the warehouse workers had counted에서 if를 생략하고 had를 주어 앞으로 옮긴 형태다. 실제와 달리 미리 상자를 셌더라면 더 일찍 발견했을 것이라는 과거의 가정과 결과를 나타내므로 주절에 would have noticed를 쓴다. (A)는 과거의 결과를 나타내지 않고, (B)는 과거완료, (C)는 현재완료다. crate는 큰 운송 상자다."
       },
       {
         "id": "m-p5-107-19",

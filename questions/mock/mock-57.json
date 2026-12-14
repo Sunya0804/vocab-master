@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 57,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -29,7 +29,7 @@
           "wearing",
           "association"
         ],
-        "explain": "(C) ‘sticking out of it’는 그것 밖으로 삐져나온 상태를 뜻한다. 긴 손잡이가 탁자 위 용기 입구 위로 비스듬히 나와 있다. (A)는 물을 붓는 사람이 없다, (B)는 남자는 장갑을 끼고 있지 않다, (D)는 액체의 눈금을 읽는 실린더가 없다.",
+        "explain": "(C) ‘sticking out of it’는 그것 밖으로 삐져나온 상태를 뜻한다. 긴 손잡이가 탁자 위 용기 입구 위로 비스듬히 나와 있다. (A)는 물을 붓는 사람이 없다, (B)는 남자는 장갑을 끼고 있지 않다, (D)는 액체의 부피를 잴 눈금 실린더가 보이지 않는다.",
         "id": "m-p1-57-01",
         "test": 57,
         "image": "images/mock/m1-57-1-v2.webp"
@@ -933,7 +933,7 @@
           },
           {
             "type": "next",
-            "q": "What will the clerk do for the customer now?",
+            "q": "What does the clerk offer to do while the customer waits for the replacement?",
             "choices": [
               "Lend her another toaster",
               "Refund the purchase to her card",
@@ -942,7 +942,7 @@
             ],
             "answer": 0,
             "ko": {
-              "q": "점원은 지금 고객에게 무엇을 해 줄 것인가?",
+              "q": "점원은 고객이 교체품을 기다리는 동안 무엇을 해 주겠다고 제안하는가?",
               "choices": [
                 "다른 토스터를 빌려 준다",
                 "카드로 환불한다",
@@ -950,7 +950,7 @@
                 "기존 제품을 수리한다"
               ]
             },
-            "explain": "“I can lend you a small one in the meantime”(그동안 작은 제품을 빌려 드릴 수 있다)라고 제안해 (A)다. (B)의 환불보다 손님은 교체를 원한다. (C)의 교체품은 일주일쯤 걸리고, (D) 대신 이번에는 임시로 쓸 제품을 준다. in the meantime은 그동안이라는 뜻이다."
+            "explain": "“I can lend you a small one in the meantime”(그동안 작은 제품을 빌려 드릴 수 있다)라고 제안해 (A)다. (B)의 환불보다 손님은 교체를 원한다. (C)의 교체품은 일주일쯤 걸리고, (D) 대신 이번에는 임시로 쓸 제품을 빌려주겠다고 제안한다. in the meantime은 그동안이라는 뜻이다."
           }
         ]
       },
@@ -2135,7 +2135,7 @@
                 "예산 확인 전에"
               ]
             },
-            "explain": "“I’ll install them over the weekend”(주말에 설치하겠다)라고 해 (C)다. (A)와 달리 근무 시간 손실을 피하고, (B)처럼 다음 달로 미루지 않는다. (D)에 앞서 여자가 먼저 예산을 확인할 예정이다. over the weekend는 주말 동안이다."
+            "explain": "“I’ll install them over the weekend”(주말에 설치하겠다)라고 해 (C)다. (A)와 달리 근무 시간 손실을 피하고, (B)처럼 다음 달로 미루지 않는다. (D)와 달리 여자가 예산을 확인한 뒤 설치가 이루어진다. over the weekend는 주말 동안이다."
           }
         ]
       },
@@ -2504,7 +2504,7 @@
                 "새 배달 차량"
               ]
             },
-            "explain": "“I’ve set aside forty round ones in the same shade”(같은 색의 원형 천 40장을 따로 준비했다)에서 (A)다. (B)의 홀은 고객 행사 장소이고, (C)의 직사각형 천은 이미 보낸 제품이다. (D)의 차량은 교환 배송에 쓰인다. set aside는 따로 확보해 두다이다."
+            "explain": "“I’ve set aside forty round ones in the same shade”(같은 색의 원형 천 40장을 따로 준비했다)에서 (A)다. (B)의 홀은 고객 행사 장소이고, (C)의 사각 테이블을 따로 마련한 것이 아니라 기존 배송품은 사각 테이블보였다. (D)의 차량은 교환 배송에 쓰인다. set aside는 따로 확보해 두다이다."
           },
           {
             "type": "next",
@@ -3267,7 +3267,7 @@
                 "벽을 새로 만든다."
               ]
             },
-            "explain": "“We can use a freestanding unit instead”(대신 독립형 선반을 쓸 수 있다)가 구멍을 줄이는 방법이라 (C)다. (A)의 원래 브래킷은 하중을 받지 못한다. (B)와 달리 토요일에 갈 수 있고, (D)의 벽 시공은 제안하지 않는다. freestanding은 벽에 고정하지 않아도 서 있는이다."
+            "explain": "“We can use a freestanding unit instead”(대신 독립형 선반을 쓸 수 있다)가 구멍을 줄이는 방법이라 (C)다. (A)의 원래 브래킷은 하중을 받지 못한다. (B)와 달리 토요일에 갈 수 있고, (D)의 벽 시공은 제안하지 않는다. freestanding은 ‘벽에 고정하지 않아도 자체적으로 서는’이라는 뜻이다."
           }
         ]
       },
@@ -3522,7 +3522,7 @@
           },
           {
             "type": "graphic",
-            "q": "Look at the graphic. When can a nonmember enter on Saturday?",
+            "q": "Look at the graphic. What is the earliest time a nonmember can enter on Saturday?",
             "choices": [
               "8:00 A.M.",
               "11:00 A.M.",
@@ -3531,7 +3531,7 @@
             ],
             "answer": 2,
             "ko": {
-              "q": "표를 볼 때 토요일에 비회원은 몇 시에 입장할 수 있는가?",
+              "q": "표에 따르면 비회원이 토요일에 입장할 수 있는 가장 이른 시각은 언제인가?",
               "choices": [
                 "오전 8시",
                 "오전 11시",
@@ -4352,7 +4352,7 @@
                 "시연하는 듯한"
               ]
             },
-            "explain": "부정관사 a 뒤에 시연을 뜻하는 명사 (C)를 쓴다. (A)는 보여 주다는 동사, (B)는 과거형이나 분사, (D)는 시범을 보이거나 감정을 드러내는이라는 형용사다. arrange a demonstration은 시연 일정을 잡다이다.",
+            "explain": "부정관사 a 뒤에 시연을 뜻하는 명사 (C)를 쓴다. (A)는 보여 주다는 동사, (B)는 과거형이나 분사, (D)는 감정을 잘 드러낸다는 뜻의 형용사다. arrange a demonstration은 시연 일정을 잡다이다.",
             "answer": 2
           }
         ]
@@ -4424,7 +4424,7 @@
                 "시는 동안"
               ]
             },
-            "explain": "다른 시간을 원하는 경우 내일 정오까지 알려 달라는 조건이라 (B)가 맞다. (A)는 원하지 않는 경우에 알리라는 뜻이 되고, (C)는 양보, (D)는 원하는 동안의 동시 동작을 나타낸다. by noon은 정오까지이다.",
+            "explain": "다른 시간을 원하는 경우 내일 정오 전에 알려 달라는 조건이라 (B)가 맞다. (A)는 원하지 않는 경우에 알리라는 뜻이 되고, (C)는 양보, (D)는 원하는 동안의 동시 동작을 나타낸다. by noon은 정오까지이다.",
             "answer": 1
           },
           {
@@ -4489,7 +4489,7 @@
               {
                 "time": "10:04 A.M.",
                 "name": "Rufus Kade",
-                "t": "They need five. One of their engineers stayed behind to check the machine, so he leaves separately."
+                "t": "They need five. One of their engineers is staying late to check the machine, so he’ll need a separate ride."
               },
               {
                 "time": "10:05 A.M.",
@@ -4499,7 +4499,7 @@
               {
                 "time": "10:07 A.M.",
                 "name": "Rufus Kade",
-                "t": "The vouchers expire at the end of the month, but these are dated for this week only."
+                "t": "Most vouchers are valid until the end of the month, but these four are valid only this week."
               },
               {
                 "time": "10:08 A.M.",
@@ -4547,7 +4547,7 @@
                 "접수처에서 일하기 때문이다."
               ]
             },
-            "explain": "“One of their engineers stayed behind to check the machine”이라고 해 늦게 남는 기술자가 따로 택시를 타는 (A)다. (B)의 이용권은 이번 주에 사용할 수 있고, (C)의 대표에게는 나머지 네 장을 준다. (D)의 접수처 직원은 그에게 택시를 불러 준다. stay behind는 다른 사람이 간 뒤 남다이다."
+            "explain": "“One of their engineers is staying late to check the machine”이라고 해 늦게 남는 기술자가 따로 택시를 타는 (A)다. (B)의 이용권은 이번 주에 사용할 수 있고, (C)의 대표에게는 나머지 네 장을 준다. (D)의 접수처 직원은 그에게 택시를 불러 준다. stay late는 평소나 다른 사람보다 늦게까지 남다는 뜻이다."
           },
           {
             "type": "intention",
@@ -4660,7 +4660,7 @@
             ],
             "body": [
               "Dear Mr. Dunlevy,",
-              "The drive belt for your packaging line is no longer in our central stock. A replacement is expected from the maker on July 16, and we can reserve one of that delivery for your account. The part currently fitted to your machine is wearing faster than usual, but it should last until then if the line runs at its normal speed.",
+              "The drive belt for your packaging line is no longer in our central stock. A replacement is expected from the maker on July 16, and we can reserve a belt from that shipment for you. The part currently fitted to your machine is wearing faster than usual, but it should last until then if the line runs at its normal speed.",
               "Please confirm by July 12 whether you want the reservation. If you prefer to collect a belt from our branch counter, we can put one aside there on July 15; the branch cannot hold it beyond that day. Shipping to your premises is free for parts reserved in advance.",
               "Sincerely,",
               "Spare Parts Desk"
@@ -6192,7 +6192,7 @@
                 "영업 부서가 해버린으로 이전하고 있다."
               ]
             },
-            "explain": "쿠엔로가 “completed a limited run of serving dishes”한 후 모양에 관한 반응을 모으므로 새 디자인을 평가하는 (A)다. (B)의 검사 방식이 바뀌는 게 아니고, (C)의 전 품목 생산 여부는 9월에 결정한다. (D)의 하베린은 생산 작업장이다. limited run은 소량 시험 생산이다."
+            "explain": "퀜로어가 “completed a limited run of serving dishes”한 후 모양에 관한 반응을 모으므로 새 디자인을 평가하는 (A)다. (B)의 검사 방식이 바뀌는 게 아니고, (C)의 전 품목 생산 여부는 9월에 결정한다. (D)의 해버린은 생산 작업장이다. limited run은 소량 시험 생산이다."
           },
           {
             "type": "detail",
@@ -6564,7 +6564,7 @@
                 "분필 게시판"
               ]
             },
-            "explain": "별도 초대는 수업에서 녹음을 틀자는 것이므로 “C permits playback in a classroom”에 따라 (C)의 투 크루스다. (A)는 구독자용 P, (B)는 전시용 H, (D)는 열람실 전용 R이다. playback은 녹음 재생이다.",
+            "explain": "별도 초대는 수업에서 녹음을 틀자는 것이므로 “C permits playback in a classroom”에 따라 (C)의 ‘두 근무조’(Two Crews)다. (A)는 구독자용 P, (B)는 전시용 H, (D)는 열람실 전용 R이다. playback은 녹음 재생이다.",
             "crossRef": true
           },
           {

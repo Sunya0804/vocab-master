@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 183,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -506,14 +506,14 @@
         "q": "What does a green dot beside a support ticket mean?",
         "choices": [
           "A specialist has taken ownership.",
-          "Someone opened it on a mobile phone.",
+          "Someone dropped a phone off at the repair desk.",
           "Our specialist works in customer support."
         ],
         "ko": {
           "q": "지원 요청 옆 초록색 점은 무슨 뜻이에요?",
           "choices": [
             "전담자가 처리를 맡았다는 뜻이에요.",
-            "누군가 휴대전화에서 그 문의를 등록했어요.",
+            "누군가 수리 접수대에 휴대전화를 맡겼어요.",
             "전담자는 고객 지원팀에서 일해요."
           ]
         },
@@ -1711,7 +1711,7 @@
           },
           {
             "s": "W",
-            "t": "Then guests who arrive at the departure time might miss it. The café needs twenty minutes to serve the group, and boarding closes ten minutes before departure."
+            "t": "Then guests who arrive just in time to board will miss breakfast. The café needs twenty minutes to serve the group, and boarding closes ten minutes before departure."
           },
           {
             "s": "M",
@@ -1729,7 +1729,7 @@
         "scriptKo": [
           "관광 안내지에는 오전 페리 여행에 아침 식사가 포함돼 있는데 선박 회사는 따뜻한 음료만 제공한대요. 제공 못 할 걸 약속했나요?",
           "아침은 승선 전 항구 카페에서 나와요. 패키지에 들어 있지만 배 안에서 주는 것은 아니에요.",
-          "그럼 배 출발 시각에 오는 분은 놓치겠네요. 카페가 단체 식사를 내는 데 20분이고 승선은 출발 10분 전에 마감이잖아요.",
+          "그럼 승선 시간에 겨우 맞춰 오는 분은 아침 식사를 놓치겠네요. 카페가 단체 식사를 내는 데 20분이고 승선은 출발 10분 전에 마감이잖아요.",
           "맞아요. 카페 이름만 넣지 말고 카페 집합 시각을 배 출발 시각과 별도로 쓰세요.",
           "안내지를 고치고 이미 예약한 고객에게도 두 시각을 보낼게요.",
           "선내 따뜻한 음료도 언급해 두 서비스가 혼동되지 않게 해 주세요."
@@ -4098,7 +4098,7 @@
         ],
         "ko": "지역 과수원은 수확이 끝날 때까지 매주 화요일 카페에 배를 공급한다.",
         "answer": 0,
-        "explain": "(A) supply. supply a customer with goods는 고객에게 상품을 정기적으로 제공한다는 구조다.",
+        "explain": "(A) supply. supply a customer with goods는 고객에게 상품을 공급한다는 구조다. 정기성은 every Tuesday에서 드러난다.",
         "difficulty": 2,
         "id": "m-p5-183-17",
         "test": 183,
@@ -4421,14 +4421,14 @@
             "type": "prep-conj",
             "choices": [
               "before",
-              "near to",
+              "throughout",
               "beyond",
               "among"
             ],
             "ko": {
               "choices": [
                 "전에",
-                "가까이에",
+                "내내",
                 "너머",
                 "사이에"
               ]
@@ -4781,18 +4781,18 @@
         "difficulty": 2,
         "passageType": "memo",
         "heading": [
-          "Checking a tap after a room change"
+          "Checking a sink after a room change"
         ],
         "headingKo": [
-          "방 이동 뒤 수도꼭지 확인"
+          "방을 옮긴 뒤 싱크대 확인하기"
         ],
         "paragraphs": [
-          "When we moved the pottery class from Room Five to Room Eight, we moved the brushes and the drying rack but not the sink. The sink in Room Eight has two taps, and only the left one drains into the clay trap below. Water containing clay must go through that trap {1} it reaches the building drain.",
-          "A red label on the right tap now says “clean water only.” This does not mean that water from the right tap is cleaner; it describes the water that may be poured {2} that basin. If a student is unsure, show the clay trap {3} relying on the label alone. {4}"
+          "When we moved the pottery class from Room Five to Room Eight, we moved the brushes and the drying rack but not the sink. The sink in Room Eight has two basins, but only the left one drains into the clay trap below. Water containing clay must go through that trap {1} it reaches the building drain.",
+          "A red label by the right basin now says “clean water only.” This does not mean that water from the right tap is cleaner; it describes the water that may be poured {2} that basin. If a student is unsure, show the clay trap {3} relying on the label alone. {4}"
         ],
         "paragraphsKo": [
-          "도예 수업이 5실에서 8실로 옮겨 갈 때 붓과 건조대는 옮겼지만 싱크대는 그대로였습니다. 8실 싱크대에는 수전이 둘이고 왼쪽만 아래 점토 거름 장치로 이어집니다. 점토가 든 물은 건물 배수관에 닿기 {1}전에 그 장치를 거쳐야 합니다.",
-          "오른쪽 수전에 ‘깨끗한 물만’이라는 빨간 표지를 붙였습니다. 오른쪽 물이 더 깨끗하다는 의미가 아니라 그쪽 개수대 {2}안으로 부어도 될 물을 뜻합니다. 학생이 헷갈리면 표지에만 의존하는 {3}대신에 거름 장치를 보여 주세요. {4}어디로 연결되는지 보면 왼쪽 개수대를 쓰는 이유가 더 분명해집니다."
+          "도예 수업이 5실에서 8실로 옮겨 갈 때 붓과 건조대는 옮겼지만 싱크대는 그대로였습니다. 8실 싱크대에는 개수대가 둘인데 왼쪽만 아래 점토 거름 장치로 이어집니다. 점토가 든 물은 건물 배수관에 닿기 {1}전에 그 장치를 거쳐야 합니다.",
+          "오른쪽 개수대 옆에 ‘깨끗한 물만’이라는 빨간 표지를 붙였습니다. 오른쪽 물이 더 깨끗하다는 의미가 아니라 그쪽 개수대 {2}안으로 부어도 될 물을 뜻합니다. 학생이 헷갈리면 표지에만 의존하는 {3}대신에 거름 장치를 보여 주세요. {4}어디로 연결되는지 보면 왼쪽 개수대를 쓰는 이유가 더 분명해집니다."
         ],
         "questions": [
           {

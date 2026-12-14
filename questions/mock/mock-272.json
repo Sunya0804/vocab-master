@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 272,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -444,14 +444,14 @@
         "q": "Should we invite the consultant for the whole afternoon or just for the budget item?",
         "choices": [
           "We put four invitations in the post.",
-          "Ask her to join for item four only.",
+          "Ask her to join just for the budget discussion, item four.",
           "The consultant applied for the afternoon course."
         ],
         "ko": {
           "q": "컨설턴트를 오후 내내 부를까요, 예산 안건 때만 부를까요?",
           "choices": [
             "초대장 네 통을 부쳤어요.",
-            "네 번째 안건에만 들어오시라고 하세요.",
+            "네 번째 안건인 예산 논의에만 참석해 달라고 하세요.",
             "그분은 오후 수업을 신청했어요."
           ]
         },
@@ -599,14 +599,14 @@
         "q": "Will the charity receive the runners' entry fees as well as the donations?",
         "choices": [
           "We entered the donations in the ledger.",
-          "Entry fees pay for the event itself.",
+          "No. We use entry fees to cover event costs; only the donations go to the charity.",
           "The charity runs an afternoon club."
         ],
         "ko": {
           "q": "자선 단체가 기부금뿐 아니라 참가비도 받나요?",
           "choices": [
             "장부에 기부금을 기입했어요.",
-            "참가비는 행사 운영비로 써요.",
+            "아니요. 참가비는 행사 비용에 쓰고, 기부금만 자선단체에 전달해요.",
             "그 단체는 오후 동호회를 운영해요."
           ]
         },
@@ -4224,16 +4224,16 @@
       },
       {
         "type": "vocab",
-        "q": "The replacement gate uses shorter hinges to ------- the opening and let larger trolleys through.",
+        "q": "The new gate has hinges recessed into the posts to ------- the opening and let wider trolleys through.",
         "choices": [
           "lengthen",
           "heighten",
           "deepen",
           "widen"
         ],
-        "ko": "새 문은 짧은 경첩을 써서 개구부의 폭을 넓히고 더 큰 손수레가 지나게 한다.",
+        "ko": "새 출입문은 경첩을 기둥 안쪽에 배치해 통과 폭을 넓히고 더 넓은 운반차가 지나갈 수 있게 한다.",
         "answer": 3,
-        "explain": "(D) widen. 개구부의 너비를 늘린다는 동사는 widen이다.",
+        "explain": "(D) widen은 폭을 넓히다는 뜻이다. 더 폭이 넓은 운반차가 지나가게 한다는 것이 단서다.",
         "difficulty": 2,
         "id": "m-p5-272-27",
         "test": 272,

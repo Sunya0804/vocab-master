@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 245,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -2864,11 +2864,11 @@
         "script": [
           {
             "s": "M",
-            "t": "A neighboring town has asked to borrow our portable event signs. The standing frames can go, but the electronic boards have to remain here because tonight we need to test a new controller. “Send a cart, not a truck.” I know it may seem easier to lend the whole set, but our neighbors only need something that will support paper posters at ground level. Tell them how many frames fold flat after the hinge is opened. They can bring a vehicle that is the right size rather than hiring the large one we use for a full event. Make a note of Friday as the return date."
+            "t": "A neighboring town has asked to borrow our portable event signs. The standing frames can go, but the electronic boards have to remain here because tonight we need to test a new controller. Let’s not lend them our whole setup. I know it may seem easier to lend the whole set, but our neighbors only need something that will support paper posters at ground level. Tell them how many frames fold flat after the hinge is opened. They can bring a vehicle that is the right size rather than hiring the large one we use for a full event. Make a note of Friday as the return date."
           }
         ],
         "scriptKo": [
-          "이웃 마을에서 옮길 수 있는 행사 안내판을 빌려 달라고 했습니다. 세우는 틀은 보내도 되지만 전자판은 새 제어기를 오늘 밤 시험해야 하니 남겨야 합니다. “트럭 말고 손수레면 됩니다.” 전부 빌려주는 게 편해 보여도 저쪽은 지면에 종이 포스터를 세울 물건만 필요해요. 경첩을 열면 평평하게 접히는 틀이 몇 개인지 알려 주세요. 우리 행사 때 쓰는 큰 차량을 빌리지 말고 맞는 크기의 차를 가져올 수 있게요. 반납일은 금요일로 적으세요."
+          "이웃 마을에서 옮길 수 있는 행사 안내판을 빌려 달라고 했습니다. 세우는 틀은 보내도 되지만 전자판은 새 제어기를 오늘 밤 시험해야 하니 남겨야 합니다. 장비를 통째로 빌려주지는 맙시다. 전부 빌려주는 게 편해 보여도 저쪽은 지면에 종이 포스터를 세울 물건만 필요해요. 경첩을 열면 평평하게 접히는 틀이 몇 개인지 알려 주세요. 우리 행사 때 쓰는 큰 차량을 빌리지 말고 맞는 크기의 차를 가져올 수 있게요. 반납일은 금요일로 적으세요."
         ],
         "questions": [
           {
@@ -2900,7 +2900,7 @@
           },
           {
             "type": "intention",
-            "q": "What does the speaker mean by “Send a cart, not a truck”?",
+            "q": "What does the speaker mean by “Let’s not lend them our whole setup”?",
             "choices": [
               "Reschedule the event until equipment arrives.",
               "Move paper posters away from vehicles.",
@@ -2908,7 +2908,7 @@
               "Lend just what the other town needs."
             ],
             "ko": {
-              "q": "“트럭 말고 손수레면 됩니다”는 어떤 뜻인가?",
+              "q": "화자가 “장비를 통째로 빌려주지는 맙시다”라고 한 의도는 무엇인가?",
               "choices": [
                 "장비가 오기까지 행사를 미룬다.",
                 "종이 포스터를 차량에서 멀리 옮긴다.",
@@ -3797,14 +3797,14 @@
       },
       {
         "type": "verb",
-        "q": "Without the serial number, the clerk ------- yesterday's repaired unit for the identical-looking loan unit.",
+        "q": "The clerk checked the serial number yesterday. Without it, she ------- the repaired unit for the identical-looking loan unit during that inspection.",
         "choices": [
           "might mistake now",
           "will mistake",
           "would have mistaken",
           "is mistaking"
         ],
-        "ko": "일련번호가 없었다면 직원은 어제 수리품을 똑같이 생긴 대여품으로 오인했을 것이다.",
+        "ko": "직원은 어제 일련번호를 확인했다. 일련번호가 없었다면 그때 수리품을 똑같이 생긴 대여품으로 오인했을 것이다.",
         "answer": 2,
         "explain": "(C) would have mistaken. 과거 반사실이며 mistake A for B의 결과는 would have mistaken이다.",
         "difficulty": 3,
@@ -3885,16 +3885,16 @@
       },
       {
         "type": "verb",
-        "q": "The device ------- beside the front door measures the number of visitors entering the building.",
+        "q": "The device ------- continuously on battery power counts everyone who enters the building.",
         "choices": [
           "operating",
           "operate",
-          "operated",
+          "operation",
           "operates"
         ],
-        "ko": "현관 옆에서 작동하는 장치는 건물에 들어오는 방문객 수를 측정한다.",
+        "ko": "배터리로 계속 작동하는 장치는 건물에 들어오는 사람 수를 센다.",
         "answer": 0,
-        "explain": "(A) operating. 기기가 능동적으로 작동하므로 device를 꾸미는 현재분사 operating이 맞다.",
+        "explain": "(A) operating. 배터리로 계속 작동하는 장치를 나타내므로 현재분사 operating이 device를 꾸민다. 문장의 본동사는 counts다.",
         "difficulty": 2,
         "id": "m-p5-245-10",
         "test": 245,
@@ -4490,7 +4490,7 @@
         ],
         "paragraphsKo": [
           "직원들이 모양을 시험하려 손잡이 견본 열 개를 주문했습니다. 백 개 주문 중 첫 열 개가 아닙니다. 디자인 채택 여부와 최종 몇 개를 {1}주문할지 정하지 않았고 견본 작업은 별도로 결제했습니다.",
-          "큰 물량 목재는 서면 승인 전 사지 마세요. 형태가 좋아도 마감 변경을 요구할 수 있습니다. 형태 시험 성공이 한 가지 질문에는 답해 {2}주지만 모든 규격이 확정되지는 않습니다. 지금 큰 수량은 예상치일 {3}뿐이라고 표시하세요. {4}시험으로 승인된 것은 제작한 견본이지 대량 생산이 아닙니다."
+          "큰 물량 목재는 서면 승인 전 사지 마세요. 형태가 좋아도 마감 변경을 요구할 수 있습니다. 형태 시험 성공이 한 가지 질문에는 답해 {2}주지만 모든 규격이 확정되지는 않습니다. 지금 큰 수량은 예상치일 {3}뿐이라고 표시하세요. {4}저희가 주문한 것은 견본 열 개뿐이며 대량 생산은 아직 발주하지 않았습니다."
         ],
         "questions": [
           {
@@ -4576,14 +4576,14 @@
             "choices": [
               "The finish must remain unchanged because the first ten samples have been paid for.",
               "The workshop should charge for the sample handles a second time after approval.",
-              "The test authorizes the samples already made, not a larger production run.",
+              "Our order covers only the ten samples, not a larger production run.",
               "A successful test automatically places an order for one hundred finished handles."
             ],
             "ko": {
               "choices": [
                 "견본 열 개를 결제했으므로 마감은 바꿀 수 없습니다.",
                 "승인 뒤 작업실은 견본 대금을 다시 청구해야 합니다.",
-                "시험으로 승인된 것은 제작한 견본이지 대량 생산이 아닙니다.",
+                "저희가 주문한 것은 견본 열 개뿐이며 대량 생산은 아직 발주하지 않았습니다.",
                 "시험에 성공하면 완제품 100개 주문이 자동으로 들어갑니다."
               ]
             },

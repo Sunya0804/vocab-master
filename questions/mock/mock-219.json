@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 219,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -1157,7 +1157,7 @@
             "type": "reason",
             "q": "Why might the lettering look reversed to the woman?",
             "choices": [
-              "She is viewing it from the backing side.",
+              "She is looking at the back of the sign.",
               "The signs have been mounted on the wrong door.",
               "The adhesive has already been removed.",
               "The lettering has been printed twice."
@@ -1165,14 +1165,14 @@
             "ko": {
               "q": "여자에게 글자가 거꾸로 보일 수 있는 이유는 무엇인가?",
               "choices": [
-                "보호지 쪽에서 보고 있다.",
+                "안내물을 뒷면에서 보고 있다.",
                 "안내물을 다른 문에 달았다.",
                 "접착층을 이미 제거했다.",
                 "글자를 두 번 인쇄했다."
               ]
             },
             "answer": 0,
-            "explain": "(A)가 맞다. 원래 관찰 방향이 아닌 뒤쪽에서 보호지를 통해 보고 있다.",
+            "explain": "(A)가 맞다. 여자는 유리문 밖에서 읽도록 인쇄된 면이 아니라 그 반대편에서 글자를 보므로 좌우가 뒤집혀 보인다.",
             "choiceOrder": [
               3,
               0,
@@ -1192,7 +1192,7 @@
             "ko": {
               "q": "두 사람은 안내물을 어떻게 먼저 시험할 것인가?",
               "choices": [
-                "인쇄소에 전체 주문을 반전 요청한다.",
+                "인쇄소에 주문한 안내물 전체를 좌우 반전해 달라고 요청한다.",
                 "전부 붙인 뒤 뒷면을 비교한다.",
                 "모든 안내물의 보호지를 벗긴다.",
                 "한 장을 문에 대고 밖에서 읽어 본다."
@@ -1212,7 +1212,7 @@
         "script": [
           {
             "s": "W",
-            "t": "The new safety posters arrived for the swimming pool. I was going to put one on the glass entrance door, but the lettering on the back looks reversed. Have they printed it wrong?"
+            "t": "The new safety signs for the pool just arrived. I was about to put one on the glass entrance door, but the lettering looks backwards. Did the printer make a mistake?"
           },
           {
             "s": "M",
@@ -1220,11 +1220,11 @@
           },
           {
             "s": "W",
-            "t": "The adhesive is over the printed face. Right now I'm looking through the backing sheet from behind."
+            "t": "The adhesive is on the printed side, under a clear backing sheet. I’m looking through the clear sign from the unprinted side."
           },
           {
             "s": "M",
-            "t": "Don't judge it from the backing. Hold it against the inside of the door without peeling it, and I'll step outside to check the direction."
+            "t": "That explains it. Hold the printed side against the inside of the door, with the backing still on. I’ll step outside to check the lettering."
           },
           {
             "s": "W",
@@ -1236,10 +1236,10 @@
           }
         ],
         "scriptKo": [
-          "수영장 안전 안내물이 도착했어요. 유리 출입문에 하나 붙이려는데 뒷면 글자가 거꾸로 보여요. 인쇄가 잘못됐나요?",
+          "수영장 안전 안내물이 방금 도착했어요. 유리 출입문에 하나 붙이려는데 글자가 좌우로 뒤집혀 보여요. 인쇄가 잘못된 걸까요?",
           "접착면이 어느 쪽이죠? 유리 안쪽에 붙여 밖에서 읽는 안내물을 주문했어요.",
-          "인쇄된 앞면에 접착층이 있어요. 지금은 뒤에서 보호지를 통해 보고 있어요.",
-          "보호지 쪽만 보고 판단하지 마세요. 떼지 말고 문 안쪽에 대 보세요. 제가 밖에서 방향을 볼게요.",
+          "인쇄된 면에 접착제가 발라져 있고 그 위에 투명한 보호 필름이 있어요. 저는 지금 글자가 인쇄되지 않은 뒷면에서 보고 있어요.",
+          "그래서 그랬군요. 보호 필름을 떼지 말고 인쇄된 면을 문 안쪽에 대 보세요. 제가 밖에서 글자가 제대로 보이는지 확인할게요.",
           "밖에서 정상적으로 읽히면 나머지도 같은 방법으로 설치하면 되겠네요.",
           "네. 보호지를 떼기 전에 한 장으로 시험해요."
         ],
@@ -4385,14 +4385,14 @@
       },
       {
         "type": "prep-conj",
-        "q": "Every gauge is checked against a reference weight ------- use on the packing floor.",
+        "q": "Every scale is checked against a standard weight ------- use in the packing area.",
         "choices": [
           "in addition to",
           "regardless of",
           "in lieu of",
           "prior to"
         ],
-        "ko": "모든 계기는 포장 작업장에서 쓰기 전에 기준 추로 확인한다.",
+        "ko": "포장 구역의 모든 저울은 사용하기 전에 표준 분동으로 점검한다.",
         "answer": 3,
         "explain": "(D) prior to. 실제 사용 전을 나타내는 전치사구는 prior to이다.",
         "difficulty": 2,

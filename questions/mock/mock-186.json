@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 186,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -879,18 +879,18 @@
         "choices": [
           "We posted the package from the harbor.",
           "At sunset for the best harbor view.",
-          "Twelve different views per pack."
+          "Twelve cards, each with a different view."
         ],
         "ko": {
           "q": "항구 풍경 엽서 한 묶음에 몇 장이 들었나요?",
           "choices": [
             "그 소포는 항구에서 부쳤어요.",
             "항구는 해 질 때 가장 멋져요.",
-            "서로 다른 풍경이 한 묶음에 열두 장이에요."
+            "열두 장이고, 각 장의 풍경이 달라요."
           ]
         },
         "answer": 2,
-        "explain": "(C)가 정답이다. 묶음당 엽서 수에 답한다.",
+        "explain": "(C) 한 묶음에 엽서 열두 장이 들어 있고 그림은 모두 다르다고 답한다.",
         "difficulty": 1,
         "trap": [
           "wh-mismatch",
@@ -1207,7 +1207,7 @@
         "script": [
           {
             "s": "W",
-            "t": "Do you remember the courtyard concert we advertised as free? A parent asked why the ticket page still wants the names of all four people coming with her."
+            "t": "Do you remember the courtyard concert we advertised as free? A parent thought she had to enter the names of all four people coming with her on the ticket page."
           },
           {
             "s": "M",
@@ -1231,7 +1231,7 @@
           }
         ],
         "scriptKo": [
-          "무료라고 안내한 안뜰 공연 기억나요? 한 부모님이 같이 오는 네 명 이름을 왜 예매 페이지에 다 적으라고 하는지 물었어요.",
+          "무료라고 안내한 안뜰 공연 기억나요? 한 부모님이 같이 오는 네 명의 이름을 예매 페이지에 다 적어야 한다고 생각했어요.",
           "요금은 없지만 안뜰 좌석이 제한돼 인원수는 필요해요. 예약은 결제가 아니라 자리 확보예요.",
           "가족이 따로 작성하지 않게 본인 이름을 네 번 입력하면 될까요?",
           "어른 한 사람이 예약하면 돼요. 인원 수량 칸이 있어서 같은 이름을 네 번 쓸 필요는 없어요.",
@@ -1579,7 +1579,7 @@
         "script": [
           {
             "s": "W",
-            "t": "I'd like to publish the craft fair map this afternoon. The booth numbers are final, but two sellers swapped product lines. The map has little pictures beside each booth number."
+            "t": "I'd like to publish the craft fair map this afternoon. The booth numbers are final, but two sellers have changed their product ranges. Both used to sell quilts, but only one still does. The map has little pictures beside each booth number."
           },
           {
             "s": "M",
@@ -1603,7 +1603,7 @@
           }
         ],
         "scriptKo": [
-          "오늘 오후 공예 장터 안내도를 공개하고 싶어요. 부스 번호는 확정됐지만 판매자 두 명의 취급 상품이 바뀌었고 번호 옆에는 작은 그림이 있어요.",
+          "오늘 오후 공예 장터 안내도를 공개하고 싶어요. 부스 번호는 확정됐지만 판매자 두 명의 취급 상품이 바뀌었어요. 전에는 두 곳 모두 퀼트를 팔았는데 이제 한 곳만 팔아요. 부스 번호 옆에는 작은 그림을 붙여요.",
           "번호는 두고 그림을 바꾸세요. 안 그러면 퀼트를 찾는 분이 기호를 따라 엉뚱한 데 갈 수 있어요.",
           "판매자가 서로 자리를 바꾼 건 아니죠? 한 분이 다른 사람 자리를 이어받는다는 말을 들었어요.",
           "다른 판매자가 퀼트를 빼서 자신만 퀼트를 팔게 된다는 뜻이었어요. 둘 다 실제 자리는 그대로예요.",
@@ -3290,7 +3290,7 @@
               "Open-play visitors need a quieter room instead.",
               "The instructor wants to be able to close a door.",
               "The reading room has no chess tables left.",
-              "The staff room has more seats than the library."
+              "The former staff room has more seats than the reading room."
             ],
             "ko": {
               "q": "코칭을 왜 다른 방으로 옮기는가?",
@@ -3298,7 +3298,7 @@
                 "자유 대국 참가자가 대신 더 조용한 방을 써야 한다.",
                 "강사가 문을 닫을 수 있는 방을 원한다.",
                 "열람실에 체스 테이블이 남아 있지 않다.",
-                "직원실이 도서관보다 좌석이 많다."
+                "옛 직원실이 열람실보다 좌석이 많다."
               ]
             },
             "answer": 1,
@@ -3518,7 +3518,7 @@
           },
           {
             "s": "W",
-            "t": "“Bring us the story of the repair, not just the pieces.” Write down what happened the last time you used the appliance and circle any step you already tried. If the appliance wouldn't switch on, note whether it made a sound before stopping. Our volunteers will use those details to see which part they should check first."
+            "t": "“Bring us the story of the repair, not just the pieces.” Write down what happened the last time you used the appliance and circle any step you already tried. If the appliance wouldn't switch on, note any sound it made when you tried to start it. Our volunteers will use those details to see which part they should check first."
           },
           {
             "s": "W",
@@ -3527,7 +3527,7 @@
         ],
         "scriptKo": [
           "윌로 포인트에서 소형 가전 수리실을 열 때 방문객에게 어디가 고장 났는지 보여 달라고 했습니다. 여러 분이 풀어 낸 나사를 상자에 넣어 왔지만 어느 자리에 있던 것인지 누구도 알 수 없었습니다. 그래서 처음 방문하시는 분을 위한 작은 카드를 인쇄했습니다. 쉬운 수리라고 예상해도 부품을 빼기 전 물건을 찍도록 안내합니다.",
-          "“떼어 낸 부품뿐 아니라 수리 전에 무슨 일이 있었는지도 가져오세요.” 마지막으로 기기를 썼을 때 무슨 일이 있었는지 적고 이미 시도한 단계를 표시하세요. 전원이 들어오지 않았다면 멈추기 전에 소리가 났는지도 적으세요. 봉사자가 그 내용으로 어느 부품부터 살필지 판단합니다.",
+          "“떼어 낸 부품뿐 아니라 수리 전에 무슨 일이 있었는지도 가져오세요.” 마지막으로 기기를 썼을 때 무슨 일이 있었는지 적고 이미 시도한 단계를 표시하세요. 전원이 들어오지 않았다면 켜려고 했을 때 어떤 소리가 났는지 적으세요. 봉사자가 그 내용으로 어느 부품부터 살필지 판단합니다.",
           "안내 데스크에서 카드를 받을 수 있습니다."
         ],
         "questions": [
@@ -4636,11 +4636,11 @@
         ],
         "paragraphs": [
           "The spring garden board showed the kilograms of vegetables grown by each volunteer team. The river team appeared to have achieved the highest yield. A visitor noticed that its plot was twice the area of most others. A larger total harvest did not necessarily mean greater output {1} square meter.",
-          "{2} She added a second column showing each plot's area and a third showing weight divided by area. The original weight column stayed on the board because it answered a {3} question: how much produce each team supplied. Neither column was a substitute {4} the other."
+          "{2} She added a second column showing each plot's area and a third showing weight divided by area. The original weight column stayed on the board because it answered a {3} question: how much produce each team supplied. The total harvest was no substitute {4} yield per square meter."
         ],
         "paragraphsKo": [
           "봄 정원 게시판은 봉사팀별 채소 생산량을 킬로그램으로 표시했다. 강변 팀 수확량이 가장 좋은 듯했지만 한 방문객이 그 밭 면적이 대부분의 다른 밭 두 배임을 알았다. 총수확이 많다고 1제곱미터{1}당 생산량도 꼭 높은 것은 아니었다.",
-          "{2}담당자는 두 종류의 비교를 모두 할 수 있는 게시판을 원했다. 그는 두 번째 열에 밭 면적을, 세 번째 열에 무게를 면적으로 나눈 값을 넣었다. 원래 무게 열은 각 팀이 공급한 농산물의 양이라는 {3}다른 질문에 답하므로 유지했다. 두 열은 서로를 {4}대신할 수 없었다."
+          "{2}담당자는 두 종류의 비교를 모두 할 수 있는 게시판을 원했다. 그는 두 번째 열에 밭 면적을, 세 번째 열에 무게를 면적으로 나눈 값을 넣었다. 원래 무게 열은 각 팀이 공급한 농산물의 양이라는 {3}다른 질문에 답하므로 유지했다. 총수확량은 제곱미터당 생산량을 {4}대신할 수 없었다."
         ],
         "questions": [
           {
@@ -5680,7 +5680,7 @@
         "passages": [
           {
             "type": "report",
-            "title": "A stronger handle, but for which bag?",
+            "title": "A more comfortable handle, but for which bag?",
             "heading": [],
             "body": [
               "When the museum tested two shopping bags, it initially gave a higher mark to the bag with the wider handle. Both bags were filled with the same books. The volunteers who carried them for five minutes generally found the wide handle more comfortable. When the museum director read that result, she proposed ordering the wide handle for all the paper bags sold at the gift desk. The buyer asked her to look at a second part of the report before deciding.",
@@ -5691,7 +5691,7 @@
         ],
         "passagesKo": [
           {
-            "title": "튼튼해진 손잡이는 어느 가방에 맞을까?",
+            "title": "더 편한 손잡이, 하지만 어느 가방에 쓸까?",
             "heading": [],
             "body": [
               "박물관의 두 쇼핑백 시험에서 처음에는 폭이 넓은 손잡이가 좋은 점수를 받았습니다. 같은 책을 넣고 5분간 든 자원봉사자들은 넓은 손잡이가 더 편하다고 했습니다. 관장은 기념품점 종이가방 전체에 넓은 손잡이를 주문하자고 했지만 구매 담당자는 보고서 후반도 보자고 했습니다.",
@@ -6057,7 +6057,7 @@
             "type": "inference",
             "q": "What can the brochure state without further confirmation?",
             "choices": [
-              "The hall admits visitors fifteen minutes later.",
+              "The hall opens to visitors fifteen minutes after the studio does.",
               "The two presentations cannot overlap.",
               "The pottery demonstration ends before the hall admits visitors.",
               "Both presentations begin at two fifteen."
@@ -6066,7 +6066,7 @@
             "ko": {
               "q": "추가 확인 없이 책자에 쓸 수 있는 것은?",
               "choices": [
-                "홀 입장이 스튜디오보다 15분 늦다.",
+                "홀은 스튜디오보다 15분 늦게 입장을 시작한다.",
                 "두 행사는 절대 겹치지 않는다.",
                 "홀 입장 전에 도예 시연이 끝난다.",
                 "두 행사 모두 2시 15분에 시작한다."

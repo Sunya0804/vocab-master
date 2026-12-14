@@ -1,7 +1,7 @@
 {
   "version": 1,
   "test": 26,
-  "revision": 1,
+  "revision": 2,
   "parts": {
     "1": [
       {
@@ -267,7 +267,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -298,7 +299,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -329,7 +331,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -386,7 +389,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -417,7 +421,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -474,7 +479,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "wh",
@@ -505,7 +511,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -536,7 +543,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -567,7 +575,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -598,7 +607,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "yesno",
@@ -629,7 +639,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "negative-tag",
@@ -660,7 +671,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "negative-tag",
@@ -717,7 +729,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "choice",
@@ -748,7 +761,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -779,7 +793,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -810,7 +825,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "request",
@@ -867,7 +883,8 @@
           2,
           1,
           0
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "statement",
@@ -898,7 +915,8 @@
           0,
           2,
           1
-        ]
+        ],
+        "explainChoiceRefs": true
       },
       {
         "type": "statement",
@@ -929,7 +947,8 @@
           1,
           0,
           2
-        ]
+        ],
+        "explainChoiceRefs": true
       }
     ],
     "3": [
@@ -4722,7 +4741,7 @@
         "questions": [
           {
             "type": "purpose",
-            "q": "Why is Ms. Stanhope writing to the site coordinators?",
+            "q": "What is the main purpose of Ms. Stanhope’s email to the site coordinators?",
             "choices": [
               "To request additional participants for a study",
               "To give instructions about a newly approved form",
@@ -4731,7 +4750,7 @@
             ],
             "answer": 1,
             "ko": {
-              "q": "스탠호프가 임상시험기관 담당자들에게 글을 쓰는 목적은 무엇인가?",
+              "q": "스탠호프 씨가 임상시험기관 담당자들에게 이메일을 보낸 주된 목적은 무엇인가?",
               "choices": [
                 "연구 참가자를 더 모집하려고",
                 "새로 승인된 서식에 관한 지침을 전달하려고",
@@ -5698,7 +5717,7 @@
               "choices": [
                 "강사가 늦게 도착했다",
                 "교재 페이지가 빠져 있었다",
-                "수강생들이 플랫폼에서 접속이 끊겼다",
+                "수강생들의 플랫폼 접속이 끊겼다",
                 "사례가 진료소와 맞지 않았다"
               ]
             },
@@ -5927,7 +5946,7 @@
             ],
             "body": [
               "The imaging suite on the second floor is now booked through a single weekly sheet, which this office posts every Friday afternoon. Please check the sheet before promising a time to a client or a partner hospital. Times are held only for the week shown, so a standing arrangement must be requested again each Friday.",
-              "Each laboratory may use the suite for a maximum of six hours in any week, counted in whole hours. No single booking may run longer than three hours. Work on samples sent by a partner hospital is scheduled first; if such a request needs a day that is already taken, the laboratory holding that time will be asked to move.",
+              "Each laboratory may use the suite for a maximum of six hours in any week, counted in whole hours. No single booking may run longer than three hours, even for hospital requests. Work on samples sent by a partner hospital is scheduled first; if such a request needs a day that is already taken, the laboratory holding that time will be asked to move.",
               "A booking that has not begun twenty minutes after its starting time is released, and another team may use the room for the rest of that period. The suite closes at 6:00 P.M. and is not available at weekends.",
               "Cancellations should reach this office by 10:00 A.M. on the day before the booking. A laboratory that cancels later than that loses its turn in the following week's sheet. A laboratory that expects to need the suite beyond its weekly allowance should speak to the facilities manager before the sheet is posted."
             ]
@@ -5992,7 +6011,7 @@
             ],
             "body": [
               "2층 영상실은 이제 주간 예약표 한 장으로 관리하며, 시설 사무소가 매주 금요일 오후에 게시합니다. 고객이나 협력 병원에 시간을 약속하기 전에 예약표를 확인해 주십시오. 시간은 표시된 주에만 유지되므로, 매주 같은 시간이 필요하면 금요일마다 다시 요청해야 합니다.",
-              "각 실험실은 어느 주든 최대 6시간까지 영상실을 사용할 수 있으며, 시간은 정수 단위로 계산합니다. 예약 한 건은 3시간을 넘을 수 없습니다. 협력 병원에서 보낸 검체에 대한 작업이 우선 배정되며, 그러한 요청이 이미 예약된 날짜를 필요로 하면 그 시간을 잡고 있던 실험실에 일정을 옮겨 달라고 요청합니다.",
+              "각 실험실은 어느 주든 최대 6시간까지 영상실을 사용할 수 있으며, 시간은 정수 단위로 계산합니다. 병원 의뢰라도 예약 한 건은 3시간을 넘을 수 없습니다. 협력 병원에서 보낸 검체에 대한 작업이 우선 배정되며, 그러한 요청이 이미 예약된 날짜를 필요로 하면 그 시간을 잡고 있던 실험실에 일정을 옮겨 달라고 요청합니다.",
               "예약 시작 시각에서 20분이 지나도 사용이 시작되지 않으면 예약은 해제되며, 다른 팀이 남은 시간 동안 방을 사용할 수 있습니다. 영상실은 오후 6시에 닫고 주말에는 사용할 수 없습니다.",
               "취소는 예약 하루 전 오전 10시까지 시설 사무소에 알려야 합니다. 그보다 늦게 취소한 실험실은 다음 주 예약표에서 순서를 잃습니다. 주당 허용 시간을 넘겨 영상실이 필요한 실험실은 예약표가 게시되기 전에 시설 관리자와 상의해야 합니다."
             ]
@@ -6245,7 +6264,7 @@
               "지역 교육 리뷰"
             ],
             "body": [
-              "한 학급 전체가 DNA를 추출할 장비를 갖춘 중등학교은 거의 없고, 흄 후드가 작동하는 곳은 더 드뭅니다. 2019년부터 페니모어 과학 센터는 학교가 자체적으로 할 수 없는 실험을 중심으로 반나절 방문 프로그램을 위해 교육용 실험실 두 곳을 학교 단체에 개방해 왔습니다.",
+              "한 학급 전체가 DNA를 추출할 장비를 갖춘 중등학교는 거의 없고, 흄 후드가 작동하는 곳은 더 드뭅니다. 2019년부터 페니모어 과학 센터는 학교가 자체적으로 할 수 없는 실험을 중심으로 반나절 방문 프로그램을 위해 교육용 실험실 두 곳을 학교 단체에 개방해 왔습니다.",
               "12명에서 30명으로 구성된 단체는 화요일부터 목요일까지 오전 9시 30분이나 오후 1시에 도착해, 첫 한 시간을 실험에 쓰고 이어서 연구소의 영상 촬영실을 둘러봅니다. 교사는 방문 2주 전에 안전 유의 사항과 짧은 용어 목록이 담긴 준비 자료를 받으며, 연구소는 이 자료를 미리 학생들과 나누어 달라고 요청합니다.",
               "이 프로그램은 무료가 아니지만, 연구소는 재료비와 인건비만 받습니다. 실험실은 다른 날에는 연구에 쓰이기 때문에 각 방문 주제는 소수의 날짜에만 열리며, 예약표는 학기마다 시작할 때 게시됩니다."
             ]
