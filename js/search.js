@@ -196,6 +196,36 @@ function refreshSuggestions(){
       `<li><button type="button" data-dictionary-pick="${escape(word)}"><strong lang="en">${escape(word)}</strong>${flag?'<small class="pill">속어 용례 있음</small>':''}${ko?`<small lang="ko">${escape(ko)}</small>`:''}</button></li>`).join('')}</ul>`;
   }).catch(()=>{ /* Existing wordbook search and exact dictionary lookup stay usable. */ });
 }
+
+function renderAuthoredDictionary(value){
+  if(!value?.groups?.length)return '';
+  const groups=value.groups.map(({pos,gloss,koGloss,examples})=>
+    `<li><small class="pill">${escape(posNames[pos]||pos)}</small>
+      <p lang="en">${escape(gloss)}</p>${koGloss?`<p lang="ko">${escape(koGloss)}</p>`:''}
+      <ul>${examples.map(([en,ko])=>`<li class="dictionary-example"><span lang="en">${escape(en)}</span><br><span lang="ko">${escape(ko)}</span></li>`).join('')}</ul></li>`);
+  return `<section class="dictionary-authored dictionary-part" aria-label="직접 작성 예문"><h3>직접 작성 예문</h3>
+    <p class="small">이 뜻에 맞춰 새로 쓴 예문이에요. 위키낱말사전 원문 예문을 번역한 것이 아니에요.</p>
+    <ol>${groups.slice(0,5).join('')}</ol>${groups.length>5?`<details><summary>직접 작성 예문 더 보기</summary><ol start="6">${groups.slice(5).join('')}</ol></details>`:''}</section>`;
+}
+function loadAuthoredDictionary(state,token,query){
+  if(!globalThis.DictionaryAuthoredExamples||!state?.overlay||state.data?.lang!=='en'||
+     query.trim().normalize('NFC')!==state.overlay.head||location.hash!=='#/search')return;
+  const current=()=>token===dictionaryToken&&dictionaryState===state&&scopeForSearch()==='en'&&location.hash==='#/search';
+  const existing=(state.data.entries||[]).flatMap(entry=>
+    (entry.senses||[]).flatMap(sense=>sense.examples||[]));
+  void Promise.resolve().then(()=>{
+    if(!current())return null;
+    return DictionaryAuthoredExamples.lookup(query,state.overlay,existing);
+  }).then(value=>{
+    if(!current()||!value?.groups?.length||value.head!==state.overlay.head)return;
+    state.authored=value;
+    const region=main.querySelector('#authored-dictionary-examples');
+    // Patch only the optional region: never reset original lookup, translation
+    // controls, or keyboard focus while a slow static sidecar finishes.
+    if(region)region.innerHTML=renderAuthoredDictionary(value);
+  }).catch(()=>{ /* Optional data never alters existing dictionary behavior. */ });
+}
+
 function renderDictionary() {
   if(scopeForSearch()==='books')return '';
   if(!dictionaryState)return '';
@@ -250,6 +280,7 @@ function renderDictionary() {
     ${data.own?`<div class="dictionary-own"><p><strong lang="ko">${escape(data.own.ko)}</strong></p><p><small>앱 예문</small> <span lang="${lang}">${escape(data.own.example)}</span></p><p lang="ko">${escape(data.own.translation)}</p></div>`:''}
     ${localized}
     ${renderOverlay()}
+    ${data.lang==='en'&&overlay?`<div id="authored-dictionary-examples" aria-live="polite">${renderAuthoredDictionary(dictionaryState.authored)}</div>`:''}
     ${koHint&&!data.own&&!supplement?`<p class="dictionary-gloss-hint"><small>위키낱말사전 번역 후보</small> · <strong lang="ko">${escape(koHint)}</strong></p>`:''}
     ${data.lang==='en'&&data.entries.length?'<p class="dictionary-translate-notice">출처에 한국어가 없으면 자동 해석을 요청할 수 있어요. 이 기기에서 번역할 수 없으면 선택한 공개 사전 문장만 MyMemory로 보내며, 제공자가 보관할 수 있어요.</p>':''}
     ${data.entries.map(part).join('')}
@@ -285,6 +316,7 @@ async function submitDictionary(online=false){
   else if(supplement)dictionaryState={status:'ready',local:true,supplement,data:{lang:'en',word:supplement.head,entries:[]}};
   else dictionaryState=ready;
   if(location.hash==='#/search')refreshDictionary();
+  if(lang==='en')loadAuthoredDictionary(dictionaryState,token,word);
 }
 
 function rankedSearch(items, scope) {

@@ -64,6 +64,8 @@ self.addEventListener('install', event => {
       precacheIndex(PACKAGE_CACHE, './packages/index.json'),
       precacheIndex(LEARNING_CACHE, './questions/learning/index.json')
     ]);
+    // The runtime is optional and installs even before the authored dataset exists.
+    await precacheIndex(CACHE_VERSION, './js/dictionary-authored-examples.js');
     await self.skipWaiting();
   })());
 });
@@ -144,7 +146,7 @@ self.addEventListener('fetch', event => {
     })());
     return;
   }
-  const isShell = APP_SHELL.some(asset => asset.slice(2) === relative);
+  const isShell = relative === 'js/dictionary-authored-examples.js' || APP_SHELL.some(asset => asset.slice(2) === relative);
   if (!isPackage && !isQuestion && !isShell && request.mode !== 'navigate') return;
   event.respondWith((async () => {
     if (isPackage || isPractice) {

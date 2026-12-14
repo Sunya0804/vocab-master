@@ -23,3 +23,15 @@ English autocomplete is unchanged. On a suggestion pick or explicit lookup, a lo
 From the repository root, run `python3 scripts/pack-dictionary-ko.py reviewed.jsonl [more.jsonl ...]` for each reviewed release. Provide UTF-8 JSON lines with `headword`, `pos`, `kind` (`gloss` or `example`), English `text` and Korean `ko`. Optional `labels` are lists of source usage tags. Include `aliases` only for verified exact same source texts (objects containing `headword`, `pos`, optional `labels`). Optional `id` is the hex SHA-256 of UTF-8 kind, LF, then NFC text with whitespace runs collapsed and outer whitespace removed. Never commit input queues. Keep the prior data directory, run the publisher once per release, check counts, and publish new packs and changed routes atomically.
 
 The browser requests just one of eight active route catalogs by SHA-256 of the lowercased, cleaned English headword. Each gzip pack is content-addressed (≤110,000 bytes). A Bloom filter (20 bits per headword, eight probes) skips unrelated packs. False positives cannot supply a translation without an exact record. Catalogs roll over at 75 kB: previous filters freeze in numbered segments and only the small active catalog changes. Active routes refresh after two minutes in memory, then use network-first with cached fallback. Never renumber or rewrite frozen segments; no global manifest download or shell bump is needed for data-only releases. If a bucket approaches the reader limit of 64 archived segments, introduce a versioned route family and rebuild from the reviewed inputs before changing the reader, retaining old files for cached builds.
+
+### App-authored usage examples
+
+The optional **직접 작성 예문** section contains independently written English
+sentences and matching Korean translations. These sentences are not quotations
+or translations of withheld source examples. A usage example is shown only for
+an exact, already published English Wiktionary sense (the same headword, part of
+speech and gloss). The adjacent meaning remains credited to its existing source
+under the terms described above. The source dictionary and historical example
+exclusions are unchanged. The supplementary examples are stored separately
+under `data/english-dictionary/authored/` and are requested only on explicit
+English dictionary lookup, not while typing.
