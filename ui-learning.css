@@ -111,3 +111,11 @@ html[data-app-theme="amber"] .learning-workspace[data-learning-bank="conversatio
   .de-exam .de-levels .de-meta{font-size:12px}
 }
 @media(max-width:350px){#main .de-exam .de-filter{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.de-exam .exam-reading .reading-passage{margin:0}
+.de-exam .exam-reading .reading-questions{min-width:0;padding:1px 3px}
+@media(max-width:759px){.de-exam .exam-reading{gap:12px}}
+.de-exam .de-feedback.is-correct{border-color:var(--success);background:var(--success-bg)}
+.de-exam .de-feedback.is-incorrect{border-color:var(--danger);background:var(--danger-bg)}
+.de-exam .de-teil-filter{display:flex;flex-wrap:wrap;gap:4px}
+#main .de-exam .de-teil-filter .level-chip{display:inline-grid;place-items:center;min-height:44px;padding:0 10px;background:var(--surface);border:1px solid var(--line);border-radius:24px;text-decoration:none;color:var(--ink);font-size:13px}
+#main .de-exam .de-teil-filter [aria-current=page]{background:var(--ink);color:var(--surface);border-color:var(--ink)}

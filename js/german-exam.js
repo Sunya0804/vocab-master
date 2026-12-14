@@ -3,7 +3,7 @@
   'use strict';
   const BASE = '#/exam/german', LEVELS = ['a1','a2','b1','b2','c1','c2'];
   const LABEL = {listen:'듣기',read:'읽기',write:'쓰기',speak:'말하기'};
-  const PRACTICE_READY = false;
+  const PRACTICE_READY = true;
   const PRACTICE_ROUNDS = {a1:9,a2:9,b1:8,b2:8,c1:8,c2:8};
   const COUNTS = {a1:[15,15,2,3],a2:[20,20,2,3],b1:[30,30,3,3],b2:[30,30,2,2],c1:[30,30,2,2],c2:[30,30,2,2]};
   const MODULES = Object.keys(LABEL), KEY = 'vocab-master-german-mock-v1:';
@@ -26,11 +26,11 @@
   }
   const isRoute = hash => hash === BASE || (typeof hash === 'string' && hash.startsWith(BASE+'/'));
   function route(hash) {
-    const practice = /^#\/exam\/german\/practice\/(a1|a2|b1|b2|c1|c2)(?:\/(listen|read|write|speak)(?:\/([1-9]))?)?$/.exec(hash);
+    const practice = /^#\/exam\/german\/practice\/(a1|a2|b1|b2|c1|c2)(?:\/(listen|read|write|speak)(?:\/(?:([1-9])(?:\/teil-([1-5]))?|teil-([1-5])))?)?$/.exec(hash);
     if (practice) {
-      const [,level,module,n] = practice;
+      const [,level,module,n,setTeil,listTeil] = practice;
       if (n && Number(n)>PRACTICE_ROUNDS[level]) return null;
-      return {practice:true,level,module,n:n?Number(n):null,hash};
+      return {practice:true,level,module,n:n?Number(n):null,teil:Number(setTeil||listTeil)||null,hash};
     }
     const match = /^#\/exam\/german(?:\/(a1|a2|b1|b2|c1|c2)(?:\/([1-5])(?:\/(listen|read|write|speak))?)?)?$/.exec(hash);
     if (!match) return null;
@@ -39,7 +39,10 @@
   }
   function visible() { return route(window.location.hash); }
   const bankKey = r => (r.practice?'practice:':'mock:')+r.level;
-  const practiceHref=(level,m,n)=>BASE+'/practice/'+level+(m?'/'+m:'')+(n?'/'+n:'');
+  const practiceHref=(level,m,n,teil)=>BASE+'/practice/'+level+(m?'/'+m:'')+(n?'/'+n:'')+(teil?'/teil-'+teil:'');
+  const partOf=row=>Number(/^(?:Teil\s+)?([1-5])(?:\.\d+)?\s*[·.:—–-]/i.exec(row.title.trim())?.[1])||null;
+  const practiceRows=(r,round)=>r.practice&&r.teil ? round[r.module].filter(row=>partOf(row)===r.teil) : round[r.module];
+  const practiceParts=(r,b)=>[...new Set(b.rounds.flatMap(round=>round[r.module].map(partOf)))].filter(Boolean).sort((a,b)=>a-b);
   function load(r) {
     const key=bankKey(r), current = banks.get(key);
     if (current) return current;
@@ -101,11 +104,14 @@
   function roundCards(r,b) {
     const practice=r.practice;
     return '<div class="mock-cards de-round-cards">'+b.rounds.map((set,i)=>{
-      const url=practice?practiceHref(r.level,r.module,i+1):BASE+'/'+r.level+'/'+(i+1);
-      const states=(practice?[r.module]:MODULES).map(m=>get({hash:practice?url:url+'/'+m},set[m]));
+      const rows=practice?practiceRows(r,set):null;
+      if(rows && !rows.length)return '';
+      const url=practice?practiceHref(r.level,r.module,i+1,r.teil):BASE+'/'+r.level+'/'+(i+1);
+      const states=(practice?[r.module]:MODULES).map(m=>get({hash:practice?url:url+'/'+m},rows||set[m]));
       const done=states.filter(st=>st?.done).length;
       const status=done===states.length?'완료':states.some(Boolean)?'이어 풀기':'시작';
-      return '<a class="mock-card de-round-card" href="'+url+'"><strong class="mock-card-title">'+String(i+1).padStart(2,'0')+(practice?'세트':'회')+'</strong><span class="de-meta">'+h(set.title)+'</span><span class="pill">'+status+'</span></a>';
+      const count=practice?' · '+(objective(r.module)?total(rows)+'문항':rows.length+'과제'):'';
+      return '<a class="mock-card de-round-card" href="'+url+'"><strong class="mock-card-title">'+String(i+1).padStart(2,'0')+(practice?'세트':'회')+'</strong><span class="de-meta">'+h(set.title)+'</span><span class="mock-card-status">'+status+count+'</span></a>';
     }).join('')+'</div>';
   }
   function levelPage(r,b) {
@@ -114,9 +120,13 @@
       +levelLinks(r.level,i=>BASE+'/'+i)+roundCards(r,b)+'</section>';
   }
   function practicePage(r,b) {
+    const parts=practiceParts(r,b);
+    const filter=parts.length?'<nav class="de-teil-filter" aria-label="세부 유형">'+[null,...parts].map(n=>'<a class="level-chip" aria-current="'+(r.teil===n?'page':'false')+'" href="'+practiceHref(r.level,r.module,null,n)+'">'+(n?'Teil '+n:'전체')+'</a>').join('')+'</nav>':'';
+    const valid=!r.teil||parts.includes(r.teil);
     return '<a class="learning-back" href="'+practiceHref(r.level)+'">‹ 파트별 연습</a><section class="mock-home">'
-      +header(r.level.toUpperCase()+' '+LABEL[r.module]+' 연습','세트별로 '+(objective(r.module)?'문제를 풀고 바로 해설을 확인해요.':'답안을 작성하거나 말한 뒤 모범 답안을 확인해요.'))
-      +levelLinks(r.level,i=>practiceHref(i,r.module))+roundCards(r,b)+'</section>';
+      +header(r.level.toUpperCase()+' '+LABEL[r.module]+' 연습','세트 전체를 풀거나 Teil을 골라 세부 유형만 연습할 수 있어요.')
+      +levelLinks(r.level,i=>practiceHref(i,r.module))+filter
+      +(valid?roundCards(r,b):'<p class="exam-note">이 급수에는 해당 Teil이 없어요. 위에서 제공되는 유형을 골라 주세요.</p>')+'</section>';
   }
   function overview(r,b,round) {
     return '<a class="learning-back" href="'+BASE+'/'+r.level+'">‹ 회차 목록</a>'
@@ -130,9 +140,10 @@
       +(r.level==='c2'?'<p class="exam-note">C2 쓰기는 일반 주제로 연습해요. 연도별 지정 문학 과제와 말하기의 실제 시험관 대화는 포함하지 않아요.</p>':'');
   }
   function source(r,st,g) {
-    if(r.module==='read') return '<div class="de-source-box">'+de(g.text)+'</div>';
-    if(st.done || st.graded?.[st.i]) return '<div class="de-source-box"><strong>스크립트</strong>'+de(g.text)+'</div>';
+    if(r.module==='read') return '<section class="de-source-box reading-passage" tabindex="0" aria-label="읽기 지문">'+de(g.text)+'</section>';
     const running = playing?.hash===r.hash;
+    if(st.done || st.graded?.[st.i]) return '<div class="de-source-box"><strong>스크립트</strong>'+de(g.text)
+      +'<div class="de-controls">'+btn(running?'stop-audio':'review-audio',running?'재생 정지':'다시 듣기')+'</div></div>';
     const left = Math.max(0,g.plays-(st.plays[st.i]||0));
     return '<div class="de-source-box"><strong>듣기 자료</strong>'
       +'<div class="de-controls">'+btn(running?'stop-audio':'play',running?'재생 정지':'독일어 듣기', !running&&st.mode==='timed'&&!left?'disabled':'')
@@ -149,7 +160,7 @@
         : '<label class="learning-option exam-choice"><input type="radio" data-de-choice="'+qi+'" name="de-q-'+qi+'" value="'+i+'"'+(i===chosen?' checked':'')+'>'+choice+'</label>';
     }).join('');
     return '<fieldset class="de-card"><legend lang="de">'+number+'. '+h(q.q)+'</legend>'
-      +(revealed?'<ul class="learning-options">'+options+'</ul><p class="de-feedback"><strong>'+(chosen===q.answer?'정답':chosen===undefined?'미응답':'오답')+'</strong> · '+h(q.why)+'</p>'
+      +(revealed?'<ul class="learning-options">'+options+'</ul><p class="de-feedback '+(chosen===q.answer?'is-correct':chosen===undefined?'':'is-incorrect')+'"><strong>'+(chosen===q.answer?'정답':chosen===undefined?'미응답':'오답')+'</strong> · '+h(q.why)+'</p>'
       :'<div class="learning-options">'+options+'</div>')+'</fieldset>';
   }
   const clipKey = (r,st) => r.hash+':'+st.i;
@@ -167,9 +178,10 @@
         : st.mode==='practice'?btn('sample','모범 답안과 채점 기준 보기'):'');
   }
   function modulePage(r,b,round) {
-    const rows=round[r.module], st=get(r,rows), minutes=b.minutes[r.module], obj=objective(r.module);
-    const title=r.level.toUpperCase()+' '+r.n+(r.practice?'세트':'회')+' · '+LABEL[r.module];
-    const back='<a class="learning-back" href="'+(r.practice?practiceHref(r.level,r.module):href(r))+'">‹ '+(r.practice?'연습 세트':'영역 선택')+'</a>';
+    const rows=practiceRows(r,round), st=get(r,rows), minutes=b.minutes[r.module], obj=objective(r.module);
+    const title=r.level.toUpperCase()+' '+r.n+(r.practice?'세트':'회')+' · '+LABEL[r.module]+(r.teil?' · Teil '+r.teil:'');
+    const back='<a class="learning-back" href="'+(r.practice?practiceHref(r.level,r.module,null,r.teil):href(r))+'">‹ '+(r.practice?'연습 세트':'영역 선택')+'</a>';
+    if(!rows.length)return back+header(title,'이 세트에는 해당 Teil이 없어요. 다른 세트나 전체 유형으로 돌아가 주세요.');
     if(!st) {
       const noVoice = r.module==='listen' && !speechAvailable();
       return back+header(title,r.practice?'시간 제한 없이 파트별로 연습해요.':'공식 형식을 참고한 연습이에요.')
@@ -195,7 +207,10 @@
       +(st.done && !obj?'<p class="exam-note">자동 채점 없이 모범 답안과 기준으로 직접 점검해요.</p>':'')
       +(st.end && !st.done?'<p id="de-clock" class="de-clock" aria-label="남은 시간">'+timerText(st)+'</p>':'')
       +'<section class="exam-question de-work-card"><h2 lang="de">'+h(row.title)+'</h2>'
-      +(obj?source(r,st,row)+row.items.map((q,qi)=>question(r,st,q,qi,number+qi+1)).join(''):renderTask(r,st,row))
+      +(obj ? (r.module==='read'?'<div class="exam-reading">':'') + source(r,st,row)
+        +(r.module==='read'?'<section class="reading-questions" aria-label="문항">':'')
+        +row.items.map((q,qi)=>question(r,st,q,qi,number+qi+1)).join('')
+        +(r.module==='read'?'</section></div>':'') : renderTask(r,st,row))
       +(r.practice&&graded&&!st.done?'<p class="exam-note" id="de-grade-feedback" tabindex="-1">이 묶음 '+row.items.filter((q,i)=>st.answers[st.i+':'+i]===q.answer).length+' / '+row.items.length+' 정답</p>':'')
       +'<p class="exam-note" role="status">'+h(status)+'</p></section>'
       +'<div class="de-jump">'+btn('prev','이전 '+unit,st.i===0?'disabled':'')+(!r.practice||st.done?btn('next','다음 '+unit,last?'disabled':''):'')+'</div>'
@@ -295,7 +310,8 @@
   function context() {
     const r=visible(), bank=r&&banks.get(bankKey(r));
     if(!r?.n||!r.module||bank?.state!=='ready')return null;
-    const rows=bank.data.rounds[r.n-1][r.module];
+    const rows=practiceRows(r,bank.data.rounds[r.n-1]);
+    if(!rows.length)return null;
     return {r,rows,b:bank.data,st:get(r,rows)};
   }
   function click(event) {
@@ -320,6 +336,8 @@
       status='';save(r,st);redraw('de-title');return;
     }
     if(action==='reset'&&st.done){stopAudio();stopRecord(false);attempts.delete(r.hash);try{sessionStorage.removeItem(KEY+r.hash);}catch(_){};for(const [key,url] of recordings){if(key.startsWith(r.hash+':')){URL.revokeObjectURL(url);recordings.delete(key);}}status='';redraw('de-title');return;}
+    if(action==='review-audio'&&r.module==='listen'&&(st.done||st.graded?.[st.i])){speech(rows[st.i].text,r,null);return;}
+    if(action==='stop-audio'){stopAudio();setStatus('재생을 멈췄어요.');return;}
     if(st.done){
       if(r.practice && ['review','result'].includes(action)){
         st.review=action==='review';if(st.review)st.i=0;save(r,st);redraw('de-title');
@@ -332,7 +350,6 @@
       redraw('de-grade-feedback');return;
     }
     if(action==='finish'){finish(c,false);return;}
-    if(action==='stop-audio'){stopAudio();setStatus('재생을 멈췄어요.');return;}
     if(action==='play'&&r.module==='listen'&&(st.mode!=='timed'||(st.plays[st.i]||0)<rows[st.i].plays)){speech(rows[st.i].text,r,st);return;}
     if(action==='record'&&r.module==='speak'){void record(r,st);return;}
     if(action==='stop-record'&&r.module==='speak'){stopRecord(true);setStatus('녹음을 저장하고 있어요.');return;}
