@@ -1,6 +1,7 @@
 /* Original CEFR practice. Deliberately independent of TOEIC score/history and speech state. */
 (() => {
   'use strict';
+  const FEEDBACK = '#/exam/german/feedback';
   const BASE = '#/exam/german', LEVELS = ['a1','a2','b1','b2','c1','c2'];
   const LABEL = {listen:'듣기',read:'읽기',write:'쓰기',speak:'말하기'};
   const PRACTICE_READY = true;
@@ -99,6 +100,7 @@
       +levelLinks(level,i=>practiceHref(i))
       +'<div class="exam-parts">'+MODULES.map((m,i)=>'<section class="exam-card"><div class="exam-card-heading"><h3>Part '+(i+1)+' · '+LABEL[m]+'</h3></div><p class="exam-note">'+level.toUpperCase()+' · '+PRACTICE_ROUNDS[level]+'세트 · 총 '+(PRACTICE_ROUNDS[level]*COUNTS[level][i])+(objective(m)?'문항':'과제')+(PRACTICE_READY?'':' 예정')+'</p><div class="button-row">'+(PRACTICE_READY?'<a class="button-link primary" href="'+practiceHref(level,m)+'">'+LABEL[m]+' 세트 선택</a>':'<button type="button" disabled>준비 중</button>')+'</div></section>').join('')+'</div></section>'
       +'<p class="de-meta">객관식은 자동 채점하고, 쓰기·말하기는 모범 답안과 기준으로 직접 점검해요. 앱 점수를 공식 성적으로 환산하지 않아요.</p>'
+      +'<p class="de-meta"><a href="'+FEEDBACK+'">쓰기·말하기 채점 및 내 결과</a></p>'
       +'<p class="de-meta"><a href="'+SOURCE+'" target="_blank" rel="noopener noreferrer">괴테 인스티투트 공식 연습 자료</a></p>';
   }
   function roundCards(r,b) {
@@ -171,11 +173,13 @@
       +(r.module==='write'
         ? '<label for="de-draft">독일어 답안</label><textarea id="de-draft" rows="6" lang="de" maxlength="12000" '+(st.done?'readonly ':'')+'autocomplete="off">'+h(st.drafts[st.i]||'')+'</textarea>'
         : '<div class="de-controls">'+(!recording && st.done?'':btn(recording?'stop-record':'record',recording?'녹음 끝내기':clip?'다시 녹음':'녹음 시작'))
-           +'</div>'+(clip?'<audio controls preload="metadata" src="'+h(clip)+'" aria-label="내 독일어 녹음"></audio>':'')
-           +'<p class="de-meta">녹음은 이 브라우저에서만 재생되고 밖으로 전송되지 않아요. 새로고침하면 사라져요. 혼자 말하기 연습은 상대와 주고받는 공식 시험과 달라요.</p>')
+           +'</div>'+(clip?'<audio controls preload="metadata" src="'+h(clip.url)+'" aria-label="내 독일어 녹음"></audio>':'')
+           +'<p class="de-meta">채점에 직접 제출하기 전에는 녹음이 브라우저를 벗어나지 않아요. 새로고침하면 사라져요. 혼자 말하기 연습은 상대와 주고받는 공식 시험과 달라요.</p>')
       +((st.done || st.shown?.[st.i])
         ? '<div class="de-feedback"><h3>모범 답안</h3>'+de(t.sample)+'<h3>채점 기준으로 확인하기</h3><ul>'+t.criteria.map(c=>'<li>'+h(c)+'</li>').join('')+'</ul></div>'
-        : st.mode==='practice'?btn('sample','모범 답안과 채점 기준 보기'):'');
+        : st.mode==='practice'?btn('sample','모범 답안과 채점 기준 보기'):'')
+      +(st.done && (r.module==='write'?st.drafts[st.i]?.trim():clip)
+        ? '<div class="de-controls">'+btn('send-for-review','이 답안 채점 제출')+'</div>':'');
   }
   function modulePage(r,b,round) {
     const rows=practiceRows(r,round), st=get(r,rows), minutes=b.minutes[r.module], obj=objective(r.module);
@@ -217,7 +221,29 @@
       +action+(r.practice&&obj&&!st.done&&!graded?'<p class="exam-note">이 묶음의 답을 모두 고르면 채점할 수 있어요.</p>':'')
       +(st.done?'<div class="de-controls">'+(r.practice?btn('result','결과로 돌아가기'):btn('reset','새로 풀기'))+'</div>':'');
   }
+  let grading, gradeLoad, gradeHash;
+  const gradingRoute=hash=>[FEEDBACK,FEEDBACK+'/submit',FEEDBACK+'/inbox'].includes(hash);
+  async function loadGrading() {
+    if(grading)return grading;
+    if(!gradeLoad)gradeLoad=import('./german-grading.js').then(api=>{
+      grading=api; grading.mount(host,refresh);
+      return grading;
+    }).catch(error=>{gradeLoad=null;throw error;});
+    return gradeLoad;
+  }
+  function frame(body) {
+    return '<div class="learning-workspace de-exam" data-learning-bank="german">'+(window.LearningUI?.nav('german')||'')+'<section class="learning-panel" aria-label="독일어 문제">'+body+'</section></div>';
+  }
   function render(hash) {
+    if(gradingRoute(hash)){
+      if(gradeHash!==hash){
+        gradeHash=hash;
+        queueMicrotask(()=>void loadGrading().then(api=>{
+          if(gradeHash===hash&&location.hash===hash)api.enter();
+        }).catch(()=>{if(gradeHash===hash)host?.querySelector('#de-review-load')?.replaceChildren('채점 화면을 열 수 없어요. 연결을 확인하고 새로고침해 주세요.');}));
+      }
+      return frame(grading?grading.render(hash):'<p id="de-review-load" role="status">채점 화면을 불러오고 있어요.</p>');
+    }
     const r=route(hash);
     let body;
     if(!r) body=header('문제를 찾을 수 없어요','급수와 회차를 다시 선택해 주세요.')+'<a href="'+BASE+'">독일어 문제로</a>';
@@ -233,7 +259,7 @@
         body=r.module?modulePage(r,bank.data,round):overview(r,bank.data,round);
       }
     }
-    return '<div class="learning-workspace de-exam" data-learning-bank="german">'+(window.LearningUI?.nav('german')||'')+'<section class="learning-panel" aria-label="독일어 문제">'+body+'</section></div>';
+    return frame(body);
   }
   function redraw(target) {
     if (!visible() || !host) return;
@@ -291,14 +317,15 @@
       const stream=await navigator.mediaDevices.getUserMedia({audio:true});
       if(my!==micToken||r.hash!==location.hash){stream.getTracks().forEach(t=>t.stop());return;}
       let mr;
-      try{mr=new window.MediaRecorder(stream);}catch(err){stream.getTracks().forEach(t=>t.stop());throw err;}
+      try{mr=new window.MediaRecorder(stream,{audioBitsPerSecond:24000});}catch(err){stream.getTracks().forEach(t=>t.stop());throw err;}
       const active={key,mr,stream,keep:false,parts:[]};recorder=active;
       mr.ondataavailable=e=>{if(e.data?.size)active.parts.push(e.data);};
       mr.onstop=()=>{
         if(!active.keep||!active.parts.length)return;
-        if(recordings.has(key))URL.revokeObjectURL(recordings.get(key));
-        if(recordings.size>=6&&!recordings.has(key)){const first=recordings.keys().next().value;URL.revokeObjectURL(recordings.get(first));recordings.delete(first);}
-        recordings.set(key,URL.createObjectURL(new Blob(active.parts,{type:mr.mimeType})));
+        if(recordings.has(key))URL.revokeObjectURL(recordings.get(key).url);
+        if(recordings.size>=6&&!recordings.has(key)){const first=recordings.keys().next().value;URL.revokeObjectURL(recordings.get(first).url);recordings.delete(first);}
+        const blob=new Blob(active.parts,{type:mr.mimeType});
+        recordings.set(key,{blob,url:URL.createObjectURL(blob)});
         if(location.hash===r.hash)setStatus('녹음을 다시 들을 수 있어요.');
       };
       mr.onerror=()=>{if(recorder===active){stopRecord(false);setStatus('녹음을 완료하지 못했어요.');}};
@@ -335,10 +362,21 @@
       stopAudio();stopRecord(true);st.i=Math.max(0,Math.min(rows.length-1,st.i+(action==='next'?1:-1)));
       status='';save(r,st);redraw('de-title');return;
     }
-    if(action==='reset'&&st.done){stopAudio();stopRecord(false);attempts.delete(r.hash);try{sessionStorage.removeItem(KEY+r.hash);}catch(_){};for(const [key,url] of recordings){if(key.startsWith(r.hash+':')){URL.revokeObjectURL(url);recordings.delete(key);}}status='';redraw('de-title');return;}
+    if(action==='reset'&&st.done){stopAudio();stopRecord(false);attempts.delete(r.hash);try{sessionStorage.removeItem(KEY+r.hash);}catch(_){};for(const [key,url] of recordings){if(key.startsWith(r.hash+':')){URL.revokeObjectURL(url.url);recordings.delete(key);}}status='';redraw('de-title');return;}
     if(action==='review-audio'&&r.module==='listen'&&(st.done||st.graded?.[st.i])){speech(rows[st.i].text,r,null);return;}
     if(action==='stop-audio'){stopAudio();setStatus('재생을 멈췄어요.');return;}
     if(st.done){
+      if(action==='send-for-review'&&!objective(r.module)){
+        const round=b.rounds[r.n-1], taskIndex=round[r.module].indexOf(rows[st.i]);
+        const text=r.module==='write'?st.drafts[st.i]:null, clip=r.module==='speak'?recordings.get(clipKey(r,st))?.blob:null;
+        if(taskIndex<0||(!text?.trim()&&!clip))return;
+        const draft={mode:r.practice?'practice':'mock',level:r.level,round:r.n,module:r.module,taskIndex,text,clip,returnPath:r.hash};
+        button.disabled=true;
+        void loadGrading().then(api=>{
+          if(location.hash!==r.hash)return;
+          api.setDraft(draft);location.hash=FEEDBACK+'/submit';
+        }).catch(()=>setStatus('채점 화면을 불러오지 못했어요. 다시 시도해 주세요.'));
+      }
       if(r.practice && ['review','result'].includes(action)){
         st.review=action==='review';if(st.review)st.i=0;save(r,st);redraw('de-title');
       }
@@ -373,7 +411,7 @@
     } else return;
     save(c.r,c.st);
   }
-  function leave() {stopAudio({interrupted:true});stopRecord(false);status='';}
+  function leave() {stopAudio({interrupted:true});stopRecord(false);status='';gradeHash=null;grading?.leave();}
   function mount(root,draw) {
     if(host)return;host=root;refresh=draw;
     root.addEventListener('click',click);root.addEventListener('change',change);

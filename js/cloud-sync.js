@@ -11,18 +11,35 @@ const config = {
 let app, authApi, auth, user, last, timer, running = false, pending = false;
 const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
 
+let authPreparing;
 async function prepareAuth() {
   if (auth) return;
-  const [firebase, api] = await Promise.all([import(sdk+'firebase-app.js'),import(sdk+'firebase-auth.js')]);
-  app = firebase.initializeApp(config,'vocab-master');
-  authApi = api;
-  auth = api.getAuth(app);
-  api.onAuthStateChanged(auth, current => {
-    if (user && current?.uid !== user.uid) {
-      clearSession();
-      showAccount({message:'로그인 상태가 바뀌어 동기화를 멈췄어요.'});
-    }
-  });
+  if (!authPreparing) authPreparing = (async () => {
+    const [firebase, api] = await Promise.all([import(sdk+'firebase-app.js'),import(sdk+'firebase-auth.js')]);
+    app = firebase.initializeApp(config,'vocab-master');
+    authApi = api;
+    auth = api.getAuth(app);
+    api.onAuthStateChanged(auth, current => {
+      if (user && current?.uid !== user.uid) {
+        clearSession();
+        showAccount({message:'로그인 상태가 바뀌어 동기화를 멈췄어요.'});
+      }
+    });
+  })().finally(() => { authPreparing = null; });
+  await authPreparing;
+}
+
+// Sharing the existing Firebase auth does not activate cloud study-record sync.
+export async function gradingAccess() {
+  await prepareAuth();
+  await auth.authStateReady();
+  return {
+    fs: await import(sdk+'firebase-firestore-lite.js'),
+    app, auth,
+    login: () => authApi.signInWithPopup(auth,new authApi.GoogleAuthProvider()),
+    logout: () => authApi.signOut(auth),
+    watch: cb => authApi.onAuthStateChanged(auth, cb)
+  };
 }
 
 // Account-scoped baselines must not consume the localStorage space needed to study.

@@ -143,7 +143,8 @@ async function device(local, remote, owner, choice) {
   const vm = require('node:vm'), fs = require('node:fs');
   const source = fs.readFileSync(require.resolve('../js/cloud-sync.js'),'utf8')
     .replace("import './cloud-merge.js';",'')
-    .replace("await import(sdk+'firebase-firestore-lite.js')",'server');
+      .replace('export async function gradingAccess','async function gradingAccess')
+    .replaceAll("await import(sdk+'firebase-firestore-lite.js')",'server');
   const keys = new Map([['signed','1'],['owner',owner]]), events = [], uid='new';
   const docs = new Map(), bases = new Map();
   const server = {
@@ -230,4 +231,41 @@ test('account switch detects non-vocabulary records but skips an empty device',a
   assert.ok(hasRecords(data));
   const extra=blank();extra.extraPractice.banks.grammar.answers['gr-topic-001']={attempts:1,lastCorrect:true};
   assert.ok(hasRecords(extra));
+});
+
+test('grading-only Google sign-in reuses auth without copying device learning history or enabling sync', async () => {
+  const vm=require('node:vm'), fs=require('node:fs');
+  const changes=[], calls=[];
+  const base=new Map([['learning','{"known":["private-sentinel"],"exam":{"count":42}}']]);
+  const auth={currentUser:null, authStateReady:async()=>{}};
+  let watcher;
+  const authBridge={
+    getAuth:()=>auth, onAuthStateChanged:(_auth, cb)=>{watcher=cb;},
+    GoogleAuthProvider:class {},
+    signInWithPopup:async()=>{
+      auth.currentUser={uid:'grading-only-user',emailVerified:true};watcher(auth.currentUser);
+      return {user:auth.currentUser};
+    },
+    signOut:async()=>{auth.currentUser=null;watcher(null);}
+  };
+  const appBridge={initializeApp:()=>({name:'auth-only-fixture'})};
+  const gradingFirestore={getFirestore(){calls.push('getFirestore');throw Error('must not read learning history');}};
+  const raw=fs.readFileSync(require.resolve('../js/cloud-sync.js'),'utf8')
+    .replace("import './cloud-merge.js';",'')
+    .replace('export async function gradingAccess','async function gradingAccess')
+    .replace("import(sdk+'firebase-app.js')",'appBridge')
+    .replace("import(sdk+'firebase-auth.js')",'authBridge')
+    .replaceAll("await import(sdk+'firebase-firestore-lite.js')",'gradingFirestore');
+  const env={appBridge,authBridge,gradingFirestore,clearTimeout,
+    storage:{getItem:k=>base.get(k),setItem:(k,v)=>{changes.push(k);base.set(k,v);},removeItem:k=>{changes.push(k);base.delete(k);}},
+    globalThis:{CloudMerge:{}},window:{addEventListener(){}},document:{addEventListener(){}}};
+  const access=vm.compileFunction(raw+'\nreturn gradingAccess;',Object.keys(env))(...Object.values(env));
+  const api=await access();
+  await api.login();
+  assert.equal(api.auth.currentUser.uid,'grading-only-user');
+  await api.logout();
+  assert.equal(api.auth.currentUser,null);
+  assert.deepEqual(changes,[]);
+  assert.deepEqual(calls,[]);
+  assert.match(base.get('learning'),/private-sentinel/);
 });

@@ -131,7 +131,8 @@ describe('Firestore sync rules', {skip: !host && 'Run under the demo-vocab Fires
     // Replace browser storage and the CDN import only. Use actual Firestore Lite transactions.
     const source = readFileSync(require.resolve('../js/cloud-sync.js'),'utf8')
       .replace("import './cloud-merge.js';",'')
-      .replace("await import(sdk+'firebase-firestore-lite.js')",'firestore');
+      .replace('export async function gradingAccess','async function gradingAccess')
+      .replaceAll("await import(sdk+'firebase-firestore-lite.js')",'firestore');
     const env = {globalThis:{CloudMerge:records},firestore:sdk,demoApp:owner.app,uid,local,
       TextEncoder,crypto:webcrypto,clearTimeout,cloudMarker:'signed',cloudOwnerKey:'owner',
       storage:{getItem:key=>key==='signed'?'1':uid,setItem(){},removeItem(){}},

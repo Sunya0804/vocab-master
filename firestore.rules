@@ -47,6 +47,97 @@ service cloud.firestore {
         allow create, update: if owner(uid) && validPart(partId, request.resource.data);
       }
     }
+    // This opt-in feature is disabled until a trusted project administrator
+    // provisions a reviewer and explicitly flips the non-secret control document.
+    function verified() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+    function gradingEnabled() {
+      return exists(/databases/$(database)/documents/deGradingControl/config)
+        && get(/databases/$(database)/documents/deGradingControl/config).data.enabled == true;
+    }
+    function invited() {
+      return verified()
+        && exists(/databases/$(database)/documents/deGradingMembers/$(request.auth.uid))
+        && get(/databases/$(database)/documents/deGradingMembers/$(request.auth.uid)).data.active == true;
+    }
+    function reviewer() {
+      return verified()
+        && exists(/databases/$(database)/documents/deGradingReviewers/$(request.auth.uid))
+        && get(/databases/$(database)/documents/deGradingReviewers/$(request.auth.uid)).data.active == true;
+    }
+    function answerPath(id) {
+      return /databases/$(database)/documents/deGradingSubmissions/$(id)/answer/body;
+    }
+    function submissionPath(id) {
+      return /databases/$(database)/documents/deGradingSubmissions/$(id);
+    }
+    function bounded(text, size) {
+      return text is string && text.toUtf8().size() <= size;
+    }
+    function validSubmission(id, d) {
+      let keys = ['uid','mode','level','round','module','taskIndex','status','schema','consent','createdAt'];
+      return id.matches('^[0-9a-f-]{36}$')
+        && d.keys().hasAll(keys) && d.keys().hasOnly(keys)
+        && d.uid == request.auth.uid
+        && d.mode in ['mock','practice'] && d.level in ['a1','a2','b1','b2','c1','c2']
+        && d.round is int && d.round >= 1
+        && d.round <= (d.mode == 'mock' ? 5 : (d.level in ['a1','a2'] ? 9 : 8))
+        && d.module in ['write','speak'] && d.taskIndex is int && d.taskIndex >= 0 && d.taskIndex <= 2
+        && d.status == 'pending' && d.schema == 1 && d.consent == 1 && d.createdAt == request.time;
+    }
+    function legalScore(n) { return n is int && n >= 0 && n <= 2; }
+    function validResult(v, module) {
+      let keys = ['task','coherence','language','pronunciation','feedback','audioReviewed'];
+      return v is map && v.keys().hasAll(keys) && v.keys().hasOnly(keys)
+        && legalScore(v.task) && legalScore(v.coherence) && legalScore(v.language)
+        && v.audioReviewed is bool
+        && ((module == 'speak' && v.audioReviewed && legalScore(v.pronunciation))
+          || (v.audioReviewed == false && v.pronunciation == null))
+        && bounded(v.feedback, 12000) && v.feedback.size() > 0;
+    }
+
+    match /deGradingControl/config {
+      // Only the feature switch is public. Never store personal data here.
+      allow get: if true;
+    }
+    match /deGradingMembers/{uid} {
+      allow get: if verified() && owner(uid);
+    }
+    match /deGradingReviewers/{uid} {
+      allow get: if verified() && owner(uid);
+      // No client can grant or revoke a reviewer role.
+    }
+    match /deGradingSubmissions/{id} {
+      allow get: if verified() && (owner(resource.data.uid) || reviewer());
+      allow list: if verified() && request.query.limit <= 25
+        && (owner(resource.data.uid) || reviewer());
+      allow create: if invited() && gradingEnabled() && validSubmission(id, request.resource.data)
+        && existsAfter(answerPath(id));
+      allow update: if reviewer() && resource.data.status == 'pending'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','result','gradedAt','reviewerUid'])
+        && request.resource.data.status == 'graded'
+        && request.resource.data.reviewerUid == request.auth.uid
+        && request.resource.data.gradedAt == request.time
+        && validResult(request.resource.data.result, resource.data.module);
+      allow delete: if verified() && owner(resource.data.uid) && !existsAfter(answerPath(id));
+
+      match /answer/body {
+        function validAnswer(d, module) {
+          return (module == 'write' && d.keys().hasAll(['text']) && d.keys().hasOnly(['text'])
+              && bounded(d.text, 48000) && d.text.size() > 0)
+            || (module == 'speak' && d.keys().hasAll(['audio','mime']) && d.keys().hasOnly(['audio','mime'])
+              && d.audio is bytes && d.audio.size() > 0 && d.audio.size() <= 716800
+              && d.mime in ['audio/webm','audio/ogg','audio/mp4','audio/wav']);
+        }
+        allow get: if verified()
+          && (reviewer() || owner(get(submissionPath(id)).data.uid));
+        allow create: if invited() && gradingEnabled() && !exists(submissionPath(id))
+          && getAfter(submissionPath(id)).data.uid == request.auth.uid
+          && validAnswer(request.resource.data, getAfter(submissionPath(id)).data.module);
+        allow delete: if verified() && owner(get(submissionPath(id)).data.uid) && !existsAfter(submissionPath(id));
+      }
+    }
     // Unmatched paths and queries across user manifests have no allow rule.
   }
 }
