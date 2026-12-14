@@ -8,7 +8,7 @@
   const LEVELS = {all:'전체', basic:'기초', intermediate:'중급', advanced:'고급'};
   const SET_SIZE = 10;
   const KINDS = {completion:'문장 완성', correction:'오류 고치기', equivalence:'같은 뜻 찾기', meaning:'문맥 속 의미', reply:'알맞은 응답', next:'대화 이어가기', intent:'말하는 의도', register:'알맞은 말투'};
-  const NAV = [['toeic', '토익', '#/exam'], ['grammar', '문법', '#/exam/grammar'], ['conversation', '회화', '#/exam/conversation']];
+  const NAV = [['toeic', '토익', '#/exam'], ['german', '독일어', '#/exam/german'], ['grammar', '문법', '#/exam/grammar'], ['conversation', '회화', '#/exam/conversation']];
   const makeView = () => ({level:'all', expanded:null, topicInfo:new Map(), run:null, entries:null, pending:null, error:null, notice:'', volatile:null, storageWarning:false, reveal:false});
   const views = {grammar:makeView(), conversation:makeView()};
   const manifest = {status:'idle', data:null};

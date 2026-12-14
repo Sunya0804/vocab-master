@@ -1,0 +1,2592 @@
+{
+  "level": "A1",
+  "source": "https://www.goethe.de/en/m/spr/prf/ueb/pa1.html",
+  "minutes": {
+    "listen": 20,
+    "read": 25,
+    "write": 20,
+    "speak": 15
+  },
+  "rounds": [
+    {
+      "title": "첫 수업과 동네 생활",
+      "listen": [
+        {
+          "title": "Teil 1 · Gespräch 1",
+          "text": "Entschuldigung, ist hier der Deutschkurs? – Nein, hier ist der Englischkurs. Deutsch ist im Zimmer zwölf, gleich links. – Danke.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "In welchem Zimmer ist der Deutschkurs?",
+              "options": [
+                "Im Zimmer 2.",
+                "Im Zimmer 12.",
+                "Im Zimmer 20."
+              ],
+              "answer": 1,
+              "why": "Deutsch ist im Zimmer zwölf라고 하므로 12호실이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 2",
+          "text": "Nehmen Sie auch einen Kaffee? – Lieber einen Tee. Haben Sie Milch? – Ja, natürlich. – Gut, dann einen Tee mit Milch, bitte.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was bestellt der Gast?",
+              "options": [
+                "Tee mit Milch.",
+                "Kaffee mit Milch.",
+                "Ein Glas Milch."
+              ],
+              "answer": 0,
+              "why": "주문을 마칠 때 Tee mit Milch라고 말해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 3",
+          "text": "Wann kommst du heute nach Hause, Mia? – Um sechs bin ich mit der Arbeit fertig. Ich muss noch einkaufen. Um sieben bin ich da.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wann ist Mia zu Hause?",
+              "options": [
+                "Um 17 Uhr.",
+                "Um 18 Uhr.",
+                "Um 19 Uhr."
+              ],
+              "answer": 2,
+              "why": "6시는 퇴근 시각이고, 집에 오는 건 저녁 7시예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 4",
+          "text": "Ist das dein Fahrrad am Baum? – Nein, das blaue ist von Paul. Mein Fahrrad steht vor der Bank. Es ist rot.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Welche Farbe hat das Fahrrad von Paul?",
+              "options": [
+                "Rot.",
+                "Blau.",
+                "Grün."
+              ],
+              "answer": 1,
+              "why": "das blaue ist von Paul에서 파란 자전거가 파울 것이라고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 5",
+          "text": "Was kostet das Brot? – Drei Euro. Für zwei Brote zahlen Sie heute nur fünf Euro. – Dann nehme ich zwei.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was kosten heute zwei Brote zusammen?",
+              "options": [
+                "3 Euro.",
+                "6 Euro.",
+                "5 Euro."
+              ],
+              "answer": 2,
+              "why": "한 개는 3유로지만 두 개를 사면 오늘은 5유로예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 6",
+          "text": "Sollen wir mit dem Bus zum Kurs fahren? – Der kommt erst in zwanzig Minuten. Zu Fuß brauchen wir nur zehn. – Gut, dann gehen wir!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wie kommen die beiden zum Kurs?",
+              "options": [
+                "Zu Fuß.",
+                "Mit dem Bus.",
+                "Mit dem Auto."
+              ],
+              "answer": 0,
+              "why": "버스보다 걷는 편이 빨라 dann gehen wir라고 결정해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 1",
+          "text": "Liebe Gäste, unser Frühstück ist heute im Garten. Der Raum neben der Küche ist heute zu.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Das Frühstück gibt es heute im Garten.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "heute im Garten이라고 장소를 안내해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 2",
+          "text": "Achtung, bitte! Der Zug nach Bonn fährt heute von Gleis vier. Bitte gehen Sie von Gleis zwei zu Gleis vier.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Der Zug nach Bonn fährt heute von Gleis zwei.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "2번에서 4번 승강장으로 이동하라는 안내예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 3",
+          "text": "Liebe Kunden, unser Geschäft schließt um acht Uhr. Sie haben noch fünfzehn Minuten Zeit.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Das Geschäft ist schon geschlossen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "noch fünfzehn Minuten은 15분 남았다는 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 4",
+          "text": "Im dritten Stock finden Sie heute Bücher für Kinder zum halben Preis. Fragen Sie bitte an der Kasse.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Kinderbücher kosten heute im dritten Stock weniger.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "zum halben Preis는 반값이라는 말이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 1",
+          "text": "Hallo Kim, hier ist Leon. Ich warte nicht am Eingang. Es regnet! Ich bin im Café neben der Schule, direkt am Fenster. Bis gleich!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wo wartet Leon?",
+              "options": [
+                "Vor der Schule.",
+                "Am Eingang.",
+                "Im Café."
+              ],
+              "answer": 2,
+              "why": "비 때문에 입구 대신 카페 안에서 기다려요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 2",
+          "text": "Guten Tag, Frau Wolf. Hier ist die Praxis Winter. Ihr Termin am Dienstag fällt aus. Können Sie am Donnerstag um neun Uhr kommen? Bitte rufen Sie uns an.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Für welchen Tag bietet die Praxis einen neuen Termin an?",
+              "options": [
+                "Für Dienstag.",
+                "Für Donnerstag.",
+                "Für Freitag."
+              ],
+              "answer": 1,
+              "why": "화요일 예약은 취소됐고 새로 제안한 날은 Donnerstag예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 3",
+          "text": "Hallo Arif, ich bin es, Nina. Die Kartoffeln habe ich schon. Kannst du auf dem Weg zu mir noch Eier kaufen? Brot brauchen wir nicht. Danke!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was soll Arif mitbringen?",
+              "options": [
+                "Eier.",
+                "Kartoffeln.",
+                "Brot."
+              ],
+              "answer": 0,
+              "why": "감자는 이미 있고 빵은 필요 없어요. 사 오라고 부탁한 건 달걀이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 4",
+          "text": "Guten Tag, hier spricht Herr Kern von der Sprachschule. Bitte bringen Sie morgen ein Foto für Ihren Ausweis mit. Das Buch bekommen Sie von uns.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was soll man morgen für den Ausweis mitbringen?",
+              "options": [
+                "Ein Buch.",
+                "Ein Foto.",
+                "Einen Brief."
+              ],
+              "answer": 1,
+              "why": "신분증을 만들려면 사진을 가져오라고 해요. 책은 학교에서 줘요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 5",
+          "text": "Hallo Ben, hier ist Eva. Unsere neue Wohnung ist in der Gartenstraße. Die Hausnummer ist achtzehn, nicht achtzig. Der Name am Eingang ist noch Müller.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Welche Hausnummer hat Eva?",
+              "options": [
+                "18.",
+                "80.",
+                "8."
+              ],
+              "answer": 0,
+              "why": "achtzehn은 18이고, achtzig은 80이에요."
+            }
+          ]
+        }
+      ],
+      "read": [
+        {
+          "title": "Teil 1 · Nachricht von Jule",
+          "text": "Hallo Sam, am Montag ist unser erster Kurstag. Ich fahre um acht mit der Straßenbahn. Wollen wir uns um Viertel vor neun vor der Schule treffen? Der Kurs beginnt um neun. Liebe Grüße, Jule",
+          "items": [
+            {
+              "q": "Jule fährt um acht Uhr mit der Straßenbahn.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "Jule는 um acht에 전차를 타요."
+            },
+            {
+              "q": "Der Kurs beginnt um Viertel vor neun.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "8시 45분은 만날 시간이고 수업은 9시 시작이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · E-Mail an Frau Park",
+          "text": "Liebe Frau Park,\nSie können den Schlüssel am Freitag ab 14 Uhr bei mir abholen. Am Samstag bin ich nicht da. Wenn Sie erst am Samstag kommen, bekommen Sie den Schlüssel von meiner Schwester im Erdgeschoss. Ihre Wohnung ist im zweiten Stock.\nViele Grüße\nPetra Brandt",
+          "items": [
+            {
+              "q": "Frau Brandt ist am Samstag zu Hause.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "토요일에는 nicht da, 즉 자리를 비워요."
+            },
+            {
+              "q": "Am Freitag um 15 Uhr kann Frau Park den Schlüssel bei Frau Brandt holen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "금요일 14시부터 가능하므로 15시도 돼요."
+            },
+            {
+              "q": "Frau Parks Wohnung liegt im Erdgeschoss.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "지상층에는 여동생이나 언니가 있고 박 씨 집은 im zweiten Stock예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 1",
+          "text": "Sie möchten am Abend Deutsch lernen.",
+          "items": [
+            {
+              "q": "Welcher Deutschkurs ist am Abend?",
+              "options": [
+                "Sprachschule Nord: Deutsch für Anfänger, täglich 9–11 Uhr.",
+                "Lernhaus: Deutsch am Montag und Mittwoch, 18–20 Uhr."
+              ],
+              "answer": 1,
+              "why": "18~20시에 수업하는 Lernhaus가 저녁 조건에 맞아요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 2",
+          "text": "Sie brauchen einen Tisch. Sie haben kein Auto. Der Tisch soll zu Ihnen nach Hause kommen.",
+          "items": [
+            {
+              "q": "Wer bringt Ihnen einen Tisch?",
+              "options": [
+                "Möbel Klein: Wir bringen Ihren Tisch kostenlos nach Hause.",
+                "Tische und Stühle, sehr günstig! Bitte selbst abholen."
+              ],
+              "answer": 0,
+              "why": "bringen … nach Hause는 배달이고, selbst abholen은 직접 수령이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 3",
+          "text": "Sie wollen am Sonntag schwimmen gehen.",
+          "items": [
+            {
+              "q": "Welches Bad ist sonntags offen?",
+              "options": [
+                "Hallenbad Mitte: Dienstag bis Sonntag 8–21 Uhr.",
+                "Seebad: Montag bis Samstag, sonntags geschlossen."
+              ],
+              "answer": 0,
+              "why": "Hallenbad Mitte는 화요일부터 일요일까지 열어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 4",
+          "text": "Ihr Fahrrad ist kaputt. Sie möchten es reparieren lassen.",
+          "items": [
+            {
+              "q": "Wo bekommen Sie Hilfe für Ihr Fahrrad?",
+              "options": [
+                "Rad am Markt: Neue und gebrauchte Fahrräder. Nur Verkauf.",
+                "Werkstatt am Park: Wir machen Ihr Fahrrad wieder fit."
+              ],
+              "answer": 1,
+              "why": "다시 쓸 수 있게 고쳐 주는 곳은 Werkstatt예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 5",
+          "text": "Sie suchen für eine Nacht ein Zimmer am Bahnhof.",
+          "items": [
+            {
+              "q": "Wo können Sie kurz bleiben?",
+              "options": [
+                "Hotel Gleis: Zwei Minuten zu Fuß vom Bahnhof, auch für eine Nacht.",
+                "Zimmer frei, direkt am Bahnhof. Nur für mindestens sechs Monate."
+              ],
+              "answer": 0,
+              "why": "Hotel Gleis는 하룻밤도 되고, 다른 곳은 적어도 6개월을 계약해야 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · In der Schule",
+          "text": "Bitte im Kurs das Handy ausmachen. In der Pause können Sie telefonieren.",
+          "items": [
+            {
+              "q": "In der Pause dürfen Sie telefonieren.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "In der Pause können Sie telefonieren이라고 허용해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Am Briefkasten",
+          "text": "Der Briefkasten wird montags bis freitags um 17 Uhr geleert. Samstags um 11 Uhr. Sonntags keine Leerung.",
+          "items": [
+            {
+              "q": "Am Samstag wird der Briefkasten um 17 Uhr geleert.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "토요일은 11시고, 17시는 월요일부터 금요일까지예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Am Aufzug",
+          "text": "Aufzug kaputt. Bitte die Treppe nehmen.",
+          "items": [
+            {
+              "q": "Sie können mit dem Aufzug nach oben fahren.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "kaputt은 고장 났다는 뜻이라 계단을 이용해야 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · An der Bücherei",
+          "text": "Heute geschlossen. Bücher bitte in die blaue Box vor der Tür legen.",
+          "items": [
+            {
+              "q": "Sie können heute Bücher zurückgeben.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "도서관은 닫았지만 문 앞 파란 상자에 반납할 수 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Im Hof",
+          "text": "Hier spielen Kinder. Autos bitte nur vor dem Haus parken.",
+          "items": [
+            {
+              "q": "Sie dürfen Ihr Auto im Hof parken.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "nur vor dem Haus이므로 마당이 아니라 건물 앞에만 주차할 수 있어요."
+            }
+          ]
+        }
+      ],
+      "write": [
+        {
+          "title": "Teil 1 · Anmeldung zum Kurs",
+          "prompt": "Sie helfen Lara Koch. Sie wohnt in Kiel, im Blumenweg 4. Sie spricht Spanisch und möchte am Abend Deutsch lernen. Schreiben Sie die fünf Angaben ins Formular: 1. Familienname, 2. Vorname, 3. Wohnort, 4. Straße und Hausnummer, 5. Kurszeit (Morgen oder Abend).",
+          "sample": "1. Koch\n2. Lara\n3. Kiel\n4. Blumenweg 4\n5. Abend",
+          "criteria": [
+            "성 Koch와 이름 Lara를 구분했나요?",
+            "거주 도시, 도로명, 번지를 정확히 옮겼나요?",
+            "희망 수업 시간을 저녁으로 적었나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Einladung zum Kaffee",
+          "prompt": "Sie sind neu im Haus. Schreiben Sie Ihrer Nachbarin Frau Beck eine Nachricht. Laden Sie sie zum Kaffee ein. Nennen Sie Tag und Uhrzeit. Sagen Sie, wo Sie wohnen. Schreiben Sie etwa 30 Wörter mit Anrede und Gruß.",
+          "sample": "Liebe Frau Beck,\nich bin neu hier und möchte Sie zum Kaffee einladen. Haben Sie am Sonntag um drei Uhr Zeit? Ich wohne im ersten Stock links.\nViele Grüße\nLara",
+          "criteria": [
+            "이웃을 커피에 초대했나요?",
+            "요일과 시각, 거주 위치를 모두 밝혔나요?",
+            "Frau Beck에 맞게 인사와 존칭을 사용했나요?"
+          ]
+        }
+      ],
+      "speak": [
+        {
+          "title": "Teil 1 · Im Sprachkurs",
+          "prompt": "Stellen Sie sich der Gruppe vor: Name, Alter, Heimatland, Wohnort, Sprachen, Beruf und Hobby. Buchstabieren Sie Ihren Familiennamen und nennen Sie Ihre Hausnummer. Sie können einen Namen erfinden.",
+          "sample": "Hallo, ich heiße Mina Lee und bin 24 Jahre alt. Ich komme aus Korea und wohne in Kiel. Ich spreche Koreanisch und etwas Deutsch. Ich bin Studentin und lese gern. Lee schreibt man L, E, E. Meine Hausnummer ist zwölf.",
+          "criteria": [
+            "기본 정보와 취미를 간단한 문장으로 소개했나요?",
+            "성의 철자와 번지를 알아듣게 말했나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Der Kurs",
+          "prompt": "Fragen Sie eine andere Person nach der Kurszeit und dem Kursbuch. Antworten Sie dann auf zwei Fragen: Wie kommen Sie zum Kurs? Wo sitzen Sie gern?",
+          "sample": "Wann beginnt der Kurs? Wie heißt unser Kursbuch? Ich komme mit dem Bus. Ich sitze gern am Fenster.",
+          "criteria": [
+            "수업 시각과 교재 이름을 각각 질문했나요?",
+            "교통수단과 앉고 싶은 곳을 묻는 질문에 답했나요?"
+          ]
+        },
+        {
+          "title": "Teil 3 · Im Kursraum",
+          "prompt": "Bitten Sie um einen Stift und um Hilfe mit einem Wort. Antworten Sie dann: „Darf ich hier sitzen?“ und „Können Sie bitte das Fenster öffnen?“",
+          "sample": "Haben Sie bitte einen Stift für mich? Können Sie mir bitte das Wort erklären? Ja, der Platz ist noch frei. Natürlich, ich mache das Fenster gleich auf.",
+          "criteria": [
+            "펜과 단어 설명을 정중하게 부탁했나요?",
+            "상대의 요청 두 가지에 자연스럽게 반응했나요?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "시장과 가족 모임",
+      "listen": [
+        {
+          "title": "Teil 1 · Gespräch 1",
+          "text": "Wie viel Käse möchten Sie? – Zweihundert Gramm, bitte. Ach nein, meine Eltern kommen ja auch. Geben Sie mir bitte dreihundert Gramm. – Gern.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wie viel Käse soll es am Ende sein?",
+              "options": [
+                "100 Gramm.",
+                "200 Gramm.",
+                "300 Gramm."
+              ],
+              "answer": 2,
+              "why": "처음에는 200g을 부탁했다가 부모님도 오셔서 300g으로 바꿨어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 2",
+          "text": "Leon, hast du das Geschenk für Oma? – Nein, ich habe nur die Blumen. Das Geschenk hat meine Schwester Nora. – Und Opa? – Der bringt den Kuchen.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wer bringt das Geschenk mit?",
+              "options": [
+                "Nora.",
+                "Leon.",
+                "Opa."
+              ],
+              "answer": 0,
+              "why": "선물은 노라가, 꽃은 레온이, 케이크는 할아버지가 가져와요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 3",
+          "text": "Ist das die Schlange für die Kasse? – Nein, wir warten auf den Fisch. Die Kasse ist da hinten neben dem Brot. – Ah, jetzt sehe ich sie.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wo ist die Kasse?",
+              "options": [
+                "Beim Fisch.",
+                "Beim Brot.",
+                "Beim Gemüse."
+              ],
+              "answer": 1,
+              "why": "neben dem Brot이므로 계산대는 빵 옆에 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 4",
+          "text": "Zahlen wir zusammen? – Ja, gut. Ich habe nur eine Karte dabei. – Hier kann man nur bar zahlen. Zum Glück habe ich noch Geld in der Tasche.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wie kann man hier bezahlen?",
+              "options": [
+                "Nur mit Karte.",
+                "Bar oder mit Karte.",
+                "Nur bar."
+              ],
+              "answer": 2,
+              "why": "nur bar는 현금만 받는다는 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 5",
+          "text": "Wann feiert ihr den Geburtstag? Am Freitag? – Nein, da muss Papa arbeiten. Wir feiern am Samstag. Am Sonntag fahren alle wieder nach Hause.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wann ist die Feier?",
+              "options": [
+                "Am Freitag.",
+                "Am Samstag.",
+                "Am Sonntag."
+              ],
+              "answer": 1,
+              "why": "금요일은 아버지가 일하고 일요일은 모두 돌아가요. 생일 모임은 토요일이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 6",
+          "text": "Was kochen wir für Onkel Rudi? – Er isst kein Fleisch. Wie wäre es mit Fisch? – Lieber nicht. Machen wir doch eine Gemüsesuppe. – Gute Idee!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was kochen die beiden?",
+              "options": [
+                "Eine Gemüsesuppe.",
+                "Fisch.",
+                "Fleisch mit Gemüse."
+              ],
+              "answer": 0,
+              "why": "채소 수프를 만들자는 제안에 Gute Idee라고 동의해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 1",
+          "text": "Der Wochenmarkt ist heute bis vierzehn Uhr geöffnet. Morgen ist Feiertag. Der Markt bleibt morgen geschlossen.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Morgen können Sie auf dem Markt einkaufen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "공휴일인 내일은 장이 열리지 않아요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 2",
+          "text": "Liebe Gäste, heute bekommen Kinder zu jedem Essen ein kleines Eis gratis. Bitte fragen Sie unsere Mitarbeiter.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Ein Eis für Kinder kostet zum Essen nichts.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "gratis는 공짜라는 뜻으로 어린이에게 식사와 함께 아이스크림을 줘요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 3",
+          "text": "Eine Information für unsere Kunden. Ein Mädchen sucht seinen Vater. Die kleine Anna wartet mit uns an der Kasse fünf.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Anna wartet an der Kasse auf ihren Vater.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "아이와 직원이 5번 계산대에서 아버지를 기다려요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 4",
+          "text": "Liebe Kunden, in zehn Minuten beginnt unser Kochkurs. Bitte kommen Sie gleich in den ersten Stock. Die Küche ist neben dem Restaurant.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Der Kochkurs ist im Erdgeschoss.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "장소는 지상층이 아니라 한 층 위인 im ersten Stock예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 1",
+          "text": "Hallo Lin, hier ist Oma. Ich habe morgen früh einen Termin. Komm bitte erst nach dem Mittagessen zu mir. Um drei trinken wir zusammen Kaffee. Bis dann!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wann soll Lin kommen?",
+              "options": [
+                "Am Nachmittag.",
+                "Am Morgen.",
+                "Vor dem Mittagessen."
+              ],
+              "answer": 0,
+              "why": "점심 식사가 끝난 뒤인 오후에 오라고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 2",
+          "text": "Guten Tag, Herr Franz. Hier ist die Bäckerei Stern. Ihr Kuchen ist schon fertig. Wir haben heute bis sechs Uhr offen. Bitte holen Sie ihn in unserem Laden am Markt ab, nicht am Bahnhof.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wohin soll Herr Franz gehen?",
+              "options": [
+                "Zum Bahnhof.",
+                "Zur Post.",
+                "Zur Bäckerei am Markt."
+              ],
+              "answer": 2,
+              "why": "케이크 수령 장소는 역이 아니라 시장에 있는 빵집이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 3",
+          "text": "Hallo Papa, hier ist Emil. Ich komme etwas später. Der Bus fährt heute nicht. Ich nehme jetzt die U-Bahn. Kannst du mich an der Haltestelle Parkstraße abholen?",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Womit fährt Emil jetzt?",
+              "options": [
+                "Mit dem Auto.",
+                "Mit der U-Bahn.",
+                "Mit dem Bus."
+              ],
+              "answer": 1,
+              "why": "버스 운행이 없어 지하철을 탄다고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 4",
+          "text": "Guten Morgen, Frau Kern. Hier ist das Restaurant Rose. Sie haben einen Tisch für sechs Personen reserviert. Wir haben jetzt auch noch zwei Plätze frei. Bitte rufen Sie uns an, wenn Sie den großen Tisch für acht möchten.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was soll Frau Kern tun, wenn sie den großen Tisch möchte?",
+              "options": [
+                "Eine E-Mail schreiben.",
+                "Zum Restaurant kommen.",
+                "Im Restaurant anrufen."
+              ],
+              "answer": 2,
+              "why": "큰 테이블이 필요하면 rufen Sie uns an, 즉 전화하라고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 5",
+          "text": "Hi Max, ich bin im Supermarkt. Die Erdbeeren sind heute sehr teuer. Ich kaufe für den Kuchen lieber Äpfel. Zitronen haben wir ja noch zu Hause. Bis später!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was kauft die Person für den Kuchen?",
+              "options": [
+                "Äpfel.",
+                "Erdbeeren.",
+                "Zitronen."
+              ],
+              "answer": 0,
+              "why": "딸기가 비싸서 사과를 사요. 레몬은 집에 있어요."
+            }
+          ]
+        }
+      ],
+      "read": [
+        {
+          "title": "Teil 1 · Postkarte",
+          "text": "Lieber Luca,\nwir sind seit Mittwoch bei Tante Rita am See. Hier ist es warm. Mama und ich gehen jeden Tag schwimmen. Papa ist noch in Berlin und kommt am Sonntag mit dem Zug. Bis bald!\nDeine Paula",
+          "items": [
+            {
+              "q": "Paulas Vater ist schon am See.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "아버지는 아직 베를린에 있고 일요일에 도착해요."
+            },
+            {
+              "q": "Paula schwimmt jeden Tag mit ihrer Mutter.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "Mama und ich와 jeden Tag를 함께 보면 엄마와 매일 수영한다는 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Einkauf für das Fest",
+          "text": "Hallo Alex,\nwir sind am Abend zehn Erwachsene und vier Kinder. Ich backe zwei Kuchen. Holst du bitte Saft für die Kinder? Wasser haben wir genug. Bitte komm eine Stunde früher, also um fünf. Dann stellen wir die Tische in den Garten.\nDanke, Ben",
+          "items": [
+            {
+              "q": "Vier Kinder kommen zum Fest.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "vier Kinder라고 명시했어요."
+            },
+            {
+              "q": "Alex soll Wasser kaufen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "물은 충분하고 아이들을 위한 주스를 부탁해요."
+            },
+            {
+              "q": "Alex soll schon um 17 Uhr da sein.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "평소보다 한 시간 이른 um fünf, 즉 오후 5시에 오라고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 1",
+          "text": "Sie brauchen für den Geburtstag einen Kuchen ohne Milch.",
+          "items": [
+            {
+              "q": "Wo finden Sie den richtigen Kuchen?",
+              "options": [
+                "Café Nuss: Unsere Apfelkuchen backen wir ohne Milch und Butter.",
+                "Feine Torten mit frischer Milch und Sahne. Heute besonders günstig."
+              ],
+              "answer": 0,
+              "why": "우유 없이 굽는다는 ohne Milch가 조건과 맞아요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 2",
+          "text": "Sie möchten für Ihre Gäste zehn Stühle nur für ein Wochenende mieten.",
+          "items": [
+            {
+              "q": "Wo können Sie Stühle für zwei Tage bekommen?",
+              "options": [
+                "Möbelhaus: Zehn Stühle kaufen, nur neun bezahlen!",
+                "Feste zu Hause: Wir vermieten Tische und Stühle. Auch für zwei Tage."
+              ],
+              "answer": 1,
+              "why": "vermieten은 빌려준다는 뜻이에요. 첫 번째 광고는 구매 조건이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 3",
+          "text": "Sie möchten Ihrer Großmutter Blumen schicken. Sie wohnt in einer anderen Stadt.",
+          "items": [
+            {
+              "q": "Wer kann die Blumen zu Ihrer Großmutter bringen?",
+              "options": [
+                "Blumen am Tor: Bitte im Laden abholen. Wir liefern nicht.",
+                "Rosenpost: Wir schicken Ihren Blumenstrauß in jede Stadt in Deutschland."
+              ],
+              "answer": 1,
+              "why": "Rosenpost는 다른 도시까지 꽃다발을 보내 줘요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 4",
+          "text": "Sie wollen am Samstag mit Ihrem Kind kochen lernen.",
+          "items": [
+            {
+              "q": "Welcher Kochkurs ist für Sie beide?",
+              "options": [
+                "Familienküche: Kinder und Eltern kochen am Samstag zusammen. Anmeldung online.",
+                "Kochschule: Jeden Samstag ein Kurs für Erwachsene ab 18 Jahren."
+              ],
+              "answer": 0,
+              "why": "첫 강좌는 부모와 아이가 함께 참여할 수 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 5",
+          "text": "Sie suchen eine Geburtstagskarte mit einem Foto von Ihrer Familie.",
+          "items": [
+            {
+              "q": "Wo können Sie Ihr eigenes Foto für die Karte benutzen?",
+              "options": [
+                "Postladen: Karten mit Bildern von unserer Stadt.",
+                "Fotoladen: Wir machen aus Ihrem Foto eine Karte. Morgen fertig!"
+              ],
+              "answer": 1,
+              "why": "가족 사진으로 카드를 만들려면 본인 사진을 받는 Fotoladen이 맞아요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Beim Bäcker",
+          "text": "Ab 17 Uhr: Zwei Brötchen zum Preis von einem!",
+          "items": [
+            {
+              "q": "Um 18 Uhr kosten zwei Brötchen zusammen so viel wie sonst eins.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "오후 5시 이후에는 빵 두 개를 한 개 가격에 사요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Im Restaurant",
+          "text": "Hunde müssen draußen warten. Wasser steht vor der Tür.",
+          "items": [
+            {
+              "q": "Sie dürfen Ihren Hund mit ins Restaurant nehmen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "draußen은 밖이라는 뜻이에요. 개는 밖에서 기다려야 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · An der Kasse",
+          "text": "Schnelle Kasse: Nur für Kunden mit höchstens fünf Sachen.",
+          "items": [
+            {
+              "q": "Mit sechs Sachen dürfen Sie hier bezahlen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "höchstens fünf는 최대 다섯 개예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Im Garten",
+          "text": "Bitte nach 22 Uhr keine Musik mehr. Danke, Ihre Nachbarn.",
+          "items": [
+            {
+              "q": "Um 23 Uhr soll es im Garten ruhig sein.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "22시가 지나면 음악을 끄라는 안내예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Auf dem Tisch",
+          "text": "Reserviert ab 19 Uhr für Familie Schulz.",
+          "items": [
+            {
+              "q": "Familie Schulz hat ab sieben Uhr abends einen Tisch.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "19 Uhr와 sieben Uhr abends는 같은 시각이에요."
+            }
+          ]
+        }
+      ],
+      "write": [
+        {
+          "title": "Teil 1 · Tisch bestellen",
+          "prompt": "Sie reservieren für Ihre Freundin Emma Haas einen Tisch. Sie kommt am 12. Mai um 18 Uhr mit ihrem Mann und zwei Kindern. Alle möchten draußen essen. Füllen Sie das Formular aus: 1. Familienname, 2. Datum, 3. Uhrzeit, 4. Personen insgesamt, 5. Platz (drinnen oder draußen).",
+          "sample": "1. Haas\n2. 12. Mai\n3. 18 Uhr\n4. 4 Personen\n5. draußen",
+          "criteria": [
+            "예약자 성, 월·일과 시각을 정확히 썼나요?",
+            "본인과 남편, 자녀 두 명을 합쳐 네 명으로 적었나요?",
+            "야외 좌석을 선택했나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Besuch bei Ihrem Bruder",
+          "prompt": "Sie besuchen Ihren Bruder Tim am Wochenende. Schreiben Sie ihm: Wann kommen Sie an? Was bringen Sie zum Essen mit? Bitten Sie ihn, Sie vom Bahnhof abzuholen. Schreiben Sie etwa 30 Wörter mit Anrede und Gruß.",
+          "sample": "Hallo Tim,\nich komme am Samstag um zwei Uhr an. Ich bringe Brot und einen Salat für uns mit. Kannst du mich bitte am Bahnhof abholen?\nBis bald\nKim",
+          "criteria": [
+            "도착 날짜와 시각을 알렸나요?",
+            "가져갈 음식을 적고 역에 마중 나와 달라고 부탁했나요?",
+            "형제 사이에 자연스러운 인사말과 맺음말을 썼나요?"
+          ]
+        }
+      ],
+      "speak": [
+        {
+          "title": "Teil 1 · Beim Familienfest",
+          "prompt": "Sie sind neu in einer Gruppe. Sagen Sie etwas über Ihren Namen, Ihr Alter, Ihr Land, Ihren Wohnort, Ihre Sprachen, Ihre Arbeit und Ihre Freizeit. Buchstabieren Sie Ihren Wohnort und nennen Sie eine Busnummer. Sie dürfen sich die Angaben ausdenken.",
+          "sample": "Ich heiße Ali und bin 31. Ich komme aus der Türkei und lebe in Bonn. Ich spreche Türkisch und Deutsch. Ich arbeite in einem Hotel. Ich koche gern. Bonn schreibt man B, O, N, N. Ich fahre mit dem Bus Nummer neun.",
+          "criteria": [
+            "출신지와 현재 사는 곳을 구분했나요?",
+            "직업과 취미를 소개하고 지명 철자와 숫자를 또렷하게 말했나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Essen und Trinken",
+          "prompt": "Fragen Sie nach einem Lieblingsessen und einem Getränk zum Frühstück. Antworten Sie: Was essen Sie am Abend? Wer kocht am Wochenende bei Ihnen?",
+          "sample": "Was essen Sie am liebsten? Was trinken Sie zum Frühstück? Abends esse ich oft Reis mit Gemüse. Am Wochenende kocht mein Mann.",
+          "criteria": [
+            "음식과 음료를 각각 물었나요?",
+            "저녁 메뉴와 주말에 요리하는 사람을 각각 말했나요?"
+          ]
+        },
+        {
+          "title": "Teil 3 · Bei Tisch",
+          "prompt": "Bitten Sie um Salz und ein Glas Wasser. Reagieren Sie auf die Bitten: „Geben Sie mir bitte das Brot.“ und „Kann ich noch etwas Reis haben?“",
+          "sample": "Können Sie mir bitte das Salz geben? Ein Glas Wasser, bitte. Hier ist das Brot. Natürlich, nehmen Sie noch etwas Reis!",
+          "criteria": [
+            "소금과 물을 각각 정중하게 요청했나요?",
+            "상대가 청한 빵과 밥에 알맞게 응답했나요?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "기차 여행과 숙소 이용",
+      "listen": [
+        {
+          "title": "Teil 1 · Gespräch 1",
+          "text": "Guten Morgen! Einmal nach Erfurt, bitte. – Hin und zurück? – Nein, nur hin. Zurück fahre ich mit Freunden im Auto. – Das macht neunzehn Euro.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Welche Fahrkarte kauft die Person?",
+              "options": [
+                "Eine einfache Fahrt.",
+                "Eine Hin- und Rückfahrt.",
+                "Eine Karte für die ganze Gruppe."
+              ],
+              "answer": 0,
+              "why": "nur hin은 편도예요. 돌아올 때는 친구들 차를 타요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 2",
+          "text": "Schon zehn nach neun! Haben wir den Zug verpasst? – Nein. Der Zug fährt um halb zehn. Wir haben noch zwanzig Minuten.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wann fährt der Zug ab?",
+              "options": [
+                "Um 9.10 Uhr.",
+                "Um 10.30 Uhr.",
+                "Um 9.30 Uhr."
+              ],
+              "answer": 2,
+              "why": "halb zehn은 9시 반이에요. 9시 10분부터 20분이 남았어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 3",
+          "text": "Wie lange bleiben Sie bei uns? – Heute ist Donnerstag. Am Samstag fahre ich früh wieder weg. – Gut, dann also zwei Nächte.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Für wie viele Nächte braucht der Gast ein Zimmer?",
+              "options": [
+                "Für drei Nächte.",
+                "Für zwei Nächte.",
+                "Für eine Nacht."
+              ],
+              "answer": 1,
+              "why": "목요일 밤과 금요일 밤, 합쳐서 zwei Nächte예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 4",
+          "text": "Entschuldigung, gibt es im Zimmer einen Fernseher? – Leider nicht. Aber Sie haben ein Radio. Der Fernseher steht unten im großen Saal.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was gibt es im Zimmer?",
+              "options": [
+                "Ein Radio.",
+                "Einen Fernseher.",
+                "Ein Radio und einen Fernseher."
+              ],
+              "answer": 0,
+              "why": "객실에는 라디오만 있고 텔레비전은 아래층 홀에 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 5",
+          "text": "Wohin legen wir die Tasche? Unter den Sitz? – Da steht schon mein Koffer. Hier oben ist noch Platz. – Gut, ich lege sie nach oben.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wo ist die Tasche am Ende?",
+              "options": [
+                "Unter dem Sitz.",
+                "Auf dem Sitz.",
+                "Oben über dem Sitz."
+              ],
+              "answer": 2,
+              "why": "아래에는 여행 가방이 있어 작은 가방은 nach oben, 위에 올려요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 6",
+          "text": "Fährt der Bus hier zum See? – Ja, aber nur am Wochenende. Heute, am Montag, müssen Sie mit dem Bus bis zur Post fahren und dort umsteigen.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wo muss man heute umsteigen?",
+              "options": [
+                "Am Bahnhof.",
+                "An der Post.",
+                "Am See."
+              ],
+              "answer": 1,
+              "why": "월요일에는 우체국까지 가서 dort umsteigen, 그곳에서 갈아타야 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 1",
+          "text": "Hier ist der Bahnhof Lingen. Bitte steigen Sie links aus. An der rechten Seite bleiben die Türen zu.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Die Türen auf der rechten Seite gehen auf.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "오른쪽 문은 bleiben … zu라고 했으므로 열리지 않아요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 2",
+          "text": "Verehrte Fahrgäste, der Zug nach Bremen kommt heute zehn Minuten später. Wir bitten um Entschuldigung.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Der Zug nach Bremen kommt pünktlich.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "zehn Minuten später는 10분 늦게 온다는 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 3",
+          "text": "Willkommen an Bord! Auf diesem Schiff ist das Rauchen nur draußen erlaubt. Bitte rauchen Sie nicht im Restaurant.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Draußen auf dem Schiff darf man rauchen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "nur draußen는 야외에서만 가능하다는 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 4",
+          "text": "Achtung an der Haltestelle Museum! Der letzte Bus zum Flughafen fährt heute schon um zwanzig Uhr. Danach fährt kein Bus mehr zum Flughafen.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Nach 20 Uhr gibt es hier heute keinen Bus zum Flughafen mehr.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "오늘 공항행 마지막 버스는 20시이고 그 뒤에는 없어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 1",
+          "text": "Hallo Mira, hier ist Till. Ich sitze schon im Zug, ganz hinten. Im ersten Wagen war kein Platz mehr. Komm bitte in den letzten Wagen, wenn du einsteigst.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "In welchem Wagen ist Till?",
+              "options": [
+                "Im ersten.",
+                "Im letzten.",
+                "In der Mitte des Zuges."
+              ],
+              "answer": 1,
+              "why": "ganz hinten과 im letzten Wagen은 열차 맨 뒤 칸이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 2",
+          "text": "Hier ist die Pension Berg. Sie haben nach dem Frühstück gefragt. Sonntags gibt es das Frühstück von acht bis elf. An den anderen Tagen beginnen wir schon um sieben.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Ab wann kann man am Sonntag frühstücken?",
+              "options": [
+                "Ab 7 Uhr.",
+                "Ab 11 Uhr.",
+                "Ab 8 Uhr."
+              ],
+              "answer": 2,
+              "why": "일요일은 von acht bis elf이므로 시작은 8시예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 3",
+          "text": "Hallo Julia, hier ist Fred. Ich habe den Stadtplan und die Kamera in meinem Rucksack. Kannst du bitte den Regenschirm aus dem Auto holen? Der Himmel ist schon ganz grau.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was soll Julia aus dem Auto holen?",
+              "options": [
+                "Den Regenschirm.",
+                "Den Stadtplan.",
+                "Die Kamera."
+              ],
+              "answer": 0,
+              "why": "지도와 사진기는 이미 배낭에 있어요. 차에서 가져올 건 우산이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 4",
+          "text": "Guten Abend, Herr Rossi, Ihr Taxi ist da. Ich stehe nicht vor dem Hotel, hier ist kein Platz. Bitte gehen Sie einmal um die Ecke zur Apotheke. Dort sehen Sie mein weißes Auto.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wo steht das Taxi?",
+              "options": [
+                "Vor dem Hotel.",
+                "An der Apotheke.",
+                "Hinter dem Bahnhof."
+              ],
+              "answer": 1,
+              "why": "호텔 앞에는 자리가 없어서 약국 쪽으로 오라고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 5",
+          "text": "Hi Alina, hier ist Max. Die Fahrt mit dem Schiff kostet zwölf Euro. Mit unserer Hotelkarte zahlen wir zwei Euro weniger, also nur zehn Euro pro Person. Hast du Lust?",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wie viel bezahlt eine Person mit Hotelkarte?",
+              "options": [
+                "2 Euro.",
+                "12 Euro.",
+                "10 Euro."
+              ],
+              "answer": 2,
+              "why": "기본 요금 12유로에서 2유로가 할인되어 10유로예요."
+            }
+          ]
+        }
+      ],
+      "read": [
+        {
+          "title": "Teil 1 · Urlaub am Meer",
+          "text": "Liebe Jina,\nunser Hotel liegt direkt am Strand. Aus meinem Fenster sehe ich aber nur die Straße. Heute ist es zu kalt zum Baden. Wir gehen nachher ins Museum. Morgen soll es wieder warm sein.\nGrüße aus dem Norden\nTom",
+          "items": [
+            {
+              "q": "Tom sieht das Meer aus seinem Zimmer.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "호텔은 바닷가지만 방 창문에서는 거리만 보여요."
+            },
+            {
+              "q": "Tom möchte heute ins Museum gehen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "nachher ins Museum은 오늘 조금 뒤에 박물관에 간다는 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Antwort vom Hotel",
+          "text": "Guten Tag, Frau Peters,\nein Einzelzimmer ist leider nicht mehr frei. Sie können aber ein Doppelzimmer für 70 Euro pro Nacht bekommen. Das Frühstück kostet extra. Sie können ab 15 Uhr ins Zimmer. Wenn Sie früher kommen, lassen Sie Ihr Gepäck gern an der Rezeption.\nFreundliche Grüße\nHotel Am Bach",
+          "items": [
+            {
+              "q": "Das Hotel hat noch ein Einzelzimmer für Frau Peters.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "1인실은 없고 2인실만 제안해요."
+            },
+            {
+              "q": "Im Preis von 70 Euro ist das Frühstück dabei.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "kostet extra는 별도 요금을 내야 한다는 뜻이에요."
+            },
+            {
+              "q": "Frau Peters kann ihre Tasche schon vor 15 Uhr im Hotel lassen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "일찍 와도 짐은 프런트에 맡길 수 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 1",
+          "text": "Sie sind am Bahnhof und möchten Ihren Koffer für drei Stunden dort lassen.",
+          "items": [
+            {
+              "q": "Wo ist Platz für Ihren Koffer?",
+              "options": [
+                "Koffer-Service: Wir reparieren Ihren Koffer noch heute.",
+                "Schließfächer für kleine und große Taschen. Bis vier Stunden: 2 Euro."
+              ],
+              "answer": 1,
+              "why": "Schließfächer는 물품 보관함으로 3시간 동안 짐을 넣어 둘 수 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 2",
+          "text": "Sie möchten die Altstadt zu Fuß kennenlernen.",
+          "items": [
+            {
+              "q": "Welche Tour machen Sie ohne Bus?",
+              "options": [
+                "Stadtspaziergang: Wir zeigen Ihnen in einer Stunde den Markt und die alten Häuser.",
+                "Im Bus durch unsere Altstadt. Die ganze Fahrt sitzen Sie bequem am Fenster."
+              ],
+              "answer": 0,
+              "why": "zu Fuß는 걸어서라는 뜻이고 Stadtspaziergang은 시내 걷기 관광이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 3",
+          "text": "Sie kommen erst um Mitternacht an und suchen ein Hotel.",
+          "items": [
+            {
+              "q": "Wo können Sie noch so spät ein Zimmer bekommen?",
+              "options": [
+                "Haus Seeblick: Bitte bis spätestens 21 Uhr anreisen.",
+                "Hotel Krone: Unsere Rezeption ist Tag und Nacht geöffnet. Sie können jederzeit anreisen."
+              ],
+              "answer": 1,
+              "why": "자정에도 도착할 수 있는 곳은 밤낮으로 프런트가 열려 있는 Hotel Krone예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 4",
+          "text": "Sie möchten für eine Woche am See ein Boot ohne Motor mieten.",
+          "items": [
+            {
+              "q": "Wo können Sie ein Boot für sieben Tage bekommen?",
+              "options": [
+                "Ruderboote zu vermieten. Preise pro Stunde, Tag oder Woche.",
+                "Mit dem Motorboot über den See. Jeden Tag kurze Fahrten mit Fahrer."
+              ],
+              "answer": 0,
+              "why": "Ruderboote는 노 젓는 배예요. 일주일 단위로 빌릴 수 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 5",
+          "text": "Sie suchen einen Bus für Ihre Reise mit 30 Kollegen.",
+          "items": [
+            {
+              "q": "Welches Angebot ist groß genug für Ihre Gruppe?",
+              "options": [
+                "Ruderboote zu vermieten. Preise pro Stunde, Tag oder Woche.",
+                "Busreisen für Gruppen: 40 Plätze, mit Fahrer. Planen Sie Ihre Fahrt mit uns."
+              ],
+              "answer": 1,
+              "why": "동료들과 함께 31명이므로 40인승이 필요해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Im Zug",
+          "text": "Diese Plätze sind von Köln bis Mainz reserviert. Ab Mainz sind sie frei.",
+          "items": [
+            {
+              "q": "In Mainz können Sie sich auf diese Plätze setzen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "ab Mainz는 마인츠부터 빈자리라는 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Im Hotelzimmer",
+          "text": "Handtuch auf dem Boden: Wir bringen ein frisches. Handtuch am Haken: Sie benutzen es noch einmal.",
+          "items": [
+            {
+              "q": "Für ein sauberes Handtuch legen Sie das alte auf den Boden.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "바닥에 둔 수건은 새것으로 바꿔 준다고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Im Museum",
+          "text": "Fotos ohne Blitz sind erlaubt. Bitte keine Videos machen.",
+          "items": [
+            {
+              "q": "Sie dürfen im Museum einen Film machen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "사진은 플래시 없이 가능하지만 동영상 촬영은 안 돼요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Am Strand",
+          "text": "Achtung! Baden heute verboten. Viel Wind!",
+          "items": [
+            {
+              "q": "Sie können heute hier im Meer schwimmen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "Baden verboten은 수영 금지예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Am Bus",
+          "text": "Fahrräder nur sonntags. Für jedes Rad brauchen Sie eine eigene Fahrkarte.",
+          "items": [
+            {
+              "q": "Am Sonntag brauchen Sie auch für Ihr Fahrrad ein Ticket.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "일요일에 자전거를 싣더라도 자전거용 별도 표가 필요해요."
+            }
+          ]
+        }
+      ],
+      "write": [
+        {
+          "title": "Teil 1 · Fahrräder mieten",
+          "prompt": "Ihr Freund Dani Kim und seine Frau möchten am 3. Juni für einen Tag zwei Fahrräder mieten. Sie holen die Räder um 10 Uhr ab. Schreiben Sie für Dani: 1. Vorname, 2. Familienname, 3. Datum, 4. Zahl der Fahrräder, 5. Abholung um … Uhr.",
+          "sample": "1. Dani\n2. Kim\n3. 3. Juni\n4. 2\n5. 10 Uhr",
+          "criteria": [
+            "이름과 성을 순서대로 썼나요?",
+            "대여 날짜와 자전거 수를 맞췄나요?",
+            "찾으러 가는 시각을 10시로 썼나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Späte Ankunft",
+          "prompt": "Ihr Zug kommt zu spät. Schreiben Sie eine kurze E-Mail an das Hotel Adler. Erklären Sie das Problem, sagen Sie, wann Sie ankommen, und fragen Sie nach dem Schlüssel. Schreiben Sie etwa 30 Wörter mit Anrede und Gruß.",
+          "sample": "Guten Abend,\nmein Zug hat leider zwei Stunden Verspätung. Ich komme erst um elf Uhr abends im Hotel an. Wo kann ich dann meinen Schlüssel bekommen?\nViele Grüße\nSina Jung",
+          "criteria": [
+            "기차 지연을 설명했나요?",
+            "늦어진 도착 시각과 열쇠 수령에 관한 질문을 넣었나요?",
+            "호텔에 보내기 알맞게 인사하고 이름을 남겼나요?"
+          ]
+        }
+      ],
+      "speak": [
+        {
+          "title": "Teil 1 · Auf einer Gruppenreise",
+          "prompt": "Begrüßen Sie die Gruppe. Nennen Sie Ihren Namen, Ihr Alter, Ihre Heimat, Ihren Wohnort, Ihre Sprachen, Ihren Beruf und ein Hobby. Buchstabieren Sie den Vornamen und sagen Sie eine Zimmernummer. Benutzen Sie gern ein Beispiel.",
+          "sample": "Guten Morgen! Ich bin Lisa, 40 Jahre alt. Ich komme aus Italien und wohne in Bern. Ich spreche Italienisch und Deutsch. Ich bin Ärztin und reise gern. Lisa schreibt man L, I, S, A. Ich habe Zimmer achtzehn.",
+          "criteria": [
+            "기본 정보와 일, 취미에 대해 간단히 말했나요?",
+            "이름 철자와 객실 번호를 구분해 발음했나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Urlaub",
+          "prompt": "Fragen Sie eine andere Person: Wohin reist sie gern? Wann hat sie Urlaub? Antworten Sie dann auf diese Fragen: Wie reisen Sie am liebsten? Was machen Sie im Urlaub?",
+          "sample": "Wohin fahren Sie gern? Wann haben Sie Urlaub? Ich fahre am liebsten mit der Bahn. Im Urlaub gehe ich oft wandern.",
+          "criteria": [
+            "상대의 여행지와 휴가 시기를 두 질문으로 물었나요?",
+            "즐겨 이용하는 교통수단과 휴가 때 하는 일을 말했나요?"
+          ]
+        },
+        {
+          "title": "Teil 3 · Auf der Reise",
+          "prompt": "Sie brauchen Hilfe mit einem Koffer und möchten die Uhrzeit wissen. Bitten Sie jemanden darum. Reagieren Sie dann: „Zeigen Sie mir bitte Ihre Fahrkarte.“ und „Darf ich das Fenster zumachen?“",
+          "sample": "Können Sie mir bitte mit dem Koffer helfen? Wie spät ist es bitte? Hier ist meine Fahrkarte. Ja, natürlich, mir ist auch kalt.",
+          "criteria": [
+            "짐을 도와 달라고 하고 시각도 정중하게 물었나요?",
+            "차표 확인과 창문을 닫아도 되느냐는 요청에 답했나요?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "직장 생활과 진료 예약",
+      "listen": [
+        {
+          "title": "Teil 1 · Gespräch 1",
+          "text": "Frau Müller, wann machen Sie heute Pause? – Normalerweise um zwölf. Heute habe ich um zwölf ein Gespräch mit dem Chef. Ich gehe erst um eins essen.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wann macht Frau Müller heute Mittagspause?",
+              "options": [
+                "Um zwölf Uhr.",
+                "Um ein Uhr.",
+                "Um zwei Uhr."
+              ],
+              "answer": 1,
+              "why": "평소에는 12시지만 오늘은 면담 때문에 1시에 점심을 먹어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 2",
+          "text": "Wie geht es Ihnen heute? Tut der Kopf noch weh? – Nein, der Kopf ist wieder gut. Aber ich habe noch Schmerzen im Rücken. – Dann sehen wir uns mal Ihren Rücken an.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wo hat die Person jetzt Schmerzen?",
+              "options": [
+                "Am Rücken.",
+                "Am Kopf.",
+                "Am Fuß."
+              ],
+              "answer": 0,
+              "why": "머리는 괜찮아졌지만 Rücken, 즉 등이 아직 아프다고 말해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 3",
+          "text": "Wo finde ich Herrn Schmitt? Ist er im Büro? – Nein, heute arbeitet er zu Hause. Rufen Sie ihn am besten an. Morgen ist er wieder hier.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wo arbeitet Herr Schmitt heute?",
+              "options": [
+                "Im Büro.",
+                "Im Café.",
+                "Zu Hause."
+              ],
+              "answer": 2,
+              "why": "오늘은 zu Hause에서 일하고 내일 사무실에 와요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 4",
+          "text": "Ich möchte diesen Brief nach Wien schicken. – Das kostet zwei Euro. – Und die Karte? – Einen Euro. – Gut, dann beides bitte.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wie viel kostet die Postkarte allein?",
+              "options": [
+                "3 Euro.",
+                "1 Euro.",
+                "2 Euro."
+              ],
+              "answer": 1,
+              "why": "편지는 2유로이고 엽서 한 장만의 값은 1유로예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 5",
+          "text": "Nimmst du die Tabletten vor dem Essen? – Nein, ich soll erst etwas essen. Dann nehme ich eine Tablette mit Wasser.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wann nimmt die Person die Tablette?",
+              "options": [
+                "Vor dem Essen.",
+                "Beim Essen.",
+                "Nach dem Essen."
+              ],
+              "answer": 2,
+              "why": "erst etwas essen, dann … eine Tablette의 순서를 보면 식후 복용이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 6",
+          "text": "Kann ich am Mittwoch vorbeikommen? – Am Mittwoch ist die Praxis zu. Am Freitag haben wir noch einen Termin um zehn frei. – Ja, den nehme ich.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Für welchen Tag ist der Termin?",
+              "options": [
+                "Am Freitag.",
+                "Am Mittwoch.",
+                "Am Donnerstag."
+              ],
+              "answer": 0,
+              "why": "수요일은 휴진이고 금요일 10시를 제안받아 수락해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 1",
+          "text": "Liebe Kolleginnen und Kollegen, der neue Drucker ist da. Sie finden ihn jetzt direkt vor dem Büro von Frau Schulz, nicht mehr in der Küche.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Der neue Drucker steht vor dem Büro von Frau Schulz.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "새 프린터 위치는 슐츠 씨 사무실 바로 앞이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 2",
+          "text": "Frau Otto, bitte kommen Sie zur Anmeldung und bringen Sie Ihre Karte mit. Alle anderen Patienten warten bitte noch einen Moment.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Alle Patienten sollen sofort zur Anmeldung kommen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "오토 씨만 부르고 나머지 환자들은 잠시 기다리라고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 3",
+          "text": "Die Kantine ist heute wegen einer Feier ab dreizehn Uhr geschlossen. Warmes Essen gibt es nur bis zwölf Uhr dreißig.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Um Viertel vor eins gibt es heute noch warmes Essen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "따뜻한 음식은 12시 30분까지예요. Viertel vor eins는 12시 45분이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 4",
+          "text": "Eine Information für alle Mitarbeiter: Der Bus zum Werk fährt heute von der anderen Straßenseite ab. Bitte gehen Sie über die Straße.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Die Mitarbeiter müssen für den Bus heute auf die andere Straßenseite gehen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "버스 타는 곳이 길 건너편으로 바뀌었어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 1",
+          "text": "Guten Morgen, Jana, hier ist Malik. Ich bin krank und bleibe heute im Bett. Kannst du bitte im Büro den Computer für Frau Held anmachen? Sie kommt um neun. Danke!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was soll Jana im Büro tun?",
+              "options": [
+                "Den Arzt anrufen.",
+                "Das Fenster aufmachen.",
+                "Den Computer einschalten."
+              ],
+              "answer": 2,
+              "why": "den Computer anmachen과 einschalten은 둘 다 컴퓨터를 켠다는 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 2",
+          "text": "Hier ist die Stadtapotheke. Guten Tag, Frau Grimm. Ihre Medikamente sind da. Am Donnerstag haben wir besonders lange auf, bis neun Uhr abends. Am Freitag schließen wir schon um sechs.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Bis wann ist die Apotheke am Donnerstag geöffnet?",
+              "options": [
+                "Bis 21 Uhr.",
+                "Bis 18 Uhr.",
+                "Bis 9 Uhr morgens."
+              ],
+              "answer": 0,
+              "why": "목요일은 neun Uhr abends, 즉 21시까지예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 3",
+          "text": "Hallo Peter, ich habe meine Brille auf deinem Schreibtisch vergessen. Du brauchst sie nicht in mein Büro zu bringen. Bitte leg sie in meinen Schrank. Hier ist viel los. Danke!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wohin soll Peter die Brille legen?",
+              "options": [
+                "Auf seinen Schreibtisch.",
+                "In den Schrank.",
+                "In die Tasche."
+              ],
+              "answer": 1,
+              "why": "지금 안경이 있는 곳은 책상이고, 옮겨 둘 곳은 수납장이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 4",
+          "text": "Guten Tag, Herr Brand. Sie haben bei uns am Montag ein Gespräch für die neue Stelle. Bringen Sie bitte ein Foto mit. Ihren Brief und das Zeugnis haben wir schon.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was soll Herr Brand am Montag mitbringen?",
+              "options": [
+                "Sein Zeugnis.",
+                "Ein Foto.",
+                "Einen Brief."
+              ],
+              "answer": 1,
+              "why": "편지와 증명서는 이미 받았고 새로 가져올 것은 사진이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 5",
+          "text": "Klara, hier ist Theo. Nächste Woche arbeite ich nur an zwei Tagen, am Dienstag und am Donnerstag. Freitag ist mein erster Urlaubstag. Ruf mich doch am Donnerstag im Büro an!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wann soll Klara im Büro anrufen?",
+              "options": [
+                "Am Freitag.",
+                "Am Dienstag.",
+                "Am Donnerstag."
+              ],
+              "answer": 2,
+              "why": "목요일에 사무실로 전화해 달라고 마지막에 부탁해요."
+            }
+          ]
+        }
+      ],
+      "read": [
+        {
+          "title": "Teil 1 · Zettel für die Kollegin",
+          "text": "Guten Morgen Ada,\nich bin bis 11 Uhr bei einem Kunden. Um 10 Uhr kommt ein Paket für mich. Nimm es bitte an und leg es auf meinen Tisch. Ich mache das Paket später selbst auf.\nDanke, Farid",
+          "items": [
+            {
+              "q": "Farid ist um zehn Uhr bei einem Kunden.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "11시까지 고객을 만나므로 10시에는 고객과 있어요."
+            },
+            {
+              "q": "Ada soll das Paket für Farid öffnen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "택배는 나중에 파리드가 직접 열겠다고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · E-Mail aus der Praxis",
+          "text": "Liebe Frau Han,\nIhr nächster Termin ist am 7. März um 8 Uhr. Bitte kommen Sie schon um 7.45 Uhr und bringen Sie Ihre Karte mit. Die Praxis ist umgezogen. Unsere neue Adresse ist Bahnhofstraße 16, gegenüber der Post. Der Eingang ist im Hof.\nIhr Praxisteam",
+          "items": [
+            {
+              "q": "Frau Han soll erst um acht Uhr da sein.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "진료는 8시지만 7시 45분에 오라고 해요."
+            },
+            {
+              "q": "Die Praxis ist jetzt in der Bahnhofstraße.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "새 주소는 Bahnhofstraße 16이에요."
+            },
+            {
+              "q": "Die Tür zur Praxis ist im Hof.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "Eingang은 입구이고, 위치는 im Hof라고 안내해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 1",
+          "text": "Sie suchen eine Arbeit nur am Vormittag.",
+          "items": [
+            {
+              "q": "Welche Arbeitszeit ist richtig für Sie?",
+              "options": [
+                "Wir suchen Hilfe im Büro. Montag bis Freitag von 8 bis 12 Uhr.",
+                "Kleines Hotel sucht eine Person für die Rezeption, täglich 16 bis 22 Uhr."
+              ],
+              "answer": 0,
+              "why": "오전 근무는 8시부터 12시까지인 사무실 일이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 2",
+          "text": "Ihre Tochter ist krank. Sie möchten mit ihr zu einem Arzt für Kinder gehen.",
+          "items": [
+            {
+              "q": "Welche Praxis ist für Ihre Tochter richtig?",
+              "options": [
+                "Dr. Schneider, Kinderarzt. Bitte vorher anrufen.",
+                "Praxis Dr. Frank, nur für Erwachsene. Termine auch am Samstag."
+              ],
+              "answer": 0,
+              "why": "Kinderarzt는 소아과 의사예요. 다른 곳은 성인만 진료해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 3",
+          "text": "Sie möchten in der Mittagspause etwas Warmes essen. Sie haben nur 20 Minuten Zeit.",
+          "items": [
+            {
+              "q": "Wo bekommen Sie schnell etwas Warmes?",
+              "options": [
+                "Café Pause: Kalte Brote und Salate für das Büro.",
+                "Suppenbar: Täglich drei heiße Suppen. Sofort zum Mitnehmen."
+              ],
+              "answer": 1,
+              "why": "바로 포장할 수 있는 따뜻한 수프가 상황에 맞아요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 4",
+          "text": "Sie brauchen ein Foto für den neuen Ausweis und möchten es heute sofort mitnehmen.",
+          "items": [
+            {
+              "q": "Wo bekommen Sie sofort ein Bild für Ihren Ausweis?",
+              "options": [
+                "Foto Blitz: Bilder für Pass und Ausweis. In fünf Minuten fertig.",
+                "Studio West: Schöne Familienbilder, fertig in einer Woche."
+              ],
+              "answer": 0,
+              "why": "신분증 사진을 5분 만에 받을 수 있는 곳은 Foto Blitz예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 5",
+          "text": "Sie suchen einen Computerkurs für Anfänger am Wochenende.",
+          "items": [
+            {
+              "q": "Wo lernen Sie am Samstag den Computer kennen?",
+              "options": [
+                "PC-Schule: Sie kennen den Computer schon gut? Lernen Sie bei uns neue Programme kennen. Freitags 18 Uhr.",
+                "PC-Treff: Ihr erster Tag am Computer. Jeden Samstag ab 10 Uhr."
+              ],
+              "answer": 1,
+              "why": "PC-Treff는 처음 배우는 사람을 위한 토요일 수업이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Vor der Praxis",
+          "text": "Die Praxis ist heute geschlossen. In dringenden Fällen bitte bei Dr. Klein in der Marktstraße anrufen.",
+          "items": [
+            {
+              "q": "Man kann heute hier ohne Termin zum Arzt gehen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "오늘은 휴진이므로 이곳에서 진료받을 수 없어요. 급하면 다른 의사에게 전화하라는 안내예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Am Schrank",
+          "text": "Nur für Mitarbeiter. Jacken von Besuchern bitte an der Rezeption abgeben.",
+          "items": [
+            {
+              "q": "Besucher dürfen hier ihre Jacken aufhängen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "직원 전용이라 방문객 외투는 프런트에 맡겨야 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · In der Kantine",
+          "text": "Mittagsmenü 8 Euro. Ein Getränk ist im Preis enthalten.",
+          "items": [
+            {
+              "q": "Zum Menü bekommen Sie ein Getränk ohne Aufpreis.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "im Preis enthalten은 가격에 포함되어 따로 돈을 내지 않아도 된다는 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Am Kopierer",
+          "text": "Papier leer? Neues Papier finden Sie im Schrank neben der Tür.",
+          "items": [
+            {
+              "q": "Im Schrank neben der Tür gibt es Papier.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "문 옆 수납장에 새 종이가 있다고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Vor dem Labor",
+          "text": "Essen und Trinken verboten. Bitte auch keinen Kaffee mitnehmen.",
+          "items": [
+            {
+              "q": "Sie dürfen mit einer Tasse Kaffee ins Labor gehen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "커피도 가져가지 말라는 문구가 있어요."
+            }
+          ]
+        }
+      ],
+      "write": [
+        {
+          "title": "Teil 1 · Neue Mitarbeiterin",
+          "prompt": "Ihre Kollegin Lisa Berger arbeitet ab 1. April in der Küche. Sie wohnt in der Bachstraße 8 in Mainz. Sie kommt mit dem Fahrrad. Füllen Sie aus: 1. Vorname, 2. Nachname, 3. Wohnort, 4. Erster Arbeitstag, 5. Weg zur Arbeit (Bus, Rad oder Auto).",
+          "sample": "1. Lisa\n2. Berger\n3. Mainz\n4. 1. April\n5. Rad",
+          "criteria": [
+            "이름과 성을 나눠 적었나요?",
+            "도시와 첫 출근일을 정확히 썼나요?",
+            "자전거에 해당하는 항목을 골랐나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Heute krank",
+          "prompt": "Sie können heute nicht arbeiten. Schreiben Sie Ihrem Chef Herrn Roth: Warum kommen Sie nicht? Wie lange bleiben Sie zu Hause? Wer kann heute Ihre Arbeit machen? Schreiben Sie etwa 30 Wörter mit Anrede und Gruß.",
+          "sample": "Sehr geehrter Herr Roth,\nich habe Fieber und kann heute nicht kommen. Ich bleibe zwei Tage zu Hause. Frau Meier kann heute meine Arbeit machen.\nMit freundlichen Grüßen\nLeo Wolf",
+          "criteria": [
+            "결근 이유와 예상 기간이 구체적인가요?",
+            "오늘 대신 일할 사람을 명시했나요?",
+            "상사에게 적절한 호칭과 맺음말을 썼나요?"
+          ]
+        }
+      ],
+      "speak": [
+        {
+          "title": "Teil 1 · Am ersten Arbeitstag",
+          "prompt": "Sie lernen Ihr Team kennen. Sagen Sie Ihren Namen, Ihr Alter und etwas zu Land, Wohnort, Sprachen, Beruf und Hobby. Buchstabieren Sie Ihren Nachnamen und nennen Sie eine erfundene Telefonnummer.",
+          "sample": "Hallo, mein Name ist Ben Roth. Ich bin 28 Jahre alt, komme aus Österreich und wohne in Köln. Ich spreche Deutsch und Englisch. Ich bin Koch. In meiner Freizeit spiele ich Tennis. Roth schreibt man R, O, T, H. Meine Nummer ist null, drei, null, zwei, eins, vier, fünf.",
+          "criteria": [
+            "새 동료에게 직업과 취미를 포함해 자신을 소개했나요?",
+            "성의 철자와 가상 전화번호를 분명히 읽었나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Die Arbeit",
+          "prompt": "Fragen Sie nach dem Arbeitsplatz und dem Arbeitsbeginn. Antworten Sie dann auf die Fragen: Wie lange ist Ihre Pause? Was machen Sie nach der Arbeit?",
+          "sample": "Wo arbeiten Sie? Wann fangen Sie morgens an? Meine Pause dauert dreißig Minuten. Nach der Arbeit gehe ich oft spazieren.",
+          "criteria": [
+            "근무 장소와 시작 시각에 관한 질문을 했나요?",
+            "휴식 시간의 길이와 퇴근 후 활동을 각각 답했나요?"
+          ]
+        },
+        {
+          "title": "Teil 3 · Im Büro",
+          "prompt": "Bitten Sie einen Kollegen um einen Briefumschlag und um Hilfe mit dem Drucker. Reagieren Sie: „Haben Sie bitte einen Moment Zeit?“ und „Können Sie die Tür zumachen?“",
+          "sample": "Haben Sie bitte einen Briefumschlag für mich? Können Sie mir bitte mit dem Drucker helfen? Ja, was brauchen Sie? Natürlich, ich mache die Tür zu.",
+          "criteria": [
+            "봉투와 프린터 도움을 각각 요청했나요?",
+            "시간을 내 달라는 부탁과 문을 닫아 달라는 부탁에 답했나요?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "주말 운동과 문화 활동",
+      "listen": [
+        {
+          "title": "Teil 1 · Gespräch 1",
+          "text": "Wollen wir heute ins Kino? – Bei dem Wetter? Lass uns lieber im Park Fußball spielen! – Ich habe aber keinen Ball. – Ich schon! – Super, dann spielen wir.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was machen die beiden heute?",
+              "options": [
+                "Sie gehen ins Kino.",
+                "Sie gehen schwimmen.",
+                "Sie spielen Fußball."
+              ],
+              "answer": 2,
+              "why": "영화관을 제안했지만 공이 있어서 결국 축구를 하기로 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 2",
+          "text": "Wie komme ich zur Sporthalle? – Gehen Sie an der Ampel nach links. Die Halle ist dann gleich rechts neben der Schule. – Danke schön.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wohin muss man an der Ampel gehen?",
+              "options": [
+                "Nach rechts.",
+                "Nach links.",
+                "Geradeaus."
+              ],
+              "answer": 1,
+              "why": "신호등에서는 왼쪽으로 가야 해요. 오른쪽은 그 뒤에 나오는 체육관 위치예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 3",
+          "text": "Gibt es für heute Abend noch zwei Plätze? – Vorn ist alles voll. Hinten habe ich noch zwei Plätze, direkt nebeneinander. – Die nehme ich gern.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wo sind die beiden Plätze?",
+              "options": [
+                "Hinten.",
+                "Vorn.",
+                "In der Mitte."
+              ],
+              "answer": 0,
+              "why": "앞자리는 다 찼고 뒤쪽 나란한 두 자리를 사요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 4",
+          "text": "Nimmst du deine Gitarre mit ins Ferienhaus? – Nein, sie ist zu groß. Ich nehme nur meine kleine Flöte mit. Im Haus gibt es auch ein Klavier.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Welches Instrument nimmt die Person mit?",
+              "options": [
+                "Ein Klavier.",
+                "Eine Gitarre.",
+                "Eine Flöte."
+              ],
+              "answer": 2,
+              "why": "가져가는 건 작은 플루트예요. 피아노는 이미 집에 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 5",
+          "text": "Hast du den Film gestern gesehen? – Nein, ich hatte viel zu tun. Ich sehe ihn morgen mit meiner Schwester. – Morgen ist doch Montag. – Ja, genau.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "An welchem Tag sehen die Geschwister den Film?",
+              "options": [
+                "Am Montag.",
+                "Am Samstag.",
+                "Am Sonntag."
+              ],
+              "answer": 0,
+              "why": "형제자매와 영화를 보는 내일이 월요일이라고 확인해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Gespräch 6",
+          "text": "Die schwarzen Schuhe sind zu klein. Haben Sie die auch in Größe vierzig? – Ja, hier. – Die passen gut. Ich kaufe sie!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Welche Schuhgröße passt?",
+              "options": [
+                "Größe 14.",
+                "Größe 40.",
+                "Größe 44."
+              ],
+              "answer": 1,
+              "why": "vierzig은 40이에요. 그 사이즈를 신어 보고 잘 맞는다고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 1",
+          "text": "Willkommen zum Stadtfest. Das Konzert beginnt erst um sechs Uhr. Bis dahin können die Kinder vor der Bühne tanzen.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Das Konzert hat schon angefangen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "erst um sechs는 6시가 되어야 시작한다는 말이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 2",
+          "text": "Eine Nachricht für unsere Gäste: Wegen des Regens zeigen wir den Film heute nicht im Garten, sondern im großen Saal. Ihre Karten sind auch dort gültig.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Mit Ihrer Karte können Sie den Film heute im Saal sehen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "비로 상영 장소가 실내로 바뀌었지만 기존 표를 쓸 수 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 3",
+          "text": "Guten Morgen im Sportzentrum! Das kleine Becken ist heute nur für den Schwimmkurs geöffnet. Alle anderen Gäste schwimmen bitte im großen Becken.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Heute können alle Gäste im kleinen Becken schwimmen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "작은 수영장은 강습 전용이고 다른 사람은 큰 수영장을 이용해야 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Durchsage 4",
+          "text": "Liebe Besucher, heute ist der erste Sonntag im Monat. Deshalb ist der Eintritt in alle Räume unseres Museums frei.",
+          "plays": 1,
+          "items": [
+            {
+              "q": "Heute kostet der Besuch im Museum nichts.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "der Eintritt ist frei는 무료입장이란 뜻이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 1",
+          "text": "Hallo Finn, hier ist Carla. Morgen treffen wir uns zum Laufen. Denk bitte an deine Flasche Wasser. Die Handtücher bringe ich mit. Bis morgen früh!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was soll Finn mitnehmen?",
+              "options": [
+                "Eine Flasche Wasser.",
+                "Ein Handtuch.",
+                "Einen Ball."
+              ],
+              "answer": 0,
+              "why": "핀이 챙길 것은 물이고 수건은 카를라가 가져와요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 2",
+          "text": "Hallo Frau Braun, hier ist der Musikverein. Die Probe beginnt heute schon um Viertel nach fünf am Nachmittag. Um sechs kommen die Gäste. Bitte seien Sie pünktlich!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wann beginnt die Probe?",
+              "options": [
+                "Um 17.45 Uhr.",
+                "Um 18 Uhr.",
+                "Um 17.15 Uhr."
+              ],
+              "answer": 2,
+              "why": "Viertel nach fünf는 5시 15분이에요. 6시는 손님이 오는 시각이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 3",
+          "text": "Hallo Sofie, hier ist Jan. Der Eintritt ins Kino kostet acht Euro. Ich habe zwei Karten gekauft. Deine Karte ist ein Geschenk zum Geburtstag. Du brauchst mir kein Geld zu geben!",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wie viel soll Sofie Jan für ihre Karte geben?",
+              "options": [
+                "Acht Euro.",
+                "Nichts.",
+                "Sechzehn Euro."
+              ],
+              "answer": 1,
+              "why": "생일 선물이라서 kein Geld, 즉 돈을 주지 않아도 돼요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 4",
+          "text": "Guten Tag, hier ist die Bücherei. Sie haben bei uns Ihren grauen Schal vergessen. Sie können ihn bis Samstag an der Information abholen. Am Sonntag haben wir zu.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Was liegt für die Person in der Bücherei?",
+              "options": [
+                "Ein Schal.",
+                "Eine Jacke.",
+                "Ein Buch."
+              ],
+              "answer": 0,
+              "why": "찾아가라고 한 물건은 grauer Schal, 회색 목도리예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Nachricht 5",
+          "text": "Hi Lucy, hier ist Rami. Zum Picknick treffen wir uns nicht am See. Am Eingang zum Park ist es zu voll. Komm bitte zu der großen Uhr auf dem Marktplatz. Von da gehen wir zusammen los.",
+          "plays": 2,
+          "items": [
+            {
+              "q": "Wo treffen sich Lucy und Rami?",
+              "options": [
+                "Am See.",
+                "Am Parkeingang.",
+                "An der Uhr auf dem Marktplatz."
+              ],
+              "answer": 2,
+              "why": "호수와 공원 입구가 아니라 시장 광장의 큰 시계 앞에서 만나요."
+            }
+          ]
+        }
+      ],
+      "read": [
+        {
+          "title": "Teil 1 · Gruß vom Sportplatz",
+          "text": "Hi Elias,\nwir spielen heute nicht gegen die Mannschaft aus Bremen. Die Gäste aus Bremen kommen erst nächste Woche. Heute spielen wir gegen Hamburg. Mein Bruder ist auch hier. Er macht Fotos für unsere Webseite. Kommst du noch?\nPia",
+          "items": [
+            {
+              "q": "Heute spielt Pias Mannschaft gegen Bremen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "브레멘과는 다음 주에 경기하고 오늘 상대는 함부르크예요."
+            },
+            {
+              "q": "Pias Bruder fotografiert das Spiel.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "오빠나 남동생이 웹사이트에 올릴 사진을 찍는다고 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 1 · Brief der Musikschule",
+          "text": "Liebe Eltern,\nam Freitag spielen die Kinder im Rathaus. Die Kinder müssen um 16 Uhr da sein, die Eltern können ab 16.30 Uhr in den Saal. Das Konzert dauert von 17 bis 18 Uhr. Bringen Sie gern Freunde mit! Es gibt genug Plätze.\nIhre Musikschule",
+          "items": [
+            {
+              "q": "Die Kinder müssen früher kommen als die Eltern.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "아이들은 16시에 와야 하고 부모는 16시 30분부터 입장해요."
+            },
+            {
+              "q": "Das Konzert dauert zwei Stunden.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "17시부터 18시까지이므로 한 시간이에요."
+            },
+            {
+              "q": "Auch Freunde dürfen zum Konzert kommen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "Bringen Sie gern Freunde mit라고 친구도 초대해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 1",
+          "text": "Sie können noch nicht schwimmen und suchen einen Kurs für Erwachsene.",
+          "items": [
+            {
+              "q": "Welcher Schwimmkurs ist für Sie?",
+              "options": [
+                "Schwimmen lernen ab 18: Wir beginnen im kleinen Becken. Keine Erfahrung nötig.",
+                "Schwimmtraining für Erwachsene: Sie schwimmen schon gut und möchten schneller werden?"
+              ],
+              "answer": 0,
+              "why": "수영 경험이 없어도 되는 기초 과정은 첫 번째예요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 2",
+          "text": "Sie möchten mit Freunden draußen einen Film sehen.",
+          "items": [
+            {
+              "q": "Wo gibt es Filme im Freien?",
+              "options": [
+                "Filmnacht im Stadtkino: Alle Filme laufen im großen Saal.",
+                "Kino unter Bäumen: Jeden Freitag ein Film im Park. Bitte eine Decke mitbringen."
+              ],
+              "answer": 1,
+              "why": "공원에서 열리는 영화 상영회가 야외 조건에 맞아요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 3",
+          "text": "Sie möchten am Sonntagmorgen mit anderen Menschen Rad fahren.",
+          "items": [
+            {
+              "q": "Welche Gruppe fährt am Vormittag los?",
+              "options": [
+                "Radtour am Sonntag: Start um neun Uhr am Rathaus. Neue Gäste willkommen!",
+                "Fahrradgruppe West: Am Sonntag fahren wir um 16 Uhr zum See."
+              ],
+              "answer": 0,
+              "why": "오전 일정은 시청 앞에서 9시에 출발하는 자전거 모임이에요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 4",
+          "text": "Sie möchten tanzen lernen, haben aber keinen Partner.",
+          "items": [
+            {
+              "q": "Wo können Sie auch allein mitmachen?",
+              "options": [
+                "Tanzkurs für Paare. Bitte immer zu zweit anmelden.",
+                "Tanzabend für Anfänger. Kommen Sie allein oder zu zweit!"
+              ],
+              "answer": 1,
+              "why": "allein 또는 zu zweit이므로 혼자서도 참가할 수 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Suche 5",
+          "text": "Sie wollen Ihre alte Gitarre verkaufen.",
+          "items": [
+            {
+              "q": "Welcher Laden kauft Ihre Gitarre?",
+              "options": [
+                "Musikladen: Wir kaufen gebrauchte Instrumente. Bringen Sie Ihre Gitarre einfach vorbei.",
+                "Gitarren zu vermieten: Lernen Sie bei uns Ihre ersten Lieder!"
+              ],
+              "answer": 0,
+              "why": "오래된 기타를 팔려면 중고 악기를 매입하는 곳에 가야 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Im Theater",
+          "text": "Nach Beginn der Vorstellung kommen Sie erst in der Pause in den Saal.",
+          "items": [
+            {
+              "q": "Wenn Sie zu spät kommen, müssen Sie bis zur Pause warten.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "공연이 시작되면 쉬는 시간이 되어야 입장할 수 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Am Tennisplatz",
+          "text": "Heute Training für Kinder. Erwachsene bitte nur auf Platz drei spielen.",
+          "items": [
+            {
+              "q": "Erwachsene dürfen heute auf Platz eins spielen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "성인은 3번 코트에서만 경기하도록 되어 있어요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Am See",
+          "text": "Bitte lassen Sie die Boote hier. Zu Fuß geht es in zehn Minuten zum Café.",
+          "items": [
+            {
+              "q": "Vom See bis zum Café läuft man etwa zehn Minuten.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "zu Fuß와 läuft man은 걸어서 이동한다는 뜻이고 약 10분 걸려요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · In der Bücherei",
+          "text": "Zeitungen bitte nur hier lesen. Bücher können Sie vier Wochen mit nach Hause nehmen.",
+          "items": [
+            {
+              "q": "Zeitungen dürfen Sie für vier Wochen ausleihen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "4주 대출은 책에만 해당해요. 신문은 여기서만 읽어야 해요."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · An der Garderobe",
+          "text": "Jacken und große Taschen bitte hier abgeben. Kleine Taschen dürfen mit in den Saal.",
+          "items": [
+            {
+              "q": "Alle Taschen müssen hier bleiben.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "작은 가방은 가지고 들어갈 수 있으므로 모든 가방을 맡길 필요는 없어요."
+            }
+          ]
+        }
+      ],
+      "write": [
+        {
+          "title": "Teil 1 · Sportverein",
+          "prompt": "Sie helfen Ihrem Freund Timo Horn. Er ist 29 Jahre alt, wohnt in Essen und will montags Tennis spielen. Er hat nur abends Zeit. Tragen Sie ein: 1. Familienname, 2. Alter, 3. Stadt, 4. Sportart, 5. Wochentag.",
+          "sample": "1. Horn\n2. 29\n3. Essen\n4. Tennis\n5. Montag",
+          "criteria": [
+            "이름 대신 성을 적고 나이를 맞췄나요?",
+            "도시와 운동 종목을 바르게 적었나요?",
+            "요일 칸에 시간대가 아니라 월요일을 적었나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Zwei Karten",
+          "prompt": "Sie haben zwei Karten für ein Konzert. Schreiben Sie Ihrer Freundin Elena: Laden Sie sie ein, nennen Sie Tag und Uhrzeit und machen Sie einen Vorschlag für den Treffpunkt. Schreiben Sie etwa 30 Wörter mit Anrede und Gruß.",
+          "sample": "Liebe Elena,\nich habe zwei Karten für ein Konzert. Kommst du mit? Es ist am Freitag um acht Uhr abends. Treffen wir uns vor dem Rathaus?\nLiebe Grüße\nMara",
+          "criteria": [
+            "친구에게 함께 가자고 제안했나요?",
+            "공연 요일과 시각을 정확히 썼나요?",
+            "만날 장소를 정하고 인사로 마무리했나요?"
+          ]
+        }
+      ],
+      "speak": [
+        {
+          "title": "Teil 1 · Im Sportverein",
+          "prompt": "Stellen Sie sich im Verein kurz vor: Name, Alter, Herkunft, Wohnort, Sprachen, Beruf und Freizeit. Buchstabieren Sie den Namen Ihrer Stadt und nennen Sie eine erfundene Mitgliedsnummer.",
+          "sample": "Hallo zusammen! Ich bin Hanna, 36 Jahre alt. Ich komme aus Deutschland und lebe in Ulm. Ich spreche Deutsch und Polnisch. Ich bin Verkäuferin und tanze gern. Ulm schreibt man U, L, M. Meine Mitgliedsnummer ist drei, acht, zwei.",
+          "criteria": [
+            "출신지와 직업, 취미 등 자기소개 정보를 말했나요?",
+            "도시 이름 철자와 가상 회원 번호를 또렷하게 읽었나요?"
+          ]
+        },
+        {
+          "title": "Teil 2 · Freizeit",
+          "prompt": "Fragen Sie nach dem Lieblingssport und einem Hobby am Wochenende. Antworten Sie dann: Mit wem gehen Sie ins Kino? Wie oft hören Sie Musik?",
+          "sample": "Welchen Sport mögen Sie am liebsten? Was machen Sie gern am Wochenende? Ich gehe mit Freunden ins Kino. Musik höre ich jeden Tag.",
+          "criteria": [
+            "선호하는 운동과 주말 취미를 따로 물었나요?",
+            "누구와 가는지, 얼마나 자주 하는지 묻는 질문에 맞게 대답했나요?"
+          ]
+        },
+        {
+          "title": "Teil 3 · Beim Picknick",
+          "prompt": "Bitten Sie jemanden um einen Apfel und um Hilfe mit der Decke. Antworten Sie dann: „Kann ich bitte ein Stück Kuchen haben?“ und „Darf ich Ihren Ball nehmen?“",
+          "sample": "Geben Sie mir bitte einen Apfel. Können Sie mir bitte mit der Decke helfen? Ja, hier ist ein Stück Kuchen. Den Ball brauche ich gerade selbst. Es tut mir leid.",
+          "criteria": [
+            "두 가지 부탁에 공손한 표현을 썼나요?",
+            "요청에 맞게 승낙하거나 정중하게 거절했나요?"
+          ]
+        }
+      ]
+    }
+  ]
+}
