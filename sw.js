@@ -4,6 +4,9 @@ const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
 const DICTIONARY_ROUTE_CACHE = 'vocab-master-dictionary-routes-v1';
 const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';
 const GERMAN_DICTIONARY_CACHE = 'vocab-master-german-dictionary-v1';
+const GERMAN_CATALOG_CACHE = 'vocab-master-german-catalog-v1';
+const GERMAN_CATALOG_PATH = 'data/german-dictionary/manifest.json';
+const GERMAN_LEGACY_SHELLS = ['vocab-master-shell-v100-dictionary-search-ui', 'vocab-master-shell-v99-german-dictionary'];
 const PACKAGE_CACHE = 'vocab-master-packages';
 const QUESTION_CACHE = 'vocab-master-questions';
 // The expanded banks keep their own cache so a first online visit to the
@@ -73,11 +76,38 @@ self.addEventListener('install', event => {
   })());
 });
 
+async function validGermanCatalog(response) {
+  if (!response?.ok) return false;
+  try {
+    const m = await response.clone().json();
+    return m?.version===1 && m.language==='de' && typeof m.revision==='string' &&
+      /^[A-Za-z0-9_-]{1,40}$/.test(m.revision) && Array.isArray(m.prefix) && Array.isArray(m.exact);
+  } catch (_) { return false; }
+}
+
+async function legacyGermanCatalog(key, names) {
+  for (const name of GERMAN_LEGACY_SHELLS) {
+    if (!names.includes(name)) continue;
+    const response = await (await caches.open(name)).match(key);
+    if (await validGermanCatalog(response)) return {name, response};
+  }
+  return null;
+}
+
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const names = await caches.keys();
-    // Data lives outside the shell. Never evict old question banks, wordbooks or dictionaries here.
-    await Promise.all(names.filter(name => name.startsWith('vocab-master-shell-') && name !== CACHE_VERSION)
+    // Earlier shells stored the German catalog alongside code, but shards were already independent.
+    let preserveLegacy;
+    const key = new Request(new URL(GERMAN_CATALOG_PATH, SCOPE));
+    const legacy = await legacyGermanCatalog(key, names);
+    if (legacy) {
+      try {
+        const catalog = await caches.open(GERMAN_CATALOG_CACHE);
+        if (!(await validGermanCatalog(await catalog.match(key)))) await catalog.put(key, legacy.response);
+      } catch (_) { preserveLegacy = legacy.name; } // Keep the last usable catalog if migration cannot write.
+    }
+    await Promise.all(names.filter(name => name.startsWith('vocab-master-shell-') && name !== CACHE_VERSION && name !== preserveLegacy)
       .map(name => caches.delete(name)));
     await self.clients.claim();
   })());
@@ -145,23 +175,20 @@ self.addEventListener('fetch', event => {
   }
   // Keep the catalog fresh even when a data-only release does not bump the shell.
   // A deployment error must not replace the last usable copy with an HTML error page.
-  if(relative==='data/german-dictionary/manifest.json'){
+  if(relative===GERMAN_CATALOG_PATH){
     event.respondWith((async()=>{
-      const cache=await caches.open(CACHE_VERSION), key=new Request(url.origin+url.pathname);
+      const cache=await caches.open(GERMAN_CATALOG_CACHE), key=new Request(url.origin+url.pathname);
+      const fallback=async()=>await cache.match(key) || (await legacyGermanCatalog(key, await caches.keys()))?.response;
       try{
         const response=await fetch(new Request(key,{cache:'no-cache'}));
-        if(response.ok){
-          const m=await response.clone().json();
-          if(m?.version===1 && m.language==='de' && typeof m.revision==='string' && Array.isArray(m.prefix) && Array.isArray(m.exact) &&
-             /^[A-Za-z0-9_-]{1,40}$/.test(m.revision)){
-            await cache.put(key,response.clone()).catch(()=>{});
-            return response;
-          }
+        if(await validGermanCatalog(response)){
+          await cache.put(key,response.clone()).catch(()=>{});
+          return response;
         }
-        return await cache.match(key) || response;
+        return await fallback() || response;
       }catch(error){
-        const fallback=await cache.match(key);
-        if(fallback)return fallback;
+        const cached=await fallback();
+        if(cached)return cached;
         throw error;
       }
     })());

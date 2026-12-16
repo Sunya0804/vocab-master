@@ -187,3 +187,19 @@ test('German dictionary checks for a new catalog, isolates revisions and reopens
   assert.equal(await (await sw.get(file+'b').result).text(),'b');
   await assert.rejects(sw.get(file+'c').result,/offline/);
 });
+
+test('first activation preserves the last German catalog across a shell update without fetching it',async()=>{
+  const sw=worker(), manifest='data/german-dictionary/manifest.json';
+  const file='data/german-dictionary/exact/0a.json.gz?rev=a';
+  const catalog={version:1,language:'de',revision:'a',prefix:[],exact:['0a']};
+  const old='vocab-master-shell-v99-german-dictionary';
+  await (await sw.caches.open(old)).put(manifest,Response.json(catalog));
+  await (await sw.caches.open('vocab-master-german-dictionary-v1')).put(file,new Response('offline shard'));
+  await sw.dispatch('install').done();
+  await sw.dispatch('activate').done();
+  assert.ok(!sw.calls.some(req=>req.url.endsWith(manifest)));
+  assert.ok(!(await sw.caches.keys()).includes(old));
+  sw.network=async()=>{throw Error('offline');};
+  assert.deepEqual(await (await sw.get(manifest).result).json(),catalog);
+  assert.equal(await (await sw.get(file).result).text(),'offline shard');
+});
