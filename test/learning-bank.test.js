@@ -135,3 +135,30 @@ test('wrong batches rotate after the last completed position, including a correc
   wrong.delete(rows[11].id);
   assert.deepEqual(app.wrongBatch(rows,wrong,initial.at(-1).id,10),[...rows.slice(0,9),rows[10]]);
 });
+
+test('published conversation topics pass the app loader and retain unique progress IDs', async () => {
+  const fs=require('node:fs/promises'), path=require('node:path');
+  const app=create({
+    base:'https://example.test/questions/learning/', crypto:webcrypto,
+    fetch:async url=>new Response(await fs.readFile(path.join(__dirname,'..',url.pathname)))
+  });
+  const {banks}=await app.loadManifest();
+  const ids=new Set();
+  for (const topic of banks.conversation) {
+    const items=await app.loadTopic('conversation',topic.id);
+    assert.equal(items.length,topic.total);
+    for (const level of ['basic','intermediate','advanced']) {
+      assert.equal(items.filter(q=>q.level===level).length,topic.levels[level]);
+    }
+    for (const q of items) {
+      assert.ok(!ids.has(q.id),q.id);
+      ids.add(q.id);
+      // A marker after actual dialogue was spoken by the player like an English word.
+      for (const line of q.context.split(/\r?\n|\s+(?=[A-Z]:\s)/)) {
+        if (/^[A-Z]:\s+\[(?:reply|next)\]\s*$/i.test(line)) continue;
+        assert.doesNotMatch(line,/^[A-Z]:\s+.+\s\[(?:reply|next)\]\s*$/i,q.id);
+      }
+    }
+  }
+  assert.ok(ids.size>=2000);
+});
