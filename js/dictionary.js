@@ -45,7 +45,8 @@
     let source=SOURCE+'/wiki/'+encodeURIComponent(word);
     try {
       const parsed=new URL(u);
-      if(parsed.origin===SOURCE&&parsed.pathname.startsWith('/wiki/'))source=parsed.href;
+      if((parsed.origin===SOURCE||parsed.origin==='https://de.wiktionary.org')&&
+         !parsed.username&&!parsed.password&&parsed.pathname.startsWith('/wiki/')&&parsed.pathname.length>6)source=parsed.href;
     } catch (_) { /* Use the standard article link. */ }
     return {word,lang,entries,source,license:LICENSE,own:Object.hasOwn(handNotes[lang],word.toLowerCase())?handNotes[lang][word.toLowerCase()]:null};
   }

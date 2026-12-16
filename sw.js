@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v99-german-dictionary';
+const CACHE_VERSION = 'vocab-master-shell-v100-dictionary-search-ui';
 const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
 const DICTIONARY_ROUTE_CACHE = 'vocab-master-dictionary-routes-v1';
 const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';

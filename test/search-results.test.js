@@ -13,13 +13,14 @@ const toeic = require('../packages/toeic.json');
 function harness(builtins = []) {
   const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const ctx = vm.createContext({Core, escape, main:{addEventListener(){}}, navigator:{onLine:true}, window:{addEventListener(){}},
-    URL, selectedPackage:"", packages:() => builtins, packageReady:p => Array.isArray(p.words), wordDetails:Lexical.lookup,
+    URL, packageIndexPending:true, selectedPackage:"", packages:() => builtins, packageReady:p => Array.isArray(p.words), wordDetails:Lexical.lookup,
     additionalSenses:(word,id) => Lexical.senseRows(Lexical.lookup(word,id)),
     packageLang:id => id.startsWith('german-') ? 'de-DE' : 'en-US', confusedBadge:() => '', starButton:() => '',
     dayHash:(id,day) => `#/day/${encodeURIComponent(id)}/${day}`});
   const api = vm.runInContext(fs.readFileSync(require.resolve('../js/search'), 'utf8') + `
     ({results(query) { return Core.searchMatches(packages(), query, lexicalSearchDetails); },
       html(query, scope="en") {searchQuery=query; searchScope=scope; discoveryFinished=true; return searchResultsHTML(); },
+      form(scope) {searchScope=scope; searchQuery=''; discoveryFinished=true; return renderSearch();},
       searchTargetIndex, searchDayHash})
   `, ctx);
   return api;
@@ -103,10 +104,53 @@ test('language scope never mixes German into English wordbook results',()=>{
  const en={id:'toeic',lang:'en-US',name:'English',words:[['bank','은행']]};
  const de={id:'german-a1',lang:'de-DE',name:'Deutsch',words:[['die Bank','은행']]};
  const api=harness([en,de]);
+ const form=api.form('de');
+ assert.match(form,/<option value="en"\s*>영어<\/option>/);
+ assert.match(form,/<option value="de" selected>독일어<\/option>/);
+ assert.match(form,/<option value="books"\s*>학습 단어장만<\/option>/);
+ assert.match(api.form('books'),/disabled>사전 조회/);
+ assert.match(api.html('bank','de'),/학습 단어장 · 단어/);
  assert.match(api.html('bank','en'),/\/day\/toeic/);
  assert.doesNotMatch(api.html('bank','en'),/\/day\/german/);
  assert.match(api.html('bank','de'),/\/day\/german/);
  assert.doesNotMatch(api.html('bank','de'),/\/day\/toeic/);
  assert.match(api.html('bank','books'),/\/day\/german/);
  assert.match(api.html('bank','books'),/\/day\/toeic/);
+});
+
+test('a dictionary hit hides only an empty wordbook region, even when online lookup misses', async () => {
+  const results = {}, panel = {};
+  const fixtures = [
+    {id:'german-fixture',name:'German',lang:'de-DE',words:[['das Haus','집','명']]},
+    {id:'english-fixture',name:'English',lang:'en-US',words:[]}
+  ];
+  const ctx = vm.createContext({Core, packages:()=>fixtures, builtins:fixtures,
+    packageReady:pkg=>Array.isArray(pkg.words), escape:String, selectedPackage:'',
+    document:{activeElement:null}, window:{addEventListener(){}},
+    location:{hash:'#/search'}, navigator:{onLine:true},
+    main:{querySelector:id=>({'#search-results':results,'#public-dictionary-result':panel})[id],addEventListener(){}},
+    PublicDictionary:{lookup:async()=>({status:'empty'})},
+    GermanDictionary:{lookup:async q=>q==='ZZUnmatched' ? null : [{head:q,senses:[{ko:'발아',pos:'noun'}]}]},
+    packageLang:()=> 'de-DE', confusedBadge:()=>'', starButton:()=>'', dayHash:()=> '#/day/german-fixture/0'});
+  const api = vm.runInContext(fs.readFileSync(require.resolve('../js/search.js'),'utf8') +
+    `;({set(q){searchScope='de'; searchQuery=q; discoveryFinished=true; clearDictionary(); updateSearchResults();},
+        submitDictionary,updateSearchResults})`,ctx);
+  api.set('Keim');
+  assert.match(results.innerHTML,/role="status"/);
+  await api.submitDictionary();
+  assert.match(panel.innerHTML,/발아/);
+  assert.equal(results.innerHTML.trim(),'');
+  api.updateSearchResults();
+  assert.equal(results.innerHTML.trim(),'');
+  await api.submitDictionary(true);
+  assert.match(panel.innerHTML,/발아/);
+  assert.equal(results.innerHTML.trim(),'');
+  api.set('ZZUnmatched');
+  await api.submitDictionary();
+  assert.doesNotMatch(panel.innerHTML,/dictionary-card/);
+  assert.match(results.innerHTML,/role="status"/);
+  api.set('Haus');
+  await api.submitDictionary();
+  assert.match(results.innerHTML,/class="search-result"/);
+  assert.match(results.innerHTML,/집/);
 });

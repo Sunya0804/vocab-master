@@ -74,7 +74,7 @@ test('a damaged German shard is rejected, not cached as a successful lookup',asy
   assert.equal((await api.lookup('Haus'))[0].head,'Haus');
 });
 
-function harness(german){
+function harness(german,source='https://en.wiktionary.org/wiki/Haus'){
   const panel={},zone={isConnected:true,innerHTML:'',replaceChildren(){this.innerHTML='';}};
   const books=[{id:'german-a1',lang:'de-DE',words:[['das Haus','집'],['der See','호수'],['die See','바다'],['der Morgen','아침']]},{lang:'en-US'}];
   const external=[];
@@ -83,7 +83,7 @@ function harness(german){
     main:{addEventListener(){},querySelector:s=>s==='#dictionary-suggestions'?zone:s==='#public-dictionary-result'?panel:null},
     GermanDictionary:german,PublicDictionary:{lookup:async(lang,word)=>{
       external.push([lang,word]);return {status:'ready',data:{lang,word,entries:[{pos:'noun',forms:[],
-        senses:[{ko:[],definition:'A house.',examples:['Das Haus.'],tags:[]}]}],source:'https://en.wiktionary.org/wiki/Haus',license:'license'}};
+        senses:[{ko:[],definition:'A house.',examples:['Das Haus.'],tags:[]}]}],source,license:'license'}};
     }}
   });
   const api=vm.runInContext(fs.readFileSync(require.resolve('../js/search.js'),'utf8')+
@@ -96,12 +96,12 @@ test('German local, Korean re-use, and optional English-edition lookup have dist
     {...de('Haus','집 <b>'),gender:'neuter',credit:'de+ko'}]}]});
   h.api.set('de','haus');await h.api.submitDictionary();
   assert.equal(h.external.length,0);
-  assert.match(h.zone.innerHTML,/독일어 사전 추천/);assert.match(h.zone.innerHTML,/lang="de">Haus/);
-  assert.match(h.zone.innerHTML,/단어장 · 집/);
+  assert.match(h.zone.innerHTML,/독한사전 추천/);assert.match(h.zone.innerHTML,/lang="de">Haus/);
+  assert.match(h.zone.innerHTML,/학습 단어장 · 집/);
   assert.match(h.api.germanBookHTML('See'),/der See.*호수.*die See.*바다/);
   assert.equal(h.api.germanBookHTML('morgen'),'');
   const html=h.panel.innerHTML;
-  assert.match(html,/기본 단어장/);assert.match(html,/das Haus/);
+  assert.match(html,/독한사전 결과/);assert.match(html,/학습 단어장/);assert.match(html,/das Haus/);
   assert.match(html,/중성 \(das\)/);assert.match(html,/집 &lt;b&gt;/);
   assert.match(html,/de.wiktionary.org\/wiki\/Haus/);assert.match(html,/ko.wiktionary.org\/wiki\/Haus/);
   assert.match(html,/CC BY-SA 4.0/);assert.doesNotMatch(html,/영어 위키|FreeDictionaryAPI|lang="en"/);
@@ -126,5 +126,23 @@ test('a missing optional manifest does not suppress the explicit German dictiona
   await h.api.submitDictionary();
   assert.deepEqual(h.external,[['de','Haus']]);
   assert.match(h.panel.innerHTML,/영어 위키낱말사전/);
-  assert.doesNotMatch(h.panel.innerHTML,/독일어 앱 사전/);
+  assert.doesNotMatch(h.panel.innerHTML,/독한사전 결과/);
+});
+
+test('German definitions precede their original sense references, preserving distinct sublabels',async()=>{
+  const h=harness(fixture().api);
+  h.api.set('de','Keim');await h.api.submitDictionary();
+  const html=h.panel.innerHTML;
+  for(const [text,label] of [['하위 뜻 하나','2a'],['하위 뜻 둘','2b']]){
+    assert.ok(html.replace(/\s+/g,' ').includes(`<strong lang="ko">${text}</strong> <small class="dict-original-label">원문 ${label}</small>`));
+  }
+});
+
+test('public citation follows its article edition without making unknown links clickable',async()=>{
+  for(const [source,edition] of [['https://de.wiktionary.org/wiki/Haus','독일어'],['https://en.wiktionary.org/wiki/Haus#German','영어'],['https://de.wiktionary.org.invalid/wiki/Haus',null]]){
+    const h=harness({suggest:async()=>[],lookup:async()=>null},source);
+    h.api.set('de','Haus');await h.api.submitDictionary();
+    if(edition)assert.ok(h.panel.innerHTML.includes(`href="${source}" target="_blank" rel="noopener noreferrer">${edition} 위키낱말사전</a>`));
+    else {assert.ok(!h.panel.innerHTML.includes(source));assert.match(h.panel.innerHTML,/출처: 위키낱말사전/);}
+  }
 });

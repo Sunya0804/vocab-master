@@ -49,3 +49,12 @@ test('Korean translations and nested senses are preserved only when present; quo
  assert.deepEqual(data.entries[0].senses[1].tags,['archaic']);
  assert.equal('quotes' in data.entries[0].senses[0],false);
 });
+
+test('the German edition is preserved only for a genuine secure article URL',()=>{
+ const {api}=rig(()=>null);
+ const article='https://de.wiktionary.org/wiki/Haus';
+ for(const url of [article,'https://de.wiktionary.org.invalid/wiki/Haus','https://wrong@de.wiktionary.org/wiki/Haus','http://de.wiktionary.org/wiki/Haus']){
+   const data=api.lexeme('de','Haus',{word:'Haus',entries:[],source:{url}});
+   assert.equal(data.source,url===article?article:'https://en.wiktionary.org/wiki/Haus');
+ }
+});
