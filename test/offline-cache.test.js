@@ -168,3 +168,22 @@ test('first control saves only opened data, an upgrade offers a manual reload',a
   click();
   assert.equal(reloads,1);
 });
+
+test('German dictionary checks for a new catalog, isolates revisions and reopens only fetched shards offline',async()=>{
+  const sw=worker(), manifest='data/german-dictionary/manifest.json';
+  const file='data/german-dictionary/exact/0a.json.gz?rev=';
+  const catalog=revision=>({version:1,language:'de',revision,prefix:[],exact:['0a']});
+  sw.network=async req=>req.url.endsWith(manifest)?Response.json(catalog('a')):new Response('a');
+  assert.deepEqual(await (await sw.get(manifest).result).json(),catalog('a'));
+  assert.equal(await (await sw.get(file+'a').result).text(),'a');
+  sw.network=async req=>req.url.endsWith(manifest)?Response.json(catalog('b')):new Response('b');
+  assert.deepEqual(await (await sw.get(manifest).result).json(),catalog('b'));
+  assert.equal(await (await sw.get(file+'b').result).text(),'b');
+  sw.network=async()=>new Response('<html>deployment in progress</html>');
+  assert.deepEqual(await (await sw.get(manifest).result).json(),catalog('b'));
+  sw.network=async()=>{throw Error('offline');};
+  assert.deepEqual(await (await sw.get(manifest).result).json(),catalog('b'));
+  assert.equal(await (await sw.get(file+'a').result).text(),'a');
+  assert.equal(await (await sw.get(file+'b').result).text(),'b');
+  await assert.rejects(sw.get(file+'c').result,/offline/);
+});

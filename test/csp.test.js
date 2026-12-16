@@ -23,6 +23,10 @@ test('CSP covers external fetch and import sources in js/ and Firebase SDK endpo
       const [url] = match;
       const before = source.slice(Math.max(0, match.index - 100), match.index - 1).trimEnd();
       if (url === 'https://creativecommons.org/licenses/by-sa/4.0/' && /(?:href|LICENSE)\s*=$/.test(before)) continue;
+      // German source links are ordinary navigation, not a fetch destination.
+      if (url === 'https://de.wiktionary.org/wiki/' && /href\s*=$/.test(before)) continue;
+      if (file === 'german-exam.js' && /const SOURCE\s*=$/.test(before) &&
+          source.includes(`href="'+SOURCE+'"`) && source.match(/\bSOURCE\b/g)?.length === 2) continue;
       const variable = before.match(/\bconst\s+(\w+)\s*=$/)?.[1];
       const imported = /\b(?:import\s*\(?|from)$/.test(before) ||
         (variable && new RegExp('\\bimport\\s*\\(\\s*' + variable + '\\b').test(source));

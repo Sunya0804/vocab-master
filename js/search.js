@@ -43,7 +43,15 @@ async function discoverWordbooks(retry = false) {
     if (discoveryJob !== job) return;
     discoveryJob = null;
     discoveryFinished = true;
-    if (scope !== 'stats' && location.hash === '#/search') updateSearchResults();
+    if (scope !== 'stats' && location.hash === '#/search') {
+      updateSearchResults();
+      if (scope === 'de') {
+        // The course books can arrive after a fast dictionary hit. Patch only
+        // their own section; keep the details, scroll position and focus intact.
+        for (const target of main.querySelectorAll('[data-de-book-head]'))
+          target.innerHTML = germanBookHTML(target.dataset.deBookHead);
+      }
+    }
     if (scope === 'stats' && location.hash === '#/stats') render();
   });
   discoveryJob = job;
@@ -183,17 +191,51 @@ async function translateDictionaryText(button){
     button.disabled=false;
   }
 }
+// Course glosses are not Wiktionary senses. Preserve their articles and
+// capitalization (der See, die See; der Morgen vs morgen) and label the source.
+const germanCourseIndexes = new WeakMap();
+function germanBookRows(head) {
+  const result = new Map();
+  for (const pkg of builtins) {
+    if (!/^german-[abc][12]$/.test(pkg.id) || !Array.isArray(pkg.words)) continue;
+    let index = germanCourseIndexes.get(pkg.words);
+    if (!index) {
+      index = new Map();
+      for (const row of pkg.words) {
+        const key = row[0].normalize('NFC').replace(/^(?:der|die|das) /u, '');
+        if (!index.has(key)) index.set(key, []);
+        index.get(key).push(row);
+      }
+      germanCourseIndexes.set(pkg.words, index);
+    }
+    for (const row of index.get(head) || []) result.set(JSON.stringify(row.slice(0,2)), row);
+  }
+  return [...result.values()];
+}
+
+function germanBookHTML(head) {
+  const rows = germanBookRows(head);
+  if (!rows.length) return '';
+  return `<section class="dictionary-korean"><h3>기본 단어장</h3>
+    ${rows.map(([word,ko])=>`<p><span lang="de">${escape(word)}</span> <strong lang="ko">${escape(ko)}</strong></p>`).join('')}</section>`;
+}
+
 function refreshSuggestions(){
   const zone=main.querySelector('#dictionary-suggestions');
   const token=++suggestionToken;
   if(!zone||typeof zone.replaceChildren!=='function')return;
   zone.replaceChildren();
-  if(scopeForSearch()!=='en'||!searchQuery.trim()||!globalThis.DictionaryPrefix)return;
-  const q=searchQuery;
-  void DictionaryPrefix.suggest(q).then(rows=>{
-    if(token!==suggestionToken||!zone.isConnected||!rows.length)return;
-    zone.innerHTML=`<p class="dict-suggest-label">영어 사전 추천</p><ul>${rows.map(([word,flag,ko])=>
-      `<li><button type="button" data-dictionary-pick="${escape(word)}"><strong lang="en">${escape(word)}</strong>${flag?'<small class="pill">속어 용례 있음</small>':''}${ko?`<small lang="ko">${escape(ko)}</small>`:''}</button></li>`).join('')}</ul>`;
+  const scope=scopeForSearch(), q=searchQuery;
+  const prefix=scope==='en'?globalThis.DictionaryPrefix:scope==='de'?globalThis.GermanDictionary:null;
+  if(!q.trim()||!prefix)return;
+  void prefix.suggest(q).then(rows=>{
+    if(token!==suggestionToken||!zone.isConnected||scope!==scopeForSearch()||!rows.length)return;
+    const previews=scope==='de'?rows.map(([head,flag,ko])=>{
+      const course=germanBookRows(head);
+      return [head,flag,course.length?'단어장 · '+course.map(row=>row[1]).join(' / '):ko];
+    }):rows;
+    zone.innerHTML=`<p class="dict-suggest-label">${SEARCH_SCOPES[scope]} 사전 추천</p><ul>${previews.map(([word,flag,ko])=>
+      `<li><button type="button" data-dictionary-pick="${escape(word)}"><strong lang="${scope}">${escape(word)}</strong>${flag?'<small class="pill">속어 용례 있음</small>':''}${ko?`<small lang="ko">${escape(ko)}</small>`:''}</button></li>`).join('')}</ul>`;
   }).catch(()=>{ /* Existing wordbook search and exact dictionary lookup stay usable. */ });
 }
 
@@ -226,15 +268,48 @@ function loadAuthoredDictionary(state,token,query){
   }).catch(()=>{ /* Optional data never alters existing dictionary behavior. */ });
 }
 
+const germanPosNames={...posNames,abbrev:'약어',pron:'대명사',character:'문자',prefix:'접두사',num:'수사',
+  conj:'접속사',suffix:'접미사',particle:'불변화사',det:'한정사',postp:'후치사',circumfix:'접환사',infix:'접요사',other:'기타'};
+
+function renderGermanEntry({head,senses}) {
+  const article=encodeURIComponent(head.replace(/ /g,'_'));
+  const reused=senses.some(s=>s.credit==='de+ko');
+  const items=senses.map(s=>{
+    const gender=tagNames[s.gender];
+    return `<li><div class="dictionary-tags"><small class="pill">${escape(germanPosNames[s.pos]||s.pos)}</small>
+      ${gender?`<small class="pill">${escape(gender)}</small>`:''}
+      ${s.label!=null?`<small class="dict-original-label">원문 ${escape(s.label)}</small>`:''}
+      ${s.credit==='de+ko'?'<small>한국어판 참고</small>':''}</div>
+      <strong lang="ko">${escape(s.ko)}</strong></li>`;
+  });
+  return `<article class="dictionary-card dictionary-de" aria-label="독일어 앱 사전 결과">
+    <div class="dictionary-title"><h2 lang="de">${escape(head)}</h2><span class="pill">독일어 앱 사전</span></div>
+    <div data-de-book-head="${escape(head)}">${germanBookHTML(head)}</div>
+    <section class="dictionary-part"><h3>사전에 수록된 뜻</h3>
+    <p class="dictionary-translate-notice">검토한 일부 뜻만 표시해요. 다른 뜻과 예문은 온라인 사전에서도 확인할 수 있어요.</p>
+    <ol>${items.slice(0,5).join('')}</ol>${items.length>5?`<details><summary>뜻 더 보기 (${items.length-5}개)</summary><ol start="6">${items.slice(5).join('')}</ol></details>`:''}
+    </section>
+    <p class="dictionary-source">위키낱말사전 기여자 · <a href="https://de.wiktionary.org/wiki/${article}" target="_blank" rel="noopener noreferrer">독일어 원문</a>
+      ${reused?` · <a href="https://ko.wiktionary.org/wiki/${article}#독일어" target="_blank" rel="noopener noreferrer">한국어 원문</a>`:''}
+      · <a href="https://kaikki.org/dewiktionary/rawdata.html" target="_blank" rel="noopener noreferrer">Kaikki/Wiktextract</a>
+      · 한국어 번역·가공(AI 활용) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
+  </article>`;
+}
+
 function renderDictionary() {
   if(scopeForSearch()==='books')return '';
   if(!dictionaryState)return '';
-  const {status,data,cached,local,koHint,supplement,overlay}=dictionaryState;
+  const {status,data,cached,local,koHint,supplement,overlay,german}=dictionaryState;
+  if(data?.lang&&data.lang!==scopeForSearch())return '';
+  const deCards=german?german.map(renderGermanEntry).join(''):'';
   translationSnippets.length=0;
   const messages={loading:'공개 사전에서 찾는 중이에요.',empty:'공개 사전에서 이 표제어를 찾지 못했어요. 철자나 기본형을 확인해 주세요.',
     invalid:'사전은 영어·독일어 표제어를 조회해요. 한국어 뜻 검색은 단어장 결과를 확인해 주세요.',
     offline:'오프라인이에요. 이 브라우저에서 이전에 찾아 저장된 사전 항목만 볼 수 있어요.',
     error:'공개 사전에 연결하지 못했어요. 단어장 검색은 계속 이용할 수 있어요.',rate:'공개 사전의 요청 한도에 도달했어요. 잠시 뒤 다시 조회해 주세요.'};
+  if(german&&local)return deCards + (status==='loading' ? '<p role="status">온라인 사전에서 찾는 중이에요.</p>' :
+    `${status!=='ready'?`<p class="session-note" role="status">${escape(messages[status]||messages.error)}</p>`:''}
+    <button type="button" class="secondary" data-dict-online>온라인 사전 더 보기</button>`);
   if(status!=='ready')return `<p class="session-note" role="status">${escape(messages[status]||'')}</p>`;
   const lang=escape(data.lang),word=escape(data.word);
   const localized=supplement?`<section class="dictionary-korean"><h3>한국어 위키낱말사전</h3>
@@ -276,7 +351,7 @@ function renderDictionary() {
       ${entry.forms.length?`<p class="small"><small>복수형</small> <span lang="${lang}">${escape(entry.forms.join(' · '))}</span></p>`:''}
       <ol>${laid.slice(0,5).join('')}</ol>${laid.length>5?`<details><summary>뜻 더 보기 (${laid.length-5}개)</summary><ol start="6">${laid.slice(5).join('')}</ol></details>`:''}</section>`;
   }
-  return `<article class="dictionary-card" aria-label="공개 사전 결과"><div class="dictionary-title"><h2 lang="${lang}">${word}</h2><span class="pill">${cached?'저장된 조회':local&&overlay?'앱 사전':local?(supplement&&!data.own?'한국어 사전':'앱 보충 자료'):'위키낱말사전'}</span></div>
+  return deCards + `<article class="dictionary-card" aria-label="공개 사전 결과"><div class="dictionary-title"><h2 lang="${lang}">${word}</h2><span class="pill">${cached?'저장된 조회':local&&overlay?'앱 사전':local?(supplement&&!data.own?'한국어 사전':'앱 보충 자료'):'위키낱말사전'}</span></div>
     ${data.own?`<div class="dictionary-own"><p><strong lang="ko">${escape(data.own.ko)}</strong></p><p><small>앱 예문</small> <span lang="${lang}">${escape(data.own.example)}</span></p><p lang="ko">${escape(data.own.translation)}</p></div>`:''}
     ${localized}
     ${renderOverlay()}
@@ -296,8 +371,21 @@ async function submitDictionary(online=false){
   if(lang==='books'||!globalThis.PublicDictionary)return;
   const token=++dictionaryToken;
   const previous=online?dictionaryState:null;
-  dictionaryState={status:'loading'};refreshDictionary();
+  dictionaryState={status:'loading',german:previous?.german,local:!!previous?.german};refreshDictionary();
   const word=searchQuery;
+  if(lang==='de'&&globalThis.GermanDictionary){
+    const german=previous?.german||await GermanDictionary.lookup(word).catch(()=>null);
+    if(token!==dictionaryToken||lang!==scopeForSearch())return;
+    // Local lookups are entirely same-origin. An explicit online request keeps
+    // the local senses and source credits separate from the English edition.
+    const ready=german&&!online?null:await PublicDictionary.lookup(lang,german?.length===1?german[0].head:word);
+    if(token!==dictionaryToken||lang!==scopeForSearch())return;
+    dictionaryState=german&&ready?.status!=='ready'
+      ? {status:ready?.status||'ready',german,local:true,data:{lang,word,entries:[]}}
+      : {...ready,german};
+    if(location.hash==='#/search')refreshDictionary();
+    return;
+  }
   const prefix=lang==='en'?globalThis.DictionaryPrefix:null;
   const [overlay,candidates,supplement]=await Promise.all([
     previous?.overlay??(lang==='en'&&globalThis.DictionaryOverlay?DictionaryOverlay.lookup(word).catch(()=>null):null),
@@ -358,7 +446,7 @@ function searchResultsHTML() {
       ? `검색 결과 ${results.length}개${results.length > shown.length ? ` · ${shown.length}개 표시` : ''}` : '단어, 뜻 또는 예문을 입력해 주세요.'}</p>
     ${shown.length ? `<div class="search-groups">${group('단어',words,false)}${group('예문',examples,true)}</div>
       ${shown.length < results.length ? '<button class="secondary full" data-action="search-more">검색 결과 더 보기</button>' : ''}`
-      : searchQuery.trim() ? '<p class="session-note">일치하는 단어가 없어요. 다른 단어나 뜻으로 검색해 보세요.</p>' : ''}`;
+      : searchQuery.trim() ? '<p class="session-note">단어장에서 일치하는 항목을 찾지 못했어요.</p>' : ''}`;
 }
 
 function updateSearchResults() {
@@ -372,7 +460,8 @@ function updateSearchResults() {
 function renderSearch() {
   void discoverWordbooks();
   const languages = searchLanguages(), scope = scopeForSearch(languages);
-  if(scope==='en'&&globalThis.DictionaryPrefix){void DictionaryPrefix.manifest().catch(()=>{}); Promise.resolve().then(refreshSuggestions);}
+  const prefix=scope==='en'?globalThis.DictionaryPrefix:scope==='de'?globalThis.GermanDictionary:null;
+  if(prefix){void prefix.manifest().catch(()=>{}); Promise.resolve().then(refreshSuggestions);}
   return `<h1 class="pages-heading">전체 단어 검색</h1>
     <form id="public-dictionary-form" role="search">
       <label class="search-query"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
@@ -383,10 +472,10 @@ function renderSearch() {
         `<option value="${code}" ${scope===code?'selected':''}>${name}${code==='books'?'':' 단어장'}</option>`).join('')}</select>
       <button type="submit" aria-describedby="dictionary-info" ${scope==='books'?'disabled':''}>사전 조회</button>
     </form>
-    <div class="suggestion-anchor"><div id="dictionary-suggestions" aria-label="영어 사전 추천" hidden></div></div>
+    <div class="suggestion-anchor"><div id="dictionary-suggestions" aria-label="${SEARCH_SCOPES[scope]} 사전 추천" hidden></div></div>
     <div id="public-dictionary-result" aria-live="polite">${renderDictionary()}</div>
     <div id="search-results">${searchResultsHTML()}</div>
-    <p id="dictionary-info" class="session-note">${scope==='books'?'사전 조회는 영어 또는 독일어를 선택하면 사용할 수 있어요.':'단어장 결과는 바로 나와요. 영어는 앱 번역을 먼저 찾아요. 온라인 사전 조회 시 표제어만 공개 사전에 보내요.'}</p>`;
+    <p id="dictionary-info" class="session-note">${scope==='books'?'사전 조회는 영어 또는 독일어를 선택하면 사용할 수 있어요.':'단어장과 앱 사전을 먼저 검색해요. 앱 사전에 없거나 온라인 조회를 선택하면 표제어만 공개 사전에 보내요.'}</p>`;
 }
 
 function changeSearchScope(scope) {

@@ -1,8 +1,9 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v98-toeic-audit-repair';
+const CACHE_VERSION = 'vocab-master-shell-v99-german-dictionary';
 const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
 const DICTIONARY_ROUTE_CACHE = 'vocab-master-dictionary-routes-v1';
 const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';
+const GERMAN_DICTIONARY_CACHE = 'vocab-master-german-dictionary-v1';
 const PACKAGE_CACHE = 'vocab-master-packages';
 const QUESTION_CACHE = 'vocab-master-questions';
 // The expanded banks keep their own cache so a first online visit to the
@@ -13,7 +14,7 @@ const GERMAN_PRACTICE_CACHE = 'vocab-master-de-practice-v1';
 const LEARNING_CACHE = 'vocab-master-extra-practice-content-v1';
 const QUESTION_FILES = [1, 2, 3, 4, 5, 6, 7].map(part => `questions/toeic-part${part}.json`);
 const SCOPE = self.registration.scope;
-const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './ui-learning.css', './ui-theme.css', './ui-desktop-study.css', './ui-desktop-mock.css', './ui-desktop-stats.css', './ui-mobile-study.css', './ui-mobile-mock.css', './ui-mobile-stats.css', './ui-mobile-listen.css', './ui-mobile-pages.css', './ui-mobile-exam.css', './js/theme.js', './js/sounds.js', './app.js', './js/search.js', './js/dictionary.js', './js/dictionary-prefix.js', './js/dictionary-overlay.js', './js/dictionary-translation.js', './data/english-dictionary/index.json', './data/english-dictionary/ko-index.json', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/cloze-feedback.js', './js/cloze-routing.js', './data/cloze-lookup.json', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/learning-bank.js', './js/learning-ui.js', './js/german-exam.js', './js/german-grading.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './ui-learning.css', './ui-theme.css', './ui-desktop-study.css', './ui-desktop-mock.css', './ui-desktop-stats.css', './ui-mobile-study.css', './ui-mobile-mock.css', './ui-mobile-stats.css', './ui-mobile-listen.css', './ui-mobile-pages.css', './ui-mobile-exam.css', './js/theme.js', './js/sounds.js', './app.js', './js/search.js', './js/dictionary.js', './js/dictionary-prefix.js', './js/german-dictionary.js', './js/dictionary-overlay.js', './js/dictionary-translation.js', './data/english-dictionary/index.json', './data/english-dictionary/ko-index.json', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/cloze-feedback.js', './js/cloze-routing.js', './data/cloze-lookup.json', './js/study.js', './js/listen.js', './js/exam.js', './js/mock.js', './js/learning-bank.js', './js/learning-ui.js', './js/german-exam.js', './js/german-grading.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 const reloadRequest = url => new Request(new URL(url, SCOPE).href, {cache:'reload'});
 
@@ -142,9 +143,35 @@ self.addEventListener('fetch', event => {
     })());
     return;
   }
-  if(/^data\/english-dictionary\/(?:(?:[a-z]|other|ko-en)-[a-f0-9]{12}|auto\/ko-auto-[a-f0-9]{16})\.json\.gz$/.test(relative)){
+  // Keep the catalog fresh even when a data-only release does not bump the shell.
+  // A deployment error must not replace the last usable copy with an HTML error page.
+  if(relative==='data/german-dictionary/manifest.json'){
     event.respondWith((async()=>{
-      const cache=await caches.open(DICTIONARY_PREFIX_CACHE),hit=await cache.match(request);
+      const cache=await caches.open(CACHE_VERSION), key=new Request(url.origin+url.pathname);
+      try{
+        const response=await fetch(new Request(key,{cache:'no-cache'}));
+        if(response.ok){
+          const m=await response.clone().json();
+          if(m?.version===1 && m.language==='de' && typeof m.revision==='string' && Array.isArray(m.prefix) && Array.isArray(m.exact) &&
+             /^[A-Za-z0-9_-]{1,40}$/.test(m.revision)){
+            await cache.put(key,response.clone()).catch(()=>{});
+            return response;
+          }
+        }
+        return await cache.match(key) || response;
+      }catch(error){
+        const fallback=await cache.match(key);
+        if(fallback)return fallback;
+        throw error;
+      }
+    })());
+    return;
+  }
+  const isGermanShard = /^data\/german-dictionary\/(?:prefix|exact)\/[0-3][0-9a-f]\.json\.gz$/.test(relative) &&
+    /^\?rev=[A-Za-z0-9_-]{1,40}$/.test(url.search);
+  if(isGermanShard || /^data\/english-dictionary\/(?:(?:[a-z]|other|ko-en)-[a-f0-9]{12}|auto\/ko-auto-[a-f0-9]{16})\.json\.gz$/.test(relative)){
+    event.respondWith((async()=>{
+      const cache=await caches.open(isGermanShard ? GERMAN_DICTIONARY_CACHE : DICTIONARY_PREFIX_CACHE),hit=await cache.match(request);
       if(hit)return hit;
       const network=await fetch(request);
       if(network.ok)try{
