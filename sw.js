@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v102-german-practice-disclosure';
+const CACHE_VERSION = 'vocab-master-shell-v103-german-practice-reading-revision';
 const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
 const DICTIONARY_ROUTE_CACHE = 'vocab-master-dictionary-routes-v1';
 const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';
@@ -118,6 +118,28 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || !request.url.startsWith(SCOPE)) return;
   const url = new URL(request.url);
   const relative = url.pathname.slice(new URL(SCOPE).pathname.length);
+  const readingRevision = /^questions\/german-practice\/v3\/(b2|c2)-reading\.json$/.exec(relative);
+  if (readingRevision) {
+    event.respondWith((async ()=>{
+      const cache=await caches.open(GERMAN_PRACTICE_CACHE), key=new Request(url.origin+url.pathname);
+      const hit=await cache.match(key);
+      if (hit && request.cache!=='reload') return hit;
+      const response=await fetch(new Request(key,{cache:'no-cache'}));
+      if (response.ok) {
+        try {
+          const data=await response.clone().json();
+          if (data?.base==='v2' && data.revision==='v3' &&
+              data.level===readingRevision[1].toUpperCase() && data.teil===(readingRevision[1]==='b2'?2:3) &&
+              Array.isArray(data.groups) && data.groups.length===56 &&
+              data.groups.every((g,i)=>g?.n===i+9 && g.row?.items?.length===6)) {
+            await cache.put(key,response.clone()).catch(()=>{});
+          }
+        } catch (_) { /* Never cache an HTML error or a mismatched revision. */ }
+      }
+      return response;
+    })());
+    return;
+  }
   if (/^questions\/german-practice\/v[12]\/(?:a1|a2|b1|b2|c1|c2)\.json$/.test(relative)) {
     event.respondWith(serveData(event, GERMAN_PRACTICE_CACHE, new Request(url.origin + url.pathname), false));
     return;

@@ -46,7 +46,26 @@
     return {practice:false,level,n:n?Number(n):null,module,hash};
   }
   function visible() { return route(window.location.hash); }
-  const bankKey = r => (r.practice?'practice:':'mock:')+r.level;
+  const replacementTeil = {b2:2,c2:3}, READING_REVISION = 'v3';
+  const revisedRoute = r => r.practice && r.n>BASE_PRACTICE_ROUNDS[r.level] &&
+    r.module==='read' && replacementTeil[r.level] && (!r.teil || r.teil===replacementTeil[r.level]);
+  // Keep revised answers in a separate namespace. An older app shell must
+  // never score indexes selected against the rewritten passage or options.
+  const revisedKey = r => KEY+READING_REVISION+':'+r.hash;
+  function stored(key) {
+    try { return JSON.parse(window.sessionStorage.getItem(key)); } catch (_) { return null; }
+  }
+  const plausibleAttempt = st => st && (st.mode==='practice'||st.mode==='timed') &&
+    Number.isInteger(st.i) && st.i>=0 && (!st.end || Number.isFinite(st.end)) && st.answers && st.plays && st.drafts;
+  function readingRevision(r) {
+    if (!revisedRoute(r)) return null;
+    const open=attempts.get(r.hash);
+    if (open) return open.contentRevision===READING_REVISION?READING_REVISION:'v2';
+    const next=stored(revisedKey(r));
+    if (plausibleAttempt(next)&&next.contentRevision===READING_REVISION) return READING_REVISION;
+    return plausibleAttempt(stored(KEY+r.hash))?'v2':READING_REVISION;
+  }
+  const bankKey = r => (r.practice?'practice:':'mock:')+r.level+':'+(readingRevision(r)||'default');
   const practiceHref=(level,m,n,teil)=>BASE+'/practice/'+level+(m?'/'+m:'')+(n?'/'+n:'')+(teil?'/teil-'+teil:'');
   const partOf=row=>Number(/^(?:Teil\s+)?([1-5])(?:\.\d+)?\s*[·.:—–-]/i.exec(row.title.trim())?.[1])||null;
   const practiceRows=(r,round)=>r.practice&&r.teil ? round[r.module].filter(row=>partOf(row)===r.teil) : round[r.module];
@@ -64,12 +83,37 @@
       if (!validate(bank,r.level,r.practice,legacy)) throw Error('Invalid German practice file');
       return bank;
     }
-    fetchBank('v2',false).catch(async()=>{
+    const revision=readingRevision(r);
+    async function loadRevised() {
+      const bankPromise=fetchBank('v2',false);
+      const overlayPromise=fetch(base+READING_REVISION+'/'+r.level+'-reading.json').then(async response=>{
+        if (!response.ok) throw Error('Revised German reading unavailable');
+        return response.json();
+      });
+      const [bank,overlay]=await Promise.all([bankPromise,overlayPromise]);
+      const part=replacementTeil[r.level], start=BASE_PRACTICE_ROUNDS[r.level];
+      if (overlay?.revision!==READING_REVISION || overlay.level!==r.level.toUpperCase() || overlay.teil!==part ||
+          overlay.base!=='v2' || !Array.isArray(overlay.groups) || overlay.groups.length!==bank.rounds.length-start)
+        throw Error('Invalid German reading revision');
+      const rounds=bank.rounds.map((round,index)=>{
+        if (index<start) return round;
+        const group=overlay.groups[index-start], originals=round.read.filter(row=>partOf(row)===part);
+        if (!group || group.n!==index+1 || !group.row || !isText(group.row.title) || partOf(group.row)!==part ||
+            originals.length!==1 || originals[0].items.length!==group.row.items?.length)
+          throw Error('Invalid German section revision');
+        return {...round,read:round.read.map(row=>row===originals[0]?group.row:row)};
+      });
+      const revised={...bank,rounds};
+      if (!validate(revised,r.level,true)) throw Error('Invalid revised German practice bank');
+      return revised;
+    }
+    const request=revision===READING_REVISION ? loadRevised() : revision==='v2' ? fetchBank('v2',false) : fetchBank('v2',false).catch(async()=>{
       const legacy=await fetchBank('v1',true);
       v.legacy=true;
       return legacy;
-    }).then(data=>{
-      v.state='ready';v.data=data;
+    });
+    request.then(data=>{
+      v.state='ready';v.data=data;v.contentRevision=revision;
     }).catch(()=>{v.state='error';}).finally(()=>{
       const shown=visible();
       if (shown && bankKey(shown)===key) refresh?.();
@@ -88,17 +132,17 @@
   };
   function get(r, rows) {
     if (attempts.has(r.hash)) return attempts.get(r.hash);
-    let st=null;
-    try { st=JSON.parse(window.sessionStorage.getItem(KEY+r.hash)); } catch (_) {}
-    if (st && (st.mode==='practice'||st.mode==='timed') && Number.isInteger(st.i) && st.i>=0 && st.i<rows.length &&
-      (!st.end || Number.isFinite(st.end)) && st.answers && st.plays && st.drafts) {
+    const next=stored(revisedKey(r));
+    const revised=plausibleAttempt(next)&&next.contentRevision===READING_REVISION;
+    const st=revised?next:stored(KEY+r.hash);
+    if (plausibleAttempt(st) && st.i<rows.length) {
       attempts.set(r.hash,st);return st;
     }
     return null;
   }
   function save(r,st) {
     attempts.set(r.hash,st);
-    try { window.sessionStorage.setItem(KEY+r.hash,JSON.stringify(st)); } catch (_) {}
+    try { window.sessionStorage.setItem(st.contentRevision===READING_REVISION?revisedKey(r):KEY+r.hash,JSON.stringify(st)); } catch (_) {}
   }
   const score = (rows,st) => rows.reduce((acc,g,gi)=>acc+g.items.filter((q,qi)=>st.answers[gi+':'+qi]===q.answer).length,0);
   function header(title,text) {
@@ -136,7 +180,6 @@
       +header(r.level.toUpperCase()+' 실전 모의고사','연습할 회차를 골라요.')
       +levelLinks(r.level,i=>BASE+'/'+i)+roundCards(r,b)+'</section>';
   }
-  const overlapTeil = {b2:2,c2:3};
   function practicePage(r,b) {
     const parts=practiceParts(r,b);
     const filter=parts.length?'<nav class="de-teil-filter" aria-label="세부 유형">'+[null,...parts].map(n=>'<a class="level-chip" aria-current="'+(r.teil===n?'page':'false')+'" href="'+practiceHref(r.level,r.module,null,n)+'">'+(n?'Teil '+n:'전체')+'</a>').join('')+'</nav>':'';
@@ -144,7 +187,7 @@
     return '<a class="learning-back" href="'+practiceHref(r.level)+'">‹ 파트별 연습</a><section class="mock-home">'
       +header(r.level.toUpperCase()+' '+LABEL[r.module]+' 연습','세트 전체를 풀거나 Teil을 골라 세부 유형만 연습할 수 있어요.')
       +levelLinks(r.level,i=>practiceHref(i,r.module))+filter
-      +(r.module==='read' && overlapTeil[r.level] && (!r.teil || r.teil===overlapTeil[r.level]) ? '<p class="exam-note">Teil '+overlapTeil[r.level]+'의 일부 문항은 모의고사와 같은 정답 근거를 사용해요.</p>' : '')
+      +(r.module==='read' && replacementTeil[r.level] && (!r.teil || r.teil===replacementTeil[r.level]) ? '<p class="exam-note">Teil '+replacementTeil[r.level]+'의 9~64세트 지문을 교체했어요. 이미 시작한 풀이는 기존 문항으로 이어지고, 새로 풀면 새 문항이 나와요.</p>' : '')
       +(valid?roundCards(r,b):'<p class="exam-note">이 급수에는 해당 Teil이 없어요. 위에서 제공되는 유형을 골라 주세요.</p>')+'</section>';
   }
   function overview(r,b,round) {
@@ -201,7 +244,8 @@
   function modulePage(r,b,round) {
     const rows=practiceRows(r,round), st=get(r,rows), minutes=b.minutes[r.module], obj=objective(r.module);
     const title=r.level.toUpperCase()+' '+r.n+(r.practice?'세트':'회')+' · '+LABEL[r.module]+(r.teil?' · Teil '+r.teil:'');
-    const back='<a class="learning-back" href="'+(r.practice?practiceHref(r.level,r.module,null,r.teil):href(r))+'">‹ '+(r.practice?'연습 세트':'영역 선택')+'</a>';
+    const back='<a class="learning-back" href="'+(r.practice?practiceHref(r.level,r.module,null,r.teil):href(r))+'">‹ '+(r.practice?'연습 세트':'영역 선택')+'</a>'
+      +(st&&readingRevision(r)==='v2'?'<p class="exam-note">기존 문항으로 이어 풀고 있어요. 완료 후 새로 풀면 교체된 지문이 나와요.</p>':'');
     if(!rows.length)return back+header(title,'이 세트에는 해당 Teil이 없어요. 다른 세트나 전체 유형으로 돌아가 주세요.');
     if(!st) {
       const noVoice = r.module==='listen' && !speechAvailable();
@@ -360,7 +404,7 @@
     if(!round)return null;
     const rows=practiceRows(r,round);
     if(!rows.length)return null;
-    return {r,rows,b:bank.data,st:get(r,rows)};
+    return {r,rows,b:bank.data,revision:bank.contentRevision,st:get(r,rows)};
   }
   function click(event) {
     const button=event.target.closest('button[data-de-action]'), r=visible();
@@ -374,7 +418,7 @@
       if(action==='timed'&&r.practice)return;
       if(action==='timed'&&r.module==='listen'&&!speechAvailable()){setStatus('독일어 음성을 먼저 준비해 주세요.');return;}
       stopAudio();status='';
-      save(r,{mode:action,end:action==='timed'?Date.now()+b.minutes[r.module]*60000:null,done:false,i:0,answers:{},plays:{},drafts:{},shown:{},transcript:{}});
+      save(r,{contentRevision:c.revision||undefined,mode:action,end:action==='timed'?Date.now()+b.minutes[r.module]*60000:null,done:false,i:0,answers:{},plays:{},drafts:{},shown:{},transcript:{}});
       redraw('de-title');return;
     }
     if(!st)return;
@@ -383,7 +427,7 @@
       stopAudio();stopRecord(true);st.i=Math.max(0,Math.min(rows.length-1,st.i+(action==='next'?1:-1)));
       status='';save(r,st);redraw('de-title');return;
     }
-    if(action==='reset'&&st.done){stopAudio();stopRecord(false);attempts.delete(r.hash);try{sessionStorage.removeItem(KEY+r.hash);}catch(_){};for(const [key,url] of recordings){if(key.startsWith(r.hash+':')){URL.revokeObjectURL(url.url);recordings.delete(key);}}status='';redraw('de-title');return;}
+    if(action==='reset'&&st.done){stopAudio();stopRecord(false);attempts.delete(r.hash);try{sessionStorage.removeItem(KEY+r.hash);if(revisedRoute(r))sessionStorage.removeItem(revisedKey(r));}catch(_){};for(const [key,url] of recordings){if(key.startsWith(r.hash+':')){URL.revokeObjectURL(url.url);recordings.delete(key);}}status='';redraw('de-title');return;}
     if(action==='review-audio'&&r.module==='listen'&&(st.done||st.graded?.[st.i])){speech(rows[st.i].text,r,null);return;}
     if(action==='stop-audio'){stopAudio();setStatus('재생을 멈췄어요.');return;}
     if(st.done){
