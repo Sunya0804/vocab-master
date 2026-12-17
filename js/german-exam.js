@@ -111,7 +111,7 @@
     return header('독일어 문제','A1~C2 · 듣기, 읽기, 쓰기, 말하기')
       +'<section class="mock-home" aria-labelledby="de-mock-title"><h2 id="de-mock-title">실전 모의고사</h2><p class="exam-note">급수별 '+MOCK_ROUNDS+'회 · 괴테 시험 형식을 참고한 비공식 문제예요.</p>'
       +'<div class="de-levels" aria-label="독일어 모의고사 급수">'+LEVELS.map(i=>'<a href="'+BASE+'/'+i+'"><strong>'+i.toUpperCase()+'</strong><span class="de-meta">'+MOCK_ROUNDS+'회 · 네 영역</span></a>').join('')+'</div></section>'
-      +'<section class="de-practice-list" aria-labelledby="de-practice-title"><h2 id="de-practice-title" class="exam-section-title">파트별 연습</h2><p class="exam-note">'+(PRACTICE_READY?'모의고사와 다른 신규 문제 '+PRACTICE_TOTAL+'회분이에요. 원하는 급수와 영역만 골라 풀어요.':'모의고사와 겹치지 않는 연습 문제 '+PRACTICE_TOTAL+'회분을 준비 중이에요.')+'</p>'
+      +'<section class="de-practice-list" aria-labelledby="de-practice-title"><h2 id="de-practice-title" class="exam-section-title">파트별 연습</h2><p class="exam-note">'+(PRACTICE_READY?'연습 문제 '+PRACTICE_TOTAL+'세트예요. 원하는 급수와 영역만 골라 풀어요.':'연습 문제 '+PRACTICE_TOTAL+'회분을 준비 중이에요.')+'</p>'
       +levelLinks(level,i=>practiceHref(i))
       +'<div class="exam-parts">'+MODULES.map((m,i)=>'<section class="exam-card"><div class="exam-card-heading"><h3>Part '+(i+1)+' · '+LABEL[m]+'</h3></div><p class="exam-note">'+level.toUpperCase()+' · '+roundLimit(level,true)+'세트 · 총 '+(roundLimit(level,true)*COUNTS[level][i])+(objective(m)?'문항':'과제')+(PRACTICE_READY?'':' 예정')+'</p><div class="button-row">'+(PRACTICE_READY?'<a class="button-link primary" href="'+practiceHref(level,m)+'">'+LABEL[m]+' 세트 선택</a>':'<button type="button" disabled>준비 중</button>')+'</div></section>').join('')+'</div></section>'
       +'<p class="de-meta">객관식은 자동 채점하고, 쓰기·말하기는 모범 답안과 기준으로 직접 점검해요. 앱 점수를 공식 성적으로 환산하지 않아요.</p>'
@@ -136,6 +136,7 @@
       +header(r.level.toUpperCase()+' 실전 모의고사','연습할 회차를 골라요.')
       +levelLinks(r.level,i=>BASE+'/'+i)+roundCards(r,b)+'</section>';
   }
+  const overlapTeil = {b2:2,c2:3};
   function practicePage(r,b) {
     const parts=practiceParts(r,b);
     const filter=parts.length?'<nav class="de-teil-filter" aria-label="세부 유형">'+[null,...parts].map(n=>'<a class="level-chip" aria-current="'+(r.teil===n?'page':'false')+'" href="'+practiceHref(r.level,r.module,null,n)+'">'+(n?'Teil '+n:'전체')+'</a>').join('')+'</nav>':'';
@@ -143,6 +144,7 @@
     return '<a class="learning-back" href="'+practiceHref(r.level)+'">‹ 파트별 연습</a><section class="mock-home">'
       +header(r.level.toUpperCase()+' '+LABEL[r.module]+' 연습','세트 전체를 풀거나 Teil을 골라 세부 유형만 연습할 수 있어요.')
       +levelLinks(r.level,i=>practiceHref(i,r.module))+filter
+      +(r.module==='read' && overlapTeil[r.level] && (!r.teil || r.teil===overlapTeil[r.level]) ? '<p class="exam-note">Teil '+overlapTeil[r.level]+'의 일부 문항은 모의고사와 같은 정답 근거를 사용해요.</p>' : '')
       +(valid?roundCards(r,b):'<p class="exam-note">이 급수에는 해당 Teil이 없어요. 위에서 제공되는 유형을 골라 주세요.</p>')+'</section>';
   }
   function overview(r,b,round) {
