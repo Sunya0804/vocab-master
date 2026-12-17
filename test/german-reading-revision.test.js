@@ -19,15 +19,15 @@ const spec=level=>{
   return {base,next,bank,overlay:{level:level.toUpperCase(),revision:'v3',base:'v2',teil:part,groups},part};
 };
 const boot=(hash,s,storage,{deny=[],overlay=s.overlay}={})=>{
-  const urls=[], actions={}, sessionStorage={
+  const urls=[], requests=[], actions={}, sessionStorage={
     getItem:key=>storage.get(key)??null,
     setItem:(key,value)=>storage.set(key,value),
     removeItem:key=>storage.delete(key)
   };
   const ctx={window:{location:{hash},sessionStorage,scrollTo:()=>{},addEventListener:()=>{}},sessionStorage,
     document:{addEventListener:()=>{},getElementById:()=>null},setInterval:()=>0,
-    fetch:async href=>{
-      const file=href.slice(2); urls.push(file);
+    fetch:async (href,options)=>{
+      const file=href.slice(2); urls.push(file);requests.push({file,cache:options?.cache});
       if(deny.includes(file))return {ok:false};
       const data=file===s.base?s.bank:file===s.next?overlay:JSON.parse(read(file));
       return {ok:true,json:async()=>structuredClone(data)};
@@ -37,7 +37,7 @@ const boot=(hash,s,storage,{deny=[],overlay=s.overlay}={})=>{
   const api=ctx.window.GermanExam, draw=()=>api.render(hash);
   const host={addEventListener:(type,cb)=>{actions[type]=cb;},querySelector:()=>null};
   api.mount(host,draw);
-  return {urls,draw,click:action=>actions.click({target:{closest:()=>({dataset:{deAction:action}})}}),
+  return {urls,requests,draw,click:action=>actions.click({target:{closest:()=>({dataset:{deAction:action}})}}),
     choose:(index,value)=>actions.change({target:{matches:()=>true,dataset:{deChoice:String(index)},value:String(value)}})};
 };
 const attempt=(answers={},done=false,i=0)=>JSON.stringify({mode:'practice',end:null,done,i,answers,plays:{},drafts:{}});
@@ -90,6 +90,8 @@ for(const [level,part] of Object.entries(selectors)){
     app.draw();await flush();
     assert.match(app.draw(),/문제를 열지 못했어요/);
     assert.deepEqual(app.urls,[s.base,s.next]);
+    app.click('retry');await flush();
+    assert.deepEqual(app.requests.at(-1),{file:s.next,cache:'reload'});
   });
 
   test(level+' other parts, previous sets and mock do not load repair assets',async()=>{
@@ -102,3 +104,49 @@ for(const [level,part] of Object.entries(selectors)){
     }
   });
 }
+
+test('release contains 112 original complete passages and frozen v2 base banks',()=>{
+  const {createHash}=require('node:crypto');
+  const hash=v=>createHash('sha256').update(v).digest('hex');
+  const frozen={
+    b2:'54dedc6ce539e53f9acc923a6de32824f935254283c6aa87e5920a645d3b2ffe',
+    c2:'abf55c9779376a94acc8c66abdf5366a71c65349bd26100fde035c883aaec6dc'
+  };
+  const norm=t=>t.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const used=new Set(), oldOptions=new Set(), texts=new Set();
+  for(const mode of ['exam','practice'])for(const level of ['a1','a2','b1','b2','c1','c2']){
+    const bank=json('questions/german-'+mode+'/v2/'+level+'.json');
+    for(const round of bank.rounds)for(const r of round.read){
+      texts.add(norm(r.text));
+      for(const q of r.items)for(const option of q.options)oldOptions.add(norm(option));
+    }
+  }
+  for(const [level,part] of Object.entries(selectors)){
+    const s=spec(level), rev=json(s.next);
+    assert.equal(hash(read(s.base)),frozen[level]);
+    assert.equal(rev.revision,'v3');assert.equal(rev.base,'v2');
+    assert.equal(rev.level,level.toUpperCase());assert.equal(rev.teil,part);
+    assert.equal(rev.groups.length,56);
+    for(const [i,{n,row}] of rev.groups.entries()){
+      assert.equal(n,i+9);
+      assert.equal(row.items.length,6);
+      assert.deepEqual([...row.text.matchAll(/\[([1-6])\]/g)].map(m=>Number(m[1])),[1,2,3,4,5,6]);
+      assert.ok(!texts.has(norm(row.text)),level+' repeated source at '+n);
+      texts.add(norm(row.text));
+      assert.equal(new Set(row.items.map(q=>q.answer)).size,6);
+      const options=row.items[0].options;
+      assert.equal(options.length,7);
+      for(const q of row.items){
+        assert.deepEqual(q.options,options);
+        assert.ok(q.answer>=0&&q.answer<options.length);
+        assert.match(q.why,/[가-힣]/);
+      }
+      for(const option of options){
+        const key=norm(option);
+        assert.ok(key&&!used.has(key)&&!oldOptions.has(key),level+' duplicate answer/option at '+n);
+        used.add(key);
+      }
+    }
+  }
+  assert.equal(used.size,784);
+});

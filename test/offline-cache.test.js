@@ -203,3 +203,22 @@ test('first activation preserves the last German catalog across a shell update w
   assert.deepEqual(await (await sw.get(manifest).result).json(),catalog);
   assert.equal(await (await sw.get(file).result).text(),'offline shard');
 });
+
+test('German reading v3 overlays are exact-key offline assets and reject bad bodies',async()=>{
+  const sw=worker(), path='questions/german-practice/v3/c2-reading.json';
+  const original='questions/german-practice/v2/c2.json';
+  const cache=await sw.caches.open('vocab-master-de-practice-v1');
+  await cache.put(original,new Response('original practice'));
+  const overlay={revision:'v3',base:'v2',level:'C2',teil:3,
+    groups:Array.from({length:56},(_,i)=>({n:i+9,row:{items:Array(6).fill({})}}))};
+  sw.network=async()=>new Response(JSON.stringify({...overlay,level:'B2'}));
+  await sw.get(path).done();
+  assert.equal(await cache.match(path),undefined);
+  sw.network=async()=>new Response(JSON.stringify(overlay));
+  await sw.get(path).done();
+  assert.deepEqual(await (await cache.match(path)).json(),overlay);
+  assert.equal(await (await cache.match(original)).text(),'original practice');
+  sw.network=async()=>{throw Error('offline');};
+  assert.deepEqual(await (await sw.get(path).result).json(),overlay);
+  await assert.rejects(sw.get('questions/german-practice/v3/b2-reading.json').result,/offline/);
+});

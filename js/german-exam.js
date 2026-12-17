@@ -15,7 +15,7 @@
   const COUNTS = {a1:[15,15,2,3],a2:[20,20,2,3],b1:[30,30,3,3],b2:[30,30,2,2],c1:[30,30,2,2],c2:[30,30,2,2]};
   const MODULES = Object.keys(LABEL), KEY = 'vocab-master-german-mock-v1:';
   const SOURCE = 'https://www.goethe.de/ins/de/en/prf/exc.html';
-  const banks = new Map(), attempts = new Map(), recordings = new Map();
+  const banks = new Map(), attempts = new Map(), recordings = new Map(), retryRevisions = new Set();
   let host, refresh, playing = null, recorder = null, micToken = 0, recordTimer, status = '';
   const h = value => String(value ?? '').replace(/[&<>"']/g, x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[x]);
   const de = text => '<p class="de-source" lang="de">'+h(text)+'</p>';
@@ -86,7 +86,9 @@
     const revision=readingRevision(r);
     async function loadRevised() {
       const bankPromise=fetchBank('v2',false);
-      const overlayPromise=fetch(base+READING_REVISION+'/'+r.level+'-reading.json').then(async response=>{
+      const refreshOverlay=retryRevisions.delete(key);
+      const path=base+READING_REVISION+'/'+r.level+'-reading.json';
+      const overlayPromise=(refreshOverlay?fetch(path,{cache:'reload'}):fetch(path)).then(async response=>{
         if (!response.ok) throw Error('Revised German reading unavailable');
         return response.json();
       });
@@ -410,7 +412,11 @@
     const button=event.target.closest('button[data-de-action]'), r=visible();
     if(!button||!r||button.disabled)return;
     const action=button.dataset.deAction;
-    if(action==='retry'){banks.delete(bankKey(r));redraw();return;}
+    if(action==='retry'){
+      const key=bankKey(r);
+      if(readingRevision(r)===READING_REVISION)retryRevisions.add(key);
+      banks.delete(key);redraw();return;
+    }
     if(action==='voice-test'){speech('Guten Tag. Sie hören jetzt die deutsche Stimme.',r,null);return;}
     const c=context();if(!c)return;
     const {rows,b,st}=c;
