@@ -174,7 +174,7 @@ async function promptFor(d){
     const bank=await fetch('./questions/german-'+(d.mode==='practice'?'practice':'exam')+'/v1/'+d.level+'.json');
     if(!bank.ok)throw Error('bank-unavailable');
     const x=await bank.json();
-    if(!window.GermanExam.validate(x,d.level,d.mode==='practice'))throw Error('bad-bank');
+    if(!window.GermanExam.validate(x,d.level,d.mode==='practice',true))throw Error('bad-bank');
     canonical.set(urn,x);
   }
   const task=canonical.get(urn).rounds[d.round-1]?.[d.module]?.[d.taskIndex];

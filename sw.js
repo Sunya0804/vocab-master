@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v100-dictionary-search-ui';
+const CACHE_VERSION = 'vocab-master-shell-v101-german-exam-expansion';
 const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
 const DICTIONARY_ROUTE_CACHE = 'vocab-master-dictionary-routes-v1';
 const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';
@@ -118,11 +118,11 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || !request.url.startsWith(SCOPE)) return;
   const url = new URL(request.url);
   const relative = url.pathname.slice(new URL(SCOPE).pathname.length);
-  if (/^questions\/german-practice\/v1\/(?:a1|a2|b1|b2|c1|c2)\.json$/.test(relative)) {
+  if (/^questions\/german-practice\/v[12]\/(?:a1|a2|b1|b2|c1|c2)\.json$/.test(relative)) {
     event.respondWith(serveData(event, GERMAN_PRACTICE_CACHE, new Request(url.origin + url.pathname), false));
     return;
   }
-  if (/^questions\/german-exam\/v1\/(?:a1|a2|b1|b2|c1|c2)\.json$/.test(relative)) {
+  if (/^questions\/german-exam\/v[12]\/(?:a1|a2|b1|b2|c1|c2)\.json$/.test(relative)) {
     event.respondWith(serveData(event, GERMAN_EXAM_CACHE, new Request(url.origin + url.pathname), false));
     return;
   }

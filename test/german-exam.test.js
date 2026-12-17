@@ -22,7 +22,7 @@ const fold=s=>s.toLowerCase().replace(/\s+/g,' ').trim();
 const sources=new Set(), turns=new Set();
 for(const level of stages) test(level+' contains five complete, independently sourced practice mocks',()=>{
   const b=JSON.parse(read('questions/german-exam/v1/'+level.toLowerCase()+'.json'));
-  assert.equal(api.validate(b,level.toLowerCase()),true);
+  assert.equal(api.validate(b,level.toLowerCase(),false,true),true);
   assert.equal(new URL(b.source).hostname.split('.').slice(-2).join('.'),'goethe.de');
   assert.equal(new Set(b.rounds.map(r=>r.title)).size,5);
   for(const round of b.rounds){

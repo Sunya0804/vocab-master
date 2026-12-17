@@ -20,10 +20,10 @@ test('German practice level/part/set routes are disjoint from mocks',()=>{
       assert.equal(api.route(head+'/'+m+'/teil-2').teil,2);
       assert.equal(api.route(head+'/'+m+'/'+size+'/teil-2').n,size);
       assert.equal(api.route(head+'/'+m+'/'+size+'/teil-2').teil,2);
-      assert.equal(api.route(head+'/'+m+'/'+(size+1)),null);
+      assert.equal(api.route(head+'/'+m+'/'+(size*8+1)),null);
     }
     assert.equal(api.route('#/exam/german/'+level+'/5/read').practice,false);
-    assert.equal(api.route('#/exam/german/'+level+'/6/read'),null);
+    assert.equal(api.route('#/exam/german/'+level+'/41/read'),null);
   }
   assert.match(read('sw.js'),/vocab-master-de-practice-v1/);
 });
@@ -35,7 +35,7 @@ test('50 separate practice equivalents: counts, independent sources, keyed items
   let sets=0;
   for(const [level,[size,...expected]] of Object.entries(specs)) {
     const data=JSON.parse(read('questions/german-practice/v1/'+level+'.json'));
-    assert.equal(api.validate(data,level,true),true,level+' invalid schema or counts');
+    assert.equal(api.validate(data,level,true,true),true,level+' invalid schema or counts');
     assert.equal(data.rounds.length,size);
     assert.equal(new Set(data.rounds.map(r=>fold(r.title))).size,size);
     for(const [i,r] of data.rounds.entries()){

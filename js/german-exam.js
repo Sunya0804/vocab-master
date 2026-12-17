@@ -5,7 +5,13 @@
   const BASE = '#/exam/german', LEVELS = ['a1','a2','b1','b2','c1','c2'];
   const LABEL = {listen:'듣기',read:'읽기',write:'쓰기',speak:'말하기'};
   const PRACTICE_READY = true;
-  const PRACTICE_ROUNDS = {a1:9,a2:9,b1:8,b2:8,c1:8,c2:8};
+  const RELEASE_SCALE = 8, BASE_MOCK_ROUNDS = 5;
+  const BASE_PRACTICE_ROUNDS = {a1:9,a2:9,b1:8,b2:8,c1:8,c2:8};
+  const roundLimit = (level, practice, scale = RELEASE_SCALE) =>
+    scale * (practice ? BASE_PRACTICE_ROUNDS[level] : BASE_MOCK_ROUNDS);
+  const canSubmitForReview = r => r.n <= roundLimit(r.level, r.practice, 1);
+  const MOCK_ROUNDS = roundLimit('a1',false);
+  const PRACTICE_TOTAL = LEVELS.reduce((sum,level)=>sum+roundLimit(level,true),0);
   const COUNTS = {a1:[15,15,2,3],a2:[20,20,2,3],b1:[30,30,3,3],b2:[30,30,2,2],c1:[30,30,2,2],c2:[30,30,2,2]};
   const MODULES = Object.keys(LABEL), KEY = 'vocab-master-german-mock-v1:';
   const SOURCE = 'https://www.goethe.de/ins/de/en/prf/exc.html';
@@ -16,26 +22,27 @@
   const isText = v => typeof v === 'string' && v.trim() !== '';
   const item = q => q && isText(q.q) && isText(q.why) && Array.isArray(q.options) && q.options.length>=2 && q.options.length<=15 && q.options.every(isText) && new Set(q.options.map(x=>x.trim())).size===q.options.length && Number.isInteger(q.answer) && q.answer>=0 && q.answer<q.options.length;
   const task = t => t && isText(t.title) && isText(t.prompt) && isText(t.sample) && Array.isArray(t.criteria) && t.criteria.length && t.criteria.every(isText);
-  function validate(bank, level, practice = false) {
-    if (bank?.level !== level.toUpperCase() || bank.rounds?.length !== (practice ? PRACTICE_ROUNDS[level] : 5) || !Array.isArray(bank.rounds) ||
+  function validate(bank, level, practice = false, legacy = false) {
+    if (bank?.level !== level.toUpperCase() || bank.rounds?.length !== roundLimit(level,practice,legacy?1:RELEASE_SCALE) || !Array.isArray(bank.rounds) ||
         !MODULES.every(m=>Number.isInteger(bank.minutes?.[m]) && bank.minutes[m]>=1 && bank.minutes[m]<=120)) return false;
     const valid=bank.rounds.every(r=>r && isText(r.title) && MODULES.every(m=>Array.isArray(r[m]) && r[m].length &&
       (m==='listen'||m==='read'
         ? r[m].every(g=>g && isText(g.title) && isText(g.text) && (m==='read'||[1,2].includes(g.plays)) && Array.isArray(g.items) && g.items.length && g.items.every(item))
         : r[m].every(task))));
-    return valid && (!practice || bank.rounds.every(r=>MODULES.every((m,i)=>(objective(m)?total(r[m]):r[m].length)===COUNTS[level][i])));
+    return valid && bank.rounds.every(r=>MODULES.every((m,i)=>(objective(m)?total(r[m]):r[m].length)===COUNTS[level][i]));
   }
   const isRoute = hash => hash === BASE || (typeof hash === 'string' && hash.startsWith(BASE+'/'));
   function route(hash) {
-    const practice = /^#\/exam\/german\/practice\/(a1|a2|b1|b2|c1|c2)(?:\/(listen|read|write|speak)(?:\/(?:([1-9])(?:\/teil-([1-5]))?|teil-([1-5])))?)?$/.exec(hash);
+    const practice = /^#\/exam\/german\/practice\/(a1|a2|b1|b2|c1|c2)(?:\/(listen|read|write|speak)(?:\/(?:([1-9]\d?)(?:\/teil-([1-5]))?|teil-([1-5])))?)?$/.exec(hash);
     if (practice) {
       const [,level,module,n,setTeil,listTeil] = practice;
-      if (n && Number(n)>PRACTICE_ROUNDS[level]) return null;
+      if (n && Number(n)>roundLimit(level,true)) return null;
       return {practice:true,level,module,n:n?Number(n):null,teil:Number(setTeil||listTeil)||null,hash};
     }
-    const match = /^#\/exam\/german(?:\/(a1|a2|b1|b2|c1|c2)(?:\/([1-5])(?:\/(listen|read|write|speak))?)?)?$/.exec(hash);
+    const match = /^#\/exam\/german(?:\/(a1|a2|b1|b2|c1|c2)(?:\/([1-9]\d?)(?:\/(listen|read|write|speak))?)?)?$/.exec(hash);
     if (!match) return null;
     const [,level,n,module] = match;
+    if (n && Number(n)>roundLimit(level,false)) return null;
     return {practice:false,level,n:n?Number(n):null,module,hash};
   }
   function visible() { return route(window.location.hash); }
@@ -49,11 +56,19 @@
     if (current) return current;
     const v = {state:'loading'};
     banks.set(key,v);
-    fetch('./questions/german-'+(r.practice?'practice':'exam')+'/v1/'+r.level+'.json').then(res=>{
+    const base='./questions/german-'+(r.practice?'practice':'exam')+'/';
+    async function fetchBank(version,legacy) {
+      const res=await fetch(base+version+'/'+r.level+'.json');
       if (!res.ok) throw Error('German practice file unavailable');
-      return res.json();
+      const bank=await res.json();
+      if (!validate(bank,r.level,r.practice,legacy)) throw Error('Invalid German practice file');
+      return bank;
+    }
+    fetchBank('v2',false).catch(async()=>{
+      const legacy=await fetchBank('v1',true);
+      v.legacy=true;
+      return legacy;
     }).then(data=>{
-      if (!validate(data,r.level,r.practice)) throw Error('Invalid German practice file');
       v.state='ready';v.data=data;
     }).catch(()=>{v.state='error';}).finally(()=>{
       const shown=visible();
@@ -94,11 +109,11 @@
   }
   function landing(level='a1') {
     return header('독일어 문제','A1~C2 · 듣기, 읽기, 쓰기, 말하기')
-      +'<section class="mock-home" aria-labelledby="de-mock-title"><h2 id="de-mock-title">실전 모의고사</h2><p class="exam-note">급수별 5회 · 괴테 시험 형식을 참고한 비공식 문제예요.</p>'
-      +'<div class="de-levels" aria-label="독일어 모의고사 급수">'+LEVELS.map(i=>'<a href="'+BASE+'/'+i+'"><strong>'+i.toUpperCase()+'</strong><span class="de-meta">5회 · 네 영역</span></a>').join('')+'</div></section>'
-      +'<section class="de-practice-list" aria-labelledby="de-practice-title"><h2 id="de-practice-title" class="exam-section-title">파트별 연습</h2><p class="exam-note">'+(PRACTICE_READY?'모의고사와 다른 신규 문제 50회분이에요. 원하는 급수와 영역만 골라 풀어요.':'모의고사와 겹치지 않는 연습 문제 50회분을 준비 중이에요.')+'</p>'
+      +'<section class="mock-home" aria-labelledby="de-mock-title"><h2 id="de-mock-title">실전 모의고사</h2><p class="exam-note">급수별 '+MOCK_ROUNDS+'회 · 괴테 시험 형식을 참고한 비공식 문제예요.</p>'
+      +'<div class="de-levels" aria-label="독일어 모의고사 급수">'+LEVELS.map(i=>'<a href="'+BASE+'/'+i+'"><strong>'+i.toUpperCase()+'</strong><span class="de-meta">'+MOCK_ROUNDS+'회 · 네 영역</span></a>').join('')+'</div></section>'
+      +'<section class="de-practice-list" aria-labelledby="de-practice-title"><h2 id="de-practice-title" class="exam-section-title">파트별 연습</h2><p class="exam-note">'+(PRACTICE_READY?'모의고사와 다른 신규 문제 '+PRACTICE_TOTAL+'회분이에요. 원하는 급수와 영역만 골라 풀어요.':'모의고사와 겹치지 않는 연습 문제 '+PRACTICE_TOTAL+'회분을 준비 중이에요.')+'</p>'
       +levelLinks(level,i=>practiceHref(i))
-      +'<div class="exam-parts">'+MODULES.map((m,i)=>'<section class="exam-card"><div class="exam-card-heading"><h3>Part '+(i+1)+' · '+LABEL[m]+'</h3></div><p class="exam-note">'+level.toUpperCase()+' · '+PRACTICE_ROUNDS[level]+'세트 · 총 '+(PRACTICE_ROUNDS[level]*COUNTS[level][i])+(objective(m)?'문항':'과제')+(PRACTICE_READY?'':' 예정')+'</p><div class="button-row">'+(PRACTICE_READY?'<a class="button-link primary" href="'+practiceHref(level,m)+'">'+LABEL[m]+' 세트 선택</a>':'<button type="button" disabled>준비 중</button>')+'</div></section>').join('')+'</div></section>'
+      +'<div class="exam-parts">'+MODULES.map((m,i)=>'<section class="exam-card"><div class="exam-card-heading"><h3>Part '+(i+1)+' · '+LABEL[m]+'</h3></div><p class="exam-note">'+level.toUpperCase()+' · '+roundLimit(level,true)+'세트 · 총 '+(roundLimit(level,true)*COUNTS[level][i])+(objective(m)?'문항':'과제')+(PRACTICE_READY?'':' 예정')+'</p><div class="button-row">'+(PRACTICE_READY?'<a class="button-link primary" href="'+practiceHref(level,m)+'">'+LABEL[m]+' 세트 선택</a>':'<button type="button" disabled>준비 중</button>')+'</div></section>').join('')+'</div></section>'
       +'<p class="de-meta">객관식은 자동 채점하고, 쓰기·말하기는 모범 답안과 기준으로 직접 점검해요. 앱 점수를 공식 성적으로 환산하지 않아요.</p>'
       +'<p class="de-meta"><a href="'+FEEDBACK+'">쓰기·말하기 채점 및 내 결과</a></p>'
       +'<p class="de-meta"><a href="'+SOURCE+'" target="_blank" rel="noopener noreferrer">괴테 인스티투트 공식 연습 자료</a></p>';
@@ -179,7 +194,7 @@
         ? '<div class="de-feedback"><h3>모범 답안</h3>'+de(t.sample)+'<h3>채점 기준으로 확인하기</h3><ul>'+t.criteria.map(c=>'<li>'+h(c)+'</li>').join('')+'</ul></div>'
         : st.mode==='practice'?btn('sample','모범 답안과 채점 기준 보기'):'')
       +(st.done && (r.module==='write'?st.drafts[st.i]?.trim():clip)
-        ? '<div class="de-controls">'+btn('send-for-review','이 답안 채점 제출')+'</div>':'');
+        ? (canSubmitForReview(r) ? '<div class="de-controls">'+btn('send-for-review','이 답안 채점 제출')+'</div>' : '<p class="de-meta">이 신규 과제는 모범 답안과 기준으로 직접 점검할 수 있어요. 온라인 채점 제출은 기존 회차만 지원해요.</p>'):'');
   }
   function modulePage(r,b,round) {
     const rows=practiceRows(r,round), st=get(r,rows), minutes=b.minutes[r.module], obj=objective(r.module);
@@ -253,7 +268,9 @@
       const bank=load(r);
       if(bank.state==='loading') body='<p role="status">독일어 문제를 불러오고 있어요.</p>';
       else if(bank.state==='error') body=header('문제를 열지 못했어요','연결을 확인한 뒤 다시 시도해 주세요.')+btn('retry','다시 시도')+' <a href="'+BASE+'">독일어 문제로</a>';
-      else if(!r.n) body=r.practice?practicePage(r,bank.data):levelPage(r,bank.data);
+      else if(!r.n) body=(r.practice?practicePage(r,bank.data):levelPage(r,bank.data))
+        +(bank.legacy?'<p class="exam-note">저장된 기존 회차를 보여드리고 있어요. 새 회차는 연결 후 다시 불러올 수 있어요.</p>'+btn('retry','새 회차 불러오기'):'');
+      else if(r.n>bank.data.rounds.length) body=header('새 회차를 불러오지 못했어요','연결을 확인한 뒤 다시 시도해 주세요.')+btn('retry','다시 시도');
       else {
         const round=bank.data.rounds[r.n-1];
         body=r.module?modulePage(r,bank.data,round):overview(r,bank.data,round);
@@ -337,7 +354,9 @@
   function context() {
     const r=visible(), bank=r&&banks.get(bankKey(r));
     if(!r?.n||!r.module||bank?.state!=='ready')return null;
-    const rows=practiceRows(r,bank.data.rounds[r.n-1]);
+    const round=bank.data.rounds[r.n-1];
+    if(!round)return null;
+    const rows=practiceRows(r,round);
     if(!rows.length)return null;
     return {r,rows,b:bank.data,st:get(r,rows)};
   }
@@ -366,7 +385,7 @@
     if(action==='review-audio'&&r.module==='listen'&&(st.done||st.graded?.[st.i])){speech(rows[st.i].text,r,null);return;}
     if(action==='stop-audio'){stopAudio();setStatus('재생을 멈췄어요.');return;}
     if(st.done){
-      if(action==='send-for-review'&&!objective(r.module)){
+      if(action==='send-for-review'&&!objective(r.module)&&canSubmitForReview(r)){
         const round=b.rounds[r.n-1], taskIndex=round[r.module].indexOf(rows[st.i]);
         const text=r.module==='write'?st.drafts[st.i]:null, clip=r.module==='speak'?recordings.get(clipKey(r,st))?.blob:null;
         if(taskIndex<0||(!text?.trim()&&!clip))return;
