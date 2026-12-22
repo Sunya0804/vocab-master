@@ -31,7 +31,8 @@ test('CSP covers external fetch and import sources in js/ and Firebase SDK endpo
       const imported = /\b(?:import\s*\(?|from)$/.test(before) ||
         (variable && new RegExp('\\bimport\\s*\\(\\s*' + variable + '\\b').test(source));
       const {origin} = new URL(url);
-      const directive = imported ? 'script-src' : 'connect-src';
+      const media = file === 'pilot-listening-cues.js' && /^https:\/\/github\.com\/Sunya0804\/vocab-master\/releases\/download\/audio-pilot-20261221\/[a-z0-9-]+\.mp3$/.test(url);
+      const directive = media ? 'media-src' : imported ? 'script-src' : 'connect-src';
       assert.ok(policy.get(directive).some(s => s === origin || (s.endsWith('/') && url.startsWith(s))),
         file + ': missing ' + url + ' in ' + directive);
     }
@@ -55,4 +56,12 @@ test('CSP pins the inline cloud loader without permitting arbitrary inline scrip
   assert.equal(inline.length, 1);
   const hash = createHash('sha256').update(inline[0][1]).digest('base64');
   assert.deepEqual(scripts.filter(s => s.startsWith("'sha")), ["'sha256-" + hash + "'"]);
+});
+
+test('pilot audio redirects are media-only, not fetch or script destinations', () => {
+  for (const domain of ['https://github.com', 'https://release-assets.githubusercontent.com']) {
+    assert.ok(policy.get('media-src').includes(domain));
+    assert.ok(!policy.get('connect-src').includes(domain));
+    assert.ok(!policy.get('script-src').includes(domain));
+  }
 });

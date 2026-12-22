@@ -16,7 +16,7 @@
   const MODULES = Object.keys(LABEL), KEY = 'vocab-master-german-mock-v1:';
   const SOURCE = 'https://www.goethe.de/ins/de/en/prf/exc.html';
   const banks = new Map(), attempts = new Map(), recordings = new Map(), retryRevisions = new Set();
-  let host, refresh, playing = null, recorder = null, micToken = 0, recordTimer, status = '';
+  let host, refresh, playing = null, audioCheck = null, recorder = null, micToken = 0, recordTimer, status = '';
   const h = value => String(value ?? '').replace(/[&<>"']/g, x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[x]);
   const de = text => '<p class="de-source" lang="de">'+h(text)+'</p>';
   const isText = v => typeof v === 'string' && v.trim() !== '';
@@ -128,6 +128,39 @@
   const btn = (action,label,opt='') => '<button type="button" data-de-action="'+action+'" '+opt+'>'+h(label)+'</button>';
   const germanVoice = () => window.speechSynthesis?.getVoices?.().find(v=>v.localService&&/^de(?:-|_|$)/i.test(v.lang));
   const speechAvailable = () => Boolean(window.SpeechSynthesisUtterance && germanVoice());
+  // A2 mock 1 only. Match scripts to the hosted recording, not merely the exam number.
+  function hostedTrack(r,rows) {
+    return !r.practice && r.module==='listen' && r.level==='a2' && r.n===1
+      && typeof window.Audio==='function' && window.PilotListening?.german(rows) || null;
+  }
+  function cancelAudioCheck() {
+    const check=audioCheck;
+    if(!check)return;
+    audioCheck=null;
+    clearTimeout(check.timeout);
+    check.audio.onloadedmetadata=check.audio.onerror=null;
+    check.audio.removeAttribute('src');check.audio.load();
+  }
+  // Metadata only: checking the connection before a timed attempt must never reveal test content.
+  function checkHosted(track,r,onReady) {
+    cancelAudioCheck();stopAudio();
+    const audio=new window.Audio(), check={audio,hash:r.hash};
+    audioCheck=check;
+    function finish(ok) {
+      if(audioCheck!==check)return;
+      cancelAudioCheck();
+      if(location.hash!==r.hash||document.hidden)return;
+      if(ok && onReady)onReady();
+      else setStatus(ok?'녹음 음원에 연결됐어요. 시험 중 듣기 버튼으로 재생할 수 있어요.':
+        '녹음 음원에 연결하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.');
+    }
+    audio.preload='metadata';
+    audio.onloadedmetadata=()=>finish(Number.isFinite(audio.duration)&&audio.duration>0);
+    audio.onerror=()=>finish(false);
+    check.timeout=setTimeout(()=>finish(false),30000);
+    setStatus('녹음 음원에 연결할 수 있는지 확인하고 있어요.');
+    try{audio.src=track.url;audio.load();}catch(_){finish(false);}
+  }
   const timerText = s => {
     const left = Math.max(0,Math.ceil((s.end-Date.now())/1000));
     return Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
@@ -203,7 +236,7 @@
       }).join('')+'</div><p class="exam-note">영역별로 시간 제한 모드 또는 연습 모드를 선택할 수 있어요. 앱 점수는 공식 평가와 별개예요.</p>'
       +(r.level==='c2'?'<p class="exam-note">C2 쓰기는 일반 주제로 연습해요. 연도별 지정 문학 과제와 말하기의 실제 시험관 대화는 포함하지 않아요.</p>':'');
   }
-  function source(r,st,g) {
+  function source(r,st,g,track) {
     if(r.module==='read') return '<section class="de-source-box reading-passage" tabindex="0" aria-label="읽기 지문">'+de(g.text)+'</section>';
     const running = playing?.hash===r.hash;
     if(st.done || st.graded?.[st.i]) return '<div class="de-source-box"><strong>스크립트</strong>'+de(g.text)
@@ -213,7 +246,7 @@
       +'<div class="de-controls">'+btn(running?'stop-audio':'play',running?'재생 정지':'독일어 듣기', !running&&st.mode==='timed'&&!left?'disabled':'')
       +(st.mode==='practice'?btn('transcript',st.transcript?.[st.i]?'스크립트 숨기기':'스크립트 보기'): '')+'</div>'
       +(st.transcript?.[st.i]?de(g.text):'')
-      +'<p class="de-meta">'+(st.mode==='timed'?'남은 재생 '+left+'회':'기기의 독일어 음성으로 재생해요. 스크립트는 연습 모드에서 열 수 있어요.')+'</p></div>';
+      +'<p class="de-meta">'+(st.mode==='timed'?'남은 재생 '+left+'회':(track?'녹음 음원을 우선 재생해요.':'기기의 독일어 음성으로 재생해요.')+' 스크립트는 연습 모드에서 열 수 있어요.')+'</p></div>';
   }
   function question(r,st,q,qi,number) {
     const prefix = st.i+':'+qi, chosen = st.answers[prefix], revealed=st.done||st.graded?.[st.i];
@@ -245,16 +278,17 @@
   }
   function modulePage(r,b,round) {
     const rows=practiceRows(r,round), st=get(r,rows), minutes=b.minutes[r.module], obj=objective(r.module);
+    const track=hostedTrack(r,rows);
     const title=r.level.toUpperCase()+' '+r.n+(r.practice?'세트':'회')+' · '+LABEL[r.module]+(r.teil?' · Teil '+r.teil:'');
     const back='<a class="learning-back" href="'+(r.practice?practiceHref(r.level,r.module,null,r.teil):href(r))+'">‹ '+(r.practice?'연습 세트':'영역 선택')+'</a>'
       +(st&&readingRevision(r)==='v2'?'<p class="exam-note">기존 문항으로 이어 풀고 있어요. 완료 후 새로 풀면 교체된 지문이 나와요.</p>':'');
     if(!rows.length)return back+header(title,'이 세트에는 해당 Teil이 없어요. 다른 세트나 전체 유형으로 돌아가 주세요.');
     if(!st) {
-      const noVoice = r.module==='listen' && !speechAvailable();
+      const noVoice = r.module==='listen' && !track && !speechAvailable();
       return back+header(title,r.practice?'시간 제한 없이 파트별로 연습해요.':'공식 형식을 참고한 연습이에요.')
       +'<div class="exam-card"><p class="exam-note">'+(obj?total(rows)+'문항':rows.length+'과제')+(r.practice?'':' · '+minutes+'분')+'</p>'
       +'<div class="de-controls">'+(r.practice?btn('practice','연습 시작','class="primary full"'):btn('timed',minutes+'분 모드','class="primary"'+(noVoice?' disabled':''))+btn('practice','시간 제한 없이 연습'))+'</div>'
-      +(r.module==='listen'?'<p class="exam-note">'+(noVoice?'기기에서 독일어 음성을 찾지 못했어요. 독일어 음성을 설치하거나 대본으로 연습할 수 있어요.':'시작 전에 독일어 음성이 들리는지 확인할 수 있어요.')+'</p>'+btn('voice-test','독일어 음성 확인',noVoice?'disabled':''):'')
+      +(r.module==='listen'?'<p class="exam-note">'+(noVoice?'기기에서 독일어 음성을 찾지 못했어요. 독일어 음성을 설치하거나 대본으로 연습할 수 있어요.':track?'이 회차는 녹음 음원을 사용해요. 기기에 독일어 음성이 없어도 들을 수 있어요.':'시작 전에 독일어 음성이 들리는지 확인할 수 있어요.')+'</p>'+btn('voice-test',track?'녹음 음원 연결 확인':'독일어 음성 확인',noVoice?'disabled':''):'')
       +'<p class="exam-note" role="status">'+h(status)+'</p></div>';
     }
     if(st.end && !st.done && st.end<=Date.now()){stopAudio();stopRecord(true);st.done=true;st.expired=true;save(r,st);}
@@ -274,7 +308,7 @@
       +(st.done && !obj?'<p class="exam-note">자동 채점 없이 모범 답안과 기준으로 직접 점검해요.</p>':'')
       +(st.end && !st.done?'<p id="de-clock" class="de-clock" aria-label="남은 시간">'+timerText(st)+'</p>':'')
       +'<section class="exam-question de-work-card"><h2 lang="de">'+h(row.title)+'</h2>'
-      +(obj ? (r.module==='read'?'<div class="exam-reading">':'') + source(r,st,row)
+      +(obj ? (r.module==='read'?'<div class="exam-reading">':'') + source(r,st,row,track)
         +(r.module==='read'?'<section class="reading-questions" aria-label="문항">':'')
         +row.items.map((q,qi)=>question(r,st,q,qi,number+qi+1)).join('')
         +(r.module==='read'?'</section></div>':'') : renderTask(r,st,row))
@@ -340,17 +374,46 @@
       const st=current.attempt;st.plays[current.group]=Math.max(0,(st.plays[current.group]||0)-1);
       save({hash:current.hash},st);
     }
-    window.speechSynthesis?.cancel();
+    if(current.hosted)current.cancel?.();
+    else window.speechSynthesis?.cancel();
     return true;
   }
-  function speech(text,r,st) {
+  function playGroup(c,review=false) {
+    const {r,rows,st}=c, idx=st.i, track=hostedTrack(r,rows), attempt=review?null:st;
+    if(!track)return speech(rows[idx].text,r,attempt);
+    stopAudio();
+    const current={hash:r.hash,group:idx,started:false,attempt,hosted:true,cancel:null};
+    playing=current;setStatus('녹음 음원을 불러오고 있어요.');
+    const active=()=>playing===current&&location.hash===r.hash;
+    function failed() {
+      if(!active())return;
+      stopAudio({interrupted:true});
+      if(speechAvailable())speech(rows[idx].text,r,attempt,true);
+      else setStatus('녹음 음원을 재생하지 못했고 기기 독일어 음성도 없어요. 연결을 확인한 뒤 다시 눌러 주세요. 재생 횟수는 차감되지 않았어요.');
+    }
+    try {
+      const cancel=window.PilotListening.play(track,track.cues[idx],{
+        onStart:()=>{
+          if(!active()||current.started)return;
+          current.started=true;
+          if(attempt){attempt.plays[idx]=(attempt.plays[idx]||0)+1;save(r,attempt);}
+          setStatus('녹음 음원을 재생하고 있어요.');
+        },
+        onEnd:()=>{if(active()){playing=null;setStatus('재생이 끝났어요.');}},
+        onError:failed
+      });
+      if(active())current.cancel=cancel;
+      else cancel?.();
+    }catch(_){failed();}
+  }
+  function speech(text,r,st,fallback=false) {
     const synth=window.speechSynthesis, voice=germanVoice();
     if(!voice||!window.SpeechSynthesisUtterance){setStatus('기기에 독일어 음성이 없어요. 기기의 텍스트 음성 변환 설정에서 독일어를 내려받거나, 연습 모드에서 스크립트를 확인해 주세요.');return;}
     stopAudio();
     const segmenter = typeof Intl.Segmenter==='function'?new Intl.Segmenter('de',{granularity:'sentence'}):null;
     const chunks=text.trim().split(/\n+/).flatMap(p=>segmenter?Array.from(segmenter.segment(p),x=>x.segment):[p])
       .flatMap(p=>p.length>230?(p.match(/.{1,215}(?:\s+|$)|\S+/gu)||[p]):[p]).map(x=>x.trim()).filter(Boolean);
-    const current={hash:r.hash,index:0,started:false,attempt:st,group:st?.i};playing=current;setStatus('독일어 음성을 재생하고 있어요.');
+    const current={hash:r.hash,index:0,started:false,attempt:st,group:st?.i};playing=current;setStatus(fallback?'녹음 음원 대신 기기의 독일어 음성으로 재생해요.':'독일어 음성을 재생하고 있어요.');
     function advance() {
       if(playing!==current||location.hash!==r.hash)return;
       clearTimeout(current.watchdog);
@@ -417,15 +480,27 @@
       if(readingRevision(r)===READING_REVISION)retryRevisions.add(key);
       banks.delete(key);redraw();return;
     }
-    if(action==='voice-test'){speech('Guten Tag. Sie hören jetzt die deutsche Stimme.',r,null);return;}
     const c=context();if(!c)return;
     const {rows,b,st}=c;
+    if(action==='voice-test' && !st && r.module==='listen'){
+      const track=hostedTrack(r,rows);
+      if(track)checkHosted(track,r);
+      else speech('Guten Tag. Sie hören jetzt die deutsche Stimme.',r,null);
+      return;
+    }
     if(!st&&['timed','practice'].includes(action)){
       if(action==='timed'&&r.practice)return;
-      if(action==='timed'&&r.module==='listen'&&!speechAvailable()){setStatus('독일어 음성을 먼저 준비해 주세요.');return;}
-      stopAudio();status='';
-      save(r,{contentRevision:c.revision||undefined,mode:action,end:action==='timed'?Date.now()+b.minutes[r.module]*60000:null,done:false,i:0,answers:{},plays:{},drafts:{},shown:{},transcript:{}});
-      redraw('de-title');return;
+      function begin() {
+        cancelAudioCheck();stopAudio();status='';
+        save(r,{contentRevision:c.revision||undefined,mode:action,end:action==='timed'?Date.now()+b.minutes[r.module]*60000:null,done:false,i:0,answers:{},plays:{},drafts:{},shown:{},transcript:{}});
+        redraw('de-title');
+      }
+      if(action==='timed'&&r.module==='listen'&&!speechAvailable()){
+        const track=hostedTrack(r,rows);
+        if(track)checkHosted(track,r,begin);
+        else setStatus('독일어 음성을 먼저 준비해 주세요.');
+      } else begin();
+      return;
     }
     if(!st)return;
     if(st.end&&!st.done&&st.end<=Date.now()){finish(c,true);return;}
@@ -434,7 +509,7 @@
       status='';save(r,st);redraw('de-title');return;
     }
     if(action==='reset'&&st.done){stopAudio();stopRecord(false);attempts.delete(r.hash);try{sessionStorage.removeItem(KEY+r.hash);if(revisedRoute(r))sessionStorage.removeItem(revisedKey(r));}catch(_){};for(const [key,url] of recordings){if(key.startsWith(r.hash+':')){URL.revokeObjectURL(url.url);recordings.delete(key);}}status='';redraw('de-title');return;}
-    if(action==='review-audio'&&r.module==='listen'&&(st.done||st.graded?.[st.i])){speech(rows[st.i].text,r,null);return;}
+    if(action==='review-audio'&&r.module==='listen'&&(st.done||st.graded?.[st.i])){playGroup(c,true);return;}
     if(action==='stop-audio'){stopAudio();setStatus('재생을 멈췄어요.');return;}
     if(st.done){
       if(action==='send-for-review'&&!objective(r.module)&&canSubmitForReview(r)){
@@ -459,7 +534,7 @@
       redraw('de-grade-feedback');return;
     }
     if(action==='finish'){finish(c,false);return;}
-    if(action==='play'&&r.module==='listen'&&(st.mode!=='timed'||(st.plays[st.i]||0)<rows[st.i].plays)){speech(rows[st.i].text,r,st);return;}
+    if(action==='play'&&r.module==='listen'&&(st.mode!=='timed'||(st.plays[st.i]||0)<rows[st.i].plays)){playGroup(c);return;}
     if(action==='record'&&r.module==='speak'){void record(r,st);return;}
     if(action==='stop-record'&&r.module==='speak'){stopRecord(true);setStatus('녹음을 저장하고 있어요.');return;}
     if(action==='sample'&&st.mode==='practice'){st.shown[st.i]=true;save(r,st);redraw();return;}
@@ -482,7 +557,7 @@
     } else return;
     save(c.r,c.st);
   }
-  function leave() {stopAudio({interrupted:true});stopRecord(false);status='';gradeHash=null;grading?.leave();}
+  function leave() {cancelAudioCheck();stopAudio({interrupted:true});stopRecord(false);status='';gradeHash=null;grading?.leave();}
   function mount(root,draw) {
     if(host)return;host=root;refresh=draw;
     root.addEventListener('click',click);root.addEventListener('change',change);
@@ -499,6 +574,7 @@
     document.addEventListener('visibilitychange',()=>{
       if(!visible())return;
       if(document.hidden){
+        if(audioCheck){cancelAudioCheck();status='음원 연결 확인을 중단했어요.';}
         if(stopAudio({interrupted:true}))status='화면을 벗어나 음성을 멈췄어요. 같은 자료를 처음부터 다시 들을 수 있어요.';
         stopRecord(true);
       } else redraw();
