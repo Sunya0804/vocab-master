@@ -12,7 +12,7 @@
   // The release includes complete files for every listed round. Read the selected bank on demand.
   const mockBanks = Object.fromEntries(MOCK_TESTS.map(n => [n, {status:'available', units:[], items:[]}]));
   let mockState = {attempts:[], progress:{}}, mockRun = null;
-  let mockAudioGeneration = 0, mockAudioTimer, mockVoiceCleanup = null, mockClock;
+  let mockAudioGeneration = 0, mockAudioTimer, mockVoiceCleanup = null, mockMediaCleanup = null, mockClock;
 
   // Older tabs validate whole partitions against the rounds they know. Keep
   // each published range in a separate key so those tabs can still save.
@@ -173,7 +173,7 @@
       if (!validMockTest(data, n)) throw new Error('Invalid mock test');
       const {units, items} = mockUnits(data);
       if (items.length !== 201) throw new Error('A mock test has 200 questions');
-      Object.assign(bank, {status:'ready', revision:data.revision ?? 0, units, items, lc:units.filter(u => u.section === 'lc'), rc:units.filter(u => u.section === 'rc')});
+      Object.assign(bank, {status:'ready', revision:data.revision ?? 0, hosted:n === 1 ? globalThis.PilotListening?.toeic(data) : null, units, items, lc:units.filter(u => u.section === 'lc'), rc:units.filter(u => u.section === 'rc')});
     } catch (_) { bank.status = 'error'; }
     finally { if (location.hash === '#/exam' || location.hash.startsWith(`#/exam/mock/${n}`)) render(); }
   }
@@ -341,7 +341,7 @@
     if (bank.status === 'error') return `${back('#/exam', '문제 홈')}<div class="empty-state"><h1>모의고사를 불러오지 못했어요</h1><p>연결을 확인한 뒤 다시 시도해 주세요. 한 번 연 회차는 오프라인에서도 열려요.</p><button class="primary" data-action="mock-reload" data-test="${n}">다시 불러오기</button></div>`;
     if (bank.status !== 'ready') { void loadMockTest(n); return '<div class="empty-state" aria-busy="true"><h1>모의고사를 준비하고 있어요</h1><p>문제를 불러오는 중</p></div>'; }
     if (view === 'result') return renderMockResult(n);
-    if (!mockRun || mockRun.route !== location.hash) mockRun = {route:location.hash, test:n, playing:false, status:'', fallback:!supportsSpeech, sheet:false};
+    if (!mockRun || mockRun.route !== location.hash) mockRun = {route:location.hash, test:n, playing:false, status:'', fallback:!supportsSpeech && !bank.hosted, sheet:false};
     if (view === 'retry') return renderMockRetry(n);
     const p = progressOf(n);
     if (!p) return renderMockIntro(n);
@@ -412,7 +412,7 @@
       <li><strong>RC 100문항 · 75분</strong> 문항 사이를 자유롭게 오가요. 시간이 0이 되면 자동으로 제출돼요.</li>
       <li><strong>답안지</strong> 언제든 답을 확인하고, 안 푼 문항을 찾을 수 있어요.</li><li><strong>이어 풀기</strong> 중간에 나가도 이어서 풀 수 있어요.</li></ul>
       ${mockTimeNotice}
-      ${!supportsSpeech ? '<p class="exam-note">이 기기는 음성을 재생할 수 없어 LC 대본을 화면에 보여 줘요.</p>' : ''}
+      ${mockBanks[n].hosted ? '<p class="exam-note">이 회차는 미리 제작한 영어 음원으로 들어요.</p>' : !supportsSpeech ? '<p class="exam-note">이 기기는 음성을 재생할 수 없어 LC 대본을 화면에 보여 줘요.</p>' : ''}
       <button class="primary full" data-action="mock-start" data-test="${n}">시작하기</button>${latest ? `<a class="button-link full" href="#/exam/mock/${n}/result">최근 결과 보기</a>` : ''}</section>`;
   }
 
@@ -633,11 +633,91 @@
 
   // ---- LC audio ----
 
+  // Timings for audio-pilot-20261221, TOEIC 1 (MP3 sha256 b90e605919ffd3fe81d9b04e1b0e1f2122e32649905b29562453195b35a068a5).
+  // Measured in seconds from the exact lossless render: single-answer end, or the
+  // starts and ends of the three spoken questions after each dialogue. These are
+  // the inserted silence boundaries, not guesses from text length. The source
+  // has 0.70/1.40 s of editing silence, NOT the exam's 5/8 s answer windows.
+  const mockPilotCuts = [
+    [13.016],
+    [30.827],
+    [45.047],
+    [60.002],
+    [72.766],
+    [89.193],
+    [102.535],
+    [117.299],
+    [132.774],
+    [146.536],
+    [162.027],
+    [177.722],
+    [191.322],
+    [205.476],
+    [219.932],
+    [233.079],
+    [247.422],
+    [261.392],
+    [276.345],
+    [292.82],
+    [308.163],
+    [321.807],
+    [339.395],
+    [353.932],
+    [371.693],
+    [386.419],
+    [402.112],
+    [417.931],
+    [434.245],
+    [448.427],
+    [462.752],
+    [498.789, 501.63, 503.032, 506.897, 508.305, 510.624],
+    [554.083, 557.636, 559.038, 563.051, 564.454, 567.105],
+    [604.143, 608.321, 609.728, 614.092, 615.494, 617.964],
+    [666.538, 669.296, 670.698, 673.75, 675.152, 678.784],
+    [720.65, 724.491, 725.893, 729.15, 730.552, 733.564],
+    [772.005, 775.72, 777.123, 780.05, 781.454, 784.498],
+    [838.443, 841.168, 842.57, 847.253, 848.657, 851.663],
+    [895.969, 899.97, 901.372, 904.641, 906.043, 908.965],
+    [952.362, 955.845, 957.247, 961.18, 962.582, 965.016],
+    [1011.799, 1014.787, 1016.189, 1019.271, 1020.673, 1023.415],
+    [1071.477, 1074.736, 1076.139, 1078.48, 1079.883, 1084.811],
+    [1130.547, 1134.082, 1135.485, 1140.463, 1141.865, 1144.633],
+    [1192.628, 1197.072, 1198.475, 1202.241, 1203.643, 1207.056],
+    [1252.883, 1256.349, 1257.751, 1262.267, 1263.674, 1266.666],
+    [1306.407, 1309.574, 1310.977, 1313.73, 1315.133, 1318.469],
+    [1368.982, 1371.979, 1373.382, 1376.575, 1377.979, 1381.854],
+    [1430.789, 1433.512, 1434.914, 1438.641, 1440.043, 1442.583],
+    [1492.971, 1495.348, 1496.753, 1501.05, 1502.453, 1505.341],
+    [1566.841, 1569.522, 1570.924, 1575.946, 1577.351, 1580.685],
+    [1635.153, 1638.259, 1639.665, 1642.913, 1644.316, 1647.388],
+    [1700.759, 1704.096, 1705.5, 1708.636, 1710.038, 1713.847],
+    [1762.333, 1766.863, 1768.266, 1772.069, 1773.471, 1777.361],
+    [1831.22, 1834.42, 1835.823, 1840.239, 1841.642, 1845.638],
+  ];
+
+  function mockPilotQueue(track, unit, retryNo) {
+    if (!track) return null;
+    const ix = track.cues.findIndex(c => c.id === unit.entry.id && c.number === unit.first);
+    const cue = track.cues[ix], cuts = mockPilotCuts[ix];
+    if (!cue || !cuts || cuts[0] <= cue.start || cuts.at(-1) >= cue.end) return null;
+    const numbered = (start, end, no, questionOnly = false) => ({start, end:end + .02, no, questionOnly,
+      label:no + '번', gap:retryNo ? 0 : (unit.part <= 2 ? MOCK_GAP.item : MOCK_GAP.question)});
+    if (unit.part <= 2) return cuts.length === 1 ? [numbered(cue.start, cuts[0], unit.first)] : null;
+    if (cuts.length !== 6 || unit.last !== unit.first + 2) return null;
+    // Seek just inside the inserted silence, before the onset of each word.
+    const rows = [0,1,2].map(i => numbered(i === 0 ? cue.start : cuts[2*i] - .04, cuts[2*i + 1], unit.first + i, i > 0));
+    if (!retryNo) return rows;
+    const i = retryNo - unit.first;
+    if (i < 0 || i > 2) return null;
+    if (!i) return [rows[0]];
+    return [{start:cue.start, end:cuts[0] - .12, label:'지문', gap:0}, rows[i]];
+  }
+
   const activeMockAudio = token => token === mockAudioGeneration && mockRun?.playing && mockRun.route === location.hash && !document.hidden;
 
   async function playMock() {
     const run = mockRun, p = run && (run.retry ?? progressOf(run.test));
-    if (!p || p.section !== 'lc' || run.fallback || !supportsSpeech || document.hidden || run.route !== location.hash) return;
+    if (!p || p.section !== 'lc' || run.fallback || (!supportsSpeech && !mockBanks[run.test].hosted) || document.hidden || run.route !== location.hash) return;
     if (!run.retry && run.test > MOCK_LEGACY_LIMIT && mockBanks[run.test].lc.some(u => u.part === 1 && !readyMockPhotos.has(u.entry.image))) {
       if (run.checkingPhotos) return;
       run.checkingPhotos = true;
@@ -660,47 +740,81 @@
     run.status = '음성을 준비하고 있어요';
     const token = mockAudioGeneration;
     refreshMock();
-    mockVoiceCleanup = whenVoices(voices => {
+    const bank = mockBanks[run.test], unit = p.current?.unit ?? bank.lc[p.unit];
+    const done = () => {
       if (!activeMockAudio(token)) return;
-      const english = voices.filter(voice => voice.lang.toLowerCase().startsWith('en'));
-      const unit = p.current?.unit ?? mockBanks[run.test].lc[p.unit];
-      const entry = p.current && unit.entry.questions ? {...unit.entry, questions:[p.current.q]} : unit.entry;
-      const queue = examAudioQueue(unit.part, entry, english, p.current?.no ?? unit.first);
-      if (unit.part <= 2) queue.unshift({text:`Number ${unit.first}.`, voice:queue[0].voice, label:`${unit.first}번`});
-      if (!run.retry) {
-        queue.forEach(item => { if (item.question) item.gap = MOCK_GAP.question; });
-        if (unit.part <= 2) queue.at(-1).gap = MOCK_GAP.item;
+      if (run.retry) {
+        run.playing = false;
+        run.status = '재생이 끝났어요. 다시 들을 수 있어요.';
+        return refreshMock();
       }
-      speakQueue(queue, {
-        active:() => activeMockAudio(token),
-        timer:(fn, ms) => (mockAudioTimer = setTimeout(fn, ms)),
-        onItem:item => {
-          run.status = `${item.label} 재생 중`;
-          const status = document.getElementById('mock-status');
-          if (status) status.textContent = run.status;
+      if (p.unit < bank.lc.length - 1) {
+        p.unit++;
+        saveMockState(run.test);
+        run.playing = false;
+        render();
+        window.scrollTo(0, 0);
+        playMock();
+      } else endMockLc();
+    };
+    const fail = () => {
+      if (!activeMockAudio(token)) return;
+      stopMockAudio();
+      run.fallback = true;
+      refreshMock();
+    };
+    const setStatus = text => {
+      run.status = text;
+      const status = document.getElementById('mock-status');
+      if (status) status.textContent = text;
+    };
+    function speakRemaining(failedSegment) {
+      if (!supportsSpeech) return fail();
+      mockVoiceCleanup = whenVoices(voices => {
+        if (!activeMockAudio(token)) return;
+        const english = voices.filter(voice => voice.lang.toLowerCase().startsWith('en'));
+        const entry = p.current && unit.entry.questions ? {...unit.entry, questions:[p.current.q]} : unit.entry;
+        let queue = examAudioQueue(unit.part, entry, english, p.current?.no ?? unit.first);
+        if (unit.part <= 2) queue.unshift({text:`Number ${unit.first}.`, voice:queue[0].voice, label:`${unit.first}번`});
+        if (failedSegment?.questionOnly) queue = queue.filter(item => item.question).slice(p.current ? 0 : failedSegment.no - unit.first);
+        if (!run.retry) {
+          queue.forEach(item => { if (item.question) item.gap = MOCK_GAP.question; });
+          if (unit.part <= 2) queue.at(-1).gap = MOCK_GAP.item;
+        }
+        speakQueue(queue, {
+          active:() => activeMockAudio(token),
+          timer:(fn, ms) => (mockAudioTimer = setTimeout(fn, ms)),
+          onItem:item => setStatus(`${run.hostedFailed ? '기기 음성 · ' : ''}${item.label} 재생 중`),
+          done, fail
+        });
+      });
+    }
+
+    const segments = !run.hostedFailed && mockPilotQueue(bank.hosted, unit, p.current?.no);
+    if (!segments) return speakRemaining();
+    function playSegment(index) {
+      if (!activeMockAudio(token)) return;
+      if (index === segments.length) return done();
+      const segment = segments[index];
+      const next = () => playSegment(index + 1);
+      mockMediaCleanup = globalThis.PilotListening.play(bank.hosted, segment, {
+        onStart:() => { if (activeMockAudio(token)) setStatus(`녹음 음원 · ${segment.label} 재생 중`); },
+        onEnd:() => {
+          if (!activeMockAudio(token)) return;
+          mockMediaCleanup = null;
+          if (!segment.gap) return next();
+          setStatus(`${segment.no}번 응답 시간`);
+          mockAudioTimer = setTimeout(next, segment.gap);
         },
-        done:() => {
-          if (run.retry) {
-            run.playing = false;
-            run.status = '재생이 끝났어요. 다시 들을 수 있어요.';
-            return refreshMock();
-          }
-          if (p.unit < mockBanks[run.test].lc.length - 1) {
-            p.unit++;
-            saveMockState(run.test);
-            run.playing = false;
-            render();
-            window.scrollTo(0, 0);
-            playMock();
-          } else endMockLc();
-        },
-        fail:() => {
-          stopMockAudio();
-          run.fallback = true;
-          refreshMock();
+        onError:() => {
+          if (!activeMockAudio(token)) return;
+          mockMediaCleanup = null;
+          run.hostedFailed = true;
+          speakRemaining(segment);
         }
       });
-    });
+    }
+    playSegment(0);
   }
 
   function pauseMock() {
@@ -713,6 +827,8 @@
   function stopMockAudio() {
     mockAudioGeneration++;
     clearTimeout(mockAudioTimer);
+    mockMediaCleanup?.();
+    mockMediaCleanup = null;
     mockVoiceCleanup?.();
     mockVoiceCleanup = null;
     if (mockRun?.playing) { mockRun.playing = false; cancelSpeech(); }
