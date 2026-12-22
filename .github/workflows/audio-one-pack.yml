@@ -1,10 +1,7 @@
 name: Build one listening lesson
 on:
   workflow_call:
-    inputs:
-      publish:
-        type: boolean
-        required: true
+
 jobs:
   canary:
     if: ${{ github.event_name == 'workflow_dispatch' && github.repository == 'Sunya0804/vocab-master' && github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' }}
@@ -41,7 +38,9 @@ jobs:
           fi
           command -v ffmpeg
           command -v ffprobe
-          ffmpeg -version | head -n 1
+          ffmpeg -version > ffmpeg-version.txt
+          ffprobe -version > ffprobe-version.txt
+          head -n 1 ffmpeg-version.txt ffprobe-version.txt
           python3 -c 'import sys; assert sys.version_info[:2]==(3,12)'
           python3 code/verify_canary.py lookup
       - name: Fetch pinned release assets and render the single allowlisted pack
@@ -60,20 +59,6 @@ jobs:
           SUMS
           /usr/bin/time -v .venv/bin/python code/render_en.py practice 1 --lo 857 --hi 864 --repo src --revision "$BANK" --model model --threads 2 --out out --urlbase "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
           python3 code/verify_canary.py local
-      - name: Publish immutable files to existing Release only
-        if: inputs.publish && env.CANARY_EXISTS != 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          test "$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = false
-          gh release upload "$TAG" out/*.mp3 -R "$GITHUB_REPOSITORY"
-          gh release upload "$TAG" "out/$KEY.json" -R "$GITHUB_REPOSITORY"
-      - name: Re-download independently before recording release proof
-        if: inputs.publish && env.CANARY_EXISTS != 'true'
-        run: |
-          set -euo pipefail
-          python3 code/verify_canary.py require-remote
       - name: Report (no artifact/cache or automatic site changes)
         run: |
           cat report.txt >> "$GITHUB_STEP_SUMMARY"

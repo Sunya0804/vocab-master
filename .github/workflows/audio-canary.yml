@@ -1,23 +1,13 @@
 name: Listening audio – one release canary
 on:
   workflow_dispatch:
-    inputs:
-      publish:
-        type: boolean
-        default: false
-        description: "Upload this one verified pack to the existing canary Release"
+
 permissions: {}
 concurrency:
   group: vocab-listening-audio-canary
   cancel-in-progress: false
 jobs:
   check:
-    if: ${{ !inputs.publish && github.repository == 'Sunya0804/vocab-master' && github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' }}
+    if: ${{ github.repository == 'Sunya0804/vocab-master' && github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' }}
     permissions: {contents: read}
     uses: ./.github/workflows/audio-one-pack.yml
-    with: {publish: false}
-  publish:
-    if: ${{ inputs.publish && github.repository == 'Sunya0804/vocab-master' && github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' }}
-    permissions: {contents: write}
-    uses: ./.github/workflows/audio-one-pack.yml
-    with: {publish: true}
