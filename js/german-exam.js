@@ -128,8 +128,25 @@
   const btn = (action,label,opt='') => '<button type="button" data-de-action="'+action+'" '+opt+'>'+h(label)+'</button>';
   const germanVoice = () => window.speechSynthesis?.getVoices?.().find(v=>v.localService&&/^de(?:-|_|$)/i.test(v.lang));
   const speechAvailable = () => Boolean(window.SpeechSynthesisUtterance && germanVoice());
-  // A2 mock 1 only. Match scripts to the hosted recording, not merely the exam number.
+  // Native/old pilot stays available while loading one small same-origin round manifest.
+  const roundLoads=new WeakMap(), clips=new WeakMap();
+  function prepareRecordings(r,round){
+    const api=window.ListeningCatalog;
+    if(r.module!=='listen'||typeof window.Audio!=='function'||!api||roundLoads.has(round))return;
+    roundLoads.set(round,true);
+    const groups=round.listen, key='de-'+(r.practice?'practice':'mock')+'-'+r.level+'-'+r.n;
+    api.match(key,groups.map((x,i)=>({id:'g'+(i+1),input:[x.title,x.text,x.plays,x.items.map(q=>[q.q,q.options,q.answer])]}))).then(found=>{
+      groups.forEach((x,i)=>{const hit=found.get('g'+(i+1));if(hit)clips.set(x,hit);});
+      const shown=visible();
+      if(found.size && shown?.module==='listen'&&shown.n===r.n&&shown.level===r.level&&shown.practice===r.practice)refresh?.();
+    }).catch(()=>{});
+  }
   function hostedTrack(r,rows) {
+    // Map by original row identity: a Teil-filtered practice list starts at a different index.
+    if(r.module==='listen' && rows.length && rows.every(x=>clips.has(x))){
+      const hits=rows.map(x=>clips.get(x));
+      return {url:hits[0].track.url,hits};
+    }
     return !r.practice && r.module==='listen' && r.level==='a2' && r.n===1
       && typeof window.Audio==='function' && window.PilotListening?.german(rows) || null;
   }
@@ -278,6 +295,7 @@
   }
   function modulePage(r,b,round) {
     const rows=practiceRows(r,round), st=get(r,rows), minutes=b.minutes[r.module], obj=objective(r.module);
+    prepareRecordings(r,round);
     const track=hostedTrack(r,rows);
     const title=r.level.toUpperCase()+' '+r.n+(r.practice?'세트':'회')+' · '+LABEL[r.module]+(r.teil?' · Teil '+r.teil:'');
     const back='<a class="learning-back" href="'+(r.practice?practiceHref(r.level,r.module,null,r.teil):href(r))+'">‹ '+(r.practice?'연습 세트':'영역 선택')+'</a>'
@@ -392,7 +410,7 @@
       else setStatus('녹음 음원을 재생하지 못했고 기기 독일어 음성도 없어요. 연결을 확인한 뒤 다시 눌러 주세요. 재생 횟수는 차감되지 않았어요.');
     }
     try {
-      const cancel=window.PilotListening.play(track,track.cues[idx],{
+      const cancel=window.PilotListening.play(track.hits?.[idx].track || track,track.hits?.[idx].cue || track.cues[idx],{
         onStart:()=>{
           if(!active()||current.started)return;
           current.started=true;

@@ -178,6 +178,23 @@
     finally { if (location.hash === '#/exam' || location.hash.startsWith(`#/exam/mock/${n}`)) render(); }
   }
 
+  // Home/results statistics may open many old banks. Fetch recording metadata only for
+  // the round actually visited, not all those entries in the user's exam history.
+  function prepareMockRecording(n,bank){
+    const catalog=globalThis.ListeningCatalog;
+    if(!catalog||bank.hosted||bank.recordingRequested)return;
+    bank.recordingRequested=true;
+    catalog.match('en-mock-'+n,bank.lc.map(u=>({id:u.entry.id,part:u.part,number:u.first,input:catalog.enInput(u.part,u.entry)}))).then(matched=>{
+      // Keep uncovered questions on the device voice. Without TTS, expose the recorded
+      // timed exam only when all questions are present; never strand the learner mid-round.
+      const complete=matched.size===bank.lc.length;
+      if(!matched.size||!complete&&!supportsSpeech)return;
+      bank.hosted={matched,complete};
+      if(!new RegExp('^#/exam/mock/'+n+'(?:/|$)').test(location.hash))return;
+      if(mockRun?.test===n&&!mockRun.hostedFailed&&!mockRun.playing)mockRun.fallback=false;
+      if(!mockRun?.playing)render();
+    }).catch(()=>{});
+  }
   const choiceCount = part => part === 2 ? 3 : 4;
   const letter = index => String.fromCharCode(65 + index);
   const clock = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
@@ -340,6 +357,7 @@
     if (bank.status === 'empty') return empty(`실전 모의고사 ${n}회는 준비 중이에요`, '문제를 만들고 있어요. 다른 회차를 선택해 주세요.', '#/exam', '문제 홈');
     if (bank.status === 'error') return `${back('#/exam', '문제 홈')}<div class="empty-state"><h1>모의고사를 불러오지 못했어요</h1><p>연결을 확인한 뒤 다시 시도해 주세요. 한 번 연 회차는 오프라인에서도 열려요.</p><button class="primary" data-action="mock-reload" data-test="${n}">다시 불러오기</button></div>`;
     if (bank.status !== 'ready') { void loadMockTest(n); return '<div class="empty-state" aria-busy="true"><h1>모의고사를 준비하고 있어요</h1><p>문제를 불러오는 중</p></div>'; }
+    prepareMockRecording(n,bank);
     if (view === 'result') return renderMockResult(n);
     if (!mockRun || mockRun.route !== location.hash) mockRun = {route:location.hash, test:n, playing:false, status:'', fallback:!supportsSpeech && !bank.hosted, sheet:false};
     if (view === 'retry') return renderMockRetry(n);
@@ -412,7 +430,7 @@
       <li><strong>RC 100문항 · 75분</strong> 문항 사이를 자유롭게 오가요. 시간이 0이 되면 자동으로 제출돼요.</li>
       <li><strong>답안지</strong> 언제든 답을 확인하고, 안 푼 문항을 찾을 수 있어요.</li><li><strong>이어 풀기</strong> 중간에 나가도 이어서 풀 수 있어요.</li></ul>
       ${mockTimeNotice}
-      ${mockBanks[n].hosted ? '<p class="exam-note">이 회차는 미리 제작한 영어 음원으로 들어요.</p>' : !supportsSpeech ? '<p class="exam-note">이 기기는 음성을 재생할 수 없어 LC 대본을 화면에 보여 줘요.</p>' : ''}
+      ${mockBanks[n].hosted ? (mockBanks[n].hosted.complete===false ? '<p class="exam-note">녹음이 있는 문항은 녹음으로, 나머지는 기기 음성으로 들어요.</p>' : '<p class="exam-note">이 회차는 미리 제작한 영어 음원으로 들어요.</p>') : !supportsSpeech ? '<p class="exam-note">이 기기는 음성을 재생할 수 없어 LC 대본을 화면에 보여 줘요.</p>' : ''}
       <button class="primary full" data-action="mock-start" data-test="${n}">시작하기</button>${latest ? `<a class="button-link full" href="#/exam/mock/${n}/result">최근 결과 보기</a>` : ''}</section>`;
   }
 
@@ -697,6 +715,16 @@
 
   function mockPilotQueue(track, unit, retryNo) {
     if (!track) return null;
+    if(track.matched){
+      const hit=track.matched.get(unit.entry.id);
+      if(!hit)return null;
+      const c=hit.cue, seg=(s,e,label,no,gap,questionOnly=false)=>({track:hit.track,start:s,end:e,label,no,gap:retryNo?0:gap,questionOnly});
+      if(unit.part<=2)return [seg(c.start,c.end,unit.first+'번',unit.first,MOCK_GAP.item)];
+      if(!c.passage||!c.questions||retryNo!=null&&(retryNo<unit.first||retryNo>unit.last))return null;
+      const result=[seg(...c.passage,'지문',undefined,0)];
+      c.questions.forEach(([s,e],i)=>{const no=unit.first+i;if(!retryNo||no===retryNo)result.push(seg(s,e,no+'번',no,MOCK_GAP.question,true));});
+      return result;
+    }
     const ix = track.cues.findIndex(c => c.id === unit.entry.id && c.number === unit.first);
     const cue = track.cues[ix], cuts = mockPilotCuts[ix];
     if (!cue || !cuts || cuts[0] <= cue.start || cuts.at(-1) >= cue.end) return null;
@@ -797,7 +825,7 @@
       if (index === segments.length) return done();
       const segment = segments[index];
       const next = () => playSegment(index + 1);
-      mockMediaCleanup = globalThis.PilotListening.play(bank.hosted, segment, {
+      mockMediaCleanup = globalThis.PilotListening.play(segment.track || bank.hosted, segment, {
         onStart:() => { if (activeMockAudio(token)) setStatus(`녹음 음원 · ${segment.label} 재생 중`); },
         onEnd:() => {
           if (!activeMockAudio(token)) return;

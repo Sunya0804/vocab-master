@@ -25,9 +25,9 @@
     } catch { return null; }
   }
 
-  function play(track, cue, {onStart, onEnd, onError} = {}) {
+  function play(track, cue, {onStart, onEnd, onError,rate=1} = {}) {
     const {start, end} = cue || {};
-    if (!track || ![manifest?.toeic, manifest?.german].includes(track) ||
+    if (!track || (![manifest?.toeic, manifest?.german].includes(track) && !globalThis.ListeningCatalog?.allowed(track)) ||
         !(Number.isFinite(start) && Number.isFinite(end) && start >= 0 && end > start &&
           end <= track.duration + .08)) {
       let canceled = false;
@@ -37,6 +37,11 @@
 
     let slot = slots.get(track.url);
     if (!slot) {
+      // Each bank can use its own asset. Bound native media buffers after long study sessions.
+      while (slots.size >= 3) {
+        const [key,old]=slots.entries().next().value;old.cancel?.();
+        old.audio.removeAttribute('src');old.audio.load?.();slots.delete(key);
+      }
       const audio = new Audio();
       audio.preload = 'none';
       audio.playsInline = true;
@@ -45,6 +50,7 @@
     }
     const {audio} = slot;
     slot.cancel?.();
+    audio.playbackRate=[.8,1,1.2].includes(rate)?rate:1;
     // Only one pilot clip should play, even if a screen is being switched.
     for (const other of slots.values()) if (other !== slot) other.cancel?.();
 
