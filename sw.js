@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_VERSION = 'vocab-master-shell-v104-listening-audio-pilot';
+const CACHE_VERSION = 'vocab-master-shell-v105-listening-catalog';
 const DICTIONARY_CACHE = 'vocab-master-dictionary-lookups-v1';
 const DICTIONARY_ROUTE_CACHE = 'vocab-master-dictionary-routes-v1';
 const DICTIONARY_PREFIX_CACHE = 'vocab-master-dictionary-prefix-v1';
@@ -17,7 +17,7 @@ const GERMAN_PRACTICE_CACHE = 'vocab-master-de-practice-v1';
 const LEARNING_CACHE = 'vocab-master-extra-practice-content-v1';
 const QUESTION_FILES = [1, 2, 3, 4, 5, 6, 7].map(part => `questions/toeic-part${part}.json`);
 const SCOPE = self.registration.scope;
-const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './ui-learning.css', './ui-theme.css', './ui-desktop-study.css', './ui-desktop-mock.css', './ui-desktop-stats.css', './ui-mobile-study.css', './ui-mobile-mock.css', './ui-mobile-stats.css', './ui-mobile-listen.css', './ui-mobile-pages.css', './ui-mobile-exam.css', './js/theme.js', './js/sounds.js', './app.js', './js/search.js', './js/dictionary.js', './js/dictionary-prefix.js', './js/german-dictionary.js', './js/dictionary-overlay.js', './js/dictionary-translation.js', './data/english-dictionary/index.json', './data/english-dictionary/ko-index.json', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/cloze-feedback.js', './js/cloze-routing.js', './data/cloze-lookup.json', './js/study.js', './js/listen.js', './js/exam.js', './js/pilot-listening-cues.js', './js/pilot-listening.js', './js/mock.js', './js/learning-bank.js', './js/learning-ui.js', './js/german-exam.js', './js/german-grading.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+const APP_SHELL = ['./', './index.html', './style.css', './ui-meaning.css', './ui-flow.css', './ui-search.css', './ui-context-practice.css', './ui-learning.css', './ui-theme.css', './ui-desktop-study.css', './ui-desktop-mock.css', './ui-desktop-stats.css', './ui-mobile-study.css', './ui-mobile-mock.css', './ui-mobile-stats.css', './ui-mobile-listen.css', './ui-mobile-pages.css', './ui-mobile-exam.css', './js/theme.js', './js/sounds.js', './app.js', './js/search.js', './js/dictionary.js', './js/dictionary-prefix.js', './js/german-dictionary.js', './js/dictionary-overlay.js', './js/dictionary-translation.js', './data/english-dictionary/index.json', './data/english-dictionary/ko-index.json', './js/stats.js', './js/dictation.js', './js/shared.js', './js/word-relations.js', './js/english-details-data.js', './js/german-lexicon.js', './js/german-progress-data.js', './js/context-practice.js', './js/lexical-details.js', './js/cloze-feedback.js', './js/cloze-routing.js', './data/cloze-lookup.json', './js/study.js', './js/listen.js', './js/exam.js', './js/pilot-listening-cues.js', './js/listening-catalog.js', './js/pilot-listening.js', './js/mock.js', './js/learning-bank.js', './js/learning-ui.js', './js/german-exam.js', './js/german-grading.js', './js/install.js', './js/settings.js', './core.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 const reloadRequest = url => new Request(new URL(url, SCOPE).href, {cache:'reload'});
 
@@ -118,6 +118,21 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || !request.url.startsWith(SCOPE)) return;
   const url = new URL(request.url);
   const relative = url.pathname.slice(new URL(SCOPE).pathname.length);
+  // The tiny index is network-first so data-only releases don't require a shell bump.
+  // Content-addressed manifests are immutable. No release media enters the offline shell.
+  if (/^audio\/catalog\/(?:index|[a-z0-9-]+\.[a-f0-9]{12,64})\.json$/.test(relative)) {
+    event.respondWith((async()=>{
+      const cache=await caches.open(CACHE_VERSION), hit=await cache.match(request);
+      if(hit && relative!=='audio/catalog/index.json')return hit;
+      try{
+        const res=await fetch(request);
+        if(res.ok && /^application\/json\b/i.test(res.headers.get('Content-Type')||'')){
+          await cache.put(request,res.clone()).catch(()=>{});return res;
+        }
+        return hit||res;
+      }catch(err){if(hit)return hit;throw err;}
+    })());return;
+  }
   const readingRevision = /^questions\/german-practice\/v3\/(b2|c2)-reading\.json$/.exec(relative);
   if (readingRevision) {
     event.respondWith((async ()=>{

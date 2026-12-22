@@ -193,6 +193,14 @@
       : Core.selectExamQuestions(pool, pool.length, examDifficulty);
     if (EXAM_ORDER[part]) questions.sort((a, b) => EXAM_ORDER[part](a) - EXAM_ORDER[part](b));
     examSession = {type:examTypeFilter[part] || '', route:`#/exam/${part}/${mode}`, part, mode, questions, index:0, selected:null, answered:false, finished:false, results:[], skipped:0, picks:examPicks(questions[0]), active:0, audioPlaying:false, audioStatus:examAudioIdle(part), heard:false, audioFallback:false};
+    const session=examSession,catalog=globalThis.ListeningCatalog;
+    if(part<=4 && catalog && questions.length){
+      catalog.match('en-practice-'+part,questions.map(x=>({id:x.id,part,input:catalog.enInput(part,x)}))).then(matched=>{
+        if(examSession!==session||!matched.size)return;
+        session.recordings=matched;
+        if(location.hash===session.route&&!document.hidden&&!session.audioPlaying)refreshExam();
+      }).catch(()=>{});
+    }
     if (questions[0]?.questions) examSession.active = examTargets(questions[0])[0] ?? 0;
   }
 
@@ -255,8 +263,16 @@
     return `<div class="lc-review-controls" role="group" aria-label="대본 다시 듣기"><span>문장을 눌러 다시 들어 보세요</span><div>${[.8, 1, 1.2].map(rate => `<button data-action="lc-review-rate" data-rate="${rate}" aria-pressed="${lcReviewRate === rate}">${rate}배</button>`).join('')}<button data-action="lc-review-stop">정지</button></div></div>`;
   }
 
+  // Use only an exact aligned source line; never estimate where one sentence of a line begins.
+  function reviewClip(review,line,text){
+    const hit=review.test?mockBanks[review.test]?.hosted?.matched?.get(review.entry):examSession?.recordings?.get(review.entry);
+    const cut=hit?.cue.lines?.[line];
+    if(!cut||Core.lcSentences(text).length!==1)return null;
+    return {track:hit.track,start:cut[0],end:cut[1]};
+  }
   function renderLcLine(text, review, line) {
-    return Core.lcSentences(text).map((sentence, index) => `<button class="lc-sentence" data-action="lc-review-line" data-part="${review.part}" data-entry="${escape(review.entry)}" data-test="${review.test || ''}" data-line="${line}" data-sentence="${index}" aria-label="문장 듣기: ${escape(sentence)}" ${supportsSpeech ? '' : 'disabled'}>${escape(sentence)}</button>`).join(' ');
+    const canPlay=supportsSpeech||!!reviewClip(review,line,text);
+    return Core.lcSentences(text).map((sentence, index) => `<button class="lc-sentence" data-action="lc-review-line" data-part="${review.part}" data-entry="${escape(review.entry)}" data-test="${review.test || ''}" data-line="${line}" data-sentence="${index}" aria-label="문장 듣기: ${escape(sentence)}" ${canPlay ? '' : 'disabled'}>${escape(sentence)}</button>`).join(' ');
   }
 
   function stopLcReview() {
@@ -277,7 +293,7 @@
   function playLcReview(button) {
     const {part:partText, entry:id, test:testText, line:lineText, sentence:sentenceText} = button.dataset;
     const part = Number(partText), test = Number(testText), line = Number(lineText), sentence = Number(sentenceText);
-    if (![1, 2, 3, 4].includes(part) || !supportsSpeech || document.hidden) return;
+    if (![1, 2, 3, 4].includes(part) || document.hidden) return;
     let entry, first;
     if (test) {
       if (location.hash !== `#/exam/mock/${test}/result` || !attemptsFor(test).length) return;
@@ -293,21 +309,33 @@
     const route = location.hash, token = lcReviewToken;
     lcReviewPlaying = true;
     button.setAttribute('aria-pressed', 'true');
-    lcReviewCleanup = whenVoices(voices => {
-      const active = () => token === lcReviewToken && location.hash === route && !document.hidden;
-      if (!active()) return;
-      const queue = examAudioQueue(part, entry, voices.filter(v => /^en/i.test(v.lang)), first);
-      const item = queue[line];
-      // Set review covers spoken dialogue only; a question cannot be selected as a script line.
-      if (!item || part >= 3 && line >= entry.script.length) { stopLcReview(); return; }
-      const text = Core.lcSentences(part <= 2 && (part === 1 || line > 0) ? entry.choices[line - (part === 2 ? 1 : 0)] : item.text)[sentence];
-      if (!text) { stopLcReview(); return; }
-      speakQueue([{...item, text, rate:lcReviewRate}], {
-        active, timer:(fn, ms) => (lcReviewTimer = setTimeout(fn, ms)), onItem:() => {},
-        done:() => { lcReviewPlaying = false; button.removeAttribute('aria-pressed'); },
-        fail:() => { stopLcReview(); toast('문장을 재생하지 못했어요. 다시 시도해 주세요.'); }
+    const sourceText=part>=3?entry.script[line]?.t:part===2&&line===0?entry.q:entry.choices[line-(part===2?1:0)];
+    const clip=sentence===0&&sourceText?reviewClip({test,entry:id},line,sourceText):null;
+    if(clip){
+      lcReviewCleanup=globalThis.PilotListening.play(clip.track,clip,{rate:lcReviewRate,
+        onEnd:()=>{if(token===lcReviewToken){lcReviewPlaying=false;button.removeAttribute('aria-pressed');}},
+        onError:()=>{if(token===lcReviewToken)native();}
+      });return;
+    }
+    native();
+    function native(){
+      if(!supportsSpeech){stopLcReview();toast('이 문장의 음원을 재생하지 못했어요.');return;}
+      lcReviewCleanup = whenVoices(voices => {
+        const active = () => token === lcReviewToken && location.hash === route && !document.hidden;
+        if (!active()) return;
+        const queue = examAudioQueue(part, entry, voices.filter(v => /^en/i.test(v.lang)), first);
+        const item = queue[line];
+        // Set review covers spoken dialogue only; a question cannot be selected as a script line.
+        if (!item || part >= 3 && line >= entry.script.length) { stopLcReview(); return; }
+        const text = Core.lcSentences(part <= 2 && (part === 1 || line > 0) ? entry.choices[line - (part === 2 ? 1 : 0)] : item.text)[sentence];
+        if (!text) { stopLcReview(); return; }
+        speakQueue([{...item, text, rate:lcReviewRate}], {
+          active, timer:(fn, ms) => (lcReviewTimer = setTimeout(fn, ms)), onItem:() => {},
+          done:() => { lcReviewPlaying = false; button.removeAttribute('aria-pressed'); },
+          fail:() => { stopLcReview(); toast('문장을 재생하지 못했어요. 다시 시도해 주세요.'); }
+        });
       });
-    });
+    }
   }
 
   function renderExamScript(q, revealAnswer, review) {
@@ -327,6 +355,7 @@
       <div class="stack exam-result-actions"><button class="secondary full" data-action="exam-start" data-part="${s.part}" data-mode="wrong" ${!examPool(s.part, true).length ? 'disabled' : ''}>틀린 ${EXAM_PARTS[s.part].sets ? '세트' : '문제'} 다시 풀기</button><a class="button-link full" href="#/exam">문제 홈으로</a></div>`;
   }
 
+  const examHasAudio=s=>supportsSpeech||!!s.recordings?.has(s.questions[s.index]?.id);
   function renderExamPage(part, mode) {
     if (!EXAM_PARTS[part] || !['set', 'wrong'].includes(mode)) return empty('문제 세트를 찾을 수 없어요', '문제 홈에서 Part를 다시 선택해 주세요.', '#/exam', '문제 홈');
     if (examBanks[part].status !== 'ready') return renderExamHome();
@@ -336,14 +365,14 @@
     if (s.finished) return renderExamResult();
     if (EXAM_PARTS[part].reading) return renderReadingSet();
     if (EXAM_PARTS[part].sets) return renderExamSet();
-    const q = s.questions[s.index], fallback = !supportsSpeech || s.audioFallback;
+    const q = s.questions[s.index], fallback = !examHasAudio(s) || s.audioFallback;
     const correct = s.selected === q.answer, traps = part === 1 ? EXAM_P1_TRAPS : EXAM_TRAPS;
     const listening = part === 1
       ? `<div class="exam-listening-heading">${icon('headphones')}<h1>그림 묘사</h1></div><p class="exam-instruction">네 문장을 듣고 그림을 가장 잘 묘사한 것을 고르세요</p><img class="exam-photo" data-practice-photo="${escape(q.id)}" src="${escape(q.image)}" alt="${escape(q.alt)}" width="1024" height="768"><div class="practice-photo-notice exam-note" data-practice-photo-panel ${s.answered ? 'hidden' : ''}><p role="status" data-practice-photo-status>그림을 불러오는 중이에요.</p><div class="button-row" data-practice-photo-actions hidden><button class="secondary" data-action="exam-photo-retry">그림 다시 불러오기</button><button class="secondary" data-action="exam-photo-skip">채점 없이 건너뛰기</button></div></div>`
       : `<div class="exam-listening-heading">${icon('headphones')}<h1>질문과 응답 듣기</h1></div><p class="exam-instruction">질문과 세 응답을 듣고 알맞은 답을 고르세요</p>`;
     return `${part === 5 ? '<div class="practice-run practice-five">' : ''}${back('#/exam', '문제 홈')}<div class="session-top"><span class="pill">Part ${part} · ${s.type ? escape(EXAM_TYPES[s.type]) + ' 연습' : mode === 'wrong' ? '틀린 문제' : '실전 세트'}</span><p>${s.index + 1} / ${s.questions.length}</p></div>${meter(s.index + (part === 5 ? 1 : 0), s.questions.length, '문제 풀이 진행')}${part === 5 ? '<div class="practice-body">' : ''}${s.type ? `<p class="exam-note">${escape(EXAM_TYPES[s.type])} 유형만 답하고 채점해요.</p>` : ''}
       <section class="exam-question" data-question-id="${escape(q.id)}">${part === 5 ? `<p class="exam-instruction">빈칸에 들어갈 말을 고르세요</p><h1 class="exam-stem" lang="en">${q.q.split('-------').map(escape).join('<span class="exam-blank"><span aria-hidden="true">-------</span><span class="sr-only">빈칸</span></span>')}</h1>`
-        : `${listening}<div class="button-row exam-audio-controls"><button id="exam-replay" class="secondary" data-action="exam-audio" aria-label="Part ${part} ${part === 1 ? '보기' : '질문과 응답'} ${s.heard ? '다시 듣기' : '듣기'}" ${!supportsSpeech ? 'disabled' : ''}>${icon('volume-2')} ${s.heard ? '다시 듣기' : part === 1 ? '보기 듣기' : '문제 듣기'}</button>${s.audioPlaying ? '<button data-action="exam-audio-stop" aria-label="문제 음성 정지">정지</button>' : ''}</div><p class="exam-note exam-audio-status">${fallback ? `음성을 재생할 수 없어 ${part === 1 ? '보기 문장을' : '스크립트를'} 표시해요` : escape(s.audioStatus)}</p>${fallback && !s.answered ? renderExamScript(q, false) : ''}`}
+        : `${listening}<div class="button-row exam-audio-controls"><button id="exam-replay" class="secondary" data-action="exam-audio" aria-label="Part ${part} ${part === 1 ? '보기' : '질문과 응답'} ${s.heard ? '다시 듣기' : '듣기'}" ${!examHasAudio(s) ? 'disabled' : ''}>${icon('volume-2')} ${s.heard ? '다시 듣기' : part === 1 ? '보기 듣기' : '문제 듣기'}</button>${s.audioPlaying ? '<button data-action="exam-audio-stop" aria-label="문제 음성 정지">정지</button>' : ''}</div><p class="exam-note exam-audio-status">${fallback ? `음성을 재생할 수 없어 ${part === 1 ? '보기 문장을' : '스크립트를'} 표시해요` : escape(s.audioStatus)}</p>${fallback && !s.answered ? renderExamScript(q, false) : ''}`}
       <div class="choices ${part <= 2 ? `exam-letter-choices${part === 1 ? ' is-four' : ''}` : ''}">${q.choices.map((text, index) => {
         const letter = String.fromCharCode(65 + index), isRight = s.answered && index === q.answer, isWrong = s.answered && index === s.selected && !correct;
         return `<button id="exam-choice-${index}" class="choice exam-choice ${isRight ? 'correct' : ''} ${isWrong ? 'incorrect' : ''}" data-action="exam-answer" data-index="${index}" aria-label="${letter} ${part === 5 ? escape(text) : part === 1 ? '보기' : '응답'} 선택${isRight ? ', 정답' : isWrong ? ', 오답' : ''}" aria-disabled="${s.answered || part === 1}" ${part === 1 && !s.answered ? 'disabled' : ''}><span class="choice-number">${letter}</span>${part === 5 ? `<span class="choice-text" lang="en">${escape(text)}</span>` : ''}<span class="choice-result">${isRight ? `${icon('check')} 정답` : isWrong ? `${icon('x')} 오답` : ''}</span></button>`;
@@ -363,14 +392,14 @@
   }
 
   function renderExamSet() {
-    const s = examSession, set = s.questions[s.index], part = s.part, fallback = !supportsSpeech || s.audioFallback, talk = part === 3 ? '대화' : '담화';
+    const s = examSession, set = s.questions[s.index], part = s.part, fallback = !examHasAudio(s) || s.audioFallback, talk = part === 3 ? '대화' : '담화';
     const last = s.index === s.questions.length - 1, right = examTargets(set).filter(i => s.picks[i] === set.questions[i].answer).length;
     const numbers = examTargets(set).map(i => i + 1);
     const range = numbers.every((n, i) => n === numbers[0] + i) ? `${numbers[0]}–${numbers.at(-1)}` : numbers.join(' and ');
     const direction = numbers.length === 1 ? `Question ${numbers[0]} refers` : `Questions ${range} refer`;
     return `${back('#/exam', '문제 홈')}<div class="session-top"><span class="pill">Part ${part} · ${s.type ? escape(EXAM_TYPES[s.type]) + ' 연습' : s.mode === 'wrong' ? '틀린 세트' : '실전 세트'}</span><p>${s.index + 1} / ${s.questions.length} 세트</p></div>${meter(s.index, s.questions.length, '세트 풀이 진행')}${s.type ? `<p class="exam-note">${escape(EXAM_TYPES[s.type])} 유형만 답하고 채점해요.</p>` : ''}
       <section class="exam-question exam-set" data-question-id="${escape(set.id)}"><div class="exam-listening-heading">${icon('headphones')}<h1>세트 ${s.index + 1}</h1></div><p class="exam-set-direction" lang="en">${direction} to the following ${EXAM_TALKS[set.talkType]}.</p>
-      <div class="button-row exam-audio-controls"><button id="exam-replay" class="secondary" data-action="exam-audio" aria-label="Part ${part} ${talk}와 질문 ${s.heard ? '다시 듣기' : '듣기'}" ${!supportsSpeech ? 'disabled' : ''}>${icon('volume-2')} ${s.heard ? '다시 듣기' : '듣기'}</button>${s.audioPlaying ? '<button data-action="exam-audio-stop" aria-label="문제 음성 정지">정지</button>' : ''}</div><p class="exam-note exam-audio-status">${fallback ? '음성을 재생할 수 없어 대본을 표시해요' : escape(s.audioStatus)}</p>${fallback && !s.answered ? renderSetScript(set, false) : ''}
+      <div class="button-row exam-audio-controls"><button id="exam-replay" class="secondary" data-action="exam-audio" aria-label="Part ${part} ${talk}와 질문 ${s.heard ? '다시 듣기' : '듣기'}" ${!examHasAudio(s) ? 'disabled' : ''}>${icon('volume-2')} ${s.heard ? '다시 듣기' : '듣기'}</button>${s.audioPlaying ? '<button data-action="exam-audio-stop" aria-label="문제 음성 정지">정지</button>' : ''}</div><p class="exam-note exam-audio-status">${fallback ? '음성을 재생할 수 없어 대본을 표시해요' : escape(s.audioStatus)}</p>${fallback && !s.answered ? renderSetScript(set, false) : ''}
       ${set.graphic ? renderExamGraphic(set.graphic, s.answered) : ''}
       <ol class="exam-set-questions">${set.questions.map((q, qi) => {
         if (!examMatchesType(part, q, s.type)) return '';
@@ -591,6 +620,8 @@
     stopLcReview();
     examAudioGeneration++;
     clearTimeout(examAudioTimer);
+    examSession?.cancelMedia?.();
+    if(examSession)examSession.cancelMedia=null;
     examVoiceCleanup?.();
     examVoiceCleanup = null;
     const active = examSession?.audioPlaying;
@@ -696,7 +727,7 @@
 
   function playExamAudio() {
     const s = examSession;
-    if (!s || s.part >= 5 || s.route !== location.hash || s.finished || !supportsSpeech || document.hidden) return;
+    if (!s || s.part >= 5 || s.route !== location.hash || s.finished || !examHasAudio(s) || document.hidden) return;
     stopExamAudio();
     haltListening();
     s.audioPlaying = true;
@@ -705,23 +736,47 @@
     s.audioStatus = '음성을 준비하고 있어요';
     const token = examAudioGeneration;
     refreshExam();
-    examVoiceCleanup = whenVoices(voices => {
-      if (!activeExamAudio(token)) return;
-      const english = voices.filter(voice => voice.lang.toLowerCase().startsWith('en'));
-      const entry = s.questions[s.index];
-      const queue = examAudioQueue(s.part, entry, english, s.part === 2 ? s.index + 1 : 1)
-        .filter((item, i) => !s.type || s.part <= 2 || i < entry.script.length || examMatchesType(s.part, entry.questions[i - entry.script.length], s.type));
-      speakQueue(queue, {
-        active:() => activeExamAudio(token),
-        timer:(fn, ms) => (examAudioTimer = setTimeout(fn, ms)),
-        onItem:(item, utterance) => { s.audioUtterance = utterance; s.audioStatus = `${item.label} 재생 중`; refreshExam(); },
-        done:() => {
-          s.audioPlaying = false;
-          s.audioStatus = s.part === 1 ? '재생 완료 · 사진에 맞는 보기를 고르세요' : s.part === 2 ? '재생 완료 · 알맞은 응답을 고르세요' : s.type ? '재생 완료 · 연습 중인 문항의 답을 고르세요' : '재생 완료 · 세 문항의 답을 고르세요';
-          refreshExam();
-        },
-        fail:() => { s.audioUtterance = null; stopExamAudio('음성을 재생하지 못했어요'); s.audioFallback = true; refreshExam(); }
-      });
+    const entry=s.questions[s.index],recording=s.recordings?.get(entry.id);
+    if(recording){
+      const {track,cue}=recording;
+      const clips=s.part<=2?[[cue.start,cue.end]]:[cue.passage,...examTargets(entry).map(i=>cue.questions[i])];
+      const run=i=>{
+        if(!activeExamAudio(token))return;
+        if(i===clips.length){s.audioPlaying=false;s.cancelMedia=null;s.audioStatus='재생 완료 · 답을 고르세요';refreshExam();return;}
+        const [start,end]=clips[i];
+        s.cancelMedia=globalThis.PilotListening.play(track,{start,end},{
+          onStart:()=>{if(activeExamAudio(token)){s.audioStatus='녹음 음원 재생 중';refreshExam();}},
+          onEnd:()=>run(i+1),onError:()=>{
+            if(!activeExamAudio(token))return;
+            if(!supportsSpeech){stopExamAudio('녹음 음원을 재생하지 못했어요');s.audioFallback=true;refreshExam();return;}
+            // Resume at the failed question, not the start of a dialogue already heard.
+            native(i===0?null:examTargets(entry)[i-1]);
+          }
+        });
+      };
+      run(0);return;
+    }
+    native(null);
+    function native(fromQuestion){
+      examVoiceCleanup = whenVoices(voices => {
+        if (!activeExamAudio(token)) return;
+        const english = voices.filter(voice => voice.lang.toLowerCase().startsWith('en'));
+        const entry = s.questions[s.index];
+        const queue = examAudioQueue(s.part, entry, english, s.part === 2 ? s.index + 1 : 1)
+          .filter((item, i) => (fromQuestion==null||i>=entry.script.length+fromQuestion) &&
+            (!s.type || s.part <= 2 || i < entry.script.length || examMatchesType(s.part, entry.questions[i - entry.script.length], s.type)));
+        speakQueue(queue, {
+          active:() => activeExamAudio(token),
+          timer:(fn, ms) => (examAudioTimer = setTimeout(fn, ms)),
+          onItem:(item, utterance) => { s.audioUtterance = utterance; s.audioStatus = `${item.label} 재생 중`; refreshExam(); },
+          done:() => {
+            s.audioPlaying = false;
+            s.audioStatus = s.part === 1 ? '재생 완료 · 사진에 맞는 보기를 고르세요' : s.part === 2 ? '재생 완료 · 알맞은 응답을 고르세요' : s.type ? '재생 완료 · 연습 중인 문항의 답을 고르세요' : '재생 완료 · 세 문항의 답을 고르세요';
+            refreshExam();
+          },
+          fail:() => { s.audioUtterance = null; stopExamAudio('음성을 재생하지 못했어요'); s.audioFallback = true; refreshExam(); }
+        });
     });
+    }
   }
 
