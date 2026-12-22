@@ -1,0 +1,73 @@
+name: Build one listening lesson
+on:
+  workflow_call:
+    inputs:
+      publish:
+        type: boolean
+        required: true
+jobs:
+  canary:
+    if: ${{ github.event_name == 'workflow_dispatch' && github.repository == 'Sunya0804/vocab-master' && github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    env:
+      BANK: e637d0e9fca43ac60f04b8a7e3d1ef82f5647b85
+      TOOL: cc49db197adaa2866e09754128e25b8e2479b693
+      TAG: audio-canary-en-p1-0857-0864-v1
+      KEY: en-practice-1-0857-0864
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Read only the required pinned source and app catalogue
+        run: |
+          set -euo pipefail
+          git init -q src
+          git -C src remote add origin https://github.com/Sunya0804/vocab-master.git
+          git -C src config remote.origin.promisor true
+          git -C src config remote.origin.partialclonefilter blob:none
+          git -C src fetch -q --depth=1 --filter=blob:none --no-tags origin "$BANK" "$TOOL" "$GITHUB_SHA"
+          git -C src cat-file -e "$BANK:questions/toeic-part1.json"
+          mkdir model out code
+          for f in render_en.py verify_en.py; do git -C src show "$TOOL:scripts/audio-render/english/$f" > "code/$f"; done
+          git -C src show "$GITHUB_SHA:scripts/audio-render/ci/verify_canary.py" > code/verify_canary.py
+          git -C src show "$GITHUB_SHA:scripts/audio-render/ci/canary-requirements.txt" > requirements.txt
+          command -v ffmpeg && command -v ffprobe
+          python3 -c 'import sys; assert sys.version_info[:2]==(3,12)'
+          python3 code/verify_canary.py lookup
+      - name: Fetch pinned release assets and render the single allowlisted pack
+        if: env.CANARY_EXISTS != 'true'
+        run: |
+          set -euo pipefail
+          python3 -m venv .venv
+          .venv/bin/pip install --only-binary=:all: --no-cache-dir --no-deps -r requirements.txt
+          .venv/bin/pip check
+          root='https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0'
+          curl --fail --location --retry 2 --max-time 180 "$root/kokoro-v1.0.int8.onnx" -o model/kokoro.onnx
+          curl --fail --location --retry 2 --max-time 120 "$root/voices-v1.0.bin" -o model/voices.bin
+          sha256sum -c <<'SUMS'
+          6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb  model/kokoro.onnx
+          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  model/voices.bin
+          SUMS
+          /usr/bin/time -v .venv/bin/python code/render_en.py practice 1 --lo 857 --hi 864 --repo src --revision "$BANK" --model model --threads 2 --out out --urlbase "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
+          python3 code/verify_canary.py local
+      - name: Publish immutable files to existing Release only
+        if: inputs.publish && env.CANARY_EXISTS != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = false
+          gh release upload "$TAG" out/*.mp3 -R "$GITHUB_REPOSITORY"
+          gh release upload "$TAG" "out/$KEY.json" -R "$GITHUB_REPOSITORY"
+      - name: Re-download independently before recording release proof
+        if: inputs.publish && env.CANARY_EXISTS != 'true'
+        run: |
+          set -euo pipefail
+          python3 code/verify_canary.py require-remote
+      - name: Report (no artifact/cache or automatic site changes)
+        run: |
+          cat report.txt >> "$GITHUB_STEP_SUMMARY"
