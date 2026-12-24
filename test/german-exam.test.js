@@ -57,7 +57,7 @@ test('German route and nav are separate from TOEIC, grammar and conversation',()
   const w={window:{}};vm.runInNewContext(read('js/learning-ui.js'),w);
   const nav=w.window.LearningUI.nav('german');
   const titles=Array.from(nav.matchAll(/>([^<]+)<\/a>/g),x=>x[1]);
-  assert.deepEqual(titles,['토익','독일어','문법','회화']);
+  assert.deepEqual(titles,['영어','독일어','문법','회화']);
   assert.match(nav,/href="#\/exam\/german" aria-current="page"/);
   assert.match(read('sw.js'),/vocab-master-de-exam-v1/);
   assert.match(read('index.html'),/js\/german-exam\.js/);

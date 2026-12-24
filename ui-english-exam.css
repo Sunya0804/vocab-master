@@ -1,0 +1,46 @@
+/* Scoped to the English selector and fixed forms; reuse the application's theme, type, and surface tokens. */
+.ee-subnav,.ee-sections{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;margin:.65rem 0 1rem}
+.ee-subnav a,.ee-sections a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;min-width:54px;padding:.35rem .85rem;border:1px solid var(--line);border-radius:999px;color:var(--secondary);font-size:.87rem;font-weight:650;text-decoration:none;background:var(--surface)}
+.ee-subnav [aria-current],.ee-sections [aria-current]{color:var(--primary-ink);background:var(--primary);border-color:var(--primary)}
+.ee-exam{min-width:0;max-width:100%}.ee-content{max-width:58rem;margin-inline:auto;color:var(--ink);font-size:1rem;line-height:1.55;overflow-wrap:anywhere}
+.ee-content *{box-sizing:border-box;min-width:0}
+.ee-content h1,.ee-content h2,.ee-content h3,.ee-content p{margin:0}
+.ee-content h1{font-size:clamp(1.55rem,5vw,2.3rem);line-height:1.2;letter-spacing:-.035em}.ee-content h2{font-size:1.22rem;line-height:1.4}.ee-content h3{font-size:1.05rem}
+.ee-content h2+p,.ee-content h3+p,.ee-content p+p{margin-top:.5rem}
+.ee-hero,.ee-heading{margin:.65rem 0 1.15rem}.ee-hero{padding:clamp(1rem,3vw,1.8rem);border-radius:1rem;border:1px solid var(--line);background:var(--raised)}
+.ee-hero>p,.ee-heading>p{margin-top:.55rem;color:var(--secondary)}
+.ee-kicker{display:block;color:var(--primary);font-size:.71rem;font-weight:750;letter-spacing:.12em;margin-bottom:.35rem}
+.ee-tags,.ee-actions,.ee-chips{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}.ee-tags{margin-top:.9rem}
+.ee-tags span,.ee-clock{background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--secondary);padding:.22rem .7rem;font-size:.8rem;font-weight:650}
+.ee-deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(8.1rem,100%),1fr));gap:.55rem;margin:.65rem 0 1rem}
+.ee-form-link,.ee-box,.ee-question,.ee-footer{background:var(--surface);border:1px solid var(--line);border-radius:.85rem}
+.ee-form-link{display:flex;flex-direction:column;gap:.15rem;padding:.8rem;text-decoration:none;color:var(--ink)}
+.ee-form-link span,.ee-note,.ee-context{font-size:.88rem;color:var(--secondary)}
+.ee-crumb,.ee-qnav,.ee-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.ee-crumb a,.ee-row{color:var(--primary);font-weight:640}
+.ee-stack{display:grid;gap:.6rem}.ee-box,.ee-question,.ee-footer{padding:clamp(.8rem,3vw,1.35rem);margin:.75rem 0}
+.ee-row{background:var(--raised);text-decoration:none;padding:.65rem .8rem;border-radius:.55rem;font-size:.94rem}
+.ee-row span,.ee-qnav>span{font-size:.8rem;color:var(--secondary)}.ee-box>.ee-stack{margin-top:.65rem}
+.ee-actions{margin-top:.8rem}.ee-content button,.ee-content a.ee-primary,.ee-content .ee-actions>a:not(.ee-row){min-height:44px;padding:.5rem .9rem;border:1px solid var(--line);border-radius:.55rem;display:inline-flex;align-items:center;justify-content:center;color:var(--ink);background:var(--raised);text-decoration:none;font:inherit;font-weight:600;cursor:pointer}
+.ee-content :is(button,a).ee-primary{background:var(--primary);border-color:var(--primary);color:var(--primary-ink)}
+.ee-content button:disabled{opacity:.5;cursor:not-allowed}
+.ee-content button:focus-visible,.ee-content a:focus-visible,.ee-content select:focus-visible,.ee-content input:focus-visible,.ee-content textarea:focus-visible,.ee-content summary:focus-visible,.ee-subnav a:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+.ee-question>*+*,.ee-review>*+*,.ee-review details>*+*,.ee-rubric>*+*,.ee-record>*+*{margin-top:.75rem}
+.ee-stim{background:var(--raised);padding:.85rem 1rem;border-radius:.55rem;white-space:pre-wrap;line-height:1.65;overflow-wrap:anywhere;text-align:start}
+.ee-stim mark{background:var(--highlight);color:var(--ink);font-weight:bold;border-bottom:2px solid var(--primary)}
+.ee-prompt{font-weight:640}.ee-options{display:grid;gap:.4rem;border:0;padding:0}.ee-options legend{font-size:.82rem;color:var(--secondary);padding:0}
+.ee-options label{display:flex;align-items:baseline;gap:.65rem;min-height:44px;border:1px solid var(--line);border-radius:.55rem;padding:.65rem .8rem;cursor:pointer}
+.ee-options label:has(:checked){background:var(--raised);outline:2px solid var(--primary);outline-offset:-2px}.ee-options input{accent-color:var(--primary);flex:0 0 auto}
+.ee-field{display:grid;gap:.5rem;font-size:.93rem;font-weight:600}.ee-content :is(textarea,input[type=text],select){font:inherit;max-width:100%;min-height:42px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:.48rem;padding:.4rem .55rem}
+.ee-content textarea{width:100%;line-height:1.55;resize:vertical}.ee-content audio{width:100%;max-width:25rem}
+.ee-response{padding:.6rem;margin:.4rem 0 .55rem;background:var(--raised);border:1px dashed var(--line);border-radius:.55rem;min-height:44px}
+.ee-chips button{padding:.4rem .6rem}.ee-build>strong{font-size:.9rem}.ee-qnav{background:var(--raised);padding:.45rem .65rem;border-radius:.55rem}
+.ee-content .ee-audio{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem;padding:.7rem;background:var(--raised);border-radius:.6rem}.ee-audio>div{flex:1 1 7rem}.ee-audio>span{color:var(--primary);font-size:1.25rem}.ee-audio p{font-size:.82rem;color:var(--secondary)}
+.ee-notice{border-left:3px solid var(--primary);background:var(--raised);padding:.55rem .75rem}.ee-rubric{border-top:1px solid var(--line);padding-top:.6rem}.ee-rubric select{width:100%}
+.ee-q-actions{justify-content:space-between}.ee-footer{margin-bottom:1.5rem}.ee-footer>button{margin-top:.5rem}
+.ee-review details>summary{min-height:44px;cursor:pointer;font-weight:650}.ee-review ol,.ee-review ul{padding-inline-start:1.35rem}
+@media(max-width:420px){.ee-deck{grid-template-columns:repeat(2,minmax(0,1fr))}.ee-exam .ee-actions>button,.ee-exam .ee-actions>a{flex:1 1 7rem}.ee-content .ee-actions{gap:.4rem}.ee-hero,.ee-question,.ee-box{border-radius:.68rem}.ee-subnav{gap:.3rem}.ee-content{font-size:.96rem}}
+.ee-options label{align-items:center}
+.ee-options input[type="radio"]{display:inline-block;flex:0 0 1.1rem;width:1.1rem;height:1.1rem;min-width:1.1rem;min-height:1.1rem;max-width:1.1rem;margin:0;padding:0}
+.ee-qnav>label{display:inline-flex;align-items:center;gap:.35rem}
+.ee-qnav select{width:auto}.ee-content .ee-options b{flex:none}

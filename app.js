@@ -1,6 +1,7 @@
 /* Routing, event delegation and init. UI only: learning, quiz construction, import parsing and persistence belong to Core. */
   'use strict';
   const learningRouteBank = hash => window.LearningUI?.bankFromHash(hash) || null;
+  const englishExamRoute = hash => window.EnglishExam?.isRoute(hash) || false;
   const germanExamRoute = hash => window.GermanExam?.isRoute(hash) || false;
   const sideMenu = window.matchMedia?.('(min-width:600px)');
   const iconRail = window.matchMedia?.('(min-width:600px) and (max-width:1023px), (min-width:1024px) and (max-width:1279px) and (max-height:1099px)');
@@ -112,7 +113,8 @@
           html = renderSession();
         }
       }
-      else if (page === 'exam') html = germanExamRoute(route) ? window.GermanExam.render(route)
+      else if (page === 'exam') html = englishExamRoute(route) ? window.EnglishExam.render(route)
+        : germanExamRoute(route) ? window.GermanExam.render(route)
         : learningBank ? window.LearningUI.render(learningBank)
         : parts[1] === 'mock' ? renderMock(Number(parts[2]), parts[3]) : parts[1] ? renderExamPage(Number(parts[1]), parts[2] || 'set')
         : (window.LearningUI?.nav('toeic') || '') + renderExamHome();
@@ -577,11 +579,12 @@
     const previousBank = event.oldURL && learningRouteBank(new URL(event.oldURL).hash);
     const nextBank = learningRouteBank(destination);
     if (previousBank && previousBank !== nextBank) window.LearningUI?.leave(previousBank);
+    if (event.oldURL && englishExamRoute(new URL(event.oldURL).hash)) window.EnglishExam.leave();
     if (event.oldURL && germanExamRoute(new URL(event.oldURL).hash)) window.GermanExam.leave();
     if (destination !== location.hash) return;
     if (session?.answered) session = null;
     quizAnnouncement.textContent = '';
-    if (destination.startsWith('#/exam') && !nextBank && !germanExamRoute(destination)) ensureExamBanks();
+    if (destination.startsWith('#/exam') && !nextBank && !germanExamRoute(destination) && !englishExamRoute(destination)) ensureExamBanks();
     const targetedDay = /^#\/day\/[^/]+\/[^/]+\/w(?:\/|$)/.test(destination);
     if (targetedDay) searchDayFocused = '';
     if (targetedDay) window.scrollTo(0, 0);
@@ -737,7 +740,7 @@
     if (!location.hash || location.hash === '#main') history.replaceState(null, '', '#/home');
     packageIndexPending = true;
     ready = true;
-    if (location.hash.startsWith('#/exam') && !learningRouteBank(location.hash) && !germanExamRoute(location.hash)) ensureExamBanks();
+    if (location.hash.startsWith('#/exam') && !learningRouteBank(location.hash) && !germanExamRoute(location.hash) && !englishExamRoute(location.hash)) ensureExamBanks();
     render();
     globalThis.resumeCloudSync?.();
     try {
@@ -800,4 +803,5 @@
   }
   window.LearningUI?.mount(main, render);
   window.GermanExam?.mount(main, render);
+  window.EnglishExam?.mount(main, render);
   init();
