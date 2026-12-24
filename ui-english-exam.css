@@ -60,7 +60,10 @@
 .ee-session-head .ee-heading h1{font-size:1.3rem;line-height:1.25}
 .ee-session-head .ee-heading p{margin:0}
 .ee-session .ee-qnav{padding:.2rem .5rem;gap:.35rem;justify-content:space-between}
-.ee-session .ee-qnav select{min-height:44px;padding:.2rem .4rem}
+/* Keep the native picker readable at enlarged text sizes, while retaining the
+   16px mobile minimum that avoids an unwanted Safari focus zoom. */
+.ee-session .ee-qnav>label{flex-wrap:wrap;max-inline-size:100%}
+.ee-session .ee-qnav select{font-size:max(16px,1em)!important;line-height:inherit;min-height:max(44px,2em);max-inline-size:100%;padding:.2rem .4rem}
 .ee-session .ee-question{position:relative;padding:.65rem .75rem;margin:.5rem 0}
 .ee-session .ee-question>*+*{margin-top:.5rem}
 .ee-session [data-ee-listening-text]>*+*{margin-top:.5rem}
@@ -102,7 +105,7 @@
 .ee-recent .ee-primary,.ee-box>a.ee-primary{margin-top:.4rem}
 .ee-session .ee-record .ee-primary{margin-top:0}
 .ee-session .ee-question>.sr-only+*{margin-top:0}
-.ee-session .ee-field input{min-height:44px}
+.ee-session .ee-field input[data-ee-text]{font-size:max(16px,1em)!important;line-height:inherit;min-height:44px;max-inline-size:100%;padding-inline:min(.55rem,10px)}
 @media(max-width:350px){
   .ee-session .ee-question{padding-inline:.5rem}
   .ee-session .ee-stim{padding-inline:.45rem}
