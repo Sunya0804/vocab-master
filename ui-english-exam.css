@@ -44,3 +44,68 @@
 .ee-options input[type="radio"]{display:inline-block;flex:0 0 1.1rem;width:1.1rem;height:1.1rem;min-width:1.1rem;min-height:1.1rem;max-width:1.1rem;margin:0;padding:0}
 .ee-qnav>label{display:inline-flex;align-items:center;gap:.35rem}
 .ee-qnav select{width:auto}.ee-content .ee-options b{flex:none}
+
+/* Session shell mirrors the existing dedicated timed mock flow. Keep the
+   surrounding catalog navigation for list/results, not in the answer viewport. */
+#main:has(.ee-exam) .ee-exam{padding:0;border:0;background:transparent}
+.ee-subnav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.ee-subnav a,.ee-sections a{min-height:44px;min-width:0;padding:.3rem .25rem;white-space:normal;overflow-wrap:anywhere;text-align:center;font-size:.875rem;line-height:1.25}
+.ee-exam .learning-nav{margin-bottom:.5rem}
+#main .ee-exam .learning-nav a{font-size:.875rem;white-space:normal;overflow-wrap:anywhere;text-align:center;line-height:1.25}
+.ee-exam .ee-sections{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;margin:.35rem 0 .5rem}
+.ee-session-head .ee-crumb{gap:.25rem}
+.ee-session-head .ee-crumb a{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;max-width:100%}
+.ee-session-head .ee-clock{font-variant-numeric:tabular-nums;line-height:1.3;text-align:end;max-width:100%}
+.ee-session-head .ee-heading{display:flex;align-items:baseline;gap:.25rem .7rem;flex-wrap:wrap;margin:.15rem 0 .35rem}
+.ee-session-head .ee-heading h1{font-size:1.3rem;line-height:1.25}
+.ee-session-head .ee-heading p{margin:0}
+.ee-session .ee-qnav{padding:.2rem .5rem;gap:.35rem;justify-content:space-between}
+.ee-session .ee-qnav select{min-height:44px;padding:.2rem .4rem}
+.ee-session .ee-question{position:relative;padding:.65rem .75rem;margin:.5rem 0}
+.ee-session .ee-question>*+*{margin-top:.5rem}
+.ee-session [data-ee-listening-text]>*+*{margin-top:.5rem}
+.ee-content .ee-audio{gap:.35rem;padding:.55rem;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.ee-audio>div{min-width:0;overflow-wrap:anywhere}
+.ee-content .ee-audio button{padding:.35rem .65rem;min-width:70px;max-width:100%}
+.ee-session .ee-options{min-width:0;margin-inline:0}
+.ee-session .ee-options label{padding:.55rem .65rem}
+.ee-teps-listening .ee-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem}
+.ee-options:disabled label{cursor:default;color:var(--secondary);opacity:.75}
+.ee-options:disabled input{cursor:default}
+.ee-record{padding:.55rem .65rem;border:1px solid var(--line);border-radius:.55rem}
+.ee-record .ee-actions{margin-top:.35rem}
+.ee-record-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem;align-items:stretch}
+.ee-content .ee-record-actions button{padding:.35rem .35rem;line-height:1.3;min-height:44px;text-align:center;overflow-wrap:anywhere}
+.ee-record-actions output{grid-column:1/-1;color:var(--secondary);font-size:.875rem}
+.ee-speech-context>summary{min-height:44px;cursor:pointer;font-weight:600;padding:.3rem 0}
+.ee-exam .ee-start-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:.5rem}
+.ee-content .ee-start-actions button{font-size:.95rem;line-height:1.3;text-align:center;min-height:44px;padding:.55rem .5rem;overflow-wrap:anywhere}
+.ee-result-subhead{margin-top:1rem!important}
+@media(max-width:599px){
+  html[data-page] .app-shell:has(.ee-session) > :is(.brand-bar,.bottom-nav){display:none}
+  html[data-page] #main:has(.ee-exam){padding-inline:16px}
+  html[data-page] #main:has(.ee-exam):not(:has(.ee-session)){padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  html[data-page] #main:has(.ee-session){padding:calc(8px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom))}
+  .ee-session-head{scroll-margin-top:8px}
+  .ee-session .ee-stim{padding:.6rem .65rem;line-height:1.5}
+  .ee-session .ee-footer{margin-bottom:0}
+  .ee-session .ee-q-actions{margin-top:.5rem}
+  .ee-speaking-question .ee-record-actions button{font-size:.875rem}
+}
+/* When text is enlarged, controls grow vertically instead of clipping. */
+@media(max-width:350px){
+  .ee-content .ee-audio button{min-width:54px;padding-inline:.45rem}
+  .ee-subnav a{padding-inline:0}
+}
+.ee-exam .ee-subnav{font-size:.875rem;grid-template-columns:repeat(auto-fit,minmax(min(6.4ch,100%),1fr))}
+.ee-exam .ee-subnav a{font-size:inherit}
+.ee-recent .ee-primary,.ee-box>a.ee-primary{margin-top:.4rem}
+.ee-session .ee-record .ee-primary{margin-top:0}
+.ee-session .ee-question>.sr-only+*{margin-top:0}
+.ee-session .ee-field input{min-height:44px}
+@media(max-width:350px){
+  .ee-session .ee-question{padding-inline:.5rem}
+  .ee-session .ee-stim{padding-inline:.45rem}
+}
+.ee-content .ee-audio>p{grid-column:1/-1;margin:0;font-size:.82rem;line-height:1.4}
+.ee-content .ee-audio>strong{overflow-wrap:anywhere;line-height:1.3}

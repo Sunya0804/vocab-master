@@ -88,3 +88,35 @@ test('cold seek never exposes earlier cue; out of range playback stops; late old
  c.EnglishExamMedia.play({url:'https://sunya0804.github.io/vocab-master/test.mp3',cue:{start:32,end:33}},false,s=>events.push(s));
  a.fire('playing');assert.deepEqual(events,['playing','ended']);c.EnglishExamMedia.stop();
 });
+test('resume preserves last open section and falls back safely for old schema-1 drafts',()=>{
+ const c=environment(),b=forms(c).find(x=>x.exam==='toefl'&&x.formId==='20'),q=b.sections.writing[10];
+ const old={mode:'practice',phase:{writing:{started:2,done:false}},pos:{writing:10},answers:{[q.id]:'saved email'}};
+ assert.equal(c.EnglishExam.resumeSection('toefl',b,old),'writing');
+ old.phase.listening={started:3,done:false};assert.equal(c.EnglishExam.resumeSection('toefl',b,old),'listening');
+ old.lastSection='writing';assert.equal(c.EnglishExam.resumeSection('toefl',b,old),'writing');
+ old.phase.writing.done=true;assert.equal(c.EnglishExam.resumeSection('toefl',b,old),'listening');
+ old.mode='timed';assert.equal(c.EnglishExam.resumeSection('toefl',b,old),'reading');
+ const teps=forms(c).find(x=>x.exam==='teps');
+ const t={mode:'timed',phase:{listening:{done:true},integrated:{started:1,done:false}},pos:{grammar:3},answers:{},lastSection:'reading'};
+ assert.equal(c.EnglishExam.resumeSection('teps',teps,t),'reading');
+ delete t.lastSection;assert.equal(c.EnglishExam.resumeSection('teps',teps,t),'grammar');
+ t.phase.integrated.done=true;assert.equal(c.EnglishExam.resumeSection('teps',teps,t),null);
+});
+test('actual waiting mutes and notifies; only real playback readiness resumes',()=>{
+ const c=environment(),events=[];let a;
+ class AudioMock {
+  constructor(){a=this;this.l={};this.paused=true;this.readyState=3;this.currentTime=0;this.duration=24;}
+  addEventListener(n,fn){(this.l[n]??=[]).push(fn);}
+  fire(n){for(const f of this.l[n]||[])f();}
+  play(){this.paused=false;return Promise.resolve();}
+  pause(){this.paused=true;this.fire('pause');}
+  load(){} removeAttribute(){}
+ }
+ c.Audio=AudioMock;c.EnglishExamMedia.play({url:'http://localhost/test.mp3',cue:{start:1,end:3}},false,e=>events.push(e));
+ a.fire('loadedmetadata');a.fire('playing');assert.deepEqual(events,['playing']);
+ a.currentTime=2;a.readyState=2;a.fire('waiting');assert.equal(a.muted,true);assert.deepEqual(events,['playing','buffering']);
+ a.fire('timeupdate');assert.equal(a.muted,true);
+ a.readyState=3;a.fire('playing');assert.equal(a.muted,false);assert.deepEqual(events,['playing','buffering','playing']);
+ a.currentTime=3;a.fire('timeupdate');assert.deepEqual(events,['playing','buffering','playing','ended']);
+ c.EnglishExamMedia.stop();
+});

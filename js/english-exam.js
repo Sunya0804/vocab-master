@@ -44,7 +44,7 @@
   const anchor=(url,txt,extra='')=>'<a href="'+html(url)+'" '+extra+'>'+html(txt)+'</a>';
   const has=(obj,k)=>Object.prototype.hasOwnProperty.call(obj,k);
   const current=()=>route(location.hash);
-  function store(r,at){attempts.set(id(r),at);try{localStorage.setItem(storePrefix+id(r),JSON.stringify(at));}catch(_){storageUnavailable=true;}}
+  function store(r,at){at.updated=Date.now();attempts.set(id(r),at);try{localStorage.setItem(storePrefix+id(r),JSON.stringify(at));}catch(_){storageUnavailable=true;}}
   function read(r){
     if(!r.f)return null;
     const k=id(r);if(attempts.has(k))return attempts.get(k);
@@ -58,11 +58,50 @@
     return null;
   }
   function fresh(r,mode){return {schema:1, revision:content().forms[id(r)],mode,created:Date.now(),phase:{},answers:{},pos:{},self:{}};}
+  function timedListening(at,g){return at?.mode==='timed'&&g==='listening';}
   function startPhase(r,at,g){
-    if(!at.phase[g])at.phase[g]={started:Date.now(),end:at.mode==='timed'?Date.now()+LIMIT[r.e][g]*60000:0,done:false};
+    if(!at.phase[g]){
+      const now=Date.now(),hold=timedListening(at,g);
+      at.phase[g]={started:now,end:at.mode==='timed'&&!hold?now+LIMIT[r.e][g]*60000:0,done:false};
+      if(hold)Object.assign(at.phase[g],{audioWait:LIMIT[r.e][g]*60000,audioPassed:{}});
+    }
     store(r,at);
   }
   function currentGroup(e,at){return groups(e).find(g=>!at.phase[g]?.done)||null;}
+  // Positions are still stored in pos: existing schema-1 drafts remain readable.
+  function resumeSection(e,b,at){
+    const g=currentGroup(e,at);
+    if(!g)return null;
+    const allowed=EXAMS[e].filter(s=>!at.phase[group(e,s)]?.done&&(at.mode==='practice'||group(e,s)===g));
+    if(allowed.includes(at.lastSection)&&at.phase[group(e,at.lastSection)])return at.lastSection;
+    const visited=allowed.filter(s=>at.phase[group(e,s)]||has(at.pos,s)||b.sections[s].some(q=>has(at.answers,q.id)));
+    visited.sort((a,z)=>(at.phase[group(e,z)]?.started||0)-(at.phase[group(e,a)]?.started||0)||
+      Number(has(at.pos,z)||b.sections[z].some(q=>has(at.answers,q.id)))-Number(has(at.pos,a)||b.sections[a].some(q=>has(at.answers,q.id))));
+    return visited[0]||allowed[0]||null;
+  }
+  const audioWaiting=p=>typeof p?.audioWait==='number'&&p.audioWait>=0;
+  function pauseListening(r,at,p){
+    if(p.done||audioWaiting(p)||!p.end||p.end<=Date.now())return;
+    p.audioWait=Math.max(0,p.end-Date.now());p.end=0;store(r,at);
+  }
+  function resumeListening(r,at,p){
+    if(!p.done&&audioWaiting(p)){
+      p.end=Date.now()+p.audioWait;delete p.audioWait;store(r,at);
+    }
+  }
+  function gateListening(r,at,p,q){
+    if(!timedListening(at,'listening')||r.s!=='listening'||p.done)return;
+    // Already played items remain timed when revisited. Unheard items cannot be
+    // answered while awaiting media. No retries/navigation can refill a clock.
+    const prior=p.audioPassed?.[q.id];
+    if(prior==='ended')resumeListening(r,at,p);
+    else if(!prior)pauseListening(r,at,p);
+  }
+  function clockLabel(phase){
+    if(phase.done)return '제출 완료';
+    if(audioWaiting(phase))return '음원 대기 · '+timeText(phase.audioWait);
+    return phase.end?'남은 시간 '+timeText(phase.end-Date.now()):'자율 연습';
+  }
   const qs=(b,e,g)=>members(e,g).flatMap(s=>b.sections[s]);
   const bankKey=(r)=>id(r);
   function load(r,retry=false){
@@ -93,9 +132,13 @@
   const primary='class="ee-primary"';
   function list(r){
     const e=r.e;
+    const recent=Array.from({length:20},(_,i)=>({f:pad(i+1),at:read({e,f:pad(i+1)})}))
+      .filter(x=>x.at&&currentGroup(e,x.at)).sort((a,z)=>(z.at.updated||z.at.created)-(a.at.updated||a.at.created))[0];
     return '<header class="ee-hero"><span class="ee-kicker">ENGLISH PRACTICE</span><h1>'+label(e)+' 모의고사</h1>'+
       P(e==='toefl'?'읽기부터 말하기까지, 2026년 TOEFL iBT 형식의 고정형 연습입니다.':'듣기 40문항과 순서를 선택하는 어휘·문법·독해 95문항입니다.')+
       '<div class="ee-tags"><span>20회분</span><span>회당 '+total(e)+'문항</span><span>비공식 연습</span></div></header>'+
+      (recent?'<section class="ee-box ee-recent"><h2>최근 학습</h2>'+
+       anchor(href(e,recent.f),label(e)+' '+Number(recent.f)+'회 이어서 풀기',primary)+'</section>':'')+
       '<h2>회차 선택</h2><div class="ee-deck">'+Array.from({length:20},(_,i)=>{
         const f=pad(i+1),a=read({e,f}),completed=a&&groups(e).every(g=>a.phase[g]?.done);
         return '<a class="ee-form-link" href="'+href(e,f)+'"><strong>'+Number(f)+'회</strong><span>'+(completed?'결과 보기':a?'이어서 풀기':'시작하기')+'</span></a>';
@@ -103,15 +146,16 @@
   }
   function overview(r, b, at){
     const e=r.e;
-    const gcur=at&&currentGroup(e,at), nh=at && gcur ? href(e,r.f,members(e,gcur)[0]) : null;
+    const gcur=at&&currentGroup(e,at),resume=at&&resumeSection(e,b,at),nh=resume?href(e,r.f,resume):null;
     return '<div class="ee-crumb">'+anchor(href(e),'‹ '+label(e)+' 회차 목록')+'</div><header class="ee-hero"><span class="ee-kicker">PRACTICE FORM '+r.f+'</span><h1>'+appLabel(r)+' 모의고사</h1>'+
       P(e==='toefl'?'읽기 50 · 듣기 47 · 쓰기 12 · 말하기 11':'듣기 40 · 어휘 30 · 문법 30 · 독해 35')+'</header>'+
       (!at? '<section class="ee-box"><h2>어떻게 풀까요?</h2>'+
-      P(e==='toefl'?'시간제는 읽기 30분 → 듣기 29분 → 쓰기 23분 → 말하기 8분 순서예요. 각 영역을 열 때 시간이 시작됩니다.':'시간제는 듣기 약 40분 후 어휘·문법·독해를 합쳐 65분이에요. 세 영역은 하나의 시계를 공유하고 자유롭게 이동할 수 있어요.')+
+      P(e==='toefl'?'시간제는 읽기 30분 → 듣기 29분 → 쓰기 23분 → 말하기 8분 순서예요. 각 영역을 시작할 때 시간이 흐릅니다. 듣기는 음원 재생 준비 전까지 시간을 보존해요.':'시간제는 듣기 약 40분 후 어휘·문법·독해를 합쳐 65분이에요. 세 영역은 하나의 시계를 공유하고 자유롭게 이동할 수 있어요. 듣기는 재생 준비 전까지 시간을 보존해요.')+
       P('자율 연습은 시간 제한 없이 원하는 영역부터 풀 수 있어요. 제출한 영역의 답은 바꿀 수 없고, 이후에 해설을 볼 수 있어요.')+
-      '<div class="ee-actions">'+btn('begin-timed','시간제 모의고사 시작',primary)+btn('begin-practice','자율 연습 시작')+'</div></section>':
+      '<div class="ee-actions ee-start-actions">'+btn('begin-timed','시간제 시작',primary+' aria-label="시간제 모의고사 시작"')+btn('begin-practice','자율 연습','aria-label="자율 연습 시작"')+'</div></section>':
       '<section class="ee-box"><h2>'+(gcur?'진행 중':'모의고사 완료')+'</h2>'+P((at.mode==='timed'?'시간제':'자율 연습')+' · 이 기기에 저장')+
-      (nh?anchor(nh,at.mode==='timed'?'다음 영역 이어서 풀기':'연습 이어서 풀기',primary):anchor(href(e,r.f,'results'),'전체 결과와 복습',primary))+'</section>')+
+      (nh?P(secName(e,resume)+' '+(Math.max(0,Math.min(N[e][resume]-1,Number(at.pos[resume])||0))+1)+'번부터','ee-note')+
+        anchor(nh,at.mode==='timed'?'다음 영역 이어서 풀기':'연습 이어서 풀기',primary):anchor(href(e,r.f,'results'),'전체 결과와 복습',primary))+'</section>')+
       '<section class="ee-box"><h2>영역 구성</h2><div class="ee-stack">'+EXAMS[e].map(s=>{
         const g=group(e,s),ph=at?.phase[g],can=at && (at.mode!=='timed'||g===gcur||ph?.done);
         const desc=secName(e,s)+' · '+N[e][s]+'문항',tag=ph?.done?'복습':g==='integrated'?'통합 65분':LIMIT[e][g]+'분';
@@ -124,7 +168,7 @@
   function preparation(r,at,g){
     return '<div class="ee-crumb">'+anchor(href(r.e,r.f),'‹ 회차 안내')+'</div><section class="ee-box"><h1>'+appLabel(r)+' · '+secName(r.e,g)+'</h1>'+
       P(!at?'회차 안내에서 응시 방식을 먼저 선택해 주세요.':at.mode==='timed' && g!==currentGroup(r.e,at)?'시간제 모의고사는 앞 영역 제출 후 다음 영역을 시작할 수 있습니다.':
-        (at.mode==='timed'?LIMIT[r.e][g]+'분이 주어집니다. 시작을 누르면 다른 화면으로 이동해도 시계는 계속 갑니다.':'이 영역을 시간 제한 없이 풀 수 있어요.'))+
+        (at.mode==='timed'?LIMIT[r.e][g]+'분이 주어집니다. '+(g==='listening'?'음원 준비 중에는 남은 시간이 보존되며, 실제 재생되면 시계가 이어집니다.':'시작을 누르면 다른 화면으로 이동해도 시계는 계속 갑니다.'):'이 영역을 시간 제한 없이 풀 수 있어요.'))+
       (at && (at.mode==='practice'||g===currentGroup(r.e,at))?btn('start-phase','영역 시작',primary):anchor(href(r.e,r.f),'회차 안내로',primary))+'</section>';
   }
   function visualStimulus(q,review=false){
@@ -151,19 +195,33 @@
     if(!auditory(r))return;
     if(!force && stageCue?.id===q.id)return;
     const key=q.id,v={id:key,state:'pending',info:null};stageCue=v;
-    media().cueFor(r.e+'-'+r.s,r.f,q,force).then(info=>{v.state='ready';v.info=info;}).catch(()=>{v.state='error';})
-      .finally(()=>{if(v===stageCue) updateMediaDOM();});
+    media().cueFor(r.e+'-'+r.s,r.f,q,force).then(info=>{v.state='ready';v.info=info;}).catch(()=>{
+      v.state='error';
+      if(v===stageCue&&r.s==='listening'){
+        const at=read(r),ph=at?.phase.listening;
+        // A retry of already heard content is optional, not a free timer pause.
+        if(timedListening(at,'listening')&&ph&&!ph.done&&ph.audioPassed?.[q.id]!=='ended')pauseListening(r,at,ph);
+      }
+    }).finally(()=>{if(v===stageCue) updateMediaDOM();});
   }
   function playbackForm(q){
-    return '<section class="ee-audio" data-ee-audio="'+html(q.id)+'"><span aria-hidden="true">◖))</span><div><strong>문항 음원</strong><p data-ee-sound-status role="status"></p></div><button type="button" data-ee-action="play">음원 확인 중</button></section>';
+    return '<section class="ee-audio" data-ee-audio="'+html(q.id)+'"><strong>문항 음원</strong><button type="button" class="ee-primary" data-ee-action="play">음원 확인 중</button><p data-ee-sound-status role="status"></p></section>';
   }
   function updateMediaDOM(){
     if(!stageCue||!host)return;
     const panel=host.querySelector('[data-ee-audio]');if(!panel||panel.dataset.eeAudio!==stageCue.id)return;
     const b=panel.querySelector('button'),s=panel.querySelector('[data-ee-sound-status]');
-    const state=playingId===stageCue.id?'playing':stageCue.state;
-    const map={pending:['음원 확인 중','준비 중'],ready:['제작 음원 · 재생해서 들으세요.','재생'],playing:['문항 음원 재생 중','정지'],error:['제작 음원을 불러오지 못했어요. 연결 후 다시 시도하세요.','다시 시도'],ended:['재생을 마쳤어요.','다시 듣기']};
+    const state=stageCue.state;
+    const map={pending:['음원 확인 중','준비 중'],ready:['제작 음원 · 재생해서 들으세요.','재생'],starting:['음원을 재생하는 중이에요.','정지'],buffering:['음원을 다시 불러오는 중이에요.','정지'],playing:['문항 음원 재생 중','정지'],error:['음원을 불러오지 못했어요. 연결 후 다시 시도하세요.','다시 시도'],ended:['재생을 마쳤어요.','다시 듣기']};
     const pair=map[state]||map.error;s.textContent=pair[0];b.textContent=pair[1];b.disabled=state==='pending';
+    const r=current(),at=r&&read(r),phase=at&&r.s==='listening'&&at.phase.listening;
+    if(phase&&!phase.done&&timedListening(at,'listening')){
+      const waiting=audioWaiting(phase);
+      const field=host.querySelector('.ee-options');if(field)field.disabled=waiting;
+      const content=host.querySelector('[data-ee-listening-text]');if(content)content.hidden=waiting;
+      const msg=host.querySelector('[data-ee-listening-wait]');if(msg)msg.hidden=!waiting;
+      const timer=host.querySelector('[data-ee-clock]');if(timer)timer.textContent=clockLabel(phase);
+    }
   }
   function liveAnswer(r,q,at){
     const a=at.answers[q.id],tepsListen=r.e==='teps'&&r.s==='listening';
@@ -178,10 +236,11 @@
     }
     if(!isOpen(q))return '<label class="ee-field">빈칸 ['+q.blankNumber+']에 빠진 철자만 입력<input type="text" data-ee-text maxlength="100" autocapitalize="none" autocomplete="off" spellcheck="false" value="'+html(a)+'"></label>';
     const speaking=r.s==='speaking',recorded=media().recording(q.id),rec=media().recordingId()===q.id,wait=preparingMic===q.id;
-    const recorder=speaking?'<div class="ee-box ee-record"><strong>말하기 응답 · '+q.timeSeconds+'초</strong>'+
-      P('소리 내어 답하거나 선택해서 녹음하세요. 녹음은 이 탭 안에만 보관되며 서버로 보내지 않아요. 새로고침하면 삭제됩니다.','ee-note')+
-      '<div class="ee-actions">'+btn('start-response','응답 타이머 시작')+'<output data-ee-response-clock aria-label="응답 시간">'+html(responseTimer?.id===q.id?'남은 응답 시간 '+timeText(responseTimer.end-Date.now()):q.timeSeconds+'초')+'</output></div>'+
+    const recorder=speaking?'<div class="ee-record"><strong>말하기 응답 · '+q.timeSeconds+'초</strong>'+
+      '<div class="ee-actions ee-record-actions">'+btn('start-response','응답 타이머 시작',primary)+
       (rec?btn('stop-rec','녹음 끝내기'):btn('record',wait?'마이크 권한 확인 중':recorded?'다시 녹음':'마이크 켜고 녹음',''+(wait||!media().supported()?'disabled':'')))+
+      '<output data-ee-response-clock aria-label="응답 시간">'+html(responseTimer?.id===q.id?'남은 응답 시간 '+timeText(responseTimer.end-Date.now()):q.timeSeconds+'초')+'</output></div>'+
+      P('녹음은 선택 사항이며 이 탭 안에만 보관돼요. 전송되지 않으며 새로고침하면 삭제됩니다.','ee-note')+
       (!media().supported()?P('이 환경은 녹음을 지원하지 않아요. 아래에 전사를 남길 수 있어요.','ee-note'):'')+
       (recorded?'<audio controls preload="none" src="'+html(recorded)+'" aria-label="내 녹음 듣기"></audio>':'')+'</div>':'';
     return recorder+'<label class="ee-field">'+(speaking?'내가 말한 내용 (선택 전사)':'영어로 내 답 작성')+
@@ -222,6 +281,7 @@
     // Lock before exposing any key. Do not grade productive answers as incorrect.
     p.done=true;p.finished=Date.now();responseTimer=null;p.expired=Boolean(expired);store(r,at);
     media().stop();media().stopRecording();playingId='';confirming='';
+    if(stageCue?.info)stageCue.state='ready';
     if(expired)alertText='제한 시간이 끝나 이 영역의 답을 제출했어요.';
   }
   function expire(r,at){
@@ -238,19 +298,32 @@
     if(!phase) return preparation(r,at,g);
     const done=Boolean(phase.done),{i,q,items}=activeQ(r,b,at),all=qs(b,r.e,g);
     const nextG=currentGroup(r.e,at),nextS=nextG&&members(r.e,nextG)[0];
+    if(!done){
+      if(at.lastSection!==r.s){at.lastSection=r.s;store(r,at);}
+      gateListening(r,at,phase,q);
+    }
     if(auditory(r))prepareCue(r,q);
     const verify=confirming==='submit', answeredCount=all.filter(x=>answered(x,at.answers[x.id])||media().recording(x.id)).length;
-    return '<div class="ee-crumb">'+anchor(href(r.e,r.f),'‹ '+appLabel(r))+
-      '<span class="ee-clock" data-ee-clock>'+(done?'제출 완료':phase.end?'남은 시간 '+timeText(phase.end-Date.now()):'자율 연습')+'</span></div>'+
-      '<header class="ee-heading"><span class="ee-kicker">'+label(r.e)+' · FORM '+r.f+'</span><h1>'+secName(r.e,r.s)+(done?' 복습':'')+'</h1>'+
-      (r.e==='teps'&&g==='integrated'?P('세 영역은 한 번에 제출해요. 시간제에서는 65분을 함께 사용해요.','ee-note'):'')+'</header>'+
+    const listeningWait=!done&&r.s==='listening'&&timedListening(at,g)&&audioWaiting(phase),
+      tepsListening=r.e==='teps'&&r.s==='listening'&&!done, toeflListening=r.e==='toefl'&&r.s==='listening'&&!done,
+      speech=r.s==='speaking'&&!done;
+    let prompt=visualStimulus(q,done)+(tepsListening?P('질문과 보기를 듣고 A–D 중 하나를 고르세요.'):'<p class="ee-prompt">'+html(q.prompt)+'</p>');
+    const body=done?reviewAnswer(r,q,at):liveAnswer(r,q,at);
+    if(!done&&q.blankNumber)prompt=visualStimulus(q,false);
+    if(toeflListening)prompt='<div data-ee-listening-text '+(listeningWait?'hidden':'')+'>'+prompt+body+'</div>';
+    if(speech)prompt='<p class="ee-prompt">'+html(q.prompt)+'</p>'+body+'<details class="ee-speech-context"><summary>말하기 상황</summary>'+visualStimulus(q,false)+'</details>';
+    return '<div class="ee-session-head"><div class="ee-crumb">'+anchor(href(r.e,r.f),'‹ '+appLabel(r))+
+      '<span class="ee-clock" data-ee-clock>'+clockLabel(phase)+'</span></div>'+
+      '<header class="ee-heading"><h1>'+secName(r.e,r.s)+(done?' 복습':'')+'</h1>'+
+      (r.e==='teps'&&g==='integrated'?P('통합 영역 · 65분 공동 사용','ee-note'):'')+'</header></div>'+
       formNav(r,at)+'<div class="ee-qnav"><label>문항 <select data-ee-jump aria-label="문항으로 이동">'+items.map((item,n)=>
         '<option value="'+n+'" '+(i===n?'selected':'')+'>'+(n+1)+(answered(item,at.answers[item.id])||media().recording(item.id)?' · 응답':'')+'</option>').join('')+'</select> / '+items.length+'</label>'+
       '<span>'+html(q.part?'Part '+q.part:q.taskType)+'</span></div>'+
-      '<article class="ee-question"><h2 tabindex="-1" data-ee-title>문제 '+(i+1)+'</h2>'+
-      (auditory(r)?playbackForm(q):'')+(r.e==='toefl'&&r.s==='listening'&&items[i-1]?.stimulusId===q.stimulusId?P('앞 문항과 같은 음원이에요. 필요할 때만 다시 들으세요.','ee-note'):'')+visualStimulus(q,done)+
-      (r.e==='teps'&&r.s==='listening'&&!done?P('질문과 보기를 듣고 A–D 중 하나를 고르세요.'):'<p class="ee-prompt">'+html(q.prompt)+'</p>')+
-      (done? reviewAnswer(r,q,at):liveAnswer(r,q,at))+'</article>'+
+      '<article class="ee-question'+(tepsListening?' ee-teps-listening':'')+(speech?' ee-speaking-question':'')+'"><h2 class="sr-only" tabindex="-1" data-ee-title>문제 '+(i+1)+'</h2>'+
+      (auditory(r)?playbackForm(q):'')+
+      (r.s==='listening'&&!done&&timedListening(at,g)?'<p class="ee-note" data-ee-listening-wait '+(listeningWait?'':'hidden')+'>재생 전에는 시간과 응답을 멈춰요.</p>':'')+
+      (r.e==='toefl'&&r.s==='listening'&&items[i-1]?.stimulusId===q.stimulusId?P('앞 문항과 같은 음원이에요. 필요할 때만 다시 들으세요.','ee-note'):'')+prompt+
+      (!toeflListening&&!speech?(listeningWait?body.replace('<fieldset class="ee-options">','<fieldset class="ee-options" disabled>'):body):'')+'</article>'+
       '<div class="ee-actions ee-q-actions">'+btn('prev','이전 문항',''+(!i?'disabled':''))+
       (i<items.length-1?btn('next','다음 문항',primary):r.e==='teps'&&g==='integrated'&&r.s!=='reading'?
         anchor(href(r.e,r.f,r.s==='vocabulary'?'grammar':'reading'),'다음 영역',primary):'')+'</div>'+
@@ -268,34 +341,41 @@
   function results(r,b,at){
     if(!at)return preparation(r,at,groups(r.e)[0]);
     const passed=EXAMS[r.e].filter(s=>at.phase[group(r.e,s)]?.done), all=passed.flatMap(s=>b.sections[s]);
-    const t=tally(all,at),next=currentGroup(r.e,at);
+    const t=tally(all,at),next=resumeSection(r.e,b,at),submittedOrder=passed.slice().sort((a,z)=>(at.phase[group(r.e,z)]?.finished||0)-(at.phase[group(r.e,a)]?.finished||0));
     return '<div class="ee-crumb">'+anchor(href(r.e,r.f),'‹ 회차 안내')+'</div><header class="ee-hero"><span class="ee-kicker">PRACTICE RECORD</span><h1>'+appLabel(r)+' 결과</h1>'+
       P(passed.length===4?'네 영역을 모두 제출했어요.':passed.length+' / 4개 영역 제출 · 미제출 영역은 채점하지 않았어요.')+
       (passed.length?'<div class="ee-tags"><span>자동 채점 정답 '+t.ok+' / '+t.scored+'</span>'+(t.open?'<span>자가 검토 '+t.open+'문항</span>':'')+'</div>':'')+'</header>'+
-      (next?'<div class="ee-actions">'+anchor(href(r.e,r.f,members(r.e,next)[0]),'미제출 영역 이어서 풀기',primary)+'</div>':'')+
-      '<div class="ee-stack">'+EXAMS[r.e].map(s=>{
+      (passed.length?'<h2 class="ee-result-subhead">제출한 영역 · 최근 제출순</h2>':'')+
+      '<div class="ee-stack">'+submittedOrder.map(s=>{
         const done=passed.includes(s), tt=tally(b.sections[s],at);
         return '<article class="ee-box"><h2>'+secName(r.e,s)+'</h2>'+
           P(done?(tt.scored?'정답 '+tt.ok+' / '+tt.scored:'자동 채점 대상 없음')+(tt.open?' · 서술/구술 '+tt.open+'문항 별도 자가 검토':''):'미제출')+
-          (done?anchor(href(r.e,r.f,s),'문항별 복습','class="ee-row"'):'')+'</article>';
-      }).join('')+'</div>'+P('미응답 객관식은 정답 수에 들어가지 않아요. 쓰기·말하기 과제는 정오를 자동 판정하지 않으며, 이 결과는 공식 점수가 아닙니다.','ee-note');
+          (done?anchor(href(r.e,r.f,s),'문항별 복습','class="ee-row" aria-label="'+html(secName(r.e,s)+' 문항별 복습')+'"'):'')+'</article>';
+      }).join('')+'</div>'+
+      (next?'<section class="ee-box"><h2>아직 미제출한 영역</h2>'+
+      '<p>'+html(EXAMS[r.e].filter(s=>!passed.includes(s)).map(s=>secName(r.e,s)).join(' · '))+'</p><div class="ee-actions">'+
+      anchor(href(r.e,r.f,next),'미제출 영역 이어서 풀기',primary)+'</div></section>':'')+
+      P('미응답 객관식은 정답 수에 들어가지 않아요. 쓰기·말하기 과제는 정오를 자동 판정하지 않으며, 이 결과는 공식 점수가 아닙니다.','ee-note');
   }
   function render(hash){
     const r=route(hash);
     if(!r)return '<div class="ee-exam">'+P('존재하지 않는 모의고사 주소예요.')+anchor('#/exam','문제로 돌아가기')+'</div>';
     if(hash!==lastRoute){confirming='';lastRoute=hash;}
-    let body;
+    let body,active=false;
     if(!r.f)body=list(r);
     else {
       const b=load(r),at=read(r);expire(r,at);
       if(b.status==='pending')body='<section class="ee-box" role="status">선택한 회차를 불러오는 중이에요.</section>';
       else if(b.status==='error')body='<section class="ee-box" role="alert"><h2>회차를 불러오지 못했어요</h2>'+
         P('연결을 확인하고 다시 시도하세요. 검증하지 못한 문제는 표시하지 않아요.')+btn('retry','다시 시도')+'</section>';
-      else body=!r.s?overview(r,b.data,at):r.s==='results'?results(r,b.data,at):section(r,b.data,at);
+      else {
+        active=Boolean(r.s&&r.s!=='results'&&at?.phase[group(r.e,r.s)]);
+        body=!r.s?overview(r,b.data,at):r.s==='results'?results(r,b.data,at):section(r,b.data,at);
+      }
     }
     const message=alertText;alertText='';
     queueMicrotask(updateMediaDOM);
-    return '<div class="learning-workspace ee-exam">'+(window.LearningUI?.nav(r.e)||'')+
+    return '<div class="learning-workspace ee-exam'+(active?' ee-session':'')+'">'+(active?'':window.LearningUI?.nav(r.e)||'')+
       '<div class="ee-content">'+(message?'<p class="ee-notice" role="status">'+html(message)+'</p>':'')+
       (storageUnavailable?P('기기 저장소에 쓸 수 없어 이 탭에서만 응답을 유지해요.','ee-note'):'')+body+'</div></div>';
   }
@@ -315,7 +395,8 @@
     if(!x?.items||!Number.isInteger(n)||n<0||n>=x.items.length)return;
     media().stop();media().stopRecording();stageCue=null;playingId='';preparingMic='';confirming='';
     responseTimer=null; x.at.pos[x.r.s]=n;store(x.r,x.at);refresh();
-    host.querySelector('[data-ee-title]')?.focus();
+    host.querySelector('[data-ee-title]')?.focus({preventScroll:true});
+    host.querySelector('.ee-session-head')?.scrollIntoView({block:'start'});
   }
   function playClicked(x){
     if(!x.q||!auditory(x.r))return;
@@ -323,12 +404,36 @@
     if(stageCue?.id!==x.q.id||!stageCue.info){prepareCue(x.r,x.q,true);updateMediaDOM();return;}
     const v=stageCue,prev=x.items[x.i-1],isSequential=prev?.id===lastHeard&&prev.stimulusId===x.q.stimulusId;
     const replay=x.r.e==='teps'&&x.q.part===5 && !isSequential;
-    media().stopRecording();playingId=x.q.id;updateMediaDOM();
+    const ph=x.at.phase[x.g],timed=timedListening(x.at,x.g)&&!ph.done;
+    media().stopRecording();playingId=x.q.id;v.state='starting';updateMediaDOM();
     media().play(v.info,replay,state=>{
       if(v!==stageCue)return;
-      if(state==='ended'){lastHeard=x.q.id;playingId='';v.state='ended';}
-      if(state==='error'){playingId='';v.info=null;v.state='error';}
+      const known=ph.audioPassed?.[x.q.id]==='ended';
+      if(state==='playing'){
+        v.state='playing';
+        if(timed){(ph.audioPassed||={})[x.q.id]=known?'ended':'started';resumeListening(x.r,x.at,ph);store(x.r,x.at);}
+      }
+      if(state==='buffering'){
+        v.state='buffering';
+        if(timed&&!known)pauseListening(x.r,x.at,ph);
+      }
+      if(state==='ended'){
+        lastHeard=x.q.id;playingId='';v.state='ended';
+        if(timed){
+          const played=ph.audioPassed||={};played[x.q.id]='ended';
+          if(x.r.e==='toefl')for(const q of x.items)if(q.stimulusId===x.q.stimulusId)played[q.id]='ended';
+          resumeListening(x.r,x.at,ph);store(x.r,x.at);
+        }
+      }
+      if(state==='error'){
+        playingId='';v.info=null;v.state='error';
+        if(timed&&!known)pauseListening(x.r,x.at,ph);
+      }
       updateMediaDOM();
+      // A genuine completed prompt makes the response control the next keyboard
+      // target. Do not steal focus if the learner has already moved to a field.
+      if(state==='ended'&&x.r.s==='speaking'&&!ph.done&&host.querySelector('[data-ee-audio]')?.contains(document.activeElement))
+        host.querySelector('[data-ee-action="start-response"]')?.focus();
     });
   }
   async function handle(ev){
@@ -376,7 +481,7 @@
     if(action==='stop-rec'&&r.s==='speaking'){media().stopRecording();return;}
     if(action==='record'&&r.s==='speaking'){
       if(preparingMic)return;
-      media().stop();playingId='';preparingMic=q.id;refresh();
+      media().stop();playingId='';if(stageCue?.info)stageCue.state='ready';preparingMic=q.id;refresh();
       try{
         await media().record(q.id,q.timeSeconds,state=>{
           if(preparingMic===q.id)preparingMic='';
@@ -405,7 +510,7 @@
       }
       return;
     }
-    if(ph.done)return;
+    if(ph.done||(timedListening(x.at,x.g)&&audioWaiting(ph)))return;
     if(el.hasAttribute('data-ee-choice')){
       const n=Number(el.dataset.eeChoice);if(typeof x.q.answer!=='number'||!Number.isInteger(n)||!x.q.options[n])return;
       x.at.answers[x.q.id]=n;
@@ -424,7 +529,7 @@
     const at=read(r);if(expire(r,at)){refresh();return;}
     if(!at||!r.s||r.s==='results')return;
     const phase=at.phase[group(r.e,r.s)],el=host?.querySelector('[data-ee-clock]');
-    if(el&&phase?.end&&!phase.done)el.textContent='남은 시간 '+timeText(phase.end-Date.now());
+    if(el&&phase&&!phase.done)el.textContent=clockLabel(phase);
     const response=host?.querySelector('[data-ee-response-clock]');
     if(response&&responseTimer){const left=responseTimer.end-Date.now();response.textContent=left>0?'남은 응답 시간 '+timeText(left):'응답 시간 종료';if(left<=0)responseTimer=null;}
   }
@@ -442,5 +547,5 @@
       else tick();
     });
   }
-  window.EnglishExam={isRoute,render,leave,mount,route,verdict,group,chipSentence,tally};
+  window.EnglishExam={isRoute,render,leave,mount,route,verdict,group,chipSentence,tally,resumeSection};
 })();

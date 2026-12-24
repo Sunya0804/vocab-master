@@ -51,19 +51,19 @@
   function play(info,replay,notify) {
     stop();
     const token=serial, c=info.cue, start=replay && c.replayStart!=null?c.replayStart:c.start;
-    const a=new Audio();player=a;a.preload='auto';a.muted=true;let started=false;
+    const a=new Audio();player=a;a.preload='auto';a.muted=true;let started=false,buffering=false;
     const live=()=>player===a && token===serial;
     const finish=error=>{if(!live())return;stop();notify(error?'error':'ended');};
     const watch=()=>{
       clearTimeout(clock);
       if(!live() || a.paused) return;
-      if(!started){
+      if(!started||buffering){
         // Some media stacks initially report 'playing' at track time zero during a cold seek.
         // Never let a previous question escape; wait for the requested frame before unmuting.
-        if(a.seeking || a.readyState<2 || a.currentTime<start-0.025 || a.currentTime>=c.end){
+        if(a.seeking || a.readyState<(buffering?3:2) || a.currentTime<start-0.025 || a.currentTime>=c.end){
           clock=setTimeout(watch,30);return;
         }
-        a.muted=false;started=true;clearTimeout(startDeadline);notify('playing');
+        a.muted=false;started=true;buffering=false;clearTimeout(startDeadline);notify('playing');
       }
       const left=c.end-a.currentTime;
       if(left<=0.015){finish(false);return;}
@@ -76,7 +76,13 @@
     });
     a.addEventListener('playing',watch);a.addEventListener('seeked',watch);
     a.addEventListener('timeupdate',watch);
-    a.addEventListener('ended',()=>finish(false));
+    a.addEventListener('waiting',()=>{
+      if(!live()||a.paused||a.currentTime>=c.end-0.015||buffering)return;
+      a.muted=true;buffering=true;notify('buffering');clearTimeout(clock);
+      clearTimeout(startDeadline);startDeadline=setTimeout(()=>finish(true),18000);
+      clock=setTimeout(watch,50);
+    });
+    a.addEventListener('ended',()=>finish(!started));
     a.addEventListener('pause',()=>{if(live() && Math.abs(a.currentTime-c.end)<0.3) finish(false);});
     a.addEventListener('error',()=>finish(true));
     // Media fragment supplies both bounds even while a background tab throttles JS.
